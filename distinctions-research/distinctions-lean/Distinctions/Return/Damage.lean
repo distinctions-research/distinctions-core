@@ -1,6 +1,10 @@
-import Distinctions.Core.FiniteMatrixQuantum
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import Distinctions.Core.FiniteMatrixQuantum
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # The finite return discrepancy

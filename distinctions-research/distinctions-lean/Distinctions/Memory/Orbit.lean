@@ -1,4 +1,8 @@
-import Distinctions.Memory.OrbitMoment
+module
+
+public import Distinctions.Memory.OrbitMoment
+
+@[expose] public section
 
 /-!
 # Analytic equations for a compact orbit

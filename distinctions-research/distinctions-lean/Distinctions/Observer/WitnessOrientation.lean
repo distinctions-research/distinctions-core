@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessDimension
+module
+
+public import Distinctions.Observer.WitnessDimension
+
+@[expose] public section
 
 /-!
 # One relative orientation

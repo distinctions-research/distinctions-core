@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessTurnEcho
-import Mathlib.Algebra.Group.Prod
+module
+
+public import Distinctions.Observer.WitnessTurnEcho
+public import Mathlib.Algebra.Group.Prod
+
+@[expose] public section
 
 /-!
 # Restoration with the reference left attached

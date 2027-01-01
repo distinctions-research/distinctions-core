@@ -1,8 +1,12 @@
-import Mathlib.Data.Real.Basic
-import Mathlib.Algebra.Module.Basic
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Data.Real.Basic
+public import Mathlib.Algebra.Module.Basic
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 namespace Distinctions.Closure
 variable {V : Type} [AddCommGroup V] [Module ℝ V]

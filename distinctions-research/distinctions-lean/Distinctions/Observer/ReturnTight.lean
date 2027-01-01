@@ -1,6 +1,10 @@
-import Distinctions.Observer.ReturnTransfer
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Prod
+module
+
+public import Distinctions.Observer.ReturnTransfer
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Prod
+
+@[expose] public section
 
 /-!
 # Equality in the weighted path bound

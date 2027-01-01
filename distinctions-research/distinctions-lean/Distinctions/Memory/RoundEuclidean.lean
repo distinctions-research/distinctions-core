@@ -1,5 +1,9 @@
-import Distinctions.Memory.RoundCenter
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
+
+public import Distinctions.Memory.RoundCenter
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+
+@[expose] public section
 
 /-!
 # Unit-ball coordinates and orthogonal gate action

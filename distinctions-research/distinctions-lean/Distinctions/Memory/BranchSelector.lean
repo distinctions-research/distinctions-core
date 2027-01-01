@@ -1,5 +1,9 @@
-import Distinctions.Memory.Branch
-import Mathlib.Analysis.Calculus.Deriv.Inv
+module
+
+public import Distinctions.Memory.Branch
+public import Mathlib.Analysis.Calculus.Deriv.Inv
+
+@[expose] public section
 
 /-!
 # A two-pass alternative to the eigenbranch

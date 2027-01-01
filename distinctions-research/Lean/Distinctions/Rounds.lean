@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Exact arithmetic behind bounded-round identification
@@ -68,7 +72,7 @@ theorem viable (K r : Nat) :
     have := Nat.le_mul_of_pos_right (r+1) p
     omega
   · intro lt
-    exact ⟨2, by decide, by simpa using lt⟩
+    exact ⟨2, by decide, by simpa using Nat.succ_le_of_lt lt⟩
 
 theorem pivot_charge {K m rank : Nat}
     (h₁ : rank ≤ K) (h₂ : rank ≤ m) (nz : 1 ≤ rank) :

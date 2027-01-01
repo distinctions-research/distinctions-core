@@ -1,6 +1,10 @@
-import Distinctions.Probe.RemoteEffects
-import Distinctions.Probe.Alice
-import Distinctions.Comparison.Subkernel
+module
+
+public import Distinctions.Probe.RemoteEffects
+public import Distinctions.Probe.Alice
+public import Distinctions.Comparison.Subkernel
+
+@[expose] public section
 
 /-!
 # Finite-rank binary reconstruction, One Local Probe §§8–9

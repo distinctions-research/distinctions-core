@@ -1,6 +1,10 @@
-import Distinctions.Observer.PreservedTest
-import Distinctions.Observer.ThreeTests
-import Distinctions.Observer.Successor
+module
+
+public import Distinctions.Observer.PreservedTest
+public import Distinctions.Observer.ThreeTests
+public import Distinctions.Observer.Successor
+
+@[expose] public section
 
 /-!
 # Three protected times cap exact transfer

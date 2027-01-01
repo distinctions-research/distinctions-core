@@ -1,6 +1,10 @@
-import Distinctions.Observer.MotionRankGate
-import Mathlib.Data.Int.ModEq
-import Mathlib.Data.Finset.Card
+module
+
+public import Distinctions.Observer.MotionRankGate
+public import Mathlib.Data.Int.ModEq
+public import Mathlib.Data.Finset.Card
+
+@[expose] public section
 
 /-!
 # Which spatial ranks ever have to trade?

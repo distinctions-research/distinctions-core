@@ -1,4 +1,8 @@
-import Distinctions.Probe.Cubic
+module
+
+public import Distinctions.Probe.Cubic
+
+@[expose] public section
 
 /-!
 # From the insertion bound to signed, normalized counts

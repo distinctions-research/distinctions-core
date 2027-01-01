@@ -1,4 +1,8 @@
-import Distinctions.Physics.CHSH
+module
+
+public import Distinctions.Physics.CHSH
+
+@[expose] public section
 
 /-! # The swap measurements and their Bell correlations
 The Physics of a Record, §§8, 11. The starting point is the two-dimensional

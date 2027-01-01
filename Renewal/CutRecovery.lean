@@ -1,4 +1,8 @@
-import GrowingPath
+module
+
+public import GrowingPath
+
+@[expose] public section
 
 /-!
 # Restoring a customer without the tip
@@ -338,7 +342,7 @@ theorem withdraw_recruit (n : Node) (w : Body) (a b : Node)
   · contradiction
 
 theorem stop_failure (n : Node) (w : Body) (bad : n.label ≠ (false,false)) :
-    recruit n w = none := if_neg bad
+    recruit n w = none := ite_eq_right bad
 
 /-- A last-step extension at a successful tip gives precisely the
 frame used in interior edits, including all failed terminal outcomes. -/

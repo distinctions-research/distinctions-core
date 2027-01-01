@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessGasBridge
+module
+
+public import Distinctions.Observer.WitnessGasBridge
+
+@[expose] public section
 
 /-!
 # Count the exceptional traffic before selecting preparations

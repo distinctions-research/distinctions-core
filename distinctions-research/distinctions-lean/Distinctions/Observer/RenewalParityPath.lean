@@ -1,5 +1,9 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Distinctions.Observer.RenewalParity
+module
+
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Distinctions.Observer.RenewalParity
+
+@[expose] public section
 
 /-!
 # What a single path can see

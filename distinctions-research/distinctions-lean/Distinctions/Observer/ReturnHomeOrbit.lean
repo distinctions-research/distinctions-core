@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnHome
+module
+
+public import Distinctions.Observer.ReturnHome
+
+@[expose] public section
 
 /-!
 # Recurrence without prepared siblings

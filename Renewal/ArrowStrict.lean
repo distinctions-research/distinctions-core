@@ -1,4 +1,8 @@
-import ArrowEnergy
+module
+
+public import ArrowEnergy
+
+@[expose] public section
 
 /-!
 # Strict positivity on finite support with exterior hops retained
@@ -40,7 +44,6 @@ theorem form (N : Nat) (hb : 2 ≤ b) (l : Nat) (x : Wave) (cut : Below N x) :
     (f := fun i => square N b l x i + lag (flux N b l x) i)
     (g := fun i => density N b l x i + flux N b l x i) (by
       intro i hi
-      dsimp only
       match i with
       | 0 => rw [lag,Int.add_zero]; exact start_energy N hb l x hi
       | 1 => rw [lag,Int.add_zero]; exact next_energy N hb l x hi

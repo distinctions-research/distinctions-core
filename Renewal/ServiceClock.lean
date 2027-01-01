@@ -1,4 +1,8 @@
-import RankRisk
+module
+
+public import RankRisk
+
+@[expose] public section
 
 /-!
 # Changing the sampling law in an eight-label handoff

@@ -1,4 +1,8 @@
-import Distinctions.Physics.Reduction
+module
+
+public import Distinctions.Physics.Reduction
+
+@[expose] public section
 
 /-! # Two-axis optimization for a diagonal real correlation table
 The third coefficient may have either sign and must be no larger in

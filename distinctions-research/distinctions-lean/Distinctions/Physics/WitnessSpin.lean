@@ -1,4 +1,8 @@
-import Distinctions.Physics.WitnessAxes
+module
+
+public import Distinctions.Physics.WitnessAxes
+
+@[expose] public section
 
 /-!
 # A direct witness bound for spin measurements

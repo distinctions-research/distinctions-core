@@ -1,6 +1,10 @@
-import Distinctions.Intertwiner.Extract
-import Distinctions.Dimension.Bracket
-import Distinctions.Dimension.NoExtraPlane
+module
+
+public import Distinctions.Intertwiner.Extract
+public import Distinctions.Dimension.Bracket
+public import Distinctions.Dimension.NoExtraPlane
+
+@[expose] public section
 
 /-!
 # Why three directions, §5

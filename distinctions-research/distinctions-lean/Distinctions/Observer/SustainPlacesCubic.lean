@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainPlacesPair
+module
+
+public import Distinctions.Observer.SustainPlacesPair
+
+@[expose] public section
 
 /-!
 # A polynomial test for support

@@ -1,4 +1,8 @@
-import Distinctions.Observer.RefillFidelity
+module
+
+public import Distinctions.Observer.RefillFidelity
+
+@[expose] public section
 
 /-!
 # A two-port report

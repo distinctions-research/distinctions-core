@@ -1,4 +1,8 @@
-import Distinctions.Memory.Interaction
+module
+
+public import Distinctions.Memory.Interaction
+
+@[expose] public section
 
 /-!
 # Lifting the whole one-parameter group to a named port

@@ -1,4 +1,8 @@
-import Distinctions.Physics.RecoilDynamics
+module
+
+public import Distinctions.Physics.RecoilDynamics
+
+@[expose] public section
 
 /-!
 # Product clusters as finite matrix factorizations

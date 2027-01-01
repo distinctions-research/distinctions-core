@@ -1,10 +1,14 @@
-import Distinctions.Memory.Critical
-import Mathlib.Analysis.Analytic.Uniqueness
-import Mathlib.Analysis.Calculus.Deriv.Add
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.Deriv.Comp
-import Mathlib.Analysis.Normed.Module.Convex
-import Mathlib.Analysis.Convex.Topology
+module
+
+public import Distinctions.Memory.Critical
+public import Mathlib.Analysis.Analytic.Uniqueness
+public import Mathlib.Analysis.Calculus.Deriv.Add
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Comp
+public import Mathlib.Analysis.Normed.Module.Convex
+public import Mathlib.Analysis.Convex.Topology
+
+@[expose] public section
 
 /-!
 # Critical values under simultaneous analytic equations

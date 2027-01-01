@@ -1,4 +1,8 @@
-import Mathlib.Data.Nat.Choose.Sum
+module
+
+public import Mathlib.Data.Nat.Choose.Sum
+
+@[expose] public section
 
 /-!
 # Counting sectors and exposed singlets

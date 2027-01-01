@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Finite contact calculations for The Price of a Perfect Return
@@ -463,7 +467,7 @@ The new endpoint is 1 plus an ordinary remainder modulo N-1. -/
 theorem relative (hm : 0 < m) (k x : Int) :
     (k + target m k x) % (m+1) = (k+x-1)%m + 1 := by
   let z := k+x-1
-  have a := Int.emod_add_ediv z m
+  have a := Int.emod_add_mul_ediv z m
   rw [Int.mul_comm m] at a
   have eq : k+(x+(k+x-1)/m) = (z%m+1) + (z/m)*(m+1) := by
     rw [Int.mul_add, Int.mul_one]
@@ -471,7 +475,7 @@ theorem relative (hm : 0 < m) (k x : Int) :
     have ez : z = k+x-1 := rfl
     omega
   unfold target
-  rw [Int.add_emod_emod, eq, Int.add_mul_emod_self]
+  rw [Int.add_emod_emod, eq, Int.add_mul_emod_self_right]
   exact Int.emod_eq_of_lt (by have := Int.emod_nonneg z (Int.ne_of_gt hm); omega)
     (by have := Int.emod_lt_of_pos z hm; omega)
 
@@ -791,7 +795,7 @@ theorem control (hm : 0 < m) (e : Listing m vs) (k : Int) (u : Site → Amp) :
   rw [ring_defect hm e, total_map]
   have g : total vs (gradient m u) ≤ total vs (fun x => pairLoss u (ports m k x)) := by
     have p := total_nonneg vs (fun x => pairLoss u (ports m k x) - gradient m u x)
-      (fun x _ => by dsimp only; have := permanent_bound m k u x; omega)
+      (fun x _ => by have := permanent_bound m k u x; omega)
     rw [total_sub] at p
     omega
   have l : 0 ≤ portMass (ports m k (black 0)) u := total_nonneg _ _ (fun _ _ => mass_nonneg _)
@@ -826,7 +830,7 @@ theorem successive_offsets (hm : 0 < m) (k : Int) {x : Int}
     (k+1+x-1)/m = k/m + (if moving m k ≤ x then 1 else 0) := by
   have l := Int.emod_nonneg k (Int.ne_of_gt hm)
   have h := Int.emod_lt_of_pos k hm
-  have eq := Int.emod_add_ediv k m
+  have eq := Int.emod_add_mul_ediv k m
   rw [Int.mul_comm m] at eq
   unfold moving
   constructor <;> split <;> apply Line.floor_eq hm <;>
@@ -845,7 +849,7 @@ theorem endpoint_swap (hm : 0 < m) (k : Int) :
     target m (k+1) (moving m k) = vacancy m k := by
   obtain ⟨l,h⟩ := moving_bounds hm k
   obtain ⟨a,c⟩ := successive_offsets hm k l h
-  have e := Int.emod_add_ediv k m
+  have e := Int.emod_add_mul_ediv k m
   rw [Int.mul_comm m] at e
   have p : moving m k + (k/m + 0) = -(k+1) + (k/m+1)*(m+1) := by
     unfold moving
@@ -853,8 +857,8 @@ theorem endpoint_swap (hm : 0 < m) (k : Int) :
     omega
   have q : moving m k + (k/m + 1) = -k + (k/m+1)*(m+1) := by omega
   unfold target vacancy
-  rw [a,c, if_neg (show ¬moving m k < moving m k by omega),
-      if_pos (Int.le_refl _), p,q,Int.add_mul_emod_self,Int.add_mul_emod_self]
+  rw [a,c, ite_eq_right (show ¬moving m k < moving m k by omega),
+      ite_eq_left (Int.le_refl _), p,q,Int.add_mul_emod_self_right,Int.add_mul_emod_self_right]
   exact ⟨rfl,rfl⟩
 
 theorem distinct_vacancies (hm : 0 < m) (k : Int) :
@@ -887,11 +891,11 @@ theorem edit_black (hm : 0 < m) (k : Int) (u : Site → Amp) {x : Int}
   by_cases h : x = moving m k
   · have p := (moving_bounds hm k).1
     have nz : x ≠ 0 := by omega
-    rw [if_pos h]
-    simp only [edit, ports, if_neg nz]
+    rw [ite_eq_left h]
+    simp only [edit, ports, ite_eq_right nz]
     rw [h, (endpoint_swap hm k).1, (endpoint_swap hm k).2]
     simp only [incoming, minus, total_cons, total_nil, Amp.mk.injEq]; omega
-  · rw [if_neg h]
+  · rw [ite_eq_right h]
     by_cases z : x = 0
     · simp [edit, ports, z, minus]
     · simp [edit, ports, z, stationary hm k (by omega : 1 ≤ x) hi h, minus]
@@ -908,7 +912,7 @@ theorem edit_white (hm : 0 < m) (k : Int) (u : Site → Amp) {y : Int}
   · have new : y ≠ vacancy m (k+1) := fun e => ne (old.symm.trans e)
     have p := ((mobile_reciprocal (k:=k+1) hm (by omega : 0 ≤ moving m k) b lo hi).mp
       ⟨by omega, old.trans (endpoint_swap hm k).2.symm⟩).2
-    simp only [edit, ports, if_pos old, if_neg new, ← p, incoming, minus,
+    simp only [edit, ports, ite_eq_left old, ite_eq_right new, ← p, incoming, minus,
       total_cons, total_nil]
     rw [show u (black (moving m k)) = ⟨(u (black (moving m k))).re,
       (u (black (moving m k))).im⟩ from rfl]
@@ -916,10 +920,10 @@ theorem edit_white (hm : 0 < m) (k : Int) (u : Site → Amp) {y : Int}
   · by_cases new : y = vacancy m (k+1)
     · have p := ((mobile_reciprocal (k:=k) hm (by omega : 0 ≤ moving m k) b lo hi).mp
         ⟨by omega, new.trans (endpoint_swap hm k).1.symm⟩).2
-      simp only [edit, ports, if_neg old, if_pos new, ← p, incoming, minus,
+      simp only [edit, ports, ite_eq_right old, ite_eq_left new, ← p, incoming, minus,
         total_cons, total_nil, Amp.mk.injEq]
       omega
-    · simp [edit, ports, if_neg old, if_neg new, other_claimant hm lo hi old new, minus]
+    · simp [edit, ports, ite_eq_right old, ite_eq_right new, other_claimant hm lo hi old new, minus]
 
 theorem mass_neg (v : Amp) : mass (minus ⟨0,0⟩ v) = mass v := by
   simp [minus, mass, Int.neg_mul, Int.mul_neg]
@@ -970,13 +974,13 @@ theorem edit_coordinates (m k : Int) :
   refine ⟨relative_zero _ _, ?_, ?_⟩
   · unfold vacancy
     rw [Int.add_emod_emod, show k + -(k+1) = -1 by omega]
-  · have e := Int.emod_add_ediv k m
+  · have e := Int.emod_add_mul_ediv k m
     rw [Int.mul_comm m] at e
     have eq : k + moving m k = (- (k/m) - 1) + (k/m+1)*(m+1) := by
       unfold moving
       simp only [Int.add_mul, Int.mul_add, Int.one_mul, Int.mul_one]
       omega
-    rw [eq, Int.add_mul_emod_self]
+    rw [eq, Int.add_mul_emod_self_right]
 
 /-! ## Complete turnover in one period -/
 
@@ -999,7 +1003,7 @@ theorem turnover_periodic (hm : 0 < m) (k t : Int) :
       omega
     unfold target
     rw [d, Int.add_mul_ediv_right _ _ (Int.ne_of_gt hm), ← Int.add_assoc,
-      Int.add_mul_emod_self]
+      Int.add_mul_emod_self_right]
   simp only [Turnover, eq]
 
 theorem turnover_first_period (hm : 0 < m) (l : 0 ≤ k) (h : k < m*(m+1)) :
@@ -1045,7 +1049,7 @@ theorem turnover_iff (hm : 0 < m) (k : Int) :
   let p := m*(m+1)
   have hp : 0 < p := Int.mul_pos hm (by omega)
   have periodic := turnover_periodic hm (k%p) (k/p)
-  have t : k%p + k/p*p = k := by rw [Int.mul_comm (k/p)]; exact Int.emod_add_ediv _ _
+  have t : k%p + k/p*p = k := by rw [Int.mul_comm (k/p)]; exact Int.emod_add_mul_ediv _ _
   change Turnover m (k%p + k/p*p) ↔ Turnover m (k%p) at periodic
   rw [t] at periodic
   exact periodic.trans (turnover_first_period hm (Int.emod_nonneg k (Int.ne_of_gt hp))

@@ -1,4 +1,8 @@
-import Distinctions.Fifty.Audit
+module
+
+public import Distinctions.Fifty.Audit
+
+@[expose] public section
 
 /-!
 # A change of instrument erases the price gap

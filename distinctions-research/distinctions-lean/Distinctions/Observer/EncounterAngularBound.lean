@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterAngularAxes
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+module
+
+public import Distinctions.Observer.EncounterAngularAxes
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+
+@[expose] public section
 
 /-!
 # Why three angular modes on each route cannot work

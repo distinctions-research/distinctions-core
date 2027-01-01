@@ -1,6 +1,10 @@
-import Distinctions.Observer.FormationMix
-import Distinctions.Observer.FormationLift
-import Distinctions.Observer.FormationBell
+module
+
+public import Distinctions.Observer.FormationMix
+public import Distinctions.Observer.FormationLift
+public import Distinctions.Observer.FormationBell
+
+@[expose] public section
 
 /-!
 # From a matter effect to a measurement with a shared pair

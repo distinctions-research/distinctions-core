@@ -1,4 +1,8 @@
-import Distinctions.Memory.Onset
+module
+
+public import Distinctions.Memory.Onset
+
+@[expose] public section
 
 /-!
 # A trace forces loss of purity on both ports

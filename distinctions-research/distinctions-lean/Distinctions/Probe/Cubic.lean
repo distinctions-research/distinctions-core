@@ -1,4 +1,8 @@
-import Distinctions.Probe.Weak
+module
+
+public import Distinctions.Probe.Weak
+
+@[expose] public section
 
 /-!
 # Cancelling a cubic response with two signs and two orders

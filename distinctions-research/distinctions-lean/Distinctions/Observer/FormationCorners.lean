@@ -1,4 +1,8 @@
-import Distinctions.Observer.FormationConfidence
+module
+
+public import Distinctions.Observer.FormationConfidence
+
+@[expose] public section
 
 /-!
 # Two material tests for a three-level resource

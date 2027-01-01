@@ -1,7 +1,11 @@
-import Mathlib.Analysis.InnerProductSpace.Rayleigh
-import Mathlib.Tactic.Module
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Rayleigh
+public import Mathlib.Tactic.Module
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-!
 A real argument for the last step of dimension selection.

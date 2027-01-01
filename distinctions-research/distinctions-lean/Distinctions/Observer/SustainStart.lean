@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainEscape
+module
+
+public import Distinctions.Observer.SustainEscape
+
+@[expose] public section
 
 noncomputable section
 namespace Distinctions.Observer.Recruit

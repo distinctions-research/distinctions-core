@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessFormationOdd
+module
+
+public import Distinctions.Observer.WitnessFormationOdd
+
+@[expose] public section
 
 /-!
 # Every sign-changing orbit pays both ways

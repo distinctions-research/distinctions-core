@@ -1,7 +1,11 @@
-import Mathlib.Data.Complex.Basic
-import Mathlib.LinearAlgebra.Dimension.Finite
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Data.Complex.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finite
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # Parallel copies preclude a universal rank cap (What a Memory Must Do §2)

@@ -1,5 +1,9 @@
-import Distinctions.Cones.Double
-import Distinctions.Cones.Capacity
+module
+
+public import Distinctions.Cones.Double
+public import Distinctions.Cones.Capacity
+
+@[expose] public section
 
 /-!
 # Realizing measured relay protocols using the two-use circuit

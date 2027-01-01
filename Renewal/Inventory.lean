@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- Finite implications on a common integer scale. The entropy and operator
    inequalities themselves are hypotheses, not Lean theorems here. -/

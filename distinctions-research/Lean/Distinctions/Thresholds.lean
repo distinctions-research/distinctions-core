@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 /-!
 # Four observed rows transfer one-bit computation
 

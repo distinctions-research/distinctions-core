@@ -1,6 +1,10 @@
-import Mathlib.Analysis.SpecialFunctions.Complex.Log
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Complex.Log
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 /-!
 # A four-size phase code

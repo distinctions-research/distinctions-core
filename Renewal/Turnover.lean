@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- Finite consequences of a crowded-cut impossibility. The hypotheses of
    this file are arithmetic inequalities. No quantum theorem is assumed

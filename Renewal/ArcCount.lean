@@ -1,4 +1,8 @@
-import OrbitSign
+module
+
+public import OrbitSign
+
+@[expose] public section
 namespace OrbitSign
 open Seed
 def loss (m k : Int) (i : Nat) : Int :=

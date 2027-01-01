@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyBlind
+module
+
+public import Distinctions.Observer.RallyBlind
+
+@[expose] public section
 
 /-!
 # A private choice among several reversible scans

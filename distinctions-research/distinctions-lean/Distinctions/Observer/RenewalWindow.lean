@@ -1,5 +1,9 @@
-import Distinctions.Observer.RenewalReverse
-import Distinctions.Observer.MotionRankGate
+module
+
+public import Distinctions.Observer.RenewalReverse
+public import Distinctions.Observer.MotionRankGate
+
+@[expose] public section
 
 /-!
 # The five-contact condition across every boundary

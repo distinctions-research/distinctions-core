@@ -1,4 +1,8 @@
-import Distinctions.Observer.ServiceGateSharing
+module
+
+public import Distinctions.Observer.ServiceGateSharing
+
+@[expose] public section
 
 /-!
 # Reserving private space for a sharing gate

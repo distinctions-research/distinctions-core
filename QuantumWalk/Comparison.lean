@@ -1,6 +1,10 @@
-import WalkMass
-import UniformCount
-import Distance
+module
+
+public import WalkMass
+public import UniformCount
+public import Distance
+
+@[expose] public section
 
 /-!
 # Observing the walk

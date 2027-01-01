@@ -1,6 +1,10 @@
-import Distinctions.Probe.FiveCalibration
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Data.Fintype.Pi
+module
+
+public import Distinctions.Probe.FiveCalibration
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Data.Fintype.Pi
+
+@[expose] public section
 
 /-!
 # Every finite fair binary table has a five-pattern readout

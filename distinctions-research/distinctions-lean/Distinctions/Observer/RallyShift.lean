@@ -1,5 +1,9 @@
-import Distinctions.Observer.RallyTwinSharp
-import Distinctions.Observer.RallyInverse
+module
+
+public import Distinctions.Observer.RallyTwinSharp
+public import Distinctions.Observer.RallyInverse
+
+@[expose] public section
 
 /-!
 # The exact ring size for a reversible unit shift

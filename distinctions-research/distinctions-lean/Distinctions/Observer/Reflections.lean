@@ -1,5 +1,9 @@
-import Distinctions.Observer.LocalRepair
-import Distinctions.Observer.RotationSum
+module
+
+public import Distinctions.Observer.LocalRepair
+public import Distinctions.Observer.RotationSum
+
+@[expose] public section
 
 /-!
 # The active input as a difference under two reflections

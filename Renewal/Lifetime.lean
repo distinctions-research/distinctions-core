@@ -1,4 +1,8 @@
-import Flux
+module
+
+public import Flux
+
+@[expose] public section
 
 /-!
 # Two finite bounds on the lifetime of a directional record

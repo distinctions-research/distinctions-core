@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnEchoPressure
+module
+
+public import Distinctions.Observer.ReturnEchoPressure
+
+@[expose] public section
 
 /-!
 # The cost of a periodic export pattern

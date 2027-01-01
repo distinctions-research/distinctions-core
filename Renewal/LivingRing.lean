@@ -1,4 +1,8 @@
-import Turnover
+module
+
+public import Turnover
+
+@[expose] public section
 
 /-!
 # Repeated turnover on a ring with one vacancy

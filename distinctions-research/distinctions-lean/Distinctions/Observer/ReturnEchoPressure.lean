@@ -1,7 +1,11 @@
-import Distinctions.Observer.ReturnEchoCalendar
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Order.Interval.Finset.Nat
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import Distinctions.Observer.ReturnEchoCalendar
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Order.Interval.Finset.Nat
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+
+@[expose] public section
 
 /-!
 # One supply schedule minimizes every prefix

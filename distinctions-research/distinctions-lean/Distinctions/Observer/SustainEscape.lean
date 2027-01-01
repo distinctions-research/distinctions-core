@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainKernel
+module
+
+public import Distinctions.Observer.SustainKernel
+
+@[expose] public section
 
 noncomputable section
 namespace Distinctions.Observer.Recruit

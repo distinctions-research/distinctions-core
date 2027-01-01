@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 /- Exact finite steps. No analytical estimates, physical evolution or probability
    bounds are formalized here. Integer exponents denote rational exponents on
    a common grid. -/
@@ -22,9 +26,9 @@ theorem identity (xs ys : List Bool) (same : xs.length = ys.length) :
     | cons y ys =>
       have h := ih ys (by simpa using same)
       by_cases eq : x = y
-      · simp only [score, distance, if_pos eq, List.length_cons, h]
+      · simp only [score, distance, ite_eq_left eq, List.length_cons, h]
         omega
-      · simp only [score, distance, if_neg eq, List.length_cons, h]
+      · simp only [score, distance, ite_eq_right eq, List.length_cons, h]
         omega
 
 theorem quarter_distance (xs ys : List Bool) (same : xs.length = ys.length)

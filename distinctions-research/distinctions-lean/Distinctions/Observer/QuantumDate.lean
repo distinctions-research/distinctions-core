@@ -1,4 +1,8 @@
-import Distinctions.Observer.PerfectVisit
+module
+
+public import Distinctions.Observer.PerfectVisit
+
+@[expose] public section
 
 /-!
 # What a public history can establish about the next quantum write

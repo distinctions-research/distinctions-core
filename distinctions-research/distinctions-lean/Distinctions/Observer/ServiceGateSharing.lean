@@ -1,6 +1,10 @@
-import Distinctions.Observer.ServiceGateTrigger
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
+module
+
+public import Distinctions.Observer.ServiceGateTrigger
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # The contact that shares one arrival between two outputs

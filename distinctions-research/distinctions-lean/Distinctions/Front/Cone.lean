@@ -1,5 +1,9 @@
-import Distinctions.Front.Tomography
-import Mathlib.Tactic.Module
+module
+
+public import Distinctions.Front.Tomography
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-!
 # The two-mode characteristic cone

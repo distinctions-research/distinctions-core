@@ -1,6 +1,10 @@
-import Distinctions.Memory.Transitive
-import Distinctions.Memory.Ball
-import Distinctions.Memory.ClosedControlsChannels
+module
+
+public import Distinctions.Memory.Transitive
+public import Distinctions.Memory.Ball
+public import Distinctions.Memory.ClosedControlsChannels
+
+@[expose] public section
 
 /-!
 # Operational registration with closed pair controls

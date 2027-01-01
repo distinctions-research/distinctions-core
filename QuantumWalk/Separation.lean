@@ -1,5 +1,9 @@
-import Comparison
-import Factorial
+module
+
+public import Comparison
+public import Factorial
+
+@[expose] public section
 
 /-!
 # Uniform separation, with an explicit finite threshold

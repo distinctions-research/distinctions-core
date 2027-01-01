@@ -1,6 +1,10 @@
-import Mathlib.Logic.Relation
-import Mathlib.Data.Real.Basic
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Logic.Relation
+public import Mathlib.Data.Real.Basic
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # Recovering a potential from oriented differences

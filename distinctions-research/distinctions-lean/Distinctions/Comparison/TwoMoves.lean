@@ -1,4 +1,8 @@
-import Distinctions.Comparison.Fairness
+module
+
+public import Distinctions.Comparison.Fairness
+
+@[expose] public section
 
 /-!
 # The two-branch experiment forces the entire fair restart law

@@ -1,8 +1,13 @@
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Data.Real.Basic
+module
+
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Data.Real.Basic
+
+@[expose] public section
+
 namespace Distinctions.Before
 
 /-! Local order conditions after integrating by parts, at one metric jet.

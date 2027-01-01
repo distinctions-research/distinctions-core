@@ -1,6 +1,10 @@
-import Distinctions.Observer.RallyTransferStrip
-import Mathlib.Analysis.SpecificLimits.Normed
-import Mathlib.Tactic.NormNum
+module
+
+public import Distinctions.Observer.RallyTransferStrip
+public import Mathlib.Analysis.SpecificLimits.Normed
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 /-!
 # How likely is succession after turning across older departures?

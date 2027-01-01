@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyLostThird
+module
+
+public import Distinctions.Observer.RallyLostThird
+
+@[expose] public section
 
 /-!
 # How many consecutive reunions?

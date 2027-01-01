@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
   Finite algebra and path counting for the shift estimate of Recursion LXVIII.
@@ -29,7 +33,6 @@ private theorem za (x : A) : 0 + x = x := by rw [comm, az]
 private theorem na (x : A) : -x + x = 0 := by rw [comm, an]
 private theorem cancel (x y z : A) (h : x + y = x + z) : y = z := by
   have p := congrArg (fun w => -x + w) h
-  dsimp at p
   rwa [← assoc, ← assoc, na, za, za] at p
 
 private theorem inverse_unique (x y : A) (h : x + y = 0) : y = -x :=
@@ -202,7 +205,7 @@ theorem reverse_edit (a : Bool) (k : Int) (i : Nat) :
     target (!a) (target a k i) i = k ∧
       editBase (!a) (target a k i) i = editBase a k i := by
   cases a <;> simp only [target, editBase, Bool.not_true, Bool.not_false,
-    Bool.false_eq_true, if_false, if_true] <;> omega
+    Bool.false_eq_true, ite_false, ite_true] <;> omega
 
 theorem black_period (N : Nat) (a : Bool) (k : Int) (i : Nat) :
     black N a (k + ((N * (N - 1) : Nat) : Int)) i = black N a k i := by
@@ -235,11 +238,11 @@ theorem second_choice_unique {N m i j : Nat} (hm : m < N - 1)
   have hz := Int.emod_eq_emod_iff_emod_sub_eq_zero.mp eq
   cases a
   · rw [show editBase false k i - editBase false k j = (j : Int) - i by
-        simp only [editBase, Bool.false_eq_true, if_false]; omega,
+        simp only [editBase, Bool.false_eq_true, ite_false]; omega,
         ← Int.emod_eq_emod_iff_emod_sub_eq_zero, ei, ej] at hz
     omega
   · rw [show editBase true k i - editBase true k j = (i : Int) - j by
-        simp only [editBase, if_true]; omega,
+        simp only [editBase, ite_true]; omega,
         ← Int.emod_eq_emod_iff_emod_sub_eq_zero, ei, ej] at hz
     omega
 
@@ -257,7 +260,7 @@ theorem toggled_site (x : Int) {p : List Int} (hp : p.Nodup) :
     x ∈ toggle x p ↔ x ∉ p := by
   unfold toggle
   by_cases h : x ∈ p
-  · rw [if_pos h]; simp [hp.not_mem_erase, h]
+  · rw [ite_eq_left h]; simp [hp.not_mem_erase, h]
   simp [h]
 
 theorem untoggled_site {x y : Int} (h : y ≠ x) (p : List Int) :
@@ -281,7 +284,7 @@ private theorem branch_bound {xs : List Nat} (f : Nat → Int) (cost : Nat → N
     have head := h a (by simp)
     rw [List.map_cons, List.sum_cons, List.length_cons, Nat.succ_mul]
     by_cases hh : f a ∈ p
-    · rw [if_pos hh] at head
+    · rw [ite_eq_left hh] at head
       have tail := ih (p.erase (f a)) hs (by
         intro i hi
         simp only [List.mem_erase_of_ne (Ne.symm (ha i hi))]
@@ -291,7 +294,7 @@ private theorem branch_bound {xs : List Nat} (f : Nat → Int) (cost : Nat → N
         have := List.length_pos_of_mem hh
         rw [← Nat.succ_mul, show (p.length - 1).succ = p.length from by omega]
       omega
-    · rw [if_neg hh] at head
+    · rw [ite_eq_right hh] at head
       have tail := ih p hs (fun i hi => h i (List.mem_cons.mpr (Or.inr hi)))
       omega
 
@@ -341,12 +344,12 @@ theorem paths_le_budget {N m : Nat} (hm : m < N - 1) (steps : List Bool)
         intro i _
         have e := ih (target a k i) (toggle (black N a k i) p)
         by_cases hit : black N a k i ∈ p
-        · rw [if_pos hit]
-          simp only [toggle, if_pos hit, List.length_erase_of_mem hit] at e
-          simpa only [toggle, if_pos hit] using e
-        rw [if_neg hit]
-        simp only [toggle, if_neg hit, List.length_cons] at e
-        simpa only [toggle, if_neg hit] using e)
+        · rw [ite_eq_left hit]
+          simp only [toggle, ite_eq_left hit, List.length_erase_of_mem hit] at e
+          simpa only [toggle, ite_eq_left hit] using e
+        rw [ite_eq_right hit]
+        simp only [toggle, ite_eq_right hit, List.length_cons] at e
+        simpa only [toggle, ite_eq_right hit] using e)
     rwa [List.length_range] at h
 
 /-- One already open label may be paired with any of the remaining t+1
@@ -414,7 +417,7 @@ def oneHit (P : Int → A) (x : Int) (X : A) : Prop :=
 
 theorem initial_grade (P : Int → A) : graded P [] 1 := by
   intro b
-  simp only [List.not_mem_nil, if_false, mo, om]
+  simp only [List.not_mem_nil, ite_false, mo, om]
 
 theorem extend_grade {P : Int → A} {p : List Int} {x : Int} {X Y : A}
     (hp : p.Nodup) (hx : oneHit P x X) (hy : graded P p Y) :
@@ -426,14 +429,14 @@ theorem extend_grade {P : Int → A} {p : List Int} {x : Int} {X Y : A}
     have ht := toggled_site x hp
     by_cases he : x ∈ p
     · have hne : x ∉ toggle x p := fun h => ht.mp h he
-      rw [if_pos rfl, if_neg hne, nm, ma X, hy x, if_pos he, mn, nn, ma]
+      rw [ite_eq_left rfl, ite_eq_right hne, nm, ma X, hy x, ite_eq_left he, mn, nn, ma]
     have hh := ht.mpr he
-    rw [if_pos rfl, if_pos hh, nm, ma X, hy x, if_neg he, ma]
+    rw [ite_eq_left rfl, ite_eq_left hh, nm, ma X, hy x, ite_eq_right he, ma]
   have ht := untoggled_site e p
-  rw [if_neg e, ma X, hy b]
+  rw [ite_eq_right e, ma X, hy b]
   by_cases hb : b ∈ p
-  · rw [if_pos hb, if_pos (ht.mpr hb), mn, ma]
-  rw [if_neg hb, if_neg (fun h => hb (ht.mp h)), ma]
+  · rw [ite_eq_left hb, ite_eq_left (ht.mpr hb), mn, ma]
+  rw [ite_eq_right hb, ite_eq_right (fun h => hb (ht.mp h)), ma]
 
 variable {B : Type v} [Neg B] [Zero B]
 
@@ -449,7 +452,7 @@ theorem odd_trace_zero {P : Int → A} {p : List Int} {X : A} {b : Int}
   calc
     tr X = tr (P b * (P b * X)) := by rw [← ma, hp, om]
     _ = tr ((P b * X) * P b) := ht.cycle _ _
-    _ = -tr X := by rw [hx b, if_pos hb, nm, ma, hp, mo, ht.sign]
+    _ = -tr X := by rw [hx b, ite_eq_left hb, nm, ma, hp, mo, ht.sign]
 
 end Parity
 

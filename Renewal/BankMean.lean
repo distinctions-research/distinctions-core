@@ -1,4 +1,8 @@
-import BankBound
+module
+
+public import BankBound
+
+@[expose] public section
 
 /-!
 # Independent draws in the delayed bank model

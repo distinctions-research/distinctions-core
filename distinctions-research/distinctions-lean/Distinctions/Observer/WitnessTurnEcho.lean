@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessTurnRoute
+module
+
+public import Distinctions.Observer.WitnessTurnRoute
+
+@[expose] public section
 
 /-!
 # Why the four corner words cancel at every doubling

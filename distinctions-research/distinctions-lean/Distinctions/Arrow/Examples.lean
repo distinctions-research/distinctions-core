@@ -1,5 +1,9 @@
-import Distinctions.Arrow.Involutions
-import Mathlib.Data.Fintype.Basic
+module
+
+public import Distinctions.Arrow.Involutions
+public import Mathlib.Data.Fintype.Basic
+
+@[expose] public section
 
 /-!
 # The two eight-state reversal tables

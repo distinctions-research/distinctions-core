@@ -1,6 +1,10 @@
-import Distinctions.Return.Challenged
-import Distinctions.Return.Charge
-import Distinctions.Capacity.Current
+module
+
+public import Distinctions.Return.Challenged
+public import Distinctions.Return.Charge
+public import Distinctions.Capacity.Current
+
+@[expose] public section
 
 /-! A closed circuit is insensitive to redistributing a price between endpoints. -/
 noncomputable section

@@ -1,5 +1,9 @@
-import Distinctions.Observer.FirstHistory
-import Distinctions.Observer.FirstPackingHorizon
+module
+
+public import Distinctions.Observer.FirstHistory
+public import Distinctions.Observer.FirstPackingHorizon
+
+@[expose] public section
 
 /-!
 # Changing coordinates between the reset spinors

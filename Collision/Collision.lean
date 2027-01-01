@@ -1,6 +1,10 @@
-import CollisionReadout
-import CollisionCones
-import CollisionFold
+module
+
+public import CollisionReadout
+public import CollisionCones
+public import CollisionFold
+
+@[expose] public section
 
 /-!
 # Compressing a record and recovering the sign

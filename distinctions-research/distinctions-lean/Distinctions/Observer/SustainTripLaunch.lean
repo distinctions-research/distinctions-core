@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainTripCut
+module
+
+public import Distinctions.Observer.SustainTripCut
+
+@[expose] public section
 
 /-!
 # The physical count

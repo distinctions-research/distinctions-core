@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterAngularPair
+module
+
+public import Distinctions.Observer.EncounterAngularPair
+
+@[expose] public section
 
 /-!
 # Reuse with a sequence of unrelated partners

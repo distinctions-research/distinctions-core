@@ -1,4 +1,8 @@
-import Flux
+module
+
+public import Flux
+
+@[expose] public section
 
 /-!
 # How much asymmetry does a family of loops require?
@@ -127,9 +131,9 @@ theorem hits_positive (e : E) (xs : List E) :
   | cons a xs ih =>
     simp only [hits,sum_cons,List.mem_cons] at ih ⊢
     by_cases h : a = e
-    · rw [if_pos h]
+    · rw [ite_eq_left h]
       omega
-    · rw [if_neg h]
+    · rw [ite_eq_right h]
       exact ⟨by omega,fun hx => by
         have k := ih.2 (hx.resolve_left (Ne.symm h))
         omega⟩

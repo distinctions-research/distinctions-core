@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Linarith
-import Mathlib.Data.Rat.Defs
-import Mathlib.Order.Bounds.Defs
+module
+
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Data.Rat.Defs
+public import Mathlib.Order.Bounds.Defs
+
+@[expose] public section
 
 /-!
 # Pairing successive crossings on an eligible diagonal

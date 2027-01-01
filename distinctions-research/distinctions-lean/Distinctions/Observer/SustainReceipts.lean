@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainJoint
+module
+
+public import Distinctions.Observer.SustainJoint
+
+@[expose] public section
 
 noncomputable section
 namespace Distinctions.Observer.Recruit

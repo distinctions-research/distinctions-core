@@ -1,4 +1,8 @@
-import CollisionWave
+module
+
+public import CollisionWave
+
+@[expose] public section
 
 /-!
 # A phase-sensitive collision can be invisible to every classical record
@@ -70,7 +74,7 @@ theorem detect (d : Nat) (hd : 0 < d) (t r : Nat) :
     let a := fun i : Int => -(r : Int) ≤ i ∧ i ≤ (r : Int)
     output false d t a ≠ output true d t a ↔ d ≤ t ∧ t ≤ d+r := by
   dsimp [output]
-  rw [switched d hd false, switched d hd true]
+  simp only [switched d hd false, switched d hd true]
   by_cases past : d ≤ t
   · have win := window d t r
     unfold phase at win

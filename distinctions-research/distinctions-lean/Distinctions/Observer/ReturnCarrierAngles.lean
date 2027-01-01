@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnCarrierRigidity
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
+module
+
+public import Distinctions.Observer.ReturnCarrierRigidity
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex
+
+@[expose] public section
 
 /-!
 # The angle lattice of an exact exchange

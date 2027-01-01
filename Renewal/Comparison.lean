@@ -1,4 +1,8 @@
-import Fifteen
+module
+
+public import Fifteen
+
+@[expose] public section
 
 /-!
 # The effect of comparing two unbounded histories

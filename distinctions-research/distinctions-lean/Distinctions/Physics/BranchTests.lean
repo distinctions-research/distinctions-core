@@ -1,4 +1,8 @@
-import Distinctions.Physics.Branches
+module
+
+public import Distinctions.Physics.Branches
+
+@[expose] public section
 
 /-! # Transporting both settings of a CHSH experiment across branch families -/
 

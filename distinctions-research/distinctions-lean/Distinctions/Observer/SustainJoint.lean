@@ -1,5 +1,9 @@
-import Distinctions.Observer.SustainBridge
-import Distinctions.Observer.SustainCoverage
+module
+
+public import Distinctions.Observer.SustainBridge
+public import Distinctions.Observer.SustainCoverage
+
+@[expose] public section
 
 /-!
 # Turnover, orientation and payment on the same draw

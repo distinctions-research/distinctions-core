@@ -1,7 +1,11 @@
-import Distinctions.Core.FiniteProbInfo
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
-import Mathlib.Analysis.Calculus.Deriv.MeanValue
-import Mathlib.Tactic.Positivity
+module
+
+public import Distinctions.Core.FiniteProbInfo
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+public import Mathlib.Analysis.Calculus.Deriv.MeanValue
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-!
 # The time required for a finite spectral correlation to drop

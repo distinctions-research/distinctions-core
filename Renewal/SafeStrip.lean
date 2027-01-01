@@ -1,4 +1,8 @@
-import MatchingBridge
+module
+
+public import MatchingBridge
+
+@[expose] public section
 
 /-!
 # A fixed work interval after either direction of surface formation
@@ -73,7 +77,7 @@ theorem plateau (a : 8 ≤ m) (hs : Sign m s)
     have step : q + height (cells m) t j = j+s := by
       unfold Source center at h
       unfold height cells
-      rw [if_neg (by omega : j ≠ 0)]
+      rw [ite_eq_right (by omega : j ≠ 0)]
       split <;> omega
     rw [step,Int.emod_eq_of_lt (by omega) l]
 

@@ -1,9 +1,13 @@
-import Mathlib.Data.Real.Basic
-import Mathlib.Algebra.Star.Basic
-import Mathlib.Tactic.NoncommRing
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Data.Real.Basic
+public import Mathlib.Algebra.Star.Basic
+public import Mathlib.Tactic.NoncommRing
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 /-!
 # What the two signals reveal about the resident

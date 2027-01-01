@@ -1,7 +1,11 @@
-import Mathlib.Data.Fintype.Card
-import Mathlib.Data.Fintype.Fin
-import Mathlib.Data.Finset.Card
-import Mathlib.Logic.Equiv.Basic
+module
+
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Data.Fintype.Fin
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Logic.Equiv.Basic
+
+@[expose] public section
 
 namespace Distinctions.Before
 variable {X : Type} [DecidableEq X]

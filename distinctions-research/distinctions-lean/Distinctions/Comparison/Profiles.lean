@@ -1,7 +1,11 @@
-import Mathlib.LinearAlgebra.FiniteDimensional.Basic
-import Mathlib.Topology.ContinuousMap.Bounded.Normed
-import Mathlib.LinearAlgebra.Dimension.Constructions
-import Mathlib.Tactic.Group
+module
+
+public import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+public import Mathlib.Topology.ContinuousMap.Bounded.Normed
+public import Mathlib.LinearAlgebra.Dimension.Constructions
+public import Mathlib.Tactic.Group
+
+@[expose] public section
 
 /-!
 # Replacement and finite spaces of operational profiles

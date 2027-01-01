@@ -1,4 +1,8 @@
-import Distinctions.Probe.RemotePulse
+module
+
+public import Distinctions.Probe.RemotePulse
+
+@[expose] public section
 
 /-!
 # From signed words to the three-marker pulse tests

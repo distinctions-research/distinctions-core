@@ -1,6 +1,10 @@
-import Mathlib.Analysis.InnerProductSpace.Basic
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # A successor's sharp test limits each operation of the current reader

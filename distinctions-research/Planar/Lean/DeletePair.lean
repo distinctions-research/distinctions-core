@@ -1,4 +1,8 @@
-import Deletion
+module
+
+public import Deletion
+
+@[expose] public section
 
 /-!
 # Removing a concrete pair of vertices
@@ -102,7 +106,6 @@ theorem deletion_suboptimal {q : ℕ} (hq : 3 ≤ q) {p : ℝ} (hp : 0 < p) (hp2
     let d := x i*x j + y i*y j
     have h1 : |d| ≤ 1 := by
       have hmul := congrArg₂ (fun r s : ℝ => r*s) (hu i) (hu j)
-      dsimp only at hmul
       have hsq : d^2 ≤ 1 := by
         dsimp only [d]
         linarith only [hmul, sq_nonneg (x i*y j - y i*x j)]
@@ -138,7 +141,6 @@ theorem deletion_suboptimal {q : ℕ} (hq : 3 ≤ q) {p : ℝ} (hp : 0 < p) (hp2
       ∑ a ∈ s, ∑ b ∈ s, w a b :=
     optimal_subframe opt x y hu s hsize
   have hh := pair_erasure w ws wd (leftPt i) (rightPt j) hne
-  dsimp only at hh
   rw [Nat.cast_sub (by omega : 1 ≤ q), Nat.cast_one] at smaller
   change (∑ i, ∑ j, w i j) = _ at htie
   dsimp only [s] at smaller

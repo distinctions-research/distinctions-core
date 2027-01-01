@@ -1,4 +1,8 @@
-import Distinctions.Observer.FormationExchangeCensus
+module
+
+public import Distinctions.Observer.FormationExchangeCensus
+
+@[expose] public section
 
 /-!
 # Weight of the conclusive test

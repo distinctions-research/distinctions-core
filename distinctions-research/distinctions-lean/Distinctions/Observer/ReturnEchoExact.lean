@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnEchoWindow
-import Mathlib.Data.Finset.Union
+module
+
+public import Distinctions.Observer.ReturnEchoWindow
+public import Mathlib.Data.Finset.Union
+
+@[expose] public section
 
 /-!
 # Closing the classical encoding bound

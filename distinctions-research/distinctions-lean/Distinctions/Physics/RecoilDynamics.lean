@@ -1,5 +1,9 @@
-import Distinctions.Physics.SpeedLocal
-import Distinctions.Physics.RecoilProduct
+module
+
+public import Distinctions.Physics.SpeedLocal
+public import Distinctions.Physics.RecoilProduct
+
+@[expose] public section
 
 /-! # Theorem 8 from finite-dimensional impulse dynamics
 

@@ -1,4 +1,8 @@
-import Flux
+module
+
+public import Flux
+
+@[expose] public section
 
 /-!
 # What a recurrent signed flow costs

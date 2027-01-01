@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessOrientation
+module
+
+public import Distinctions.Observer.WitnessOrientation
+
+@[expose] public section
 
 /-!
 # Balancing the two orientations

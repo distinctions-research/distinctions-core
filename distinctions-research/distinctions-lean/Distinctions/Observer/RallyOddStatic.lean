@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyOddSharp
+module
+
+public import Distinctions.Observer.RallyOddSharp
+
+@[expose] public section
 
 /-!
 # The same lower bound without a controller

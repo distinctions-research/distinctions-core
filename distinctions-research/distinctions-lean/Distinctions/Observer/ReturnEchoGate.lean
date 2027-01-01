@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnEchoDecode
-import Mathlib.Logic.Equiv.Fintype
+module
+
+public import Distinctions.Observer.ReturnEchoDecode
+public import Mathlib.Logic.Equiv.Fintype
+
+@[expose] public section
 
 /-!
 # Turning the schedule into reversible local gates

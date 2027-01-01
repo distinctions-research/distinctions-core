@@ -1,5 +1,9 @@
-import Distinctions.Observer.ServiceGate
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+
+public import Distinctions.Observer.ServiceGate
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+
+@[expose] public section
 
 /-!
 # An ordinary search with a reversible trigger

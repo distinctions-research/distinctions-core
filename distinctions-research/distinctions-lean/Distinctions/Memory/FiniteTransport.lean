@@ -1,4 +1,8 @@
-import Distinctions.Memory.Geometry
+module
+
+public import Distinctions.Memory.Geometry
+
+@[expose] public section
 
 /-!
 # A finite collection of circuit words serves the whole action

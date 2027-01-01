@@ -1,4 +1,8 @@
-import TurnCost
+module
+
+public import TurnCost
+
+@[expose] public section
 namespace TurnWait
 
 theorem growth (m : Nat) (a : 20 ≤ m) : 3486784401 ≤ (3:Int)^m := by

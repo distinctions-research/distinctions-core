@@ -1,6 +1,10 @@
-import R67Chain
-import FinalChain
-import CompletionGate
+module
+
+public import R67Chain
+public import FinalChain
+public import CompletionGate
+
+@[expose] public section
 
 /-!
 # One physical table for the two constructions
@@ -16,21 +20,21 @@ theorem digits (hn : 3 ≤ n) (k : Nat) :
     Vacancy.state n k =
     Vacancy.board n (k / (n - 1) : Nat) (k % (n - 1) : Nat) := by
   unfold Vacancy.state
-  rw [Int.ofNat_ediv, Int.ofNat_emod, Int.ofNat_sub (by omega : 1 ≤ n)]
+  rw [Int.natCast_ediv, Int.natCast_emod, Int.natCast_sub (by omega : 1 ≤ n)]
   rfl
 
 theorem same (hn : 3 ≤ n) (k : Nat) (hi : 0 < i) (lt : i < n) :
     Vacancy.state n k i = ↑(R67.matchAt n k i) := by
   rw [digits hn, Vacancy.simple ⟨by omega, by omega⟩]
   unfold R67.matchAt R67.matching Vacancy.height
-  rw [if_neg (by omega : (i : Int) ≠ 0)]
+  rw [ite_eq_right (by omega : (i : Int) ≠ 0)]
   by_cases p : i + k % (n-1) ≥ n
-  · rw [if_pos p, if_pos (show (n:Int)-↑(k%(n-1)) ≤ ↑i by omega)]
-    simp only [Int.ofNat_emod, Int.natCast_add, Int.natCast_one]
+  · rw [ite_eq_left p, ite_eq_left (show (n:Int)-↑(k%(n-1)) ≤ ↑i by omega)]
+    simp only [Int.natCast_emod, Int.natCast_add, Int.natCast_one]
     congr 1
     omega
-  · rw [if_neg p, if_neg (show ¬ (n:Int)-↑(k%(n-1)) ≤ ↑i by omega)]
-    simp only [Int.ofNat_emod, Int.natCast_add, Int.natCast_zero]
+  · rw [ite_eq_right p, ite_eq_right (show ¬ (n:Int)-↑(k%(n-1)) ≤ ↑i by omega)]
+    simp only [Int.natCast_emod, Int.natCast_add, Int.natCast_zero]
     congr 1
     omega
 
@@ -40,10 +44,10 @@ theorem hole (hn : 3 ≤ n) (k : Nat) :
   unfold R67.holeAt R67.vacancy Vacancy.height
   have r := Nat.mod_lt k (by omega : 0 < n-1)
   have le : k%(n-1) ≤ k/(n-1) + n := Nat.le_trans (by omega : k%(n-1) ≤ n) (Nat.le_add_left _ _)
-  rw [if_pos rfl]
+  rw [ite_eq_left rfl]
   conv =>
     rhs
-    rw [Int.ofNat_emod, Int.ofNat_sub le, Int.natCast_add]
+    rw [Int.natCast_emod, Int.natCast_sub le, Int.natCast_add]
   congr 1
   omega
 

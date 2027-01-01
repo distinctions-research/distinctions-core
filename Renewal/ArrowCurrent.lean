@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 /- Finite exact steps only. The tree representation, operator and entropy proofs
    require the analysis in the paper. The integer energy below is for a real
    component of one parity subsequence after scaling to an integer grid. -/

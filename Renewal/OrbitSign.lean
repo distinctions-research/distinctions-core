@@ -1,4 +1,8 @@
-import Lifetime
+module
+
+public import Lifetime
+
+@[expose] public section
 
 /-!
 # Where the sign is written
@@ -18,7 +22,7 @@ theorem pm (m d : Int) : side m d = 1 ∨ side m d = -1 := by
   unfold side; split <;> omega
 
 theorem wrap (m d : Int) : side m (d+2*m) = side m d := by
-  simp [side,Int.add_emod_self]
+  simp [side,Int.add_emod_right]
 
 theorem antipode (hm : 0 < m) (d : Int) : side m (d+m) = -side m d := by
   have a := Int.emod_nonneg d (show 2*m ≠ 0 by omega)
@@ -28,7 +32,7 @@ theorem antipode (hm : 0 < m) (d : Int) : side m (d+m) = -side m d := by
   by_cases h : d%(2*m) < m
   · rw [Int.emod_eq_of_lt (by omega) (by omega)]
     split <;> omega
-  · rw [show d%(2*m)+m = d%(2*m)-m+2*m by omega,Int.add_emod_self,
+  · rw [show d%(2*m)+m = d%(2*m)-m+2*m by omega,Int.add_emod_right,
       Int.emod_eq_of_lt (by omega) (by omega)]
     split <;> omega
 
@@ -47,7 +51,7 @@ theorem mirror (hm : 0 < m) (d : Int) : side m (m-1-d) = side m d := by
   by_cases h : d%(2*m) < m
   · rw [Int.emod_eq_of_lt (by omega) (by omega)]
     split <;> omega
-  · rw [← Int.add_emod_self (a:=m-1-d%(2*m)),Int.emod_eq_of_lt (by omega) (by omega)]
+  · rw [← Int.add_emod_right (a:=m-1-d%(2*m)),Int.emod_eq_of_lt (by omega) (by omega)]
     split <;> omega
 
 structure Pair where
@@ -109,6 +113,6 @@ theorem write_read (hm : 0 < m) (x : Pair) (s t : Bool) (r : x.u = x.v) (k : Int
     cases s <;> simp [use,r]
   rw [(start hm x s r).1,(finish hm (revise k (use m s x)) t b).1]
   simp [revise,h,b]
-  cases (use m s x).u <;> simp
+  by_cases e : (use m s x).u = true <;> simp [e]
 
 end OrbitSign

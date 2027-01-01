@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessSharp
-import Distinctions.Observer.WitnessTrace
+module
+
+public import Distinctions.Observer.WitnessSharp
+public import Distinctions.Observer.WitnessTrace
+
+@[expose] public section
 
 /-!
 # Real states and the two sectors of a sharp test

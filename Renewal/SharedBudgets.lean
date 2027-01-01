@@ -1,4 +1,8 @@
-import Relays
+module
+
+public import Relays
+
+@[expose] public section
 
 /-!
 # Protected histories, finite error budgets and classical relay tests

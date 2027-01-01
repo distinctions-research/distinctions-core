@@ -1,8 +1,12 @@
-import Distinctions.Core.FiniteMatrixQuantum
-import Mathlib.Data.Matrix.Rank
-import Mathlib.Data.Real.Sqrt
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
+module
+
+public import Distinctions.Core.FiniteMatrixQuantum
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-!
 # Accounting for a carrier that already holds a quantum state

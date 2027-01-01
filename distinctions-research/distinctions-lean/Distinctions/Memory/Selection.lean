@@ -1,9 +1,13 @@
-import Distinctions.Intertwiner.OrbitSpan
-import Distinctions.Dimension.TraceMotion
-import Distinctions.Dimension.Bloch
-import Distinctions.Fresh.OneParameter
-import Distinctions.Marginals.Motion
-import Distinctions.Marginals.Reciprocal
+module
+
+public import Distinctions.Intertwiner.OrbitSpan
+public import Distinctions.Dimension.TraceMotion
+public import Distinctions.Dimension.Bloch
+public import Distinctions.Fresh.OneParameter
+public import Distinctions.Marginals.Motion
+public import Distinctions.Marginals.Reciprocal
+
+@[expose] public section
 
 /-!
 # Selection of three directions by a trace-leaving reader

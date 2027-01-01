@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterCycleWitness
-import Distinctions.Observer.EncounterCycleBounds
+module
+
+public import Distinctions.Observer.EncounterCycleWitness
+public import Distinctions.Observer.EncounterCycleBounds
+
+@[expose] public section
 
 /-!
 # Recombining independent spin labels

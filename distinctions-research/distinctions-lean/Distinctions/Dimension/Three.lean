@@ -1,4 +1,8 @@
-import Distinctions.Dimension.Triple
+module
+
+public import Distinctions.Dimension.Triple
+
+@[expose] public section
 
 /-!
 # Conditional dimension selection from marginal slice data

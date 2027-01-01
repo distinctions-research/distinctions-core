@@ -1,4 +1,8 @@
-import Distinctions.Fifty.Lower
+module
+
+public import Distinctions.Fifty.Lower
+
+@[expose] public section
 
 /-!
 # Binary ranks from explicit triangular bases

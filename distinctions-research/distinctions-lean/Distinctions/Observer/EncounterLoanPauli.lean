@@ -1,9 +1,13 @@
-import Distinctions.Observer.EncounterLoanRoot
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Data.Matrix.Notation
-import Mathlib.Data.Matrix.Basic
-import Mathlib.Data.Matrix.ConjTranspose
-import Mathlib.Tactic.FinCases
+module
+
+public import Distinctions.Observer.EncounterLoanRoot
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.LinearAlgebra.Matrix.Notation
+public import Mathlib.Data.Matrix.Basic
+public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 /-!
 # A pair of occupied loan directions

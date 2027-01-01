@@ -1,6 +1,10 @@
-import Mathlib.Data.Bool.Basic
-import Mathlib.Data.Fintype.Perm
-import Mathlib.Data.Fintype.Prod
+module
+
+public import Mathlib.Data.Bool.Basic
+public import Mathlib.Data.Fintype.Perm
+public import Mathlib.Data.Fintype.Prod
+
+@[expose] public section
 
 /-!
 # The two-bit mask alphabet

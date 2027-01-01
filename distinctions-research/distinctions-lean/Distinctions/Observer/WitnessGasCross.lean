@@ -1,7 +1,11 @@
-import Distinctions.Observer.WitnessGasEcho
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Prod
+module
+
+public import Distinctions.Observer.WitnessGasEcho
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Prod
+
+@[expose] public section
 
 /-!
 # Finite wave coordinates

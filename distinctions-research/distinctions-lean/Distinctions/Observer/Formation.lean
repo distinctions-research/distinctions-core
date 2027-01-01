@@ -1,8 +1,12 @@
-import Distinctions.Core.FiniteProbInfo
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Analysis.Calculus.Deriv.MeanValue
-import Mathlib.Analysis.SpecialFunctions.Log.Deriv
-import Mathlib.Tactic.Positivity
+module
+
+public import Distinctions.Core.FiniteProbInfo
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Analysis.Calculus.Deriv.MeanValue
+public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-!
 # How a squared Hellinger bound controls relative entropy

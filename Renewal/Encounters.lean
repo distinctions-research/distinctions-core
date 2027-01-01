@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Open-chain transport is independent of history exactly when squares agree
@@ -46,7 +50,7 @@ def lower (s : Shape n m) (i : Nat) (h : Legal s i) : Shape n m where
     · subst b
       have := h.2 a ab
       split <;> split <;> omega
-    · simp only [if_neg e]
+    · simp only [ite_eq_right e]
       split <;> omega
 
 theorem lower_at (h : Legal s i) : (lower s i h).b i = s.b i - 1 := by
@@ -106,7 +110,7 @@ def height (s : Shape n m) := count s n
 
 theorem lower_height (h : Legal s i) : height (lower s i h) < height s := by
   have e := drop_count h n
-  rw [if_pos h.inside] at e
+  rw [ite_eq_left h.inside] at e
   unfold height
   omega
 
@@ -331,7 +335,7 @@ theorem corner_value (h : Corner s i) :
     by_cases eq : j = i
     · subst j; simp
     by_cases a : i ≤ j
-    · rw [if_pos a]
+    · rw [ite_eq_left a]
       have v := s.ordered i j (by omega) hj
       by_cases e : s.b j = s.b i
       · exact e
@@ -340,7 +344,7 @@ theorem corner_value (h : Corner s i) :
         rw [ih l hl (by omega)]
         split <;> omega
       exact False.elim (eq (h.2 j k))
-    · rw [if_neg a]
+    · rw [ite_eq_right a]
       by_cases e : s.b j = 0
       · exact e
       have k : Legal s j := by
@@ -645,7 +649,7 @@ def presented : Law n m A :=
 theorem presented_at (u : Shape n m) (i : Nat) (h : Legal u i) :
     presented G W u i = change (G u i) (W u) (W (lower u i h)) := by
   unfold presented
-  exact dif_pos h
+  exact dite_eq_left h
 
 theorem frame_invariance (ind : Independent G) : Independent (presented G W) := by
   apply sufficient

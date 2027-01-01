@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessGasEcho
+module
+
+public import Distinctions.Observer.WitnessGasEcho
+
+@[expose] public section
 
 /-!
 # Initial records from later transactions

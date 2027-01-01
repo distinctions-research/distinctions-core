@@ -1,5 +1,9 @@
-import Distinctions.Observer.SeparatedRead
-import Distinctions.Observer.FormationExchange
+module
+
+public import Distinctions.Observer.SeparatedRead
+public import Distinctions.Observer.FormationExchange
+
+@[expose] public section
 
 /-!
 # A sharp restriction on separated evidence of formation

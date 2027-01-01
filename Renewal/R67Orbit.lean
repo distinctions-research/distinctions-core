@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-! Finite orbit and integer chart for one vacancy. No quantum or probabilistic
     assumptions enter these arithmetic statements. Cells are indexed by Nat,
@@ -23,7 +27,7 @@ variable {N s r i j t q k l : Nat}
 private theorem cancelOffset {a b c : Nat} :
     (c + a) % N = (c + b) % N ↔ a % N = b % N := by
   rw [← Int.ofNat_inj, ← Int.ofNat_inj (m := a % N)]
-  simp only [Int.ofNat_emod, Int.natCast_add]
+  simp only [Int.natCast_emod, Int.natCast_add]
   exact Int.emod_add_cancel_left
 
 private theorem offsetInj {a b c : Nat} (ha : 1 ≤ a) (ha' : a ≤ N)
@@ -107,7 +111,7 @@ theorem matching_covers {w : Nat} (hN : 3 ≤ N) (hr : r < N - 1)
 theorem matching_first (hr : r < N - 1) :
     matching N s r 1 = (1 + s) % N := by
   unfold matching
-  rw [if_neg (by omega), Nat.add_zero]
+  rw [ite_eq_right (by omega), Nat.add_zero]
 
 theorem matching_parameters (hN : 3 ≤ N) (hr : r < N - 1) (hq : q < N - 1)
     (h : ∀ i, 1 ≤ i → i < N → matching N s r i = matching N t q i) :
@@ -142,7 +146,7 @@ theorem matching_pair_injective (hN : 3 ≤ N) (hs : s < N) (ht : t < N)
 
 theorem matchAt_zero (_hN : 3 ≤ N) (hi' : i < N) : matchAt N 0 i = i := by
   unfold matchAt matching
-  rw [Nat.zero_div, Nat.zero_mod, Nat.add_zero, if_neg (by omega),
+  rw [Nat.zero_div, Nat.zero_mod, Nat.add_zero, ite_eq_right (by omega),
       Nat.add_zero, Nat.mod_eq_of_lt hi']
 
 theorem holeAt_zero (N : Nat) : holeAt N 0 = 0 := by
@@ -208,7 +212,7 @@ theorem first_exact_return (hN : 3 ≤ N) :
 theorem suffix_carry (hi : 1 ≤ i) (hi' : i < N) (s : Nat) :
     matching N s (N - 1) i = matching N (s + 1) 0 i := by
   unfold matching
-  rw [if_pos (by omega), if_neg (by omega)]
+  rw [ite_eq_left (by omega), ite_eq_right (by omega)]
   simp only [Nat.add_zero, Nat.add_assoc]
 
 theorem vacancy_carry (hN : 3 ≤ N) (s : Nat) :
@@ -258,8 +262,8 @@ theorem predecessor_step (hr : r < N - 1) (s : Nat) :
     ∀ j, j ≠ p → matching N s (r + 1) j = matching N s r j := by
   dsimp
   unfold matching vacancy
-  rw [if_neg (by omega : ¬ N - r - 1 + r ≥ N),
-      if_pos (by omega : N - r - 1 + (r + 1) ≥ N), Nat.mod_add_mod]
+  rw [ite_eq_right (by omega : ¬ N - r - 1 + r ≥ N),
+      ite_eq_left (by omega : N - r - 1 + (r + 1) ≥ N), Nat.mod_add_mod]
   refine ⟨by omega, by omega, ?_, ?_, ?_, ?_⟩
   · congr 1; omega
   · congr 1; omega
@@ -294,7 +298,7 @@ private theorem small_zero {x : Int} (h : x % (N : Int) = 0)
   apply Classical.byContradiction
   intro hn
   have hd := Int.natAbs_dvd_natAbs.mpr (Int.dvd_of_emod_eq_zero h)
-  rw [Int.natAbs_ofNat] at hd
+  rw [Int.natAbs_natCast] at hd
   have := Nat.le_of_dvd (Int.natAbs_pos.mpr hn) hd
   omega
 
@@ -358,7 +362,7 @@ theorem chart_matching (h : chart N o b u v = (i : Int))
     chart N o b u (v + 1) = (matching N s r i : Int) := by
   rw [chart_vertical, h]
   unfold matching
-  rw [Int.ofNat_emod, Int.natCast_add, Int.natCast_add, Int.add_assoc,
+  rw [Int.natCast_emod, Int.natCast_add, Int.natCast_add, Int.add_assoc,
       Int.emod_add_cancel_left]
   split at hb <;> split <;> first | omega | exact hb
 
@@ -513,7 +517,7 @@ theorem signed_digits (hN : 3 ≤ N) (z : Int) :
     rw [residue_cast hd, residue_cast hn, ← Int.mul_emod_mul_of_pos sh (N : Int)
         (by omega : (0 : Int) < d), Int.add_emod_emod]
     unfold sh
-    rw [Int.emod_add_ediv]
+    rw [Int.emod_add_mul_ediv]
   rw [hpack]
   change (rN + d * shN) / d = shN ∧ (rN + d * shN) % d = rN
   rw [Nat.add_mul_div_left _ _ hd, Nat.add_mul_mod_self_left, Nat.div_eq_of_lt hr,
@@ -528,7 +532,7 @@ theorem signed_matchAt (hN : 3 ≤ N) (z : Int) (i : Nat) :
   obtain ⟨hs, hr⟩ := signed_digits hN z
   dsimp
   unfold matchAt matching
-  rw [hs, hr, Int.ofNat_emod, Int.natCast_add, Int.natCast_add,
+  rw [hs, hr, Int.natCast_emod, Int.natCast_add, Int.natCast_add,
       residue_cast (by omega : 0 < N)]
   split <;> simp only [Int.natCast_one, Int.natCast_zero] <;>
     rw [← Int.emod_add_emod, Int.add_emod_emod, Int.emod_add_emod]
@@ -542,7 +546,7 @@ theorem signed_holeAt (hN : 3 ≤ N) (z : Int) :
   have hlt := residue_lt hd z
   dsimp
   unfold holeAt vacancy
-  rw [hs, hr, Int.ofNat_emod]
+  rw [hs, hr, Int.natCast_emod]
   let sh := z / ((N - 1 : Nat) : Int)
   have hcast : ((residue N sh + N - residue (N - 1) z : Nat) : Int) =
       sh % (N : Int) - z % ((N - 1 : Nat) : Int) + (N : Int) := by
@@ -562,7 +566,7 @@ theorem signed_orbit_step (hN : 3 ≤ N) (z : Int) :
       (holeAt N (residue (orbitLength N) (z + 1))) := by
   have hl := orbitLength_pos hN
   rw [forwardTransfer_iff hN, sameConfiguration_iff hN, Nat.mod_eq_of_lt (residue_lt hl _),
-      ← Int.ofNat_inj, Int.ofNat_emod, Int.natCast_add, Int.natCast_one,
+      ← Int.ofNat_inj, Int.natCast_emod, Int.natCast_add, Int.natCast_one,
       residue_cast hl, residue_cast hl, Int.emod_add_emod]
 
 theorem signed_orbit_equal (hN : 3 ≤ N) (z w : Int) :

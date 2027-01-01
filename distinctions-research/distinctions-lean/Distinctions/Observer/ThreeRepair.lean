@@ -1,5 +1,9 @@
-import Distinctions.Observer.RepairLaw
-import Distinctions.Observer.ThreeTests
+module
+
+public import Distinctions.Observer.RepairLaw
+public import Distinctions.Observer.ThreeTests
+
+@[expose] public section
 
 /-!
 # Three protected tests force slow repair without a delayed job

@@ -1,4 +1,8 @@
-import Distinctions.Probe.Modes
+module
+
+public import Distinctions.Probe.Modes
+
+@[expose] public section
 
 /-! # Removing real factors from the response recurrence -/
 noncomputable section

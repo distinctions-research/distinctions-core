@@ -1,4 +1,8 @@
-import Distinctions.Observer.FormationYield
+module
+
+public import Distinctions.Observer.FormationYield
+
+@[expose] public section
 
 /-!
 # A limit on reporting bias independent of the shared resource

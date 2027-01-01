@@ -1,5 +1,9 @@
-import Distinctions.Observer.LearnerHistory
-import Distinctions.Observer.LearnerPaths
+module
+
+public import Distinctions.Observer.LearnerHistory
+public import Distinctions.Observer.LearnerPaths
+
+@[expose] public section
 
 /-!
 # Microscopic reversal with one private bit

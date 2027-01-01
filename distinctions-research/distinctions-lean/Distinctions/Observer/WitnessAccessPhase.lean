@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessAccessResident
-import Mathlib.Data.Matrix.ConjTranspose
+module
+
+public import Distinctions.Observer.WitnessAccessResident
+public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
+
+@[expose] public section
 
 /-!
 # A single crossed delivery quantizes the relative phase

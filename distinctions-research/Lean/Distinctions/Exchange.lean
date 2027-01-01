@@ -1,4 +1,8 @@
-import Distinctions.Memory
+module
+
+public import Distinctions.Memory
+
+@[expose] public section
 
 /-!
 # How many exchanges reveal a network?
@@ -608,7 +612,6 @@ theorem sharp_ratio (a k r m : Nat) (rem : r ≤ k) (total : m = a*k+r) :
       omega)
   rw [Nat.one_mul,show pairs2 0 = 0 by rfl] at h
   have h1 := congrArg (fun z => a*z) (pairs2_even k)
-  dsimp only at h1
   rw [Nat.mul_left_comm] at h1
   have h2 := pairs2_even r
   unfold gridBill

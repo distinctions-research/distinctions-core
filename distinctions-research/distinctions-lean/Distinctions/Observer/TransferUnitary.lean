@@ -1,5 +1,9 @@
-import Distinctions.Observer.TransferEnergy
-import Distinctions.Observer.TransferRank
+module
+
+public import Distinctions.Observer.TransferEnergy
+public import Distinctions.Observer.TransferRank
+
+@[expose] public section
 
 /-!
 # A carrier already at trace

@@ -1,4 +1,8 @@
-import Mathlib.Data.Nat.Choose.Basic
+module
+
+public import Mathlib.Data.Nat.Choose.Basic
+
+@[expose] public section
 
 /-!
 # Turnover in one multiplicity space

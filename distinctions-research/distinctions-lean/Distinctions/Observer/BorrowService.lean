@@ -1,4 +1,8 @@
-import Distinctions.Observer.ServiceGatePacking
+module
+
+public import Distinctions.Observer.ServiceGatePacking
+
+@[expose] public section
 
 /-!
 # Borrowing space for one unknown exchange

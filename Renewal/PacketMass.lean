@@ -1,5 +1,9 @@
-import BoxPacket
-import Flux
+module
+
+public import BoxPacket
+public import Flux
+
+@[expose] public section
 
 /-!
 # Normalization of the real two-direction preparation
@@ -31,9 +35,9 @@ theorem tally (n w : Nat) (t : Int) (h : 0 ≤ t) :
     rw [total,ih,Int.natCast_succ,show (n:Int)+1-t=n-t+1 by omega,piece]
     by_cases m : 0 ≤ (n:Int)-t ∧ (n:Int)-t < w
     · have e : cut w (n-t) = n-t := by unfold cut;omega
-      rw [e,rect,if_pos m]
+      rw [e,rect,ite_eq_left m]
       unfold mask;split <;> omega
-    · rw [rect,if_neg m];simp
+    · rw [rect,ite_eq_right m];simp
 
 def HasMass (f : Int → Int) (size value : Int) :=
   ∀ (n : Nat) (t : Int), 0 ≤ t → t+size ≤ n → amount f n t = value

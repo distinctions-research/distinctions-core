@@ -1,5 +1,9 @@
-import Distinctions.Probe.Five
-import Mathlib.Tactic.Linarith
+module
+
+public import Distinctions.Probe.Five
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # Quartic readout on two finite classes of labels

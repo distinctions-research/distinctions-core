@@ -1,4 +1,8 @@
-import Distinctions.Comparison.Cyclic
+module
+
+public import Distinctions.Comparison.Cyclic
+
+@[expose] public section
 
 /-!
 # The orthogonal model and equivalence of Theorem 1

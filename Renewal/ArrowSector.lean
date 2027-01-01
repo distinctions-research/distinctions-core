@@ -1,5 +1,9 @@
-import ArrowCurrent
-import RenewalLaw
+module
+
+public import ArrowCurrent
+public import RenewalLaw
+
+@[expose] public section
 
 /-!
 # Corrected acceleration from the actual half-line adjacency

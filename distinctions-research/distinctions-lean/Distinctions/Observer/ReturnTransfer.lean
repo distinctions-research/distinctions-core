@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnPath
+module
+
+public import Distinctions.Observer.ReturnPath
+
+@[expose] public section
 
 /-!
 # The two by two transfer rule

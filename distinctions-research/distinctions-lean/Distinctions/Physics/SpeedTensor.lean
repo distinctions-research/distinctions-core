@@ -1,4 +1,8 @@
-import Distinctions.Physics.RecoilCuts
+module
+
+public import Distinctions.Physics.RecoilCuts
+
+@[expose] public section
 
 /-!
 # Evolution of independent systems

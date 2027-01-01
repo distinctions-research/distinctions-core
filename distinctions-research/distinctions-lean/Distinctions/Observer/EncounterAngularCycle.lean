@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterAngularArm
+module
+
+public import Distinctions.Observer.EncounterAngularArm
+
+@[expose] public section
 
 /-!
 # The two visits and a changing partner

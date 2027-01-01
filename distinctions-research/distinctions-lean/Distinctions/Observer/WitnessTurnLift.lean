@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessTurnRoute
-import Mathlib.Data.ZMod.Basic
+module
+
+public import Distinctions.Observer.WitnessTurnRoute
+public import Mathlib.Data.ZMod.Basic
+
+@[expose] public section
 
 /-!
 # Turn a scalar perturbation into a physical patch

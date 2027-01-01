@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnCarrierQubits
+module
+
+public import Distinctions.Observer.ReturnCarrierQubits
+
+@[expose] public section
 
 /-!
 # Finish an interrupted exchange without a reset

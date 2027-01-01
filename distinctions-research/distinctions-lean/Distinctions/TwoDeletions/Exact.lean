@@ -1,4 +1,8 @@
-import Distinctions.TwoDeletions.Split
+module
+
+public import Distinctions.TwoDeletions.Split
+
+@[expose] public section
 
 /-!
 # Two deletions, p. 5. Witnesses and exact extremum

@@ -1,5 +1,10 @@
-import Basic
-import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+module
+
+public import Basic
+public import Mathlib.Analysis.SpecialFunctions.Pow.Continuity
+
+@[expose] public section
+
 /-!
 # Explicit configurations for the planar threshold
 
@@ -58,7 +63,7 @@ theorem tight_attains_two (q : ℕ) (hq : 1 ≤ q) :
     rintro ((i | i) | (i | i)) <;> norm_num [u, v, div_pow, hs]
   have tight (a b : ℝ) :
       (∑ j, |a * u j + b * v j| ^ (2:ℝ)) = (q + 1/2 : ℝ) * (a^2 + b^2) := by
-    simp [u, v, Real.rpow_two, Nat.cast_sub hq]
+    simp [u, v, Nat.cast_sub hq]
     linear_combination (b^2/2) * hs
   refine realize_configuration q 2 _ u v ?_ unit ?_
   · simp only [Fintype.card_sum, Fintype.card_fin, Fintype.card_unit]
@@ -84,8 +89,8 @@ positive exponent, even when some inner products vanish. -/
 theorem energy_continuousAt {q : ℕ} (x y : Fin (2*q+1) → ℝ) {p : ℝ} (hp : 0 < p) :
     ContinuousAt (fun z => E q z x y) p := by
   unfold ContinuousAt E
-  refine tendsto_finset_sum _ (fun i _ => ?_)
-  refine tendsto_finset_sum _ (fun j _ => ?_)
+  refine tendsto_finsetSum _ (fun i _ => ?_)
+  refine tendsto_finsetSum _ (fun j _ => ?_)
   exact Real.continuousAt_const_rpow' hp.ne'
 
 /-- One strictly cheaper frame puts the critical exponent strictly below

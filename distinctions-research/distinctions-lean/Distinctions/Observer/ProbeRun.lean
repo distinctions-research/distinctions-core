@@ -1,5 +1,9 @@
-import Distinctions.Observer.ProbePotential
-import Distinctions.Observer.ProbePath
+module
+
+public import Distinctions.Observer.ProbePotential
+public import Distinctions.Observer.ProbePath
+
+@[expose] public section
 
 /-!
 # The cost of repeated sampling on a fixed path

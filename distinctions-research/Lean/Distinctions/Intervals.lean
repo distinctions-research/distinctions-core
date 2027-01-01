@@ -1,4 +1,8 @@
-import Distinctions.Observers
+module
+
+public import Distinctions.Observers
+
+@[expose] public section
 
 /-!
 Minimal change on legal Boolean spaces.  The hypotheses separate finite
@@ -301,7 +305,7 @@ def flip (i : I) (x : Cube I) : Cube I :=
 
 @[simp] theorem flip_eq (i : I) (x : Cube I) : flip i x i = !(x i) := by simp [flip]
 
-theorem flip_ne {i j : I} (h : j ≠ i) (x : Cube I) : flip i x j = x j := if_neg h
+theorem flip_ne {i j : I} (h : j ≠ i) (x : Cube I) : flip i x j = x j := ite_eq_right h
 
 @[simp] theorem flip_twice (i : I) (x : Cube I) : flip i (flip i x) = x := by
   funext j
@@ -409,12 +413,12 @@ theorem disjoint_coverage (hi : Listed I) {P : Cube I → Cube J}
     apply Classical.byContradiction
     intro diff
     obtain ⟨i,e,a⟩ := active_of_change hi all_closed (fun u => P u j) t z rfl rfl diff
-    exact e (if_pos (show useZ i from ⟨j,want,a⟩))
+    exact e (ite_eq_left (show useZ i from ⟨j,want,a⟩))
   · rw [show w j = P x j from (hw j).resolve_right want]
     apply Classical.byContradiction
     intro diff
     obtain ⟨i,e,a⟩ := active_of_change hi all_closed (fun u => P u j) t x rfl rfl diff
-    have takeZ : useZ i := Classical.byContradiction (fun n => e (if_neg n))
+    have takeZ : useZ i := Classical.byContradiction (fun n => e (ite_eq_right n))
     obtain ⟨k,hk,b⟩ := takeZ
     exact h j k (fun eq => want (by rw [eq];exact hk)) ⟨i,a,b⟩
 
@@ -695,7 +699,7 @@ theorem literals_suffice (hi : Listed I) {P : Cube I → Cube J}
       apply diff
       have f := congrFun e j
       simpa [w] using f
-    exact m.2 w ⟨bw,nw⟩ (if_neg (Ne.symm ne))
+    exact m.2 w ⟨bw,nw⟩ (ite_eq_right (Ne.symm ne))
   apply disjoint_exact hi onto
   intro j k ne sh
   rcases hit j k ne with a | b
@@ -911,7 +915,7 @@ theorem disjoint_product {R : Type} [Zero R] [Add R] [Mul R] (laws : MassRules R
     intro diff
     obtain ⟨i,e,h⟩ := active_of_change hi all_closed (fun z => P z j) (splice a x y) x rfl rfl diff
     have ha : a i = true := decide_eq_true (show sel i from ⟨j,hj,h⟩)
-    exact e (if_pos ha)
+    exact e (ite_eq_left ha)
   · intro x y
     apply hG
     intro j hj
@@ -922,7 +926,7 @@ theorem disjoint_product {R : Type} [Zero R] [Add R] [Mul R] (laws : MassRules R
       intro ha
       obtain ⟨k,hk,hk'⟩ := show sel i from of_decide_eq_true ha
       exact dis j k (fun eq => hj (eq.symm ▸ hk)) ⟨i,h,hk'⟩
-    exact e (if_neg n)
+    exact e (ite_eq_right n)
 
 
 /-- Exact pairwise independence for the uniform measure on every face. -/

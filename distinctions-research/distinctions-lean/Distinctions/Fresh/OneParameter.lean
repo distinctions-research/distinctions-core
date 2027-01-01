@@ -1,5 +1,9 @@
-import Distinctions.Memory.Onset
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+module
+
+public import Distinctions.Memory.Onset
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+
+@[expose] public section
 
 /-!
 # A continuous real one-parameter group has an infinitesimal generator

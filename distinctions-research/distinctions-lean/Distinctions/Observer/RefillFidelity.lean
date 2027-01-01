@@ -1,4 +1,8 @@
-import Distinctions.Observer.RefillAddress
+module
+
+public import Distinctions.Observer.RefillAddress
+
+@[expose] public section
 
 /-!
 # How well can an unrecorded port preserve the old job?

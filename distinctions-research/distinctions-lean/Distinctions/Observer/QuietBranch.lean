@@ -1,6 +1,10 @@
-import Distinctions.Observer.PreservedTest
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.FieldSimp
+module
+
+public import Distinctions.Observer.PreservedTest
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 /-!
 # How much can a sequence of missed triggers change the state?

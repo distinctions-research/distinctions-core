@@ -1,6 +1,10 @@
-import Distinctions.Observer.FirstPackingArc
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
-import Mathlib.Order.Fin.Basic
+module
+
+public import Distinctions.Observer.FirstPackingArc
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+public import Mathlib.Order.Fin.Basic
+
+@[expose] public section
 
 /-!
 # Sorting the histories before testing them

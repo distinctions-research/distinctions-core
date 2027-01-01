@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnEchoGate
+module
+
+public import Distinctions.Observer.ReturnEchoGate
+
+@[expose] public section
 
 /-!
 # Compiling a queue trace

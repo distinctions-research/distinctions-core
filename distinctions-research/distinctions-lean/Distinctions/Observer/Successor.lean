@@ -1,5 +1,9 @@
-import Mathlib.Analysis.InnerProductSpace.Adjoint
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+
+@[expose] public section
 
 /-!
 # A successor's readiness tests and exact moves

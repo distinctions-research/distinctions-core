@@ -1,4 +1,8 @@
-import Distinctions.Front.Scaling
+module
+
+public import Distinctions.Front.Scaling
+
+@[expose] public section
 
 /-!
 # Additive archives with no geometry on the slot set

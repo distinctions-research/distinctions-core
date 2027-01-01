@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- Local involutions and an exact decoder for arbitrary odd populations. -/
 namespace Distinctions.Observer.WitnessFormation

@@ -1,4 +1,8 @@
-import Distinctions.Physics.BranchThreshold
+module
+
+public import Distinctions.Physics.BranchThreshold
+
+@[expose] public section
 
 /-!
 # Giving the threshold an operational meaning

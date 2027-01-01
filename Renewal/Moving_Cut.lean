@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- Constructive part of One Bit for a Whole Past. No axioms beyond Lean Std.
    Local service, uniqueness in a normalized frame and every finite tape length.

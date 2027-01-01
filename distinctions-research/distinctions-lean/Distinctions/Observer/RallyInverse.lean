@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyTwinSharp
+module
+
+public import Distinctions.Observer.RallyTwinSharp
+
+@[expose] public section
 
 /-!
 # Reversible local rules

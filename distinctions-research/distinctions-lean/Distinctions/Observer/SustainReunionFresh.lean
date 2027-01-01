@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainTripLaunch
+module
+
+public import Distinctions.Observer.SustainTripLaunch
+
+@[expose] public section
 
 /-!
 # Fresh choices on the first 3d visits of the next trip

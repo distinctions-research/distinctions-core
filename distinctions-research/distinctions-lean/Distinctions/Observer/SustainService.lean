@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainCapital
+module
+
+public import Distinctions.Observer.SustainCapital
+
+@[expose] public section
 
 noncomputable section
 namespace Distinctions.Observer.Recruit

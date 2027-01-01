@@ -1,4 +1,8 @@
-import PopulationRead
+module
+
+public import PopulationRead
+
+@[expose] public section
 
 /-!
 # Obtain the edge value from the same quarter turn

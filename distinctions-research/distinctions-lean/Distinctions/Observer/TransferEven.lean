@@ -1,5 +1,9 @@
-import Distinctions.Observer.TransferRotation
-import Distinctions.Physics.Tensor
+module
+
+public import Distinctions.Observer.TransferRotation
+public import Distinctions.Physics.Tensor
+
+@[expose] public section
 
 /-!
 # Exact saturation on every positive even carrier dimension

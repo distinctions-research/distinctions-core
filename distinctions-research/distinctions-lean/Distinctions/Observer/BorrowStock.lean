@@ -1,4 +1,8 @@
-import Distinctions.Observer.BorrowPacket
+module
+
+public import Distinctions.Observer.BorrowPacket
+
+@[expose] public section
 
 /-!
 # The five-contact word language

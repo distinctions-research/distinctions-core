@@ -1,4 +1,8 @@
-import Distinctions.Observer.BorrowService
+module
+
+public import Distinctions.Observer.BorrowService
+
+@[expose] public section
 
 /-!
 # Both signs are needed in every conserved sector

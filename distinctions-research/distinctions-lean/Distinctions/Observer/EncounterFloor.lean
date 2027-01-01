@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterMoment
-import Distinctions.Observer.EncounterLoss
+module
+
+public import Distinctions.Observer.EncounterMoment
+public import Distinctions.Observer.EncounterLoss
+
+@[expose] public section
 
 /-!
 # From branch estimates to the wrong-order test

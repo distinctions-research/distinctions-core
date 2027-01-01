@@ -1,4 +1,8 @@
-import Distinctions.Cones.Single
+module
+
+public import Distinctions.Cones.Single
+
+@[expose] public section
 
 /-!
 # Two-use perfect transmission through the private target

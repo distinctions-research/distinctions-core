@@ -1,5 +1,9 @@
-import Distinctions.Probe.Series
-import Distinctions.Comparison.Dimension
+module
+
+public import Distinctions.Probe.Series
+public import Distinctions.Comparison.Dimension
+
+@[expose] public section
 
 /-!
 # From resolved probe experiments to an orthogonal comparison model

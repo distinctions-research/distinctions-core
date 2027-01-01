@@ -1,5 +1,9 @@
-import Distinctions.Blind.Selection
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+module
+
+public import Distinctions.Blind.Selection
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+
+@[expose] public section
 
 /-!
 # Phase-free velocities of admissible one-wing paths

@@ -1,7 +1,11 @@
-import Mathlib.LinearAlgebra.Matrix.Trace
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.LinearAlgebra.Matrix.Trace
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 /-!
 # Coherent reception with two normalized block columns

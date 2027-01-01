@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnRoomMailbox
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import Distinctions.Observer.ReturnRoomMailbox
+public import Mathlib.Data.Fintype.BigOperators
+
+@[expose] public section
 
 /-!
 # Linear joint record capacity in a square of meetings

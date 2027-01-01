@@ -1,4 +1,8 @@
-import Flux
+module
+
+public import Flux
+
+@[expose] public section
 
 /-!
 # What a reversible film can reveal
@@ -125,7 +129,7 @@ theorem comparison_triangle (a b c : Int) :
   rcases Int.lt_trichotomy a b with h|h|h <;>
     rcases Int.lt_trichotomy a c with j|j|j <;>
     rcases Int.lt_trichotomy b c with k|k|k <;>
-    first | omega | simp (disch := omega) [cmp,tie, if_pos, if_neg]
+    first | omega | simp (disch := omega) [cmp,tie, ite_eq_left, ite_eq_right]
 
 theorem rank_second_moment (xs : List A) (a : A → Int) :
     3 * Q xs (rank xs a) + Q xs (tied xs a) =

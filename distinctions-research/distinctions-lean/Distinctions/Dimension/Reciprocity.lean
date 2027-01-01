@@ -1,7 +1,11 @@
-import Distinctions.Memory.Registration
-import Mathlib.Analysis.Normed.Module.Basic
-import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
-import Mathlib.Tactic.Module
+module
+
+public import Distinctions.Memory.Registration
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-!
 # Reciprocity from one retained readout

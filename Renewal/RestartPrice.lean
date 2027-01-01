@@ -1,4 +1,8 @@
-import Flux
+module
+
+public import Flux
+
+@[expose] public section
 
 /-!
 # Broken ambiguities needed to revive silent workloads

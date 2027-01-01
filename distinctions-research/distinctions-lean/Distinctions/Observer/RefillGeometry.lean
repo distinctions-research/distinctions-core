@@ -1,7 +1,11 @@
-import Distinctions.Observer.PartnerChange
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.LinearCombination
-import Mathlib.LinearAlgebra.Matrix.DotProduct
+module
+
+public import Distinctions.Observer.PartnerChange
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.LinearAlgebra.Matrix.DotProduct
+
+@[expose] public section
 
 /-!
 # Which coordinates record a four-spin contact?

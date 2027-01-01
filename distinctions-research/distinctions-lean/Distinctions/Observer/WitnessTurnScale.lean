@@ -1,8 +1,12 @@
-import Mathlib.Algebra.Polynomial.Degree.Domain
-import Mathlib.Algebra.Polynomial.Eval.Defs
-import Mathlib.Algebra.CharP.Two
-import Mathlib.Data.ZMod.Basic
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Algebra.Polynomial.Degree.Domain
+public import Mathlib.Algebra.Polynomial.Eval.Defs
+public import Mathlib.Algebra.CharP.Two
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # The binary four-corner identity

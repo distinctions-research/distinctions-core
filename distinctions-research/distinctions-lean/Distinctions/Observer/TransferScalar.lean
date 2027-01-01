@@ -1,7 +1,11 @@
-import Mathlib.Data.Real.Sqrt
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Positivity
+module
+
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-!
 # Two complementary decision sectors

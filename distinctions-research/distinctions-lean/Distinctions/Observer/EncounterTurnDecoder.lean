@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterTurnEnvelope
+module
+
+public import Distinctions.Observer.EncounterTurnEnvelope
+
+@[expose] public section
 
 /-!
 # One decoder shared by all ordered pairs of input slots

@@ -1,6 +1,10 @@
-import Distinctions.Memory.FinitePulseBell
-import Distinctions.Memory.FinitePulseWords
-import Mathlib.Tactic.Abel
+module
+
+public import Distinctions.Memory.FinitePulseBell
+public import Distinctions.Memory.FinitePulseWords
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
 
 /-!
 # Whole-carrier hypotheses for the finite comparison

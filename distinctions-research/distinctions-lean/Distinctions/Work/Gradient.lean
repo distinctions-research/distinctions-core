@@ -1,6 +1,10 @@
-import Distinctions.Work.Meter
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-import Mathlib.Tactic.FieldSimp
+module
+
+public import Distinctions.Work.Meter
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 /-!
 # A translated one-mode gradient has longitudinal charge

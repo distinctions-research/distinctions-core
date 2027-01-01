@@ -1,4 +1,8 @@
-import Basic
+module
+
+public import Basic
+
+@[expose] public section
 
 /-!
 # Rounding and balancing the two sign groups
@@ -22,10 +26,10 @@ private theorem sign_card_bound {ι : Type*} (a : ι → ℝ) (ha : ∀ j, |a j|
     intro j
     dsimp [r]
     rcases le_or_gt 0 (a j) with h | h
-    · rw [if_pos h, abs_of_nonneg h, abs_of_nonneg]
+    · rw [ite_eq_left h, abs_of_nonneg h, abs_of_nonneg]
       · ring
       · linarith only [(abs_le.mp (ha j)).2]
-    · rw [if_neg (not_le.mpr h), abs_of_neg h, abs_of_nonpos]
+    · rw [ite_eq_right (not_le.mpr h), abs_of_neg h, abs_of_nonpos]
       · ring
       · linarith only [(abs_le.mp (ha j)).1]
   have hs : ∑ j ∈ s, r j =
@@ -94,7 +98,7 @@ theorem split_equiv {q : ℕ} (a b : Fin (2*q+1) → ℝ)
       linarith only [hq', hu']
   have hn : N.card = q := by
     have hj : P.card + N.card = s.card :=
-      filter_card_add_filter_neg_card_eq_card (fun j => 0 ≤ a j)
+      card_filter_add_card_filter_not (fun j => 0 ≤ a j)
     omega
   let ep : Fin q ≃ ↥P := (equivFinOfCardEq hp).symm
   let en : Fin q ≃ ↥N := (equivFinOfCardEq hn).symm

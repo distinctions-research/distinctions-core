@@ -1,4 +1,8 @@
-import Upper
+module
+
+public import Upper
+
+@[expose] public section
 
 /-!
 # An inverse-size lower bound for the gap from exponent two
@@ -57,12 +61,10 @@ theorem symmetric_bound (t : ℝ) (ht : 2 ≤ t) :
     have h : 1 < (4/3:ℝ) * (1 + Real.log (1/t) * (1/(2*t))) := by
       rw [one_div, Real.log_inv]
       field_simp
-      apply (lt_div_iff₀ (by positivity)).mpr
       linarith
     have g := power_loss (x:=1/t) (by positivity) (by norm_num) h
     refine (mul_lt_mul_of_pos_left g (sq_pos_of_pos h0)).trans_eq ?_
     field_simp
-    ring
   have hb : 4*t * ((Real.sqrt ((t-1)/(2*t))) ^ ((2:ℝ) - 1/(2*t))) <
       2*(t-1) + 2/3 := by
     have hs : 0 < (t-1)/(2*t) := by positivity
@@ -71,7 +73,7 @@ theorem symmetric_bound (t : ℝ) (ht : 2 ≤ t) :
       rw [Real.log_div h0.ne' h1.ne'] at hlog'
       rw [Real.log_sqrt hs.le, Real.log_div h1.ne' (by positivity),
         Real.log_mul (by norm_num) h0.ne']
-      rw [show t/(2*(t-1)) = (t/(t-1))/2 by field_simp; ring_nf; simp]
+      rw [show t/(2*(t-1)) = (t/(t-1))/2 by field_simp]
       linarith
     let K := 1 + 1/(3*(t-1))
     have hk : 0 < K := by unfold K; positivity
@@ -79,10 +81,9 @@ theorem symmetric_bound (t : ℝ) (ht : 2 ≤ t) :
       have g : 1 ≤ K * (1 + -(t / (2 * (t-1))) * (1/(2*t))) := by
         unfold K
         field_simp
-        apply (le_div_iff₀ (by positivity)).mpr
-        nlinarith only [mul_nonneg h0.le (sub_nonneg.mpr ht)]
+        linarith only [ht]
       refine lt_of_le_of_lt g (mul_lt_mul_of_pos_left ?_ hk)
-      exact add_lt_add_left (mul_lt_mul_of_pos_right hl (by positivity : 0 < 1/(2*t))) _
+      exact add_lt_add_right (mul_lt_mul_of_pos_right hl (by positivity : 0 < 1/(2*t))) _
     have g := power_loss (Real.sqrt_pos.mpr hs) hk h
     refine (mul_lt_mul_of_pos_left g (by positivity : 0 < 4*t)).trans_eq ?_
     rw [Real.sq_sqrt hs.le]
@@ -106,7 +107,7 @@ theorem critical_le_two_sub (q : ℕ) (hq : 1 ≤ q) :
     apply (div_lt_iff₀ (by positivity : 0 < 2*t)).mpr
     linarith
   obtain ⟨x,y,hu,he⟩ := symmetric_configuration q p (1/t) (Real.sqrt ((t-1)/(2*t)))
-    (by positivity) (Real.sqrt_nonneg _) (by rw [Real.sq_sqrt hb.le]; field_simp; ring_nf; simp)
+    (by positivity) (Real.sqrt_nonneg _) (by rw [Real.sq_sqrt hb.le]; field_simp)
   have hlt : E q p x y < (q:ℝ)^2 + (q+1:ℝ)^2 := by
     have h := symmetric_bound t ht
     rw [he]

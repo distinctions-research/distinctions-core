@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnCode
+module
+
+public import Distinctions.Observer.ReturnCode
+
+@[expose] public section
 
 /-!
 # Endpoint information from a prediction code

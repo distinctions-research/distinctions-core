@@ -1,7 +1,11 @@
-import Distinctions.Observer.TransferBound
-import Distinctions.Observer.TransferUnitary
-import Distinctions.Physics.SpeedHelstrom
-import Mathlib.Tactic.Module
+module
+
+public import Distinctions.Observer.TransferBound
+public import Distinctions.Observer.TransferUnitary
+public import Distinctions.Physics.SpeedHelstrom
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-!
 # A simultaneous bound for all readouts and all decoders

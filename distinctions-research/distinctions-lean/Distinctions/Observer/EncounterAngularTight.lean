@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterAngularBound
-import Distinctions.Observer.EncounterAngularMarginals
+module
+
+public import Distinctions.Observer.EncounterAngularBound
+public import Distinctions.Observer.EncounterAngularMarginals
+
+@[expose] public section
 
 /-!
 # The sharp number of modes in the two-triplet test

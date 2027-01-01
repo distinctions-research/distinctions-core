@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterAngularScore
-import Mathlib.Tactic.Linarith
+module
+
+public import Distinctions.Observer.EncounterAngularScore
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # Two scores identify the two lost weights

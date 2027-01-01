@@ -1,5 +1,9 @@
-import Distinctions.Observer.RenewalLocal
-import Distinctions.Observer.RenewalWindow
+module
+
+public import Distinctions.Observer.RenewalLocal
+public import Distinctions.Observer.RenewalWindow
+
+@[expose] public section
 
 /-!
 # A positive density of exact returns on prepared stock

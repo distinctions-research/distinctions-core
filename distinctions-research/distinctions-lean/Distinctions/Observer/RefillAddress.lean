@@ -1,5 +1,9 @@
-import Distinctions.Observer.RefillOverlap
-import Mathlib.Data.Matrix.Rank
+module
+
+public import Distinctions.Observer.RefillOverlap
+public import Mathlib.LinearAlgebra.Matrix.Rank
+
+@[expose] public section
 
 /-!
 # How many distinct addresses does the outgoing job need?

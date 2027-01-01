@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterLoanPauli
-import Distinctions.Observer.EncounterLoanSlots
+module
+
+public import Distinctions.Observer.EncounterLoanPauli
+public import Distinctions.Observer.EncounterLoanSlots
+
+@[expose] public section
 
 /-!
 # Two stages on unknown work

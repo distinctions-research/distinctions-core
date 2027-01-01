@@ -1,4 +1,8 @@
-import Distinctions.Observer.DeadlineThree
+module
+
+public import Distinctions.Observer.DeadlineThree
+
+@[expose] public section
 
 /-!
 # A last block with all credit on one side

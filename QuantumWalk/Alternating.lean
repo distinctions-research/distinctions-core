@@ -1,4 +1,8 @@
-import Distance
+module
+
+public import Distance
+
+@[expose] public section
 
 /-!
 # Parity classes and translation of the launch
@@ -45,8 +49,8 @@ theorem twice_evenSet_card (a : Perm A) (ha : sign a = -1) :
     2 * (evenSet A).card = Fintype.card (Perm A) := by
   let w (g : Perm A) : ℕ := if sign g = 1 then 1 else 0
   have hc : ∑ g : Perm A, w g = (evenSet A).card := by
-    simpa only [Nat.cast_id] using
-      (Finset.sum_boole (α := ℕ) (fun g : Perm A => sign g = 1) univ)
+    simpa only [w, evenSet, Nat.cast_id] using
+      (Finset.sum_boole (R := ℕ) (fun g : Perm A => sign g = 1) univ)
   have pair (g : Perm A) : w g + w (a * g) = 1 := by
     have hn : (-1 : ℤˣ) ≠ 1 := by decide
     rcases Int.units_eq_one_or (sign g) with h | h <;> simp [w, Perm.sign_mul, ha, h, hn]
@@ -117,7 +121,7 @@ theorem tv_average_from [DecidableEq G] (f : G → ℝ) (T : ℝ) (q : G → ℝ
   exact tv_translate (avgProb f T) q a
 
 theorem tv_limit_from [DecidableEq G] (f : G → ℝ) (q : G → ℝ) (a : G) :
-    tv (fun g => limUnder Filter.atTop (fun T : ℝ =>
+    tv (fun g => Filter.limUnder Filter.atTop (fun T : ℝ =>
         (∫ t in (0 : ℝ)..T, ‖evolution f t g a‖ ^ 2) / T))
       (fun g => q (a⁻¹ * g)) = tv (limitProb f) q := by
   simp_rw [amp_from]

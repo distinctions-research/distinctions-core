@@ -1,10 +1,14 @@
-import Small
-import Previous
-import DeleteConcentrated
-import CompactTie
-import Concentration
-import Estimates
-import Axes
+module
+
+public import Small
+public import Previous
+public import DeleteConcentrated
+public import CompactTie
+public import Concentration
+public import Estimates
+public import Axes
+
+@[expose] public section
 
 open Finset
 namespace Distinctions

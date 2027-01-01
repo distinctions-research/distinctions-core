@@ -1,6 +1,10 @@
-import Distinctions.Observer.TransferBound
-import Distinctions.Observer.TransferUnitary
-import Mathlib.Tactic.Ring
+module
+
+public import Distinctions.Observer.TransferBound
+public import Distinctions.Observer.TransferUnitary
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # Sharp transfer on one carrier qubit

@@ -1,4 +1,8 @@
-import HitBudget
+module
+
+public import HitBudget
+
+@[expose] public section
 
 /-!
 # Why fourteen Boolean probes cannot fix a table
@@ -34,7 +38,7 @@ theorem faithful {a b : List Bool} (ha : a.length = 15) (hb : b.length = 15)
   have n : 4*r.val+s.val = k := by simp only [r,s]; omega
   have nk : k ≠ 1 := by unfold k; split <;> omega
   have q : k-1 = i := by unfold k; split <;> omega
-  simpa only [encode,n,if_neg nk,q,List.getElem?_eq_getElem hi,
+  simpa only [encode,n,ite_eq_right nk,q,List.getElem?_eq_getElem hi,
     List.getElem?_eq_getElem hj,Option.getD_some] using eq
 
 /-- A fixed-length transcript can include answers to adaptively selected

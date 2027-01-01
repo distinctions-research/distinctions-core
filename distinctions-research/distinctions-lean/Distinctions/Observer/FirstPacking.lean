@@ -1,5 +1,9 @@
-import Distinctions.Observer.FirstPackingRows
-import Distinctions.Observer.TransferRank
+module
+
+public import Distinctions.Observer.FirstPackingRows
+public import Distinctions.Observer.TransferRank
+
+@[expose] public section
 
 /-!
 # How many coherent programs can fit at one date?

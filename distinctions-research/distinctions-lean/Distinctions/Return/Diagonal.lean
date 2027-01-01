@@ -1,6 +1,10 @@
-import Mathlib.Analysis.InnerProductSpace.JointEigenspace
-import Mathlib.LinearAlgebra.Matrix.Spectrum
-import Mathlib.Tactic.Abel
+module
+
+public import Mathlib.Analysis.InnerProductSpace.JointEigenspace
+public import Mathlib.Analysis.Matrix.Spectrum
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
 
 open Matrix Module
 open scoped Matrix

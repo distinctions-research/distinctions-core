@@ -1,4 +1,8 @@
-import Transverse
+module
+
+public import Transverse
+
+@[expose] public section
 
 /-! Rational part of the planar tie argument, after reduction to the entropy
 bounds. All decimals in the mathematical note are rationals here. -/

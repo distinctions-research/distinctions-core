@@ -1,5 +1,9 @@
-import Distinctions.Intertwiner.Slices
-import Distinctions.Memory.Onset
+module
+
+public import Distinctions.Intertwiner.Slices
+public import Distinctions.Memory.Onset
+
+@[expose] public section
 
 /-!
 # Marginal velocities and first-wire symmetries

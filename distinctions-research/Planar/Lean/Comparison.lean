@@ -1,4 +1,8 @@
-import Basic
+module
+
+public import Basic
+
+@[expose] public section
 
 /-!
 # A uniform upper comparison for the preceding odd size
@@ -72,8 +76,7 @@ theorem comparison_log_sub {x : ℝ} (hx : 0 ≤ x) (hx1 : x < 1) :
   refine le_trans ?_ (Real.sum_le_exp_of_nonneg (div_nonneg hn hpos.le) 3)
   norm_num [Finset.sum_range_succ, Nat.factorial_succ]
   field_simp
-  apply (div_le_div_iff₀ hpos (by positivity)).mpr
-  linarith only [mul_nonneg (pow_nonneg hx 4) (sq_nonneg (1-x))]
+  linarith only [pow_nonneg hx 4]
 
 private theorem comparison_rpow {r u a b : ℝ} (hr : 0 < r) (ha : 0 ≤ a)
     (hb : 0 < b) (hab : a ≤ b) (h : Real.log r * u ≤ a / b) :
@@ -121,7 +124,6 @@ theorem comparison_powers {x : ℝ} (hx : 0 < x) (h8 : x ≤ 1/8) :
     unfold a
     apply le_of_eq
     field_simp
-    ring
   · unfold Q
     rw [show 4*0.797*(1-x) = 2*(2*0.797*(1-x)) by ring]
     apply comparison_rpow (by positivity) (mul_nonneg hx.le hb) (by positivity) hb2

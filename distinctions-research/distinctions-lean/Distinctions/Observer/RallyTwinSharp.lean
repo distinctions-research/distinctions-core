@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyTwin
+module
+
+public import Distinctions.Observer.RallyTwin
+
+@[expose] public section
 
 /-!
 # How small can the finite twin be?

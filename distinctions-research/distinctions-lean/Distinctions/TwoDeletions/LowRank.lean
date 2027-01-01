@@ -1,4 +1,8 @@
-import Distinctions.TwoDeletions.SmallPairs
+module
+
+public import Distinctions.TwoDeletions.SmallPairs
+
+@[expose] public section
 
 /-!
 # Low ranks without external hypergraph estimates

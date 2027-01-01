@@ -1,7 +1,11 @@
-import Mathlib.Logic.Equiv.Basic
-import Mathlib.Logic.Relation
-import Mathlib.Data.Fintype.Card
-import Mathlib.SetTheory.Cardinal.Finite
+module
+
+public import Mathlib.Logic.Equiv.Basic
+public import Mathlib.Logic.Relation
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.SetTheory.Cardinal.Finite
+
+@[expose] public section
 
 /-!
 # The two alternating orbits

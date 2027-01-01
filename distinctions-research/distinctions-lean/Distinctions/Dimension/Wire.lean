@@ -1,5 +1,9 @@
-import Distinctions.Intertwiner.Setup
-import Distinctions.Memory.FixedReadout
+module
+
+public import Distinctions.Intertwiner.Setup
+public import Distinctions.Memory.FixedReadout
+
+@[expose] public section
 
 /-!
 # Covariance under a symmetry of the first wire

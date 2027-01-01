@@ -1,4 +1,8 @@
-import Basic
+module
+
+public import Basic
+
+@[expose] public section
 
 /-!
 # An odd number of bounded projections
@@ -23,7 +27,7 @@ private theorem round_signs {ι : Type*} (a : ι → ℝ) (ha : ∀ i, |a i| ≤
   induction s using Finset.induction_on generalizing z with
   | empty => exact ⟨0, by simp, by simp⟩
   | @insert i s hi ih =>
-    rw [Finset.card_insert_of_not_mem hi, Finset.sum_insert hi, Finset.sum_insert hi]
+    rw [Finset.card_insert_of_notMem hi, Finset.sum_insert hi, Finset.sum_insert hi]
     obtain ⟨hl, hu⟩ := abs_le.mp (ha i)
     rcases le_total 0 (z + ∑ j ∈ s, a j) with h | h
     · obtain ⟨k, hk, hsq⟩ := ih (z - 1)

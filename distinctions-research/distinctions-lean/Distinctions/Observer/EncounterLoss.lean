@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterFour
+module
+
+public import Distinctions.Observer.EncounterFour
+
+@[expose] public section
 
 /-!
 # A monitored history at any number of visits

@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterPartnerStation
+module
+
+public import Distinctions.Observer.EncounterPartnerStation
+
+@[expose] public section
 
 /-!
 # Rotating the one scalar line

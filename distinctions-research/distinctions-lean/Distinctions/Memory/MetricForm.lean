@@ -1,7 +1,11 @@
-import Distinctions.Memory.Transfer
-import Mathlib.Analysis.Analytic.Constructions
-import Mathlib.Analysis.InnerProductSpace.Basic
-import Mathlib.Analysis.Normed.Module.FiniteDimension
+module
+
+public import Distinctions.Memory.Transfer
+public import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+
+@[expose] public section
 
 /-! # An invariant Euclidean form on the full preparation span
 

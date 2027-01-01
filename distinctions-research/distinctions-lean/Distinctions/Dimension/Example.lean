@@ -1,4 +1,8 @@
-import Distinctions.Core.FiniteMatrixQuantum
+module
+
+public import Distinctions.Core.FiniteMatrixQuantum
+
+@[expose] public section
 
 /-!
 # A reversible two-qubit reader

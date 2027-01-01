@@ -1,9 +1,13 @@
-import Distinctions.Observer.Pairing
-import Distinctions.Observer.MatchingSpan
-import Distinctions.Observer.FrameBudget
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Positivity
+module
+
+public import Distinctions.Observer.Pairing
+public import Distinctions.Observer.MatchingSpan
+public import Distinctions.Observer.FrameBudget
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-!
 # Hamming covers, purity and the growth rate of the Bell span

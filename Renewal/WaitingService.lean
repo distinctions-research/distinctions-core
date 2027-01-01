@@ -1,5 +1,9 @@
-import WaitingBlocks
-import EffectPower
+module
+
+public import WaitingBlocks
+public import EffectPower
+
+@[expose] public section
 
 /-!
 # The time fraction for an ordered sequence of gates

@@ -1,5 +1,9 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-! Polynomial identities over a commutative ring. Entries may be commuting
 shift symbols. H denotes the trace reverse with both indices raised. -/

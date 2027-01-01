@@ -1,5 +1,9 @@
-import Distinctions.Physics.WitnessSpin
-import Distinctions.Physics.Reduction
+module
+
+public import Distinctions.Physics.WitnessSpin
+public import Distinctions.Physics.Reduction
+
+@[expose] public section
 
 /-!
 # External-witness cap (The Physics of a Record, Theorem 6)

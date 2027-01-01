@@ -1,4 +1,8 @@
-import CollisionArms
+module
+
+public import CollisionArms
+
+@[expose] public section
 
 /-!
 # Writing a long interval at bounded charge

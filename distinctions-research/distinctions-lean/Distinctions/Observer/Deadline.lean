@@ -1,4 +1,8 @@
-import Distinctions.Observer.Scheduled
+module
+
+public import Distinctions.Observer.Scheduled
+
+@[expose] public section
 
 /-!
 # Two repairs with an isolated missed deadline

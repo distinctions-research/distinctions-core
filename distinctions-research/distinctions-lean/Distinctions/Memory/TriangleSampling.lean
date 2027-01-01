@@ -1,5 +1,9 @@
-import Distinctions.Memory.TriangleSpectral
-import Distinctions.Probe.FiveReturn
+module
+
+public import Distinctions.Memory.TriangleSpectral
+public import Distinctions.Probe.FiveReturn
+
+@[expose] public section
 
 /-!
 # What a Memory Must Do §35 – implementing the spectral test

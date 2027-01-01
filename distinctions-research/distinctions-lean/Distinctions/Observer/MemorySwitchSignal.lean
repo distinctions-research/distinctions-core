@@ -1,5 +1,9 @@
-import Distinctions.Observer.MemorySwitchCluster
-import Distinctions.Observer.MemorySwitchReadout
+module
+
+public import Distinctions.Observer.MemorySwitchCluster
+public import Distinctions.Observer.MemorySwitchReadout
+
+@[expose] public section
 
 /-!
 # From the delivered letters to the open network

@@ -1,4 +1,8 @@
-import Distinctions.Memory.Geometry
+module
+
+public import Distinctions.Memory.Geometry
+
+@[expose] public section
 
 /-!
 # Every boundary preparation moves at nonzero speed

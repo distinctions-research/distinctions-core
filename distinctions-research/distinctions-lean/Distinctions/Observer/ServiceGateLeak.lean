@@ -1,4 +1,8 @@
-import Distinctions.Observer.ServiceGateTrigger
+module
+
+public import Distinctions.Observer.ServiceGateTrigger
+
+@[expose] public section
 
 /-!
 # Accidental activation from a tracial marginal

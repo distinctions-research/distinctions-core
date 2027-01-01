@@ -1,5 +1,9 @@
-import Distinctions.Observer.ProbeCount
-import Distinctions.Observer.ProbeBudget
+module
+
+public import Distinctions.Observer.ProbeCount
+public import Distinctions.Observer.ProbeBudget
+
+@[expose] public section
 
 /-!
 # How much a probe can spend

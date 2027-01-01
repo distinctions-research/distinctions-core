@@ -1,4 +1,8 @@
-import Limit
+module
+
+public import Limit
+
+@[expose] public section
 
 /-!
 # Passing from near-critical improvements to a nontrivial tie
@@ -42,7 +46,7 @@ theorem strict_winner_above (q : ℕ) (hq : 1 ≤ q) (hpos : 0 < critical q)
       exact two_not_optimal q hq (hb 2 (by norm_num) hgt)
     exact not_le_of_gt hB (le_csSup hbdd he)
   unfold Optimal at hf
-  push_neg at hf
+  push Not at hf
   obtain ⟨p,hp,hpB,x,y,hu,hw⟩ := hf
   refine ⟨p,?_,hpB,x,y,hu,hw⟩
   apply lt_of_not_ge
@@ -66,14 +70,14 @@ private theorem cy (q : ℕ) (i : Fin (2*q+1)) :
 private theorem spread_cont (q : ℕ) :
     Continuous (fun z : State q => spread q z.2.1 z.2.2) := by
   unfold spread
-  refine continuous_finset_sum _ fun i _ => continuous_finset_sum _ fun j _ => ?_
+  refine continuous_finsetSum _ fun i _ => continuous_finsetSum _ fun j _ => ?_
   have hdot := ((cx q i).mul (cx q j)).add ((cy q i).mul (cy q j))
   exact continuous_const.sub (((continuous_const.mul (hdot.pow 2)).sub continuous_const).pow 2)
 
 private theorem energy_cont (q : ℕ) {c : ℝ} (hc : 0 < c) :
     Continuous (fun z : State q => E q (max z.1 c) z.2.1 z.2.2) := by
   unfold E
-  refine continuous_finset_sum _ fun i _ => continuous_finset_sum _ fun j _ => ?_
+  refine continuous_finsetSum _ fun i _ => continuous_finsetSum _ fun j _ => ?_
   have hdot := ((cx q i).mul (cx q j)).add ((cy q i).mul (cy q j))
   exact hdot.abs.rpow (continuous_fst.max continuous_const)
     (fun _ => Or.inr (lt_max_of_lt_right hc))
@@ -101,7 +105,7 @@ theorem compact_tie (q : ℕ) (hq : 1 ≤ q) (B : ℝ) (hB : critical q < B)
   have hc : IsCompact D := isCompact_Icc.prod (isCompact_Icc.prod isCompact_Icc)
   have hu : IsClosed U := by
     unfold U
-    rw [setOf_forall]
+    rw [ofPred_forall]
     exact isClosed_iInter fun i =>
       isClosed_eq (((cx q i).pow 2).add ((cy q i).pow 2)) continuous_const
   have hs : IsClosed S := isClosed_le continuous_const (spread_cont q)

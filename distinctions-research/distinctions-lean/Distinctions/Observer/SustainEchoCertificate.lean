@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainEcho
+module
+
+public import Distinctions.Observer.SustainEcho
+
+@[expose] public section
 
 /-!
 # Reading a collision through single background arrivals

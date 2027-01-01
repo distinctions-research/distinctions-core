@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- Consequences of the exposure inequalities on any common integer
    scale. The analytic and operator inequalities are hypotheses here.

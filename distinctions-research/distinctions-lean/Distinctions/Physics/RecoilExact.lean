@@ -1,4 +1,8 @@
-import Distinctions.Physics.SpeedTensor
+module
+
+public import Distinctions.Physics.SpeedTensor
+
+@[expose] public section
 
 /-!
 # Sharpness of the independent-reader recoil bound in the dynamical model

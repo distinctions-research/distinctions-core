@@ -1,7 +1,11 @@
-import Distinctions.Observer.WitnessMergePin
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Tactic.Linarith
+module
+
+public import Distinctions.Observer.WitnessMergePin
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # Counting isolated starts

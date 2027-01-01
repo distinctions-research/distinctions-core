@@ -1,4 +1,8 @@
-import RenewalLaw
+module
+
+public import RenewalLaw
+
+@[expose] public section
 
 /-!
 # Best balanced readout on one reversible revision cycle
@@ -66,7 +70,6 @@ theorem clustered {f : Nat → Int} (c : convex f) (k m : Nat)
     (g := fun x => (m:Int)*f k+ (f (k+m)-f k)*extra x) (by
       intro x hx
       have t := chord c k (extra x) m (valid x hx)
-      dsimp only
       rw [Int.sub_mul] at t ⊢
       rw [Int.mul_comm (f k),Int.mul_comm (f (k+m))]
       omega)

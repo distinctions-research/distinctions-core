@@ -1,5 +1,9 @@
-import Distinctions.Observer.FirstPacking
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Distinctions.Observer.FirstPacking
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 /-!
 # Using two histories in one decision

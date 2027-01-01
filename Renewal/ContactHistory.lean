@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 ContactHistory.lean
@@ -78,9 +82,9 @@ theorem invert_fits (f : Fits H b) (x : V) : Fits H (invert H x b) := by
   unfold cut at t ⊢
   unfold invert
   by_cases iyes : Walk H x i
-  · rw [if_pos iyes, if_pos (q.mp iyes)]
+  · rw [ite_eq_left iyes, ite_eq_left (q.mp iyes)]
     cases u : b i <;> cases v : b j <;> simp_all
-  · rw [if_neg iyes, if_neg (fun h => iyes (q.mpr h))]
+  · rw [ite_eq_right iyes, ite_eq_right (fun h => iyes (q.mpr h))]
     exact t
 
 theorem exactly_connected (f : Fits H b) : Fixed H x y ↔ Walk H x y := by
@@ -90,7 +94,7 @@ theorem exactly_connected (f : Fits H b) : Fixed H x y ↔ Walk H x y := by
   intro nw
   have k := c b _ f (invert_fits f x)
   simp only [invert,cut] at k
-  rw [if_pos (Walk.refl (H:=H) x),if_neg nw] at k
+  rw [ite_eq_left (Walk.refl (H:=H) x),ite_eq_right nw] at k
   cases e : b x <;> cases g : b y <;> simp [e,g] at k
 
 theorem opposed_iff (f : Fits H b) :
@@ -515,7 +519,7 @@ theorem paired_square (P : List (Path V)) (x y : V) (b : Word V) :
   cases e : cut b x y
   · rw [same_if_equal x y b e]
     simp
-  · simp only [pol,if_true,Int.neg_mul,Int.one_mul,Int.sub_mul,Int.mul_sub]
+  · simp only [pol,ite_true,Int.neg_mul,Int.one_mul,Int.sub_mul,Int.mul_sub]
     omega
 
 theorem power {P : List (Path V)} {B : List (Word V)} (stable : AllMoves B)
@@ -545,7 +549,7 @@ theorem total_const (xs : List X) (c : Int) :
   | nil => simp [total]
   | cons a xs ih =>
     change c + total xs _ = _
-    rw [ih,List.length_cons,Int.ofNat_add,Int.add_mul]
+    rw [ih,List.length_cons,Int.natCast_add,Int.add_mul]
     simp [Int.add_comm]
 
 theorem total_perm {xs ys : List X} (p : xs.Perm ys) (f : X → Int) :
@@ -744,7 +748,7 @@ theorem one_menu_gap (xy : x ≠ y) (ps : List (Step V)) :
   | cons p ps ih =>
     change (pol (toggles x [p] (sing y)) + score (singletonMoves ps) x (sing y)) -
       (pol (toggles x [p] (sing x)) + score (singletonMoves ps) x (sing x)) = _
-    rw [List.countP_cons,Int.ofNat_add]
+    rw [List.countP_cons,Int.natCast_add]
     have e := one_gap xy p
     cases k : Other x y p <;> simp [k] at e ⊢ <;> omega
 

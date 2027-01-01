@@ -1,8 +1,12 @@
-import Distinctions.Observer.SustainSlotMean
-import Mathlib.Algebra.Star.BigOperators
-import Mathlib.Algebra.Star.Module
-import Mathlib.Data.Real.Star
-import Mathlib.Tactic.Linarith
+module
+
+public import Distinctions.Observer.SustainSlotMean
+public import Mathlib.Algebra.Star.BigOperators
+public import Mathlib.Algebra.Star.Module
+public import Mathlib.Data.Real.Star
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # The finite bias bound

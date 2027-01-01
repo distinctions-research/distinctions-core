@@ -1,4 +1,9 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
+
 namespace Distinctions.Observer.RallyAgain
 
 inductive Load where

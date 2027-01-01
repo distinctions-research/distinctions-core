@@ -1,5 +1,9 @@
-import Distinctions.Arrow.Examples
-import Distinctions.Core.FiniteProbInfo
+module
+
+public import Distinctions.Arrow.Examples
+public import Distinctions.Core.FiniteProbInfo
+
+@[expose] public section
 
 /-!
 # From edge invariance to zero path cost

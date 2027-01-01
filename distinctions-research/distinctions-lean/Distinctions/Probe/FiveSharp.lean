@@ -1,4 +1,8 @@
-import Distinctions.Probe.FiveFair
+module
+
+public import Distinctions.Probe.FiveFair
+
+@[expose] public section
 
 /-!
 # Five-pattern sharpness for probability tables

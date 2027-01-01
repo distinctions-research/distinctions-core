@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterAngularAxes
-import Mathlib.Data.Real.Sqrt
+module
+
+public import Distinctions.Observer.EncounterAngularAxes
+public import Mathlib.Analysis.Real.Sqrt
+
+@[expose] public section
 
 /-!
 # The portable angular register

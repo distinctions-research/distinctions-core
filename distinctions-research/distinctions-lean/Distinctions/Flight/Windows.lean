@@ -1,5 +1,9 @@
-import Distinctions.Flight.Radical
-import Mathlib.Tactic.FunProp
+module
+
+public import Distinctions.Flight.Radical
+public import Mathlib.Tactic.FunProp
+
+@[expose] public section
 
 /-!
 # Removing simultaneous zeros from a four-leg comparison

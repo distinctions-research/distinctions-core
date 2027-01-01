@@ -1,5 +1,9 @@
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Data.Set.Card
+module
+
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Data.Set.Card
+
+@[expose] public section
 
 /-!
 # Finite residual languages

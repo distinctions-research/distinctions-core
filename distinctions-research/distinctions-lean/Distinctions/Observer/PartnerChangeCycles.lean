@@ -1,4 +1,8 @@
-import Distinctions.Observer.PartnerChange
+module
+
+public import Distinctions.Observer.PartnerChange
+
+@[expose] public section
 
 /-!
 # A loop of alternating old and new assignments

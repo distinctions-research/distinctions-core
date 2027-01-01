@@ -1,8 +1,12 @@
-import Distinctions.Observer.WitnessRepairWindow
-import Mathlib.Data.Real.Basic
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Tactic.Linarith
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+
+public import Distinctions.Observer.WitnessRepairWindow
+public import Mathlib.Data.Real.Basic
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+
+@[expose] public section
 
 /-!
 # A finite prefix price for private repair

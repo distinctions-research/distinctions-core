@@ -1,5 +1,9 @@
-import Distinctions.Memory.BranchSelector
-import Distinctions.Memory.MetricSkew
+module
+
+public import Distinctions.Memory.BranchSelector
+public import Distinctions.Memory.MetricSkew
+
+@[expose] public section
 
 /-!
 # A single local circuit with the answer velocity

@@ -1,5 +1,9 @@
-import Distinctions.Cones.Chain
-import Distinctions.Physics.BranchTests
+module
+
+public import Distinctions.Cones.Chain
+public import Distinctions.Physics.BranchTests
+
+@[expose] public section
 
 /-!
 # The state produced at a cut crossed once

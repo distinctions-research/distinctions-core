@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # A weighted divergence estimate for the two-norm flow law
@@ -439,7 +443,7 @@ private theorem increment {d t : Int} (hd : 0 < d) (ht : 0 ≤ t) (n : Nat) :
     have h := Int.mul_le_mul_of_nonneg_left ih (show 0 ≤ d by omega)
     have g := Int.mul_nonneg
       (Int.mul_nonneg (Int.ofNat_nonneg (n+1)) (Int.pow_nonneg (m:=n) ht)) (square (t-d))
-    simp only [Int.ofNat_succ, Int.pow_succ, Int.mul_sub, Int.sub_mul, Int.add_mul,
+    simp only [Int.natCast_succ, Int.pow_succ, Int.mul_sub, Int.sub_mul, Int.add_mul,
       Int.mul_add, Int.mul_one, Int.one_mul, Int.mul_assoc, Int.mul_comm,
       Int.mul_left_comm] at h g ⊢
     omega
@@ -462,7 +466,7 @@ private theorem ordered_secants {d t : Int} (hd : 0 < d) (ht : 0 ≤ t)
     have h₂ : num t d m * den d (m+1) ≤ num t d (m+1) * den d m := by
       have h := Int.mul_le_mul_of_nonneg_left (increment hd ht m)
         (Int.pow_nonneg (m:=m) (show 0 ≤ d by omega))
-      simp only [num, den, Int.ofNat_succ, Int.pow_succ, Int.mul_sub, Int.sub_mul,
+      simp only [num, den, Int.natCast_succ, Int.pow_succ, Int.mul_sub, Int.sub_mul,
         Int.add_mul, Int.mul_add, Int.mul_one, Int.one_mul, Int.mul_assoc, Int.mul_comm,
         Int.mul_left_comm] at h ⊢
       omega
@@ -507,14 +511,12 @@ theorem rational_power_support {z w d t : Int} {p q : Nat} (hd : 0 < d) (ht : 0 
   constructor
   · apply scale_secants hd ht hq hp hK _ hw
     have hx := congrArg (fun a => (q : Int)*S*a) root
-    dsimp at hx
     simp only [den, num, K, linear, Int.mul_sub, Int.sub_mul, Int.add_mul,
       Int.mul_add, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm] at hx ⊢
     omega
   · apply scale_secants hd ht (show 0 < p by omega) hp' hK hw
     have hx := congrArg (fun a => (q : Int)*a*a) root
-    dsimp at hx
-    simp only [den, num, K, quadratic, pow_double, Int.ofNat_add, Int.mul_sub, Int.sub_mul,
+    simp only [den, num, K, quadratic, pow_double, Int.natCast_add, Int.mul_sub, Int.sub_mul,
       Int.add_mul, Int.mul_add, Int.mul_assoc, Int.mul_comm, Int.mul_left_comm] at hx ⊢
     omega
 

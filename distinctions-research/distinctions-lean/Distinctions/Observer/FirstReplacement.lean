@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstExperiment
+module
+
+public import Distinctions.Observer.FirstExperiment
+
+@[expose] public section
 
 /-!
 # Coherent memory waiting for one fault

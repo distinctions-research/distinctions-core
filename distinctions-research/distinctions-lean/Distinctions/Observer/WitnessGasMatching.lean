@@ -1,7 +1,11 @@
-import Distinctions.Observer.WitnessGasJunction
-import Mathlib.Algebra.Group.Fin.Basic
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.Card
+module
+
+public import Distinctions.Observer.WitnessGasJunction
+public import Mathlib.Algebra.Group.Fin.Basic
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.Card
+
+@[expose] public section
 
 /-!
 # Exact two-reader recovery under split access

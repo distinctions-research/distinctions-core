@@ -1,4 +1,8 @@
-import Distinctions.Front.Archive
+module
+
+public import Distinctions.Front.Archive
+
+@[expose] public section
 
 /-!
 # A movable hidden sector defeats a restricted speed test

@@ -1,5 +1,9 @@
-import Distinctions.Physics.Sharp
-import Mathlib.Data.Matrix.Kronecker
+module
+
+public import Distinctions.Physics.Sharp
+public import Mathlib.LinearAlgebra.Matrix.Kronecker
+
+@[expose] public section
 
 /-! # Independent systems in the finite model
 The tensor product uses pairs of indices. We verify the local measurement

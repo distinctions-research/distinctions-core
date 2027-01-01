@@ -1,4 +1,8 @@
-import Recharge
+module
+
+public import Recharge
+
+@[expose] public section
 
 /-!
 # Losing one particular edit in a population with delayed cells

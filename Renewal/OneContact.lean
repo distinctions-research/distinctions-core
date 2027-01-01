@@ -1,4 +1,8 @@
-import FourReadings
+module
+
+public import FourReadings
+
+@[expose] public section
 
 /-!
 # Classifying a single comparison paired with three successive reports

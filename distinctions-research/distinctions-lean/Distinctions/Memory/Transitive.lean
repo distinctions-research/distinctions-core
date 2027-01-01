@@ -1,5 +1,9 @@
-import Distinctions.Memory.LocalGroup
-import Distinctions.Memory.Coverage
+module
+
+public import Distinctions.Memory.LocalGroup
+public import Distinctions.Memory.Coverage
+
+@[expose] public section
 
 /-!
 # Orbit coverage by the connected physical group

@@ -1,6 +1,10 @@
-import Distinctions.Formation.Uniqueness
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Algebra.BigOperators.Field
+module
+
+public import Distinctions.Formation.Uniqueness
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Algebra.BigOperators.Field
+
+@[expose] public section
 
 /-!
 # Uniformization of the four-slot chain

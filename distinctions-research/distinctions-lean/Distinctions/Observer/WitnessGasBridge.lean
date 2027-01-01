@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessGasPatch
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import Distinctions.Observer.WitnessGasPatch
+public import Mathlib.Data.Fintype.BigOperators
+
+@[expose] public section
 
 /-!
 # A single recurring comparison joins the two parity classes

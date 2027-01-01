@@ -1,4 +1,8 @@
-import Distinctions.Physics.Optimization
+module
+
+public import Distinctions.Physics.Optimization
+
+@[expose] public section
 
 /-! # Product-branch record threshold, The Physics of a Record, §14
 

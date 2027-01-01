@@ -1,4 +1,8 @@
-import VacancyOrbit
+module
+
+public import VacancyOrbit
+
+@[expose] public section
 
 /-!
 # A finite local surface certificate from the physical board
@@ -139,7 +143,7 @@ theorem mobile {u v : Int} (p : Box (R+1) u v) :
   have h := C.real p
   rw [simple (s:=s) (r:=r) ⟨by omega,h.2.1⟩]
   unfold height
-  rw [if_neg (show lift n i (slope n s r i) u v ≠ 0 by omega),C.line p]
+  rw [ite_eq_right (show lift n i (slope n s r i) u v ≠ 0 by omega),C.line p]
   have g := C.region p
   conv => rhs; unfold lift
   rw [Int.mul_add,Int.mul_one]

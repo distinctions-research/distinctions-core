@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnRoomErrors
+module
+
+public import Distinctions.Observer.ReturnRoomErrors
+
+@[expose] public section
 
 /-!
 # A decoder may act jointly and leak out of the code

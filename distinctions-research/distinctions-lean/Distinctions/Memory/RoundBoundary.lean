@@ -1,4 +1,8 @@
-import Distinctions.Memory.Round
+module
+
+public import Distinctions.Memory.Round
+
+@[expose] public section
 
 /-!
 # The entire operational boundary is path connected

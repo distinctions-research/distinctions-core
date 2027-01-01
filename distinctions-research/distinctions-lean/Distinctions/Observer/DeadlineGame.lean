@@ -1,4 +1,8 @@
-import Distinctions.Observer.DeadlineOptimal
+module
+
+public import Distinctions.Observer.DeadlineOptimal
+
+@[expose] public section
 
 /-!
 # The relaxed charge game

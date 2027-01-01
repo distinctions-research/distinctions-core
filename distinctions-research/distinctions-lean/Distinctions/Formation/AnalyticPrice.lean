@@ -1,6 +1,10 @@
-import Distinctions.Formation.AnalyticTilt
-import Distinctions.Formation.AnalyticGiant
-import Distinctions.Formation.Launch
+module
+
+public import Distinctions.Formation.AnalyticTilt
+public import Distinctions.Formation.AnalyticGiant
+public import Distinctions.Formation.Launch
+
+@[expose] public section
 
 /-!
 # Directly certifying the variational price in How a System Forms §§13–18

@@ -1,4 +1,8 @@
-import Distinctions.Memory.FinitePulse
+module
+
+public import Distinctions.Memory.FinitePulse
+
+@[expose] public section
 
 /-!
 # The finite-strength correction from the geometry of the carrier

@@ -1,6 +1,10 @@
-import Distinctions.Memory.Selection
-import Distinctions.Return.Charge
-import Distinctions.Capacity.Reconstruction
+module
+
+public import Distinctions.Memory.Selection
+public import Distinctions.Return.Charge
+public import Distinctions.Capacity.Reconstruction
+
+@[expose] public section
 
 /-!
 # Public contract checks

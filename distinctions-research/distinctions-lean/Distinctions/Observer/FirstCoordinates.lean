@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstConverse
+module
+
+public import Distinctions.Observer.FirstConverse
+
+@[expose] public section
 
 /-!
 # Moving a shared plane to the frame of a history

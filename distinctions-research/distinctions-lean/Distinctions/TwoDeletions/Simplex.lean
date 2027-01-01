@@ -1,6 +1,10 @@
-import Distinctions.TwoDeletions.Reduction
-import Mathlib.Data.Fintype.Option
-import Mathlib.Data.Fintype.Prod
+module
+
+public import Distinctions.TwoDeletions.Reduction
+public import Mathlib.Data.Fintype.Option
+public import Mathlib.Data.Fintype.Prod
+
+@[expose] public section
 
 /-! # Two deletions, pp. 5 and 7. The repeated simplex -/
 

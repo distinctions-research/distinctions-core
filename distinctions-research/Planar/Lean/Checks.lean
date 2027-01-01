@@ -1,4 +1,6 @@
-import Conjecture
+module
+
+public import Conjecture
 
 open Distinctions
 #print Distinctions.E

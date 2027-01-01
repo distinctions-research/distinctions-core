@@ -1,5 +1,9 @@
-import Distinctions.Observer.Alternating
-import Distinctions.Observer.Successor
+module
+
+public import Distinctions.Observer.Alternating
+public import Distinctions.Observer.Successor
+
+@[expose] public section
 
 /-!
 # From two approximate questions to a finite repair tail

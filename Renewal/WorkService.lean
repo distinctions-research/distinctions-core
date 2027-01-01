@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 Local arithmetic of a ring contact. The six directed edges a,b,x,y,c,d
@@ -89,7 +93,7 @@ theorem exchange_raises_center
     slopes a b true false c d l3 l2 l1 h r1 r2 r3 ↔
     slopes a b false true c d l3 l2 l1 (h + 2) r1 r2 r3 := by
   unfold slopes
-  simp only [cost, Bool.false_eq_true, if_true, if_false]
+  simp only [cost, Bool.false_eq_true, ite_true, ite_false]
   omega
 
 /-- Lipschitz initial and final profiles control signed crossing counts. -/

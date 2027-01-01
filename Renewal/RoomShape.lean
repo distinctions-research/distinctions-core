@@ -1,4 +1,8 @@
-import RoomCut
+module
+
+public import RoomCut
+
+@[expose] public section
 
 /-!
 # From endpoint menus to the cost of nonhexagonal faces
@@ -101,7 +105,6 @@ theorem min_cost (ok : fits g) (full : spare g = 0) :
       · exact Int.mul_nonneg_of_nonpos_of_nonpos (by omega) (by omega)
       · exact Int.mul_nonneg (by omega) (by omega)
     simp only [Int.sub_mul,Int.mul_sub] at p
-    dsimp only
     omega)
   rw [sum_sub,sum_mul,sum_const,total] at t
   have := square_cost s ok full
@@ -118,7 +121,7 @@ theorem tight_face (m : Int) : off m ≤ 6*(m*m) - 71*m + 210 := by
     · exact Int.mul_nonneg_of_nonpos_of_nonpos (by omega) (by omega)
     · exact Int.mul_nonneg (by omega) (by omega)
   simp only [Int.sub_mul,Int.mul_sub] at p
-  simp only [off,if_neg e]
+  simp only [off,ite_eq_right e]
   omega
 
 theorem stability (ok : fits g) (full : spare g = 0) :
@@ -171,8 +174,8 @@ theorem twelve (ok : fits g) (full : spare g = 0)
   have e : ∀ m ∈ s.faces, f m = 6 - m := by
     intro m hm
     rcases only m hm with rfl | rfl <;> decide
-  have l := sum_le s.faces (f := f) (g := fun m => 6-m) (fun m hm => by dsimp only; rw [e m hm]; omega)
-  have u := sum_le s.faces (g := f) (f := fun m => 6-m) (fun m hm => by dsimp only; rw [e m hm]; omega)
+  have l := sum_le s.faces (f := f) (g := fun m => 6-m) (fun m hm => by rw [e m hm]; omega)
+  have u := sum_le s.faces (g := f) (f := fun m => 6-m) (fun m hm => by rw [e m hm]; omega)
   rw [sum_sub,sum_const,total] at l u
   change S s.faces f = 12
   omega

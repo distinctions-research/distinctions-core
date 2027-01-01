@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessAccessCoefficients
-import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
+module
+
+public import Distinctions.Observer.WitnessAccessCoefficients
+public import Mathlib.LinearAlgebra.Eigenspace.Triangularizable
+
+@[expose] public section
 
 /-!
 # A wrong sign is visible on a product input

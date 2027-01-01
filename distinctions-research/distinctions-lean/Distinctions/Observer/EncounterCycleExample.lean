@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterCycleRate
+module
+
+public import Distinctions.Observer.EncounterCycleRate
+
+@[expose] public section
 
 /-!
 # A finite separation at sixteen spins

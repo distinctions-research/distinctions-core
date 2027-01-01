@@ -1,5 +1,9 @@
-import Distinctions.Observer.SustainReunionRate
-import Distinctions.Observer.SustainReunionRank
+module
+
+public import Distinctions.Observer.SustainReunionRate
+public import Distinctions.Observer.SustainReunionRank
+
+@[expose] public section
 
 /-!
 # The audience at the last interior comparison

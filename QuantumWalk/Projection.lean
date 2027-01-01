@@ -1,8 +1,12 @@
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Algebra.Star.BigOperators
-import Mathlib.Data.Complex.BigOperators
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+module
+
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Algebra.Star.BigOperators
+public import Mathlib.Basic.Complex.BigOperators
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+
+@[expose] public section
 
 /-!
 # Character projections of a regular unitary

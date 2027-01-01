@@ -1,5 +1,9 @@
-import Lean
-import Distinctions
+module
+
+public import Lean
+public import Distinctions
+
+@[expose] public section
 
 /-!
 Check dependencies transitively, including private and compiler-generated

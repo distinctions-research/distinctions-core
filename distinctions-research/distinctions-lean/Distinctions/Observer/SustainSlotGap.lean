@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainSlotSharp
+module
+
+public import Distinctions.Observer.SustainSlotSharp
+
+@[expose] public section
 
 /-!
 # A local readout and the minimum pulse count

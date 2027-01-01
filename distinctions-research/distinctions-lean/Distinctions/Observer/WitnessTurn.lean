@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 The local four-letter and six-letter encounters. Lean 4.19.0, Std only.

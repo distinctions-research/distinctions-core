@@ -1,4 +1,8 @@
-import Distinctions.Observer.FormationConfidence
+module
+
+public import Distinctions.Observer.FormationConfidence
+
+@[expose] public section
 
 /-!
 # Mixing tests under a partial transpose budget

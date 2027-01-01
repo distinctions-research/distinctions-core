@@ -1,4 +1,9 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
+
 /-!
 Three discrete ingredients of Signs.md. The caller supplies the list of
 possible transcripts and the accepted words per transcript. This file does

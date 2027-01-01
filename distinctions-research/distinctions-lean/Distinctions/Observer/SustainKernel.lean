@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainFlow
+module
+
+public import Distinctions.Observer.SustainFlow
+
+@[expose] public section
 
 noncomputable section
 namespace Distinctions.Observer.Recruit

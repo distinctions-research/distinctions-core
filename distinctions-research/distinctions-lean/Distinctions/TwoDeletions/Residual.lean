@@ -1,4 +1,8 @@
-import Distinctions.TwoDeletions.FanBound
+module
+
+public import Distinctions.TwoDeletions.FanBound
+
+@[expose] public section
 
 /-!
 # Reducing the remaining upper bound

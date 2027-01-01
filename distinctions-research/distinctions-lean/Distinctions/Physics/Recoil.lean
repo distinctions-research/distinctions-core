@@ -1,7 +1,11 @@
-import Distinctions.Physics.Sharp
-import Mathlib.Analysis.Convex.SpecificFunctions.Deriv
-import Mathlib.Analysis.Convex.Jensen
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
+module
+
+public import Distinctions.Physics.Sharp
+public import Mathlib.Analysis.Convex.SpecificFunctions.Deriv
+public import Mathlib.Analysis.Convex.Jensen
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
+
+@[expose] public section
 
 /-! # Finite cluster recoil, The Physics of a Record, §§22–23
 We separate the path-length bound for a single cluster from the finite

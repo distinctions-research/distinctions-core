@@ -1,4 +1,8 @@
-import Lifetime
+module
+
+public import Lifetime
+
+@[expose] public section
 
 /-!
 # Which pending records support a continuing edit?

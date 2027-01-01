@@ -1,5 +1,9 @@
-import RankMass
-import ThroughReader
+module
+
+public import RankMass
+public import ThroughReader
+
+@[expose] public section
 
 /-!
 # An equal-prior decision from two ranked resident laws

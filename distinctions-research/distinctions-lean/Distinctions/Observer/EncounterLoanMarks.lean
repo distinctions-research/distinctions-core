@@ -1,4 +1,8 @@
-import Mathlib.Logic.Equiv.Basic
+module
+
+public import Mathlib.Logic.Equiv.Basic
+
+@[expose] public section
 
 /-!
 # Full-support binary service

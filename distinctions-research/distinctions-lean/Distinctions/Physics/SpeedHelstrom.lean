@@ -1,6 +1,10 @@
-import Distinctions.Physics.SpeedLocal
-import Distinctions.Physics.QubitTests
-import Distinctions.Physics.Tensor
+module
+
+public import Distinctions.Physics.SpeedLocal
+public import Distinctions.Physics.QubitTests
+public import Distinctions.Physics.Tensor
+
+@[expose] public section
 
 /-!
 # Finite Helstrom discrimination and trace-distance speed

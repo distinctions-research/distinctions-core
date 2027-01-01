@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterEntropyGibbs
+module
+
+public import Distinctions.Observer.EncounterEntropyGibbs
+
+@[expose] public section
 
 /-!
 # Bounding the finite controller allowance

@@ -1,5 +1,9 @@
-import VacancySheet
-import MarkCost
+module
+
+public import VacancySheet
+public import MarkCost
+
+@[expose] public section
 
 /-! # Growing charts throughout complete changes -/
 namespace Window

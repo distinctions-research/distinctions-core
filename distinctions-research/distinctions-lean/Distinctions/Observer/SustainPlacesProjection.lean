@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainPlacesDecision
+module
+
+public import Distinctions.Observer.SustainPlacesDecision
+
+@[expose] public section
 
 /-!
 # A finite replacement criterion for orthogonal projections

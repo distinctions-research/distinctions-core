@@ -1,5 +1,9 @@
-import Distinctions.Observer.CollisionCut
-import Distinctions.Observer.QuantumSchedule
+module
+
+public import Distinctions.Observer.CollisionCut
+public import Distinctions.Observer.QuantumSchedule
+
+@[expose] public section
 
 /-!
 # From one repeated collision to a limit on scheduled writes

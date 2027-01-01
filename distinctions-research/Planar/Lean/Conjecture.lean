@@ -1,5 +1,9 @@
-import Winners
-import Rate
+module
+
+public import Winners
+public import Rate
+
+@[expose] public section
 
 /-!
 The first critical exponent in the plane for 2q+1 unit vectors.

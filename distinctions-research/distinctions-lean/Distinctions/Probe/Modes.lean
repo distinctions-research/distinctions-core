@@ -1,14 +1,18 @@
-import Mathlib.Topology.Order.MonotoneConvergence
-import Mathlib.Topology.Order.IntermediateValue
-import Mathlib.Topology.Algebra.Order.Field
-import Mathlib.Topology.Instances.Real.Lemmas
-import Mathlib.Data.Real.Sqrt
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.FunProp
+module
+
+public import Mathlib.Topology.Order.MonotoneConvergence
+public import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.Topology.Algebra.Order.Field
+public import Mathlib.Topology.Instances.Real.Lemmas
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.FunProp
+
+@[expose] public section
 
 /-!
 # Real recurrences for repeated insertions

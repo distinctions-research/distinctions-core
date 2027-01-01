@@ -1,4 +1,8 @@
-import Distinctions.Observer.BorrowPermutation
+module
+
+public import Distinctions.Observer.BorrowPermutation
+
+@[expose] public section
 
 /-!
 # Two packets and a neutral helper

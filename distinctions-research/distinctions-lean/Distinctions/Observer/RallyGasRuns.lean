@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyGasFib
+module
+
+public import Distinctions.Observer.RallyGasFib
+
+@[expose] public section
 
 /-!
 # Counting consecutive returns

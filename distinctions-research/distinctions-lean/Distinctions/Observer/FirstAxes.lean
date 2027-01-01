@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstService
+module
+
+public import Distinctions.Observer.FirstService
+
+@[expose] public section
 
 /-!
 # Reset coordinates from the signed pulse count

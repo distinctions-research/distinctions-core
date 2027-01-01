@@ -1,4 +1,8 @@
-import Distinctions.Core.FiniteGroupAvg
+module
+
+public import Distinctions.Core.FiniteGroupAvg
+
+@[expose] public section
 
 /-!
 # Quantitative finite inventory contraction

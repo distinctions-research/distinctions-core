@@ -1,5 +1,9 @@
-import Distinctions.Observer.SustainStart
-import Distinctions.Observer.SustainService
+module
+
+public import Distinctions.Observer.SustainStart
+public import Distinctions.Observer.SustainService
+
+@[expose] public section
 
 noncomputable section
 namespace Distinctions.Observer.Recruit

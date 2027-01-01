@@ -1,8 +1,16 @@
-import Mathlib.Analysis.Normed.Algebra.MatrixExponential
-import Mathlib.Analysis.SpecialFunctions.Integrals
-import Mathlib.LinearAlgebra.Matrix.Reindex
-import Mathlib.LinearAlgebra.Matrix.Spectrum
-import Mathlib.Tactic.Group
+module
+
+public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import Mathlib.Analysis.Matrix.Normed
+public import Mathlib.Topology.UniformSpace.Matrix
+public import Mathlib.Analysis.SpecialFunctions.Exponential
+public import Mathlib.Analysis.Complex.Trigonometric
+public import Mathlib.LinearAlgebra.Matrix.Reindex
+public import Mathlib.Analysis.Matrix.Spectrum
+public import Mathlib.Tactic.Group
+
+@[expose] public section
 
 /-!
 # Coherent evolution on a finite group
@@ -26,7 +34,7 @@ def hamiltonian (f : G → ℝ) : Matrix G G ℂ :=
 
 /-- Exact continuous-time evolution. -/
 def evolution (f : G → ℝ) (t : ℝ) : Matrix G G ℂ :=
-  NormedSpace.exp ℂ (((t : ℂ) * Complex.I) • hamiltonian f)
+  NormedSpace.exp (((t : ℂ) * Complex.I) • hamiltonian f)
 
 /-- Amplitude from the identity to a specified group element. -/
 def amp (f : G → ℝ) (t : ℝ) (x : G) : ℂ := evolution f t x 1
@@ -45,24 +53,23 @@ theorem evolution_unitary (f : G → ℝ) (hsymm : ∀ x, f x⁻¹ = f x) (t : �
   have hA : Aᴴ = -A := by
     simp only [A, Matrix.conjTranspose_smul, (hamiltonian_hermitian f hsymm).eq,
       Complex.star_def, map_mul, Complex.conj_ofReal, Complex.conj_I, mul_neg, neg_smul]
-  change NormedSpace.exp ℂ A * (NormedSpace.exp ℂ A)ᴴ = 1
+  change NormedSpace.exp A * (NormedSpace.exp A)ᴴ = 1
   rw [← Matrix.exp_conjTranspose, hA,
-    ← Matrix.exp_add_of_commute ℂ A (-A) (Commute.refl A).neg_right,
+    ← Matrix.exp_add_of_commute A (-A) (Commute.refl A).neg_right,
     add_neg_cancel, NormedSpace.exp_zero]
 
+open scoped Matrix.Norms.Operator in
+set_option backward.isDefEq.respectTransparency false in
 private theorem evolution_invariant (f : G → ℝ) (t : ℝ) (e : Equiv.Perm G)
     (h : ∀ x y, f ((e x)⁻¹ * e y) = f (x⁻¹ * y)) (x y : G) :
     evolution f t (e x) (e y) = evolution f t x y := by
-  letI : SeminormedRing (Matrix G G ℂ) := Matrix.linftyOpSemiNormedRing
-  letI : NormedRing (Matrix G G ℂ) := Matrix.linftyOpNormedRing
-  letI : NormedAlgebra ℂ (Matrix G G ℂ) := Matrix.linftyOpNormedAlgebra
   let ρ := Matrix.reindexAlgEquiv ℂ ℂ e.symm
   have hc : Continuous ρ := continuous_id.matrix_reindex e.symm e.symm
   have hρ : ρ (hamiltonian f) = hamiltonian f := by
     ext a b
     exact congrArg Complex.ofReal (h a b)
   have hx : ρ (evolution f t) = evolution f t := by
-    rw [evolution, NormedSpace.map_exp ℂ ρ hc, map_smul, hρ]
+    rw [evolution, NormedSpace.map_exp ρ hc, map_smul, hρ]
   exact congrArg (fun M : Matrix G G ℂ => M x y) hx
 
 theorem evolution_left (f : G → ℝ) (t : ℝ) (a x y : G) :
@@ -118,16 +125,17 @@ theorem amp_normalized (f : G → ℝ) (hsymm : ∀ x, f x⁻¹ = f x) (t : ℝ)
   have h : ∀ g : G, evolution f t 1 g = amp f t g⁻¹ := by
     intro g
     simpa only [amp, mul_one, inv_mul_cancel] using (evolution_left f t g⁻¹ 1 g).symm
-  simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.one_apply, if_true,
+  simp only [Matrix.mul_apply, Matrix.conjTranspose_apply, Matrix.one_apply, ite_true,
     h, Complex.star_def, Complex.mul_conj, Complex.normSq_eq_norm_sq] at m
   apply Complex.ofReal_injective
   rw [Complex.ofReal_sum, Complex.ofReal_one]
   exact (Equiv.sum_comp (Equiv.inv G) (fun g => ((‖amp f t g‖ ^ 2 : ℝ) : ℂ))).symm.trans m
 
 theorem amp_continuous (f : G → ℝ) (g : G) : Continuous fun t => amp f t g := by
-  letI : SeminormedRing (Matrix G G ℂ) := Matrix.linftyOpSemiNormedRing
-  letI : NormedRing (Matrix G G ℂ) := Matrix.linftyOpNormedRing
-  letI : NormedAlgebra ℂ (Matrix G G ℂ) := Matrix.linftyOpNormedAlgebra
+  let : SeminormedRing (Matrix G G ℂ) := Matrix.linftyOpSemiNormedRing
+  let : NormedRing (Matrix G G ℂ) := Matrix.linftyOpNormedRing
+  let : NormedAlgebra ℚ (Matrix G G ℂ) := Matrix.linftyOpNormedAlgebra
+  let : NormedAlgebra ℂ (Matrix G G ℂ) := Matrix.linftyOpNormedAlgebra
   have h : Continuous (evolution f) :=
     NormedSpace.exp_continuous.comp
       ((Complex.continuous_ofReal.mul continuous_const).smul continuous_const)
@@ -141,7 +149,7 @@ theorem average_event (f : G → ℝ) (s : Finset G) (T : ℝ) :
     ∑ g ∈ s, avgProb f T g =
       (∫ t in (0 : ℝ)..T, ∑ g ∈ s, ‖amp f t g‖ ^ 2) / T := by
   unfold avgProb
-  rw [← Finset.sum_div, intervalIntegral.integral_finset_sum
+  rw [← Finset.sum_div, intervalIntegral.integral_finsetSum
     (f := fun g t => ‖amp f t g‖ ^ 2)
     (fun g _ => ((amp_continuous f g).norm.pow 2).intervalIntegrable _ _)]
 
@@ -150,7 +158,7 @@ theorem average_bound (f : G → ℝ) (s : Finset G) {B : ℝ}
     ∑ g ∈ s, avgProb f T g ≤ B := by
   rw [average_event, div_le_iff₀ hT]
   have hcon : Continuous (fun t => ∑ g ∈ s, ‖amp f t g‖ ^ 2) :=
-    continuous_finset_sum _ (fun g _ => (amp_continuous f g).norm.pow 2)
+    continuous_finsetSum _ (fun g _ => (amp_continuous f g).norm.pow 2)
   have m := intervalIntegral.integral_mono_on (μ := volume) hT.le
     (hcon.intervalIntegrable _ _) (intervalIntegrable_const (c := B)) (fun t _ => h t)
   simpa only [intervalIntegral.integral_const, sub_zero, smul_eq_mul, mul_comm T] using m
@@ -170,17 +178,17 @@ theorem amp_finite (f : G → ℝ) (hsymm : ∀ x, f x⁻¹ = f x) (g : G) :
     ∃ (c : G → ℂ) (r : G → ℝ), ∀ t : ℝ,
       amp f t g = ∑ j : G, c j * Complex.exp ((r j : ℂ) * Complex.I * t) := by
   let h := hamiltonian_hermitian f hsymm
-  let U : (Matrix G G ℂ)ˣ := unitary.toUnits h.eigenvectorUnitary
+  let U : (Matrix G G ℂ)ˣ := Unitary.toUnits h.eigenvectorUnitary
   let D : G → ℂ := fun j => (h.eigenvalues j : ℂ)
   have hd : hamiltonian f = U.val * Matrix.diagonal D * U.inv := h.spectral_theorem
   refine ⟨fun j => U.val g j * U.inv j 1, h.eigenvalues, ?_⟩
   intro t
   let z : ℂ := (t : ℂ) * Complex.I
   have hu : evolution f t =
-      U.val * Matrix.diagonal (NormedSpace.exp ℂ (z • D)) * U.inv := by
+      U.val * Matrix.diagonal (NormedSpace.exp (z • D)) * U.inv := by
     unfold evolution
     rw [hd, ← smul_mul_assoc, ← mul_smul_comm, ← Matrix.diagonal_smul]
-    change NormedSpace.exp ℂ
+    change NormedSpace.exp
       ((↑U : Matrix G G ℂ) * Matrix.diagonal (z • D) * (↑(U⁻¹) : Matrix G G ℂ)) = _
     rw [Matrix.exp_units_conj, Matrix.exp_diagonal]
     rfl
@@ -255,7 +263,7 @@ theorem average_tendsto (f : G → ℝ) (hsymm : ∀ x, f x⁻¹ = f x) (g : G) 
   have hlim : Tendsto (fun T : ℝ => (avgProb f T g : ℂ)) atTop (𝓝 S) := by
     have hs : Tendsto (fun T : ℝ =>
         ∑ j, c j * ((∫ t in (0 : ℝ)..T, w j t) / (T : ℂ))) atTop (𝓝 S) :=
-      tendsto_finset_sum _ fun j _ => (hL j).const_mul _
+      tendsto_finsetSum _ fun j _ => (hL j).const_mul _
     refine hs.congr' (Eventually.of_forall fun T => ?_)
     dsimp only
     rw [avgProb, Complex.ofReal_div, ← intervalIntegral.integral_ofReal]
@@ -265,7 +273,7 @@ theorem average_tendsto (f : G → ℝ) (hsymm : ∀ x, f x⁻¹ = f x) (g : G) 
       apply Continuous.intervalIntegrable
       unfold w
       fun_prop
-    rw [intervalIntegral.integral_finset_sum (f := fun j t => c j * w j t) hi,
+    rw [intervalIntegral.integral_finsetSum (f := fun j t => c j * w j t) hi,
       Finset.sum_div]
     refine Finset.sum_congr rfl fun j _ => ?_
     rw [intervalIntegral.integral_const_mul, mul_div_assoc]
@@ -276,7 +284,7 @@ theorem average_tendsto (f : G → ℝ) (hsymm : ∀ x, f x⁻¹ = f x) (g : G) 
 theorem limiting_event (f : G → ℝ) (hsymm : ∀ x, f x⁻¹ = f x) (s : Finset G) :
     Tendsto (fun T : ℝ => ∑ g ∈ s, avgProb f T g) atTop
       (𝓝 (∑ g ∈ s, limitProb f g)) :=
-  tendsto_finset_sum _ fun g _ => average_tendsto f hsymm g
+  tendsto_finsetSum _ fun g _ => average_tendsto f hsymm g
 
 theorem limiting_bound (f : G → ℝ) (hsymm : ∀ x, f x⁻¹ = f x) (s : Finset G) {B : ℝ}
     (h : ∀ t : ℝ, ∑ g ∈ s, ‖amp f t g‖ ^ 2 ≤ B) :
@@ -300,7 +308,7 @@ theorem average_lower (f : G → ℝ) (s : Finset G) {B : ℝ}
     B ≤ ∑ g ∈ s, avgProb f T g := by
   rw [average_event, le_div_iff₀ hT]
   have hcon : Continuous (fun t => ∑ g ∈ s, ‖amp f t g‖ ^ 2) :=
-    continuous_finset_sum _ (fun g _ => (amp_continuous f g).norm.pow 2)
+    continuous_finsetSum _ (fun g _ => (amp_continuous f g).norm.pow 2)
   have m := intervalIntegral.integral_mono_on (μ := volume) hT.le
     (intervalIntegrable_const (c := B)) (hcon.intervalIntegrable _ _) (fun t _ => h t)
   simpa only [intervalIntegral.integral_const, sub_zero, smul_eq_mul, mul_comm T] using m

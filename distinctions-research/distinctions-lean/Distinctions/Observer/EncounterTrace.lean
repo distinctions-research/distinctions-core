@@ -1,7 +1,11 @@
-import Mathlib.Analysis.InnerProductSpace.Projection
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.LinearAlgebra.Trace
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.LinearAlgebra.Trace
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # A fixed subspace constrains an unobserved trace

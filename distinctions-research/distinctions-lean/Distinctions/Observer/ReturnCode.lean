@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnTransfer
-import Distinctions.Observer.ReturnGap
+module
+
+public import Distinctions.Observer.ReturnTransfer
+public import Distinctions.Observer.ReturnGap
+
+@[expose] public section
 
 /-!
 # A prediction code for the one-pass information cost

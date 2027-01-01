@@ -1,4 +1,8 @@
-import SteadyWork
+module
+
+public import SteadyWork
+
+@[expose] public section
 
 /-!
 # Uniform rate over the full tree of trials

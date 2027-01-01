@@ -1,5 +1,9 @@
-import Distinctions.Observer.RallyGasReader
-import Mathlib.Tactic.Ring
+module
+
+public import Distinctions.Observer.RallyGasReader
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # Counting histories without assuming independent returns

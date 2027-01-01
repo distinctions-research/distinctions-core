@@ -1,5 +1,9 @@
-import Distinctions.Observer.FirstCornerFocus
-import Distinctions.Observer.PartnerChange
+module
+
+public import Distinctions.Observer.FirstCornerFocus
+public import Distinctions.Observer.PartnerChange
+
+@[expose] public section
 
 /-!
 # Aligning the singular vectors

@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessTurn
-import Mathlib.Data.Fintype.Card
+module
+
+public import Distinctions.Observer.WitnessTurn
+public import Mathlib.Data.Fintype.Card
+
+@[expose] public section
 
 /-!
 # Why the fourth turn is forced, at every span

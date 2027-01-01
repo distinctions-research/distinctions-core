@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterCyclePriority
-import Distinctions.Observer.EncounterCycleOrbit
+module
+
+public import Distinctions.Observer.EncounterCyclePriority
+public import Distinctions.Observer.EncounterCycleOrbit
+
+@[expose] public section
 
 /-!
 # Naming the successor after a complete failure

@@ -1,4 +1,8 @@
-import Distinctions.Work.Gradient
+module
+
+public import Distinctions.Work.Gradient
+
+@[expose] public section
 
 /-!
 # Separating finitely many translation frequencies

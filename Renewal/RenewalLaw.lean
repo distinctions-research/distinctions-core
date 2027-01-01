@@ -1,5 +1,9 @@
-import Collision
-import Lifetime
+module
+
+public import Collision
+public import Lifetime
+
+@[expose] public section
 
 /-!
 # Transition counts and work in the reversible contact

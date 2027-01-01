@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterEntropyBalance
+module
+
+public import Distinctions.Observer.EncounterEntropyBalance
+
+@[expose] public section
 
 /-!
 # The exact price of a correlated supply

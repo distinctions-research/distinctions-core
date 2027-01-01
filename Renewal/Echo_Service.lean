@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 /- Reversible service with a private reference. The physical transport hypotheses
 are derived in the companion paper. This file treats the binary reductions. -/
 namespace EchoService
@@ -62,8 +66,8 @@ def coeff (m : Nat) (w : Nat → Bool) (j : Nat) :=
 theorem middle_alias (m : Nat) (hm : 4 ≤ m) (w : Nat → Bool) :
     coeff m w 1 = coeff m w (m+1) := by
   unfold coeff
-  rw [if_pos (by omega : 1 ≤ m), if_neg (by omega : ¬(m-1 ≤ 1 ∧ 1 ≤ 2*m-1)),
-    if_neg (by omega : ¬m+1 ≤ m), if_pos (by omega : m-1 ≤ m+1 ∧ m+1 ≤ 2*m-1)]
+  rw [ite_eq_left (by omega : 1 ≤ m), ite_eq_right (by omega : ¬(m-1 ≤ 1 ∧ 1 ≤ 2*m-1)),
+    ite_eq_right (by omega : ¬m+1 ≤ m), ite_eq_left (by omega : m-1 ≤ m+1 ∧ m+1 ≤ 2*m-1)]
   rw [show m+1-(m-1)=2 by omega]
   simp
 
@@ -79,25 +83,25 @@ theorem trivial_kernel (m : Nat) (hm : 4 ≤ m) (w : Nat → Bool)
   have low (t : Nat) (h1 : 1 ≤ t) (h2 : t ≤ m-1) : w t = false := by
     have e := h (t-1) (by omega)
     unfold coeff at e
-    rw [if_pos (by omega : t-1 ≤ m), if_neg (by omega : ¬(m-1 ≤ t-1 ∧ t-1 ≤ 2*m-1)),
+    rw [ite_eq_left (by omega : t-1 ≤ m), ite_eq_right (by omega : ¬(m-1 ≤ t-1 ∧ t-1 ≤ 2*m-1)),
       show t-1+1=t by omega] at e
     simpa using e
   have last : w m = false := by
     have e := h (2*m-1) (by omega)
     unfold coeff at e
-    rw [if_neg (by omega : ¬2*m-1 ≤ m), if_pos (by omega : m-1 ≤ 2*m-1 ∧ 2*m-1 ≤ 2*m-1),
+    rw [ite_eq_right (by omega : ¬2*m-1 ≤ m), ite_eq_left (by omega : m-1 ≤ 2*m-1 ∧ 2*m-1 ≤ 2*m-1),
       show 2*m-1-(m-1)=m by omega] at e
     simpa using e
   by_cases z : i=0
   · have e := h (m-1) (by omega)
     unfold coeff at e
-    rw [if_pos (by omega : m-1 ≤ m), if_pos (by omega : m-1 ≤ m-1 ∧ m-1 ≤ 2*m-1),
+    rw [ite_eq_left (by omega : m-1 ≤ m), ite_eq_left (by omega : m-1 ≤ m-1 ∧ m-1 ≤ 2*m-1),
       show m-1+1=m by omega, last] at e
     simpa [z] using e
   by_cases l : i=m+1
   · have e := h m (by omega)
     unfold coeff at e
-    rw [if_pos (by omega : m ≤ m), if_pos (by omega : m-1 ≤ m ∧ m ≤ 2*m-1),
+    rw [ite_eq_left (by omega : m ≤ m), ite_eq_left (by omega : m-1 ≤ m ∧ m ≤ 2*m-1),
       show m-(m-1)=1 by omega, low 1 (by omega) (by omega)] at e
     simpa [l] using e
   by_cases p : i=m

@@ -1,4 +1,8 @@
-import Distinctions.Blind.Fiber
+module
+
+public import Distinctions.Blind.Fiber
+
+@[expose] public section
 
 /-!
 # Independently repeated blind records

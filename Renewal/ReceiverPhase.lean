@@ -1,5 +1,9 @@
-import VacancyOrbit
-import SharedTurn
+module
+
+public import VacancyOrbit
+public import SharedTurn
+
+@[expose] public section
 
 /-!
 # Two sweeps change every recipient, even without a preferred direction
@@ -17,7 +21,7 @@ def label (n k i : Int) := seen i (state n k i)
 
 theorem residue {n : Int} (period : 4 ∣ n) (t : Int) : (t%n)%4 = t%4 := by
   obtain ⟨d,rfl⟩ := period
-  have h := Int.ediv_add_emod t (4*d)
+  have h := Int.mul_ediv_add_emod t (4*d)
   rw [Int.mul_assoc] at h
   omega
 

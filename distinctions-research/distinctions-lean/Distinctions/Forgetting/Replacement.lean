@@ -1,4 +1,8 @@
-import Distinctions.Core.FiniteProbInfo
+module
+
+public import Distinctions.Core.FiniteProbInfo
+
+@[expose] public section
 
 /-!
 # Conditional replacement and exact data processing

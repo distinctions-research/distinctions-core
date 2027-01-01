@@ -1,6 +1,10 @@
-import Mathlib.Data.Bool.Basic
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Data.Bool.Basic
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # Paired releases suppress optional traffic

@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnCarrierContinuation
-import Mathlib.Tactic.Linarith
+module
+
+public import Distinctions.Observer.ReturnCarrierContinuation
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # A positive six-interval realization

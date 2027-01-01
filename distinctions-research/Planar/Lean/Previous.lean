@@ -1,6 +1,10 @@
-import Comparison
-import QuantUpper
-import Concentration
+module
+
+public import Comparison
+public import QuantUpper
+public import Concentration
+
+@[expose] public section
 
 /-!
 # Reducing the smaller-size comparison to the explicit frame
@@ -65,7 +69,6 @@ theorem critical_previous_bound (q : ℕ) (hq : 3 ≤ q) {k : ℝ}
     · rw [Nat.cast_sub (show 1 ≤ q by omega), Nat.cast_one]
       unfold x
       field_simp
-      ring
     · rw [show x/0.797/2 = x/(2*0.797) by ring]
       exact comparison_combined hx h8
 

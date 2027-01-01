@@ -1,5 +1,9 @@
-import Mathlib.Algebra.Ring.Commute
-import Mathlib.Tactic.Abel
+module
+
+public import Mathlib.Algebra.Ring.Commute
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
 
 /-!
 # Detecting a pair inside its parent family

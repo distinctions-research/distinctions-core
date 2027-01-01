@@ -1,5 +1,9 @@
-import Distinctions.Intertwiner.Generators
-import Distinctions.Dimension.Three
+module
+
+public import Distinctions.Intertwiner.Generators
+public import Distinctions.Dimension.Three
+
+@[expose] public section
 
 /-!
 # The first-wire reduction

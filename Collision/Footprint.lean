@@ -1,4 +1,6 @@
-import Lean
+module
+
+public import Lean
 
 /-!
 Print the transitive dependencies of each project theorem, including generated
@@ -31,7 +33,7 @@ private def ancestors (users : Graph) (a : Name) : NameSet := Id.run do
     for u in users.getD n [] do todo := todo.push u
   return reached
 
-def main (args : List String) : IO Unit := do
+public def main (args : List String) : IO Unit := do
   initSearchPath (← findSysroot)
   if args.isEmpty then throw <| IO.userError "Supply one or more module names"
   let roots := args.toArray.map String.toName
@@ -66,11 +68,13 @@ def main (args : List String) : IO Unit := do
       todo := todo.push d
   let ordered := found.qsort (fun a b => a.toString < b.toString)
   let sets := ordered.map fun a => (a, ancestors users a)
-  let mut audit : CollectAxioms.State := {}
+  let mut audit : NameSet := {}
   for (mod, n) in proofs do
-    audit := (((CollectAxioms.collect n).run env).run audit).2
+    let (axs, _) ← (collectAxioms n : CoreM (Array Name)).toIO
+      { fileName := "<footprint>", fileMap := default } { env }
+    for ax in axs do audit := audit.insert ax
     let used := sets.filterMap fun (a, s) => if s.contains n then some a.toString else none
     IO.println <| Json.compress <| Json.arr #[
       toJson mod.toString, toJson (privateToUserName n).toString, toJson n.toString, toJson used]
-  unless ordered == audit.axioms.qsort (fun a b => a.toString < b.toString) do
+  unless ordered == audit.toList.toArray.qsort (fun a b => a.toString < b.toString) do
     throw <| IO.userError "Footprint disagrees with CollectAxioms"

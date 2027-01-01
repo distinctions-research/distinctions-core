@@ -1,4 +1,8 @@
-import ArrowStrict
+module
+
+public import ArrowStrict
+
+@[expose] public section
 
 /-!
 # The unique dyadic correction at three letters

@@ -1,4 +1,8 @@
-import Distinctions.Work.Modes
+module
+
+public import Distinctions.Work.Modes
+
+@[expose] public section
 
 /-!
 # Synthesis of a returning meter

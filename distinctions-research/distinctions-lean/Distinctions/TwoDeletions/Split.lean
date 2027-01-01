@@ -1,6 +1,10 @@
-import Distinctions.TwoDeletions.Optimum
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Fintype.Sigma
+module
+
+public import Distinctions.TwoDeletions.Optimum
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.Fintype.Sigma
+
+@[expose] public section
 
 /-!
 # Two deletions, pp. 4–5. Splitting the first column

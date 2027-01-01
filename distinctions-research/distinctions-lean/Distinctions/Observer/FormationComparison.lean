@@ -1,6 +1,10 @@
-import Distinctions.Observer.FormationRead
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Module
+module
+
+public import Distinctions.Observer.FormationRead
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-!
 # The most frequent conclusive exclusion by separated readers

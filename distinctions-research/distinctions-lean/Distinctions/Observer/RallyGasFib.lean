@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyGasCount
+module
+
+public import Distinctions.Observer.RallyGasCount
+
+@[expose] public section
 
 /-! # Fibonacci counts for the ordinary and exceptional launches -/
 

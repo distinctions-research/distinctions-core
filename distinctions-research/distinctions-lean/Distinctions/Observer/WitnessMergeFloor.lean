@@ -1,6 +1,10 @@
-import Distinctions.Observer.WitnessMergeShield
-import Distinctions.Observer.WitnessMergeToll
-import Mathlib.Data.Fintype.Prod
+module
+
+public import Distinctions.Observer.WitnessMergeShield
+public import Distinctions.Observer.WitnessMergeToll
+public import Mathlib.Data.Fintype.Prod
+
+@[expose] public section
 
 /-!
 # A three-date floor for seven letters

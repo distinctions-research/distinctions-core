@@ -1,5 +1,9 @@
-import Recharge
-import WorkRate
+module
+
+public import Recharge
+public import WorkRate
+
+@[expose] public section
 
 /-!
 # Charging a target on earlier contacts

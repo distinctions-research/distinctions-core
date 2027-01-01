@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- Finite and counting reductions. Hilbert space rank, trace estimates,
    and the optimization over coherent instruments are in the paper. -/

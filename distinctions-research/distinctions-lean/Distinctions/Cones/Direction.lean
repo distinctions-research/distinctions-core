@@ -1,4 +1,8 @@
-import Distinctions.Physics.Swaps
+module
+
+public import Distinctions.Physics.Swaps
+
+@[expose] public section
 
 /-!
 # One gate, two directions (Signals and cones, §§2–3)

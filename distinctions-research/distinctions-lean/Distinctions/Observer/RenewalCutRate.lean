@@ -1,4 +1,8 @@
-import Distinctions.Observer.RenewalCut
+module
+
+public import Distinctions.Observer.RenewalCut
+
+@[expose] public section
 
 /-!
 # Capacity at repeated cuts

@@ -1,8 +1,12 @@
-import Distinctions.Probe.RemoteKernel
-import Mathlib.Topology.Instances.Rat
-import Mathlib.Topology.Sequences
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.FunProp
+module
+
+public import Distinctions.Probe.RemoteKernel
+public import Mathlib.Topology.Instances.Rat
+public import Mathlib.Topology.Sequences
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.FunProp
+
+@[expose] public section
 
 /-!
 # Passing from integer pulse tests in §7 to the §23–24 bounds

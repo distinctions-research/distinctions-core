@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterAngularCycle
+module
+
+public import Distinctions.Observer.EncounterAngularCycle
+
+@[expose] public section
 
 /-!
 # Delivery at a pair of independently prepared routes

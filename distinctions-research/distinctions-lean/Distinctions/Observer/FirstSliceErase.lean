@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstSlice
+module
+
+public import Distinctions.Observer.FirstSlice
+
+@[expose] public section
 
 /-!
 # Reading joint erasure as a Gram identity

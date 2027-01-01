@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ShuffleWalk.Palomar.gerhardt_watrous",
+    "ShuffleWalk.Palomar.best_time",
+    "ShuffleWalk.Palomar.every_horizon"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

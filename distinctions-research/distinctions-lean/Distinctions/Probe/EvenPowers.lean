@@ -1,4 +1,8 @@
-import Distinctions.Probe.Spectrum
+module
+
+public import Distinctions.Probe.Spectrum
+
+@[expose] public section
 
 /-!
 # Exact coordinates for even insertions

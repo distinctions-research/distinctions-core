@@ -1,5 +1,9 @@
-import Distinctions.Cones.Cut
-import Distinctions.Physics.SpeedHelstrom
+module
+
+public import Distinctions.Cones.Cut
+public import Distinctions.Physics.SpeedHelstrom
+
+@[expose] public section
 
 /-!
 # A difference of phase rotations

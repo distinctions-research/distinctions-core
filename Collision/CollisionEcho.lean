@@ -1,4 +1,10 @@
-import CollisionAmplify
+module
+
+public import CollisionAmplify
+
+@[expose] public section
+
+set_option backward.isDefEq.respectTransparency false
 
 /-!
 # An echo from a three-site basis seed
@@ -48,8 +54,8 @@ theorem parity (a b : Bool) : (a ^^ b) = true ↔ ¬(a = true ↔ b = true) := b
 
 theorem first (n : Nat) (hn : 3 ≤ n) : move n (seed n) = shape n 0 := by
   have eq : n-1+1 = n := by omega
-  simp only [move,seed,shape,succ,pred,eq,if_true,if_neg (show 1 ≠ 0 by omega),
-    if_neg (show 0 ≠ n by omega), Pattern.mk.injEq, true_and]
+  simp only [move,seed,shape,succ,pred,eq,ite_true,ite_eq_right (show 1 ≠ 0 by omega),
+    ite_eq_right (show 0 ≠ n by omega), Pattern.mk.injEq, true_and]
   funext i
   rw [Bool.eq_iff_iff]
   simp only [parity,decide_eq_true_iff]
@@ -67,7 +73,7 @@ theorem motion (n t : Nat) (ht : t < n) :
   have c : (move n (shape n t)).m = (shape n (t+1)).m := by
     funext i
     rw [Bool.eq_iff_iff]
-    simp only [move,shape,parity,decide_eq_true_iff,if_neg (show t ≠ n by omega)]
+    simp only [move,shape,parity,decide_eq_true_iff,ite_eq_right (show t ≠ n by omega)]
     split <;> omega
   unfold move
   rw [a,b]
@@ -149,9 +155,9 @@ theorem uniform (n t i : Nat) (hn : 3 ≤ n) (ht : t ≤ n) (hi : i < n) :
     cases h : bond n (shape n t) i <;> simp_all
   simp only [bond,shape,succ,parity,decide_eq_true_iff]
   by_cases endp : i+1 = n
-  · simp only [if_pos endp]
+  · simp only [ite_eq_left endp]
     split <;> split <;> simp only [true_or, iff_true] <;> omega
-  · simp only [if_neg endp]
+  · simp only [ite_eq_right endp]
     split <;> split <;> omega
 
 structure State where
@@ -186,7 +192,7 @@ theorem lap (n t : Nat) (hn : 3 ≤ n) (s : Bool) (lt : t < n) :
       rw [meet n (t+1) (by omega)]
       omega
     rw [run,ih (by omega)]
-    simp only [tick,motion n t (by omega),if_neg away]
+    simp only [tick,motion n t (by omega),ite_eq_right away]
 
 theorem readback (n : Nat) (hn : 3 ≤ n) (s : Bool) :
     run n (n+1) (initial n s) = ⟨shape n 0,result s,2⟩ := by
@@ -195,7 +201,7 @@ theorem readback (n : Nat) (hn : 3 ≤ n) (s : Bool) :
   rw [eq] at last
   have hit0 := (meet n 0 (by omega)).mpr (.inl rfl)
   rw [run,last]
-  simp only [tick,motion n (n-1) (by omega),eq,close n hn,if_pos hit0,decode]
+  simp only [tick,motion n (n-1) (by omega),eq,close n hn,ite_eq_left hit0,decode]
 
 theorem peak (d : Nat) (hd : 0 < d) (s : Bool) :
     let a := run (2*d+1) (d+2) (initial (2*d+1) s)
@@ -248,7 +254,7 @@ theorem coast (n t : Nat) (s : Bool) (lt : t < n) :
       rw [meet n (t+1) (by omega)]
       omega
     rw [run,ih (by omega)]
-    simp only [tick,motion n t (by omega),if_neg away]
+    simp only [tick,motion n t (by omega),ite_eq_right away]
 
 theorem add_time (n a b : Nat) (x : State) : run n (a+b) x = run n b (run n a x) := by
   induction b with

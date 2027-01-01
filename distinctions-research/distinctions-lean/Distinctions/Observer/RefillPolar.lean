@@ -1,4 +1,8 @@
-import Distinctions.Observer.RefillPair
+module
+
+public import Distinctions.Observer.RefillPair
+
+@[expose] public section
 
 /-!
 # Reaching the two-port bound

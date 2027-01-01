@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnInfo
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+module
+
+public import Distinctions.Observer.ReturnInfo
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+
+@[expose] public section
 
 /-!
 # Repeated independent cells

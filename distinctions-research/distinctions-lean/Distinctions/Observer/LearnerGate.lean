@@ -1,9 +1,13 @@
-import Distinctions.Observer.Scheduled
-import Mathlib.Logic.Equiv.Fintype
-import Mathlib.Data.Fintype.Vector
-import Mathlib.Data.Fintype.Sigma
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.Option
+module
+
+public import Distinctions.Observer.Scheduled
+public import Mathlib.Logic.Equiv.Fintype
+public import Mathlib.Data.Fintype.Vector
+public import Mathlib.Data.Fintype.Sigma
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.Option
+
+@[expose] public section
 
 /-!
 # Compiling a repair schedule into one reversible gate

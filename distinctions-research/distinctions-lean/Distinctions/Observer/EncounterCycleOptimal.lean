@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterCycleWitness
+module
+
+public import Distinctions.Observer.EncounterCycleWitness
+
+@[expose] public section
 
 /-!
 # A converse for arbitrary copy permutations with label return

@@ -1,7 +1,11 @@
-import Mathlib.LinearAlgebra.Dimension.Constructions
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Data.Real.Basic
+module
+
+public import Mathlib.LinearAlgebra.Dimension.Constructions
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Data.Real.Basic
+
+@[expose] public section
 
 /-!
 # The span of a family of nearly matching Bell strings

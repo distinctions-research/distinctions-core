@@ -1,8 +1,12 @@
-import Mathlib.GroupTheory.Perm.Cycle.Factors
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Data.Finset.SymmDiff
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.GroupTheory.Perm.Cycle.Factors
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Data.Finset.SymmDiff
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # A cycle indicator from one-dimensional characters
@@ -33,7 +37,7 @@ def stab (B : Finset A) : Subgroup (Perm A) where
   mul_mem' := fun {_ _} hp hq x => (hq x).trans (hp _)
   inv_mem' := by
     intro p hp x
-    simpa only [apply_inv_self] using (hp (p⁻¹ x)).symm
+    simpa using (hp (p⁻¹ x)).symm
 
 theorem mem_stab {B : Finset A} {p : Perm A} :
     p ∈ stab B ↔ ∀ x, x ∈ B ↔ p x ∈ B := Iff.rfl
@@ -41,8 +45,8 @@ theorem mem_stab {B : Finset A} {p : Perm A} :
 variable [DecidableEq A]
 
 /-- Restrict to B, extending by the identity on the other letters. -/
-private def part (B : Finset A) (p : stab B) : Perm A :=
-  ofSubtype (p.val.subtypePerm (p := fun x => x ∈ B) (mem_stab.mp p.property))
+def part (B : Finset A) (p : stab B) : Perm A :=
+  ofSubtype (p.val.subtypePerm (p := fun x => x ∈ B) (fun x => (mem_stab.mp p.property x).symm))
 
 private theorem part_apply (B : Finset A) (p : stab B) (x : A) :
     part B p x = if x ∈ B then p.val x else x := by
@@ -56,8 +60,8 @@ private theorem part_mul (B : Finset A) (p q : stab B) :
   ext x
   rw [mul_apply, part_apply, part_apply, part_apply]
   by_cases hx : x ∈ B
-  · simp only [hx, if_true, (mem_stab.mp q.property x).mp hx, Subgroup.coe_mul, mul_apply]
-  · simp only [if_neg hx]
+  · simp only [hx, ite_true, (mem_stab.mp q.property x).mp hx, Subgroup.coe_mul, mul_apply]
+  · simp only [ite_eq_right hx]
 
 variable [Fintype A]
 
@@ -94,7 +98,7 @@ private theorem term_union {p : Perm A} {B C : Finset A} (hp : p ∈ stab B)
     · have hc : p x ∉ B := (mem_stab.mp hp x).not.mp (Finset.disjoint_left.mp hd.symm hx)
       simp [hx,hc]
     · simp [hx]
-  simp only [term, dif_pos hp, dif_pos hq, dif_pos hu, Finset.card_union_of_disjoint hd, pow_add]
+  simp only [term, dite_eq_left hp, dite_eq_left hq, dite_eq_left hu, Finset.card_union_of_disjoint hd, pow_add]
   have hsign : stabSign (B ∪ C) ⟨p,hu⟩ = stabSign B ⟨p,hp⟩ * stabSign C ⟨p,hq⟩ := by
     simp [stabSign,hi]
   rw [hsign]
@@ -113,7 +117,7 @@ private theorem term_orb (p : Perm A) (b : A) : term p (orb p b) = -1 := by
     ext x
     rw [part_apply, cycleOf_apply]
     simp [mem_orb]
-  rw [term, dif_pos (orb_stable p b)]
+  rw [term, dite_eq_left (orb_stable p b)]
   change (-1 : ℂ) ^ (orb p b).card * ((sign (part _ _) : ℤ) : ℂ) = -1
   rw [hi]
   by_cases h : p b = b
@@ -122,12 +126,12 @@ private theorem term_orb (p : Perm A) (b : A) : term p (orb p b) = -1 := by
       rw [mem_orb, Finset.mem_singleton]
       exact ⟨fun hx => (hx.eq_of_left h).symm, fun hx => hx.symm.sameCycle p⟩
     simp [hs, (cycleOf_eq_one_iff p).mpr h]
-  · have hs : (p.cycleOf b).support = orb p b := by
+  · have hs : (p.cycleOf b).supportFinset = orb p b := by
       ext x
-      rw [mem_support_cycleOf_iff' h, mem_orb]
+      rw [mem_supportFinset_cycleOf_iff' h, mem_orb]
     rw [(isCycle_cycleOf p h).sign, hs]
     simp only [Units.val_neg, Units.val_pow_eq_pow_val, Units.val_one,
-      Int.cast_neg, Int.cast_pow, Int.cast_one, mul_neg, ← mul_pow, neg_mul_neg, one_mul, one_pow, mul_one, neg_neg]
+      Int.cast_neg, Int.cast_pow, Int.cast_one, mul_neg, ← mul_pow, one_pow, mul_one, neg_neg]
 
 private theorem stab_toggle {p : Perm A} {B : Finset A} (hp : p ∈ stab B) (b : A) :
     p ∈ stab (B ∆ orb p b) := by
@@ -162,19 +166,19 @@ private theorem cycle_indicator_aux (a : A) (p : Perm A) :
     (if ∀ b, p.SameCycle a b then (1 : ℂ) else 0) =
     ∑ B : Finset A, if a ∈ B then 0 else term p B := by
   by_cases h : ∀ b, p.SameCycle a b
-  · rw [if_pos h, Finset.sum_eq_single (∅ : Finset A)]
+  · rw [ite_eq_left h, Finset.sum_eq_single (∅ : Finset A)]
     · simp [term_empty]
     · intro B _ hn
       by_cases ha : a ∈ B
       · simp [ha]
       · have hp : p ∉ stab B := by
           intro hp
-          obtain ⟨b,hb⟩ := Finset.nonempty_iff_ne_empty.mpr hn
+          obtain ⟨b,hb⟩ := Finset.ne_empty_iff_nonempty.mp hn
           obtain ⟨n,rfl⟩ := h b
           exact ha ((mem_stab.mp ((stab B).zpow_mem hp n) a).mpr hb)
         simp [ha,term,hp]
     · simp
-  · rw [if_neg h]
+  · rw [ite_eq_right h]
     obtain ⟨b,hb⟩ := not_forall.mp h
     have ho : a ∉ orb p b := fun e => hb (mem_orb.mp e).symm
     symm
@@ -211,7 +215,7 @@ theorem cycle_indicator_sum (a : A) (f : Perm A → ℂ) :
       refine Finset.sum_congr rfl fun B _ => ?_
       by_cases ha : a ∈ B
       · simp [ha]
-      simp only [if_neg ha]
+      simp only [ite_eq_right ha]
       rw [Finset.mul_sum]
       symm
       apply Fintype.sum_of_injective (fun p : stab B => p.val) Subtype.val_injective

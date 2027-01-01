@@ -1,8 +1,12 @@
-import Distinctions.TwoDeletions.Exact
-import Mathlib.Analysis.InnerProductSpace.Dual
-import Mathlib.Analysis.InnerProductSpace.Projection
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Analysis.Convex.Topology
+module
+
+public import Distinctions.TwoDeletions.Exact
+public import Mathlib.Analysis.InnerProductSpace.Dual
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Analysis.Convex.Topology
+
+@[expose] public section
 
 /-!
 # Two deletions, p. 2. From hulls after erasures to the directional definition

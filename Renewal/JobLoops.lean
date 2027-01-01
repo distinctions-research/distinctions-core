@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Finite ambiguity of repeated loop tests
@@ -64,7 +68,7 @@ theorem triangular {a b : Hist} {r : Nat} : sameTests a b r ↔ agree a b r := b
         change block 0 (f a) (i+1) = block 0 (f b) (i+1) at eq
         rw [block,block,prev,Nat.zero_add] at eq
         have z := Nat.add_left_cancel eq
-        exact Nat.mul_left_cancel lo (by simpa only [f,if_pos (Nat.dvd_refl _)] using z)
+        exact Nat.mul_left_cancel lo (by simpa only [f,ite_eq_left (Nat.dvd_refl _)] using z)
   · intro h j _ hi
     apply block_eq
     intro i x y
@@ -175,7 +179,7 @@ theorem pack_total (base : Hist) (r p k : Nat) :
   apply congrArg (· + width r p * k)
   apply block_eq
   intro i _ v
-  simp only [pack,if_pos (show i ≤ r by omega)]
+  simp only [pack,ite_eq_left (show i ≤ r by omega)]
 
 /-- Arbitrary shared short cycles. For every multiple of o e residual
 words the two packs attain the bound exactly. -/

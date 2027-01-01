@@ -1,4 +1,8 @@
-import LegacyMode
+module
+
+public import LegacyMode
+
+@[expose] public section
 
 /-!
 # A limit using the opening alone

@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Which prior encounters can be ordered from one present cut?
@@ -141,8 +145,8 @@ inductive Reads : List A → List A → Prop where
   | skip {x xs w} : x ∉ xs → Reads xs w → Reads xs (x::w)
 
 inductive Path (o : Order A) : Cut A → List A → Prop where
-  | stop (s) : Ideal o s → Path o s []
-  | step (s x) {w} : Ideal o s → Path o (flip s x) w → Path o s (x::w)
+  | stop (s : Cut A) : Ideal o s → Path o s []
+  | step (s : Cut A) (x : A) {w : List A} : Ideal o s → Path o (flip s x) w → Path o s (x::w)
 
 theorem start {w} (h : Path o s w) : Ideal o s := by
   cases h with

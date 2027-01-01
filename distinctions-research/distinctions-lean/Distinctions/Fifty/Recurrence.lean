@@ -1,4 +1,8 @@
-import Distinctions.Fifty.Random
+module
+
+public import Distinctions.Fifty.Random
+
+@[expose] public section
 
 /-!
 # The elimination recurrence (1)

@@ -1,5 +1,9 @@
-import Distinctions.Observer.FirstDecisionSite
-import Distinctions.Physics.Tensor
+module
+
+public import Distinctions.Observer.FirstDecisionSite
+public import Distinctions.Physics.Tensor
+
+@[expose] public section
 
 /-!
 # Changing the coordinates of a common reader

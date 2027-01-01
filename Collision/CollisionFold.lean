@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Folding a repeated bit on a path
@@ -122,15 +126,15 @@ theorem advance (t k : Nat) (hk : k + 1 < t) (b : Bool) :
     step t k (front t k b) = front t (k+1) b := by
   have h : k < t := by omega
   funext i
-  simp only [step, layer, dif_pos h, if_pos hk, List.foldr, cnot,
+  simp only [step, layer, dite_eq_left h, ite_eq_left hk, List.foldr, cnot,
     left, right, front, Fin.ext_iff]
   have h₁ : k ≠ 2*t - 1 - k := by omega
   have h₂ : k + 1 ≠ 2*t - 1 - k := by omega
-  simp only [if_neg h₁, if_neg h₂]
+  simp only [ite_eq_right h₁, ite_eq_right h₂]
   split
-  · rw [if_pos (by omega), if_pos (by omega), if_neg (by omega), Bool.xor_self]
+  · rw [ite_eq_left (by omega), ite_eq_left (by omega), ite_eq_right (by omega), Bool.xor_self]
   · split
-    · rw [if_pos (by omega), if_pos (by omega), if_neg (by omega), Bool.xor_self]
+    · rw [ite_eq_left (by omega), ite_eq_left (by omega), ite_eq_right (by omega), Bool.xor_self]
     · congr 1
       exact propext (by omega)
 
@@ -147,10 +151,10 @@ theorem last (t k : Nat) (hk : k + 1 = t) (b : Bool) :
   have h : k < t := by omega
   have hn : ¬ k + 1 < t := by omega
   funext i
-  simp only [step, layer, dif_pos h, if_neg hn, List.foldr, cnot,
+  simp only [step, layer, dite_eq_left h, ite_eq_right hn, List.foldr, cnot,
     left, front, single, Fin.ext_iff]
   split
-  · rw [if_pos (by omega), if_pos (by omega), if_neg (by omega), Bool.xor_self]
+  · rw [ite_eq_left (by omega), ite_eq_left (by omega), ite_eq_right (by omega), Bool.xor_self]
   · congr 1
     exact propext (by omega)
 

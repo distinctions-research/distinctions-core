@@ -1,4 +1,8 @@
-import Distinctions.Physics.Swaps
+module
+
+public import Distinctions.Physics.Swaps
+
+@[expose] public section
 
 /-!
 # The three-spin encoding and a six-spin Bell experiment

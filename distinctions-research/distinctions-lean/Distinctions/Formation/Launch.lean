@@ -1,5 +1,9 @@
-import Distinctions.Formation.Barriers
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import Distinctions.Formation.Barriers
+public import Mathlib.Topology.Order.IntermediateValue
+
+@[expose] public section
 
 /-!
 # Comparing the critical orbit to the two barriers

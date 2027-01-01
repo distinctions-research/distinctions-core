@@ -1,4 +1,8 @@
-import Distinctions.Observer.FormationConfidence
+module
+
+public import Distinctions.Observer.FormationConfidence
+
+@[expose] public section
 
 /-!
 # Two spectral bounds for the shared pair

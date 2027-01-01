@@ -1,5 +1,9 @@
-import Distinctions.Comparison.TwoMoves
-import Mathlib.Analysis.InnerProductSpace.Basic
+module
+
+public import Distinctions.Comparison.TwoMoves
+public import Mathlib.Analysis.InnerProductSpace.Basic
+
+@[expose] public section
 
 /-!
 # From orthogonal controls to a physical extension

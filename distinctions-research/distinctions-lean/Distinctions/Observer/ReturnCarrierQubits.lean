@@ -1,6 +1,10 @@
-import Distinctions.Observer.ReturnCarrierPhase
-import Mathlib.Analysis.Normed.Operator.Banach
-import Mathlib.Tactic.Abel
+module
+
+public import Distinctions.Observer.ReturnCarrierPhase
+public import Mathlib.Analysis.Normed.Operator.Banach
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
 
 /-!
 # All three occupied qubits

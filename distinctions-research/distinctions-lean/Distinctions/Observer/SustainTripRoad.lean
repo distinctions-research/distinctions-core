@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainTripReturn
+module
+
+public import Distinctions.Observer.SustainTripReturn
+
+@[expose] public section
 
 /-!
 # Follow one job through all 4d flights

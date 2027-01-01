@@ -1,4 +1,8 @@
-import PacketBudget
+module
+
+public import PacketBudget
+
+@[expose] public section
 
 /-!
 # Repeated readouts without independent-trial assumptions

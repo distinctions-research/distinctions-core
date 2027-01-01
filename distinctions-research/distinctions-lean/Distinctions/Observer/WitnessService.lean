@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessDual
-import Distinctions.Observer.WitnessOrientation
+module
+
+public import Distinctions.Observer.WitnessDual
+public import Distinctions.Observer.WitnessOrientation
+
+@[expose] public section
 
 /-!
 # From surviving questions to the dimension test

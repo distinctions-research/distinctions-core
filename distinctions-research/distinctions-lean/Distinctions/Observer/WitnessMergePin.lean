@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessMergePhases
+module
+
+public import Distinctions.Observer.WitnessMergePhases
+
+@[expose] public section
 
 /-!
 # Isolated failures cannot leave their sites in the compiled law

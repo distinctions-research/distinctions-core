@@ -1,4 +1,8 @@
-import Distinctions.Dimension.Bloch
+module
+
+public import Distinctions.Dimension.Bloch
+
+@[expose] public section
 
 /-!
 # Directional tomography of a two-mode principal symbol

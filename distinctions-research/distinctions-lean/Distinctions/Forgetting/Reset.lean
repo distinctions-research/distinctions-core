@@ -1,4 +1,8 @@
-import Distinctions.Forgetting.Transport
+module
+
+public import Distinctions.Forgetting.Transport
+
+@[expose] public section
 
 /-!
 # Stochastic steps followed by conditional replacement

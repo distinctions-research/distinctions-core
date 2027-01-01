@@ -1,4 +1,8 @@
-import QuantUpper
+module
+
+public import QuantUpper
+
+@[expose] public section
 
 /-!
 # A logarithmic refinement of the explicit comparison
@@ -26,7 +30,6 @@ private theorem loss_bound {z L D : ℝ} (hz : 0 < z) (hz1 : z ≤ 1)
   apply (inv_le_iff_one_le_mul₀ (Real.exp_pos _)).mpr
   refine le_trans ?_ (mul_le_mul_of_nonneg_left (Real.add_one_le_exp _) hk)
   field_simp
-  apply (le_div_iff₀ (by positivity)).mpr
   nlinarith only [mul_nonneg (neg_nonneg.mpr hn) (sub_nonneg.mpr hl)]
 
 private theorem comparison_at_log_bound (t : ℝ) (ht : 2 ≤ t)
@@ -78,7 +81,6 @@ private theorem comparison_at_log_bound (t : ℝ) (ht : 2 ≤ t)
     linarith only [h']
   refine lt_of_le_of_lt (add_le_add ha hcost) ?_
   field_simp
-  apply (div_lt_iff₀ (by positivity)).mpr
   linarith only [hd,hlog]
 
 theorem critical_log_bound (q : ℕ) (hq : 1 ≤ q) :
@@ -96,7 +98,7 @@ theorem critical_log_bound (q : ℕ) (hq : 1 ≤ q) :
     linarith [Real.log_pos (show 1 < t by linarith)]
   have hp : 0 < 2-1/D := sub_pos.mpr ((div_lt_iff₀ (by linarith)).mpr (by linarith))
   obtain ⟨x,y,hu,he⟩ := symmetric_configuration q (2-1/D) (1/t) (Real.sqrt ((t-1)/(2*t)))
-    (by positivity) (Real.sqrt_nonneg _) (by rw [Real.sq_sqrt hb.le]; field_simp; ring_nf; simp)
+    (by positivity) (Real.sqrt_nonneg _) (by rw [Real.sq_sqrt hb.le]; field_simp)
   apply critical_lt_of_better hp x y hu
   have h := comparison_at_log_bound t ht D rfl
   rw [he]

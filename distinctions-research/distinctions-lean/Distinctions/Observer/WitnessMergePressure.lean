@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessMergeRates
-import Distinctions.Observer.WitnessMergePhases
+module
+
+public import Distinctions.Observer.WitnessMergeRates
+public import Distinctions.Observer.WitnessMergePhases
+
+@[expose] public section
 
 /-!
 # A price at every binary step

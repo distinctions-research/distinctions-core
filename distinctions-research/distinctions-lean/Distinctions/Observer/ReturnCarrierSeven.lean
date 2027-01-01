@@ -1,6 +1,10 @@
-import Distinctions.Observer.ReturnCarrierReadout
-import Mathlib.Data.Fintype.Pigeonhole
-import Mathlib.Tactic.DeriveFintype
+module
+
+public import Distinctions.Observer.ReturnCarrierReadout
+public import Mathlib.Data.Fintype.Pigeonhole
+public import Mathlib.Tactic.DeriveFintype
+
+@[expose] public section
 
 /-!
 # Seven offsets suffice

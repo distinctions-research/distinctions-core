@@ -1,4 +1,8 @@
-import Distinctions.Radiation.Shell
+module
+
+public import Distinctions.Radiation.Shell
+
+@[expose] public section
 
 /-!
 # A single Fourier-space pulse on all shells

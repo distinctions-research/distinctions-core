@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 /- Finite orbit core of the inspection theorem. A binary status read along
    the orbit of the step is complemented after L steps. The matrix reduction
    giving the orbits and their multiplicities is a separate written proof. -/

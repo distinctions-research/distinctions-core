@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterOrder
+module
+
+public import Distinctions.Observer.EncounterOrder
+
+@[expose] public section
 
 /-!
 # Keep the sign of the rounding error

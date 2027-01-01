@@ -1,4 +1,8 @@
-import Distinctions.TwoDeletions.SmallDimensions
+module
+
+public import Distinctions.TwoDeletions.SmallDimensions
+
+@[expose] public section
 
 /-!
 # A universal cubic upper bound without the residual estimate

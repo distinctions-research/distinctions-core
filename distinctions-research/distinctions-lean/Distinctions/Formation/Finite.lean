@@ -1,6 +1,10 @@
-import Mathlib.Data.Fintype.Basic
-import Mathlib.Data.Rat.Defs
-import Mathlib.Data.List.Nodup
+module
+
+public import Mathlib.Data.Fintype.Basic
+public import Mathlib.Data.Rat.Defs
+public import Mathlib.Data.List.Nodup
+
+@[expose] public section
 
 /-!
 # The four-slot extinction-time certificate

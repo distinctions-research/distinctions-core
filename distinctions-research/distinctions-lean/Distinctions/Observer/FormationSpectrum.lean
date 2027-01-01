@@ -1,4 +1,8 @@
-import Distinctions.Observer.Formation
+module
+
+public import Distinctions.Observer.Formation
+
+@[expose] public section
 
 /-!
 # Two spectral bases and the cost of a small drop

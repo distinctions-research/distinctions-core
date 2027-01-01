@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterTrafficHistory
+module
+
+public import Distinctions.Observer.EncounterTrafficHistory
+
+@[expose] public section
 
 /-!
 # First encounters in both traffic rules

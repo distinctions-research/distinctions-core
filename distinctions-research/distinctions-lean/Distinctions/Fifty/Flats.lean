@@ -1,4 +1,9 @@
-import Distinctions.Fifty.Data
+module
+
+public import Distinctions.Fifty.Data
+
+@[expose] public section
+
 /-! # All two-test intersections on the hard table
 
 Each row block uses a separate kernel reduction to keep memory bounded.

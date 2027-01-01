@@ -1,4 +1,8 @@
-import Distinctions.Observer.RenewalDeadline
+module
+
+public import Distinctions.Observer.RenewalDeadline
+
+@[expose] public section
 
 /-!
 # Reading the trits in a moving row

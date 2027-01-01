@@ -1,4 +1,8 @@
-import R67Continuation
+module
+
+public import R67Continuation
+
+@[expose] public section
 namespace R67
 
 /-- Permanent edge changes have one common black input. -/

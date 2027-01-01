@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 /-!
 # The last bit, §§13.2 and 16. Exact operator obstruction.
 

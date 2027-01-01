@@ -1,12 +1,35 @@
-name = "quantumWalk"
+name = "DistinctionsGerhardtWatrous"
 version = "1.0.0"
-defaultTargets = ["QuantumShuffle"]
+defaultTargets = ["Challenge", "Solution"]
 
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
-rev = "v4.19.0"
+rev = "v4.37.1"
 
 [[lean_lib]]
-name = "QuantumShuffle"
-roots = ["Indicator", "Projection", "CycleBound", "Packets", "UniformTable", "UniformCount", "Factorial", "Evolution", "Distance", "Alternating", "Tail", "Sharp", "WalkMass", "Comparison", "Separation", "QuantumShuffle"]
+name = "DistinctionsGerhardtWatrousProofs"
+roots = [
+  "Alternating",
+  "Comparison",
+  "CycleBound",
+  "Distance",
+  "Evolution",
+  "Factorial",
+  "Indicator",
+  "Packets",
+  "Projection",
+  "QuantumShuffle",
+  "Separation",
+  "Sharp",
+  "Tail",
+  "UniformCount",
+  "UniformTable",
+  "WalkMass",
+]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

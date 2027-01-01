@@ -1,6 +1,10 @@
-import Distinctions.Blind.Doublet
-import Distinctions.Blind.Archive
-import Mathlib.Analysis.SpecialFunctions.Complex.Log
+module
+
+public import Distinctions.Blind.Doublet
+public import Distinctions.Blind.Archive
+public import Mathlib.Analysis.SpecialFunctions.Complex.Log
+
+@[expose] public section
 
 /-!
 # The qubit doublet chart and its repeated overlap

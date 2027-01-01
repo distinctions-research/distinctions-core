@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterCycleSpin
+module
+
+public import Distinctions.Observer.EncounterCycleSpin
+
+@[expose] public section
 
 /-!
 # The exact boundary between sufficient and deficient rank

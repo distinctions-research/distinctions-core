@@ -1,5 +1,9 @@
-import EntropyFrame
-import Moments
+module
+
+public import EntropyFrame
+public import Moments
+
+@[expose] public section
 
 /-! Apply the planar moment bounds to entropy, first keeping log 2, then
 using rational coefficients to certify the concentration inequalities. -/

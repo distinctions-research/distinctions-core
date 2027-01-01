@@ -1,5 +1,9 @@
-import Distinctions.Observer.LearnerQuantum
-import Mathlib.Data.Matrix.Basic
+module
+
+public import Distinctions.Observer.LearnerQuantum
+public import Mathlib.Data.Matrix.Basic
+
+@[expose] public section
 
 /-!
 # Every forbidden output has zero amplitude

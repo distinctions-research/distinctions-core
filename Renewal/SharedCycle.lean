@@ -1,4 +1,8 @@
-import SharedStreams
+module
+
+public import SharedStreams
+
+@[expose] public section
 
 /-!
 # Period of the complete projected display on a ring

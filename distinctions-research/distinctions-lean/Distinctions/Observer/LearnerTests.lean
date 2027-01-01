@@ -1,4 +1,8 @@
-import Distinctions.Observer.LearnerLines
+module
+
+public import Distinctions.Observer.LearnerLines
+
+@[expose] public section
 
 /-!
 # Clean recovery and erasure on each occupied line

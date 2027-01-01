@@ -1,7 +1,11 @@
-import Mathlib.Analysis.Normed.Module.Basic
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.Tactic.Abel
-import Mathlib.Tactic.NormNum
+module
+
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.Algebra.Polynomial.Roots
+public import Mathlib.Tactic.Abel
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 /-!
 # Retarded uniqueness modulo contact

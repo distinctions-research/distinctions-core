@@ -1,9 +1,13 @@
-import Mathlib.Data.Complex.Exponential
-import Mathlib.Data.Nat.Choose.Basic
-import Mathlib.Data.Nat.Choose.Sum
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Analysis.Complex.Exponential
+public import Mathlib.Data.Nat.Choose.Basic
+public import Mathlib.Data.Nat.Choose.Sum
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # Explicit cycle tails
@@ -30,7 +34,7 @@ private theorem exp_one_le_three : Real.exp 1 ≤ 3 := by
 
 /-- Keeping just the kth term of exp(k) gives k^k ≤ 3^k k!. -/
 private theorem factorial_lower (k : ℕ) : k^k ≤ 3^k * k ! := by
-  have e : Real.exp k = Real.exp 1 ^ k := by simpa using Real.exp_nat_mul 1 k
+  have e : Real.exp k = Real.exp 1 ^ k := by simpa only [mul_one] using Real.exp_natCast_mul k 1
   have h := Real.pow_div_factorial_le_exp (k : ℝ) (Nat.cast_nonneg k) k
   rw [e, div_le_iff₀ (Nat.cast_pos.mpr (factorial_pos k))] at h
   have h' := h.trans (mul_le_mul_of_nonneg_right

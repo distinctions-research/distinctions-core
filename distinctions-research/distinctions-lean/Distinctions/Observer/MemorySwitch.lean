@@ -1,6 +1,10 @@
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # Two history contacts and an outside job

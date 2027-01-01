@@ -1,5 +1,9 @@
-import Distinctions.Observer.FormationComparison
-import Distinctions.Observer.FormationExchangeTrace
+module
+
+public import Distinctions.Observer.FormationComparison
+public import Distinctions.Observer.FormationExchangeTrace
+
+@[expose] public section
 
 /-!
 # A local optimum for excluding exactly one parent

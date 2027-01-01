@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnInfo
-import Distinctions.Observer.ReturnArrow
+module
+
+public import Distinctions.Observer.ReturnInfo
+public import Distinctions.Observer.ReturnArrow
+
+@[expose] public section
 
 /-!
 # One experiment, two launch references

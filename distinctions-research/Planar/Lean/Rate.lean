@@ -1,5 +1,9 @@
-import Five
-import SharpUpper
+module
+
+public import Five
+public import SharpUpper
+
+@[expose] public section
 
 /-!
 # Exact first-order asymptotic of the first transition

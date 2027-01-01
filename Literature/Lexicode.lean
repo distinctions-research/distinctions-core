@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # A proof of Jørgensen's Conjecture 4.15 on the greedy lexicode
@@ -56,7 +60,7 @@ theorem Word.xor_assoc (x y z : Word p) :
     (x.xor y).xor z = x.xor (y.xor z) := by
   induction x with
   | nil => cases y; cases z; rfl
-  | cons a x ih => cases y; cases z; simp [xor, Bool.xor_assoc, ih]
+  | cons a x ih => cases y; cases z; simp [xor, ih]
 
 theorem Word.xor_comm (x y : Word p) : x.xor y = y.xor x := by
   induction x with
@@ -66,7 +70,7 @@ theorem Word.xor_comm (x y : Word p) : x.xor y = y.xor x := by
 theorem Word.xor_right_cancel (x y : Word p) : (x.xor y).xor y = x := by
   induction x with
   | nil => cases y; rfl
-  | cons a x ih => cases y; simp [xor, Bool.xor_assoc, ih]
+  | cons a x ih => cases y; simp [xor, ih]
 
 theorem Word.xor_inj (x y z : Word p) : x.xor z = y.xor z ↔ x = y := by
   constructor
@@ -290,7 +294,7 @@ theorem intersect (n : Nat) (m : Word (n+2)) {s t : Board (n+2)}
   cases m with
   | cons b m =>
     have h₀ : bit (2^(n+1)) = false := k_even n
-    simp only [baseline, h₀, Bool.xor_self, Bool.xor_false, Bool.and_false,
+    simp only [baseline, h₀, Bool.xor_self, Bool.and_false,
       maskBit_false, Word.const]
 
 /-! ## Translation by XOR -/
@@ -334,7 +338,7 @@ theorem color_translate (m x : Word p) (s : Board p) :
     color m (s.translate x) =
       if bit s.size then (color m s).xor x else color m s := by
   induction s with
-  | leaf a => cases x; cases m; simp [color, Board.translate, Word.xor]
+  | leaf a => cases x; cases m; simp [color, Word.xor]
   | node s t ih jh =>
     cases m with
     | cons e m =>
@@ -345,7 +349,7 @@ theorem color_translate (m x : Word p) (s : Board p) :
             Board.size_translate, ih, jh, translate_helper, bit_add]
           cases bit s.size <;> cases bit t.size <;> simp [Word.xor]
         · simp only [Board.translate, ↓reduceIte, color, Board.size, Board.size_translate,
-            Nat.add_comm t.size s.size, Word.xor_comm (color m (t.translate x)),
+            Nat.add_comm t.size s.size,
             ih, jh, translate_helper, bit_add]
           cases bit s.size <;> cases bit t.size <;> simp [Word.xor, Word.xor_comm (color m t)]
 
@@ -573,7 +577,6 @@ theorem classSize_catalan (n : Nat) (m x : Word (n+2)) :
       (k n + 1) * choose (2*k n) (k n - 1) := by
     have heq : 2*k n = (k n - 1) + (k n + 1) := by omega
     have g := congrArg (fun i => i * choose (2*k n) (k n - 1)) heq
-    dsimp at g
     rw [Nat.add_mul] at g
     omega
   rw [← h, Nat.mul_comm 2 (k n), Nat.mul_assoc,
@@ -987,7 +990,7 @@ private theorem stable_leading {s : Board p} {d : Word p} (h : stable s d)
       cases b
       · have hn : d ≠ .const n false := fun he => hd (by rw [he]; rfl)
         have h₁ := same_half h
-        rw [if_neg hn, leading_xor, ih h₁.1 hn, ih h₁.2 hn]
+        rw [ite_eq_right hn, leading_xor, ih h₁.1 hn, ih h₁.2 hn]
         rfl
       · have h₁ := other_half h
         split

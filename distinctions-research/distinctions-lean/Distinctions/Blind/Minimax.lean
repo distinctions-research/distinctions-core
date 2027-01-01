@@ -1,4 +1,8 @@
-import Distinctions.Blind.Tangent
+module
+
+public import Distinctions.Blind.Tangent
+
+@[expose] public section
 
 /-!
 # Optimal weakest response of three infinitesimal contacts

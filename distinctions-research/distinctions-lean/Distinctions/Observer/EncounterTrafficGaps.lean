@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterTrafficFresh
+module
+
+public import Distinctions.Observer.EncounterTrafficFresh
+
+@[expose] public section
 
 /-!
 # Sharp waiting times

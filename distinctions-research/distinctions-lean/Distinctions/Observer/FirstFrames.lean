@@ -1,5 +1,9 @@
-import Distinctions.Observer.FirstOverlap
-import Distinctions.Observer.FirstDecisionSite
+module
+
+public import Distinctions.Observer.FirstOverlap
+public import Distinctions.Observer.FirstDecisionSite
+
+@[expose] public section
 
 /-!
 # Two-dimensional coordinates for a first replacement

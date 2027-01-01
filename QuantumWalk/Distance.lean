@@ -1,5 +1,9 @@
-import Evolution
-import Mathlib.GroupTheory.Perm.Cycle.Type
+module
+
+public import Evolution
+public import Mathlib.GroupTheory.Perm.Cycle.Type
+
+@[expose] public section
 
 /-!
 # Total variation and the class kernel

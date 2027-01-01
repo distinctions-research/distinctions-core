@@ -1,5 +1,9 @@
-import Distinctions.Observer.MatchingCriterion
-import Mathlib.Analysis.Complex.Basic
+module
+
+public import Distinctions.Observer.MatchingCriterion
+public import Mathlib.Analysis.Complex.Basic
+
+@[expose] public section
 
 /-!
 # Storage allowance for hidden Bell pairings

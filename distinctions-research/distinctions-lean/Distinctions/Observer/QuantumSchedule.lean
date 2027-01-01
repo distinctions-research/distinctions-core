@@ -1,4 +1,8 @@
-import Distinctions.Observer.QuantumDate
+module
+
+public import Distinctions.Observer.QuantumDate
+
+@[expose] public section
 
 /-!
 # The cost of a calendar for two orthogonal qubit reset laws

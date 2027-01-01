@@ -1,6 +1,10 @@
-import Distinctions.Observer.WitnessRepair
-import Distinctions.Observer.WitnessRepairCycle
-import Mathlib.Data.Fintype.Prod
+module
+
+public import Distinctions.Observer.WitnessRepair
+public import Distinctions.Observer.WitnessRepairCycle
+public import Mathlib.Data.Fintype.Prod
+
+@[expose] public section
 
 /-!
 # From the private return gate to the finite price

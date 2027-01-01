@@ -1,5 +1,9 @@
-import Lean
-import Lean.Replay
+module
+
+public import Lean
+public import Lean.Replay
+
+@[expose] public section
 
 /-!
 # Check stored project proofs in a fresh kernel environment

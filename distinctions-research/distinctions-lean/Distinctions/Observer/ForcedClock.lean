@@ -1,6 +1,10 @@
-import Distinctions.Observer.AgeRecord
-import Distinctions.Observer.VirtualTest
-import Distinctions.Observer.FirstHit
+module
+
+public import Distinctions.Observer.AgeRecord
+public import Distinctions.Observer.VirtualTest
+public import Distinctions.Observer.FirstHit
+
+@[expose] public section
 
 /-!
 # A hidden age in a fixed task

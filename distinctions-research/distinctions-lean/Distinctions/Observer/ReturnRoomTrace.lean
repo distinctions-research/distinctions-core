@@ -1,6 +1,10 @@
-import Distinctions.Observer.ReturnRoomOutlet
-import Mathlib.Data.Fintype.Card
-import Mathlib.Data.Fintype.Prod
+module
+
+public import Distinctions.Observer.ReturnRoomOutlet
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Data.Fintype.Prod
+
+@[expose] public section
 
 /-!
 # Keep the incidences, recover the input

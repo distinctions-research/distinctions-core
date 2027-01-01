@@ -1,5 +1,9 @@
-import Distinctions.Cones.Relay
-import Mathlib.Data.Fintype.Perm
+module
+
+public import Distinctions.Cones.Relay
+public import Mathlib.Data.Fintype.Perm
+
+@[expose] public section
 
 /-!
 # Heterogeneous controlled relays (Signals and cones, §3, equation (3a))

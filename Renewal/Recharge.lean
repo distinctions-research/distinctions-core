@@ -1,4 +1,8 @@
-import Collision
+module
+
+public import Collision
+
+@[expose] public section
 
 /-!
 # Delayed recharge within the same unordered choice of three members

@@ -1,4 +1,8 @@
-import Distinctions.Observer.RenewalCycle
+module
+
+public import Distinctions.Observer.RenewalCycle
+
+@[expose] public section
 
 /-!
 # Five old cores in a row

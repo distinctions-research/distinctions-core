@@ -1,12 +1,16 @@
-import Mathlib.Analysis.Calculus.MeanValue
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.Deriv.Pow
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Tactic.NoncommRing
-import Mathlib.Analysis.Normed.Ring.Basic
-import Mathlib.Analysis.MeanInequalities
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Pow
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Tactic.NoncommRing
+public import Mathlib.Analysis.Normed.Ring.Basic
+public import Mathlib.Analysis.MeanInequalities
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /- Number bands starting at 0 on the detector side. The last h k is
 the encoder, *not* included in the total generator. No clock lattice,

@@ -1,6 +1,10 @@
-import Distinctions.Observer.MemorySwitchTape
-import Distinctions.Observer.MemorySwitch
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+
+public import Distinctions.Observer.MemorySwitchTape
+public import Distinctions.Observer.MemorySwitch
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+
+@[expose] public section
 
 /-!
 # How often can the held switch change?

@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnCarrierSelection
+module
+
+public import Distinctions.Observer.ReturnCarrierSelection
+
+@[expose] public section
 
 /-!
 # A binary readout suffices

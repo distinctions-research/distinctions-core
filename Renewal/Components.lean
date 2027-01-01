@@ -1,4 +1,8 @@
-import DirectedCurrent
+module
+
+public import DirectedCurrent
+
+@[expose] public section
 
 /-!
 # Exact orientation multiplicity and correlation
@@ -109,7 +113,7 @@ theorem free_flip {v : V} (active : ¬ Idle A v) :
 theorem equal_unequal (U : Universe V) (h : ¬ Path A v w)
     (a : ¬(Idle A v ∨ Idle A w)) (b : Bool) :
     same U A v w b ≤ same U A v w (!b) := by
-  rw [same,same,if_neg a,if_neg a]
+  rw [same,same,ite_eq_right a,ite_eq_right a]
   apply transfer U (flips (component A v)) _ (flips_inj _)
   intro s ok
   refine ⟨combine ok.1 (free_flip (fun k => a (.inl k))),?_⟩
@@ -127,11 +131,11 @@ theorem correlation (U : Universe V) (A : Edges V) (ne : v ≠ w) :
     have P (s : State V) (ok : Allowed (Idle A) A s) : (s v == s w) = true :=
       beq_iff_eq.mpr (p.constant_on ok)
     have one : same U A v w true = ways U (Allowed (Idle A) A) := by
-      rw [same,if_neg a]
+      rw [same,ite_eq_right a]
       exact Nat.le_antisymm (monotone U (fun _ t => t.1))
         (monotone U (fun s t => ⟨t,P s t⟩))
     have zero : same U A v w false = 0 := by
-      rw [same,if_neg a]
+      rw [same,ite_eq_right a]
       apply Nat.eq_zero_of_not_pos
       intro pos
       obtain ⟨s,mem⟩ := List.exists_mem_of_ne_nil _ (List.ne_nil_of_length_pos pos)
@@ -139,7 +143,7 @@ theorem correlation (U : Universe V) (A : Edges V) (ne : v ≠ w) :
       exact Bool.false_ne_true (t.2.symm.trans (P s t.1))
     have can : canonical (fun _ => False) A = Idle A := by funext z; simp [canonical]
     simp [one,zero,linked,p,unmarked,can]
-  · simp only [linked,if_neg p,Nat.mul_zero,Nat.add_zero]
+  · simp only [linked,ite_eq_right p,Nat.mul_zero,Nat.add_zero]
     by_cases a : Idle A v ∨ Idle A w
     · simp [same,a]
     · exact Nat.le_antisymm (equal_unequal U p a true) (equal_unequal U p a false)

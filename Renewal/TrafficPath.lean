@@ -1,4 +1,8 @@
-import TrafficRenewal
+module
+
+public import TrafficRenewal
+
+@[expose] public section
 
 /-!
 # From a realized path to the stock correction
@@ -60,7 +64,7 @@ theorem count_signed (as : List (Event α)) (xs : List α) (nd : xs.Nodup)
   | cons a as ih =>
     have k := ih (fun i hi => full i (List.mem_cons_of_mem _ hi))
     unfold Table.signed at *
-    simp only [add_event,sum_add,point_sum xs _ _ nd,if_pos (full _ List.mem_cons_self),
+    simp only [add_event,sum_add,point_sum xs _ _ nd,ite_eq_left (full _ List.mem_cons_self),
       k,sum_cons]
     omega
 

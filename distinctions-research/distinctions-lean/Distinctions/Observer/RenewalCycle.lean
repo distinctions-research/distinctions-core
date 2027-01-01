@@ -1,4 +1,8 @@
-import Distinctions.Observer.RenewalUpdate
+module
+
+public import Distinctions.Observer.RenewalUpdate
+
+@[expose] public section
 
 /-!
 # A repeated receipt with live service

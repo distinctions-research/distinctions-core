@@ -1,5 +1,9 @@
-import Distinctions.Observer.DeadlineLower
-import Distinctions.Observer.DeadlinePolicy
+module
+
+public import Distinctions.Observer.DeadlineLower
+public import Distinctions.Observer.DeadlinePolicy
+
+@[expose] public section
 
 /-!
 # The exact price of isolated missing reports

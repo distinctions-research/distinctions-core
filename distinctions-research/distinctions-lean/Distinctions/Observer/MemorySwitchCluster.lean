@@ -1,6 +1,10 @@
-import Distinctions.Observer.MemorySwitch
-import Mathlib.Data.Fintype.Quotient
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+
+public import Distinctions.Observer.MemorySwitch
+public import Mathlib.Data.Fintype.Quotient
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+
+@[expose] public section
 
 /-!
 # Finite work components

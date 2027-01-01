@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnCarrierPorts
+module
+
+public import Distinctions.Observer.ReturnCarrierPorts
+
+@[expose] public section
 
 /-!
 # Two observations of one moving contact

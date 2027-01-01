@@ -1,6 +1,10 @@
-import Distinctions.Memory.Registration
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Distinctions.Memory.Metric
+module
+
+public import Distinctions.Memory.Registration
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Distinctions.Memory.Metric
+
+@[expose] public section
 
 /-! # Purity and rank-one conditional channels (What a Memory Must Do §9)
 

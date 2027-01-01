@@ -1,6 +1,10 @@
-import Distinctions.Observer.LearnerGate
-import Distinctions.Observer.PerfectVisit
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
+
+public import Distinctions.Observer.LearnerGate
+public import Distinctions.Observer.PerfectVisit
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+
+@[expose] public section
 
 /-!
 # Coherent operation of the permutation learner

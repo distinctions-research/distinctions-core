@@ -1,4 +1,8 @@
-import R67Orbit
+module
+
+public import R67Orbit
+
+@[expose] public section
 namespace R67
 
 /-- The four local exclusions only mention neighbours of the missing claim. -/
@@ -18,7 +22,7 @@ theorem neighbour_certificate {N s r : Nat} (hN : 3 ≤ N)
     (hs : s < N) (hr : r < N-1) :
     hasReturned N s r ↔ 0 < s ∧ s < N-1 ∧ (s ≠ 1 ∨ r ≠ 0) := by
   unfold hasReturned matching
-  rw [if_neg (show ¬ 1+r ≥ N from by omega)]
+  rw [ite_eq_right (show ¬ 1+r ≥ N from by omega)]
   split <;> rw [cutmod _ N (by omega), cutmod _ N (by omega)] <;>
     split <;> split <;> omega
 

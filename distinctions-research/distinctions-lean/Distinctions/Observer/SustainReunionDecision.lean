@@ -1,5 +1,9 @@
-import Distinctions.Observer.SustainTrip
-import Distinctions.Observer.SustainReunion
+module
+
+public import Distinctions.Observer.SustainTrip
+public import Distinctions.Observer.SustainReunion
+
+@[expose] public section
 
 /-!
 # A decision one column before the return

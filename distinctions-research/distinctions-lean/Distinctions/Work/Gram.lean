@@ -1,4 +1,8 @@
-import Distinctions.Work.Modes
+module
+
+public import Distinctions.Work.Modes
+
+@[expose] public section
 
 /-!
 # A finite spectral version of the comparison norm

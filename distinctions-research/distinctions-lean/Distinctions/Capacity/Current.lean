@@ -1,6 +1,10 @@
-import Distinctions.Capacity.Reconstruction
-import Distinctions.Core.FiniteProbInfo
-import Mathlib.Analysis.Normed.Module.FiniteDimension
+module
+
+public import Distinctions.Capacity.Reconstruction
+public import Distinctions.Core.FiniteProbInfo
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+
+@[expose] public section
 
 /-!
 # Currents, conductances and conservation

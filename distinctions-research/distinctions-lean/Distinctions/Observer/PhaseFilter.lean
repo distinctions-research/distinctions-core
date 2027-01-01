@@ -1,5 +1,9 @@
-import Distinctions.Observer.ToneExchange
-import Mathlib.Analysis.InnerProductSpace.Basic
+module
+
+public import Distinctions.Observer.ToneExchange
+public import Mathlib.Analysis.InnerProductSpace.Basic
+
+@[expose] public section
 
 /-!
 # Keeping only paths that never visited a marked input

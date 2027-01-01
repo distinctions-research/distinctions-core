@@ -1,4 +1,8 @@
-import Distinctions.Physics.Inventory
+module
+
+public import Distinctions.Physics.Inventory
+
+@[expose] public section
 
 /-!
 # From block inventories to one total inventory

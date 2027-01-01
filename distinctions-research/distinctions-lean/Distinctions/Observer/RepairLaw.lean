@@ -1,5 +1,9 @@
-import Distinctions.Observer.LocalRepair
-import Mathlib.Tactic.FieldSimp
+module
+
+public import Distinctions.Observer.LocalRepair
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 /-!
 # Error budgets force a finite delay in local repair

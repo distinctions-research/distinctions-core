@@ -1,6 +1,10 @@
-import Distinctions.Memory.MetricForm
-import Mathlib.Analysis.Convex.Gauge
-import Mathlib.Analysis.Normed.Affine.AddTorsorBases
+module
+
+public import Distinctions.Memory.MetricForm
+public import Mathlib.Analysis.Convex.Gauge
+public import Mathlib.Analysis.Normed.Affine.AddTorsorBases
+
+@[expose] public section
 
 /-!
 # Radial coordinates inside the normalization plane

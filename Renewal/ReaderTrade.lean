@@ -1,4 +1,8 @@
-import RenewalLaw
+module
+
+public import RenewalLaw
+
+@[expose] public section
 
 /-!
 # A sharp limitation on a resident reader driven by one binary input
@@ -92,7 +96,7 @@ theorem prev (j : I) : ∃ i, g.next i = j := by
   let f := fun i => if i = j then (1:Int) else 0
   have zero : (fun i => f (g.next i)) = (fun _ => 0) := by
     funext i
-    exact if_neg (fun e => none ⟨i,e⟩)
+    exact ite_eq_right (fun e => none ⟨i,e⟩)
   have s := g.shift f
   rw [zero,sum_const,Int.mul_zero] at s
   have h (xs : List I) (p : j ∈ xs) : 1 ≤ S xs f := by

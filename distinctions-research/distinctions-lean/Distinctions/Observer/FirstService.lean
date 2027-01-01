@@ -1,7 +1,11 @@
-import Distinctions.Observer.FirstCoordinates
-import Distinctions.Observer.FirstOrder
-import Distinctions.Observer.FirstRotation
-import Distinctions.Observer.FirstAnchor
+module
+
+public import Distinctions.Observer.FirstCoordinates
+public import Distinctions.Observer.FirstOrder
+public import Distinctions.Observer.FirstRotation
+public import Distinctions.Observer.FirstAnchor
+
+@[expose] public section
 
 /-!
 # One first-hit service at a common date

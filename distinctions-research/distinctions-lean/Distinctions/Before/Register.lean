@@ -1,5 +1,9 @@
-import Mathlib.Logic.Equiv.Basic
-import Mathlib.Algebra.Group.Basic
+module
+
+public import Mathlib.Logic.Equiv.Basic
+public import Mathlib.Algebra.Group.Basic
+
+@[expose] public section
 
 namespace Distinctions.Before
 variable {X : Type} {H : Type} [AddCommGroup H]

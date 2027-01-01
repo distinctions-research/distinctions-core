@@ -1,5 +1,9 @@
-import Distinctions.Comparison.Profiles
-import Distinctions.Comparison.Moments
+module
+
+public import Distinctions.Comparison.Profiles
+public import Distinctions.Comparison.Moments
+
+@[expose] public section
 
 /-!
 # Finite Gram systems up to a change of scale

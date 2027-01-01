@@ -1,4 +1,8 @@
-import ServiceComparison
+module
+
+public import ServiceComparison
+
+@[expose] public section
 
 /-!
 # A finite current bound from actual sign counts
@@ -92,7 +96,7 @@ theorem imbalance (U : Universe V) (pin : V → Prop) (A : Edges V) (v : V) :
   by_cases h : Anchored pin A v
   · obtain ⟨a,b⟩ := forced_count U h
     simp [h,a,b]
-  · rw [if_neg h,Nat.mul_zero,Nat.add_zero]
+  · rw [ite_eq_right h,Nat.mul_zero,Nat.add_zero]
     exact Nat.le_antisymm (unforced_balance U h false) (unforced_balance U h true)
 
 def flow (U : Universe V) (ban : Edges V → V → Prop) (e : V × V) (A : Edges V) :=

@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- Arithmetic part of the three-gap synchrony argument, on an integer grid.
    P is a positive integer representing one period unit (pi after scaling).

@@ -1,5 +1,9 @@
-import Distinctions.Intertwiner.Setup
-import Distinctions.Dimension.MarginalTangent
+module
+
+public import Distinctions.Intertwiner.Setup
+public import Distinctions.Dimension.MarginalTangent
+
+@[expose] public section
 
 /-!
 # Two marginal velocity fields in the recovered ball

@@ -1,7 +1,11 @@
-import Distinctions.Probe.FiveReturn
-import Distinctions.Probe.Quartic
-import Mathlib.Tactic.Abel
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Distinctions.Probe.FiveReturn
+public import Distinctions.Probe.Quartic
+public import Mathlib.Tactic.Abel
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 /-!
 # A reversible quartic probe of exact insertion rank five

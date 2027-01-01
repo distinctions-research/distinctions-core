@@ -1,4 +1,8 @@
-import ConeSelect
+module
+
+public import ConeSelect
+
+@[expose] public section
 
 /-!
 # A copy-free sector of the paired vacancy generator

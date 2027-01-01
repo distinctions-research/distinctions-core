@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Two occupied spins record the parity of midpoint faults
@@ -159,7 +163,7 @@ theorem half_commute (v : Vec) : half B (half A v) = half A (half B v) := by
 
 theorem full_commute (a : Bool) (v : Vec) :
     full A a (half B v) = half B (full A a v) := by
-  cases a <;> simp only [full,half,if_true,Bool.false_eq_true,if_false,
+  cases a <;> simp only [full,half,ite_true,Bool.false_eq_true,ite_false,
     linear_A.1,linear_B.2,linear_A.2,K_commute]
   all_goals funext i j s t q; dsimp only [scale,addV]; omega
 
@@ -197,7 +201,7 @@ theorem exact_parity (a b : Bool) {v : Vec} (h : Sector false v) :
     Sector (a ^^ b) (output a b v) := by
   rw [echo_pair]
   apply sector_fault
-  cases a <;> cases b <;> simp only [full,if_true,Bool.false_eq_true,if_false] <;>
+  cases a <;> cases b <;> simp only [full,ite_true,Bool.false_eq_true,ite_false] <;>
     apply sector_scale
   · exact (sector_flip (sector_scale (sector_flip h).1 _)).2
   · exact sector_scale (sector_flip h).1 _

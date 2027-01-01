@@ -1,4 +1,8 @@
-import Distinctions.Observer.DeadlineFresh
+module
+
+public import Distinctions.Observer.DeadlineFresh
+
+@[expose] public section
 
 /-!
 # A late law can hide a wrong answer

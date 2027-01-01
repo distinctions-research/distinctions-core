@@ -1,5 +1,9 @@
-import Distinctions.Observer.RallyLostThird
-import Distinctions.Observer.RallyLostReverse
+module
+
+public import Distinctions.Observer.RallyLostThird
+public import Distinctions.Observer.RallyLostReverse
+
+@[expose] public section
 
 /-!
 # Absolute marks and nonempty conditioning

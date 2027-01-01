@@ -1,4 +1,8 @@
-import Distinctions.Observer.DeadlineLocal
+module
+
+public import Distinctions.Observer.DeadlineLocal
+
+@[expose] public section
 
 /-!
 # A distributed policy for asymmetric budgets

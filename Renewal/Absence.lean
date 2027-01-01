@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- Recursion XLIX. Discrete consequences of the manuscript's matrix
    reductions. Nonnegative units throughout the balances can be scaled.

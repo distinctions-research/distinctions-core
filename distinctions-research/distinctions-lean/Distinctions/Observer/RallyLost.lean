@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 Finite part of the three-port comparison. Lean 4.19 with Std.

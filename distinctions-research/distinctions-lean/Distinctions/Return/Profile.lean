@@ -1,5 +1,9 @@
-import Distinctions.Return.Survival
-import Distinctions.Forgetting.Replacement
+module
+
+public import Distinctions.Return.Survival
+public import Distinctions.Forgetting.Replacement
+
+@[expose] public section
 
 /-!
 # Finite size bias and cancellation in the return score

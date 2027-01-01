@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- Seven ports. Std only. The signed angle calculations here are for integer
 ticks with arbitrary scale, so also for finite rational data after scaling.
@@ -255,7 +259,7 @@ theorem path_rotation (ps : List (Fin 7 → Fin 7)) (ok : ∀ p ∈ ps, Oriented
 
 -- A nonzero rotation on seven labels is transitive and the
 -- generator can be chosen to realize any oriented origin.
-private def power (r : Fin 7) : Nat → Fin 7 → Fin 7
+def power (r : Fin 7) : Nat → Fin 7 → Fin 7
  | 0 => id
  | n+1 => rot r ∘ power r n
 

@@ -1,4 +1,8 @@
-import EncounterProgress
+module
+
+public import EncounterProgress
+
+@[expose] public section
 
 namespace BoundedEncounter
 
@@ -22,7 +26,7 @@ theorem blocked {h : Nat} {l r : Word} (ok : scan h none (down l r)) :
         congr; omega
     obtain ⟨z,k⟩ := find_one t
     rw [k]
-    simpa using (@List.take_append Bool (List.replicate h false) (true::z) 1)
+    rw [List.take_append]; simp
   · intro top
     have k := List.take_append_drop (h+1) l.reverse
     rw [top,List.append_assoc,List.singleton_append] at k

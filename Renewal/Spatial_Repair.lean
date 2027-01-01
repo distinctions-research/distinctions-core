@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- A station holding two inherited bits. Their syndrome is a XOR b.
    Each transition below is defined on the entire state, including inputs

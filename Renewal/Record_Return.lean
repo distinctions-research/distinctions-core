@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- When Survival Requires Reuse. Finite station lemmas inherited from When Repair Falls Behind.
    The rate and probability proofs are written mathematics. -/

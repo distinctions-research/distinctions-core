@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- Exact local lemmas for Where the Entropy Goes.
    Lean 4.19.0, no project dependencies. This does not formalize the entropy bounds. -/

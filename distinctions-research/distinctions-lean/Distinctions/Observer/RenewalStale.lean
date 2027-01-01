@@ -1,4 +1,8 @@
-import Distinctions.Observer.RenewalTrace
+module
+
+public import Distinctions.Observer.RenewalTrace
+
+@[expose] public section
 
 /-!
 # A compulsory loss of freshness in every block and cycle

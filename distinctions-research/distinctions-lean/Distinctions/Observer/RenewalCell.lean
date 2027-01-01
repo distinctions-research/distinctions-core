@@ -1,5 +1,9 @@
-import Mathlib.Data.Fintype.Basic
-import Mathlib.Tactic.FinCases
+module
+
+public import Mathlib.Data.Fintype.Basic
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 /-!
 # Two occupied packets

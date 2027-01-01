@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstHistory
+module
+
+public import Distinctions.Observer.FirstHistory
+
+@[expose] public section
 
 /-!
 # Two measured columns supply the anchors

@@ -1,0 +1,117 @@
+version: v0.4
+project:
+  name: The first planar frame transition • Ben-Av et al., Conjecture 3.3
+  description: For 2q+1 unit vectors in the real plane, consider the sum of absolute inner products
+    raised to a positive exponent. Let p(q) be the endpoint of the initial interval on which q and
+    q+1 copies of two orthogonal unit vectors minimize that sum. For integral q ≥ 1, p(q) increases
+    strictly to two. The scaled gap (2q+1)(2−p(q)) tends to 1/ln 2.
+  authors:
+  - Matthew Houston
+  license: MIT
+  responsible_maintainers:
+  - Matthew Houston
+classification:
+  arxiv:
+  - math.FA
+  - math.MG
+  msc2020:
+  - 42C15
+  - 52C35
+sources:
+- title: Phase transitions for the minimizers of the pth frame potentials in ℝ²
+  authors:
+  - Radel Ben Av
+  - Xuemei Chen
+  - Assaf Goldberger
+  - Shujie Kang
+  - Kasso A. Okoudjou
+  id: arXiv:2212.04444
+  type: paper
+  location: https://arxiv.org/abs/2212.04444
+  relationship: formalizes
+  note: Conjecture 3.3 supplies the monotonicity and limit statements. The Distinctions development
+    supplies the proofs.
+  license: unknown
+  author_endorsement: n/a
+- title: The first transition for an odd number of planar lines
+  authors:
+  - Matthew Houston
+  id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/distinctions-research/Planar/Notes/planar-details.md
+  type: other
+  location: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/distinctions-research/Planar/Notes/planar-details.md
+  relationship: formalizes
+  note: The companion develops the entropy and deletion arguments for comparing adjacent odd sizes.
+    Rate.lean proves the first-order asymptotic.
+  license: CC-BY-4.0
+  author_endorsement: participated
+- title: Distinctions Lean development • distinctions-research/Planar/Lean/Conjecture.lean
+  authors:
+  - Matthew Houston
+  id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/distinctions-research/Planar/Lean/Conjecture.lean
+  type: other
+  location: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/distinctions-research/Planar/Lean/Conjecture.lean
+  relationship: adapts
+  note: Earlier proof in this repository. The new package ports the dependencies and exposes a standalone
+    statement for comparison.
+  license: MIT
+  author_endorsement: participated
+related_formalizations:
+- id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/distinctions-research/Planar/Lean/Conjecture.lean
+  relationship: adapts
+  note: Same project and proof lineage. The Lean 4.37.1 port separates the problem statement from
+    the proof. See the earlier file for its original context.
+status:
+  scope: The objective sums over all ordered pairs, allowing repetitions and including the diagonal.
+    The threshold is the supremum of p for which every exponent u with 0 < u < p gives every configuration
+    energy at least q²+(q+1)². The repeated orthogonal configuration attains that value. Nonpositive
+    endpoints qualify vacuously.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+automation:
+  methods:
+  - method: agent
+    models:
+    - Codex
+    - Astra6.3
+    - Gemini Neon
+    framework: ChatGPT and supporting agents
+    tool_setup: Codex agents used Lean 4.37.1, Lake, Comparator and Python scripts for the port.
+      The project used Astra6.3 for mathematical development and Gemini Neon for review and coordination.
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: hosted environment
+    prompting_notes: Preserve the hypotheses and conclusions in a small standalone challenge. Port
+      the existing proof, build it and compare the declarations.
+  spend_usd: not tracked
+  notes: Matthew Houston framed the research and directed the project. Agents wrote and checked
+    Lean proofs. The listed systems are project credits. Individual model contributions to every
+    lemma were not logged. See https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/ATTRIBUTION.md
+fidelity:
+  divergences: For unit vectors the ordered objective equals the number of vectors plus twice the
+    unordered off-diagonal sum. This preserves the minimizers. Ties are permitted. Later transitions
+    and uniqueness of minimizers are outside the claim.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: Agents compared the statements with the cited sources and ran local Lean and Comparator
+    checks. Independent human review and priority have not been established. Novelty is unknown.
+alignment:
+  namespace: Distinctions
+  statements:
+  - source: Ben Av et al., Conjecture 3.3
+    lean: Distinctions.ben_av_conjecture_3_3
+    module: Challenge
+    status: proved
+    note: Strict monotonicity for q ≥ 1 and convergence to two refer to the first transition for
+      odd sizes.
+  - source: Rate.lean, critical_first_order
+    lean: Distinctions.critical_first_order
+    module: Challenge
+    status: proved
+    note: The leading coefficient of the gap is an additional result. The logarithm is natural.
+acknowledgements: Thanks to the Lean, Lake and Comparator developers and the Mathlib community.

@@ -1,5 +1,9 @@
-import Distinctions.Emergence.SmallTime
-import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+module
+
+public import Distinctions.Emergence.SmallTime
+public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+
+@[expose] public section
 
 /-!
 # Information in the parity after return

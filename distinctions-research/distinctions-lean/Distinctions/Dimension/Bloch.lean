@@ -1,5 +1,9 @@
-import Distinctions.Core.FiniteMatrixQuantum
-import Distinctions.Memory.Geometry
+module
+
+public import Distinctions.Core.FiniteMatrixQuantum
+public import Distinctions.Memory.Geometry
+
+@[expose] public section
 
 /-!
 # Coordinates for a single three-direction memory

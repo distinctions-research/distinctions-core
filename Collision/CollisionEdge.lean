@@ -1,4 +1,8 @@
-import CollisionBulk
+module
+
+public import CollisionBulk
+
+@[expose] public section
 
 /-!
 # The hidden marker and an exact boundary cost

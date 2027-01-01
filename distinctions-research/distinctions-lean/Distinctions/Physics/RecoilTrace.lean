@@ -1,6 +1,10 @@
-import Distinctions.Physics.SpeedHelstrom
-import Distinctions.Physics.RecoilCuts
-import Distinctions.Physics.RecoilPacking
+module
+
+public import Distinctions.Physics.SpeedHelstrom
+public import Distinctions.Physics.RecoilCuts
+public import Distinctions.Physics.RecoilPacking
+
+@[expose] public section
 
 /-!
 # Finite recoil from distinguishability of reader marginals

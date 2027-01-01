@@ -1,4 +1,8 @@
-import Distinctions.Core.FiniteProbInfo
+module
+
+public import Distinctions.Core.FiniteProbInfo
+
+@[expose] public section
 
 /-!
 # Advantage of separated readers

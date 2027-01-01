@@ -1,4 +1,8 @@
-import Distinctions.Observer.LearnerLines
+module
+
+public import Distinctions.Observer.LearnerLines
+
+@[expose] public section
 
 /-!
 # From a gate permutation to quantum collision blocks

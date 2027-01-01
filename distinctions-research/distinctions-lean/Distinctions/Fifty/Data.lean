@@ -1,7 +1,11 @@
-import Mathlib.Data.Finset.Card
-import Mathlib.Data.Finset.Image
-import Mathlib.Data.Fintype.Fin
-import Mathlib.Order.Bounds.Basic
+module
+
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Data.Finset.Image
+public import Mathlib.Data.Fintype.Fin
+public import Mathlib.Order.Bounds.Basic
+
+@[expose] public section
 
 /-!
 # What rank misses, §2. Packed tables and elimination witnesses

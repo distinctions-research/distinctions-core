@@ -1,4 +1,8 @@
-import Distinctions.Physics.Gram
+module
+
+public import Distinctions.Physics.Gram
+
+@[expose] public section
 
 /-!
 # Product branches without a support or phase convention

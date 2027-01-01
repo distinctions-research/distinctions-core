@@ -1,8 +1,12 @@
-import Distinctions.Observer.EncounterLoanFront
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Fintype.Basic
+module
+
+public import Distinctions.Observer.EncounterLoanFront
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Data.Fintype.Basic
+
+@[expose] public section
 
 /-!
 # Attaining the binary bound

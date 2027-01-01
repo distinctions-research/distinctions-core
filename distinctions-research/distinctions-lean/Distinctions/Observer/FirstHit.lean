@@ -1,4 +1,8 @@
-import Distinctions.Observer.Retirement
+module
+
+public import Distinctions.Observer.Retirement
+
+@[expose] public section
 
 /-!
 # When an unread first hit has no missing ages

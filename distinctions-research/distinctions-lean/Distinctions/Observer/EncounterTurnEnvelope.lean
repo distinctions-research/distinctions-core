@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterTurnSector
+module
+
+public import Distinctions.Observer.EncounterTurnSector
+
+@[expose] public section
 
 /-!
 # Sharp scalar bound for nonnegative gains

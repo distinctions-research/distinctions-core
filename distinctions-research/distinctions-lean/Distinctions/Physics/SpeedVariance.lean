@@ -1,6 +1,10 @@
-import Distinctions.Physics.Recoil
-import Distinctions.Physics.CHSH
-import Mathlib.Algebra.QuadraticDiscriminant
+module
+
+public import Distinctions.Physics.Recoil
+public import Distinctions.Physics.CHSH
+public import Mathlib.Algebra.QuadraticDiscriminant
+
+@[expose] public section
 
 /-!
 # Variance and rate of change for a binary test

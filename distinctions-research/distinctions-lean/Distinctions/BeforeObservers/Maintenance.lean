@@ -1,5 +1,9 @@
-import Mathlib.Combinatorics.SimpleGraph.Basic
-import Distinctions.Core.FiniteProbInfo
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Basic
+public import Distinctions.Core.FiniteProbInfo
+
+@[expose] public section
 
 /-!
 # Compatibility and the maintenance threshold (Before Observers, §20)

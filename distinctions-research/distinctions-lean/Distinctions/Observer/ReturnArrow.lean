@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnGap
-import Distinctions.Observer.ReturnSigns
+module
+
+public import Distinctions.Observer.ReturnGap
+public import Distinctions.Observer.ReturnSigns
+
+@[expose] public section
 
 /-!
 # From a local information bound to a common direction

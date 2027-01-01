@@ -1,4 +1,8 @@
-import RenewalLaw
+module
+
+public import RenewalLaw
+
+@[expose] public section
 
 /-!
 # What the linear response needs from the exit marks

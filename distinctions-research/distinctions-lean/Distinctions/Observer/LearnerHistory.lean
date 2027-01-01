@@ -1,4 +1,8 @@
-import Distinctions.Observer.LearnerGate
+module
+
+public import Distinctions.Observer.LearnerGate
+
+@[expose] public section
 
 /-!
 # Count adaptive writes on the actual machine

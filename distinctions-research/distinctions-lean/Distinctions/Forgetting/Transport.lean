@@ -1,4 +1,8 @@
-import Distinctions.Forgetting.Conditional
+module
+
+public import Distinctions.Forgetting.Conditional
+
+@[expose] public section
 
 /-!
 # Information balance along reversible dynamics

@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnCarrierPorts
+module
+
+public import Distinctions.Observer.ReturnCarrierPorts
+
+@[expose] public section
 
 /-!
 # Why do the two legs have to match?

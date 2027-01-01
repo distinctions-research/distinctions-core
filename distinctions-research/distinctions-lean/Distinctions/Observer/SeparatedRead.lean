@@ -1,5 +1,9 @@
-import Distinctions.Physics.Tensor
-import Mathlib.Tactic.Linarith
+module
+
+public import Distinctions.Physics.Tensor
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # What separated readers can learn from an exchange

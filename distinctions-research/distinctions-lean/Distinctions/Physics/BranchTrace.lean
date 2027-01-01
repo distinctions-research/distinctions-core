@@ -1,5 +1,9 @@
-import Distinctions.Physics.BranchBias
-import Distinctions.Physics.SpeedHelstrom
+module
+
+public import Distinctions.Physics.BranchBias
+public import Distinctions.Physics.SpeedHelstrom
+
+@[expose] public section
 
 /-! # Theorem 5 in marginal trace distances -/
 

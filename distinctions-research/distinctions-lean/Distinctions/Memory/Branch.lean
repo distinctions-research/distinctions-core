@@ -1,5 +1,9 @@
-import Distinctions.Memory.Tangent
-import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
+module
+
+public import Distinctions.Memory.Tangent
+public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff
+
+@[expose] public section
 
 /-!
 # An analytic answer near a rank-one filter

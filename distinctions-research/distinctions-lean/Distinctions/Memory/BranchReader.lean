@@ -1,4 +1,8 @@
-import Distinctions.Memory.BranchSelector
+module
+
+public import Distinctions.Memory.BranchSelector
+
+@[expose] public section
 
 /-!
 # Analytic continuation for an operational reader

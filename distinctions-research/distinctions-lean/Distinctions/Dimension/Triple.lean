@@ -1,4 +1,8 @@
-import Distinctions.Dimension.Peak
+module
+
+public import Distinctions.Dimension.Peak
+
+@[expose] public section
 
 /-!
 # Constructing the three rotation axes

@@ -1,5 +1,9 @@
-import SharedStreams
-import HitBudget
+module
+
+public import SharedStreams
+public import HitBudget
+
+@[expose] public section
 
 /-!
 # Every incorrect date on the open line gives a permutation of mask words

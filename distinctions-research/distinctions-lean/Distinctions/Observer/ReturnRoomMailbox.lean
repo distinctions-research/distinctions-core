@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnRoomConvention
+module
+
+public import Distinctions.Observer.ReturnRoomConvention
+
+@[expose] public section
 
 /-!
 # Two returned words and the next departure

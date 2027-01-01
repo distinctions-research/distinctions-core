@@ -1,4 +1,8 @@
-import Distinctions.Blind.Quaternion
+module
+
+public import Distinctions.Blind.Quaternion
+
+@[expose] public section
 
 /-!
 # The full projective doublet fiber

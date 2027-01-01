@@ -1,4 +1,8 @@
-import Recharge
+module
+
+public import Recharge
+
+@[expose] public section
 
 /-!
 # A closed population cycle with a visible arrow

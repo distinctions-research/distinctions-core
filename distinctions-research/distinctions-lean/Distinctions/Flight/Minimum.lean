@@ -1,5 +1,9 @@
-import Distinctions.Flight.Windows
-import Mathlib.Data.Matrix.Notation
+module
+
+public import Distinctions.Flight.Windows
+public import Mathlib.LinearAlgebra.Matrix.Notation
+
+@[expose] public section
 
 /-!
 # Sharp size count for an equal-energy square

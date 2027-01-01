@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstCornerIsometry
+module
+
+public import Distinctions.Observer.FirstCornerIsometry
+
+@[expose] public section
 
 /-!
 # From four site error budgets to aligned logical words

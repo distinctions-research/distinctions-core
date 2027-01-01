@@ -1,5 +1,9 @@
-import Distinctions.Observer.RallyCodes
-import Distinctions.Observer.RallyOddWaveSharp
+module
+
+public import Distinctions.Observer.RallyCodes
+public import Distinctions.Observer.RallyOddWaveSharp
+
+@[expose] public section
 
 /-!
 # Exact testing error with k private choices

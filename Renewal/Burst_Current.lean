@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- When Repair Falls Behind. Formal parts: station gates, tile, time reversal,
    exact four-lane counting recursions, and finite-window arithmetic.

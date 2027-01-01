@@ -1,5 +1,9 @@
-import Distinctions.Observer.SustainTail
-import Distinctions.Observer.SustainCoverage
+module
+
+public import Distinctions.Observer.SustainTail
+public import Distinctions.Observer.SustainCoverage
+
+@[expose] public section
 
 /-!
 # A finite risk budget for 1,024 sites

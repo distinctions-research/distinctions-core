@@ -1,8 +1,12 @@
-import Mathlib.Algebra.Algebra.Basic
-import Mathlib.Algebra.Ring.Commute
-import Mathlib.Data.Complex.Trigonometric
-import Mathlib.Tactic.Abel
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Algebra.Algebra.Basic
+public import Mathlib.Algebra.Ring.Commute
+public import Mathlib.Analysis.Complex.Trigonometric
+public import Mathlib.Tactic.Abel
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # Three tests determine both time directions

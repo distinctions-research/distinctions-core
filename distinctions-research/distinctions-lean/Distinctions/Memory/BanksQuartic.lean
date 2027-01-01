@@ -1,5 +1,9 @@
-import Distinctions.Memory.BanksSeparation
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+module
+
+public import Distinctions.Memory.BanksSeparation
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
+
+@[expose] public section
 
 /-!
 # The shifted quartic detector in §27

@@ -1,6 +1,10 @@
-import Distinctions.Observer.SustainEcho
-import Distinctions.Observer.SustainEchoSupply
-import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
+module
+
+public import Distinctions.Observer.SustainEcho
+public import Distinctions.Observer.SustainEchoSupply
+public import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
+
+@[expose] public section
 
 /-!
 # How much organization does a quiet transverse supply require?

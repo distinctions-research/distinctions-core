@@ -1,4 +1,8 @@
-import LivingRing
+module
+
+public import LivingRing
+
+@[expose] public section
 
 /-!
 # A reversible three-station rule for repeated service

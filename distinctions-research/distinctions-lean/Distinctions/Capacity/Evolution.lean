@@ -1,5 +1,9 @@
-import Distinctions.Capacity.Dissipation
-import Distinctions.Memory.Flow
+module
+
+public import Distinctions.Capacity.Dissipation
+public import Distinctions.Memory.Flow
+
+@[expose] public section
 
 /-!
 # The exact criterion for a positive finite transport law

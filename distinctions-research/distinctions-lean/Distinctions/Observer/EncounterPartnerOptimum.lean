@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterPartnerBisector
+module
+
+public import Distinctions.Observer.EncounterPartnerBisector
+
+@[expose] public section
 
 /-!
 # Sharp simultaneous guarantee

@@ -1,5 +1,9 @@
-import HistoryCount
-import FourFunctions
+module
+
+public import HistoryCount
+public import FourFunctions
+
+@[expose] public section
 
 /-!
 # Removing the private jobs increases every increasing event
@@ -119,7 +123,7 @@ theorem coupled_increasing (pin : V → Prop) (e : V × V) :
   split
   · rename_i h
     obtain ⟨ha,w,p,ok⟩ := h
-    rw [if_pos ⟨sub ha,w,p.grow sub,ok⟩]
+    rw [ite_eq_left ⟨sub ha,w,p.grow sub,ok⟩]
     exact Nat.le_refl _
   · exact Nat.zero_le _
 

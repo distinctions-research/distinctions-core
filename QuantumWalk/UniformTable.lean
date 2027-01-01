@@ -1,4 +1,8 @@
-import Mathlib.Algebra.BigOperators.Intervals
+module
+
+public import Mathlib.Algebra.BigOperators.Intervals
+
+@[expose] public section
 
 /-!
 # Exact upper certificate for the uniform shuffle
@@ -52,7 +56,7 @@ def chunk : Nat → Nat
 
 /-- Packing the 32 blocks once avoids re-evaluating a long pattern match at
 each step of kernel reduction. Each block holds 32 consecutive 40-bit slots. -/
-private def packed : ℕ :=
+def packed : ℕ :=
   (List.range 32).foldl (fun acc b => acc + (chunk b <<< (1280*b))) 0
 
 def upper (j : ℕ) := (packed >>> (40 * j)) % (2^40)

@@ -1,5 +1,9 @@
-import RenewalLaw
-import PendingSign
+module
+
+public import RenewalLaw
+public import PendingSign
+
+@[expose] public section
 
 /-!
 # How slowly must the pending sign mix?

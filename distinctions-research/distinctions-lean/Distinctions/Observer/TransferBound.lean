@@ -1,7 +1,11 @@
-import Distinctions.Observer.TransferEnergy
-import Distinctions.Observer.TransferRank
-import Distinctions.Observer.TransferScalar
-import Mathlib.Tactic.FieldSimp
+module
+
+public import Distinctions.Observer.TransferEnergy
+public import Distinctions.Observer.TransferRank
+public import Distinctions.Observer.TransferScalar
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 /-!
 # Learning a bit while preserving prior quantum work

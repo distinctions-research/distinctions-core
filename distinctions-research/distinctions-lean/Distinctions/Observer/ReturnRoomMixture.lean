@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnRoomErrors
-import Distinctions.Observer.ReturnRoomMailbox
+module
+
+public import Distinctions.Observer.ReturnRoomErrors
+public import Distinctions.Observer.ReturnRoomMailbox
+
+@[expose] public section
 
 /-!
 # What is lost when only one word returns

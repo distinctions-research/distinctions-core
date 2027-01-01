@@ -1,4 +1,8 @@
-import Distinctions.Forgetting.Reset
+module
+
+public import Distinctions.Forgetting.Reset
+
+@[expose] public section
 
 /-!
 # A joint information price for depth and viability

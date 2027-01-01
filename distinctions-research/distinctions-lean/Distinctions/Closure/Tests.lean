@@ -1,4 +1,8 @@
-import Distinctions.Closure.Ordered
+module
+
+public import Distinctions.Closure.Ordered
+
+@[expose] public section
 
 namespace Distinctions.Closure
 theorem ledger (a b c d A B C D H : ℝ)

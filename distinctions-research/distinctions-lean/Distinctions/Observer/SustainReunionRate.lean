@@ -1,5 +1,9 @@
-import Distinctions.Observer.SustainReunionFresh
-import Distinctions.Observer.SustainReunionDecision
+module
+
+public import Distinctions.Observer.SustainReunionFresh
+public import Distinctions.Observer.SustainReunionDecision
+
+@[expose] public section
 
 /-!
 # The price of waiting for a second trip

@@ -1,4 +1,8 @@
-import Distinctions.Observer.MotionRankSector
+module
+
+public import Distinctions.Observer.MotionRankSector
+
+@[expose] public section
 
 /-!
 # Every requested exchange in a finite history

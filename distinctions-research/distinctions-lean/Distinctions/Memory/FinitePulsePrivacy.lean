@@ -1,4 +1,8 @@
-import Distinctions.Memory.FinitePulseRotation
+module
+
+public import Distinctions.Memory.FinitePulseRotation
+
+@[expose] public section
 
 /-!
 # Fixed-strength monogamy and guessing from the original proxies

@@ -1,4 +1,8 @@
-import Distinctions.Memory.Geometry
+module
+
+public import Distinctions.Memory.Geometry
+
+@[expose] public section
 
 /-!
 # A connected interaction from a possibly disconnected reader

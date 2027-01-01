@@ -1,4 +1,8 @@
-import Distinctions.Comparison.Representation
+module
+
+public import Distinctions.Comparison.Representation
+
+@[expose] public section
 
 /-!
 # Binary tests in the cyclic representation

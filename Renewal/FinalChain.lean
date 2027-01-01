@@ -1,9 +1,13 @@
-import RenewalAudit
-import ConeDelivery
-import ConeSymbol
-import Staggered
-import LocalWitness
-import BackAction
+module
+
+public import RenewalAudit
+public import ConeDelivery
+public import ConeSymbol
+public import Staggered
+public import LocalWitness
+public import BackAction
+
+@[expose] public section
 
 /-!
 # From a two-field receiver test to a turnover certificate

@@ -1,4 +1,8 @@
-import Mathlib.Data.List.Nodup
+module
+
+public import Mathlib.Data.List.Nodup
+
+@[expose] public section
 
 /-!
 # Enumerating all involutions without repetition

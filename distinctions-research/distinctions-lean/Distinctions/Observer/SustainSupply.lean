@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainReceipts
+module
+
+public import Distinctions.Observer.SustainReceipts
+
+@[expose] public section
 
 noncomputable section
 namespace Distinctions.Observer.Recruit

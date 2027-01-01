@@ -1,5 +1,9 @@
-import Distinctions.Memory.BranchSelector
-import Distinctions.Memory.CriticalConstrained
+module
+
+public import Distinctions.Memory.BranchSelector
+public import Distinctions.Memory.CriticalConstrained
+
+@[expose] public section
 
 /-! # Forward and inverse matrices of the pair gates
 

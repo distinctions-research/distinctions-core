@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 Recursion LXVII.  Algebra of the two speeds and the unprimed edge.
@@ -96,7 +100,7 @@ theorem paired_edge_coefficient (L : ConeLaws R) (J h : R) (x y : Bool) :
 
 theorem straight_creation (L : ConeLaws R) (J h : R) (x : Bool) :
     pairedEdge J h x x ≠ 0 ↔ h ≠ 0 := by
-  simp only [paired_edge_coefficient L, if_true, ne_eq, L.doubleZero]
+  simp only [paired_edge_coefficient L, ite_true, ne_eq, L.doubleZero]
 
 /-- Creation out of the straight word rules out the zero-speed intersection
 as well as the pure exchange branch. -/
@@ -115,9 +119,9 @@ theorem pair_dark_iff (L : ConeLaws R) (h : R) (active : h ≠ 0) (x y : Bool) :
     pairedEdge 0 h x y = 0 ↔ x ≠ y := by
   rw [paired_edge_coefficient L]
   by_cases eq : x = y
-  · rw [if_pos eq, L.doubleZero]
+  · rw [ite_eq_left eq, L.doubleZero]
     exact iff_of_false active (fun n => n eq)
-  · rw [if_neg eq, L.addZero]
+  · rw [ite_eq_right eq, L.addZero]
     exact iff_of_true rfl eq
 
 variable {V : Type v}
@@ -144,7 +148,7 @@ theorem staggered_dark (L : ConeLaws R) (h : R) (color : V → Bool)
   intro e mem
   have ne : staggered color bit e.1 ≠ staggered color bit e.2 :=
     staggered_opposite _ _ _ (ok e mem)
-  rw [paired_edge_coefficient L, if_neg ne, L.addZero]
+  rw [paired_edge_coefficient L, ite_eq_right ne, L.addZero]
 
 /-- For a nonempty bipartite graph, that same word is dark on every
 edge exactly when the exchange term vanishes. -/
@@ -158,7 +162,7 @@ theorem staggered_dark_converse (L : ConeLaws R) (J h : R) (color : V → Bool)
     have ne : staggered color bit e.1 ≠ staggered color bit e.2 :=
       staggered_opposite _ _ _ (ok e mem)
     have a := d e mem
-    rw [paired_edge_coefficient L, if_neg ne, L.doubleZero] at a
+    rw [paired_edge_coefficient L, ite_eq_right ne, L.doubleZero] at a
     exact a
   · intro eq
     rw [eq]

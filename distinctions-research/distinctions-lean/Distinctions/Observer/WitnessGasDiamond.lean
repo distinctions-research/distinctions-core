@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessGasCross
-import Distinctions.Observer.WitnessGasCone
+module
+
+public import Distinctions.Observer.WitnessGasCross
+public import Distinctions.Observer.WitnessGasCone
+
+@[expose] public section
 
 /-!
 # The successful record fields give a disjoint lift

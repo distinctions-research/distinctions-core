@@ -1,6 +1,10 @@
-import Distinctions.Observer.NoiseWord
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Tactic.FinCases
+module
+
+public import Distinctions.Observer.NoiseWord
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 /-!
 # Three letters can be necessary on the Bloch ball

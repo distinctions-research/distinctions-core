@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnRoomClassify
+module
+
+public import Distinctions.Observer.ReturnRoomClassify
+
+@[expose] public section
 
 /-!
 # Changing the names of the two signs

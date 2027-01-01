@@ -1,4 +1,8 @@
-import Traffic
+module
+
+public import Traffic
+
+@[expose] public section
 
 /-!
 # Two duties may share contacts

@@ -1,4 +1,9 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
+
 /-!
 Finite logical skeleton only. No formalization here of entropy, real
 inequalities, the concentration argument or Hamiltonian dynamics.

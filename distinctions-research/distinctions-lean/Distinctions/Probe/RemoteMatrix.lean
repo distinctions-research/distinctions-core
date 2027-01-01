@@ -1,5 +1,9 @@
-import Distinctions.Probe.RemoteKernel
-import Distinctions.Core.FiniteMatrixQuantum
+module
+
+public import Distinctions.Probe.RemoteKernel
+public import Distinctions.Core.FiniteMatrixQuantum
+
+@[expose] public section
 
 /-!
 # Mixed states, unsharp local readouts and arbitrary joint remote effects

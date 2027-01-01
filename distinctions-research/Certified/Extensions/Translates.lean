@@ -1,7 +1,11 @@
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-! # Covering by translates, Composition and the entropy cone §2
 Finite counting proof of the logarithmic overhead. -/
@@ -65,7 +69,7 @@ theorem cover {X : Type} [Fintype X] [DecidableEq X] (S : Finset X)
     exact mem_biUnion.mpr ⟨x,mem_univ _,mem_filter.mpr ⟨mem_univ _,hx⟩⟩
   apply (not_le.mpr small)
   calc
-    _ = (univ : Finset (Fin m → X)).card := by simp [Fintype.card_fun]
+    _ = (univ : Finset (Fin m → X)).card := by simp
     _ ≤ _ := card_le_card h
     _ ≤ ∑ x, (miss x).card := card_biUnion_le
     _ ≤ ∑ _x : X, (Fintype.card X - S.card)^m := sum_le_sum (fun x _ => bound x)

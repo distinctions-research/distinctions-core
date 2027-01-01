@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainSlotBias
+module
+
+public import Distinctions.Observer.SustainSlotBias
+
+@[expose] public section
 
 /-!
 # Sharpness and a surviving pair

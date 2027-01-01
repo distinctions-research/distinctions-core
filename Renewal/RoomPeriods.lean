@@ -1,4 +1,8 @@
-import RoomCut
+module
+
+public import RoomCut
+
+@[expose] public section
 
 /-!
 # Exact rectangular period protection
@@ -21,12 +25,11 @@ theorem gap (cuts : List E) (coord : E → Nat) {n : Nat} (small : cuts.length <
         intro i hi
         obtain ⟨e,b,c⟩ := h i hi
         have p := (member_bound cuts (fun e => cell (coord e) i)
-          (by intro e; dsimp only; unfold cell; split <;> decide)).2 e b
+          (by intro e; unfold cell; split <;> decide)).2 e b
         simpa [c,cell] using p)
     have upper := sum_le cuts (f := fun e => S (List.range n) (cell (coord e)))
       (g := fun _ => 1) (by
         intro e _
-        dsimp only
         rw [one_cell]
         have := at_most_one (List.range n) List.nodup_range (coord e)
         omega)

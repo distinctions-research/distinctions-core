@@ -1,4 +1,8 @@
-import Mathlib.Data.Finset.Max
+module
+
+public import Mathlib.Data.Finset.Max
+
+@[expose] public section
 
 /-!
 # Serve the last echo first

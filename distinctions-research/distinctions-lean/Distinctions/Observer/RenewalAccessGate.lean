@@ -1,4 +1,8 @@
-import Distinctions.Observer.RenewalAccess
+module
+
+public import Distinctions.Observer.RenewalAccess
+
+@[expose] public section
 
 /-!
 # A controlled sign attains the access bound

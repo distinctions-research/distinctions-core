@@ -1,4 +1,10 @@
-import RestartDial
+module
+
+public import RestartDial
+
+@[expose] public section
+
+set_option backward.isDefEq.respectTransparency false
 
 /-!
 # Exact distance to a productive state under the revision offers
@@ -85,7 +91,7 @@ theorem lift (z : Job) (f : Bool) (k : Kind) (d : Int)
     valid (revise z f k d) ∧ view (revise z f k d) = step (view z) f k := by
   have s : valid (swap z) := And.symm h
   cases f
-  · simp only [revise,step,Bool.false_eq_true,if_false]
+  · simp only [revise,step,Bool.false_eq_true,ite_false]
     exact ⟨And.symm (closed _ _ _ s),by rw [swapped,quotient _ _ _ s u,swapped]⟩
   · exact ⟨closed _ _ _ h,quotient _ _ _ h u⟩
 
@@ -99,7 +105,7 @@ theorem fixed (z : Job) (f : Bool) (k : Kind) (d : Int) (h : valid z) (p : due z
     revise z f k d = z := by
   cases f
   · have q : due (swap z) := by simp [due,swap,live,Bool.and_comm,ne_comm] at *; exact p
-    simp only [revise,Bool.false_eq_true,if_false,refuses (swap z) k d (And.symm h) q]
+    simp only [revise,Bool.false_eq_true,ite_false,refuses (swap z) k d (And.symm h) q]
     rfl
   · exact refuses _ _ _ h p
 

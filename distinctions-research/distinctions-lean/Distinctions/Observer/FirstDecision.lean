@@ -1,5 +1,9 @@
-import Distinctions.Observer.FirstCorner
-import Distinctions.Observer.PartnerChange
+module
+
+public import Distinctions.Observer.FirstCorner
+public import Distinctions.Observer.PartnerChange
+
+@[expose] public section
 
 /-!
 # One decision effect on two different histories

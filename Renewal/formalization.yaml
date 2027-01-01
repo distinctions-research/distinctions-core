@@ -1,0 +1,117 @@
+version: v0.4
+project:
+  name: Two endpoint reports certify complete turnover on a ring
+  description: On a ring of n seats with one vacancy, each move slides either neighbor into the
+    empty seat. For n ≥ 3 the reachable arrangements form a cycle of length n(n−1). When 4 divides
+    n and n ≥ 4, two claimants can certify that every claimant changed seats. Each reports one bit
+    at each of two observations. The test succeeds on successive displacement bands, even if moves
+    reverse direction.
+  authors:
+  - Matthew Houston
+  license: MIT
+  responsible_maintainers:
+  - Matthew Houston
+classification:
+  arxiv:
+  - cs.DC
+  - math.CO
+  msc2020:
+  - 05C70
+  - 68W15
+  - 03B35
+sources:
+- title: Two local comparisons certify a change of every mobile partner
+  authors:
+  - Matthew Houston
+  id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/Renewal/Lean_to_Common_World_XXVIII.md
+  type: other
+  location: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/Renewal/Lean_to_Common_World_XXVIII.md
+  relationship: formalizes
+  note: Section 1 gives the vacancy model and the local certificate. The signed orbit is developed
+    in the companion VacancyOrbit.lean.
+  license: CC-BY-4.0
+  author_endorsement: participated
+- title: Distinctions Lean development • Renewal/LocalWitness.lean
+  authors:
+  - Matthew Houston
+  id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/Renewal/LocalWitness.lean
+  type: other
+  location: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/Renewal/LocalWitness.lean
+  relationship: adapts
+  note: Earlier proof in this repository. The new package ports the dependencies and exposes a standalone
+    statement for comparison.
+  license: MIT
+  author_endorsement: participated
+related_formalizations:
+- id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/Renewal/LocalWitness.lean
+  relationship: adapts
+  note: Same project and proof lineage. The Lean 4.37.1 port separates the problem statement from
+    the proof. See the earlier file for its original context.
+status:
+  scope: Initially seat zero is vacant and claimant i occupies seat i for 1 ≤ i < n. Label the seats
+    cyclically modulo four. Each of claimants 1 and n−1 reports whether its seat mark minus its
+    original mark, reduced modulo four, is 2 or 3. Agreement within both observations and a flip
+    between them certify a different seat for every claimant. The proof uses a single signed displacement,
+    even when slides reverse. Silence is inconclusive.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+automation:
+  methods:
+  - method: agent
+    models:
+    - Codex
+    - Astra6.3
+    - Gemini Neon
+    framework: ChatGPT and supporting agents
+    tool_setup: Codex agents used Lean 4.37.1, Lake, Comparator and Python scripts for the port.
+      The project used Astra6.3 for mathematical development and Gemini Neon for review and coordination.
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: hosted environment
+    prompting_notes: Preserve the hypotheses and conclusions in a small standalone challenge. Port
+      the existing proof, build it and compare the declarations.
+  spend_usd: not tracked
+  notes: Matthew Houston framed the research and directed the project. Agents wrote and checked
+    Lean proofs. The listed systems are project credits. Individual model contributions to every
+    lemma were not logged. See https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/ATTRIBUTION.md
+fidelity:
+  divergences: The selection covers the discrete orbit and a sufficient local test. It imposes no
+    stochastic law and gives no rate, physical lifetime or guarantee that every trajectory reaches
+    a new band.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: Agents compared the statements with the cited sources and ran local Lean and Comparator
+    checks. Independent human review and priority have not been established. Novelty is unknown.
+alignment:
+  namespace: Vacancy and Receiver
+  statements:
+  - source: VacancyOrbit.lean, signed orbit
+    lean: Vacancy.slide_cycle
+    module: Challenge
+    status: proved
+    note: Both slides are unit steps, every reachable table has a coordinate, and coordinates agree
+      precisely modulo n(n−1).
+  - source: Section 1, the local test
+    lean: Receiver.sound
+    module: Challenge
+    status: proved
+    note: At any two signed displacements, a positive test implies a change for every claimant.
+  - source: Section 1, successive bands
+    lean: Receiver.visited
+    module: Challenge
+    status: proved
+    note: For integer j, band j consists of displacements whose Euclidean quotient by n−1 is 2j
+      or −2j. Every pair in bands j and j+1 passes.
+  - source: Section 1, reachable tables
+    lean: Receiver.reachable_sound
+    module: Challenge
+    status: proved
+    note: The observations suffice for any two reachable arrangements without supplying the displacement
+      or a clock.
+acknowledgements: Thanks to the Lean, Lake and Comparator developers.

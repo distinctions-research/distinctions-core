@@ -1,6 +1,10 @@
-import Distinctions.TwoDeletions.Simplex
-import Mathlib.Order.Interval.Finset.Nat
-import Mathlib.Data.Finset.Lattice.Fold
+module
+
+public import Distinctions.TwoDeletions.Simplex
+public import Mathlib.Order.Interval.Finset.Nat
+public import Mathlib.Data.Finset.Lattice.Fold
+
+@[expose] public section
 
 /-!
 # Two deletions, pp. 1–2. The external bound and its maximizer

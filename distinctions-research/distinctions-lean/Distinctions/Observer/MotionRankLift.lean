@@ -1,6 +1,10 @@
-import Distinctions.Observer.MotionRankHistory
-import Distinctions.Observer.MotionRankTorque
-import Mathlib.Tactic.FinCases
+module
+
+public import Distinctions.Observer.MotionRankHistory
+public import Distinctions.Observer.MotionRankTorque
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 /-!
 # From a physical rotation to motion on all the ranks

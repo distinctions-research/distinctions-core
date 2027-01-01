@@ -1,5 +1,9 @@
-import Extensions.Communication
-import Extensions.Translates
+module
+
+public import Extensions.Communication
+public import Extensions.Translates
+
+@[expose] public section
 
 /-! Two-sided finite bound for translation-invariant broadcast tasks.
 The cost is measured in message alphabet size. Translation preserves

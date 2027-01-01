@@ -1,8 +1,12 @@
-import Distinctions.Observer.PreservedTest
-import Mathlib.Analysis.InnerProductSpace.Adjoint
-import Mathlib.Algebra.Order.BigOperators.Ring.Finset
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import Distinctions.Observer.PreservedTest
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.Algebra.Order.BigOperators.Ring.Finset
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # A finite survival bound from alternating negative answers

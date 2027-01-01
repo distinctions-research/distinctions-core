@@ -1,5 +1,9 @@
-import TrafficOverlap
-import RenewalLaw
+module
+
+public import TrafficOverlap
+public import RenewalLaw
+
+@[expose] public section
 
 /-!
 # One circulation measured by two kinds of intervention

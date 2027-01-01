@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterDisk
-import Distinctions.Observer.EncounterOrder
+module
+
+public import Distinctions.Observer.EncounterDisk
+public import Distinctions.Observer.EncounterOrder
+
+@[expose] public section
 
 /-!
 # An error floor from the material in reach

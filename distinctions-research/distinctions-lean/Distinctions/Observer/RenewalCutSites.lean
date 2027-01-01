@@ -1,4 +1,8 @@
-import Distinctions.Observer.RenewalCutRate
+module
+
+public import Distinctions.Observer.RenewalCutRate
+
+@[expose] public section
 
 /-!
 # A density test on finite rings

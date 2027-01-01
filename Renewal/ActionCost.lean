@@ -1,4 +1,10 @@
-import OrbitSign
+module
+
+public import OrbitSign
+
+@[expose] public section
+
+set_option backward.isDefEq.respectTransparency false
 
 /-!
 # The cost of changing the one-sided requests
@@ -64,9 +70,9 @@ def index (m : Int) (x : Pair) :=
 
 theorem same_index (m : Int) (s : Bool) (x : Pair) :
     index m (use m s x) = index m x := by
-  have add (z : Int) : (z+m)%m=z%m := Int.add_emod_self
+  have add (z : Int) : (z+m)%m=z%m := Int.add_emod_right _ _
   have sub (z : Int) : (z-m)%m=z%m := by simpa only [Int.sub_add_cancel] using
-    (Int.add_emod_self (a := z-m) (b := m)).symm
+    (Int.add_emod_right (a := z-m) (b := m)).symm
   rcases x with ⟨u,v,d⟩
   cases u <;> cases v <;> cases s <;>
     simp [index,use,Int.sub_sub_self,show m-1-(d+m)=m-1-d-m by omega,

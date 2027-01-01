@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnCarrierBasis
-import Distinctions.Observer.ReturnCarrierAngles
+module
+
+public import Distinctions.Observer.ReturnCarrierBasis
+public import Distinctions.Observer.ReturnCarrierAngles
+
+@[expose] public section
 
 /-!
 # A two-offset rigidity theorem for an occupied encounter

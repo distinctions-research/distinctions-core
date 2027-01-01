@@ -1,6 +1,10 @@
-import Distinctions.Observer.LearnerQuantum
-import Distinctions.Observer.LearnerHistory
-import Distinctions.Observer.CollisionSchedule
+module
+
+public import Distinctions.Observer.LearnerQuantum
+public import Distinctions.Observer.LearnerHistory
+public import Distinctions.Observer.CollisionSchedule
+
+@[expose] public section
 
 /-!
 # Occupied lines of a permutation collision

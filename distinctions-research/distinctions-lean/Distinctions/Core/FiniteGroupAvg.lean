@@ -1,7 +1,11 @@
-import Mathlib.GroupTheory.Abelianization
-import Mathlib.Analysis.InnerProductSpace.Basic
-import Mathlib.Tactic.Group
-import Distinctions.Core.FiniteProbInfo
+module
+
+public import Mathlib.GroupTheory.Abelianization.Defs
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.Tactic.Group
+public import Distinctions.Core.FiniteProbInfo
+
+@[expose] public section
 
 /-!
 # Finite group averages and inventories (The Physics of a Record, §§4–5)

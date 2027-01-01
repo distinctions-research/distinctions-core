@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 namespace DateCheck
 set_option maxHeartbeats 2000000
 set_option maxRecDepth 3000

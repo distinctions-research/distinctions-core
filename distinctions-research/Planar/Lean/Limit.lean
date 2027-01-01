@@ -1,5 +1,9 @@
-import Parity
-import Upper
+module
+
+public import Parity
+public import Upper
+
+@[expose] public section
 
 /-!
 # The limit in Ben-Av et al., Conjecture 3.3
@@ -33,7 +37,7 @@ private theorem pair_bound (d w m p : ℝ) (hm : 0 < m)
         h0 (by linarith [show 0 < 2 / m by positivity] : 0 ≤ 1-p/2)
       linarith only [h]
     have h := mul_le_mul_of_nonneg_right
-      (le_trans (add_le_add_right hlt 1) (Real.add_one_le_exp _)) dp.le
+      (le_trans (add_le_add_left hlt 1) (Real.add_one_le_exp _)) dp.le
     rw [show (d^2:ℝ)^(p/2) = Real.exp (Real.log (d^2) * (p/2-1)) * d^2 from by
       rw [Real.rpow_def_of_pos dp, show Real.log (d^2) * (p/2) =
         Real.log (d^2) * (p/2-1) + Real.log (d^2) by ring, Real.exp_add, Real.exp_log dp]]
@@ -48,7 +52,6 @@ private theorem pair_bound (d w m p : ℝ) (hm : 0 < m)
 private theorem unit_dot_bound {x y a b : ℝ} (hu : x^2+y^2=1) :
     (x*a+y*b)^2 ≤ a^2+b^2 := by
   have h := congrArg (fun t : ℝ => t * (a^2+b^2)) hu
-  dsimp at h
   linarith only [h, sq_nonneg (x*b-y*a)]
 
 /-- The parity defect applies along *every* direction of the doubled frame. -/
@@ -62,7 +65,7 @@ private theorem row_defect (q : ℕ) (a b : Fin (2*q+1) → ℝ)
     nlinarith [sq_abs (a i*a j + b i*b j)]
   have ht := odd_projection q _ hab
   rw [sum_add_distrib, ← mul_sum, ← mul_sum] at ht
-  exact ht.trans (add_le_add_right (unit_dot_bound (h i)) _)
+  exact ht.trans (add_le_add_left (unit_dot_bound (h i)) _)
 
 /-- A dimension-two bound with an elementary parity proof. -/
 theorem optimal_below (q : ℕ) (p : ℝ) (hp : 0 < p)

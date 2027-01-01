@@ -1,4 +1,8 @@
-import Distinctions.Physics.Product
+module
+
+public import Distinctions.Physics.Product
+
+@[expose] public section
 
 /-!
 # The correlated-branch counterexample, §16

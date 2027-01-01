@@ -1,4 +1,8 @@
-import RenewalLaw
+module
+
+public import RenewalLaw
+
+@[expose] public section
 
 /-!
 # Persistence of a spontaneous polarity in the direct contact rule
@@ -183,7 +187,7 @@ theorem finite_exit {a b z : Int} {m : Nat} {D U H : Nat → Int}
       have a2 := Int.mul_le_mul_of_nonneg_left (ih (i+1)) posU
       have a3 := Int.mul_le_mul_of_nonneg_left (ih i) posH
       have a4 := Int.mul_le_mul_of_nonneg_left bound (show 0 ≤ z^t from Int.le_of_lt (Int.pow_pos pz))
-      rw [exits,if_neg u,if_pos k,Int.mul_add,Int.mul_add,
+      rw [exits,ite_eq_right u,ite_eq_left k,Int.mul_add,Int.mul_add,
         Int.mul_left_comm (b^m) (D i),Int.mul_left_comm (b^m) (U i),
         Int.mul_left_comm (b^m) (H i), Int.pow_succ,Int.mul_assoc]
       rw [Int.mul_add,Int.mul_add,Int.mul_left_comm (z^t) (D i),

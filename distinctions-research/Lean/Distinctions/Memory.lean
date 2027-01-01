@@ -1,4 +1,8 @@
-import Distinctions.Networks
+module
+
+public import Distinctions.Networks
+
+@[expose] public section
 
 /-!
 # A full two-tick memory model, with arbitrary integer capacities
@@ -101,6 +105,7 @@ def readWire (c : Caps) (w : W c.jobs) : Inputs c :=
 
 theorem wire_read (c : Caps) (w : W c.jobs) : (readWire c w).wire = w := by
   simp only [readWire, Inputs.wire, recat]
+  exact recat (m := c.a0 + c.a1 + c.a2 + c.b0 + c.b1) (n := c.b2) w
 
 theorem bit_bound {c : Caps} {n : Nat} (f : Inputs c → W n)
     (inj : Function.Injective f) : c.jobs ≤ n := by

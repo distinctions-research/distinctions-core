@@ -1,4 +1,8 @@
-import Distinctions.Observer.RenewalSpacing
+module
+
+public import Distinctions.Observer.RenewalSpacing
+
+@[expose] public section
 
 /-!
 # Simultaneous local gates on a line

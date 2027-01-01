@@ -1,5 +1,9 @@
-import Distinctions.Memory.Stability
-import Distinctions.Memory.Registration
+module
+
+public import Distinctions.Memory.Stability
+public import Distinctions.Memory.Registration
+
+@[expose] public section
 
 /-! # A uniform support constant and a two-message transfer theorem
 

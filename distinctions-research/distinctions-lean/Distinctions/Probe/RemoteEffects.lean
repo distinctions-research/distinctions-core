@@ -1,4 +1,8 @@
-import Distinctions.Probe.Comparison
+module
+
+public import Distinctions.Probe.Comparison
+
+@[expose] public section
 
 /-!
 # Positive outcome operators on the comparison space

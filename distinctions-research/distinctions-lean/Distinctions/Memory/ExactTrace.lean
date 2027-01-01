@@ -1,4 +1,8 @@
-import Distinctions.Memory.Trace
+module
+
+public import Distinctions.Memory.Trace
+
+@[expose] public section
 
 /-!
 # Exact dependence created by registration

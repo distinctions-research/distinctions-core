@@ -1,4 +1,8 @@
-import Distinctions.Memory
+module
+
+public import Distinctions.Memory
+
+@[expose] public section
 
 /-!
 # When deadlines defeat cycle packing

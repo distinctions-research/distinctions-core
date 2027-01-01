@@ -1,6 +1,10 @@
-import Distinctions.Gravity.Ward
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-import Mathlib.Tactic.Linarith
+module
+
+public import Distinctions.Gravity.Ward
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 noncomputable section
 namespace Distinctions.Gravity

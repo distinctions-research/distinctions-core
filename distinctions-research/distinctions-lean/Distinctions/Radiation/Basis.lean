@@ -1,4 +1,8 @@
-import Distinctions.Radiation.Pulse
+module
+
+public import Distinctions.Radiation.Pulse
+
+@[expose] public section
 
 /-!
 # Independence of the screen basis

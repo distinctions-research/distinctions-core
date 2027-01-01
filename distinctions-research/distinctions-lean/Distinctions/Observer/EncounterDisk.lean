@@ -1,8 +1,12 @@
-import Distinctions.Observer.EncounterPhase
-import Distinctions.Observer.EncounterTrace
-import Distinctions.Observer.EncounterCycleSpin
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Positivity
+module
+
+public import Distinctions.Observer.EncounterPhase
+public import Distinctions.Observer.EncounterTrace
+public import Distinctions.Observer.EncounterCycleSpin
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-!
 # From the blind directions to observable order error

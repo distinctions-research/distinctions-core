@@ -1,7 +1,11 @@
-import Distinctions.Observer.FirstPair
-import Distinctions.Observer.FirstPadding
-import Distinctions.Observer.FirstSliceErase
-import Distinctions.Observer.FirstDecisionFamily
+module
+
+public import Distinctions.Observer.FirstPair
+public import Distinctions.Observer.FirstPadding
+public import Distinctions.Observer.FirstSliceErase
+public import Distinctions.Observer.FirstDecisionFamily
+
+@[expose] public section
 
 /-!
 # Joint erasure and a common pair of write maps

@@ -1,4 +1,8 @@
-import Distinctions.Observer.PartnerChangeLayout
+module
+
+public import Distinctions.Observer.PartnerChangeLayout
+
+@[expose] public section
 
 /-!
 # Restoration of a fair binary selector

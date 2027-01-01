@@ -1,4 +1,8 @@
-import Flux
+module
+
+public import Flux
+
+@[expose] public section
 
 /-!
 # Waiting rank for a closed time-independent service
@@ -36,7 +40,7 @@ theorem square (i j : I) :
   unfold term realBlock imagBlock sq
   rw [p.symm i j,p.skew i j]
   by_cases h : p.energy i = p.energy j
-  · simp only [if_pos h,if_pos h.symm,Int.mul_neg]; omega
+  · simp only [ite_eq_left h,ite_eq_left h.symm,Int.mul_neg]; omega
   · simp [h,Ne.symm h]
 
 def numerator := S xs (fun i => S xs (p.term i))
@@ -64,7 +68,7 @@ theorem row (i : I) (hi : i ∈ xs) : sq (p.diag i) ≤ S xs (p.term i) := by
     · subst j
       have := p.nonneg ys i
       have e := sq_nn (p.imagBlock i i)
-      rw [realBlock,if_pos rfl]; unfold diag; omega
+      rw [realBlock,ite_eq_left rfl]; unfold diag; omega
     · have := ih t
       have a := sq_nn (p.realBlock i j)
       have b := sq_nn (p.imagBlock i j)

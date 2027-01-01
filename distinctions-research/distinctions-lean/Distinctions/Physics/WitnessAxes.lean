@@ -1,4 +1,8 @@
-import Distinctions.Physics.CHSH
+module
+
+public import Distinctions.Physics.CHSH
+
+@[expose] public section
 
 /-!
 # Splitting the witness axis

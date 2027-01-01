@@ -1,5 +1,9 @@
-import Distinctions.Cones.Records
-import Distinctions.Cones.Allocation
+module
+
+public import Distinctions.Cones.Records
+public import Distinctions.Cones.Allocation
+
+@[expose] public section
 
 /-!
 # Existence of the best target and optimal measured chains

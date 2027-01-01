@@ -1,4 +1,8 @@
-import ThroughReader
+module
+
+public import ThroughReader
+
+@[expose] public section
 
 /-! # Eight states from a completely wrong start
 Index by distance above the least favorable endpoint. Arrivals

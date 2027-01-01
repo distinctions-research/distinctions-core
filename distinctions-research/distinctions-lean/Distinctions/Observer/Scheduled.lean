@@ -1,7 +1,11 @@
-import Mathlib.Data.List.Basic
-import Mathlib.Data.Set.Basic
-import Mathlib.Order.Bounds.Defs
-import Mathlib.Tactic.FinCases
+module
+
+public import Mathlib.Data.List.Basic
+public import Mathlib.Data.Set.Basic
+public import Mathlib.Order.Bounds.Defs
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 /-!
 # When must the encoder use memory?

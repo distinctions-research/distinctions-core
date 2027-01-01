@@ -1,5 +1,9 @@
-import Distinctions.Fifty.Flats
-import Distinctions.Fifty.Rank
+module
+
+public import Distinctions.Fifty.Flats
+public import Distinctions.Fifty.Rank
+
+@[expose] public section
 
 /-!
 # What rank misses about the cost of a test, §2 (Distinctions 50D)

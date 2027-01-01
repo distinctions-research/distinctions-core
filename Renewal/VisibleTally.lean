@@ -1,4 +1,10 @@
-import LivingGate
+module
+
+public import LivingGate
+
+@[expose] public section
+
+set_option backward.isDefEq.respectTransparency false
 
 /-!
 # One visible current suffices after an endpoint tilt

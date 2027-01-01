@@ -1,5 +1,9 @@
-import Distinctions.Probe.SignedCounts
-import Distinctions.Probe.RankCounts
+module
+
+public import Distinctions.Probe.SignedCounts
+public import Distinctions.Probe.RankCounts
+
+@[expose] public section
 
 /-!
 # From experimental fourth differences to positive kernels

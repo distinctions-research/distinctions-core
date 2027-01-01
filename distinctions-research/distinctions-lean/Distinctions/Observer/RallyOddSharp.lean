@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyOdd
+module
+
+public import Distinctions.Observer.RallyOdd
+
+@[expose] public section
 
 /-!
 # The odd-horizon lower bound for reversible experiments

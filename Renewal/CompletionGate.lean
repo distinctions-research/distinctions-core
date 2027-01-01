@@ -1,5 +1,9 @@
-import LocalWitness
-import EffectPower
+module
+
+public import LocalWitness
+public import EffectPower
+
+@[expose] public section
 
 /-!
 # An occupied reversible payload controlled by global completion

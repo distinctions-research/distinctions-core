@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 Complete local tables for the returning pair. Lean 4.19.0 and Std.

@@ -1,7 +1,11 @@
-import Distinctions.Memory.Leakage
-import Distinctions.Memory.Moving
-import Distinctions.Memory.MotionLift
-import Distinctions.Memory.Spectator
+module
+
+public import Distinctions.Memory.Leakage
+public import Distinctions.Memory.Moving
+public import Distinctions.Memory.MotionLift
+public import Distinctions.Memory.Spectator
+
+@[expose] public section
 
 /-!
 # A one-parameter interaction with a quadratic signal

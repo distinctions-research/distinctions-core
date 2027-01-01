@@ -1,4 +1,8 @@
-import Distinctions.Comparison.Scaled
+module
+
+public import Distinctions.Comparison.Scaled
+
+@[expose] public section
 
 /-!
 # Repeated changes of frame force reciprocity

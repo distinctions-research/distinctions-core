@@ -1,4 +1,9 @@
-import Basic
+module
+
+public import Basic
+
+@[expose] public section
+
 /-! The second, third and fourth moments of the doubled inner product. -/
 namespace Distinctions
 open Finset
@@ -127,7 +132,7 @@ theorem fourth_moment (a b : ι → ℝ) (hu : ∀ i, (a i)^2+(b i)^2=1)
     linear_combination (a i*b i)*hu i
   have hw : w^2 ≤ C*(t-C) := by
     have h := sum_mul_sq_le_sq_mul_sq univ (fun i => a i*b i) (fun i => (b i)^2)
-    simp only [mul_pow, ← pow_add, ← pow_mul, Nat.reduceMul, mul_assoc, Nat.reduceAdd] at h
+    simp only [mul_pow, ← pow_mul, Nat.reduceMul, mul_assoc] at h
     simp only [show ∀ x : ℝ, x * x^2 = x^3 by intro x; ring] at h
     rw [← bc]
     exact h

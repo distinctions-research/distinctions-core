@@ -1,4 +1,8 @@
-import Distinctions.Physics.RecoilTrace
+module
+
+public import Distinctions.Physics.RecoilTrace
+
+@[expose] public section
 
 /-!
 # The depth certificate survives readout errors

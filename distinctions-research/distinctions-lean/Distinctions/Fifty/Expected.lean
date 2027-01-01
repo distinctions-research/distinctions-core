@@ -1,6 +1,10 @@
-import Distinctions.Fifty.Recurrence
-import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
-import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+module
+
+public import Distinctions.Fifty.Recurrence
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Basic
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+
+@[expose] public section
 
 /-!
 # Zero-error randomized audits with expected cost

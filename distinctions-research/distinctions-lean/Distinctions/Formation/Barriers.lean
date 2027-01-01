@@ -1,7 +1,11 @@
-import Distinctions.Formation.Polynomial
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.NormNum
-import Mathlib.Tactic.Linarith
+module
+
+public import Distinctions.Formation.Polynomial
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # Algebraic barriers for the launch threshold

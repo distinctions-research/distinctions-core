@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # A path that repairs and remembers
@@ -75,11 +79,11 @@ theorem count_lower (D δ : Nat) (zs : List Nat) (h : ∀ z ∈ zs, z ≤ D) :
     simp only [List.sum_cons,List.map_cons,List.filter_cons,Nat.mul_add]
     by_cases k : D-z ≤ δ
     · have l := Nat.mul_le_mul_left δ m
-      simp only [decide_eq_true k,if_true,List.length_cons,Nat.mul_succ]
+      simp only [decide_eq_true k,ite_true,List.length_cons,Nat.mul_succ]
       omega
     · have l := Nat.mul_le_mul_left z (show δ ≤ D-z by omega)
       rw [Nat.mul_comm z δ] at l
-      simp only [decide_eq_false k,Bool.false_eq_true,if_false]
+      simp only [decide_eq_false k,Bool.false_eq_true,ite_false]
       omega
 
 theorem error_upper (D δ : Nat) (zs : List Nat) :
@@ -89,10 +93,10 @@ theorem error_upper (D δ : Nat) (zs : List Nat) :
   | cons z zs ih =>
     unfold deficit retained at *
     by_cases k : D-z ≤ δ
-    · simp only [List.filter_cons,decide_eq_true k,if_true,List.map_cons,List.sum_cons,
+    · simp only [List.filter_cons,decide_eq_true k,ite_true,List.map_cons,List.sum_cons,
         List.length_cons,Nat.mul_succ]
       omega
-    · simpa [k] using ih
+    · simpa only [List.filter_cons,decide_eq_false k,Bool.false_eq_true,ite_false] using ih
 
 theorem count_upper (D δ : Nat) (zs : List Nat) :
     (D-δ) * (retained D δ zs).length ≤ trace zs := by
@@ -102,9 +106,9 @@ theorem count_upper (D δ : Nat) (zs : List Nat) :
     unfold trace retained at *
     simp only [List.filter_cons,List.sum_cons]
     by_cases k : D-z ≤ δ
-    · simp only [decide_eq_true k,if_true,List.length_cons,Nat.mul_succ]
+    · simp only [decide_eq_true k,ite_true,List.length_cons,Nat.mul_succ]
       omega
-    · simp only [decide_eq_false k,Bool.false_eq_true,if_false]
+    · simp only [decide_eq_false k,Bool.false_eq_true,ite_false]
       omega
 
 end Modes

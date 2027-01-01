@@ -1,5 +1,9 @@
-import Mathlib.Analysis.InnerProductSpace.Projection
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Projection.Basic
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # Phase visits in a common frame

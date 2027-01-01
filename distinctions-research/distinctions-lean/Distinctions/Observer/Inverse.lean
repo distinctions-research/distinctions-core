@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Calculus.MeanValue
-import Mathlib.Topology.Algebra.Order.Archimedean
+module
+
+public import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Topology.Algebra.Order.Archimedean
+
+@[expose] public section
 
 /-!
 # Two inverse problems

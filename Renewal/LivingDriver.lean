@@ -1,4 +1,8 @@
-import LivingCost
+module
+
+public import LivingCost
+
+@[expose] public section
 
 /-!
 # Controller states and the cost of preserving mixed orders

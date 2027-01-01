@@ -1,10 +1,14 @@
-import Mathlib.GroupTheory.Perm.Cycle.Basic
-import Mathlib.Data.Real.Sqrt
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.GroupTheory.Perm.Cycle.Basic
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # Hidden pairings of maximally entangled letters

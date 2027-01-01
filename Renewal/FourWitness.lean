@@ -1,5 +1,9 @@
-import Recharge
-import RenewalLaw
+module
+
+public import Recharge
+public import RenewalLaw
+
+@[expose] public section
 
 /-!
 # Three members can balance. A fourth forces a discrepancy.

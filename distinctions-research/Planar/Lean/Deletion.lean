@@ -1,4 +1,8 @@
-import Basic
+module
+
+public import Basic
+
+@[expose] public section
 
 /-!
 # A two-vertex deletion argument
@@ -38,7 +42,6 @@ theorem deletion_exists {q : ℕ} (hq : 3 ≤ q) (l r : Fin q → ℝ)
   have count (v : ℝ) : (∑ _ : Fin q, v) = (q:ℝ)*v := by simp
   simp only [sum_add_distrib, sum_sub_distrib, count, ← mul_sum, hcross] at hh
   have hw := congrArg (fun x : ℝ => (q:ℝ) * x) hrows
-  dsimp only at hw
   linarith only [hg, hh, hw]
 
 /-- Sum the lower bound from squared overlaps. The coordinates are doubled

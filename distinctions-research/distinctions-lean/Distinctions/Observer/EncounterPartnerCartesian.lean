@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterPartnerBound
+module
+
+public import Distinctions.Observer.EncounterPartnerBound
+
+@[expose] public section
 
 /-!
 # The Cartesian crossed contraction

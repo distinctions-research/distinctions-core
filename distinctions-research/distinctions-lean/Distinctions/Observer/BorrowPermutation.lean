@@ -1,4 +1,8 @@
-import Distinctions.Observer.BorrowSector
+module
+
+public import Distinctions.Observer.BorrowSector
+
+@[expose] public section
 
 /-!
 # Exchange on basis labels

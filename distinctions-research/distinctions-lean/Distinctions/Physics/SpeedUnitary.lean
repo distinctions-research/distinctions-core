@@ -1,7 +1,11 @@
-import Distinctions.Physics.SpeedAngle
-import Distinctions.Physics.SpeedVariance
-import Mathlib.Analysis.Normed.Algebra.MatrixExponential
-import Mathlib.Analysis.SpecialFunctions.Exponential
+module
+
+public import Distinctions.Physics.SpeedAngle
+public import Distinctions.Physics.SpeedVariance
+public import Mathlib.Analysis.Normed.Algebra.MatrixExponential
+public import Mathlib.Analysis.SpecialFunctions.Exponential
+
+@[expose] public section
 
 /-!
 # Finite-dimensional quantum speed limit for binary discrimination

@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainRoutePulse
+module
+
+public import Distinctions.Observer.SustainRoutePulse
+
+@[expose] public section
 
 /-!
 # Pairing translated binary schedules

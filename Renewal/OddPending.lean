@@ -1,4 +1,8 @@
-import Lifetime
+module
+
+public import Lifetime
+
+@[expose] public section
 
 /-!
 # The cost of odd cardinality in a uniform classical pending ensemble

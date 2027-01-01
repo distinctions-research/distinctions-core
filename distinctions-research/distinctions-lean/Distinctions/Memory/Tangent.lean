@@ -1,7 +1,11 @@
-import Distinctions.Memory.Purity
-import Distinctions.Memory.Gauge
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.LocalExtr.Basic
+module
+
+public import Distinctions.Memory.Purity
+public import Distinctions.Memory.Gauge
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.LocalExtr.Basic
+
+@[expose] public section
 
 /-! # Tangent calculation for a calibrated reader (§§10–11)
 

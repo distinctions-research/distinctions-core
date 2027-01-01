@@ -1,4 +1,8 @@
-import Distinctions.TwoDeletions.Optimum
+module
+
+public import Distinctions.TwoDeletions.Optimum
+
+@[expose] public section
 
 /-!
 # Two deletions. A small-rank argument independent of Bai's theorem

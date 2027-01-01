@@ -1,5 +1,9 @@
-import ProbeBudget
-import Comparison
+module
+
+public import ProbeBudget
+public import Comparison
+
+@[expose] public section
 
 /-!
 # The minimum number of ordered neutral tests is fifteen
@@ -30,7 +34,7 @@ theorem bit_add (i j : Int) : bit (i+j) = (bit i ^^ bit j) := by
     simp [a,b] <;> omega
 
 theorem bit_neg (i : Int) : bit (-i) = bit i := by
-  simp [bit]; omega
+  simp [bit] <;> omega
 
 theorem project {u v : V} (hu : Root u) (hv : Root v) :
     vec (plus u v) = ProbeBudget.plus (vec u) (vec v) := by
@@ -203,7 +207,7 @@ theorem same_path (t : Test) (op : V → V → Bool → Bool)
   | ask u v yes no ih _ =>
     have q := quiet u v (by simp [Test.path])
     have tail := ih (fun i j h => quiet i j (List.mem_cons_of_mem (u,v) h))
-    simp only [Test.run,q,id_eq,and_self,if_true,tail]
+    simp only [Test.run,q,id_eq,and_self,ite_true,tail]
 
 theorem adaptive (t : Test) (accept : t.run (fun _ _ => id) = true)
     (valid : ∀ op : V → V → Bool → Bool, Compatible op → t.run op = true →

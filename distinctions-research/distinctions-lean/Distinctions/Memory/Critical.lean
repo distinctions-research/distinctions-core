@@ -1,4 +1,8 @@
-import Distinctions.Memory.CriticalJet
+module
+
+public import Distinctions.Memory.CriticalJet
+
+@[expose] public section
 
 /-!
 # Scalar analytic critical values form a countable set

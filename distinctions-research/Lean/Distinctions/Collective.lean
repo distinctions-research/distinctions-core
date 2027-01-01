@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Scalar experiments and Johnson cliques
@@ -143,7 +147,7 @@ theorem fixed_identifies {obs : Option X → Q → A} {k : Nat} (h : Fixed obs k
   · intro z
     rw [schedule_run]
     have p : ∃ u, qs.map (obs u) = qs.map (obs z) := ⟨z,rfl⟩
-    simp only [decode,dif_pos p]
+    simp only [decode,dite_eq_left p]
     apply sep
     exact List.map_inj_left.mp (Classical.choose_spec p)
 

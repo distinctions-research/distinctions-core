@@ -1,5 +1,9 @@
-import Mathlib.Logic.Equiv.Basic
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Logic.Equiv.Basic
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # What can clear its own report?

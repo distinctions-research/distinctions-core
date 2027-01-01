@@ -1,0 +1,27 @@
+name = "DistinctionsFlagship"
+version = "1.0.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[lean_lib]]
+name = "DistinctionsFlagshipProofs"
+roots = [
+  "FourReadings",
+  "LocalWitness",
+  "MarkCost",
+  "MistakeRoots",
+  "OneContact",
+  "PopulationRead",
+  "ReceiverPhase",
+  "RenewalWindow",
+  "SharedTurn",
+  "TurnoverBit",
+  "VacancyBoard",
+  "VacancyOrbit",
+  "VacancySheet",
+]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

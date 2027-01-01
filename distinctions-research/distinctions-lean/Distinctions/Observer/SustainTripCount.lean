@@ -1,6 +1,10 @@
-import Distinctions.Observer.SustainTripLift
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import Distinctions.Observer.SustainTripLift
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Data.Fintype.BigOperators
+
+@[expose] public section
 
 /-!
 # Counting independent commands

@@ -1,4 +1,8 @@
-import ArrowSector
+module
+
+public import ArrowSector
+
+@[expose] public section
 
 /-!
 # A positive form on every finite wave in every tree sector

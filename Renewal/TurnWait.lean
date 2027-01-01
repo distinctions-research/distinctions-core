@@ -1,4 +1,8 @@
-import RenewalLaw
+module
+
+public import RenewalLaw
+
+@[expose] public section
 
 /-!
 # Stopping a symmetric edit walk on a finite cycle
@@ -63,18 +67,18 @@ theorem recurrence (m d : Nat) (pos : 0 < m) (valid : d ≤ m) :
   unfold H A B lower upper
   by_cases i : d=0
   · subst d
-    simp only [if_true,if_neg (show ¬0=m by omega),Nat.sub_zero,Nat.zero_add,
+    simp only [ite_true,ite_eq_right (show ¬0=m by omega),Nat.sub_zero,Nat.zero_add,
       Int.natCast_zero,Int.natCast_one,Int.pow_zero,show (3:Int)^1=3 by decide,l,Int.mul_zero]
     have a := left (3^(m-1)) m
     omega
   by_cases j : d=m
   · subst d
-    simp only [if_neg i,if_true,Nat.sub_self,
+    simp only [ite_eq_right i,ite_true,Nat.sub_self,
       show m-(m-1)=1 by omega, Int.pow_zero,show (3:Int)^1=3 by decide,l]
     rw [show ((m-1:Nat):Int) = (m:Int)-1 by omega]
     have a := right (3^(m-1)) m
     omega
-  · simp only [if_neg i,if_neg j]
+  · simp only [ite_eq_right i,ite_eq_right j]
     let u : Int := 3^(m-(d+1))
     let v : Int := 3^(d-1)
     have a : (3:Int)^(m-d)=3*u := by

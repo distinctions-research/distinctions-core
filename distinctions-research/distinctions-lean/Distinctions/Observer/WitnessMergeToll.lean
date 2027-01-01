@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessMergePrice
+module
+
+public import Distinctions.Observer.WitnessMergePrice
+
+@[expose] public section
 
 /-!
 # A launch or output surcharge

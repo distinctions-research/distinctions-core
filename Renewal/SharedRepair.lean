@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- A finite formal core for the gap gas, using false for +1 and true for -1. -/
 namespace Repair

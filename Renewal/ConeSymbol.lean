@@ -1,4 +1,8 @@
-import ConeAlgebra
+module
+
+public import ConeAlgebra
+
+@[expose] public section
 
 /-!
 # The honeycomb symbol at a valley

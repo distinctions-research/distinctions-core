@@ -1,9 +1,13 @@
-import Mathlib.Data.Set.Finite.Basic
-import Mathlib.GroupTheory.Perm.Basic
-import Mathlib.Data.Finset.Max
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Data.Fintype.Card
-import Mathlib.Data.List.Nodup
+module
+
+public import Mathlib.Data.Set.Finite.Basic
+public import Mathlib.GroupTheory.Perm.Basic
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Data.List.Nodup
+
+@[expose] public section
 
 /-!
 # Exact adaptive audits reduce to elimination orders

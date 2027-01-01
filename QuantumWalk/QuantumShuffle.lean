@@ -1,6 +1,10 @@
-import Alternating
-import Separation
-import Sharp
+module
+
+public import Alternating
+public import Separation
+public import Sharp
+
+@[expose] public section
 
 /-!
 # Long cycles distinguish a quantum shuffle from uniform
@@ -108,10 +112,10 @@ theorem class_adjacency (σ x y : Perm A) [Decidable (IsConj (x⁻¹ * y) σ)] :
     hamiltonian (kernel (classWeight σ.cycleType)) x y =
       if IsConj (x⁻¹ * y) σ then 1 else 0 := by
   by_cases h : IsConj (x⁻¹ * y) σ
-  · rw [if_pos h]
-    simp [hamiltonian, kernel, classWeight, h, Perm.isConj_iff_cycleType_eq.mp h]
-  · rw [if_neg h]
-    simp [hamiltonian, kernel, classWeight, h, mt Perm.isConj_iff_cycleType_eq.mpr h]
+  · rw [ite_eq_left h]
+    simp [hamiltonian, kernel, classWeight, Perm.isConj_iff_cycleType_eq.mp h]
+  · rw [ite_eq_right h]
+    simp [hamiltonian, kernel, classWeight, mt Perm.isConj_iff_cycleType_eq.mpr h]
 
 /-- The square-root cutoff from the paper, with an explicit exponential
 term from the signed-character proof. The cycle test is the same for

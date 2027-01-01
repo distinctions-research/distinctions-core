@@ -1,217 +1,219 @@
-import Distinctions.Arrow.Cost
-import Distinctions.Autonomy.Crossing
-import Distinctions.Autonomy.Intervals
-import Distinctions.Autonomy.Repair
-import Distinctions.Before.Order
-import Distinctions.Before.Register
-import Distinctions.Before.Relations
-import Distinctions.Before.Repair
-import Distinctions.BeforeObservers.Cube
-import Distinctions.BeforeObservers.Maintenance
-import Distinctions.Blind.Minimax
-import Distinctions.Capacity.Controls
-import Distinctions.Capacity.Symmetric
-import Distinctions.Checks.Contracts
-import Distinctions.Closure.Tests
-import Distinctions.Collision.Matrix
-import Distinctions.Cones.Order
-import Distinctions.Cones.Serial
-import Distinctions.Core.FiniteLanguage
-import Distinctions.Dimension.Example
-import Distinctions.Emergence.Information
-import Distinctions.Fifty.Expected
-import Distinctions.Forgetting.Controls
-import Distinctions.Forgetting.Schedule
-import Distinctions.Forgetting.Swap
-import Distinctions.Formation.AnalyticPrice
-import Distinctions.Formation.FirstPassage
-import Distinctions.Front.Position
-import Distinctions.Front.Retarded
-import Distinctions.Front.Shortcut
-import Distinctions.Gravity.Account
-import Distinctions.Gravity.Front
-import Distinctions.Gravity.Matter
-import Distinctions.Gravity.Price
-import Distinctions.Gravity.Reciprocity
-import Distinctions.Memory.BanksQuartic
-import Distinctions.Memory.Dense
-import Distinctions.Memory.FinitePulsePrivacy
-import Distinctions.Memory.FiniteTransport
-import Distinctions.Memory.Parallel
-import Distinctions.Memory.Retention
-import Distinctions.Memory.TriangleProbe
-import Distinctions.Memory.TriangleSampling
-import Distinctions.Memory.Uniform
-import Distinctions.Observer.BorrowThreshold
-import Distinctions.Observer.ColdSupply
-import Distinctions.Observer.ColdTime
-import Distinctions.Observer.DarkPort
-import Distinctions.Observer.DeadlineChannel
-import Distinctions.Observer.DeadlineGame
-import Distinctions.Observer.EncounterAngularHistory
-import Distinctions.Observer.EncounterAngularReadout
-import Distinctions.Observer.EncounterAngularTight
-import Distinctions.Observer.EncounterBand
-import Distinctions.Observer.EncounterCone
-import Distinctions.Observer.EncounterCycleExample
-import Distinctions.Observer.EncounterCycleOptimal
-import Distinctions.Observer.EncounterCycleSuccessor
-import Distinctions.Observer.EncounterDefect
-import Distinctions.Observer.EncounterEntropyCapacity
-import Distinctions.Observer.EncounterFloor
-import Distinctions.Observer.EncounterLoanEdges
-import Distinctions.Observer.EncounterLoanOverlap
-import Distinctions.Observer.EncounterLoanUnitary
-import Distinctions.Observer.EncounterLoanWidth
-import Distinctions.Observer.EncounterPartnerCartesian
-import Distinctions.Observer.EncounterPartnerOptimum
-import Distinctions.Observer.EncounterRank
-import Distinctions.Observer.EncounterTrafficGaps
-import Distinctions.Observer.EncounterTurnDecoder
-import Distinctions.Observer.FirstCornerCost
-import Distinctions.Observer.FirstReplacement
-import Distinctions.Observer.FirstSliceSpan
-import Distinctions.Observer.FlagReadout
-import Distinctions.Observer.ForcedClock
-import Distinctions.Observer.Forecast
-import Distinctions.Observer.FormationException
-import Distinctions.Observer.FormationOptimum
-import Distinctions.Observer.FormationRecovery
-import Distinctions.Observer.Horizon
-import Distinctions.Observer.Inverse
-import Distinctions.Observer.LearnerOptimal
-import Distinctions.Observer.LearnerSpectrum
-import Distinctions.Observer.MarkedReturn
-import Distinctions.Observer.MemorySwitchRelease
-import Distinctions.Observer.MemorySwitchSignal
-import Distinctions.Observer.MixedSource
-import Distinctions.Observer.MotionRankWindow
-import Distinctions.Observer.MovingCode
-import Distinctions.Observer.NoiseQubit
-import Distinctions.Observer.PartnerChangeOptimum
-import Distinctions.Observer.PersistenceGradientOrder
-import Distinctions.Observer.PersistenceGradientWitness
-import Distinctions.Observer.ProbeRun
-import Distinctions.Observer.ProtectedReadout
-import Distinctions.Observer.QuantumHistory
-import Distinctions.Observer.RallyAgain
-import Distinctions.Observer.RallyCarriers
-import Distinctions.Observer.RallyChoices
-import Distinctions.Observer.RallyFormation
-import Distinctions.Observer.RallyGasJobs
-import Distinctions.Observer.RallyGasMean
-import Distinctions.Observer.RallyLost
-import Distinctions.Observer.RallyLostAudit
-import Distinctions.Observer.RallyLostMean
-import Distinctions.Observer.RallyOddStatic
-import Distinctions.Observer.RallyShift
-import Distinctions.Observer.RallyTransferRoots
-import Distinctions.Observer.RawService
-import Distinctions.Observer.Receiver
-import Distinctions.Observer.RefillReport
-import Distinctions.Observer.RefillSwap
-import Distinctions.Observer.Reflections
-import Distinctions.Observer.RenewalAccessGate
-import Distinctions.Observer.RenewalCutSites
-import Distinctions.Observer.RenewalParityPath
-import Distinctions.Observer.RenewalShift
-import Distinctions.Observer.RenewalStale
-import Distinctions.Observer.RenewalTrain
-import Distinctions.Observer.RenewalVisitOrder
-import Distinctions.Observer.RepairFilter
-import Distinctions.Observer.RepairTail
-import Distinctions.Observer.ResetAlternatives
-import Distinctions.Observer.ResetRank
-import Distinctions.Observer.Residues
-import Distinctions.Observer.ReturnCarrierProfile
-import Distinctions.Observer.ReturnCarrierSeven
-import Distinctions.Observer.ReturnCharges
-import Distinctions.Observer.ReturnEchoExact
-import Distinctions.Observer.ReturnErase
-import Distinctions.Observer.ReturnExact
-import Distinctions.Observer.ReturnFlight
-import Distinctions.Observer.ReturnHeat
-import Distinctions.Observer.ReturnHomeCycle
-import Distinctions.Observer.ReturnHomeDefect
-import Distinctions.Observer.ReturnHomeSharp
-import Distinctions.Observer.ReturnLoss
-import Distinctions.Observer.ReturnMiss
-import Distinctions.Observer.ReturnRole
-import Distinctions.Observer.ReturnRoomClock
-import Distinctions.Observer.ReturnRoomDecoder
-import Distinctions.Observer.ReturnRoomDiagonals
-import Distinctions.Observer.ReturnRoomFrames
-import Distinctions.Observer.ReturnRoomLoans
-import Distinctions.Observer.ReturnRoomMixture
-import Distinctions.Observer.ReturnRoomTrace
-import Distinctions.Observer.ReturnStar
-import Distinctions.Observer.ReturnTight
-import Distinctions.Observer.ServiceGateAges
-import Distinctions.Observer.ServiceGateQueue
-import Distinctions.Observer.ServiceGateWindow
-import Distinctions.Observer.Shutter
-import Distinctions.Observer.SustainEchoCertificate
-import Distinctions.Observer.SustainEchoPrice
-import Distinctions.Observer.SustainLifetime
-import Distinctions.Observer.SustainOrigins
-import Distinctions.Observer.SustainPlaces
-import Distinctions.Observer.SustainPlacesBracket
-import Distinctions.Observer.SustainPlacesProjection
-import Distinctions.Observer.SustainReunionAccess
-import Distinctions.Observer.SustainRouteDual
-import Distinctions.Observer.SustainSlotGap
-import Distinctions.Observer.SustainSupply
-import Distinctions.Observer.SustainTripRoad
-import Distinctions.Observer.SustainWindow
-import Distinctions.Observer.ThreeRepair
-import Distinctions.Observer.TransferBell
-import Distinctions.Observer.TransferEven
-import Distinctions.Observer.Weight
-import Distinctions.Observer.WitnessAccessParity
-import Distinctions.Observer.WitnessAccessPhase
-import Distinctions.Observer.WitnessAccessTest
-import Distinctions.Observer.WitnessBoundary
-import Distinctions.Observer.WitnessComplete
-import Distinctions.Observer.WitnessFormationArchive
-import Distinctions.Observer.WitnessFormationCones
-import Distinctions.Observer.WitnessFormationFixation
-import Distinctions.Observer.WitnessFormationOrbit
-import Distinctions.Observer.WitnessFormationRobust
-import Distinctions.Observer.WitnessGasDeadline
-import Distinctions.Observer.WitnessGasMatching
-import Distinctions.Observer.WitnessGasRealize
-import Distinctions.Observer.WitnessGasRecycling
-import Distinctions.Observer.WitnessGasSample
-import Distinctions.Observer.WitnessGasStart
-import Distinctions.Observer.WitnessMergeBarrier
-import Distinctions.Observer.WitnessMergeDebt
-import Distinctions.Observer.WitnessMergeIslands
-import Distinctions.Observer.WitnessMergeLine
-import Distinctions.Observer.WitnessMergePressure
-import Distinctions.Observer.WitnessRepairAttainment
-import Distinctions.Observer.WitnessRepairRigidity
-import Distinctions.Observer.WriterOmissionAngle
-import Distinctions.Physics.BranchTrace
-import Distinctions.Physics.Estimator
-import Distinctions.Physics.Flags
-import Distinctions.Physics.RecoilNoise
-import Distinctions.Physics.RecoilSharp
-import Distinctions.Physics.Saturation
-import Distinctions.Physics.ThreeSpin
-import Distinctions.Probe.FiniteCommuting
-import Distinctions.Probe.RemoteMatrix
-import Distinctions.Radiation.Basis
-import Distinctions.Radiation.Silence
-import Distinctions.Records.FirstMemory
-import Distinctions.Records.Leakage
-import Distinctions.Records.Repair
-import Distinctions.Records.Response
-import Distinctions.Return.Periods
-import Distinctions.Return.Profile
-import Distinctions.Reverse.Return
-import Distinctions.Scale.Chain
-import Distinctions.Transport.Checks
-import Distinctions.TwoDeletions.Uniform
-import Distinctions.Work.Clock
-import Distinctions.Work.Gram
-import Distinctions.Work.Synthesis
+module
+
+public import Distinctions.Arrow.Cost
+public import Distinctions.Autonomy.Crossing
+public import Distinctions.Autonomy.Intervals
+public import Distinctions.Autonomy.Repair
+public import Distinctions.Before.Order
+public import Distinctions.Before.Register
+public import Distinctions.Before.Relations
+public import Distinctions.Before.Repair
+public import Distinctions.BeforeObservers.Cube
+public import Distinctions.BeforeObservers.Maintenance
+public import Distinctions.Blind.Minimax
+public import Distinctions.Capacity.Controls
+public import Distinctions.Capacity.Symmetric
+public import Distinctions.Checks.Contracts
+public import Distinctions.Closure.Tests
+public import Distinctions.Collision.Matrix
+public import Distinctions.Cones.Order
+public import Distinctions.Cones.Serial
+public import Distinctions.Core.FiniteLanguage
+public import Distinctions.Dimension.Example
+public import Distinctions.Emergence.Information
+public import Distinctions.Fifty.Expected
+public import Distinctions.Forgetting.Controls
+public import Distinctions.Forgetting.Schedule
+public import Distinctions.Forgetting.Swap
+public import Distinctions.Formation.AnalyticPrice
+public import Distinctions.Formation.FirstPassage
+public import Distinctions.Front.Position
+public import Distinctions.Front.Retarded
+public import Distinctions.Front.Shortcut
+public import Distinctions.Gravity.Account
+public import Distinctions.Gravity.Front
+public import Distinctions.Gravity.Matter
+public import Distinctions.Gravity.Price
+public import Distinctions.Gravity.Reciprocity
+public import Distinctions.Memory.BanksQuartic
+public import Distinctions.Memory.Dense
+public import Distinctions.Memory.FinitePulsePrivacy
+public import Distinctions.Memory.FiniteTransport
+public import Distinctions.Memory.Parallel
+public import Distinctions.Memory.Retention
+public import Distinctions.Memory.TriangleProbe
+public import Distinctions.Memory.TriangleSampling
+public import Distinctions.Memory.Uniform
+public import Distinctions.Observer.BorrowThreshold
+public import Distinctions.Observer.ColdSupply
+public import Distinctions.Observer.ColdTime
+public import Distinctions.Observer.DarkPort
+public import Distinctions.Observer.DeadlineChannel
+public import Distinctions.Observer.DeadlineGame
+public import Distinctions.Observer.EncounterAngularHistory
+public import Distinctions.Observer.EncounterAngularReadout
+public import Distinctions.Observer.EncounterAngularTight
+public import Distinctions.Observer.EncounterBand
+public import Distinctions.Observer.EncounterCone
+public import Distinctions.Observer.EncounterCycleExample
+public import Distinctions.Observer.EncounterCycleOptimal
+public import Distinctions.Observer.EncounterCycleSuccessor
+public import Distinctions.Observer.EncounterDefect
+public import Distinctions.Observer.EncounterEntropyCapacity
+public import Distinctions.Observer.EncounterFloor
+public import Distinctions.Observer.EncounterLoanEdges
+public import Distinctions.Observer.EncounterLoanOverlap
+public import Distinctions.Observer.EncounterLoanUnitary
+public import Distinctions.Observer.EncounterLoanWidth
+public import Distinctions.Observer.EncounterPartnerCartesian
+public import Distinctions.Observer.EncounterPartnerOptimum
+public import Distinctions.Observer.EncounterRank
+public import Distinctions.Observer.EncounterTrafficGaps
+public import Distinctions.Observer.EncounterTurnDecoder
+public import Distinctions.Observer.FirstCornerCost
+public import Distinctions.Observer.FirstReplacement
+public import Distinctions.Observer.FirstSliceSpan
+public import Distinctions.Observer.FlagReadout
+public import Distinctions.Observer.ForcedClock
+public import Distinctions.Observer.Forecast
+public import Distinctions.Observer.FormationException
+public import Distinctions.Observer.FormationOptimum
+public import Distinctions.Observer.FormationRecovery
+public import Distinctions.Observer.Horizon
+public import Distinctions.Observer.Inverse
+public import Distinctions.Observer.LearnerOptimal
+public import Distinctions.Observer.LearnerSpectrum
+public import Distinctions.Observer.MarkedReturn
+public import Distinctions.Observer.MemorySwitchRelease
+public import Distinctions.Observer.MemorySwitchSignal
+public import Distinctions.Observer.MixedSource
+public import Distinctions.Observer.MotionRankWindow
+public import Distinctions.Observer.MovingCode
+public import Distinctions.Observer.NoiseQubit
+public import Distinctions.Observer.PartnerChangeOptimum
+public import Distinctions.Observer.PersistenceGradientOrder
+public import Distinctions.Observer.PersistenceGradientWitness
+public import Distinctions.Observer.ProbeRun
+public import Distinctions.Observer.ProtectedReadout
+public import Distinctions.Observer.QuantumHistory
+public import Distinctions.Observer.RallyAgain
+public import Distinctions.Observer.RallyCarriers
+public import Distinctions.Observer.RallyChoices
+public import Distinctions.Observer.RallyFormation
+public import Distinctions.Observer.RallyGasJobs
+public import Distinctions.Observer.RallyGasMean
+public import Distinctions.Observer.RallyLost
+public import Distinctions.Observer.RallyLostAudit
+public import Distinctions.Observer.RallyLostMean
+public import Distinctions.Observer.RallyOddStatic
+public import Distinctions.Observer.RallyShift
+public import Distinctions.Observer.RallyTransferRoots
+public import Distinctions.Observer.RawService
+public import Distinctions.Observer.Receiver
+public import Distinctions.Observer.RefillReport
+public import Distinctions.Observer.RefillSwap
+public import Distinctions.Observer.Reflections
+public import Distinctions.Observer.RenewalAccessGate
+public import Distinctions.Observer.RenewalCutSites
+public import Distinctions.Observer.RenewalParityPath
+public import Distinctions.Observer.RenewalShift
+public import Distinctions.Observer.RenewalStale
+public import Distinctions.Observer.RenewalTrain
+public import Distinctions.Observer.RenewalVisitOrder
+public import Distinctions.Observer.RepairFilter
+public import Distinctions.Observer.RepairTail
+public import Distinctions.Observer.ResetAlternatives
+public import Distinctions.Observer.ResetRank
+public import Distinctions.Observer.Residues
+public import Distinctions.Observer.ReturnCarrierProfile
+public import Distinctions.Observer.ReturnCarrierSeven
+public import Distinctions.Observer.ReturnCharges
+public import Distinctions.Observer.ReturnEchoExact
+public import Distinctions.Observer.ReturnErase
+public import Distinctions.Observer.ReturnExact
+public import Distinctions.Observer.ReturnFlight
+public import Distinctions.Observer.ReturnHeat
+public import Distinctions.Observer.ReturnHomeCycle
+public import Distinctions.Observer.ReturnHomeDefect
+public import Distinctions.Observer.ReturnHomeSharp
+public import Distinctions.Observer.ReturnLoss
+public import Distinctions.Observer.ReturnMiss
+public import Distinctions.Observer.ReturnRole
+public import Distinctions.Observer.ReturnRoomClock
+public import Distinctions.Observer.ReturnRoomDecoder
+public import Distinctions.Observer.ReturnRoomDiagonals
+public import Distinctions.Observer.ReturnRoomFrames
+public import Distinctions.Observer.ReturnRoomLoans
+public import Distinctions.Observer.ReturnRoomMixture
+public import Distinctions.Observer.ReturnRoomTrace
+public import Distinctions.Observer.ReturnStar
+public import Distinctions.Observer.ReturnTight
+public import Distinctions.Observer.ServiceGateAges
+public import Distinctions.Observer.ServiceGateQueue
+public import Distinctions.Observer.ServiceGateWindow
+public import Distinctions.Observer.Shutter
+public import Distinctions.Observer.SustainEchoCertificate
+public import Distinctions.Observer.SustainEchoPrice
+public import Distinctions.Observer.SustainLifetime
+public import Distinctions.Observer.SustainOrigins
+public import Distinctions.Observer.SustainPlaces
+public import Distinctions.Observer.SustainPlacesBracket
+public import Distinctions.Observer.SustainPlacesProjection
+public import Distinctions.Observer.SustainReunionAccess
+public import Distinctions.Observer.SustainRouteDual
+public import Distinctions.Observer.SustainSlotGap
+public import Distinctions.Observer.SustainSupply
+public import Distinctions.Observer.SustainTripRoad
+public import Distinctions.Observer.SustainWindow
+public import Distinctions.Observer.ThreeRepair
+public import Distinctions.Observer.TransferBell
+public import Distinctions.Observer.TransferEven
+public import Distinctions.Observer.Weight
+public import Distinctions.Observer.WitnessAccessParity
+public import Distinctions.Observer.WitnessAccessPhase
+public import Distinctions.Observer.WitnessAccessTest
+public import Distinctions.Observer.WitnessBoundary
+public import Distinctions.Observer.WitnessComplete
+public import Distinctions.Observer.WitnessFormationArchive
+public import Distinctions.Observer.WitnessFormationCones
+public import Distinctions.Observer.WitnessFormationFixation
+public import Distinctions.Observer.WitnessFormationOrbit
+public import Distinctions.Observer.WitnessFormationRobust
+public import Distinctions.Observer.WitnessGasDeadline
+public import Distinctions.Observer.WitnessGasMatching
+public import Distinctions.Observer.WitnessGasRealize
+public import Distinctions.Observer.WitnessGasRecycling
+public import Distinctions.Observer.WitnessGasSample
+public import Distinctions.Observer.WitnessGasStart
+public import Distinctions.Observer.WitnessMergeBarrier
+public import Distinctions.Observer.WitnessMergeDebt
+public import Distinctions.Observer.WitnessMergeIslands
+public import Distinctions.Observer.WitnessMergeLine
+public import Distinctions.Observer.WitnessMergePressure
+public import Distinctions.Observer.WitnessRepairAttainment
+public import Distinctions.Observer.WitnessRepairRigidity
+public import Distinctions.Observer.WriterOmissionAngle
+public import Distinctions.Physics.BranchTrace
+public import Distinctions.Physics.Estimator
+public import Distinctions.Physics.Flags
+public import Distinctions.Physics.RecoilNoise
+public import Distinctions.Physics.RecoilSharp
+public import Distinctions.Physics.Saturation
+public import Distinctions.Physics.ThreeSpin
+public import Distinctions.Probe.FiniteCommuting
+public import Distinctions.Probe.RemoteMatrix
+public import Distinctions.Radiation.Basis
+public import Distinctions.Radiation.Silence
+public import Distinctions.Records.FirstMemory
+public import Distinctions.Records.Leakage
+public import Distinctions.Records.Repair
+public import Distinctions.Records.Response
+public import Distinctions.Return.Periods
+public import Distinctions.Return.Profile
+public import Distinctions.Reverse.Return
+public import Distinctions.Scale.Chain
+public import Distinctions.Transport.Checks
+public import Distinctions.TwoDeletions.Uniform
+public import Distinctions.Work.Clock
+public import Distinctions.Work.Gram
+public import Distinctions.Work.Synthesis

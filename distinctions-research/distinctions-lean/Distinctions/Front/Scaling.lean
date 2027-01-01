@@ -1,4 +1,8 @@
-import Distinctions.Front.Relay
+module
+
+public import Distinctions.Front.Relay
+
+@[expose] public section
 
 /-!
 # Vanishing beyond a finite linear cone

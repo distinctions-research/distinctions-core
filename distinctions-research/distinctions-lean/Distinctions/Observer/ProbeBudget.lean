@@ -1,7 +1,11 @@
-import Distinctions.Observer.ProbeScale
-import Mathlib.Data.Real.Sqrt
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
-import Mathlib.Tactic.FieldSimp
+module
+
+public import Distinctions.Observer.ProbeScale
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 /-!
 # Charging a block to its probe

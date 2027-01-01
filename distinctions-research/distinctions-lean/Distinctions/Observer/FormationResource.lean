@@ -1,4 +1,8 @@
-import Distinctions.Observer.FormationRead
+module
+
+public import Distinctions.Observer.FormationRead
+
+@[expose] public section
 
 /-!
 # Adding a maximally entangled pair to the two labs

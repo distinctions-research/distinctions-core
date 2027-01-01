@@ -1,4 +1,8 @@
-import TurnWait
+module
+
+public import TurnWait
+
+@[expose] public section
 namespace TurnWait
 set_option maxRecDepth 1000
 set_option maxHeartbeats 1000000

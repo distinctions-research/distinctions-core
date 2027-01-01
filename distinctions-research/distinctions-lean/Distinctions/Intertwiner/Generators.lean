@@ -1,4 +1,8 @@
-import Distinctions.Intertwiner.Setup
+module
+
+public import Distinctions.Intertwiner.Setup
+
+@[expose] public section
 
 /-!
 # Two-sided velocities form a linear space

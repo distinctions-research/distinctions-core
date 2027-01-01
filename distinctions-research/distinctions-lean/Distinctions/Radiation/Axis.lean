@@ -1,5 +1,9 @@
-import Distinctions.Radiation.Stress
-import Distinctions.Flight.Minimum
+module
+
+public import Distinctions.Radiation.Stress
+public import Distinctions.Flight.Minimum
+
+@[expose] public section
 
 /-!
 # Three settings of the equal-mass square

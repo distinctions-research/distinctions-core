@@ -1,4 +1,8 @@
-import Distinctions.Probe.EvenPowers
+module
+
+public import Distinctions.Probe.EvenPowers
+
+@[expose] public section
 
 /-! # All-context insertion bounds, One Local Probe §§22B–C
 

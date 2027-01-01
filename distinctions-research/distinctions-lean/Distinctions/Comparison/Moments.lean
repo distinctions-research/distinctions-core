@@ -1,4 +1,8 @@
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+module
+
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+
+@[expose] public section
 
 /-!
 # A metric from second moments of a finite-dimensional norm ball

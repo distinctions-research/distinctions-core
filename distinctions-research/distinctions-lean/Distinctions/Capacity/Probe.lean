@@ -1,4 +1,8 @@
-import Distinctions.Capacity.Evolution
+module
+
+public import Distinctions.Capacity.Evolution
+
+@[expose] public section
 
 /-!
 # Signed capacity calibration by an auxiliary positive probe

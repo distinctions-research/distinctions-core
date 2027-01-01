@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterPartnerBound
+module
+
+public import Distinctions.Observer.EncounterPartnerBound
+
+@[expose] public section
 
 /-!
 # Saturation of the successful output space

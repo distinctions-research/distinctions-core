@@ -1,4 +1,8 @@
-import Distinctions.Forgetting.Replacement
+module
+
+public import Distinctions.Forgetting.Replacement
+
+@[expose] public section
 
 /-!
 # Conditional laws on live reports

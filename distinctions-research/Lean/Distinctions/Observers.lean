@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 Observer equivalence, deterministic dynamics, and exact minimal updates.
@@ -234,7 +238,7 @@ theorem message_bound (f : X → Y) (x₀ : X) (n : Nat) :
     apply List.mem_map.mpr
     refine ⟨q x, fin_mem _, (factor_iff _ _).mp hq _ _ ?_⟩
     have he : ∃ y, q y = q x := ⟨_,rfl⟩
-    simp only [choose, dif_pos he]
+    simp only [choose, dite_eq_left he]
     exact Classical.choose_spec he
   · rintro ⟨xs, hn, hh⟩
     have he : ∀ x, ∃ i : Fin xs.length, xs.get i = f x :=
@@ -472,7 +476,7 @@ theorem shrink_loss (hs : Strict s) {v : Y} {m : Nat}
   refine ⟨fun y => y ∈ l.map choose, ⟨l.map choose,by simpa using len,fun _ e => e⟩,?_⟩
   intro z hz
   refine ⟨choose z,List.mem_map.mpr ⟨z,all z hz,rfl⟩,?_⟩
-  simp only [choose,dif_pos hz]
+  simp only [choose,dite_eq_left hz]
   exact (Classical.choose_spec (h z hz)).2
 
 /-- Addendum §6. Goals on at most m+1 labels suffice with at most m minimal
@@ -724,7 +728,7 @@ theorem listed_bits (hi : Listed I) : Listed (I → Bool) := by
       · intro i hi
         by_cases e : i = a
         · simp [upd,e]
-        · exact (if_neg e).trans (eq i ((List.mem_cons.mp hi).resolve_left e))
+        · exact (ite_eq_right e).trans (eq i ((List.mem_cons.mp hi).resolve_left e))
   obtain ⟨fs,hfs⟩ := gen
   refine ⟨fs,?_⟩
   intro f

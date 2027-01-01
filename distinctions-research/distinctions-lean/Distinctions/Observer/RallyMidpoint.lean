@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyInverse
+module
+
+public import Distinctions.Observer.RallyInverse
+
+@[expose] public section
 
 /-!
 # Copy the middle instead of the launch

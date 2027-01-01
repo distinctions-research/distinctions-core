@@ -1,6 +1,10 @@
-import Packets
-import CycleBound
-import Tail
+module
+
+public import Packets
+public import CycleBound
+public import Tail
+
+@[expose] public section
 
 /-!
 # From a conjugacy-invariant unitary to a bound on long cycles
@@ -39,7 +43,7 @@ private theorem weighted_cover {I X : Type*} [DecidableEq X]
       obtain ⟨i, hi, hxi⟩ := cover x hx
       have pos (j : I) (_ : j ∈ idx) : 0 ≤ if x ∈ sets j then f x else 0 :=
         by split <;> simp [hf]
-      simpa only [if_pos hxi] using Finset.single_le_sum pos hi
+      simpa only [ite_eq_left hxi] using Finset.single_le_sum pos hi
     _ ≤ _ := by
       rw [Finset.sum_comm]
       refine Finset.sum_le_sum fun i _ => ?_

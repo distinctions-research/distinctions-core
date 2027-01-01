@@ -1,6 +1,10 @@
-import Distinctions.Observer.PersistenceGradient
-import Distinctions.Physics.SpeedHelstrom
-import Distinctions.Physics.Correlated
+module
+
+public import Distinctions.Observer.PersistenceGradient
+public import Distinctions.Physics.SpeedHelstrom
+public import Distinctions.Physics.Correlated
+
+@[expose] public section
 
 /-!
 # Detecting entanglement from a mismatch of exchange orders

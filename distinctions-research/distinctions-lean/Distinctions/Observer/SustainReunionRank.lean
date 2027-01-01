@@ -1,5 +1,9 @@
-import Distinctions.Observer.SustainReunionOrder
-import Distinctions.Observer.SustainTripCount
+module
+
+public import Distinctions.Observer.SustainReunionOrder
+public import Distinctions.Observer.SustainTripCount
+
+@[expose] public section
 
 /-!
 # Counting the possible late tests

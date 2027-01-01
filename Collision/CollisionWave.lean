@@ -1,4 +1,8 @@
-import CollisionReadout
+module
+
+public import CollisionReadout
+
+@[expose] public section
 
 /-!
 # A reversible collision with one moment of local phase access

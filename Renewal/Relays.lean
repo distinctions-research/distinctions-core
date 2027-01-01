@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Reversible relay closure on classical word ports
@@ -149,7 +153,7 @@ theorem lane_local (f g : B → A → A)
   by_cases left : v = p.1
   · exact ⟨f s,g s,inv s,rev s,fun i => by simp [lane,same,left]⟩
   by_cases right : v = p.2
-  · exact ⟨g s,f s,rev s,inv s,fun i => by simp only [lane, if_neg same, if_neg left, if_pos right]⟩
+  · exact ⟨g s,f s,rev s,inv s,fun i => by simp only [lane, ite_eq_right same, ite_eq_right left, ite_eq_left right]⟩
   exact ⟨id,id,fun _ => rfl, fun _ => rfl, fun i => by simp [lane,same,left,right]⟩
 
 theorem lane_cover (ss : List B) (f g : B → A → A)
@@ -168,7 +172,7 @@ theorem lane_cover (ss : List B) (f g : B → A → A)
   by_cases h : v = p.1
   · simp [lane,switchAt,same,h,e]
   by_cases k : v = p.2
-  · simp only [lane, switchAt, if_neg same, if_neg h, if_pos k]
+  · simp only [lane, switchAt, ite_eq_right same, ite_eq_right h, ite_eq_left k]
     rw [k,r]
   simp [lane,switchAt,same,h,k]
 
@@ -321,7 +325,7 @@ theorem singleton_tot [DecidableEq X] (xs : List X) (g : X → Nat) (x : X)
       rw [z,List.map_const',List.sum_replicate_nat]
       simp
     · have mem : x ∈ xs := (List.mem_cons.mp present).resolve_left (Ne.symm ha)
-      rw [if_neg ha, Nat.zero_add, ih h.2 mem]
+      rw [ite_eq_right ha, Nat.zero_add, ih h.2 mem]
 
 def event (xs : List X) (K : X → X → Nat) (ok : X → X → Bool) :=
   tot xs (fun i => tot xs (fun a => if ok i a then K i a else 0))
@@ -439,7 +443,7 @@ theorem chain_outside (a : V) (vs : List V) (i : Word V A)
     have h := not_cons away
     have h' := not_cons h.2
     change switchAt (a,b) (route (chain (b :: vs)) i) v = i v
-    simp only [switchAt, if_neg h.1, if_neg h'.1]
+    simp only [switchAt, ite_eq_right h.1, ite_eq_right h'.1]
     exact ih b h.2
 
 theorem rotate (a : V) (vs : List V) (i : Word V A)
@@ -473,10 +477,10 @@ theorem rotate (a : V) (vs : List V) (i : Word V A)
       vs.map (switchAt (a,b) t) = z :: i a :: body
     rw [rest]
     have aa : switchAt (a,b) t a = z := by
-      simp only [switchAt, if_pos rfl]
+      simp only [switchAt, ite_eq_left rfl]
       exact heads.1
     have bb : switchAt (a,b) t b = i a := by
-      simp only [switchAt, if_neg ba, if_pos rfl]
+      simp only [switchAt, ite_eq_right ba, ite_eq_left rfl]
       exact back
     rw [aa,bb,show vs.map t = body from heads.2]
 

@@ -1,4 +1,8 @@
-import Distinctions.Core.FiniteProbInfo
+module
+
+public import Distinctions.Core.FiniteProbInfo
+
+@[expose] public section
 
 /-!
 # Two-way coupling (Autonomy pp. 13, 19)

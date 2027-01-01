@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterFive
-import Mathlib.LinearAlgebra.Trace
+module
+
+public import Distinctions.Observer.EncounterFive
+public import Mathlib.LinearAlgebra.Trace
+
+@[expose] public section
 
 /-!
 # The exact price of five quarter-turns

@@ -1,6 +1,10 @@
-import Distinctions.Fifty.Quadratic
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Order.Filter.Finite
+module
+
+public import Distinctions.Fifty.Quadratic
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Order.Filter.Finite
+
+@[expose] public section
 
 /-!
 # Randomization with certainty

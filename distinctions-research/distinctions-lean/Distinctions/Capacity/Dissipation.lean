@@ -1,6 +1,10 @@
-import Distinctions.Capacity.Current
-import Mathlib.Analysis.SpecialFunctions.Log.Deriv
-import Mathlib.Analysis.Calculus.Deriv.Mul
+module
+
+public import Distinctions.Capacity.Current
+public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+
+@[expose] public section
 
 /-!
 # Dissipation at strictly positive mass profiles

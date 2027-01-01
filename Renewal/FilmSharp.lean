@@ -1,4 +1,8 @@
-import FilmBudget
+module
+
+public import FilmBudget
+
+@[expose] public section
 
 /-!
 # The finite-size constant in the quadratic film bound
@@ -20,10 +24,10 @@ theorem ties_present {A : Type} (xs : List A) (a : A → Int) (x : A) :
   | cons b bs ih =>
     simp only [tied,sum_cons,List.mem_cons] at ih ⊢
     by_cases h : a x = a b
-    · simp only [tie,h,if_true] at ih ⊢
+    · simp only [tie,h,ite_true] at ih ⊢
       omega
     · have k : x ≠ b := fun e => h (congrArg a e)
-      simp only [tie,h,if_false,k,false_or,Int.zero_add] at ih ⊢
+      simp only [tie,h,ite_false,k,false_or,Int.zero_add] at ih ⊢
       exact ih
 
 theorem row_minimum_ties {N : Nat} (r : Row N) : (N : Int) ≤ Q r.data r.hits := by
@@ -103,7 +107,7 @@ theorem ladder_values (n : Nat) {x : Int} (hx : x ∈ (ladder n).data) :
   have b := List.mem_range.mp hi
   have e := range_rank n i
   have f := range_ties n i
-  rw [if_pos b] at e f
+  rw [ite_eq_left b] at e f
   have eq (j : Nat) : tie (level n i) (level n j) = tie i j := by
     unfold tie level
     split <;> split <;> omega

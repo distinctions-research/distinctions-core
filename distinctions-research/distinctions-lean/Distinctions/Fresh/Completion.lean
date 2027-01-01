@@ -1,4 +1,8 @@
-import Distinctions.Memory.Onset
+module
+
+public import Distinctions.Memory.Onset
+
+@[expose] public section
 
 /-!
 # Completing a two-sided channel path by taking powers

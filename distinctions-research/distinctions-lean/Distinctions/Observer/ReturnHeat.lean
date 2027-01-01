@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnStation
+module
+
+public import Distinctions.Observer.ReturnStation
+
+@[expose] public section
 
 /-!
 # Two uses of the same thermal ratio

@@ -1,4 +1,8 @@
-import Distinctions.Fifty.Data
+module
+
+public import Distinctions.Fifty.Data
+
+@[expose] public section
 
 /-! # Triangularity of the sites paying at most one parity
 

@@ -1,8 +1,12 @@
-import Distinctions.Dimension.Bracket
-import Distinctions.Dimension.MarginalTangent
-import Distinctions.Dimension.NoExtraPlane
-import Mathlib.LinearAlgebra.Eigenspace.Minpoly
-import Mathlib.Tactic.Ring
+module
+
+public import Distinctions.Dimension.Bracket
+public import Distinctions.Dimension.MarginalTangent
+public import Distinctions.Dimension.NoExtraPlane
+public import Mathlib.LinearAlgebra.Eigenspace.Minpoly
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # Commuting skew operators cannot span a Euclidean plane in operator norm

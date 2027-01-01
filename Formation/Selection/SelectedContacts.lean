@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 Finite contact geometry and the information in changes of the permanent records.
@@ -35,15 +39,15 @@ theorem mobile_offset (n k i : Nat) :
       (partner n k i : Int) = ((i : Int) + ↑(k / (n - 1)) + b) % (n : Int) := by
   unfold partner
   split
-  · exact ⟨1, by decide, by decide, by simp [Int.ofNat_emod]⟩
-  · exact ⟨0, by decide, by decide, by simp [Int.ofNat_emod]⟩
+  · exact ⟨1, by decide, by decide, by simp [Int.natCast_emod]⟩
+  · exact ⟨0, by decide, by decide, by simp [Int.natCast_emod]⟩
 
 theorem permanent_offset (hi : i < n) (h : j = i ∨ j = (i + 1) % n) :
     ∃ t : Int, 0 ≤ t ∧ t ≤ 1 ∧
       (j : Int) = ((i : Int) + t) % (n : Int) := by
   rcases h with rfl | rfl
   · exact ⟨0, by decide, by decide, by rw [Int.add_zero, Int.emod_eq_of_lt (by omega) (by omega)]⟩
-  · exact ⟨1, by decide, by decide, by simp [Int.ofNat_emod]⟩
+  · exact ⟨1, by decide, by decide, by simp [Int.natCast_emod]⟩
 
 /-- A duplicate fixes a representative of the quotient in {-1,0,1}. -/
 theorem duplicate_shift (dup : Duplicate n k) :

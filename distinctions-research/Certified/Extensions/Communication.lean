@@ -1,7 +1,11 @@
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # Local evidence and global computation, §4
@@ -36,7 +40,7 @@ theorem fiber_criterion [Nonempty Y] (view : I → X → O) (want : I → X → 
     intro x i
     have p : ∃ y, E y = E x ∧ view i y = view i x := ⟨x,rfl,rfl⟩
     dsimp only [D]
-    rw [dif_pos p]
+    rw [dite_eq_left p]
     exact h (E x) _ p.choose_spec.1 x rfl i p.choose_spec.2
 
 /-- A cover by compatible cells suffices, even for overlapping cells. -/

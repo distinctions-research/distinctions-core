@@ -1,8 +1,0 @@
-\begin{chart}
-\foreach \y/\label/\v/\tone in {2.1/Never/51.06/grey,1.4/Early only/94.50/wave,.7/Late only/58.46/reed,0/Throughout/94.50/wave}{
-\node[anchor=east,font=\sffamily\small] at (0,\y) {\label};
-\fill[light] (.17,\y-.15) rectangle (8.47,\y+.15);
-\fill[\tone] (.17,\y-.15) rectangle ({.17+.083*\v},\y+.15);
-\node[anchor=west,font=\sffamily\small\bfseries,text=\tone] at (8.58,\y) {\v\%};}
-\end{chart}
-\chartnote{Target accuracy with one earlier relevant lesson. Each eligible step allowed up to 1,000 extra template tests in the indicated phase.}

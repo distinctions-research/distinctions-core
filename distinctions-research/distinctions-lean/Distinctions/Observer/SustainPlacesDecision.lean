@@ -1,5 +1,9 @@
-import Distinctions.Observer.SustainPlacesCubic
-import Mathlib.Tactic.Abel
+module
+
+public import Distinctions.Observer.SustainPlacesCubic
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
 
 /-!
 # Two challenges per direction

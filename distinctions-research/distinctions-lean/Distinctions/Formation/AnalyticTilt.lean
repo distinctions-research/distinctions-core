@@ -1,5 +1,9 @@
-import Distinctions.Formation.Analytic
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+module
+
+public import Distinctions.Formation.Analytic
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+
+@[expose] public section
 
 /-! # Real enclosures for the three-reading reliability law -/
 

@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # The returning square
@@ -100,7 +104,7 @@ theorem hidden_share (k : Nat) (s t : Occupied) (mask : Option Link → Prop)
     (q p : Bool) (e : exterior k s mask q = exterior k t mask p)
     (x : Option Link) (h : mask x) (a : active k s x) : q = p := by
   have z := congrFun e x
-  simp only [exterior,if_pos (And.intro h a)] at z
+  simp only [exterior,ite_eq_left (And.intro h a)] at z
   split at z
   · exact Option.some.inj z
   · contradiction

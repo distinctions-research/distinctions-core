@@ -1,6 +1,10 @@
-import Distinctions.Marginals.Decoupled
-import Distinctions.Dimension.Reciprocity
-import Distinctions.Intertwiner.Generators
+module
+
+public import Distinctions.Marginals.Decoupled
+public import Distinctions.Dimension.Reciprocity
+public import Distinctions.Intertwiner.Generators
+
+@[expose] public section
 
 /-!
 # Reciprocity from the retained branch of one reader

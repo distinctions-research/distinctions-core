@@ -1,4 +1,8 @@
-import Encounter
+module
+
+public import Encounter
+
+@[expose] public section
 
 /-! The obstruction on one side gives an earlier descent whose
 opposite side is automatically clear. -/

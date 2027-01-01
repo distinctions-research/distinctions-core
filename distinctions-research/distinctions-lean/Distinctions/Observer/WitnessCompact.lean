@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessDephase
-import Mathlib.Topology.Instances.Matrix
+module
+
+public import Distinctions.Observer.WitnessDephase
+public import Mathlib.Topology.Instances.Matrix
+
+@[expose] public section
 
 /-!
 # Dephasing on a compact space of preparations

@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterLoanSlots
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+
+public import Distinctions.Observer.EncounterLoanSlots
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+
+@[expose] public section
 
 /-!
 # The change of lender coordinates is isometric

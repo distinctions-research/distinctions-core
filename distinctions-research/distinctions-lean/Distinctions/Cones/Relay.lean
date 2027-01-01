@@ -1,4 +1,8 @@
-import Distinctions.Core.FiniteProbInfo
+module
+
+public import Distinctions.Core.FiniteProbInfo
+
+@[expose] public section
 
 /-!
 # Allocating controlled relays (Signals and cones, §3)

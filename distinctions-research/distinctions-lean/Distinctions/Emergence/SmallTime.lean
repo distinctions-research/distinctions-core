@@ -1,8 +1,12 @@
-import Distinctions.Emergence.WindowPaths
-import Distinctions.Core.FiniteProbInfo
-import Mathlib.Analysis.SpecialFunctions.ExpDeriv
-import Mathlib.Analysis.Calculus.Deriv.Inv
-import Mathlib.Analysis.SpecificLimits.Normed
+module
+
+public import Distinctions.Emergence.WindowPaths
+public import Distinctions.Core.FiniteProbInfo
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+public import Mathlib.Analysis.Calculus.Deriv.Inv
+public import Mathlib.Analysis.SpecificLimits.Normed
+
+@[expose] public section
 
 /-!
 # The short-window expansion

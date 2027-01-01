@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- The Shape of a Shared Past. Selected algebraic and counting lemmas.
    The geometric covering hypotheses and code classification are on paper. -/
@@ -44,11 +48,10 @@ def finish {α : Type} (a : α) : List α → α
 theorem pathEnds {α : Type} [DecidableEq α] (a : α) (xs : List α) (v : α) :
     boundary a xs v = hit a (finish a xs) v := by
   induction xs generalizing a with
-  | nil => simp [boundary,hit,finish]
+  | nil => simp [boundary,hit,finish] <;> rfl
   | cons b bs ih =>
     simp only [boundary,ih,hit,finish]
-    cases decide (a = v) <;> cases decide (b = v) <;>
-      cases decide (finish b bs = v) <;> rfl
+    by_cases h : a = v <;> by_cases k : b = v <;> by_cases e : finish b bs = v <;> simp [h,k,e]
 
 def slide (x u v : Bool) := (x, u ^^ x, v ^^ x)
 

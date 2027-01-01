@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnCarrierQubits
-import Mathlib.Tactic.Linarith
+module
+
+public import Distinctions.Observer.ReturnCarrierQubits
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # A split with no timing convention

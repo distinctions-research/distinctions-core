@@ -1,6 +1,10 @@
-import Distinctions.Observer.PartnerChangeCycles
-import Mathlib.Analysis.InnerProductSpace.Adjoint
-import Mathlib.Data.Matrix.Rank
+module
+
+public import Distinctions.Observer.PartnerChangeCycles
+public import Mathlib.Analysis.InnerProductSpace.Adjoint
+public import Mathlib.LinearAlgebra.Matrix.Rank
+
+@[expose] public section
 
 /-!
 # The rank cost of a coherent trace

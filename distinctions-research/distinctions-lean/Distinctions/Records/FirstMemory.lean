@@ -1,6 +1,10 @@
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
-import Mathlib.Data.Real.Basic
+module
+
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Data.Real.Basic
+
+@[expose] public section
 
 /-! Algebra of the jump law and comparison window.
 Scaling limits and realization are paper proofs. -/

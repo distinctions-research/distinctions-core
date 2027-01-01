@@ -1,4 +1,8 @@
-import Distinctions.Comparison.Orthogonal
+module
+
+public import Distinctions.Comparison.Orthogonal
+
+@[expose] public section
 
 /-!
 # Reconstructing the real inner product on a cyclic span

@@ -1,4 +1,8 @@
-import BlockReader
+module
+
+public import BlockReader
+
+@[expose] public section
 
 /-!
 # How little mass can the bottom ranks carry?

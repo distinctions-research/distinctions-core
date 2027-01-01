@@ -1,4 +1,8 @@
-import Distinctions.Forgetting.Films
+module
+
+public import Distinctions.Forgetting.Films
+
+@[expose] public section
 
 /-!
 # Two sharp tests for the finite balance laws

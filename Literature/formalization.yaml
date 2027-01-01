@@ -1,0 +1,108 @@
+version: v0.4
+project:
+  name: The greedy constant-weight lexicode in Jørgensen’s Conjecture 4.15
+  description: Let k be a power of two with k ≥ 2. Scan the (k−1)-subsets of 2k labels in lexicographic
+    order of their increasing lists. Keep a set exactly when no previously kept set differs by a
+    single exchange. The resulting family exists, is unique, has half the kth Catalan number of
+    members, and every two members intersect.
+  authors:
+  - Matthew Houston
+  license: MIT
+  responsible_maintainers:
+  - Matthew Houston
+classification:
+  arxiv:
+  - math.CO
+  - cs.IT
+  msc2020:
+  - 05C69
+  - 94B25
+  - 05D05
+sources:
+- title: On the clique covering numbers of Johnson graphs
+  authors:
+  - Søren Fuglede Jørgensen
+  id: arXiv:2502.15019v1
+  type: paper
+  location: https://arxiv.org/abs/2502.15019v1
+  relationship: formalizes
+  note: Conjecture 4.15 supplies the statement about the greedy code. The proof is from the Distinctions
+    development.
+  license: unknown
+  author_endorsement: n/a
+- title: Identifying collective exchange costs
+  authors:
+  - Matthew Houston
+  id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/distinctions-research/Series/12-Identification/Collective_Computation.md
+  type: other
+  location: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/distinctions-research/Series/12-Identification/Collective_Computation.md
+  relationship: formalizes
+  note: Sections 6 and 6.1 explain the recursive description of the family and the count.
+  license: CC-BY-4.0
+  author_endorsement: participated
+- title: Distinctions Lean development • Literature/Lexicode.lean
+  authors:
+  - Matthew Houston
+  id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/Literature/Lexicode.lean
+  type: other
+  location: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/Literature/Lexicode.lean
+  relationship: adapts
+  note: Earlier proof in this repository. The new package ports the dependencies and exposes a standalone
+    statement for comparison.
+  license: MIT
+  author_endorsement: participated
+related_formalizations:
+- id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/Literature/Lexicode.lean
+  relationship: adapts
+  note: Same project and proof lineage. The Lean 4.37.1 port separates the problem statement from
+    the proof. See the earlier file for its original context.
+status:
+  scope: With k = 2^(n+1) for n ≥ 0, the positions are all binary words of length n+2. Numeric labels
+    read the low bit first. Only earlier exchange neighbors matter to the greedy rule. The proof
+    identifies the selected family with a zero class of Welter’s function and counts this class
+    recursively.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+automation:
+  methods:
+  - method: agent
+    models:
+    - Codex
+    - Astra6.3
+    - Gemini Neon
+    framework: ChatGPT and supporting agents
+    tool_setup: Codex agents used Lean 4.37.1, Lake, Comparator and Python scripts for the port.
+      The project used Astra6.3 for mathematical development and Gemini Neon for review and coordination.
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: hosted environment
+    prompting_notes: Preserve the hypotheses and conclusions in a small standalone challenge. Port
+      the existing proof, build it and compare the declarations.
+  spend_usd: not tracked
+  notes: Matthew Houston framed the research and directed the project. Agents wrote and checked
+    Lean proofs. The listed systems are project credits. Individual model contributions to every
+    lemma were not logged. See https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/ATTRIBUTION.md
+fidelity:
+  divergences: Labels start at zero. Boards represent subsets by Boolean membership. The conclusion
+    uses twice the cardinality to avoid rounding. It concerns the greedy family and makes no claim
+    of optimality for general clique covers.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: Agents compared the statements with the cited sources and ran local Lean and Comparator
+    checks. Independent human review and priority have not been established. Novelty is unknown.
+alignment:
+  namespace: Lexicode
+  statements:
+  - source: Jørgensen, Conjecture 4.15
+    lean: Lexicode.numbered_first_fit
+    module: Challenge
+    status: proved
+    note: FirstFit fixes the family on all boards. The conclusion gives existence, uniqueness, the
+      Catalan count and pairwise intersection, including k = 2.
+acknowledgements: Thanks to the Lean, Lake and Comparator developers.

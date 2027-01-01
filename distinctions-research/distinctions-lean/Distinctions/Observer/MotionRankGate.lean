@@ -1,4 +1,8 @@
-import Mathlib.Algebra.Ring.Periodic
+module
+
+public import Mathlib.Algebra.Ring.Periodic
+
+@[expose] public section
 
 /-!
 # A moving comparison made from two following marks

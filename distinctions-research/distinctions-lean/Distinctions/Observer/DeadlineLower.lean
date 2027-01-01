@@ -1,4 +1,8 @@
-import Distinctions.Observer.Deadline
+module
+
+public import Distinctions.Observer.Deadline
+
+@[expose] public section
 
 /-!
 # What a missed edge can cost

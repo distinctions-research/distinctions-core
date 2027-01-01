@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainTariff
+module
+
+public import Distinctions.Observer.SustainTariff
+
+@[expose] public section
 
 noncomputable section
 namespace Distinctions.Observer.Recruit

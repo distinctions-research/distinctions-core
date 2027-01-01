@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessStates
+module
+
+public import Distinctions.Observer.WitnessStates
+
+@[expose] public section
 
 /-!
 # A hidden bit or three axes

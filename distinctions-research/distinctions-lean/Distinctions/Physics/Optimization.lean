@@ -1,5 +1,9 @@
-import Distinctions.Physics.Correlation
-import Distinctions.Physics.Swaps
+module
+
+public import Distinctions.Physics.Correlation
+public import Distinctions.Physics.Swaps
+
+@[expose] public section
 
 /-! # Two-qubit CHSH optimization in the record basis, §14 -/
 

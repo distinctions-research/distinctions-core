@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessGasBridge
+module
+
+public import Distinctions.Observer.WitnessGasBridge
+
+@[expose] public section
 
 /-!
 # Both readings are genuine solutions

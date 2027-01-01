@@ -1,7 +1,11 @@
-import Distinctions.Memory.Flow
-import Distinctions.Memory.Transfer
-import Mathlib.Topology.Algebra.Group.Basic
-import Mathlib.Topology.Algebra.Monoid
+module
+
+public import Distinctions.Memory.Flow
+public import Distinctions.Memory.Transfer
+public import Mathlib.Topology.Algebra.Group.Basic
+public import Mathlib.Topology.Algebra.Monoid
+
+@[expose] public section
 
 /-!
 # Physical motions in the connected group of local units

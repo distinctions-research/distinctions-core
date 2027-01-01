@@ -1,4 +1,8 @@
-import Distinctions.Observer.RefillPolar
+module
+
+public import Distinctions.Observer.RefillPolar
+
+@[expose] public section
 
 /-!
 # One bit about the singleton port

@@ -1,4 +1,8 @@
-import Distinctions.Observer.LearnerLines
+module
+
+public import Distinctions.Observer.LearnerLines
+
+@[expose] public section
 
 /-!
 # The reset support of a deterministic learner

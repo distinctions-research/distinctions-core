@@ -1,4 +1,8 @@
-import Distinctions.Observer.DeadlineThree
+module
+
+public import Distinctions.Observer.DeadlineThree
+
+@[expose] public section
 
 /-!
 # A binary channel after each missed deadline

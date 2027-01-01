@@ -1,5 +1,9 @@
-import Distinctions.Observer.DeadlineOracle
-import Distinctions.Observer.DeadlineLast
+module
+
+public import Distinctions.Observer.DeadlineOracle
+public import Distinctions.Observer.DeadlineLast
+
+@[expose] public section
 
 /-!
 # One recoded bit still fails in six visits

@@ -1,5 +1,9 @@
-import Distinctions.Physics.Product
-import Mathlib.LinearAlgebra.Basis.VectorSpace
+module
+
+public import Distinctions.Physics.Product
+public import Mathlib.LinearAlgebra.Basis.VectorSpace
+
+@[expose] public section
 
 /-!
 # Binary tests depend only on a family's Gram matrix

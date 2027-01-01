@@ -1,5 +1,9 @@
-import Distinctions.Observer.SustainGrowth
-import Distinctions.Observer.SustainCycle
+module
+
+public import Distinctions.Observer.SustainGrowth
+public import Distinctions.Observer.SustainCycle
+
+@[expose] public section
 
 noncomputable section
 namespace Distinctions.Observer.Recruit

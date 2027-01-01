@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessCompact
+module
+
+public import Distinctions.Observer.WitnessCompact
+
+@[expose] public section
 
 /-!
 # Removing one duty

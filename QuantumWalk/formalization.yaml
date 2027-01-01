@@ -1,0 +1,123 @@
+version: v0.4
+project:
+  name: An extension of Gerhardt–Watrous on continuous-time quantum shuffles
+  description: Gerhardt and Watrous established nonuniformity for the transposition walk in 2003.
+    For any sequence of real conjugacy-invariant weights on the symmetric groups, we prove that
+    the limiting time average from the identity exists and its total variation distance from both
+    the uniform and even-uniform laws tends to one as n grows. Against uniform on all permutations
+    the same limit holds at the best measurement time from any point start, and for every sequence
+    of positive averaging horizons from the identity.
+  authors:
+  - Matthew Houston
+  license: MIT
+  responsible_maintainers:
+  - Matthew Houston
+classification:
+  arxiv:
+  - quant-ph
+  - math.CO
+  msc2020:
+  - 05C81
+  - 20C30
+  - 81P45
+sources:
+- title: Continuous-time quantum walks on the symmetric group
+  authors:
+  - Heath Gerhardt
+  - John Watrous
+  id: arXiv:quant-ph/0305182
+  type: paper
+  location: https://arxiv.org/abs/quant-ph/0305182
+  relationship: background
+  note: The authors bound nonuniformity using n-cycles and ask about constant separation in §4.
+    Their results motivate the stronger asymptotic statement.
+  license: unknown
+  author_endorsement: n/a
+- title: Long cycles separate quantum shuffles from uniform
+  authors:
+  - Matthew Houston
+  id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/QuantumWalk/Quantum_Shuffle.pdf
+  type: other
+  location: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/QuantumWalk/Quantum_Shuffle.pdf
+  relationship: formalizes
+  note: The proof constructs signed subset-stabilizer characters and bounds the probability of long
+    cycles. The formalization follows this argument from the Hamiltonian to the probability bounds.
+  license: CC-BY-4.0
+  author_endorsement: participated
+- title: Distinctions Lean development • QuantumWalk/QuantumShuffle.lean
+  authors:
+  - Matthew Houston
+  id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/QuantumWalk/QuantumShuffle.lean
+  type: other
+  location: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/QuantumWalk/QuantumShuffle.lean
+  relationship: adapts
+  note: Earlier proof in this repository. The new package ports the dependencies and exposes a standalone
+    statement for comparison.
+  license: MIT
+  author_endorsement: participated
+related_formalizations:
+- id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/QuantumWalk/QuantumShuffle.lean
+  relationship: adapts
+  note: Same project and proof lineage. The Lean 4.37.1 port separates the problem statement from
+    the proof. See the earlier file for its original context.
+status:
+  scope: For each n, H(x,y) is a real function of the cycle type of x⁻¹y. The weights may vary with
+    n. At real time t, take squared moduli in the point basis of exp(itH). Average probabilities
+    over [0,T]. Total variation is half the ℓ¹ distance. The even-uniform law is uniform on Aₙ and
+    zero off it.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+automation:
+  methods:
+  - method: agent
+    models:
+    - Codex
+    - Astra6.3
+    - Gemini Neon
+    framework: ChatGPT and supporting agents
+    tool_setup: Codex agents used Lean 4.37.1, Lake, Comparator and Python scripts for the port.
+      The project used Astra6.3 for mathematical development and Gemini Neon for review and coordination.
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: hosted environment
+    prompting_notes: Preserve the hypotheses and conclusions in a small standalone challenge. Port
+      the existing proof, build it and compare the declarations.
+  spend_usd: not tracked
+  notes: Matthew Houston framed the research and directed the project. Agents wrote and checked
+    Lean proofs. The listed systems are project credits. Individual model contributions to every
+    lemma were not logged. See https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/ATTRIBUTION.md
+fidelity:
+  divergences: This extends the 2003 estimates. The limiting average takes T to infinity at fixed
+    n before n grows. The best-time and finite-horizon statements compare only to full uniform.
+    This selection concerns point launches in continuous time. It does not formalize the separate
+    fixed-site or Young-diagram arguments.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: Agents compared the statements with the cited sources and ran local Lean and Comparator
+    checks. Independent human review and priority have not been established. Novelty is unknown.
+alignment:
+  namespace: ShuffleWalk.Palomar
+  statements:
+  - source: Gerhardt and Watrous, §4, limiting distribution
+    lean: ShuffleWalk.Palomar.gerhardt_watrous
+    module: Challenge
+    status: proved
+    note: The coordinatewise limit exists for each n. Both distances tend to one, strengthening
+      a constant lower bound.
+  - source: QuantumShuffle.lean, best_time
+    lean: ShuffleWalk.Palomar.best_time
+    module: Challenge
+    status: proved
+    note: The infimum over all real times tends to one for every sequence of point launches.
+  - source: QuantumShuffle.lean, every_horizon
+    lean: ShuffleWalk.Palomar.every_horizon
+    module: Challenge
+    status: proved
+    note: With identity start, any choice of positive T at each n gives distance tending to one.
+acknowledgements: Thanks to the Lean, Lake and Comparator developers and the Mathlib community.

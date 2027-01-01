@@ -1,4 +1,8 @@
-import Distinctions.Observer.TransferBound
+module
+
+public import Distinctions.Observer.TransferBound
+
+@[expose] public section
 
 /-!
 # The missing middle contact

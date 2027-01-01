@@ -1,4 +1,8 @@
-import ProbeSharp
+module
+
+public import ProbeSharp
+
+@[expose] public section
 
 /-!
 # The contact bound still holds with a working reference
@@ -72,10 +76,10 @@ theorem agree (t : Test) (op : V → V → Bool → Bool)
     split <;> rename_i g
     · apply ih
       intro i j h'
-      exact h i j (by rw [Test.activePath,if_pos g]; exact List.mem_cons_of_mem _ h')
+      exact h i j (by rw [Test.activePath,ite_eq_left g]; exact List.mem_cons_of_mem _ h')
     · apply jh
       intro i j h'
-      exact h i j (by rw [Test.activePath,if_neg g]; exact List.mem_cons_of_mem _ h')
+      exact h i j (by rw [Test.activePath,ite_eq_right g]; exact List.mem_cons_of_mem _ h')
 
 theorem working_escape (t : Test) (short : t.activePath.length ≤ 14) :
     ∃ op, Compatible (S:=Bool) op ∧ t.run op = t.run parity ∧ op c x = (!·) ∧

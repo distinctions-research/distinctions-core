@@ -1,5 +1,9 @@
-import VacancyOrbit
-import R67Use
+module
+
+public import VacancyOrbit
+public import R67Use
+
+@[expose] public section
 
 /-!
 Uniform service on a moving matching. The operator acts on the vector
@@ -26,7 +30,7 @@ def unitAt (a x i : Int) := if a = i then x else 0
 theorem collect (a x : Int) (n : Nat) :
     total (unitAt a x) n = if Slot n a then x else 0 := by
   induction n with
-  | zero => simp [total, Slot]; split <;> omega
+  | zero => simp [total, Slot]; omega
   | succ n ih =>
     rw [total, ih]
     unfold Slot unitAt
@@ -53,7 +57,7 @@ theorem white {n : Nat} {f : Board} (hf : matching n f)
     by_cases e : a=i
     · subst i; by_cases g : a=0 <;> simp [g]
     · simp [e]
-  rw [eq, collect, if_pos ha]
+  rw [eq, collect, ite_eq_left ha]
 
 def outGap (x i : Int) := 3*x - (2*x + if i=0 then 0 else x)
 def inGap (n : Nat) (f : Board) (x j : Int) :=
@@ -78,7 +82,7 @@ theorem squared {n : Nat} {f : Board} (hn : 0 < n) (hf : matching n f) (x y : In
     split
     · rw [show 3*x-(2*x+0)=x by omega]
     · rw [show 3*x-(2*x+x)=0 by omega,Int.zero_mul]
-  rw [a,b, collect,collect,if_pos z,if_pos (hf.1 0 z), Int.add_comm]
+  rw [a,b, collect,collect,ite_eq_left z,ite_eq_left (hf.1 0 z), Int.add_comm]
 
 theorem at_every_table {n : Nat} (hn : 3 ≤ n) (k x y : Int) :
     total (fun i => outGap y i * outGap y i) n +
@@ -94,7 +98,7 @@ theorem all_reassigned {n k s r : Int} (hn : 3 ≤ n) (p : Part n r)
   intro h
   have e : (s+height n r i)%n=i%n := h.trans (Int.emod_eq_of_lt a.1 lt).symm
   unfold height at e
-  rw [if_neg (by omega : i≠0)] at e
+  rw [ite_eq_right (by omega : i≠0)] at e
   split at e <;> have := small e (by omega) (by omega) <;> omega
 
 end UniformService

@@ -1,5 +1,9 @@
-import Mathlib.LinearAlgebra.Basis.VectorSpace
-import Mathlib.LinearAlgebra.StdBasis
+module
+
+public import Mathlib.LinearAlgebra.Basis.VectorSpace
+public import Mathlib.LinearAlgebra.StdBasis
+
+@[expose] public section
 
 /-! # Shortest distinguishing word via reachable spans
 Finding a distinguishing experiment §3. The compressed sets contain

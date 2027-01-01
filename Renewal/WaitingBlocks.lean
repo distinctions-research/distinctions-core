@@ -1,4 +1,8 @@
-import WaitingRank
+module
+
+public import WaitingRank
+
+@[expose] public section
 
 /-!
 # Cyclicity separates rank-one perturbations

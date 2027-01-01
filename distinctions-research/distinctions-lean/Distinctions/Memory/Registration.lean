@@ -1,4 +1,8 @@
-import Distinctions.Memory.Transfer
+module
+
+public import Distinctions.Memory.Transfer
+
+@[expose] public section
 
 /-! # A third message would fit in the gap (What a Memory Must Do §§7–8)
 

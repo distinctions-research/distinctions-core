@@ -1,4 +1,8 @@
-import Distinctions.Memory.OrbitSplit
+module
+
+public import Distinctions.Memory.OrbitSplit
+
+@[expose] public section
 
 /-!
 # Separating a point from a compact orbit by a moment

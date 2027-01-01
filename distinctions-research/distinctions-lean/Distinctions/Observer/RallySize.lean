@@ -1,5 +1,9 @@
-import Distinctions.Observer.RallyMidpoint
-import Distinctions.Observer.RallyOddSharp
+module
+
+public import Distinctions.Observer.RallyMidpoint
+public import Distinctions.Observer.RallyOddSharp
+
+@[expose] public section
 
 /-!
 # Exact ring sizes for a finite diary

@@ -1,5 +1,9 @@
-import Distinctions.Physics.Witness
-import Distinctions.Physics.Swaps
+module
+
+public import Distinctions.Physics.Witness
+public import Distinctions.Physics.Swaps
+
+@[expose] public section
 
 /-! # Attaining the external-witness cap
 A direct three-qubit certificate for every ε in [0,1/2].

@@ -1,7 +1,11 @@
-import Mathlib.Analysis.Calculus.Deriv.Comp
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.Tactic.Module
+module
+
+public import Mathlib.Analysis.Calculus.Deriv.Comp
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-!
 # From first-wire equivariance to a Lie bracket

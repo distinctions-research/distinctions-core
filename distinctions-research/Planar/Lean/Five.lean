@@ -1,7 +1,11 @@
-import Axes
-import Estimates
-import Parity
-import Upper
+module
+
+public import Axes
+public import Estimates
+public import Parity
+public import Upper
+
+@[expose] public section
 
 /-! A lower bound valid for every odd size, strong enough to separate
 the critical exponents at three and five vectors. -/

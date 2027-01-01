@@ -1,5 +1,9 @@
-import Distinctions.Observer.DeadlinePressure
-import Distinctions.Observer.DeadlineCollision
+module
+
+public import Distinctions.Observer.DeadlinePressure
+public import Distinctions.Observer.DeadlineCollision
+
+@[expose] public section
 
 /-!
 # Three isolated losses can require the late flag

@@ -1,5 +1,9 @@
-import Distinctions.Memory.Transfer
-import Mathlib.Analysis.Normed.Module.FiniteDimension
+module
+
+public import Distinctions.Memory.Transfer
+public import Mathlib.Analysis.Normed.Module.FiniteDimension
+
+@[expose] public section
 
 /-! # Stability on the memory difference body (What a Memory Must Do §37)
 

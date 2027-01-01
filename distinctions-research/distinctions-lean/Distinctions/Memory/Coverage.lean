@@ -1,7 +1,11 @@
-import Distinctions.Memory.Circuit
-import Distinctions.Memory.Controls
-import Distinctions.Memory.Orbit
-import Distinctions.Memory.RoundBoundary
+module
+
+public import Distinctions.Memory.Circuit
+public import Distinctions.Memory.Controls
+public import Distinctions.Memory.Orbit
+public import Distinctions.Memory.RoundBoundary
+
+@[expose] public section
 
 /-!
 # Turning registration coverage into countably many critical values

@@ -1,4 +1,10 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
+
+set_option backward.isDefEq.respectTransparency false
 
 /-!
 # The last witness bit, from support projectors to reduced matrices

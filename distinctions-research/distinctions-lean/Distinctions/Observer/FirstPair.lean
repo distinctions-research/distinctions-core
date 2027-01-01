@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstOriented
+module
+
+public import Distinctions.Observer.FirstOriented
+
+@[expose] public section
 
 /-!
 # Comparing two histories without reading their labels

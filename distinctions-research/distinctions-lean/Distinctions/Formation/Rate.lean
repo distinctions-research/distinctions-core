@@ -1,7 +1,11 @@
-import Mathlib.Data.Real.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Data.Rat.Lemmas
-import Mathlib.Data.Nat.Factorial.Basic
+module
+
+public import Mathlib.Data.Real.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Data.Rat.Lemmas
+public import Mathlib.Data.Nat.Factorial.Basic
+
+@[expose] public section
 
 /-!
 # Rational assembly-price certificate

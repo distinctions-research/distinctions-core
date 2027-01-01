@@ -1,4 +1,8 @@
-import Distinctions.Observer.PartnerChangeCycles
+module
+
+public import Distinctions.Observer.PartnerChangeCycles
+
+@[expose] public section
 
 /-!
 # Recovering the two sectors from a physical parity readout

@@ -1,4 +1,8 @@
-import Distinctions.Observer.RenewalCode
+module
+
+public import Distinctions.Observer.RenewalCode
+
+@[expose] public section
 
 /-!
 # A rule on the marks and the resident ports

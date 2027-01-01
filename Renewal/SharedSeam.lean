@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Counts of actual signed contacts in a finite connector
@@ -67,7 +71,7 @@ theorem extend_count (x : Mark) (w : Nat) (rs : List Row) :
   | cons r rs ih =>
     simp only [mass,full,extend,List.map_cons,List.sum_cons,List.all_cons] at ih ⊢
     rw [ih.1,ih.2,Nat.mul_add,Nat.mul_add]
-    cases x <;> cases r.1.all Option.isSome <;> simp
+    cases x <;> by_cases e : r.1.all Option.isSome = true <;> simp [e]
 
 private theorem step (x : Mark) (l : Link) (ls : List Link) (y : Mark) :
     count x (l::ls) y = l.idle * count none ls y +
@@ -99,7 +103,7 @@ theorem signed_path (a : Bool) (ls : List Link) (y : Mark) :
     split <;> rfl
   | cons l ls ih =>
     rw [travel]
-    cases a <;> simp [ok,ih,jobs] <;> split <;> simp
+    cases a <;> cases y <;> simp [ok,ih,jobs] <;> (try split) <;> simp_all
 
 theorem standalone (l : Link) (ls : List Link) :
     transmitted none (l::ls) none = 2 * jobs (l::ls) := by
@@ -163,7 +167,7 @@ theorem add_right (x : Mark) (ls : List Link) :
     have c := weighted (some false) l.work
     simp only [step]
     cases x with
-    | none => simp only [ok,if_true] <;> omega
+    | none => simp only [ok,ite_true] <;> omega
     | some q => cases q <;> simp [ok] <;> omega
 
 /-- The same two-sided comparison when adding a left terminal. -/
@@ -199,7 +203,7 @@ theorem transmission_comparison (l : Link) (ls : List Link) :
     alone * (same s + opposite s) ≤ 4 * (attached * free s) := by
   dsimp only
   rw [standalone,signed_path,signed_path]
-  simp only [ok,beq_self_eq_true,if_true,Bool.true_beq,Bool.false_eq_true,if_false,Nat.add_zero]
+  simp only [ok,beq_self_eq_true,ite_true,Bool.true_beq,Bool.false_eq_true,ite_false,Nat.add_zero]
   have d := denominators (l::ls)
   have low := Nat.mul_le_mul_left (jobs (l::ls)) d.1
   have high := Nat.mul_le_mul_left (jobs (l::ls)) d.2

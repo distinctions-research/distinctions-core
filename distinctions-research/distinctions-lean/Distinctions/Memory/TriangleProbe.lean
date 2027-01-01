@@ -1,5 +1,9 @@
-import Distinctions.Memory.Triangle
-import Distinctions.Probe.FiveSharp
+module
+
+public import Distinctions.Memory.Triangle
+public import Distinctions.Probe.FiveSharp
+
+@[expose] public section
 
 /-!
 # The three records in the perfect five-pattern example

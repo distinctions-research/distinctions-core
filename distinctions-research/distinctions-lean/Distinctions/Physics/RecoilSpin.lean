@@ -1,5 +1,9 @@
-import Distinctions.Physics.QubitTests
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
+module
+
+public import Distinctions.Physics.QubitTests
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
+
+@[expose] public section
 
 /-! # Exact two-level readers, §23
 The two positions induce opposite phases on an equal superposition of

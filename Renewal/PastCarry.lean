@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- Finite algebra for "What a Past Must Carry".
    This file avoids any oracle beyond Lean's kernel. It does not attempt

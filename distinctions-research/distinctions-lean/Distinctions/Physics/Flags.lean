@@ -1,4 +1,8 @@
-import Distinctions.Physics.Correlated
+module
+
+public import Distinctions.Physics.Correlated
+
+@[expose] public section
 
 /-! # A purification of the §16 counterexample
 The first flag records the X operation and the second the Z operation.

@@ -1,5 +1,9 @@
-import Distinctions.Flight.Stability
-import Mathlib.Data.Matrix.Notation
+module
+
+public import Distinctions.Flight.Stability
+public import Mathlib.LinearAlgebra.Matrix.Notation
+
+@[expose] public section
 
 /-!
 # Conserved cubic flight stresses

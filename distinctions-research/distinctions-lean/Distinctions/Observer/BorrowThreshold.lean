@@ -1,5 +1,9 @@
-import Distinctions.Observer.BorrowSupport
-import Distinctions.Observer.BorrowStock
+module
+
+public import Distinctions.Observer.BorrowSupport
+public import Distinctions.Observer.BorrowStock
+
+@[expose] public section
 
 /-!
 # The first feasible packet widths

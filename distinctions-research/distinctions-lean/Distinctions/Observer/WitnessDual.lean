@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessStates
-import Distinctions.Observer.WitnessCore
+module
+
+public import Distinctions.Observer.WitnessStates
+public import Distinctions.Observer.WitnessCore
+
+@[expose] public section
 
 /-!
 # Recovering an observable from its readings

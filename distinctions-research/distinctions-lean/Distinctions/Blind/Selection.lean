@@ -1,4 +1,8 @@
-import Distinctions.Blind.Projective
+module
+
+public import Distinctions.Blind.Projective
+
+@[expose] public section
 
 /-!
 # Projective doublet selection by the order of two returns

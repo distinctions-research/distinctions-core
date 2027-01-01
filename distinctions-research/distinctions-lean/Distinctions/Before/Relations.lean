@@ -1,7 +1,11 @@
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Data.Real.Basic
+module
+
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Data.Real.Basic
+
+@[expose] public section
 
 namespace Distinctions.Before
 noncomputable section

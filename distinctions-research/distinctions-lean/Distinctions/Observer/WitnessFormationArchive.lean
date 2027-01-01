@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessFormation
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import Distinctions.Observer.WitnessFormation
+public import Mathlib.Data.Fintype.BigOperators
+
+@[expose] public section
 
 /-!
 # The ledger uses exactly the missing bits

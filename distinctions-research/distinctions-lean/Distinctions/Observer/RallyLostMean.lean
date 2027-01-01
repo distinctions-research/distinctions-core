@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyLostRun
+module
+
+public import Distinctions.Observer.RallyLostRun
+
+@[expose] public section
 
 /-!
 # A certified mean with finite-horizon error bars

@@ -1,5 +1,9 @@
-import Distinctions.Return.Charge
-import Mathlib.GroupTheory.OrderOfElement
+module
+
+public import Distinctions.Return.Charge
+public import Mathlib.GroupTheory.OrderOfElement
+
+@[expose] public section
 
 /-!
 # The limits of perfect survival

@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Exact entropy-current relation at trace, on a finite interaction graph
@@ -168,7 +172,7 @@ theorem conditional_count (tail : List A) (nz : ∀ a ∈ tail, a ≠ zero)
     cases f i with
     | false => simpa using ih
     | true =>
-      simp only [if_true]
+      simp only [ite_true]
       constructor
       · rw [ih.1,Nat.pow_succ,Nat.mul_comm]
       · rw [Nat.mul_add,ih.2,Nat.add_mul (freedom f xs),Nat.one_mul,Nat.mul_add tail.length,
@@ -230,8 +234,8 @@ theorem rows_eligible (b c : I → Bool) (edge : I → I → Bool) :
     conditional zero (weight zero b c edge) := by
   intro y
   by_cases h : legal zero (fun i => !(c i)) y
-  · exact .inr ⟨eligible zero b edge y, fun x => if_pos h⟩
-  · exact .inl fun x => if_neg h
+  · exact .inr ⟨eligible zero b edge y, fun x => ite_eq_left h⟩
+  · exact .inl fun x => ite_eq_right h
 
 theorem admissible (b : I → Bool) (edge : I → I → Bool) (u y : Word I A) :
     legal zero (eligible zero b edge y) u = true ↔
@@ -263,7 +267,7 @@ theorem turn (b c : I → Bool) (edge : I → I → Bool) (u y : Word I A) :
   simp only [weight,unitMass,admissible,eq]
   by_cases hu : legal zero (fun i => !(b i)) u = true <;>
     by_cases hy : legal zero (fun i => !(c i)) y = true <;>
-      simp only [hu,hy,if_true,if_false,true_and,false_and,Bool.false_eq_true]
+      simp only [hu,hy,ite_true,ite_false,true_and,false_and,Bool.false_eq_true]
 
 /-- The uniform entropy-current law, in exponentiated form. Unary bans
 and exclusions need not be translation invariant, or symmetric if the

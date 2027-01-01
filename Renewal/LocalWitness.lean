@@ -1,4 +1,8 @@
-import TurnoverBit
+module
+
+public import TurnoverBit
+
+@[expose] public section
 
 /-!
 # A two-site certificate of complete turnover
@@ -26,14 +30,14 @@ theorem extremes {n k i : Int} (hn : 3 ≤ n) (p4 : 4 ∣ n) (hi : 0 < i) (lo : 
     rw [residue p4]
     change ((s + height n r j)%4 - j%4)%4/2 = _
     unfold height
-    rw [if_neg (show j≠0 by omega)]
+    rw [ite_eq_right (show j≠0 by omega)]
     split <;> omega
   rw [row i hi lo,row 1 (by omega) (by omega),row (n-1) (by omega) (by omega)]
   split
   · right
-    rw [if_pos (show n-r≤n-1 by omega)]
+    rw [ite_eq_left (show n-r≤n-1 by omega)]
   · left
-    rw [if_neg (show ¬n-r≤1 by omega)]
+    rw [ite_eq_right (show ¬n-r≤1 by omega)]
 
 
 variable {n k l : Int}

@@ -1,5 +1,9 @@
-import Distinctions.Observer.MotionRankSharp
-import Distinctions.Observer.MotionRankLocal
+module
+
+public import Distinctions.Observer.MotionRankSharp
+public import Distinctions.Observer.MotionRankLocal
+
+@[expose] public section
 
 /-!
 # From a spatial count to a finite test

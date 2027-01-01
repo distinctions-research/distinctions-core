@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessGasDiamond
+module
+
+public import Distinctions.Observer.WitnessGasDiamond
+
+@[expose] public section
 
 /-!
 # One sign per parity, determined on a finite patch

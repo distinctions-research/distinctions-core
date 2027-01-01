@@ -1,4 +1,8 @@
-import Distinctions.Comparison.Representation
+module
+
+public import Distinctions.Comparison.Representation
+
+@[expose] public section
 
 /-!
 # When Observers Compare, Theorem 1, the dimension assertion

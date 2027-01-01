@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessAccessProduct
-import Distinctions.Observer.WitnessAccessSignal
+module
+
+public import Distinctions.Observer.WitnessAccessProduct
+public import Distinctions.Observer.WitnessAccessSignal
+
+@[expose] public section
 
 /-!
 # Testing the exchange on independent resident inputs

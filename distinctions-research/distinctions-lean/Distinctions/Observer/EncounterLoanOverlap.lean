@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterLoanWork
-import Distinctions.Observer.EncounterLoanLaws
+module
+
+public import Distinctions.Observer.EncounterLoanWork
+public import Distinctions.Observer.EncounterLoanLaws
+
+@[expose] public section
 
 /-!
 # Two adjacent crossings borrowing from each other

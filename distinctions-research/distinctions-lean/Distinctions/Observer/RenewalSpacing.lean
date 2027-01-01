@@ -1,5 +1,9 @@
-import Distinctions.Observer.RenewalCell
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+
+public import Distinctions.Observer.RenewalCell
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+
+@[expose] public section
 
 /-!
 # Reading block boundaries from the marks alone

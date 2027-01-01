@@ -1,4 +1,8 @@
-import Mathlib.Data.Fintype.Basic
+module
+
+public import Mathlib.Data.Fintype.Basic
+
+@[expose] public section
 
 /-!
 # Two ways around one conserved visit

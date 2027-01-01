@@ -1,4 +1,8 @@
-import Distinctions.TwoDeletions.Exterior
+module
+
+public import Distinctions.TwoDeletions.Exterior
+
+@[expose] public section
 
 /-!
 # Witnesses of size two

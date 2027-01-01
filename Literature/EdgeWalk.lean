@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Two distinct edge probabilities at the same 5-cycle
@@ -153,10 +157,10 @@ def identity : Perm := ⟨fun i => i, by
   · exact fun j => ⟨j,rfl⟩⟩
 
 /-- Base-five encoding of the tuple of values, used only for finite enumeration. -/
-private def index (g : Perm) : Nat :=
+def index (g : Perm) : Nat :=
   (g.1 0).val + 5 * (g.1 1).val + 25 * (g.1 2).val + 125 * (g.1 3).val + 625 * (g.1 4).val
 
-private theorem index_inj {g h : Perm} (e : index g = index h) : g = h := by
+theorem index_inj {g h : Perm} (e : index g = index h) : g = h := by
   unfold index at e
   apply Subtype.ext
   funext i
@@ -186,7 +190,7 @@ theorem enumeration_exists : ∃ l, Enumerates l := by
         by_cases he : h = g
         · subst g; simp [hh]
         · have hn : index g ≠ n := fun t => he (index_inj (hh.trans t.symm))
-          rw [if_neg he]
+          rw [ite_eq_right he]
           split <;> split <;> omega
       · refine ⟨l, ?_⟩
         intro g
@@ -195,7 +199,7 @@ theorem enumeration_exists : ∃ l, Enumerates l := by
         split <;> split <;> omega
   obtain ⟨l,hl⟩ := upto 3125
   refine ⟨l, fun g => ?_⟩
-  rw [hl, if_pos]
+  rw [hl, ite_eq_left]
   unfold index
   omega
 

@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessSplit
-import Distinctions.Observer.WitnessService
+module
+
+public import Distinctions.Observer.WitnessSplit
+public import Distinctions.Observer.WitnessService
+
+@[expose] public section
 
 /-!
 # If a residual survives then an entire bit survives

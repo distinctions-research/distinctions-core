@@ -1,5 +1,9 @@
-import Distinctions.Observer.MemorySwitch
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+
+public import Distinctions.Observer.MemorySwitch
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+
+@[expose] public section
 
 /-!
 # Calibrating the delivered letters

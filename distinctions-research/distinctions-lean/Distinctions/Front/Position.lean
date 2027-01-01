@@ -1,4 +1,8 @@
-import Distinctions.Front.Cone
+module
+
+public import Distinctions.Front.Cone
+
+@[expose] public section
 
 /-!
 # Reading a two-mode cone using only mean position

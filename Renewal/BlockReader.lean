@@ -1,4 +1,8 @@
-import RenewalLaw
+module
+
+public import RenewalLaw
+
+@[expose] public section
 
 /-!
 # A biased reader on two consecutive blocks
@@ -81,17 +85,17 @@ theorem edge_current (p q : Int) (m k i : Nat) (hm : 0 < m) (hk : 0 < k)
     cw p q m k i - ccw p q m k (next (m+k) i) = (p-q)*D p q m k := by
   unfold cw ccw site next
   by_cases a : i < m
-  · rw [if_pos a,if_pos a,if_pos (show i+1 < m+k by omega)]
+  · rw [ite_eq_left a,ite_eq_left a,ite_eq_left (show i+1 < m+k by omega)]
     by_cases b : i+1 < m
-    · rw [if_pos b,if_pos b]; exact plus_edge _ _ _ _ _ b
-    · rw [if_neg b,if_neg b,show i+1-m=0 by omega,show i=m-1 by omega]
+    · rw [ite_eq_left b,ite_eq_left b]; exact plus_edge _ _ _ _ _ b
+    · rw [ite_eq_right b,ite_eq_right b,show i+1-m=0 by omega,show i=m-1 by omega]
       exact plus_seam _ _ _ _ hm hk
-  · rw [if_neg a,if_neg a]
+  · rw [ite_eq_right a,ite_eq_right a]
     by_cases b : i+1 < m+k
     · have c : ¬i+1 < m := by omega
-      rw [if_pos b,if_neg c,if_neg c,show i+1-m=i-m+1 by omega]
+      rw [ite_eq_left b,ite_eq_right c,ite_eq_right c,show i+1-m=i-m+1 by omega]
       exact minus_edge _ _ _ _ _ (by omega)
-    · rw [if_neg b,if_pos hm,if_pos hm,show i-m=k-1 by omega]
+    · rw [ite_eq_right b,ite_eq_left hm,ite_eq_left hm,show i-m=k-1 by omega]
       exact minus_seam _ _ _ _ hm hk
 
 theorem stationary (p q : Int) (m k i : Nat) (hm : 0 < m) (hk : 0 < k)
@@ -162,13 +166,13 @@ theorem split_sum (p q : Int) (m k : Nat) :
     induction j with
     | zero => rfl
     | succ j ih =>
-      rw [total,total,ih (by omega),site,if_pos (show j<m by omega)]
+      rw [total,total,ih (by omega),site,ite_eq_left (show j<m by omega)]
   have both (t : Nat) :
       total (site p q m k) (m+t) = total (plus p q m k) m + total (minus p q m k) t := by
     induction t with
     | zero => rw [Nat.add_zero,first _ (Nat.le_refl m),total,Int.add_zero]
     | succ t ih =>
-      rw [Nat.add_succ,total,ih,site,if_neg (show ¬m+t<m by omega),
+      rw [Nat.add_succ,total,ih,site,ite_eq_right (show ¬m+t<m by omega),
         Nat.add_sub_cancel_left,total,Int.add_assoc]
   exact both k
 

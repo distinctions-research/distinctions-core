@@ -1,5 +1,9 @@
-import Distinctions.Observer.FormationMix
-import Distinctions.Observer.FormationCorners
+module
+
+public import Distinctions.Observer.FormationMix
+public import Distinctions.Observer.FormationCorners
+
+@[expose] public section
 
 /-!
 # Effective tests for every point on the boundary

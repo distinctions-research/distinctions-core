@@ -1,4 +1,8 @@
-import Transfer
+module
+
+public import Transfer
+
+@[expose] public section
 
 /-!
 # One shared bound for all disjoint receivers

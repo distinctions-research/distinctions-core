@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Recursion LXVII. Finite memory of an encounter
@@ -170,7 +174,7 @@ theorem handover_phase (ks : List I) (U : Mat I K) (z b : K)
   unfold handover
   rw [hu, normalize_involution ks U z b hu hb]
   by_cases he : i.2.2.2.2 = j.2.2.2.2
-  · simp only [diagonal, he, if_true, timesOne, scale]
+  · simp only [diagonal, he, ite_true, timesOne, scale]
     exact four_scales _ _ _ _ z b hb
   · simp [diagonal, he, timesZero]
 
@@ -540,7 +544,7 @@ theorem sixteen (xs : List (Option Bool)) (m : M) :
       by_cases ht : (code xs).2 = true <;> simp [hC, ht]
     | some b =>
       simp only [walk, ih, code, hp]
-      by_cases ht : (code xs).2 = true <;> cases b <;> simp only [ht, if_true, if_false, Bool.false_eq_true, not_false_eq_true]
+      by_cases ht : (code xs).2 = true <;> cases b <;> simp only [ht, ite_true, ite_false, Bool.false_eq_true, not_false_eq_true]
       · exact congrArg (act A B (code xs).1) (crossA A B C hB hf m)
       · exact congrArg (act A B (code xs).1) (crossB A B C hA hB hC hf hg m)
       · rfl

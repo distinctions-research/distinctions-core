@@ -1,4 +1,8 @@
-import Distinctions.Observer.RenewalLine
+module
+
+public import Distinctions.Observer.RenewalLine
+
+@[expose] public section
 
 /-!
 # A parallel layer can be undone without a marker track

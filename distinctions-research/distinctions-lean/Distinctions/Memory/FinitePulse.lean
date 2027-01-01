@@ -1,5 +1,9 @@
-import Distinctions.Memory.Reciprocity
-import Distinctions.Probe.RemoteKernel
+module
+
+public import Distinctions.Memory.Reciprocity
+public import Distinctions.Probe.RemoteKernel
+
+@[expose] public section
 
 /-!
 # A single finite pulse strength, What a Memory Must Do §§32–33

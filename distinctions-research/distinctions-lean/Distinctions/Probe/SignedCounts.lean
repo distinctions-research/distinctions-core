@@ -1,6 +1,10 @@
-import Distinctions.Probe.Cubic
-import Distinctions.Probe.Counts
-import Mathlib.Data.Nat.Choose.Basic
+module
+
+public import Distinctions.Probe.Cubic
+public import Distinctions.Probe.Counts
+public import Mathlib.Data.Nat.Choose.Basic
+
+@[expose] public section
 
 /-!
 # Signed-count bounds by telescoping over suffixes

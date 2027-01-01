@@ -1,7 +1,11 @@
-import Distinctions.Memory.Reciprocity
-import Mathlib.Analysis.Calculus.Deriv.MeanValue
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
-import Mathlib.Tactic.FieldSimp
+module
+
+public import Distinctions.Memory.Reciprocity
+public import Mathlib.Analysis.Calculus.Deriv.MeanValue
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 /-!
 # Recovering the word expansion from one- and two-slot experiments

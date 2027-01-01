@@ -1,5 +1,9 @@
-import Distinctions.Observer.FormationPossible
-import Distinctions.Observer.FormationPPT
+module
+
+public import Distinctions.Observer.FormationPossible
+public import Distinctions.Observer.FormationPPT
+
+@[expose] public section
 
 /-!
 # Exact optimum over enlarged PPT measurements

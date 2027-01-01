@@ -1,4 +1,8 @@
-import Distinctions.Probe.Insertions
+module
+
+public import Distinctions.Probe.Insertions
+
+@[expose] public section
 
 /-! # The fourth-difference condition from rank alone
 

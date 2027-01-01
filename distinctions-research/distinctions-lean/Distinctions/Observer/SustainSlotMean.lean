@@ -1,10 +1,14 @@
-import Distinctions.Observer.SustainSlot
-import Distinctions.Observer.SustainSlotOrbit
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Algebra.Module.BigOperators
-import Mathlib.Algebra.Module.LinearMap.Basic
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Real.Basic
+module
+
+public import Distinctions.Observer.SustainSlot
+public import Distinctions.Observer.SustainSlotOrbit
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Algebra.Module.BigOperators
+public import Mathlib.Algebra.Module.LinearMap.Basic
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Real.Basic
+
+@[expose] public section
 
 /-!
 # What can a fixed observable see?

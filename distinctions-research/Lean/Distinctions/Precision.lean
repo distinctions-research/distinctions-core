@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Noisy identification against an adaptive randomized strategy
@@ -86,7 +90,7 @@ theorem total_sublist {xs ys : List X} (sub : xs.Sublist ys) (f : X → Nat) :
   induction sub with
   | slnil => exact Nat.le_refl _
   | cons x h ih => rw [total]; omega
-  | cons₂ x h ih => exact Nat.add_le_add_left ih _
+  | cons_cons x h ih => exact Nat.add_le_add_left ih _
 
 /-- A recursively indexed Boolean cube. -/
 def Bits : Nat → Type
@@ -270,7 +274,7 @@ theorem query_cost {η δ : Nat} {null alt base w : Q → Int} (t : Plan Q)
       intro gt
       exact h (Nat.le_trans (Nat.pow_le_pow_left (Nat.le_of_lt gt) 2)
         (term_le_total hq (fun i => sq (w i))))
-    simp only [disguise, if_pos bound]
+    simp only [disguise, ite_eq_left bound]
   rw [← eq] at b
   obtain ⟨q,hq⟩ := sep
   have c := a q
@@ -444,7 +448,7 @@ theorem panel_lower {qs : List Q} {decode : List Int → (Q → Int)}
   have need : ∀ x ∈ xs, 1 ≤ total qs (hit x) := by
     intro x hx
     obtain ⟨q,hq,gt⟩ := hit_needed (h₀ x hx) (h₁ x hx) (sep x hx)
-    have eq : hit x q = 1 := by simp only [hit,flag,if_pos gt]
+    have eq : hit x q = 1 := by simp only [hit,flag,ite_eq_left gt]
     exact eq ▸ term_le_total hq (hit x)
   apply Nat.le_of_mul_le_mul_right _ pos
   calc

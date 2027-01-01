@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # A contact which can renew its own readers
@@ -95,7 +99,7 @@ def applyAt (p : I → Member) (r : Offer I) (u : Bool) :=
 
 theorem invert_at (p : I → Member) (r : Offer I) (u : Bool) :
     applyAt (applyAt p r u).1 r (applyAt p r u).2 = (p,u) := by
-  simp only [applyAt,r.first,r.second,if_false,if_true,inverse]
+  simp only [applyAt,r.first,r.second,ite_false,ite_true,inverse]
   apply Prod.ext
   · funext i
     by_cases e : i = r.target <;> simp [e]

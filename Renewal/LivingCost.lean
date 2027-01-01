@@ -1,4 +1,8 @@
-import LivingRing
+module
+
+public import LivingRing
+
+@[expose] public section
 
 /-!
 # How many times must an empty station change its order?
@@ -97,7 +101,7 @@ theorem two_changes {p : Nat} {w : Word}
   rw [Nat.zero_add] at first
   rw [Nat.add_sub_of_le (Nat.le_of_lt small),show w p = w 0 by simpa using r 0] at last
   have a : w k ≠ w 0 := d
-  simp only [change,if_neg a,if_neg (Ne.symm a)] at first last
+  simp only [change,ite_eq_right a,ite_eq_right (Ne.symm a)] at first last
   omega
 
 variable {n : Nat} {s : Orders}
@@ -174,7 +178,7 @@ theorem mixed_block (h : Retains n s) (k : Nat → Nat) (bound : ∀ t, capacity
   rw [read_slot h a i hi] at d
   have e := slack_span k bound a i
   have diff : word s a ≠ word s (a+i) := Ne.symm d
-  simp only [change,if_neg diff] at e
+  simp only [change,ite_eq_right diff] at e
   have u := split_charge (redraw s) a i (n-i)
   have v := split_charge k (a+1) i (n-i)
   rw [Nat.add_sub_of_le hi] at u v

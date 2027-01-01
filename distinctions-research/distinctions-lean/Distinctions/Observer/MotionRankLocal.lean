@@ -1,4 +1,8 @@
-import Distinctions.Observer.MotionRankLift
+module
+
+public import Distinctions.Observer.MotionRankLift
+
+@[expose] public section
 
 /-!
 # Rotating a selected pair in a correlated array

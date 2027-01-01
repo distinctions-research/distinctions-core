@@ -1,5 +1,9 @@
-import TimedRenewal
-import GrowingPath
+module
+
+public import TimedRenewal
+public import GrowingPath
+
+@[expose] public section
 
 /-!
 # How many ready states can survive unpredictable hits?
@@ -48,7 +52,7 @@ def viable : Nat → α → List Bool → Prop
 theorem single {j : Nat} {x y : α} {b c : Bool} (rx : D.ready j x) (ry : D.ready j y)
     (same : D.step j x b = D.step j y c) : x = y ∧ b = c := by
   have e := D.reversible _ _ _ same
-  cases b <;> cases c <;> simp only [Bool.false_eq_true,if_false,if_true] at e
+  cases b <;> cases c <;> simp only [Bool.false_eq_true,ite_false,ite_true] at e
   · exact ⟨e,rfl⟩
   · exact False.elim (D.damage j y ry (e ▸ rx))
   · exact False.elim (D.damage j x rx (e.symm ▸ ry))

@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessBalance
-import Distinctions.Observer.WitnessService
+module
+
+public import Distinctions.Observer.WitnessBalance
+public import Distinctions.Observer.WitnessService
+
+@[expose] public section
 
 /-!
 # Four retained questions suffice

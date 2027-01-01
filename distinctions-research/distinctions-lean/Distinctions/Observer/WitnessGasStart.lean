@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessGasCount
+module
+
+public import Distinctions.Observer.WitnessGasCount
+
+@[expose] public section
 
 /-!
 # Two independent endpoint tests constrain successful preparation

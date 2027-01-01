@@ -1,4 +1,8 @@
-import RenewalLaw
+module
+
+public import RenewalLaw
+
+@[expose] public section
 
 /-!
 # How small can a driven sign reader be?
@@ -109,7 +113,7 @@ theorem idle_potential (rev : reversible g) (live : connected g)
     change t = r at start
     subst t
     have e : j ≠ i := by intro eq; subst j; exact cross idle
-    simp only [h,if_neg cross,if_true,Int.sub_zero]
+    simp only [h,ite_eq_right cross,ite_true,Int.sub_zero]
     rw [Bool.eq_not_of_ne e]
   refine ⟨h,?_⟩
   intro x

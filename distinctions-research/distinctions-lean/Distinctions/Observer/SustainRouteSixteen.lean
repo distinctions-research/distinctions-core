@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainRouteColumns
+module
+
+public import Distinctions.Observer.SustainRouteColumns
+
+@[expose] public section
 
 /-!
 # A separating test for the sixteen-resident generator

@@ -1,8 +1,12 @@
-import Tail
-import Mathlib.Data.Nat.Choose.Bounds
-import Mathlib.Algebra.BigOperators.Intervals
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.FieldSimp
+module
+
+public import Tail
+public import Mathlib.Data.Nat.Choose.Bounds
+public import Mathlib.Algebra.BigOperators.Intervals
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 /-!
 # Exponential decay at six times the square root of the deck size
@@ -36,14 +40,13 @@ private theorem geometric_cost (n k : ℕ) (hk : 1 ≤ k) (h : 36*n ≤ k^2) :
   have le : 4 * (n : ℝ) ≤ (k : ℝ)^2 / 9 := by
     have hh : 36 * (n : ℝ) ≤ (k : ℝ)^2 := by exact_mod_cast h
     linarith
-  have e : Real.exp k = Real.exp 1 ^ k := by simpa using Real.exp_nat_mul 1 k
+  have e : Real.exp k = Real.exp 1 ^ k := by simpa only [mul_one] using Real.exp_natCast_mul k 1
   have expBound := Real.pow_div_factorial_le_exp (k : ℝ) (Nat.cast_nonneg k) k
   rw [e] at expBound
   calc
     _ = (k : ℝ)/4 * ((n.choose k : ℝ) * 4^k / (k ! : ℝ)) := by
       rw [prev, four]
       field_simp
-      ring
     _ ≤ (k : ℝ)/4 * ((((n : ℝ)^k / k !) * 4^k) / (k ! : ℝ)) := by
       apply mul_le_mul_of_nonneg_left _ (by positivity)
       apply div_le_div_of_nonneg_right _ (Nat.cast_nonneg _)
@@ -82,7 +85,7 @@ theorem tail_sharp (n K : ℕ) (h : 36*n ≤ K^2) :
     unfold majorant
     rw [Nat.cast_add_one]
     ring
-  rw [← start, tail, ← Nat.Ico_succ_right]
+  rw [← start, tail, show Icc (K+1) n = Ico (K+1) (n+1) by ext k; simp only [mem_Icc,mem_Ico]; omega]
   by_cases le : K+1 ≤ n+1
   · apply le_trans (b := ∑ k ∈ Ico (K+1) (n+1), (-majorant (k+1) - -majorant k))
     · refine Finset.sum_le_sum fun k hk => ?_

@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstCorner
+module
+
+public import Distinctions.Observer.FirstCorner
+
+@[expose] public section
 
 /-!
 # Squared mass seen by the reset tests

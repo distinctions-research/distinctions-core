@@ -1,4 +1,8 @@
-import Distinctions.Observer.DeadlineThree
+module
+
+public import Distinctions.Observer.DeadlineThree
+
+@[expose] public section
 
 /-!
 # Two continuations of the same local observations

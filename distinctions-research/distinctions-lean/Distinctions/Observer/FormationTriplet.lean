@@ -1,4 +1,8 @@
-import Distinctions.Observer.FormationRead
+module
+
+public import Distinctions.Observer.FormationRead
+
+@[expose] public section
 
 /-!
 # Separating the two spin sectors of the swap test

@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessAccess
+module
+
+public import Distinctions.Observer.WitnessAccess
+
+@[expose] public section
 
 /-!
 # Two reductions in the abstract renewal model

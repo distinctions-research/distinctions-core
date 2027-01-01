@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Counting admissible signs on an arbitrary finite graph
@@ -97,7 +101,7 @@ theorem split_count (U : Universe V) (P D : State V → Prop) :
   | cons s l ih =>
     by_cases h : P s <;> by_cases k : D s <;>
       simp only [List.filter_cons,decide_eq_true_eq,h,k,and_self,and_true,and_false,
-        false_and,not_true_eq_false,not_false_eq_true,if_false,if_true,List.length_cons] <;>
+        false_and,not_true_eq_false,not_false_eq_true,ite_false,ite_true,List.length_cons] <;>
       omega
 
 def flips (w x : State V) : State V := fun v => x v ^^ w v

@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstSlice
+module
+
+public import Distinctions.Observer.FirstSlice
+
+@[expose] public section
 
 /-!
 # Giving both logical writes a common two-dimensional input

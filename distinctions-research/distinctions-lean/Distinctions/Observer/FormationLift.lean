@@ -1,4 +1,8 @@
-import Distinctions.Observer.FormationConfidence
+module
+
+public import Distinctions.Observer.FormationConfidence
+
+@[expose] public section
 
 /-!
 # Placing the ancillary pair next to the laboratory spins

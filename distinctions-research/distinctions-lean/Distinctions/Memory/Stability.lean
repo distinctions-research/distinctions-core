@@ -1,4 +1,8 @@
-import Distinctions.Memory.Gauge
+module
+
+public import Distinctions.Memory.Gauge
+
+@[expose] public section
 
 /-! # Stability from the two imperfect blank tests (§37)
 

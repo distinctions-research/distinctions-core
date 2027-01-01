@@ -1,5 +1,9 @@
-import Distinctions.Memory.RoundCoordinates
-import Distinctions.Memory.RoundPath
+module
+
+public import Distinctions.Memory.RoundCoordinates
+public import Distinctions.Memory.RoundPath
+
+@[expose] public section
 
 /-!
 # Countably many boundary energies force one ellipsoid

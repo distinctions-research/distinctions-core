@@ -1,4 +1,8 @@
-import Distinctions.Physics.BranchTests
+module
+
+public import Distinctions.Physics.BranchTests
+
+@[expose] public section
 
 /-!
 # The product threshold for arbitrary pure branch vectors

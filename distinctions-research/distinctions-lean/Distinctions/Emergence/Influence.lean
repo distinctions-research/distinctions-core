@@ -1,5 +1,9 @@
-import Distinctions.Emergence.HalfWindow
-import Mathlib.Logic.Relation
+module
+
+public import Distinctions.Emergence.HalfWindow
+public import Mathlib.Logic.Relation
+
+@[expose] public section
 
 /-!
 # A common context for a three-direction witness

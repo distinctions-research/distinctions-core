@@ -1,4 +1,8 @@
-import Distinctions.Observer.RenewalLayout
+module
+
+public import Distinctions.Observer.RenewalLayout
+
+@[expose] public section
 
 /-!
 # Five consecutive encounters with marks in motion

@@ -1,4 +1,8 @@
-import Distinctions.Physics.RecoilDynamics
+module
+
+public import Distinctions.Physics.RecoilDynamics
+
+@[expose] public section
 
 /-! # Integer cluster count and errors near zero
 

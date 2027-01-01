@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 A three-index witness from a cyclic trace.  No algebra library beyond Std.

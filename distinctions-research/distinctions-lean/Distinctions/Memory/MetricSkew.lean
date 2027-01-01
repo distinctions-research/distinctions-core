@@ -1,7 +1,11 @@
-import Distinctions.Memory.Metric
-import Mathlib.Analysis.Calculus.Deriv.Mul
-import Mathlib.Analysis.Calculus.Deriv.Comp
-import Mathlib.Analysis.Calculus.LocalExtr.Basic
+module
+
+public import Distinctions.Memory.Metric
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Comp
+public import Mathlib.Analysis.Calculus.LocalExtr.Basic
+
+@[expose] public section
 
 /-!
 # Infinitesimal rigidity without exponentiating channels

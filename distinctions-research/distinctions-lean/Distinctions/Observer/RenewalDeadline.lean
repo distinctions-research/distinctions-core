@@ -1,4 +1,8 @@
-import Distinctions.Observer.RenewalCrossing
+module
+
+public import Distinctions.Observer.RenewalCrossing
+
+@[expose] public section
 
 /-!
 # Two directions, one clock

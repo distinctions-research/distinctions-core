@@ -1,4 +1,8 @@
-import CollisionAmplify
+module
+
+public import CollisionAmplify
+
+@[expose] public section
 
 /-!
 # A reader triggered by the end of a record
@@ -178,14 +182,14 @@ theorem exact_run (d : Nat) (hd : 0 < d) (s : Bool) (t : Nat) :
       simp [decode, show ¬ t+1 ≤ t by omega]
     · have ne : (d : Int) - ↑(t+1) ≠ 0 := by omega
       have same : d ≤ t+1 ↔ d ≤ t := by omega
-      simp only [if_neg ne,same]
+      simp only [ite_eq_right ne,same]
 
 theorem no_early_reader (d : Nat) (hd : 0 < d) (s : Bool) (t : Nat) (early : t < d) :
     let a := after t (start d s)
     a.coeff = input s ∧ a.scale = 1 ∧
     ¬ phase (a.words false) (a.words true) (fun i => i = 0) := by
   rw [exact_run d hd]
-  simp only [solution,if_neg (Nat.not_le.mpr early),sign_visible]
+  simp only [solution,ite_eq_right (Nat.not_le.mpr early),sign_visible]
   refine ⟨trivial,trivial,?_⟩
   intro h
   have := h (↑d-↑t) (by unfold live; omega)

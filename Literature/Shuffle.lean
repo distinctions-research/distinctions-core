@@ -1,4 +1,8 @@
-import LongCycles
+module
+
+public import LongCycles
+
+@[expose] public section
 
 /-!
 # A certificate for the uniform shuffle

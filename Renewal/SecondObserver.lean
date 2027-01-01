@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 SecondObserver.lean
@@ -441,7 +445,7 @@ def zeros : (n : Nat) → Bits n
 theorem bits_size (n : Nat) : Size (Bits n) (2^n) := by
   induction n with
   | zero =>
-    exact ⟨[()],by exact List.nodup_cons.mpr ⟨by simp,by simp⟩,fun x => by cases x; simp,rfl⟩
+    exact ⟨[()],List.nodup_cons.mpr ⟨List.not_mem_nil, List.nodup_nil⟩,fun x => by cases x; exact List.mem_cons_self,rfl⟩
   | succ n ih =>
     rw [Nat.pow_succ,Nat.mul_comm]
     exact product_size size_bool ih

@@ -1,5 +1,9 @@
-import Distinctions.Observer.SustainReunionDecision
-import Mathlib.Data.Fintype.BigOperators
+module
+
+public import Distinctions.Observer.SustainReunionDecision
+public import Mathlib.Data.Fintype.BigOperators
+
+@[expose] public section
 
 /-!
 # Locating the independent returns

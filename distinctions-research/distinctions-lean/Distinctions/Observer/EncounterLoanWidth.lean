@@ -1,5 +1,9 @@
-import Mathlib.Data.Nat.Basic
-import Mathlib.Algebra.Group.Basic
+module
+
+public import Mathlib.Data.Nat.Basic
+public import Mathlib.Algebra.Group.Basic
+
+@[expose] public section
 
 /-!
 # What the determinant test costs

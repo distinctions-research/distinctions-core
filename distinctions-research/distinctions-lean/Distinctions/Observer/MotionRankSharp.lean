@@ -1,4 +1,8 @@
-import Distinctions.Observer.MotionRank
+module
+
+public import Distinctions.Observer.MotionRank
+
+@[expose] public section
 
 /-!
 # Exact counts on a periodic guide

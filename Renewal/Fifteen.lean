@@ -1,5 +1,9 @@
-import MistakeRoots
-import EffectPower
+module
+
+public import MistakeRoots
+public import EffectPower
+
+@[expose] public section
 
 /-!
 # Fifteen neutral contacts determine the basis table

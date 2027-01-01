@@ -1,4 +1,8 @@
-import Distinctions.Observer.ProbeBudget
+module
+
+public import Distinctions.Observer.ProbeBudget
+
+@[expose] public section
 
 /-!
 # Counting complete probe blocks

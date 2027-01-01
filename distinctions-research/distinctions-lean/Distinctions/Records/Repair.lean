@@ -1,7 +1,11 @@
-import Mathlib.LinearAlgebra.Dimension.Finrank
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.FieldSimp
+module
+
+public import Mathlib.LinearAlgebra.Dimension.Finrank
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.FieldSimp
+
+@[expose] public section
 
 /-!
 Algebraic core of the renewal calculation.

@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstRows
+module
+
+public import Distinctions.Observer.FirstRows
+
+@[expose] public section
 
 /-!
 # A program overlap bound from the two ordered tests

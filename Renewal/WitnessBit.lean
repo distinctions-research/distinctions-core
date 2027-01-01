@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # The last witness bit
@@ -161,7 +165,6 @@ theorem complementary (xs : List I) (a u : I → Int) (t : I → I)
   have p := defect_identity xs a u t perm fixed trace
   have k := norm_detect xs (fun i => a i + a (t i) - 2*u i)
     (by rw [p];omega) i hi
-  dsimp only at k
   omega
 
 end Orthogonal
@@ -197,7 +200,9 @@ theorem center_fixed (k : Int) (i : Fin n) :
     ⟨fun h => by simpa [cancel_toggle] using congrArg (toggle i) h,
      fun h => congrArg _ h⟩
   simp only [Function.comp_apply,center,switch]
-  split <;> split <;> first | rfl | simp_all
+  by_cases h : x.row = x.col
+  · simp [h]
+  · simp [h,mt e.mp h]
 
 abbrev Matrix (n : Nat) := Cell n → Int
 def Perfect (a u : Matrix n) :=
@@ -585,7 +590,7 @@ def extract (r : Decoder mix d) : Guess mix (4*d) where
     have j := r.consistent true true true true x y z a b e
     have k := r.consistent false true false true x y z a b e
     have l := r.consistent true false true false x y z a b e
-    simp only [overlap,Bool.not_false,Bool.false_eq_true,if_false,Int.mul_add] at *
+    simp only [overlap,Bool.not_false,Bool.false_eq_true,ite_false,Int.mul_add] at *
     omega
 
 def fidelity (r : Decoder mix d) (x y : S) (p q : Int) :=

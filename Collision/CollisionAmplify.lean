@@ -1,4 +1,8 @@
-import CollisionWave
+module
+
+public import CollisionWave
+
+@[expose] public section
 
 /-!
 # From a relative phase to spreading classical records
@@ -78,11 +82,11 @@ theorem history (d : Nat) (pos : 0 < d) (s : Bool) (t : Nat) :
     simp only [front, tick, e, w, moves]
     by_cases now : d = t+1
     · have hit : (↑(t+1) : Int) - d = ↑d - (↑(t+1) : Int) := by omega
-      simp only [hit, decide_true, if_true, if_pos (show d ≤ t+1 by omega),
-        if_neg (show ¬d ≤ t by omega),decode]
+      simp only [hit, decide_true, ite_true, ite_eq_left (show d ≤ t+1 by omega),
+        ite_eq_right (show ¬d ≤ t by omega),decode]
     · have away : (↑(t+1) : Int) - d ≠ ↑d - (↑(t+1) : Int) := by omega
       have same : d ≤ t+1 ↔ d ≤ t := by omega
-      simp only [away, decide_false, Bool.false_eq_true, if_false, same]
+      simp only [away, decide_false, Bool.false_eq_true, ite_false, same]
 
 theorem only_meeting (d : Nat) (pos : 0 < d) (s : Bool) (t : Nat) :
     (evolve t (launch d s)).east = (evolve t (launch d s)).west ↔ t = d := by

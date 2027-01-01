@@ -1,5 +1,9 @@
-import Distinctions.Cones.Direction
-import Distinctions.Cones.Relay
+module
+
+public import Distinctions.Cones.Direction
+public import Distinctions.Cones.Relay
+
+@[expose] public section
 
 /-!
 # Sharp relay profile for AND lifts

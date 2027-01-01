@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyGasRuns
+module
+
+public import Distinctions.Observer.RallyGasRuns
+
+@[expose] public section
 
 /-!
 # A rational certificate for the run lifetime

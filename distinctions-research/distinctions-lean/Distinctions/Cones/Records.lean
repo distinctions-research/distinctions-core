@@ -1,4 +1,8 @@
-import Distinctions.Cones.Single
+module
+
+public import Distinctions.Cones.Single
+
+@[expose] public section
 
 /-!
 # Binary records transmitted through a sequence of calibrated links

@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterCyclePacking
-import Distinctions.Observer.EncounterCycleOrbit
+module
+
+public import Distinctions.Observer.EncounterCyclePacking
+public import Distinctions.Observer.EncounterCycleOrbit
+
+@[expose] public section
 
 /-!
 # Explicit copy permutations

@@ -1,4 +1,8 @@
-import Distinctions.Memory.FinitePulseSource
+module
+
+public import Distinctions.Memory.FinitePulseSource
+
+@[expose] public section
 
 /-!
 # Derivation of the sparse word laws from physical plane rotations

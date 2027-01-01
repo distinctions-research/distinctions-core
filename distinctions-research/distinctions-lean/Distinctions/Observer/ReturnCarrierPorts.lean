@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnCarrierSplit
+module
+
+public import Distinctions.Observer.ReturnCarrierSplit
+
+@[expose] public section
 
 /-!
 # The three occupied ports

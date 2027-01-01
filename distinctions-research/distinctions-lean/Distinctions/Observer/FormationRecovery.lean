@@ -1,4 +1,8 @@
-import Distinctions.Observer.FormationSpectrum
+module
+
+public import Distinctions.Observer.FormationSpectrum
+
+@[expose] public section
 
 /-!
 # From a recovered state to a formation bound

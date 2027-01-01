@@ -1,5 +1,9 @@
-import Distinctions.Core.FiniteMatrixQuantum
-import Mathlib.Tactic.Linarith
+module
+
+public import Distinctions.Core.FiniteMatrixQuantum
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-! # Sharp marginals and complementarity
 The Physics of a Record, §18. The first argument starts from the four

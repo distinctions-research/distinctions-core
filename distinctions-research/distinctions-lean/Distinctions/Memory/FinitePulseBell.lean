@@ -1,4 +1,8 @@
-import Distinctions.Memory.FinitePulseGeometry
+module
+
+public import Distinctions.Memory.FinitePulseGeometry
+
+@[expose] public section
 
 /-!
 # Exact finite-pulse CHSH bound, What a Memory Must Do §§32–33

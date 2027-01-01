@@ -1,14 +1,18 @@
-import Distinctions.Batch
-import Distinctions.Collective
-import Distinctions.Exchange
-import Distinctions.Identification
-import Distinctions.Intervals
-import Distinctions.Memory
-import Distinctions.Networks
-import Distinctions.Observers
-import Distinctions.Operators
-import Distinctions.Precision
-import Distinctions.Rounds
-import Distinctions.Sparse
-import Distinctions.Thresholds
-import Distinctions.Timing
+module
+
+public import Distinctions.Batch
+public import Distinctions.Collective
+public import Distinctions.Exchange
+public import Distinctions.Identification
+public import Distinctions.Intervals
+public import Distinctions.Memory
+public import Distinctions.Networks
+public import Distinctions.Observers
+public import Distinctions.Operators
+public import Distinctions.Precision
+public import Distinctions.Rounds
+public import Distinctions.Sparse
+public import Distinctions.Thresholds
+public import Distinctions.Timing
+
+@[expose] public section

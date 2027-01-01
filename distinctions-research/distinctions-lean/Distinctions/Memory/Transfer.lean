@@ -1,4 +1,8 @@
-import Distinctions.Memory.States
+module
+
+public import Distinctions.Memory.States
+
+@[expose] public section
 
 /-! # Two calibrated answers transfer every state (What a Memory Must Do §36)
 

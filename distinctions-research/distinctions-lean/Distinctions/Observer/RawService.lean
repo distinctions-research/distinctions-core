@@ -1,5 +1,9 @@
-import Distinctions.Observer.RawPairs
-import Distinctions.Observer.RawScore
+module
+
+public import Distinctions.Observer.RawPairs
+public import Distinctions.Observer.RawScore
+
+@[expose] public section
 
 /-!
 # From crossed connections to sharp score bounds

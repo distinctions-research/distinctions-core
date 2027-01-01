@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyLostGas
+module
+
+public import Distinctions.Observer.RallyLostGas
+
+@[expose] public section
 
 /-!
 # The third return changes the ranking

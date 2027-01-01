@@ -1,5 +1,9 @@
-import Packets
-import UniformTable
+module
+
+public import Packets
+public import UniformTable
+
+@[expose] public section
 
 /-!
 # Counting permutations with only short cycles
@@ -93,7 +97,7 @@ theorem short_count (n : ℕ) (hn : n ≤ 1000) (A : Type*) [Fintype A] [Decidab
     (hA : Fintype.card A = n) :
     10^9 * (short 190 A).card ≤ step n * n ! := by
   induction n using Nat.strong_induction_on generalizing A with
-  | h n ih =>
+  | ind n ih =>
     by_cases hn0 : n = 0
     · subst hn0
       rw [step_zero]

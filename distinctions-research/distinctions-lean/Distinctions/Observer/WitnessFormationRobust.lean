@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessFormationOdd
-import Mathlib.Data.Real.Basic
+module
+
+public import Distinctions.Observer.WitnessFormationOdd
+public import Mathlib.Data.Real.Basic
+
+@[expose] public section
 
 /-!
 # Imperfect sign exchange

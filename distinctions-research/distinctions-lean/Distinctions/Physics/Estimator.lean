@@ -1,4 +1,8 @@
-import Distinctions.Physics.Blocks
+module
+
+public import Distinctions.Physics.Blocks
+
+@[expose] public section
 
 /-!
 # Inventory estimation from word samples

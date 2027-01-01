@@ -1,6 +1,10 @@
-import Distinctions.Memory.MetricForm
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import Mathlib.Analysis.NormedSpace.HahnBanach.Extension
+module
+
+public import Distinctions.Memory.MetricForm
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+public import Mathlib.Analysis.Normed.Module.HahnBanach
+
+@[expose] public section
 
 /-!
 # A Euclidean metric made from the polar of the preparations

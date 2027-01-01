@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstCornerBounds
+module
+
+public import Distinctions.Observer.FirstCornerBounds
+
+@[expose] public section
 
 /-!
 # One corner survives

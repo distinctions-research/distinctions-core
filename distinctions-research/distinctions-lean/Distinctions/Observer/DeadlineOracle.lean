@@ -1,5 +1,9 @@
-import Distinctions.Observer.DeadlineBit
-import Distinctions.Observer.DeadlineFork
+module
+
+public import Distinctions.Observer.DeadlineBit
+public import Distinctions.Observer.DeadlineFork
+
+@[expose] public section
 
 /-!
 # Letting an oracle choose the report

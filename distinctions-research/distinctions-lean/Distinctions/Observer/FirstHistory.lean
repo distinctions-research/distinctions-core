@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstFrames
+module
+
+public import Distinctions.Observer.FirstFrames
+
+@[expose] public section
 
 /-!
 # From one common decision to a row test

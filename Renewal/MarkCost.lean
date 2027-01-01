@@ -1,4 +1,8 @@
-import ReceiverPhase
+module
+
+public import ReceiverPhase
+
+@[expose] public section
 
 /-!
 # Four static receiver marks are minimal for the whole-band guarantee

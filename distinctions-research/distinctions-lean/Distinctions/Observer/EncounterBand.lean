@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterRecoil
-import Mathlib.Data.Real.Sqrt
+module
+
+public import Distinctions.Observer.EncounterRecoil
+public import Mathlib.Analysis.Real.Sqrt
+
+@[expose] public section
 
 /-!
 # The central block of kicks must vanish

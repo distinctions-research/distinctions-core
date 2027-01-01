@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessMergeSeven
+module
+
+public import Distinctions.Observer.WitnessMergeSeven
+
+@[expose] public section
 
 /-!
 # Protected launches

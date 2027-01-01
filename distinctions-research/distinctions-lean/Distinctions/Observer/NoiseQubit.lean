@@ -1,6 +1,10 @@
-import Mathlib.Tactic.LinearCombination
-import Distinctions.Observer.NoiseWordExample
-import Distinctions.Dimension.Bloch
+module
+
+public import Mathlib.Tactic.LinearCombination
+public import Distinctions.Observer.NoiseWordExample
+public import Distinctions.Dimension.Bloch
+
+@[expose] public section
 
 /-!
 # When a qubit channel preserves a plane

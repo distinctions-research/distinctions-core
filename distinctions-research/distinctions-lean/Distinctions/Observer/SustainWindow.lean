@@ -1,6 +1,10 @@
-import Distinctions.Observer.SustainCohort
-import Distinctions.Observer.SustainExample
-import Distinctions.Observer.SustainDuration
+module
+
+public import Distinctions.Observer.SustainCohort
+public import Distinctions.Observer.SustainExample
+public import Distinctions.Observer.SustainDuration
+
+@[expose] public section
 
 noncomputable section
 namespace Distinctions.Observer.Recruit

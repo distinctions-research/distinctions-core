@@ -1,5 +1,9 @@
-import Distinctions.Observer.RallyTransferTurn
-import Distinctions.Observer.RallyTransferAncestry
+module
+
+public import Distinctions.Observer.RallyTransferTurn
+public import Distinctions.Observer.RallyTransferAncestry
+
+@[expose] public section
 
 /-!
 # The two possible parents at a crossing

@@ -1,7 +1,11 @@
-import RankCut
-import RankDecision
-import ReadDeadline
-import ReaderTrade
+module
+
+public import RankCut
+public import RankDecision
+public import ReadDeadline
+public import ReaderTrade
+
+@[expose] public section
 
 /-!
 # From a single reversible interaction to a decision error

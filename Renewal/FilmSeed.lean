@@ -1,4 +1,8 @@
-import Film
+module
+
+public import Film
+
+@[expose] public section
 
 /-!
 # Recognizing a seed and orienting a film

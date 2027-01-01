@@ -1,4 +1,8 @@
-import Distinctions.Observer.RefillGeometry
+module
+
+public import Distinctions.Observer.RefillGeometry
+
+@[expose] public section
 
 /-!
 # Two different ports have unequal singular values

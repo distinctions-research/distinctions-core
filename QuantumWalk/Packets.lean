@@ -1,9 +1,13 @@
-import Mathlib.GroupTheory.Perm.Centralizer
-import Mathlib.Data.Fintype.Perm
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Data.Nat.Choose.Sum
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.GroupTheory.Perm.Centralizer
+public import Mathlib.Data.Fintype.Perm
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Data.Nat.Choose.Sum
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # Single-cycle blocks in a permutation
@@ -52,16 +56,16 @@ theorem cycle_type {p : Perm A} (h : p ∈ cycles A) (hA : 2 ≤ Fintype.card A)
     exact hy (((cycles_iff p x).mp h y).eq_of_left hx).symm
   obtain ⟨x⟩ := (inferInstance : Nonempty A)
   have hc : p.IsCycle := ⟨x, hnfix x, fun y _ => (cycles_iff p x).mp h y⟩
-  have : p.support = univ := by ext y; simp [mem_support, hnfix y]
+  have : p.supportFinset = univ := by ext y; simp [mem_supportFinset_iff, hnfix y]
   rw [hc.cycleType, this, card_univ]
 
 theorem cycles_of_type {p : Perm A} (h : p.cycleType = {Fintype.card A}) :
     p ∈ cycles A := by
   have hc : p.IsCycle := card_cycleType_eq_one.mp (by rw [h, Multiset.card_singleton])
-  have hs : p.support = univ := Finset.eq_univ_of_card _ (by
+  have hs : p.supportFinset = univ := Finset.eq_univ_of_card _ (by
     rw [hc.cycleType] at h
     simpa using h)
-  have hm : ∀ x, p x ≠ x := fun x => mem_support.mp (hs.symm ▸ mem_univ x)
+  have hm : ∀ x, p x ≠ x := fun x => mem_supportFinset_iff.mp (hs.symm ▸ mem_univ x)
   exact mem_filter.mpr ⟨mem_univ _, fun x y => hc.sameCycle (hm x) (hm y)⟩
 
 theorem all_subsingleton (hle : Fintype.card A ≤ 1) :
@@ -128,7 +132,7 @@ theorem block_conjugate (S : Finset A) (p r : Perm S) (q : Perm (Outside S)) :
     rw [mul_apply, mul_apply, ofSubtype_apply_of_not_mem r⁻¹ h, block_out S _ b,
         ofSubtype_apply_of_not_mem r (q b).property, block_out]
 
-theorem block_restrict (g : Perm A) (S : Finset A) (h : ∀ x, x ∈ S ↔ g x ∈ S) :
+theorem block_restrict (g : Perm A) (S : Finset A) (h : ∀ x, g x ∈ S ↔ x ∈ S) :
     block S (g.subtypePerm h, g.subtypePerm (fun x => not_congr (h x))) = g := by
   ext x
   by_cases hx : x ∈ S
@@ -138,7 +142,7 @@ theorem block_restrict (g : Perm A) (S : Finset A) (h : ∀ x, x ∈ S ↔ g x �
 end Blocks
 
 theorem orbit_invariant (g : Perm A) (a x : A) :
-    x ∈ orbitAt g a ↔ g x ∈ orbitAt g a := by simp
+    g x ∈ orbitAt g a ↔ x ∈ orbitAt g a := by simp
 
 theorem orbit_cycle (g : Perm A) (a : A) :
     g.subtypePerm (orbit_invariant g a) ∈ cycles (orbitAt g a) := by
@@ -147,7 +151,7 @@ theorem orbit_cycle (g : Perm A) (a : A) :
   exact sameCycle_subtypePerm.mpr (mem_orbitAt.mp y.property)
 
 theorem short_restrict {g : Perm A} {K : ℕ} (hg : g ∈ short K A)
-    {p : A → Prop} [DecidablePred p] (h : ∀ x, p x ↔ p (g x)) :
+    {p : A → Prop} [DecidablePred p] (h : ∀ x, p (g x) ↔ p x) :
     g.subtypePerm h ∈ short K (Subtype p) := by
   apply mem_short.mpr
   intro a

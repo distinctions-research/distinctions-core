@@ -1,5 +1,9 @@
-import Mathlib.Data.Bool.Basic
-import Mathlib.Logic.Equiv.Defs
+module
+
+public import Mathlib.Data.Bool.Basic
+public import Mathlib.Logic.Equiv.Defs
+
+@[expose] public section
 
 /-!
 # The record outlet as a local involution

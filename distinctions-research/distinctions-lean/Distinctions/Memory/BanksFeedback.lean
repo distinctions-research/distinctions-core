@@ -1,4 +1,8 @@
-import Distinctions.Memory.Banks
+module
+
+public import Distinctions.Memory.Banks
+
+@[expose] public section
 
 /-!
 # Exact finite transcript bounds under classical feedback

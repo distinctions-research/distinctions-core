@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessRepairPrice
-import Mathlib.Algebra.Group.Fin.Basic
+module
+
+public import Distinctions.Observer.WitnessRepairPrice
+public import Mathlib.Algebra.Group.Fin.Basic
+
+@[expose] public section
 
 /-!
 # One launch, k quiet visits, one bad predecessor

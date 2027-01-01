@@ -1,6 +1,10 @@
-import Distinctions.Memory.RoundEuclidean
-import Distinctions.Memory.Registration
-import Mathlib.Analysis.InnerProductSpace.Dual
+module
+
+public import Distinctions.Memory.RoundEuclidean
+public import Distinctions.Memory.Registration
+public import Mathlib.Analysis.InnerProductSpace.Dual
+
+@[expose] public section
 
 /-!
 # Sharp tests in the recovered coordinates

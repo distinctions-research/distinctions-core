@@ -1,4 +1,8 @@
-import Distinctions.Memory.RoundBoundary
+module
+
+public import Distinctions.Memory.RoundBoundary
+
+@[expose] public section
 
 /-!
 # Interval case

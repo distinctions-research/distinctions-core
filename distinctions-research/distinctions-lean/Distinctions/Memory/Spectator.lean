@@ -1,5 +1,9 @@
-import Distinctions.Memory.Interaction
-import Distinctions.Memory.Trace
+module
+
+public import Distinctions.Memory.Interaction
+public import Distinctions.Memory.Trace
+
+@[expose] public section
 
 /-!
 # From finite circuits with a spectator to a connected interaction

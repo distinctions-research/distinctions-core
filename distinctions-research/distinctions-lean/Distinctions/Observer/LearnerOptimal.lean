@@ -1,6 +1,10 @@
-import Distinctions.Observer.LearnerBlocks
-import Distinctions.Observer.LearnerTests
-import Distinctions.Observer.LearnerExposure
+module
+
+public import Distinctions.Observer.LearnerBlocks
+public import Distinctions.Observer.LearnerTests
+public import Distinctions.Observer.LearnerExposure
+
+@[expose] public section
 
 /-!
 # The minimum number of adaptive dates for one repeated quantum collision

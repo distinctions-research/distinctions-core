@@ -1,4 +1,8 @@
-import Basic
+module
+
+public import Basic
+
+@[expose] public section
 
 /-!
 # From the concentrated tie estimate to a transverse gap
@@ -66,7 +70,6 @@ private theorem large_spread {t c u b D : ℝ} (hc : 0 ≤ c) (ht : t < 6/5)
     have hcSq := mul_le_mul_of_nonneg_left hc2 hc
     have hcCu := mul_le_mul_of_nonneg_left hc2 (sq_nonneg c)
     have hu' := congrArg (fun x : ℝ => c*x) hu
-    dsimp only at hu'
     linarith only [ht1, hcSq, hcCu, hu, hu', hc2]
   have hsq : u^2/2 + 21/25*t - 1 < (b-u)^2 := by
     linarith only [hb, sq_nonneg (u - 2*b)]
@@ -101,7 +104,6 @@ theorem transverse_gap {c u t D a b e : ℝ} (hc : 0 ≤ c) (hu : c^2 + u^2 = 1)
     have hs := pow_le_pow_left₀ (sub_nonneg.mpr h.le) hlo 2
     rw [mul_pow, sq_abs] at hs
     have hu' := congrArg (fun x : ℝ => t*x) hu
-    dsimp only at hu'
     have hR : 0 ≤ t-u^2 := (mul_nonneg hL.le hD0).trans hD
     have htrans : (1+c)^2 * b^2 + (t-u^2) < t * (e*(1+c)^2) := by
       apply corrected_spread ht0 (by positivity) hR

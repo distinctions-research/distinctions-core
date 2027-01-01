@@ -1,4 +1,8 @@
-import Distinctions.Observer.RenewalReverse
+module
+
+public import Distinctions.Observer.RenewalReverse
+
+@[expose] public section
 
 /-!
 # No origin or table of active positions

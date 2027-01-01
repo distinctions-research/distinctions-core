@@ -1,5 +1,9 @@
-import ConeAlgebra
-import Flux
+module
+
+public import ConeAlgebra
+public import Flux
+
+@[expose] public section
 
 /-!
 # When localized packets can still deliver a sign
@@ -129,9 +133,9 @@ theorem tracial (f : Flight xs J h t w v M a b) (far : w+v < gap J h * t)
   intro x e
   unfold keep out
   by_cases d : hit (left J h t) w x
-  · rw [if_pos d,if_neg (separate J h t w v far x d)]
+  · rw [ite_eq_left d,ite_eq_right (separate J h t w v far x d)]
     exact Int.le_refl _
-  · rw [if_neg d]
+  · rw [ite_eq_right d]
     split
     · omega
     · exact f.second x e
@@ -193,14 +197,14 @@ theorem guaranteed (f : Flight xs J h t w v M a b) (far : w+v < gap J h*t)
   · have k := one_le (xs:=xs) (f:=out (right J h t) v Port.q)
       (fun y i => by unfold out; split; omega; exact f.second y i) e
     unfold out at k
-    rw [if_neg (separate J h t w v far x near)] at k
+    rw [ite_eq_right (separate J h t w v far x near)] at k
     have endq := Int.le_trans k f.qLeak
     exact Int.le_trans (Int.mul_le_mul_of_nonneg_right up pq)
       (Int.mul_le_mul_of_nonneg_left (Int.le_trans endq (Int.le_max_right _ _)) (by omega))
   · have k := one_le (xs:=xs) (f:=out (left J h t) w Port.p)
       (fun y i => by unfold out; split; omega; exact f.first y i) e
     unfold out at k
-    rw [if_neg near] at k
+    rw [ite_eq_right near] at k
     have endp := Int.le_trans k f.pLeak
     rw [Int.mul_comm x.p]
     exact Int.le_trans (Int.mul_le_mul_of_nonneg_right uq pp)

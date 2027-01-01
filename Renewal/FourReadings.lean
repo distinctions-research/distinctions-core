@@ -1,4 +1,8 @@
-import MistakeRoots
+module
+
+public import MistakeRoots
+
+@[expose] public section
 
 /-!
 # Two comparisons and the same report read before and after sharing

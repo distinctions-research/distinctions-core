@@ -1,4 +1,8 @@
-import Distinctions.Radiation.Pulse
+module
+
+public import Distinctions.Radiation.Pulse
+
+@[expose] public section
 
 /-!
 # A nonzero open patch on every shell

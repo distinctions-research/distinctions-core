@@ -1,7 +1,11 @@
-import Mathlib.Analysis.Normed.Module.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Positivity
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Analysis.Normed.Module.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Positivity
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-! Triangular sums of powers of a linear isometry.  Group the powers acting
 on a difference before estimating the cost of moving a map through the sum. -/

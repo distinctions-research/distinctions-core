@@ -1,7 +1,10 @@
-import Distinctions.Observer.LearnerReversal
-import Distinctions.Observer.PhaseFilter
-import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+module
 
+public import Distinctions.Observer.LearnerReversal
+public import Distinctions.Observer.PhaseFilter
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+
+@[expose] public section
 
 /-!
 # A time-independent Hamiltonian for the collision

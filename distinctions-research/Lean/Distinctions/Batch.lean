@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 /-! # Attainment, overhead and mixtures
 The Last Bit, §§13–16, 18–19. The constructions of the matrices are separate
 from the arithmetic of a price. No broadcast converse is assumed silently. -/
@@ -36,7 +40,7 @@ theorem gap_subadditive_iff (S : Nat → Prop) [DecidablePred S] (N : Nat) :
     have b := sub m n
     apply Classical.byContradiction
     intro h
-    simp only [price,Nat.mul_add, if_pos hm, if_pos hn, if_neg h] at b
+    simp only [price,Nat.mul_add, ite_eq_left hm, ite_eq_left hn, ite_eq_right h] at b
     omega
   · intro cl m n
     simp only [price,Nat.mul_add]

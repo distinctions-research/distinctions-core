@@ -1,5 +1,9 @@
-import Distinctions.Fresh.Completion
-import Distinctions.Intertwiner.Setup
+module
+
+public import Distinctions.Fresh.Completion
+public import Distinctions.Intertwiner.Setup
+
+@[expose] public section
 
 /-!
 # First-wire tangents from a fresh partner

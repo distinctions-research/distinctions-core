@@ -1,5 +1,9 @@
-import Distinctions.Flight.Windows
-import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+module
+
+public import Distinctions.Flight.Windows
+public import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+
+@[expose] public section
 
 /-!
 # Uniform stability of the four-size decoder

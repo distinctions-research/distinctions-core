@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessTurnScale
+module
+
+public import Distinctions.Observer.WitnessTurnScale
+
+@[expose] public section
 
 /-!
 # A scalar perturbation at every failed scale

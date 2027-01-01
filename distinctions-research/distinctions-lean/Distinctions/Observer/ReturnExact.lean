@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnBlock
-import Distinctions.Observer.ReturnSeed
+module
+
+public import Distinctions.Observer.ReturnBlock
+public import Distinctions.Observer.ReturnSeed
+
+@[expose] public section
 
 /-!
 # Meeting both endpoint prices with the same bank

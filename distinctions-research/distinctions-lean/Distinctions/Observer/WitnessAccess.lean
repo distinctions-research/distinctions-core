@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 Witnesses forced by an order-preserving renewal. Self-contained, Std only.

@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyOddWave
+module
+
+public import Distinctions.Observer.RallyOddWave
+
+@[expose] public section
 
 /-!
 # Reading a wider interval in the middle of the experiment

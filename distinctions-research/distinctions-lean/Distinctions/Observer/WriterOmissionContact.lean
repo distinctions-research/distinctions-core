@@ -1,4 +1,8 @@
-import Distinctions.Observer.WriterOmissionPhases
+module
+
+public import Distinctions.Observer.WriterOmissionPhases
+
+@[expose] public section
 
 /-!
 # Transporting the two contacts

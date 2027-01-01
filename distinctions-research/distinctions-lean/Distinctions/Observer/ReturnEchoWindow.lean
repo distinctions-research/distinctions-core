@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnEchoCircuit
-import Distinctions.Observer.ReturnEchoDelay
+module
+
+public import Distinctions.Observer.ReturnEchoCircuit
+public import Distinctions.Observer.ReturnEchoDelay
+
+@[expose] public section
 
 /-!
 # The exact window of free clearing

@@ -1,4 +1,8 @@
-import Distinctions.Memory.Geometry
+module
+
+public import Distinctions.Memory.Geometry
+
+@[expose] public section
 
 /-!
 # A residual trace forces a non-product output

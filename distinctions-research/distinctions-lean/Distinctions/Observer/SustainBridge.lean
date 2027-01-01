@@ -1,6 +1,10 @@
-import Distinctions.Observer.SustainCounts
-import Distinctions.Observer.SustainGate
-import Distinctions.Observer.SustainKernel
+module
+
+public import Distinctions.Observer.SustainCounts
+public import Distinctions.Observer.SustainGate
+public import Distinctions.Observer.SustainKernel
+
+@[expose] public section
 
 /-!
 # From the installed reader to the population kernel

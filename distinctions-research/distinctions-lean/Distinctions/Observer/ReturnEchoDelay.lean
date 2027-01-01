@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnEchoPeriod
+module
+
+public import Distinctions.Observer.ReturnEchoPeriod
+
+@[expose] public section
 
 /-!
 # The last usable copy

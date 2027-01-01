@@ -1,4 +1,8 @@
-import Distinctions.Observer.BorrowService
+module
+
+public import Distinctions.Observer.BorrowService
+
+@[expose] public section
 
 /-!
 # One reversible launch on the residual and the marks

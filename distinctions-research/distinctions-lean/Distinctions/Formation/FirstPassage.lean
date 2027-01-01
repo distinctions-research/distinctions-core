@@ -1,6 +1,10 @@
-import Distinctions.Formation.Uniformization
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Analysis.SpecificLimits.Normed
+module
+
+public import Distinctions.Formation.Uniformization
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Analysis.SpecificLimits.Normed
+
+@[expose] public section
 
 /-!
 # First passage for the four-slot chain

@@ -1,5 +1,9 @@
-import Distinctions.Observer.FormationExchange
-import Mathlib.Tactic.Module
+module
+
+public import Distinctions.Observer.FormationExchange
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-!
 # The conclusive sector

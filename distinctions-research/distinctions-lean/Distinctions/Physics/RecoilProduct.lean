@@ -1,6 +1,10 @@
-import Distinctions.Physics.Recoil
-import Distinctions.Physics.RecoilSpin
-import Distinctions.Physics.Tensor
+module
+
+public import Distinctions.Physics.Recoil
+public import Distinctions.Physics.RecoilSpin
+public import Distinctions.Physics.Tensor
+
+@[expose] public section
 
 /-! # Attaining the independent-reader recoil bound
 The registers below are actual tensor products. Their total generator

@@ -1,6 +1,10 @@
-import Distinctions.Memory.RoundInterval
-import Distinctions.Memory.Gauge
-import Mathlib.LinearAlgebra.Dual.Lemmas
+module
+
+public import Distinctions.Memory.RoundInterval
+public import Distinctions.Memory.Gauge
+public import Mathlib.LinearAlgebra.Dual.Lemmas
+
+@[expose] public section
 
 /-!
 # The center, radius, and whole sphere of answers

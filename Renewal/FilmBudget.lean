@@ -1,5 +1,9 @@
-import Film
-import Lifetime
+module
+
+public import Film
+public import Lifetime
+
+@[expose] public section
 
 /-!
 # Replenishing an observable direction

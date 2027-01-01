@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallySize
+module
+
+public import Distinctions.Observer.RallySize
+
+@[expose] public section
 
 /-!
 # One ring launch before the experimenter chooses

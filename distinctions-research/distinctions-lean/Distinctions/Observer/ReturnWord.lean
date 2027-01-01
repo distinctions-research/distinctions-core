@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnTransfer
-import Distinctions.Observer.ReturnHandoff
+module
+
+public import Distinctions.Observer.ReturnTransfer
+public import Distinctions.Observer.ReturnHandoff
+
+@[expose] public section
 
 /-!
 # Opposite readers of a fair word

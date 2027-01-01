@@ -1,6 +1,10 @@
-import Distinctions.Observer.Pace
-import Mathlib.Algebra.GeomSum
-import Mathlib.Analysis.SpecialFunctions.Complex.Log
+module
+
+public import Distinctions.Observer.Pace
+public import Mathlib.Algebra.Ring.GeomSum
+public import Mathlib.Analysis.SpecialFunctions.Complex.Log
+
+@[expose] public section
 
 /-!
 # Relative slips of finite frequency probes

@@ -1,6 +1,10 @@
-import Distinctions.Observer.ReturnHome
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Fintype.Prod
+module
+
+public import Distinctions.Observer.ReturnHome
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Fintype.Prod
+
+@[expose] public section
 
 /-!
 # A disagreement moves without healing

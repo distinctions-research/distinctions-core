@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainRouteSixteen
+module
+
+public import Distinctions.Observer.SustainRouteSixteen
+
+@[expose] public section
 
 /-!
 # The leading coefficient certificate

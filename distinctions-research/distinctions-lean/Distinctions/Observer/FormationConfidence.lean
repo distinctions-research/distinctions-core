@@ -1,11 +1,15 @@
-import Distinctions.Observer.FormationResource
-import Distinctions.Observer.FormationTriplet
-import Distinctions.Observer.FormationYield
-import Distinctions.Observer.FormationSpectral
-import Distinctions.Observer.ResourceBound
-import Distinctions.Observer.FormationCurve
-import Distinctions.Core.FiniteMatrixQuantum
-import Mathlib.Tactic.Positivity
+module
+
+public import Distinctions.Observer.FormationResource
+public import Distinctions.Observer.FormationTriplet
+public import Distinctions.Observer.FormationYield
+public import Distinctions.Observer.FormationSpectral
+public import Distinctions.Observer.ResourceBound
+public import Distinctions.Observer.FormationCurve
+public import Distinctions.Core.FiniteMatrixQuantum
+public import Mathlib.Tactic.Positivity
+
+@[expose] public section
 
 /-!
 # The price of a reliable report

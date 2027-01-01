@@ -1,7 +1,11 @@
-import Distinctions.Observer.SustainReceipts
-import Distinctions.Observer.SustainTail
-import Distinctions.Observer.SustainCoverage
-import Distinctions.Observer.SustainBridge
+module
+
+public import Distinctions.Observer.SustainReceipts
+public import Distinctions.Observer.SustainTail
+public import Distinctions.Observer.SustainCoverage
+public import Distinctions.Observer.SustainBridge
+
+@[expose] public section
 
 noncomputable section
 namespace Distinctions.Observer.Recruit

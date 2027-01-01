@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessMergeCompiler
+module
+
+public import Distinctions.Observer.WitnessMergeCompiler
+
+@[expose] public section
 
 /-!
 # A binary pulse can be read at two consecutive physical dates

@@ -1,4 +1,8 @@
-import Distinctions.Memory.BanksFeedback
+module
+
+public import Distinctions.Memory.BanksFeedback
+
+@[expose] public section
 
 /-!
 # The optimal finite bank and a separation construction

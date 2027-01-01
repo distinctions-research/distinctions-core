@@ -1,4 +1,8 @@
-import CollisionArms
+module
+
+public import CollisionArms
+
+@[expose] public section
 
 /-!
 # What a conserved diagonal site charge can price

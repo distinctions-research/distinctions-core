@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessMergeCompiler
-import Distinctions.Observer.WitnessMergeFloor
+module
+
+public import Distinctions.Observer.WitnessMergeCompiler
+public import Distinctions.Observer.WitnessMergeFloor
+
+@[expose] public section
 
 /-!
 # Observable disagreement and preparation cost

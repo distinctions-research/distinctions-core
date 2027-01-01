@@ -1,7 +1,11 @@
-import Mathlib.LinearAlgebra.Matrix.PosDef
-import Mathlib.LinearAlgebra.Matrix.Trace
-import Mathlib.Tactic.NoncommRing
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.LinearAlgebra.Matrix.PosDef
+public import Mathlib.LinearAlgebra.Matrix.Trace
+public import Mathlib.Tactic.NoncommRing
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # Two sharp questions force the joint question

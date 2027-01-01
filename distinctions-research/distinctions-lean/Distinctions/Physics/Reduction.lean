@@ -1,4 +1,8 @@
-import Distinctions.Physics.QubitTests
+module
+
+public import Distinctions.Physics.QubitTests
+
+@[expose] public section
 
 /-! # CHSH reduction on one qubit
 It suffices to bound traceless reflections on the source and the constant

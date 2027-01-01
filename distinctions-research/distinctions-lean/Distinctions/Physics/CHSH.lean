@@ -1,5 +1,9 @@
-import Distinctions.Physics.Tensor
-import Mathlib.Tactic.NoncommRing
+module
+
+public import Distinctions.Physics.Tensor
+public import Mathlib.Tactic.NoncommRing
+
+@[expose] public section
 
 /-! # The finite CHSH operator
 The Physics of a Record, §11. We prove the commutator identity for

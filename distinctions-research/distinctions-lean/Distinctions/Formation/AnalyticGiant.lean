@@ -1,5 +1,9 @@
-import Distinctions.Formation.Analytic
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import Distinctions.Formation.Analytic
+public import Mathlib.Topology.Order.IntermediateValue
+
+@[expose] public section
 
 /-!
 # The giant component equation at mean degree two

@@ -1,9 +1,13 @@
-import Mathlib.Data.Complex.Basic
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Data.Real.Sqrt
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Data.Matrix.Notation
+module
+
+public import Mathlib.Data.Complex.Basic
+public import Mathlib.Tactic.FieldSimp
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.LinearAlgebra.Matrix.Notation
+
+@[expose] public section
 
 /-!
 # Two four-level lenders

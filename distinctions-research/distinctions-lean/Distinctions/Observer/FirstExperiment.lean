@@ -1,6 +1,10 @@
-import Distinctions.Observer.FirstPrograms
-import Distinctions.Observer.FirstAxes
-import Distinctions.Observer.FirstEffect
+module
+
+public import Distinctions.Observer.FirstPrograms
+public import Distinctions.Observer.FirstAxes
+public import Distinctions.Observer.FirstEffect
+
+@[expose] public section
 
 /-!
 # A mixed program and a single answer measurement

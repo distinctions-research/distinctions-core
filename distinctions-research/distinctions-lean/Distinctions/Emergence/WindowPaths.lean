@@ -1,7 +1,11 @@
-import Distinctions.Emergence.HalfWindow
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Algebra.BigOperators.Field
-import Mathlib.Tactic.IntervalCases
+module
+
+public import Distinctions.Emergence.HalfWindow
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Algebra.BigOperators.Field
+public import Mathlib.Tactic.IntervalCases
+
+@[expose] public section
 
 /-!
 # Two half-windows with hidden transitions

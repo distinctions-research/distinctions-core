@@ -1,6 +1,10 @@
-import Distinctions.Radiation.Patch
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import Mathlib.MeasureTheory.Measure.OpenPos
+module
+
+public import Distinctions.Radiation.Patch
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.MeasureTheory.Measure.OpenPos
+
+@[expose] public section
 
 /-!
 # Exclusion by a silent experiment

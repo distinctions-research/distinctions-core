@@ -1,4 +1,8 @@
-import Concentration
+module
+
+public import Concentration
+
+@[expose] public section
 
 /-! Exclusion of arbitrarily small transverse spread by the quadratic
 correction to the entropy estimate. -/

@@ -1,4 +1,8 @@
-import Lifetime
+module
+
+public import Lifetime
+
+@[expose] public section
 
 /-!
 # Signed future work after one oriented operation

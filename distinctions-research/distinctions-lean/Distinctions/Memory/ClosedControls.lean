@@ -1,4 +1,8 @@
-import Distinctions.Memory.Controls
+module
+
+public import Distinctions.Memory.Controls
+
+@[expose] public section
 
 /-!
 # The topology on a closed collection of reversible controls

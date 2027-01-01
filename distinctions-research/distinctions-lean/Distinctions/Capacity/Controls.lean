@@ -1,4 +1,8 @@
-import Distinctions.Capacity.Probe
+module
+
+public import Distinctions.Capacity.Probe
+
+@[expose] public section
 
 /-!
 # Controls for the signed transport test

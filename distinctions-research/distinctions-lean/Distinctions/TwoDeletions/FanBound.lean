@@ -1,4 +1,8 @@
-import Distinctions.TwoDeletions.LowRank
+module
+
+public import Distinctions.TwoDeletions.LowRank
+
+@[expose] public section
 
 /-!
 # Unconditional bounds for arbitrary ranks

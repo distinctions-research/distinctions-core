@@ -1,5 +1,9 @@
-import RankDecision
-import EndpointCost
+module
+
+public import RankDecision
+public import EndpointCost
+
+@[expose] public section
 
 /-!
 # How a decision bound becomes a handoff bound

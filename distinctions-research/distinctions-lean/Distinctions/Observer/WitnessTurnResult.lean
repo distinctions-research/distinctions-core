@@ -1,7 +1,11 @@
-import Distinctions.Observer.WitnessTurnJob
-import Distinctions.Observer.WitnessTurnToggle
-import Distinctions.Observer.WitnessTurnLift
-import Distinctions.Observer.WitnessTurnPopulation
+module
+
+public import Distinctions.Observer.WitnessTurnJob
+public import Distinctions.Observer.WitnessTurnToggle
+public import Distinctions.Observer.WitnessTurnLift
+public import Distinctions.Observer.WitnessTurnPopulation
+
+@[expose] public section
 
 /-!
 # Restoration on qualifying routes

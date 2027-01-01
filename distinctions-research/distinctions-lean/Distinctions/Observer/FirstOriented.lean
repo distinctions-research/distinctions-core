@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstService
+module
+
+public import Distinctions.Observer.FirstService
+
+@[expose] public section
 
 /-!
 # Recovering both anchors in every pair of frames

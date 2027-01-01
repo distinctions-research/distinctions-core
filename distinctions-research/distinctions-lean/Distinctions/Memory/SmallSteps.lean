@@ -1,4 +1,8 @@
-import Distinctions.Memory.Operational
+module
+
+public import Distinctions.Memory.Operational
+
+@[expose] public section
 
 /-!
 # Arbitrarily small adjustments still generate a transitive group

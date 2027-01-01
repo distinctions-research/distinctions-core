@@ -1,5 +1,9 @@
-import Recharge
-import Flux
+module
+
+public import Recharge
+public import Flux
+
+@[expose] public section
 
 /-!
 # The likelihood ratio of an observed repair history
@@ -32,7 +36,7 @@ def step (p : Pop I) (x : Input I) : Pop I × Input I :=
 theorem lift_scene (p : Pop I) (x : Input I) :
     scene (step p x).1 (step p x).2 = hit (scene p x) := by
   simp only [step,scene,replaceAt,Ne.symm x.1.distinct,Ne.symm x.1.first,
-    Ne.symm x.1.second,if_false,if_true]
+    Ne.symm x.1.second,ite_false,ite_true]
 
 theorem step_inverse (p : Pop I) (x : Input I) :
     step (step p x).1 (step p x).2 = (p,x) := by

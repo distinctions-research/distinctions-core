@@ -1,5 +1,9 @@
-import Distinctions.Observer.RenewalUpdate
-import Distinctions.Observer.RenewalLocal
+module
+
+public import Distinctions.Observer.RenewalUpdate
+public import Distinctions.Observer.RenewalLocal
+
+@[expose] public section
 
 /-!
 # Moving the origin of a prepared row

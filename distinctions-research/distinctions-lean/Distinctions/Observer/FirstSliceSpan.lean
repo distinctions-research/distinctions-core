@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstSlice
+module
+
+public import Distinctions.Observer.FirstSlice
+
+@[expose] public section
 
 /-!
 # The same isometry transports every history

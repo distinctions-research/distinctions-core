@@ -1,5 +1,9 @@
-import Distinctions.Observer.SustainTripLaunch
-import Distinctions.Observer.WitnessTurnResult
+module
+
+public import Distinctions.Observer.SustainTripLaunch
+public import Distinctions.Observer.WitnessTurnResult
+
+@[expose] public section
 
 /-!
 # A return test on the same cut that selected the trip

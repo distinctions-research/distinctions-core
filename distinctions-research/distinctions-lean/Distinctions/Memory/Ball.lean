@@ -1,5 +1,9 @@
-import Distinctions.Memory.Coverage
-import Distinctions.Memory.RoundEuclidean
+module
+
+public import Distinctions.Memory.Coverage
+public import Distinctions.Memory.RoundEuclidean
+
+@[expose] public section
 
 /-!
 # The registration theorem, ball part

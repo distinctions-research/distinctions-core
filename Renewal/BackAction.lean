@@ -1,4 +1,8 @@
-import Staggered
+module
+
+public import Staggered
+
+@[expose] public section
 
 /-!
 # Limits on a common matter trajectory

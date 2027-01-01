@@ -1,5 +1,9 @@
-import Transfer
-import Parity
+module
+
+public import Transfer
+public import Parity
+
+@[expose] public section
 
 /-!
 # Equality in the bounds

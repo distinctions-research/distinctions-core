@@ -1,4 +1,8 @@
-import Distinctions.Observer.QuantumSchedule
+module
+
+public import Distinctions.Observer.QuantumSchedule
+
+@[expose] public section
 
 /-!
 # Removing hidden outcomes from the scheduling theorem

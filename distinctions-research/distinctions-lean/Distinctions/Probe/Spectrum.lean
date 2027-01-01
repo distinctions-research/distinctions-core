@@ -1,7 +1,11 @@
-import Distinctions.Probe.Roots
-import Mathlib.LinearAlgebra.Dimension.Finite
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Tactic.FinCases
+module
+
+public import Distinctions.Probe.Roots
+public import Mathlib.LinearAlgebra.Dimension.Finite
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 /-! # Rank at most four forces one active frequency on even powers -/
 noncomputable section

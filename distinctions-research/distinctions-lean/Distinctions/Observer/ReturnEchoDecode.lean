@@ -1,6 +1,10 @@
-import Distinctions.Observer.ReturnEchoPressure
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Fintype.Prod
+module
+
+public import Distinctions.Observer.ReturnEchoPressure
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Fintype.Prod
+
+@[expose] public section
 
 /-!
 # Why coding across jobs cannot beat the calendar

@@ -1,5 +1,9 @@
-import Mathlib.Analysis.Complex.Basic
-import Mathlib.Tactic.LinearCombination
+module
+
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Tactic.LinearCombination
+
+@[expose] public section
 
 /-!
 # Matching the two rotations

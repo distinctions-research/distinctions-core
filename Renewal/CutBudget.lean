@@ -1,4 +1,8 @@
-import GrowingPath
+module
+
+public import GrowingPath
+
+@[expose] public section
 
 /-!
 # The record needed at simultaneous cuts

@@ -1,5 +1,9 @@
-import Distinctions.Probe.Monogamy
-import Mathlib.Tactic.NormNum
+module
+
+public import Distinctions.Probe.Monogamy
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 /-!
 # One Local Probe, §24. Fixed decoding of a joint record

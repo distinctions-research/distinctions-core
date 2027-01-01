@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Which Way Does a Repair Point?  The translating rails
@@ -106,7 +110,7 @@ theorem representation (H : Int → Tape A D) (law : ∀ t, H (t+1) = step c (H 
       have u := law (r-↑(n+1))
       rw [show r-↑(n+1:Nat)+1 = r-n by omega] at u
       rw [u] at ih
-      simp only [step,if_neg (show (-1: Int)-n ≠ 0 by omega),
+      simp only [step,ite_eq_right (show (-1: Int)-n ≠ 0 by omega),
         show (-1:Int)-n-1 = -1-↑(n+1:Nat) by omega] at ih
       exact ih
   have outgoing (r : Int) (n : Nat) : H (r+1+n) n = gate c (s r) := by
@@ -114,7 +118,7 @@ theorem representation (H : Int → Tape A D) (law : ∀ t, H (t+1) = step c (H 
     | zero => simp [law r,step,s]
     | succ n ih =>
       rw [show r+1+↑(n+1:Nat) = r+1+n+1 by omega, law (r+1+n), step,
-        if_neg (by omega),show (↑(n+1:Nat):Int)-1 = n by omega]
+        ite_eq_right (by omega),show (↑(n+1:Nat):Int)-1 = n by omega]
       exact ih
   funext t j
   change H t j = history c s t j
@@ -196,7 +200,7 @@ theorem balance (s : Tape A D) (a b : Int) (block : List Int)
     change level zero (sample c s b r).y + right c zero s b rs -
       (level zero (sample c s a r).y + right c zero s a rs) =
       flux zero (s r) + transferred zero s rs
-    rw [positions,positions,if_neg (by omega),if_pos h.1,flux]
+    rw [positions,positions,ite_eq_right (by omega),ite_eq_left h.1,flux]
     simp only [gate]
     omega
 
@@ -213,7 +217,7 @@ theorem visible (p : Packet A D) (positive : Bool)
     (owed c p = (q.z,q.w)) ↔ working zero p positive := by
   cases positive
   · simp [owed,detect,working]
-  · simp only [if_true]
+  · simp only [ite_true]
     rw [← conserved c p]
     simp [owed,detect,working,gate]
 

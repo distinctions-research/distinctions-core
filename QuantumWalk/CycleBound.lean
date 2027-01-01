@@ -1,7 +1,11 @@
-import Projection
-import Indicator
-import Mathlib.Data.Fintype.Powerset
-import Mathlib.Tactic.NormNum
+module
+
+public import Projection
+public import Indicator
+public import Mathlib.Data.Fintype.Powerset
+public import Mathlib.Tactic.NormNum
+
+@[expose] public section
 
 /-!
 # Concentration against the class of long cycles

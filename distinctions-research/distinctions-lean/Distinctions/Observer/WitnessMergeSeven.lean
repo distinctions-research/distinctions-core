@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 Seven-letter compiler for the return law. Lean 4.19 with Std alone.

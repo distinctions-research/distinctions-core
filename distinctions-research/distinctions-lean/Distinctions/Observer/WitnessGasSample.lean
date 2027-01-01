@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessGasCount
+module
+
+public import Distinctions.Observer.WitnessGasCount
+
+@[expose] public section
 
 /-!
 # Opposing assignments and the sample count

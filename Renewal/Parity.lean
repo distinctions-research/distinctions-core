@@ -1,4 +1,8 @@
-import Timing
+module
+
+public import Timing
+
+@[expose] public section
 
 /-!
 # The parity condition is necessary as well as sufficient

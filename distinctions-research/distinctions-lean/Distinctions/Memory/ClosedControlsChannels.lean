@@ -1,4 +1,8 @@
-import Distinctions.Memory.ClosedControls
+module
+
+public import Distinctions.Memory.ClosedControls
+
+@[expose] public section
 
 /-!
 # Reversible controls inherited from closed channel sets

@@ -1,5 +1,9 @@
-import Distinctions.Marginals.Tangent
-import Mathlib.Analysis.Calculus.Deriv.MeanValue
+module
+
+public import Distinctions.Marginals.Tangent
+public import Mathlib.Analysis.Calculus.Deriv.MeanValue
+
+@[expose] public section
 
 /-!
 # A vanishing marginal slice freezes the corresponding radius

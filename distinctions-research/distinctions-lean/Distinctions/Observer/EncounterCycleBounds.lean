@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterCycleRatio
-import Distinctions.Observer.EncounterCyclePacking
+module
+
+public import Distinctions.Observer.EncounterCycleRatio
+public import Distinctions.Observer.EncounterCyclePacking
+
+@[expose] public section
 
 /-!
 # Exact exclusions on tracial input

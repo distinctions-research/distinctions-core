@@ -1,4 +1,8 @@
-import Lifetime
+module
+
+public import Lifetime
+
+@[expose] public section
 
 /-!
 # When does a random delay destroy the parity record?
@@ -78,7 +82,7 @@ theorem abs_sign (a x : Int) :
     (a.natAbs : Int)*signed (decide (a < 0)) x = a*x := by
   unfold signed
   by_cases h : a < 0
-  · simp only [decide_eq_true h,if_true,show (a.natAbs : Int) = -a by omega,Int.neg_mul_neg]
+  · simp only [decide_eq_true h,ite_true,show (a.natAbs : Int) = -a by omega,Int.neg_mul_neg]
   · simp [h,show (a.natAbs : Int) = a by omega]
 
 theorem factor (w : List Int) (z : Nat → Int) (k : Nat) :

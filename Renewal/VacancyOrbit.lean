@@ -1,4 +1,8 @@
-import VacancyBoard
+module
+
+public import VacancyBoard
+
+@[expose] public section
 
 /-!
 # The entire matching component is one cycle
@@ -23,8 +27,8 @@ theorem at_coord {n k s r : Int} (hn : 3 ≤ n) (hr : Part n r)
 
 theorem orbit (n k l : Int) (hn : 3 ≤ n) :
     state n k = state n l ↔ k % (n*(n-1)) = l % (n*(n-1)) := by
-  have a := Int.ediv_add_emod k (n-1)
-  have b := Int.ediv_add_emod l (n-1)
+  have a := Int.mul_ediv_add_emod k (n-1)
+  have b := Int.mul_ediv_add_emod l (n-1)
   rw [Int.emod_eq_emod_iff_emod_sub_eq_zero,← Int.dvd_iff_emod_eq_zero]
   constructor
   · intro h
@@ -68,7 +72,7 @@ theorem transfer (n k : Int) (hn : 3 ≤ n) :
   let r := k%(n-1)
   let s := k/(n-1)
   have hr : Part n r := part n k hn
-  have e : (n-1)*s+r=k := Int.ediv_add_emod k (n-1)
+  have e : (n-1)*s+r=k := Int.mul_ediv_add_emod k (n-1)
   let i := n-r-1
   have hi : Slot n i := ⟨by omega,by omega⟩
   have h0 : Slot n 0 := ⟨by omega,by omega⟩
@@ -125,7 +129,7 @@ theorem receiver_unique {n k i j : Int} (hn : 3 ≤ n) (hi : Slot n i)
   by_cases hj : Slot n j
   · exact f.2.1 j i hj hi h
   · have p := f.1 i hi
-    have q : state n k j = -1 := if_neg hj
+    have q : state n k j = -1 := ite_eq_right hj
     omega
 
 theorem forward (n k : Int) (hn : 3 ≤ n) :
@@ -183,7 +187,7 @@ theorem decode_exact (n k : Int) (hn : 3 ≤ n) :
   let r := k%(n-1)
   have e : state n k = board n s r := rfl
   have hr : Part n r := part n k hn
-  have d : (n-1)*s+r=k := Int.ediv_add_emod _ _
+  have d : (n-1)*s+r=k := Int.mul_ediv_add_emod _ _
   have a : (state n k 1-1)%n = s%n := by
     rw [e,first hr,show (s+1)%n-1=(s+1)%n + (-1) by omega,Int.emod_add_emod,
       show s+1 + (-1)=s by omega]

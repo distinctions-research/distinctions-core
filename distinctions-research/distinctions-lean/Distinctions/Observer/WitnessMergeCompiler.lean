@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessMergeShield
+module
+
+public import Distinctions.Observer.WitnessMergeShield
+
+@[expose] public section
 
 /-!
 # From the reversible code to the block law

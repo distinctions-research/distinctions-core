@@ -1,4 +1,8 @@
-import Distinctions.Radiation.Axis
+module
+
+public import Distinctions.Radiation.Axis
+
+@[expose] public section
 
 /-!
 # One fixed duration meets every future mass shell

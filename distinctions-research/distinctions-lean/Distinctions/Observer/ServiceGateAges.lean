@@ -1,7 +1,11 @@
-import Distinctions.Observer.ServiceGateBudget
-import Distinctions.Observer.ServiceGateRank
-import Distinctions.Observer.ServiceGatePacking
-import Distinctions.Observer.ServiceGateLeak
+module
+
+public import Distinctions.Observer.ServiceGateBudget
+public import Distinctions.Observer.ServiceGateRank
+public import Distinctions.Observer.ServiceGatePacking
+public import Distinctions.Observer.ServiceGateLeak
+
+@[expose] public section
 
 /-!
 # One sharing gate and one decoder for a bank of service ages

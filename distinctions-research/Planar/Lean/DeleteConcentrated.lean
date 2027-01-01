@@ -1,6 +1,11 @@
-import SplitSigns
-import DeletePair
-import Transverse
+module
+
+public import SplitSigns
+public import DeletePair
+public import Transverse
+
+@[expose] public section
+
 /-!
 # A concentrated tie is incompatible with optimality at the previous size
 

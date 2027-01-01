@@ -1,5 +1,9 @@
-import Distinctions.Observer.QuietBranch
-import Distinctions.Observer.PhaseFilter
+module
+
+public import Distinctions.Observer.QuietBranch
+public import Distinctions.Observer.PhaseFilter
+
+@[expose] public section
 
 /-!
 # A bound on coherent returns from local conditions at each step

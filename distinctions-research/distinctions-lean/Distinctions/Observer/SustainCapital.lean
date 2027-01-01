@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainBand
+module
+
+public import Distinctions.Observer.SustainBand
+
+@[expose] public section
 
 noncomputable section
 namespace Distinctions.Observer.Recruit

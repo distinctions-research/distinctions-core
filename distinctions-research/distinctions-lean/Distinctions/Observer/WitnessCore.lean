@@ -1,6 +1,10 @@
-import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
-import Mathlib.Topology.MetricSpace.Isometry
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
+public import Mathlib.Topology.MetricSpace.Isometry
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # The reversible part of a repeated experiment

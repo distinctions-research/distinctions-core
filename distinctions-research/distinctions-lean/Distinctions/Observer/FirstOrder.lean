@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstHistory
+module
+
+public import Distinctions.Observer.FirstHistory
+
+@[expose] public section
 
 /-!
 # A shared order on nearby reset rays

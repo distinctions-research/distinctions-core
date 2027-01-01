@@ -1,4 +1,8 @@
-import Distinctions.Memory.ExactTrace
+module
+
+public import Distinctions.Memory.ExactTrace
+
+@[expose] public section
 
 /-!
 # Local leakage of a calibrated memory

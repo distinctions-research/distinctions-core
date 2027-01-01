@@ -1,4 +1,9 @@
-import Basic
+module
+
+public import Basic
+
+@[expose] public section
+
 /-!
 # Principal coordinates for a planar doubled-angle frame
 

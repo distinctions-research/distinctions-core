@@ -1,6 +1,10 @@
-import Distinctions.Fifty.Adaptive
-import Distinctions.Fifty.Counterexample
-import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+module
+
+public import Distinctions.Fifty.Adaptive
+public import Distinctions.Fifty.Counterexample
+public import Mathlib.Algebra.BigOperators.Group.Finset.Piecewise
+
+@[expose] public section
 
 /-!
 # Exact adaptive parity costs for Distinctions 50D

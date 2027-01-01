@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- Finite classical shadow of the independent-input proof, plus counting lemmas.
    No formalization of Hilbert space, entropy or the line limit. -/

@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnEchoQueue
+module
+
+public import Distinctions.Observer.ReturnEchoQueue
+
+@[expose] public section
 
 /-!
 # Which dated supplies can serve the calendar?

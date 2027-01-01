@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- Exact finite two-bit contact on the quadrant, as in packet.py. Ready tiles
    are represented by their two labels. Incident packets include all six bits.

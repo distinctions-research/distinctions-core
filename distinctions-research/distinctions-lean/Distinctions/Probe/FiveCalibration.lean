@@ -1,5 +1,9 @@
-import Distinctions.Probe.FiveMotion
-import Mathlib.Tactic.FunProp
+module
+
+public import Distinctions.Probe.FiveMotion
+public import Mathlib.Tactic.FunProp
+
+@[expose] public section
 
 /-!
 # Opposing pulses in the all-plane rotation model

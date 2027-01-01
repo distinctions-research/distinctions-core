@@ -1,5 +1,9 @@
-import Distinctions.Marginals.Decoupled
-import Distinctions.Dimension.TraceMotion
+module
+
+public import Distinctions.Marginals.Decoupled
+public import Distinctions.Dimension.TraceMotion
+
+@[expose] public section
 
 /-!
 # A purity-changing flow has nonzero first marginal dependence

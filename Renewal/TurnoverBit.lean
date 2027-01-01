@@ -1,4 +1,8 @@
-import RenewalWindow
+module
+
+public import RenewalWindow
+
+@[expose] public section
 
 /-!
 # A bounded coherent witness, and what it cannot retain
@@ -19,7 +23,7 @@ def edit (n k l : Int) (m : Memory) : Memory :=
   fun i => m i ^^ (record n k i ^^ record n l i)
 
 theorem undo (n k : Int) (m : Memory) : attach n k (attach n k m) = m := by
-  funext i; simp [attach,Bool.xor_assoc]
+  funext i; simp [attach]
 
 theorem dressing (n k l : Int) (m : Memory) :
     edit n k l (attach n k m) = attach n l m := by

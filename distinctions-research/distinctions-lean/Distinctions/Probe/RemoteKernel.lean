@@ -1,5 +1,9 @@
-import Distinctions.Probe.RemoteRecord
-import Mathlib.LinearAlgebra.Matrix.PosDef
+module
+
+public import Distinctions.Probe.RemoteRecord
+public import Mathlib.LinearAlgebra.Matrix.PosDef
+
+@[expose] public section
 
 /-!
 # Reading the binary data from §8 positive kernels

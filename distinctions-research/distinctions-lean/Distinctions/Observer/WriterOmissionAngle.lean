@@ -1,5 +1,9 @@
-import Distinctions.Observer.WriterOmissionContact
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+module
+
+public import Distinctions.Observer.WriterOmissionContact
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+
+@[expose] public section
 
 /-!
 # The spectral part of the writer cost

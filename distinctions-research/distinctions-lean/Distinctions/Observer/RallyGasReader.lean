@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyGas
+module
+
+public import Distinctions.Observer.RallyGas
+
+@[expose] public section
 
 /-!
 # Two alternating readers across one reversible row

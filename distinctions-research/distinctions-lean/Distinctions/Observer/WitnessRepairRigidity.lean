@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessRepairCycle
+module
+
+public import Distinctions.Observer.WitnessRepairCycle
+
+@[expose] public section
 
 /-!
 # Three successive optima identify one visible failure bit

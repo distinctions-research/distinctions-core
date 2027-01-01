@@ -1,6 +1,10 @@
-import Distinctions.Observer.RallyLostGas
-import Mathlib.Data.Fintype.Vector
-import Mathlib.Data.Fintype.Prod
+module
+
+public import Distinctions.Observer.RallyLostGas
+public import Mathlib.Data.Fintype.Vector
+public import Mathlib.Data.Fintype.Prod
+
+@[expose] public section
 
 /-!
 # Full returns at every positive length

@@ -1,4 +1,8 @@
-import ConeSelect
+module
+
+public import ConeSelect
+
+@[expose] public section
 
 /-!
 # A scalar test and its finite-resolution version

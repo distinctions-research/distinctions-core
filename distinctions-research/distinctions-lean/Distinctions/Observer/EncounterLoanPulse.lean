@@ -1,4 +1,8 @@
-import Mathlib.Algebra.Group.Basic
+module
+
+public import Mathlib.Algebra.Group.Basic
+
+@[expose] public section
 
 /-!
 # Refocusing two marks by their sum

@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # A physical matching in the single-vacancy order sector
@@ -43,18 +47,18 @@ theorem translate {n a b : Int} (h : a%n=b%n) (k : Int) : (a+k)%n=(b+k)%n := by
   rw [Int.add_emod a,Int.add_emod b,h]
 
 theorem simple {n r s i : Int} (hi : Slot n i) :
-    board n s r i = (s+height n r i)%n := if_pos hi
+    board n s r i = (s+height n r i)%n := ite_eq_left hi
 
 theorem vacant {n : Int} (hn : 3 ≤ n) (s r : Int) :
     board n s r 0 = (s-r)%n := by
   rw [simple (by unfold Slot;omega)]
-  simp only [height,if_true]
+  simp only [height,ite_true]
   rw [show s+(n-r)=(s-r)+n*1 by omega,Int.add_mul_emod_self_left]
 
 theorem first {n r : Int} (hr : Part n r) (s : Int) :
     board n s r 1 = (s+1)%n := by
   rw [simple (by unfold Slot;omega)]
-  simp only [height,if_neg (show (1:Int) ≠ 0 by decide),if_neg (show ¬ n-r ≤ 1 by omega)]
+  simp only [height,ite_eq_right (show (1:Int) ≠ 0 by decide),ite_eq_right (show ¬ n-r ≤ 1 by omega)]
 
 theorem bounds {n r i : Int} (hr : Part n r) (hi : Slot n i) :
     1 ≤ height n r i ∧ height n r i ≤ n := by
@@ -99,7 +103,7 @@ theorem is_matching (n k : Int) (hn : 3 ≤ n) :
 
 theorem hole (n k : Int) (hn : 3 ≤ n) : state n k 0 = (-k)%n := by
   rw [state,vacant hn]
-  have e := Int.ediv_add_emod k (n-1)
+  have e := Int.mul_ediv_add_emod k (n-1)
   rw [Int.sub_mul,Int.one_mul] at e
   rw [show k/(n-1) - k%(n-1) = -k + n*(k/(n-1)) by omega,Int.add_mul_emod_self_left]
 

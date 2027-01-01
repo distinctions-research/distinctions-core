@@ -1,4 +1,8 @@
-import Distinctions.Cones.DoubleProtocol
+module
+
+public import Distinctions.Cones.DoubleProtocol
+
+@[expose] public section
 
 /-!
 # Reliability of finite serial receivers

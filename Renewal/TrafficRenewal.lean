@@ -1,4 +1,8 @@
-import Traffic
+module
+
+public import Traffic
+
+@[expose] public section
 
 /-!
 # Sustainable output after changes in stock

@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterAngularWeight
+module
+
+public import Distinctions.Observer.EncounterAngularWeight
+
+@[expose] public section
 
 /-!
 # Assignment errors after independently replacing angular records

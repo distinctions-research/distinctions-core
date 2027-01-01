@@ -1,4 +1,8 @@
-import Distinctions.Physics.SpeedUnitary
+module
+
+public import Distinctions.Physics.SpeedUnitary
+
+@[expose] public section
 
 /-! # Isolation of a local response
 

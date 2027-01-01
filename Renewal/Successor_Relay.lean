@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- When a Record Becomes a Successor. Station, gate invariants, mask counts,
    and finite lattice tests. Imported station lemmas from When Repair Falls Behind.

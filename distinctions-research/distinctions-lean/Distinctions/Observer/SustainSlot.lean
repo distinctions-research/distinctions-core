@@ -1,8 +1,12 @@
-import Mathlib.Algebra.Algebra.Basic
-import Mathlib.Algebra.Field.Defs
-import Mathlib.Algebra.Ring.Commute
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Abel
+module
+
+public import Mathlib.Algebra.Algebra.Basic
+public import Mathlib.Algebra.Field.Defs
+public import Mathlib.Algebra.Ring.Commute
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Abel
+
+@[expose] public section
 
 /-!
 # Recovering both interchanges from a single crossing

@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /- Finite algebraic parts of Which Way Does a Repair Point?
    No claim about percolation, limits, or entropy is certified here.

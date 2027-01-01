@@ -1,4 +1,8 @@
-import Distinctions.Comparison.Positive
+module
+
+public import Distinctions.Comparison.Positive
+
+@[expose] public section
 
 /-!
 # When Observers Compare, Theorem 1A

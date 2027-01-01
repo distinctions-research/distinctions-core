@@ -1,5 +1,9 @@
-import Distinctions.Observer.FirstCornerAlignment
-import Distinctions.Observer.FirstDecision
+module
+
+public import Distinctions.Observer.FirstCornerAlignment
+public import Distinctions.Observer.FirstDecision
+
+@[expose] public section
 
 /-!
 # The two orthogonal write isometries

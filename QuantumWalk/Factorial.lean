@@ -1,4 +1,8 @@
-import UniformCount
+module
+
+public import UniformCount
+
+@[expose] public section
 
 /-!
 # A factorial tail for short cycles in a uniform permutation
@@ -17,7 +21,7 @@ private theorem short_factorial_aux (K n : ℕ) (A : Type*) [Fintype A] [Decidab
     (hA : Fintype.card A = n) :
     (short K A).card * (n / K)! ≤ n ! := by
   induction n using Nat.strong_induction_on generalizing A with
-  | h n ih =>
+  | ind n ih =>
     by_cases hq : n / K = 0
     · simpa only [hq, Nat.factorial_zero, mul_one, Fintype.card_perm, hA] using
         card_le_univ (short K A)
@@ -37,10 +41,10 @@ private theorem short_factorial_aux (K n : ℕ) (A : Type*) [Fintype A] [Decidab
           rw [Nat.le_div_iff_mul_le hK, Nat.sub_mul, one_mul]
           exact (Nat.sub_le_sub_right (Nat.div_mul_le_self n K) K).trans he
         have hrec := ih (n-S.card) (by omega) (Outside S) ((outside_card S).trans (by rw [hA]))
-        simp only [b, if_pos he, one_mul]
+        simp only [b, ite_eq_left he, one_mul]
         rw [mul_comm]
         exact (Nat.mul_le_mul_left _ (Nat.factorial_le hblock)).trans hrec
-      · simp only [b, if_neg he]
+      · simp only [b, ite_eq_right he]
         apply Nat.mul_le_mul_left
         simpa only [Fintype.card_perm, outside_card, hA] using card_le_univ (short K (Outside S))
     have count := short_step K c b A smaller
@@ -49,7 +53,7 @@ private theorem short_factorial_aux (K n : ℕ) (A : Type*) [Fintype A] [Decidab
       calc
         _ = ∑ _k ∈ Icc 1 K, (1 : ℕ) := by
           refine sum_congr rfl fun k hk => ?_
-          exact if_pos (Nat.sub_le_sub_left (mem_Icc.mp hk).2 n)
+          exact ite_eq_left (Nat.sub_le_sub_left (mem_Icc.mp hk).2 n)
         _ = K := by simp [Nat.card_Icc]
     rw [sum_eq] at count
     apply Nat.le_of_mul_le_mul_right _ hK

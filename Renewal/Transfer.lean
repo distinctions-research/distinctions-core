@@ -1,4 +1,8 @@
-import ReturnCurrent
+module
+
+public import ReturnCurrent
+
+@[expose] public section
 
 /-!
 # What limits the transfer to a different repair?

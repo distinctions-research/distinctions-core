@@ -1,4 +1,8 @@
-import Distinctions.Observer.SeparatedRead
+module
+
+public import Distinctions.Observer.SeparatedRead
+
+@[expose] public section
 
 /-!
 # A lower bound for exchanged ancillary indices

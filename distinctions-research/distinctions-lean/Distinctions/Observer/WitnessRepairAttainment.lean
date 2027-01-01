@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessRepairTrack
+module
+
+public import Distinctions.Observer.WitnessRepairTrack
+
+@[expose] public section
 
 /-!
 # Realizing the optimal losses with a reversible meeting

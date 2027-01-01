@@ -1,6 +1,10 @@
-import Distinctions.Intertwiner.Reduction
-import Distinctions.Dimension.Wire
-import Distinctions.Fresh.Partner
+module
+
+public import Distinctions.Intertwiner.Reduction
+public import Distinctions.Dimension.Wire
+public import Distinctions.Fresh.Partner
+
+@[expose] public section
 
 /-!
 # Linear span of a physical generator's first-wire conjugates

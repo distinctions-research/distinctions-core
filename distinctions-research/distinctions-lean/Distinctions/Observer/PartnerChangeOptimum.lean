@@ -1,5 +1,9 @@
-import Distinctions.Observer.PartnerChangeSelector
-import Distinctions.Observer.PartnerChangeSharp
+module
+
+public import Distinctions.Observer.PartnerChangeSelector
+public import Distinctions.Observer.PartnerChangeSharp
+
+@[expose] public section
 
 /-!
 # Exact selector optimum for alternating cycles

@@ -1,4 +1,8 @@
-import Distinctions.Memory.BanksBounds
+module
+
+public import Distinctions.Memory.BanksBounds
+
+@[expose] public section
 
 /-!
 # What a Memory Must Do, Theorem 4

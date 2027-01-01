@@ -1,5 +1,9 @@
-import SharedRepair
-import SharedDate
+module
+
+public import SharedRepair
+public import SharedDate
+
+@[expose] public section
 
 /-!
 # A clock trial computed from the actual four-bit repair

@@ -1,5 +1,9 @@
-import Distinctions.Comparison.Reciprocity
-import Mathlib.LinearAlgebra.Matrix.PosDef
+module
+
+public import Distinctions.Comparison.Reciprocity
+public import Mathlib.LinearAlgebra.Matrix.PosDef
+
+@[expose] public section
 
 /-!
 # When Observers Compare, Theorem 1, I implies II

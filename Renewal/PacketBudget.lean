@@ -1,5 +1,9 @@
-import PacketMass
-import RenewalWindow
+module
+
+public import PacketMass
+public import RenewalWindow
+
+@[expose] public section
 
 /-!
 # A finite certificate for a whole sequence of observations

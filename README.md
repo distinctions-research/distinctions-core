@@ -1,69 +1,44 @@
-# Distinctions
+# Distinctions · Lean proofs for Palomar
 
-**Distinctions** studies how memory survives turnover and how geometry can emerge as local contacts change. The collection includes Lean proofs answering three questions from the literature on [quantum walks](QuantumWalk/README.md), [planar frames](distinctions-research/Planar/Lean/Conjecture.lean#L26) and [greedy codes](Literature/Lexicode.lean#L1243).
+How can two people tell that everyone on a ring has changed seats? How far can a quantum shuffle be from uniform? This branch collects four independently checkable answers from [Distinctions](https://github.com/distinctions-research/distinctions-core/tree/main). The table links each statement to its proof and its [Palomar](https://submit.palomar-registry.org/) submission files.
 
-[Read the new paper](Paper/main.pdf) · [Read the theory](distinctions-research/THEORY.md) · [Explore eleven results](distinctions-research/README.md) · [Check the proofs](VERIFICATION.md)
+| Result | Selected project | Comparator path | Files |
+|---|---|---|---|
+| Two reports certify complete turnover | `Renewal` | [Renewal/comparator.json](Renewal/comparator.json) | [Statement](Renewal/Challenge.lean) · [Proof](Renewal/Solution.lean) · [Metadata](Renewal/formalization.yaml) |
+| Quantum shuffles, extending Gerhardt–Watrous | `QuantumWalk` | [QuantumWalk/comparator.json](QuantumWalk/comparator.json) | [Statement](QuantumWalk/Challenge.lean) · [Proof](QuantumWalk/Solution.lean) · [Metadata](QuantumWalk/formalization.yaml) |
+| Ben-Av et al., Conjecture 3.3 | `distinctions-research/Planar/Lean` | [distinctions-research/Planar/Lean/comparator.json](distinctions-research/Planar/Lean/comparator.json) | [Statement](distinctions-research/Planar/Lean/Challenge.lean) · [Proof](distinctions-research/Planar/Lean/Solution.lean) · [Metadata](distinctions-research/Planar/Lean/formalization.yaml) |
+| Jørgensen, Conjecture 4.15 | `Literature` | [Literature/comparator.json](Literature/comparator.json) | [Statement](Literature/Challenge.lean) · [Proof](Literature/Solution.lean) · [Metadata](Literature/formalization.yaml) |
 
-## Can a quantum shuffle ever look random?
+## What the ten theorems say
 
-Shuffle 1,000 cards. Follow each card to its destination, then follow the card that started there. **Does any cycle visit more than 190 cards?** A uniform shuffle says yes with probability at least **99.9824905%**. For a continuous-time quantum walk from the ordered deck with real weights depending only on the cycle type of the relative permutation, the probability is **at most $10^{-20}$**. The same test works at every time.
+**Turnover.** A vacancy moves one step at a time around a ring of $n$ seats. It can reverse direction. For $n\ge3$ the arrangements form a cycle of length $n(n-1)$. When $4\mid n$ and $n\ge4$, the two people originally beside the vacancy each report one bit at each of two observations. If their bits agree on both occasions and the common bit changes, every person has changed seats. We also give whole bands of displacements on which the test succeeds. Silence is inconclusive.
 
-[Gerhardt and Watrous asked in 2003](https://arxiv.org/pdf/quant-ph/0305182#page=13) whether the limiting time average stays a constant distance from uniform. **Lean verifies that the distance tends to one, its maximum.** Even the best measurement time has the same limit. The proof starts with the Hamiltonian, constructs the stabilizer characters, and counts permutations. The paper and its interpretation await independent review.
+**Quantum walks.** [Gerhardt and Watrous (2003)](https://arxiv.org/pdf/quant-ph/0305182#page=8) already showed that the transposition walk underweights full cycles. Their [§4](https://arxiv.org/pdf/quant-ph/0305182#page=13) asks how far the limiting time average stays from uniform. The extension here allows any real class weights on $S_n$. From the identity, the time average converges and its total variation distance from both full uniform and even uniform tends to one as $n$ grows. Against full uniform, the distance also tends to one at the best measurement time from any point launch, and for every positive averaging horizon from the identity. Lean uses [signed characters of subset stabilizers](QuantumWalk/Indicator.lean) to detect long cycles. The separate fixed-site calculation and Young-diagram proof are outside this comparison.
 
-[Read the four-page proof](QuantumWalk/Quantum_Shuffle.pdf) · [Inspect the theorems](QuantumWalk/QuantumShuffle.lean) · [Reproduce the verification](QuantumWalk/README.md) · [Compare nine results on one page](Literature/Relation_to_Existing_Literature.pdf) · [Explore the cross-field evidence](Literature/Open_Problem_Audit.md)
+**Planar frames.** For $2q+1$ unit vectors in the plane with $q\ge1$, consider the first exponent $p_q$ at which repeating two orthogonal directions in groups of $q$ and $q+1$ reaches the end of its initial interval of optimality. The threshold increases strictly to two, as in [Conjecture 3.3](https://arxiv.org/pdf/2212.04444#page=12). The additional limit is $(2q+1)(2-p_q)\to1/\ln 2$. Ties are allowed.
 
-## Can two reports certify 4,095 changes?
+**Greedy codes.** For a power of two $k\ge2$, scan the $(k-1)$-subsets of $2k$ labels in lexicographic order. Keep a set unless it differs by one exchange from an earlier survivor. The rule determines a unique family. Its size is half the $k$th Catalan number and each pair of survivors intersects, as in [Conjecture 4.15](https://arxiv.org/pdf/2502.15019v1#page=10).
 
-Put 4,095 people in a ring of 4,096 seats. Only a neighbor can slide into the empty seat. Moves can reverse at any time. Give the seats permanent marks repeating 0, 1, 2, 3.
+## Check a commit
 
-The two people who started beside the vacancy each report one bit. Subtract the starting mark from the current mark modulo four. Report 0 for a difference of 0 or 1, and 1 for a difference of 2 or 3. **If both report 1, every person is in a different seat from where they started.**
+Use Lean 4.37.1 through Elan, Linux with Bubblewrap and unprivileged user namespaces, Python 3 with PyYAML, Bash and Git. From this branch's root run the source checks and any of the four comparisons.
 
-Here is the same test on eight seats. Follow the two people in orange.
+```sh
+python3 -B tools/check.py
+bash tools/compare.sh Renewal
+bash tools/compare.sh QuantumWalk
+bash tools/compare.sh distinctions-research/Planar/Lean
+bash tools/compare.sh Literature
+```
 
-![The seven people begin with reports 00. After eight moves every person has changed seats but the reports disagree. After fourteen moves the reports are 11, certifying a change for every person.](Turnover.png)
+The script fetches the relevant Mathlib cache where needed, builds the selected Lake project, then runs `lake comparator --config comparator.json --paranoid` with sandboxing. Each Challenge contains one deliberate `sorry` per selected theorem. Each Solution supplies actual proofs independently of Challenge. The three permitted axioms are `propext`, `Quot.sound` and `Classical.choice`.
 
-**Why it works.** Nobody can pass anyone else. Number people in order from the initial vacancy. Their displacements form at most two consecutive groups. The first and last people cover both. If the two agree at each observation and their common bit changes, everyone must have changed seats. This works for every ring size divisible by four. The result uses the movement rule and four prepared marks. Silence is inconclusive.
+For registration, use `distinctions-research/distinctions-core` with the full 40-character output of `git rev-parse HEAD` from the checked commit. Make one submission per row with the selected project and the repository-relative Comparator path shown above. The default metadata file is `formalization.yaml` in that project. A local comparison does not confer registry approval.
 
-[Try the experiment offline](index.html) · [Read the argument](Renewal/Lean_to_Common_World_XXVIII.md) · [Inspect Receiver.sound in Lean](Renewal/LocalWitness.lean#L52)
+## Scope of the port
 
-## What survives the change?
+This is a software-only snapshot of the [source edition](https://github.com/distinctions-research/distinctions-core/tree/9f68d6dd620fd125242f40ec7223e899de0ec4da). All 1,133 original Lean files retain their paths. The four Challenge/Solution pairs bring the total to 1,141. The four selected builds cover their own proof dependencies. The remaining sources include the large `distinctions-research/distinctions-lean` library, whose full API migration and rebuild are still pending.
 
-### A moving ring can support coherent work
+[The first-pass migration script](tools/port.py) converts imports and module headers on a working copy of the old sources. Run `python3 tools/port.py PATH` to preview or add `--write` to apply. It skips files already using modules. It cannot repair proof terms or replace a build. Use the [published edition](https://github.com/distinctions-research/distinctions-core/tree/main) for the books, papers and original build instructions. Keep this branch separate from the edition.
 
-[Geometry, Phase, and Operational Time from Local Reversible Service](Paper/main.pdf) treats each person as a claim and each seat as its recipient. Physical contacts connect them. Prepare a uniform excitation across one color of the ring, correlated with old records of known witness parity. For $N=n^4$ with even $n$, a logical bit can flip and return $n$ times as local honeycomb neighborhoods form. The chance of any error in the $2n$ scheduled parity checks is at most $\pi^2/(9n^2)$.
-
-The work rate relative to vacancy motion falls as $N^{-5/4}$. The [finite identities](Renewal/Headline.lean) have Lean proofs. The dynamics and asymptotic estimates are [written arguments](Paper/README.md).
-
-**What if the rates stay fixed?** Choose an error budget first. With suitable fixed couplings, a single job can pass linearly many checks and change every partner within that budget. Once the rates are fixed, increasing the ring size alone cannot drive the joint error to zero for the uniform or central sine launch with a check at every extremum. [Read the proposed proof and the exact threshold](Formation/Fixed/README.md). This extension awaits independent review.
-
-**A check on what the numbers mean.** With 16 cells, the chance of passing four parity checks is 98.50%. Require turnover relative to launch and a radius-two honeycomb patch at each of the last three checks, and the joint probability falls to 21.84%. Even a frozen matching can pass the parity checks with 97.80% probability. [Reproduce all three tests](Paper/notes.md).
-
-### Can a honeycomb form while the ring is in use?
-
-With probability tending to one, [a disordered, half-filled ring](Formation/README.md) starting at $k=0$ develops a growing honeycomb patch around a typical site while each scheduled test finds at least $N/100$ disjoint pairs of neighboring comparisons that change and return. At the same filling and rates, a [different preparation](Formation/barrier.md#L59) with mean initial energy above $1.839\,hN$ makes [even one radius-two patch anywhere on the ring](Formation/Selection/README.md) exponentially unlikely at any chosen observation time.
-
-### One missing witness can halve the best recovery
-
-In [The Last Witness Bit](Witness/README.md), an independent witness must distinguish no flip from a flip at any one site without side information. At the minimum cost of one bit of entropy deficit, every proper subset of the witness is maximally mixed. When flip and no flip are equally likely, losing one site cuts the best Bell-state overlap from 1 to 1/2. The reader still has the working qubit. The [Lean proof of the marginal calculation](Literature/Witness.lean#L436) uses exact rational matrices. The entropy and operational arguments are in the paper.
-
-The moves can run in either direction. A record of change alone cannot select a thermodynamic arrow of time.
-
-### A conjecture about lines in the plane
-
-For an odd number of unit vectors in the plane, when does it pay to repeat two perpendicular directions? [Conjecture 3.3 of Ben-Av and coauthors](Sources.md) asks how the transition exponent changes with the number of vectors. The [Lean argument](distinctions-research/Planar/Lean/Conjecture.lean#L26) addresses both strict increase and convergence to two. [The leading correction](distinctions-research/Planar/Lean/Rate.lean#L16) is $1/(N\ln 2)$. Planar has its own build.
-
-### When does the greedy algorithm find the right code?
-
-List all sets of $k-1$ cards from $2k$ in lexicographic order. Keep a set unless one swap turns it into an earlier set you kept. At $k=8$, 715 of 11,440 sets survive, and any two survivors share a card. For every power of two $k>1$, the count is exactly half the $k$th Catalan number and the intersection property persists. [Lean proves both claims](Literature/Lexicode.lean#L1243) from [Jørgensen’s Conjecture 4.15](https://arxiv.org/pdf/2502.15019#page=10). [Chan’s earlier partition](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7674638) already gives the associated clique count.
-
-## Explore the collection
-
-[How the Question Changed](distinctions-research/Books/How_the_Question_Changed.pdf) follows the investigation from its first question. Could we start with distinctions and recover the objects they distinguish? The [reading guide](distinctions-research/Books/README.md) traces the path through computation, Triad and the physical conditions for a shared record. [What a World Must Remember](distinctions-research/Books/What_a_World_Must_Remember.pdf) develops the mathematics.
-
-- [Editable history](distinctions-research/Books/How_the_Question_Changed.md) · [Editable monograph](distinctions-research/Books/What_a_World_Must_Remember.md)
-- [70 searchable texts](Papers/README.md) · [Formation experiments](Formation/README.md) · [Collision experiments](Collision/README.md) · [Renewal proofs](Renewal/README.md) · [Offline labs](Distinctions_Labs.html)
-- [Verification](VERIFICATION.md) · [Literature and page guide](Sources.md) · [Search](AGENTS.md) · [Proof index](proofs.tsv) · [Citation](CITATION.cff) · [License](LICENSE)
-
-Open the HTML files locally after downloading the full tree. Run `python3 -B verify.py` at the root for the standard-library checks. The [verification guide](VERIFICATION.md) lists the separate Lean builds and the replays included here.
-
-Matthew Houston directed the project. Astra6.3 led the mathematical development. Gemini Neon contributed review and project management. Codex and supporting agents worked on formalization, testing and this edition. [Sources and credits](ATTRIBUTION.md)
+Matthew Houston directed the research. [Project credits](https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/ATTRIBUTION.md) describe the work of Astra6.3, Gemini Neon, Codex and supporting agents. Each metadata file records the mathematical sources, proof lineage, automation and review status. This software is distributed under the [MIT license](LICENSE).

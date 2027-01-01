@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnRoomMask
+module
+
+public import Distinctions.Observer.ReturnRoomMask
+
+@[expose] public section
 
 /-!
 # All updates that give a fresh two-bit reading

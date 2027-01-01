@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # Two dial calls and revival
@@ -59,7 +63,7 @@ theorem actual_shift (z : Job) (s : Bool) :
   unfold shift first other
   rw [(pair_scores z s).1]
   cases s
-  · simp only [Bool.false_eq_true,if_false]
+  · simp only [Bool.false_eq_true,ite_false]
     rw [show -h z-g z = -(h z+g z) by omega,odd_sign,Int.neg_neg]
   · rfl
 
@@ -69,10 +73,10 @@ theorem score_pair (z : Job) (s : Bool) :
   unfold first other
   rw [(pair_scores z s).1,(pair_scores z s).2]
   cases s
-  · simp only [Bool.false_eq_true,if_false]
+  · simp only [Bool.false_eq_true,ite_false]
     rw [show g z- -h z=h z+g z by omega,show g z+ -h z = -(h z-g z) by omega,odd_sign]
     exact ⟨rfl,rfl⟩
-  · simp only [if_true]
+  · simp only [ite_true]
     rw [show -g z-h z= -(h z+g z) by omega,show -g z+h z=h z-g z by omega,odd_sign]
     exact ⟨rfl,rfl⟩
 
@@ -82,7 +86,7 @@ theorem start (z : Job) (r : ready z) (s : Bool) :
   unfold pending
   rw [actual_shift,(score_pair z s).1,(score_pair z s).2]
   obtain ⟨a,b⟩ := r
-  cases s <;> simp only [Bool.false_eq_true,if_false,if_true,and_true] <;> omega
+  cases s <;> simp only [Bool.false_eq_true,ite_false,ite_true,and_true] <;> omega
 
 theorem finish (z : Job) (r : pending z) (s : Bool) :
     ready (call z s) ∧ shift z s = first z := by
@@ -90,7 +94,7 @@ theorem finish (z : Job) (r : pending z) (s : Bool) :
   unfold ready
   rw [actual_shift,(score_pair z s).1,(score_pair z s).2]
   obtain ⟨a,b⟩ := r
-  cases s <;> simp only [Bool.false_eq_true,if_false,if_true,and_true] <;> omega
+  cases s <;> simp only [Bool.false_eq_true,ite_false,ite_true,and_true] <;> omega
 
 theorem both_choices (z : Job) (r : ready z) (s t : Bool) :
     shift z s = shift (call z s) t ∧ ready (call (call z s) t) := by

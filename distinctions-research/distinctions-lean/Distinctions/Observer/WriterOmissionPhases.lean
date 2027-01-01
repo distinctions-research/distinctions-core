@@ -1,4 +1,8 @@
-import Distinctions.Observer.WriterOmission
+module
+
+public import Distinctions.Observer.WriterOmission
+
+@[expose] public section
 
 /-!
 # Why a repeated writer must contain all four phases

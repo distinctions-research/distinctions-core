@@ -1,4 +1,8 @@
-import Distinctions.Observer.DeadlineFresh
+module
+
+public import Distinctions.Observer.DeadlineFresh
+
+@[expose] public section
 
 /-!
 # When the remaining slack forces a perfect first repair

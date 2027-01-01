@@ -1,5 +1,9 @@
-import Distinctions.Observer.FirstPacking
-import Distinctions.Observer.FirstPackingOrder
+module
+
+public import Distinctions.Observer.FirstPacking
+public import Distinctions.Observer.FirstPackingOrder
+
+@[expose] public section
 
 /-!
 # Coherent dimension from common-date overlap tests

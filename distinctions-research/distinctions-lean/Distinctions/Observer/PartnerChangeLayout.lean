@@ -1,5 +1,9 @@
-import Distinctions.Observer.PartnerChangeCycles
-import Mathlib.Data.Fintype.Pi
+module
+
+public import Distinctions.Observer.PartnerChangeCycles
+public import Mathlib.Data.Fintype.Pi
+
+@[expose] public section
 
 /-!
 # Expanding the cycle contraction in the product basis

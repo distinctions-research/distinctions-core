@@ -1,4 +1,8 @@
-import Chronology
+module
+
+public import Chronology
+
+@[expose] public section
 
 /-!
 # The greatest reversible license accessible from two local scans

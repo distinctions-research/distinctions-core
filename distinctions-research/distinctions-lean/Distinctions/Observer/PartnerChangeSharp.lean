@@ -1,4 +1,8 @@
-import Distinctions.Observer.PartnerChangeParity
+module
+
+public import Distinctions.Observer.PartnerChangeParity
+
+@[expose] public section
 
 /-!
 # A sharp overlap for every fixed-slot cycle profile

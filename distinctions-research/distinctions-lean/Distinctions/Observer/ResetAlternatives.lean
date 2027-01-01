@@ -1,5 +1,9 @@
-import Mathlib.Data.Matrix.Rank
-import Distinctions.Core.FiniteMatrixQuantum
+module
+
+public import Mathlib.LinearAlgebra.Matrix.Rank
+public import Distinctions.Core.FiniteMatrixQuantum
+
+@[expose] public section
 
 /-!
 # Which pairs of reset targets can coexist?

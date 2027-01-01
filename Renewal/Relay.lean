@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 Relay.lean
@@ -491,16 +495,16 @@ theorem overlap_value (s : Bool) (r : Role) (k : Bool) (x y : Site)
     fires (complement r)
       (serve s (overlap r k) x y).1 (serve s (overlap r k) x y).2 =
       ((!(fires r x y)) ^^ s) := by
-  simp only [complement,serve,h, if_true]
+  simp only [complement,serve,h, ite_true]
   cases k
   · change fires ⟨!r.i,!r.j⟩ _ _ = _
-    simp only [fires,overlap,Bool.false_eq_true, if_false,
+    simp only [fires,overlap,Bool.false_eq_true, ite_false,
       ordered_passive, ordered_active,Bool.not_not]
-    simp only [fires,overlap,Bool.false_eq_true,if_false] at h
+    simp only [fires,overlap,Bool.false_eq_true,ite_false] at h
     cases s <;> cases a : x.get r.i <;> cases b : y.get r.j <;>
       cases c : y.get (!r.j) <;> simp_all
-  · simp only [fires,overlap, if_true, ordered_passive,ordered_active,Bool.not_not]
-    simp only [fires,overlap, if_true] at h
+  · simp only [fires,overlap, ite_true, ordered_passive,ordered_active,Bool.not_not]
+    simp only [fires,overlap, ite_true] at h
     cases s <;> cases a : x.get r.i <;> cases b : y.get r.j <;>
       cases c : x.get (!r.i) <;> simp_all
 

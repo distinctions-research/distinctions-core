@@ -1,7 +1,11 @@
-import Distinctions.Return.Damage
-import Distinctions.Return.Diagonal
-import Distinctions.Return.Scalar
-import Distinctions.Return.Survival
+module
+
+public import Distinctions.Return.Damage
+public import Distinctions.Return.Diagonal
+public import Distinctions.Return.Scalar
+public import Distinctions.Return.Survival
+
+@[expose] public section
 
 /-!
 # Survival and return, Proposition 1 and the finite part of Proposition 2

@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessAccessResident
-import Mathlib.Algebra.Algebra.Subalgebra.Lattice
+module
+
+public import Distinctions.Observer.WitnessAccessResident
+public import Mathlib.Algebra.Algebra.Subalgebra.Lattice
+
+@[expose] public section
 
 /-!
 # What two overlapping turns force

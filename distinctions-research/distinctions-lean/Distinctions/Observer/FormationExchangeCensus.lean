@@ -1,4 +1,8 @@
-import Distinctions.Observer.FormationExchangeSector
+module
+
+public import Distinctions.Observer.FormationExchangeSector
+
+@[expose] public section
 
 /-!
 # The four incoming statuses at fixed outgoing binding

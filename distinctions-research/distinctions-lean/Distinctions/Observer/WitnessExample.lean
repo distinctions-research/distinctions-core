@@ -1,6 +1,10 @@
-import Distinctions.Observer.WitnessFour
-import Mathlib.Data.Matrix.Notation
-import Mathlib.Tactic.FinCases
+module
+
+public import Distinctions.Observer.WitnessFour
+public import Mathlib.LinearAlgebra.Matrix.Notation
+public import Mathlib.Tactic.FinCases
+
+@[expose] public section
 
 /-!
 # Three questions leave a two-axis counterexample

@@ -1,5 +1,9 @@
-import Distinctions.Physics.Tensor
-import Mathlib.Tactic.Ring
+module
+
+public import Distinctions.Physics.Tensor
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # The exact order test for a qubit source

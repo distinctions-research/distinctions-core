@@ -1,5 +1,9 @@
-import Mathlib.Data.Matrix.ConjTranspose
-import Mathlib.LinearAlgebra.Matrix.Trace
+module
+
+public import Mathlib.LinearAlgebra.Matrix.ConjTranspose
+public import Mathlib.LinearAlgebra.Matrix.Trace
+
+@[expose] public section
 
 /-!
 # The polarized pair lemma

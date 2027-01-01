@@ -1,4 +1,8 @@
-import Entropy
+module
+
+public import Entropy
+
+@[expose] public section
 
 /-! Sum the scalar inequalities over ordered pairs, including the diagonal. -/
 noncomputable section

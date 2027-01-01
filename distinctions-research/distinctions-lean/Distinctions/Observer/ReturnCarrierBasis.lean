@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnCarrierSlides
+module
+
+public import Distinctions.Observer.ReturnCarrierSlides
+
+@[expose] public section
 
 /-!
 # How three columns determine all eight

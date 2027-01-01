@@ -1,4 +1,8 @@
-import Distinctions.Observer.RallyTransferStrip
+module
+
+public import Distinctions.Observer.RallyTransferStrip
+
+@[expose] public section
 
 /-!
 # What would establish parentage?

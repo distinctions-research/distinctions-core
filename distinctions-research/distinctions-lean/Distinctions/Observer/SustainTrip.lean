@@ -1,4 +1,8 @@
-import Distinctions.Observer.WitnessTurnPopulation
+module
+
+public import Distinctions.Observer.WitnessTurnPopulation
+
+@[expose] public section
 
 /-!
 # Matching the two legs by padding on the left

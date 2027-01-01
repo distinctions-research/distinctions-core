@@ -1,4 +1,9 @@
-import Distinctions.Observer.WitnessExample
+module
+
+public import Distinctions.Observer.WitnessExample
+
+@[expose] public section
+
 namespace Distinctions.Observer.Witness.Example
 open Matrix
 noncomputable section

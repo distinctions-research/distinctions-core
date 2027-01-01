@@ -1,7 +1,11 @@
-import Distinctions.Observer.EncounterLoanPulse
-import Mathlib.Algebra.Algebra.Basic
-import Mathlib.Data.Real.Sqrt
-import Mathlib.Tactic.NoncommRing
+module
+
+public import Distinctions.Observer.EncounterLoanPulse
+public import Mathlib.Algebra.Algebra.Basic
+public import Mathlib.Analysis.Real.Sqrt
+public import Mathlib.Tactic.NoncommRing
+
+@[expose] public section
 
 /-!
 # Taking a quarter of a pulse without choosing a basis

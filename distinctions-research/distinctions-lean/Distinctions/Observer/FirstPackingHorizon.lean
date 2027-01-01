@@ -1,4 +1,8 @@
-import Distinctions.Observer.FirstPackingGolden
+module
+
+public import Distinctions.Observer.FirstPackingGolden
+
+@[expose] public section
 
 /-!
 # Choosing the observation date

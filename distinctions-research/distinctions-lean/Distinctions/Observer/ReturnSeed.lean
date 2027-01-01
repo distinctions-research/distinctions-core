@@ -1,5 +1,9 @@
-import Distinctions.Observer.ReturnWord
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import Distinctions.Observer.ReturnWord
+public import Mathlib.Data.Fintype.EquivFin
+
+@[expose] public section
 
 /-!
 # Overlapping questions are still independent

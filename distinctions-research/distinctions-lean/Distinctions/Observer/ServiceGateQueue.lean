@@ -1,4 +1,8 @@
-import Distinctions.Observer.ServiceGateTrigger
+module
+
+public import Distinctions.Observer.ServiceGateTrigger
+
+@[expose] public section
 
 /-!
 # A reversible queue and a trigger that excludes its mirror

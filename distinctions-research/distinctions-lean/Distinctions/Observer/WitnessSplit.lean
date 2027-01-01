@@ -1,5 +1,9 @@
-import Distinctions.Observer.WitnessStates
-import Mathlib.Data.Real.StarOrdered
+module
+
+public import Distinctions.Observer.WitnessStates
+public import Mathlib.Algebra.Order.Star.Real
+
+@[expose] public section
 
 /-!
 # A residual direction yields two actual preparations

@@ -1,4 +1,8 @@
-import Distinctions.Front.Cost
+module
+
+public import Distinctions.Front.Cost
+
+@[expose] public section
 
 /-!
 # Finite transfer estimates for complete, time-ordered circuits

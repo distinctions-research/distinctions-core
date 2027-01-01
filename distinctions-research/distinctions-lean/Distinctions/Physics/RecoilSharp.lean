@@ -1,5 +1,9 @@
-import Distinctions.Physics.RecoilTrace
-import Distinctions.Physics.RecoilExact
+module
+
+public import Distinctions.Physics.RecoilTrace
+public import Distinctions.Physics.RecoilExact
+
+@[expose] public section
 
 /-! # Trace-distance saturation of the independent-reader inequality
 The one-spin marginals are computed by repeated partial trace on the

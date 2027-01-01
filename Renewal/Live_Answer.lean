@@ -1,4 +1,8 @@
-import Std
+module
+
+public import Std
+
+@[expose] public section
 
 /-!
 # The live frontier and the physical root bit
@@ -270,7 +274,7 @@ theorem exterior_none (s : List Nat) (R : Nat) (q : Bool)
 theorem exterior_some (s : List Nat) (R : Nat) (q : Bool) (gt : R < width s) :
     exterior s R q 0 (width s-1) = some q := by
   unfold exterior
-  rw [if_pos]
+  rw [ite_eq_left]
   have t := bottom_tail s (by omega)
   exact ⟨t.1,t.2,by omega⟩
 

@@ -1,5 +1,9 @@
-import Distinctions.Formation.Rate
-import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+module
+
+public import Distinctions.Formation.Rate
+public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+
+@[expose] public section
 
 /-!
 # Real guarantees for the rational exponential and logarithm certificates

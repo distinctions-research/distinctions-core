@@ -1,5 +1,9 @@
-import Distinctions.Observer.MatchingRate
-import Distinctions.Observer.PairingEntropy
+module
+
+public import Distinctions.Observer.MatchingRate
+public import Distinctions.Observer.PairingEntropy
+
+@[expose] public section
 
 /-!
 # When do hidden pairings have sublinear mixture entropy?

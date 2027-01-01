@@ -1,4 +1,9 @@
-import Distinctions.Collision.Row
+module
+
+public import Distinctions.Collision.Row
+
+@[expose] public section
+
 namespace Distinctions.Collision
 -- Fixed finite integer tables use large literal lists.
 set_option maxRecDepth 8192

@@ -1,6 +1,10 @@
-import Distinctions.Observer.QuantumDate
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.LinearAlgebra.Basis.VectorSpace
+module
+
+public import Distinctions.Observer.QuantumDate
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+public import Mathlib.LinearAlgebra.Basis.VectorSpace
+
+@[expose] public section
 
 /-!
 # Recovering the writer and reader from two uses of one collision

@@ -1,4 +1,8 @@
-import Distinctions.Observer.EncounterTrafficLift
+module
+
+public import Distinctions.Observer.EncounterTrafficLift
+
+@[expose] public section
 
 /-!
 # Comparing a visit with the entire past

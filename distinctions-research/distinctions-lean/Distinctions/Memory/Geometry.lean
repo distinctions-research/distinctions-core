@@ -1,6 +1,10 @@
-import Distinctions.Memory.SmallSteps
-import Distinctions.Memory.RoundEffects
-import Distinctions.Memory.BranchReader
+module
+
+public import Distinctions.Memory.SmallSteps
+public import Distinctions.Memory.RoundEffects
+public import Distinctions.Memory.BranchReader
+
+@[expose] public section
 
 /-!
 # Euclidean memory, sharp readout and physical transitivity

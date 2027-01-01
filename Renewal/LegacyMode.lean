@@ -1,4 +1,8 @@
-import PendingGap
+module
+
+public import PendingGap
+
+@[expose] public section
 
 /-!
 # Writing a direction with the transitions that also mix it

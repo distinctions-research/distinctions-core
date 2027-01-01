@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainTrip
+module
+
+public import Distinctions.Observer.SustainTrip
+
+@[expose] public section
 
 /-!
 # Every parity strip lifts to a legal four-letter history

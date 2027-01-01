@@ -1,4 +1,8 @@
-import Distinctions.Observer.SustainTripCount
+module
+
+public import Distinctions.Observer.SustainTripCount
+
+@[expose] public section
 
 /-!
 # Moving the counting argument to a simultaneous launch

@@ -1,4 +1,8 @@
-import Distinctions.Comparison.Dimension
+module
+
+public import Distinctions.Comparison.Dimension
+
+@[expose] public section
 
 /-!
 # Representing a positive subkernel on the finite cyclic space

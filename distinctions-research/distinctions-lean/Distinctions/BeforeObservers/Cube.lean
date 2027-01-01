@@ -1,4 +1,8 @@
-import Distinctions.Emergence.Influence
+module
+
+public import Distinctions.Emergence.Influence
+
+@[expose] public section
 
 /-!
 # Reconstructing the binary cube from incidence

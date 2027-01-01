@@ -1,7 +1,11 @@
-import Mathlib.Data.Real.Irrational
-import Mathlib.Data.Finset.Sort
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.NumberTheory.Real.Irrational
+public import Mathlib.Data.Finset.Sort
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # Keeping a quarter turn of the signed pulse histories

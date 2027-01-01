@@ -1,5 +1,9 @@
-import Distinctions.Observer.FirstDecisionSite
-import Distinctions.Observer.FirstSlice
+module
+
+public import Distinctions.Observer.FirstDecisionSite
+public import Distinctions.Observer.FirstSlice
+
+@[expose] public section
 
 /-!
 # One pair of write isometries for all first faults

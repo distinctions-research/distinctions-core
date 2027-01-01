@@ -1,5 +1,9 @@
-import Mathlib.Analysis.InnerProductSpace.Dual
-import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Dual
+public import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+
+@[expose] public section
 
 /-!
 # Extracting a single copy of a sphere-transitive representation

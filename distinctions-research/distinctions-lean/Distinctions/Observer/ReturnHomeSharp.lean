@@ -1,4 +1,8 @@
-import Distinctions.Observer.ReturnHomeOrbit
+module
+
+public import Distinctions.Observer.ReturnHomeOrbit
+
+@[expose] public section
 
 /-!
 # One changed bit attains the period bound at every circumference

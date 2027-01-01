@@ -1,4 +1,8 @@
-import Distinctions.TwoDeletions.Pairs
+module
+
+public import Distinctions.TwoDeletions.Pairs
+
+@[expose] public section
 
 /-!
 # Counting exterior vertices in the transversal graph

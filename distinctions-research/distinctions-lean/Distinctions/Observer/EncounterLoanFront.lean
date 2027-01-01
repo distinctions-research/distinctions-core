@@ -1,5 +1,9 @@
-import Distinctions.Observer.EncounterLoanMarks
-import Mathlib.Logic.Function.Basic
+module
+
+public import Distinctions.Observer.EncounterLoanMarks
+public import Mathlib.Logic.Function.Basic
+
+@[expose] public section
 
 /-!
 # Every opposing word occurs on a fresh front

@@ -1,6 +1,10 @@
-import Distinctions.Observer.SustainPlacesBlocks
-import Mathlib.Data.Real.Basic
-import Mathlib.Tactic.Linarith
+module
+
+public import Distinctions.Observer.SustainPlacesBlocks
+public import Mathlib.Data.Real.Basic
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # From support to the pair average

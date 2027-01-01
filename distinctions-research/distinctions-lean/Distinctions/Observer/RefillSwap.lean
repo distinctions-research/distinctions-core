@@ -1,4 +1,8 @@
-import Distinctions.Observer.RefillOverlap
+module
+
+public import Distinctions.Observer.RefillOverlap
+
+@[expose] public section
 
 /-!
 # Compression of a transposition

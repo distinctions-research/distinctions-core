@@ -1,4 +1,8 @@
-import OneContact
+module
+
+public import OneContact
+
+@[expose] public section
 
 /-!
 # Which connected components can recover a lifted delivery?
@@ -108,7 +112,7 @@ theorem uncovered {m : Int} (pos : 0 < m) (no : ¬ G.covered) :
     · rename_i g
       exact (missed _ (G.legal j) (fun ok => missing ⟨j,g,h,ok⟩) m pos).2.2.2
     · simp [zero,dot]
-  · have e : v i = axis m := if_pos Reach.start
+  · have e : v i = axis m := ite_eq_left Reach.start
     rw [e,ambiguity]
     intro p
     have h := Int.le_of_dvd pos p

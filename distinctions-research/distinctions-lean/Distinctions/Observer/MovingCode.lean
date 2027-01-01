@@ -1,6 +1,10 @@
-import Distinctions.Observer.PerfectVisit
-import Mathlib.Tactic.Ring
-import Mathlib.Tactic.Linarith
+module
+
+public import Distinctions.Observer.PerfectVisit
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-!
 # One name stays fixed when a private repair code moves

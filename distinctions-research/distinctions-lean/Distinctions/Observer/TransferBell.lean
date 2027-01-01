@@ -1,5 +1,9 @@
-import Distinctions.Observer.TransferDecision
-import Distinctions.Observer.TransferRotation
+module
+
+public import Distinctions.Observer.TransferDecision
+public import Distinctions.Observer.TransferRotation
+
+@[expose] public section
 
 /-!
 # Comparing the two experiments on the same unitary

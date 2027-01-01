@@ -1,5 +1,9 @@
-import Distinctions.TwoDeletions.Residual
-import Distinctions.TwoDeletions.Geometry
+module
+
+public import Distinctions.TwoDeletions.Residual
+public import Distinctions.TwoDeletions.Geometry
+
+@[expose] public section
 
 /-!
 # Exact convex hull certificates for two erasures

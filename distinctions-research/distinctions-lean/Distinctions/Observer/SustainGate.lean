@@ -1,5 +1,9 @@
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Logic.Function.Basic
+module
+
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Logic.Function.Basic
+
+@[expose] public section
 
 /-!
 One exchange. Each site carries a private axis and a stored correction.

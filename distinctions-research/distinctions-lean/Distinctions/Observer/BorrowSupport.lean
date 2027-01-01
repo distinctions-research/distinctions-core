@@ -1,5 +1,9 @@
-import Distinctions.Observer.BorrowPacket
-import Distinctions.Observer.BorrowLaunch
+module
+
+public import Distinctions.Observer.BorrowPacket
+public import Distinctions.Observer.BorrowLaunch
+
+@[expose] public section
 
 /-!
 # Exact service for a specified set of legal words

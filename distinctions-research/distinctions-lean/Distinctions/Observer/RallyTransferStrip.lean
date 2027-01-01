@@ -1,6 +1,10 @@
-import Distinctions.Observer.RallyTransfer
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Logic.Equiv.Prod
+module
+
+public import Distinctions.Observer.RallyTransfer
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Logic.Equiv.Prod
+
+@[expose] public section
 
 /-!
 # What survives conditioning on the old residents?

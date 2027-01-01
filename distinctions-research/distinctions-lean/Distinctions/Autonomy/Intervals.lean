@@ -1,4 +1,8 @@
-import Distinctions.Autonomy.Placement
+module
+
+public import Distinctions.Autonomy.Placement
+
+@[expose] public section
 
 /-! # Relating the boundary-token objective to the interval sum (Autonomy, pp. 8–9) -/
 

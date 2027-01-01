@@ -1,5 +1,9 @@
-import Mathlib.Data.Matrix.Notation
-import Mathlib.Data.Fintype.Basic
+module
+
+public import Mathlib.LinearAlgebra.Matrix.Notation
+public import Mathlib.Data.Fintype.Basic
+
+@[expose] public section
 
 /-!
 # Two families of jobs on a line

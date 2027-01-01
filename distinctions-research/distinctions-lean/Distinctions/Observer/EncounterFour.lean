@@ -1,7 +1,11 @@
-import Distinctions.Observer.EncounterPhase
-import Mathlib.Tactic.Module
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Ring
+module
+
+public import Distinctions.Observer.EncounterPhase
+public import Mathlib.Tactic.Module
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 # A four-turn return forces agreement on the returning vector

@@ -1,16 +1,20 @@
-import UniformService
-import ContinuationBound
-import R67Chain
-import FinalChain
-import SharedCycle
-import SafeStrip
-import ConeDelivery
-import Fifteen
-import ArrowSharp
-import PastCarry
-import DenseForce
-import WorkService
-import WitnessBit
+module
+
+public import UniformService
+public import ContinuationBound
+public import R67Chain
+public import FinalChain
+public import SharedCycle
+public import SafeStrip
+public import ConeDelivery
+public import Fifteen
+public import ArrowSharp
+public import PastCarry
+public import DenseForce
+public import WorkService
+public import WitnessBit
+
+@[expose] public section
 
 /-! Finite steps of the simultaneous work and turnover argument.
 The choice of table does not affect the squared missing weight.

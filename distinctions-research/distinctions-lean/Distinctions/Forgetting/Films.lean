@@ -1,4 +1,8 @@
-import Distinctions.Forgetting.Fluctuation
+module
+
+public import Distinctions.Forgetting.Fluctuation
+
+@[expose] public section
 
 /-!
 # Reversing finite films

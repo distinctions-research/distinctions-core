@@ -1,7 +1,11 @@
-import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Fintype.Prod
-import Mathlib.Tactic.Linarith
+module
+
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Fintype.Prod
+public import Mathlib.Tactic.Linarith
+
+@[expose] public section
 
 /-! # Exact five-reader price with arbitrary nonlinear local functions
 What interactions reveal §1 and Finding a distinguishing experiment §1.
@@ -83,7 +87,7 @@ theorem achievability : Valid (send (p:=p) (q:=q)) := by
     exact Prod.ext h.2.1.1 (pad_injective _ (le_max_right p q) (xor_cancel mix))
 
 theorem word_count (n : ℕ) : Fintype.card (W n) = 2^n := by
-  simp [W,Fintype.card_fun]
+  simp [W]
 
 theorem alphabet_count (p q r : ℕ) :
     Fintype.card (V p q × V p q × W r) = 2^(p+q+(p+q+r)) := by

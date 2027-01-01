@@ -1,4 +1,8 @@
-import Mathlib.Data.Matrix.Kronecker
+module
+
+public import Mathlib.LinearAlgebra.Matrix.Kronecker
+
+@[expose] public section
 
 /-!
 # Transport around a busy exchange

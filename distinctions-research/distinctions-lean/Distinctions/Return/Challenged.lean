@@ -1,5 +1,9 @@
-import Distinctions.Return.Survival
-import Distinctions.Core.FiniteProbInfo
+module
+
+public import Distinctions.Return.Survival
+public import Distinctions.Core.FiniteProbInfo
+
+@[expose] public section
 
 /-!
 # The conditional distribution of a challenged link

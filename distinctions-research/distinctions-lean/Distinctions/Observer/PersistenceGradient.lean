@@ -1,5 +1,9 @@
-import Distinctions.Observer.SeparatedRead
-import Mathlib.Tactic.Module
+module
+
+public import Distinctions.Observer.SeparatedRead
+public import Mathlib.Tactic.Module
+
+@[expose] public section
 
 /-!
 # The two orders of a pair of exchanges

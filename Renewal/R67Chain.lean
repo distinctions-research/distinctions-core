@@ -1,6 +1,10 @@
-import R67Use
-import R67Witness
-import R67Cone
+module
+
+public import R67Use
+public import R67Witness
+public import R67Cone
+
+@[expose] public section
 namespace R67
 abbrev Body := Bool × Nat
 def deck (n k : Nat) : List (Body × Body) :=

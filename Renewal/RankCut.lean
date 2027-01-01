@@ -1,5 +1,9 @@
-import Flux
-import PortCycle
+module
+
+public import Flux
+public import PortCycle
+
+@[expose] public section
 
 /-!
 # A rank cut bounds the jump between adjacent stationary weights

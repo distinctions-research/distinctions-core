@@ -1,4 +1,8 @@
-import Distinctions.Observer.RenewalWindow
+module
+
+public import Distinctions.Observer.RenewalWindow
+
+@[expose] public section
 
 /-!
 # A layout that can change between successive encounters

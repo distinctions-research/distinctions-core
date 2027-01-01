@@ -1,4 +1,8 @@
-import Distinctions.Memory.CriticalChart
+module
+
+public import Distinctions.Memory.CriticalChart
+
+@[expose] public section
 
 /-!
 # Analytic critical points either have finite order or the function is locally constant

@@ -1,4 +1,8 @@
-import Distinctions.Observer.PersistenceGradient
+module
+
+public import Distinctions.Observer.PersistenceGradient
+
+@[expose] public section
 
 /-!
 # How much can two adjacent exchanges disagree?

@@ -1,5 +1,9 @@
-import Distinctions.Cones.Phase
-import Distinctions.Physics.RecoilSpin
+module
+
+public import Distinctions.Cones.Phase
+public import Distinctions.Physics.RecoilSpin
+
+@[expose] public section
 
 /-!
 # Sharpness of the one-use contraction

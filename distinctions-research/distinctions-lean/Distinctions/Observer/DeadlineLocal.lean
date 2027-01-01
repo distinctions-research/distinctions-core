@@ -1,4 +1,8 @@
-import Distinctions.Observer.Deadline
+module
+
+public import Distinctions.Observer.Deadline
+
+@[expose] public section
 
 /-!
 # Repair and catch-up at one station
