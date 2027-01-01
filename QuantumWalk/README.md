@@ -2,7 +2,9 @@
 
 [Four-page proof](Quantum_Shuffle.pdf) · [Lean statements](QuantumShuffle.lean) · [Original question, §4](https://arxiv.org/pdf/quant-ph/0305182#page=13) · [TeX](Quantum_Shuffle.tex)
 
-**Can waiting longer make a quantum shuffle look random?** For the continuous-time walks studied by Gerhardt and Watrous, even the best measurement time leaves total variation distance tending to one. The limiting time average does too. Lean checks both statements from the Hamiltonian through the probabilities on permutations.
+**Can waiting longer make a quantum shuffle look random?** [Gerhardt and Watrous (2003)](https://arxiv.org/pdf/quant-ph/0305182#page=8) showed that the transposition walk assigns exponentially little probability to a cycle covering the whole deck. A uniform permutation has such a cycle with probability $1/n$. Even a complete absence of these cycles would therefore reveal a deficit of only $1/n$.
+
+Their [§4](https://arxiv.org/pdf/quant-ph/0305182#page=13) asks whether the limiting time average stays a constant distance from uniform. This Lean-verified extension tests for a long cycle on **any subset** of the deck. The total variation distance tends to one, both in the limiting time average and at the best measurement time. The proof works for arbitrary real cycle-type weights and starts from the matrix exponential.
 
 On 1,000 cards, follow each card to its destination until it returns. Repeat with unvisited cards. Ask whether any cycle visits **more than 190** cards.
 
@@ -40,9 +42,11 @@ All names in the table belong to `ShuffleWalk`. The first theorem takes only a f
 4. [Packets](Packets.lean) and [WalkMass](WalkMass.lean) embed permutations of the marked support and its complement. The $(k-1)!$ full cycles on a fixed support have equal amplitudes for each complement permutation. Thus the probability that this support is an orbit is at most $4^{k-1}/(k-1)!$. Sum over supports and $k>K$ to bound the chance of any long cycle.
 5. [UniformCount](UniformCount.lean) and [Factorial](Factorial.lean) count permutations from a marked cycle, bounding the uniform probability of no long cycle by $1/\lfloor n/K\rfloor!$. [Comparison](Comparison.lean), [Alternating](Alternating.lean), [Tail](Tail.lean) and [Sharp](Sharp.lean) turn these bounds into a single test for every observation.
 
-The earlier [Young-diagram proof](../Literature/Long_Cycles.pdf) and [conditional Std reduction](../Literature/LongCycles.lean) remain available for comparison. This proof formalizes the stabilizer characters and their projection estimate. It needs neither a supplied character table nor an assumption about the cycle counts. General results on Young diagrams and Robinson–Schensted are outside its scope.
+The [fixed-site calculation](../Papers/recursion/Recursion_LXI_When_Encounters_Resist_Reversal.txt#L705), [Young-diagram proof](../Literature/Long_Cycles.pdf) and [conditional Std reduction](../Literature/LongCycles.lean) are separate arguments. The Lean proof above constructs the stabilizer characters and proves the projection estimate. It takes no character table or cycle count as a hypothesis.
 
 ## Reproduce the verification
+
+The [Lean 4.37.1 Comparator project](https://github.com/distinctions-research/distinctions-core/tree/436b3a8dc70fc2502cd7260f37d4e5c60d920e5b/QuantumWalk) selects the limiting average, best measurement time and arbitrary positive averaging horizons. Its [standalone statement](https://github.com/distinctions-research/distinctions-core/blob/436b3a8dc70fc2502cd7260f37d4e5c60d920e5b/QuantumWalk/Challenge.lean) gives all three quantifier orders. The commands below check the full project in this edition.
 
 From the repository root with Elan, Bash and Python 3 installed, run the following. The first build downloads the pinned dependencies.
 

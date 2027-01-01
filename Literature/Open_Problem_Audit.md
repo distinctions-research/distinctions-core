@@ -211,9 +211,11 @@ Compare [Lugli, Perinotti and Tosini](https://arxiv.org/abs/2002.10197) on pure 
 
 These arguments grew out of comparing the archive with published questions. The [proof guide](README.md) specifies the exact formal coverage for each.
 
-### W1 · Gerhardt–Watrous, §4 — machine-verified answer for the continuous-time class walks
+### W1 · A Lean-verified extension of Gerhardt–Watrous (2003)
 
-[Gerhardt and Watrous, 2003, p. 13](https://arxiv.org/pdf/quant-ph/0305182#page=13) ask whether the limiting distribution stays a constant distance from uniform. [Recursion LXI, §43](../Papers/recursion/Recursion_LXI_When_Encounters_Resist_Reversal.txt#L705) uses a character expansion for the chance of fixing one point. The new observation is to look for **any long cycle**. The [signed-character proof](../QuantumWalk/Quantum_Shuffle.pdf) follows the [Lean development](../QuantumWalk/README.md).
+[Gerhardt and Watrous (2003, pp. 8–9)](https://arxiv.org/pdf/quant-ph/0305182#page=8) proved a deficit for the transposition walk on the class of $n$-cycles. That class has uniform mass $1/n$, so the deficit detected this way vanishes with $n$. Their [§4](https://arxiv.org/pdf/quant-ph/0305182#page=13) asks the separate quantitative question of a constant lower bound for the limiting distribution.
+
+[Recursion LXI, §43](../Papers/recursion/Recursion_LXI_When_Encounters_Resist_Reversal.txt#L705) uses a character expansion for the chance of fixing one point. The [Lean proof](../QuantumWalk/README.md) looks for **any long cycle** using [signed stabilizer characters](../QuantumWalk/Quantum_Shuffle.pdf).
 
 For the point-start continuous-time walk with any real cycle-type weights, $\inf_t d_{\rm TV}(P_t,U_{S_n})\to1$. The limiting time average has distance tending to one from both $U_{S_n}$ and $U_{A_n}$. Lean proves convergence at fixed $n$ from the matrix exponential, then proves the limits as $n$ grows. [The final statements](../QuantumWalk/QuantumShuffle.lean) include the class adjacency specialization. An alternating sum of stabilizer characters detects a full cycle on each candidate support. Orthogonality bounds the total squared amplitude. The [earlier proof](Long_Cycles.pdf) uses the [Frobenius and hook length formulas, Thms. 4.47 and 4.53](https://arxiv.org/pdf/0901.0827#page=61).
 
