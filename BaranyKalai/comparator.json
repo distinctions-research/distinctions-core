@@ -1,0 +1,13 @@
+{
+  "challenge_module": "BKChallenge",
+  "solution_module": "BKSolution",
+  "theorem_names": [
+    "Distinctions.TwoDeletions.barany_kalai_two"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

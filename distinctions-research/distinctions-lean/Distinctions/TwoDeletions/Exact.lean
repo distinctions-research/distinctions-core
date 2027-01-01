@@ -108,7 +108,7 @@ private theorem same_pair (hp : p = (r:ℝ)+1) (hn : 1 ≤ n) (he : n = 200*p*a)
   have hb := (base_bounds hp1 hn he l S).1
   cases q with
   | inl j =>
-    simp only [value, columns, if_neg hq]
+    simp only [value, columns, ite_eq_right hq]
     linarith
   | inr i =>
     cases l with
@@ -144,7 +144,7 @@ private def team (S : Pair a) (l : Slot S r) : Finset (Label a r) :=
 
 private theorem team_card (S : Pair a) (l : Slot S r) : (team S l).card = 3 := by
   unfold team
-  rw [card_insert_of_not_mem (by simp), card_image_of_injective _ Sum.inl_injective, pair_card]
+  rw [card_insert_of_notMem (by simp), card_image_of_injective _ Sum.inl_injective, pair_card]
 
 /-- Every pair of anchors and one of its slots are precisely the
 nonnegative labels of a concrete direction. -/
@@ -200,29 +200,59 @@ theorem minimal (ha : 4 ≤ a) (r : ℕ) : Minimal (forms a r) 3 := by
     obtain ⟨w,hw⟩ := witness ha S l
     exact ⟨w, by rwa [hw], by rw [hw,team_card]⟩
 
+/-- Anchor forms are projections. For a slot, the direction witnessing
+any other slot of the same pair evaluates strictly negatively on it. -/
+theorem forms_nonzero (ha : 4 ≤ a) (r : ℕ) : ∀ i, forms a r i ≠ 0 := by
+  rintro (i|⟨S,l⟩) he
+  · have h := congrArg (fun f : Point (Coord a r) => f (fun _ => 1)) he
+    exact one_ne_zero (show (1 : ℝ) = 0 from h)
+  · obtain ⟨q,_,hq⟩ := exists_mem_notMem_of_card_lt_card
+      (show ({l} : Finset (Slot S r)).card < (univ : Finset (Slot S r)).card by
+        simp [Slot, Fintype.card_coe, pair_card])
+    have hne : l ≠ q := fun heq => hq (mem_singleton.mpr heq.symm)
+    obtain ⟨w,hw⟩ := witness ha S q
+    have hh : Sum.inr ⟨S,l⟩ ∈ hits (forms a r) w := mem_hits.mpr (by rw [he]; simp)
+    rw [hw] at hh
+    simp [team,hne] at hh
+
 end Split
 
 /-- For every admissible anchor count, including the optimizer for d ≥ 4. -/
-theorem split_lower {d a : ℕ} (ha : 4 ≤ a) (had : a ≤ d) :
-    sizeAt d a ∈ coreSizes d 2 := by
+theorem split_lower_nonzero {d a : ℕ} (ha : 4 ≤ a) (had : a ≤ d) :
+    ∃ (I V : Type) (_ : Fintype I) (_ : Fintype V) (F : V → Point I),
+      Fintype.card I = d ∧ Fintype.card V = sizeAt d a ∧
+      Minimal F 3 ∧ ∀ i, F i ≠ 0 := by
   refine ⟨Split.Coord a (d-a), Split.Label a (d-a), inferInstance, inferInstance,
-    Split.forms a (d-a), ?_, ?_, Split.minimal ha _⟩
+    Split.forms a (d-a), ?_, ?_, Split.minimal ha _, Split.forms_nonzero ha _⟩
   · simp only [Split.Coord, Fintype.card_sum, Fintype.card_fin]
     omega
   · rw [Split.count, sizeAt, show d-a+2 = d+2-a by omega]
 
-/-- Attainment uses no external result. -/
-theorem lower {d : ℕ} (hd : 1 ≤ d) : bound d ∈ coreSizes d 2 := by
-  have hs : 3*(d+1) ∈ coreSizes d 2 := by rw [Nat.mul_comm]; exact repeated_simplex d 2
+theorem split_lower {d a : ℕ} (ha : 4 ≤ a) (had : a ≤ d) :
+    sizeAt d a ∈ coreSizes d 2 := by
+  obtain ⟨I,V,fi,fv,F,hi,hv,hm,_⟩ := split_lower_nonzero ha had
+  exact ⟨I,V,fi,fv,F,hi,hv,hm⟩
+
+/-- Either optimal construction avoids the origin in positive dimension. -/
+theorem nonzero_lower {d : ℕ} (hd : 1 ≤ d) :
+    ∃ (I V : Type) (_ : Fintype I) (_ : Fintype V) (F : V → Point I),
+      Fintype.card I = d ∧ Fintype.card V = bound d ∧
+      Minimal F 3 ∧ ∀ i, F i ≠ 0 := by
   by_cases h : sizeAt d (optimum d) ≤ 3*(d+1)
-  · rwa [bound, max_eq_left h]
+  · rw [bound, max_eq_left h, Nat.mul_comm 3]
+    exact repeated_simplex_nonzero hd 2
   rw [bound, max_eq_right (le_of_not_ge h)]
   have hd4 : 4 ≤ d := by
     apply Classical.byContradiction
     intro h4
     have : d = 1 ∨ d = 2 ∨ d = 3 := by omega
     rcases this with he|he|he <;> subst d <;> exact h (by decide)
-  apply split_lower <;> unfold optimum <;> omega
+  apply split_lower_nonzero <;> unfold optimum <;> omega
+
+/-- Attainment uses no external result. -/
+theorem lower {d : ℕ} (hd : 1 ≤ d) : bound d ∈ coreSizes d 2 := by
+  obtain ⟨I,V,fi,fv,F,hi,hv,hm,_⟩ := nonzero_lower hd
+  exact ⟨I,V,fi,fv,F,hi,hv,hm⟩
 
 /-- The exact two-deletion formula for the closed directional core.
 Only ranks ≥ 2 need Bai's critical hypergraph theorem. -/

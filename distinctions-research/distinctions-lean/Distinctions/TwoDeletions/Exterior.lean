@@ -33,7 +33,7 @@ theorem U_size (e : I) :
     disjoint_left.mpr (fun _ hx hy => P.avoids e hy hx))
   have h := card_le_card hsub
   unfold exterior
-  rw [card_sdiff hsub]
+  rw [card_sdiff_of_subset hsub]
   have := P.two e
   omega
 

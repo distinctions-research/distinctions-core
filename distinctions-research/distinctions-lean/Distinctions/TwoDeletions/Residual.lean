@@ -45,7 +45,7 @@ theorem intermediate_of_gt [DecidableEq I] {d : ℕ} (hd : 4 ≤ d)
   have hsq := square_le_bound (d := d) (by omega)
   constructor
   · by_contra hc
-    push_neg at hc
+    push Not at hc
     have hs := P.dense_case hr hc
     rcases (univ : Finset I).eq_empty_or_nonempty with he|⟨e,_⟩
     · simp [size,he] at hlt

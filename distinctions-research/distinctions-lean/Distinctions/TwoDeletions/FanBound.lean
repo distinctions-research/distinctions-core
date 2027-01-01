@@ -74,7 +74,7 @@ theorem cover (e : I) (f : I → ℕ) :
   obtain ⟨x,hx,hb⟩ := P.hit e i (mem_erase.mp hi).1.symm
   have h := single_le_sum (f := fun y => if y ∈ P.B i then f i else 0)
     (fun _ _ => Nat.zero_le _) hx
-  simpa only [if_pos hb] using h
+  simpa only [ite_eq_left hb] using h
 
 /-- An explicit estimate valid at every edge, with no input from Bai. -/
 theorem fan_estimate {d : ℕ} (hr : ∀ i, (P.A i).card ≤ d) (e : I) :

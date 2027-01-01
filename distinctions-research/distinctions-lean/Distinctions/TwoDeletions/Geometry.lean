@@ -26,7 +26,7 @@ variable {I V : Type} [Fintype I]
 
 abbrev Space (I : Type) := EuclideanSpace ℝ I
 
-private def coords (I : Type) : Space I ≃ₗ[ℝ] (I → ℝ) :=
+def coords (I : Type) : Space I ≃ₗ[ℝ] (I → ℝ) :=
   WithLp.linearEquiv 2 ℝ (I → ℝ)
 
 def evaluation (x : Space I) : Point I :=
@@ -39,7 +39,7 @@ private theorem eval_at (x u : Space I) :
 
 theorem evaluation_surjective : Function.Surjective (evaluation (I := I)) := by
   intro f
-  let g : NormedSpace.Dual ℝ (Space I) :=
+  let g : StrongDual ℝ (Space I) :=
     LinearMap.toContinuousLinearMap (f.comp (coords I).toLinearMap)
   refine ⟨(InnerProductSpace.toDual ℝ (Space I)).symm g, ?_⟩
   ext u
@@ -68,7 +68,7 @@ theorem zero_in_hull_iff (X : V → Space I) (s : Finset V) :
     simp at hf
   · intro h
     obtain ⟨i,hi,_⟩ := h 0
-    have hcomp : IsCompact K := (s.finite_toSet.image X).isCompact_convexHull
+    have hcomp : IsCompact K := (s.finite_toSet.image X).isCompact_convexHull ℝ
     have hc : Convex ℝ K := convex_convexHull _ _
     obtain ⟨v,hv,hmin⟩ := exists_norm_eq_iInf_of_complete_convex
       ⟨X i,hin i hi⟩ hcomp.isComplete hc 0
@@ -100,7 +100,7 @@ theorem core_iff (X : V → Space I) (t : ℕ) (s : Finset V) :
   · intro h d _ hd
     apply (zero_in_hull_iff X _).mpr
     intro u
-    obtain ⟨i,hi,hid⟩ := exists_mem_not_mem_of_card_lt_card
+    obtain ⟨i,hi,hid⟩ := exists_mem_notMem_of_card_lt_card
       (show d.card < (hits (evaluation ∘ X) u ∩ s).card from
         lt_of_le_of_lt hd (h u))
     exact ⟨i,mem_sdiff.mpr ⟨(mem_inter.mp hi).2,hid⟩, (mem_hits (X := evaluation ∘ X)).mp (mem_inter.mp hi).1⟩
@@ -198,7 +198,7 @@ theorem prune {X : V → Space I} {t : ℕ} (h : Core X t univ) :
     have hi : i.val ∈ hits (evaluation ∘ X) u ∩ s := by
       apply Classical.byContradiction
       intro hn
-      rw [erase_eq_of_not_mem hn] at hu
+      rw [erase_eq_of_notMem hn] at hu
       exact hu (hdir u)
     refine ⟨u, mem_hits.mpr ((mem_hits (X := evaluation ∘ X)).mp (mem_inter.mp hi).1), ?_⟩
     rw [restricted_card]

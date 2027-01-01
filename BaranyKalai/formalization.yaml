@@ -1,0 +1,133 @@
+version: v0.4
+project:
+  name: The two-deletion Carathéodory number in Bárány–Kalai Problem 7.4
+  description: For every positive dimension d, suppose a point remains in the convex hull of a finite
+    set in real Euclidean space after any deletion of at most two points. The least universal size
+    of a subset with the same property is f(d,2) = max{3(d+1), a + (d+2−a)·binom(a,2)}, where a =
+    ⌈2(d+2)/3⌉. This determines the first of the two functions asked for in Problem 7.4. The upper
+    bound uses XunDi Bai’s Lean theorem on critical hypergraphs.
+  authors:
+  - Matthew Houston
+  license: MIT
+  responsible_maintainers:
+  - Matthew Houston
+classification:
+  arxiv:
+  - math.MG
+  - math.CO
+  msc2020:
+  - 52A35
+  - 52A20
+  - 05C65
+sources:
+- title: Helly-type Problems
+  authors:
+  - Imre Bárány
+  - Gil Kalai
+  type: paper
+  id: arXiv:2108.08804
+  location: https://arxiv.org/pdf/2108.08804#page=32
+  relationship: formalizes
+  note: Section 5.4 defines the k-core. Section 7.3, Problem 7.4 asks for f(d,2) and f(3,k). This
+    entry addresses the first question only.
+  license: unknown
+  author_endorsement: n/a
+- title: Two deletions
+  authors:
+  - Matthew Houston
+  type: paper
+  id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/distinctions-research/Systems/Two_Deletions.pdf
+  location: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/distinctions-research/Systems/Two_Deletions.pdf
+  relationship: formalizes
+  note: The argument on pp. 1–7 gives the geometric reduction and the sharp examples. Its description
+    of what had been formalized refers to an earlier stage. The present entry links Bai’s proof and
+    checks the finite-set transfer.
+  license: CC-BY-4.0
+  author_endorsement: participated
+- title: Distinctions • TwoDeletions.Geometry
+  authors:
+  - Matthew Houston
+  type: other
+  id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/distinctions-research/distinctions-lean/Distinctions/TwoDeletions/Geometry.lean
+  location: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/distinctions-research/distinctions-lean/Distinctions/TwoDeletions/Geometry.lean
+  relationship: adapts
+  note: The earlier labelled certificate theorem takes the critical hypergraph theorem as a premise.
+    The new development discharges it and handles arbitrary targets and distinct points.
+  license: MIT
+  author_endorsement: participated
+- title: Tuza’s problem on the ground sets of intersecting set-pair systems
+  authors:
+  - XunDi Bai
+  type: other
+  id: https://github.com/Gtorens/tuza-set-pair-lean/blob/a18b8cc2a4fca632410e3b5d38baa046d12ca637/TuzaSetPair/Statements.lean
+  location: https://github.com/Gtorens/tuza-set-pair-lean/blob/a18b8cc2a4fca632410e3b5d38baa046d12ca637/TuzaSetPair/Statements.lean
+  relationship: other
+  note: The Solution imports the existing theorem SetPair.vmax_three from this pinned public Lean
+    package. It bounds the number of vertices of critical hypergraphs with transversal number three
+    and edges of size at most d for d ≥ 2. That theorem and its proof are Bai’s work.
+  license: Apache-2.0
+  author_endorsement: n/a
+related_formalizations:
+- id: https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/distinctions-research/distinctions-lean/Distinctions/TwoDeletions/Geometry.lean
+  relationship: adapts
+  note: This project extends the earlier result for labelled configurations at the origin.
+- id: https://github.com/Gtorens/tuza-set-pair-lean/blob/a18b8cc2a4fca632410e3b5d38baa046d12ca637/TuzaSetPair/Statements.lean
+  relationship: builds-on
+  note: Exact Git dependency of the proof. BKBridge identifies the two definitions of criticality.
+    No TuzaSetPair modules occur in the Challenge.
+status:
+  scope: For arbitrary targets and finite sets of distinct points in real Euclidean dimension d ≥
+    1, the single IsLeast statement proves sufficiency and optimality. The threshold is 6, 9, 12,
+    16, 25 and 36 in dimensions one through six. The proof translates the target, reduces the upper
+    bound to critical hypergraphs, and realizes sharp witnesses using a simplex or a split construction.
+    Positive rescaling separates labels without changing their directional tests.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+automation:
+  methods:
+  - method: agent
+    models:
+    - Codex
+    - Astra6.3
+    - Gemini Neon
+    framework: ChatGPT and supporting agents
+    tool_setup: Codex agents used Lean 4.37.1, Lake, Comparator and Python scripts for the port.
+      The project used Astra6.3 for mathematical development and Gemini Neon for review and coordination.
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: hosted environment
+    prompting_notes: Preserve the hypotheses and conclusions in a small standalone challenge. Port
+      the existing proof, build it and compare the declarations.
+  spend_usd: not tracked
+  notes: Matthew Houston framed the research and directed the project. Agents wrote and checked Lean
+    proofs. The listed systems are project credits. Individual model contributions to every lemma
+    were not logged. See https://github.com/distinctions-research/distinctions-core/blob/9f68d6dd620fd125242f40ec7223e899de0ec4da/ATTRIBUTION.md
+    Codex ported the geometric chain, connected the external result, and formalized translation and
+    distinct radial representatives. See Bai’s own metadata for the development of the imported theorem.
+fidelity:
+  divergences: Only f(d,2) is claimed. The second question, f(3,k) for arbitrary k, is outside this
+    result. The coordinate type is any finite type of size d. Erasing at most two points includes
+    erasing none, as in §5.4. No general position assumption is made.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: Agents compared the statements with the cited sources and ran local Lean and Comparator
+    checks. Independent human review and priority have not been established. Novelty is unknown.
+alignment:
+  namespace: Distinctions.TwoDeletions
+  statements:
+  - source: Bárány and Kalai, §7.3, Problem 7.4, first part
+    lean: Distinctions.TwoDeletions.barany_kalai_two
+    module: BKChallenge
+    status: proved
+    note: setCertificates quantifies over all finite sets and targets. The conclusion gives an upper
+      bound and rules out every smaller integer. The optimizing ceiling is computed by natural-number
+      division.
+acknowledgements: XunDi Bai supplied the independently formalized critical hypergraph theorem through
+  a public repository. The geometric argument builds on work of Bárány and Perles and on the question
+  of Bárány and Kalai. Thanks to the Lean, Mathlib and Comparator developers.

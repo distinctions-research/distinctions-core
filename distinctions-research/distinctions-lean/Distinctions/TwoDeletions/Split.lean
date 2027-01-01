@@ -42,10 +42,10 @@ def value (S : Pair a) (p : ℝ) (u : Fin a → ℝ) (y : Fin r → ℝ) : Slot 
   | .inl j => base S p u + y j
   | .inr i => base S p u - (∑ j, y j) + 20*p*(2*u i.val - ∑ j ∈ S.val, u j)
 
-private def projA (i : Fin a) : Point (Coord a r) := LinearMap.proj (.inl i)
-private def projY (j : Fin r) : Point (Coord a r) := LinearMap.proj (.inr j)
+def projA (i : Fin a) : Point (Coord a r) := LinearMap.proj (.inl i)
+def projY (j : Fin r) : Point (Coord a r) := LinearMap.proj (.inr j)
 
-private def baseForm (S : Pair a) (p : ℝ) : Point (Coord a r) :=
+def baseForm (S : Pair a) (p : ℝ) : Point (Coord a r) :=
   (∑ i ∈ S.val, projA i) - (200*p) • (∑ i ∈ univ \ S.val, projA i)
 
 def forms (a r : ℕ) : Label a r → Point (Coord a r)
@@ -128,7 +128,7 @@ theorem cover (ha : 4 ≤ a) (u : Fin a → ℝ) (y : Fin r → ℝ) :
     have h0 : 0 ≤ base S (r+1) u := by
       apply good_pair u m (fun j => hm' j (mem_univ _)) hneg
       · intro h
-        exact not_mem_erase m univ (hsm (mem_erase.mp h).2)
+        exact notMem_erase m univ (hsm (mem_erase.mp h).2)
       · intro j hj
         exact mem_erase.mpr ⟨fun he => hi (he ▸ hj), hbs (mem_filter.mpr ⟨mem_univ _,hj⟩)⟩
       · simp
@@ -149,7 +149,7 @@ theorem cover (ha : 4 ≤ a) (u : Fin a → ℝ) (y : Fin r → ℝ) :
       apply Classical.byContradiction
       intro h
       have hx := Sum.inr.inj hj
-      exact not_mem_erase i.val s (hx.symm ▸ mem_erase.mpr ⟨h, i.property⟩)
+      exact notMem_erase i.val s (hx.symm ▸ mem_erase.mpr ⟨h, i.property⟩)
   have hh := card_le_card_of_injOn (s := univ) f (fun i _ => hf i) inj.injOn
   rwa [card_univ, Fintype.card_coe, h3] at hh
 

@@ -21,7 +21,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        project: [Renewal, QuantumWalk, distinctions-research/Planar/Lean, Literature]
+        project: [Renewal, QuantumWalk, distinctions-research/Planar/Lean, Literature, BaranyKalai]
     env:
       LEAN_NUM_THREADS: "2"
     steps:

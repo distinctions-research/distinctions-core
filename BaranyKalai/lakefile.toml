@@ -1,0 +1,27 @@
+name = "DistinctionsBaranyKalai"
+version = "1.0.0"
+defaultTargets = ["BKChallenge", "BKSolution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"
+
+[[require]]
+name = "distinctions-lean"
+path = "../distinctions-research/distinctions-lean"
+
+[[require]]
+name = "TuzaSetPair"
+git = "https://github.com/Gtorens/tuza-set-pair-lean.git"
+rev = "a18b8cc2a4fca632410e3b5d38baa046d12ca637"
+
+[[lean_lib]]
+name = "BKProofs"
+roots = ["BKDistinct", "BKBridge"]
+
+[[lean_lib]]
+name = "BKChallenge"
+
+[[lean_lib]]
+name = "BKSolution"

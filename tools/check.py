@@ -7,7 +7,7 @@ import yaml
 from port import lean_files
 
 ROOT = Path(__file__).resolve().parents[1]
-PROJECTS = ("Renewal", "Literature", "QuantumWalk", "distinctions-research/Planar/Lean")
+PROJECTS = ("Renewal", "Literature", "QuantumWalk", "distinctions-research/Planar/Lean", "BaranyKalai")
 PIN = "leanprover/lean4:v4.37.1"
 AXIOMS = ["propext", "Quot.sound", "Classical.choice"]
 
@@ -17,14 +17,21 @@ def require(ok, path, explanation):
         sys.exit(f"{path}: {explanation}")
 
 
+def module_prefix(folder):
+    # Bai's upstream package already provides top-level Challenge and Solution.
+    return "BK" if folder.name == "BaranyKalai" else ""
+
+
 def check_entry(folder):
-    challenge = folder / "Challenge.lean"
+    prefix = module_prefix(folder)
+    challenge = folder / f"{prefix}Challenge.lean"
     body = challenge.read_text(encoding="utf-8")
     config = json.loads((folder / "comparator.json").read_text())
     meta = yaml.safe_load((folder / "formalization.yaml").read_text())
-    require(config["challenge_module"] == "Challenge" and config["solution_module"] == "Solution",
+    require(config["challenge_module"] == prefix + "Challenge" and
+            config["solution_module"] == prefix + "Solution",
             folder, "wrong challenge or solution module")
-    require((folder / "Solution.lean").is_file(), folder, "missing solution")
+    require((folder / f"{prefix}Solution.lean").is_file(), folder, "missing solution")
     require("external_kernels" not in config, folder, "remove external_kernels from the submission")
     require(config["permitted_axioms"] == meta["status"]["axioms"] == AXIOMS,
             folder, "unexpected axiom policy")
@@ -47,6 +54,13 @@ def check_entry(folder):
             folder, "unexpected Lean toolchain")
     manifest = json.loads((folder / "lake-manifest.json").read_text())
     for dep in manifest["packages"]:
+        if dep["type"] == "path":
+            target = folder / dep["dir"]
+            require(folder.name == "BaranyKalai" and
+                    target.resolve() == ROOT / "distinctions-research/distinctions-lean" and
+                    (target / "lake-manifest.json").is_file(),
+                    folder, "unexpected local proof dependency")
+            continue
         require(dep["type"] == "git" and re.fullmatch("[0-9a-f]{40}", dep["rev"]),
                 folder, "expected a pinned Git revision")
     print(f"{folder.relative_to(ROOT)} — {len(names)} theorem(s), {len(body.splitlines())} lines, {len(body.encode())} bytes")
@@ -55,7 +69,7 @@ def check_entry(folder):
 
 def main():
     folders = [ROOT / p for p in PROJECTS]
-    challenges = {p / "Challenge.lean" for p in folders}
+    challenges = {p / f"{module_prefix(p)}Challenge.lean" for p in folders}
     sources = list(lean_files(ROOT))
     for path in sources:
         body = path.read_text(encoding="utf-8")

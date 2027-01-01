@@ -50,10 +50,8 @@ private theorem isolate (j : Option (Fin d)) :
 private def copies (d k : ℕ) (i : Option (Fin d) × Fin k) : Point (Fin d) :=
   vertex i.1
 
-theorem repeated_simplex (d t : ℕ) :
-    (d+1)*(t+1) ∈ coreSizes d t := by
-  refine ⟨Fin d, Option (Fin d) × Fin (t+1), inferInstance, inferInstance,
-    copies d (t+1), Fintype.card_fin _, by simp, ?_, ?_⟩
+private theorem copies_minimal (d t : ℕ) : Minimal (copies d (t+1)) (t+1) := by
+  constructor
   · intro u
     obtain ⟨i, hi⟩ := simplex_covers u
     have hs : ({i} : Finset (Option (Fin d))) ×ˢ (univ : Finset (Fin (t+1))) ⊆
@@ -72,6 +70,28 @@ theorem repeated_simplex (d t : ℕ) :
       simp [copies, hu, eq_comm]
     rw [he]
     simp
+
+theorem repeated_simplex (d t : ℕ) :
+    (d+1)*(t+1) ∈ coreSizes d t :=
+  ⟨Fin d, Option (Fin d) × Fin (t+1), inferInstance, inferInstance,
+    copies d (t+1), Fintype.card_fin _, by simp, copies_minimal d t⟩
+
+/-- In positive dimension, every vertex can be excluded by a direction
+isolating a different vertex. The repeated points are therefore nonzero. -/
+theorem repeated_simplex_nonzero (hd : 1 ≤ d) (t : ℕ) :
+    ∃ (I V : Type) (_ : Fintype I) (_ : Fintype V) (F : V → Point I),
+      Fintype.card I = d ∧ Fintype.card V = (d+1)*(t+1) ∧
+      Minimal F (t+1) ∧ ∀ i, F i ≠ 0 := by
+  refine ⟨Fin d, Option (Fin d) × Fin (t+1), inferInstance, inferInstance,
+    copies d (t+1), Fintype.card_fin _, by simp, copies_minimal d t, ?_⟩
+  rintro ⟨i,k⟩ he
+  change vertex i = (0 : Point (Fin d)) at he
+  obtain ⟨j,hj⟩ : ∃ j : Option (Fin d), i ≠ j := by
+    cases i with
+    | none => exact ⟨some ⟨0, hd⟩, by simp⟩
+    | some _ => exact ⟨none, by simp⟩
+  obtain ⟨u,hu⟩ := isolate j
+  exact hj ((hu i).mp (by rw [he]; simp))
 
 /-- A repeated tetrahedron gives the 4(t+1) lower bound in dimension three. -/
 theorem tetrahedron (t : ℕ) : 4*(t+1) ∈ coreSizes 3 t :=

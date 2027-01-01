@@ -2,7 +2,7 @@ module
 
 public import Mathlib.LinearAlgebra.Dimension.Finite
 public import Mathlib.LinearAlgebra.Dimension.Constructions
-public import Mathlib.Data.Real.Basic
+public import Mathlib.Basic.Real.Basic
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
 public import Mathlib.Data.Finset.Powerset
 public import Mathlib.Data.Finset.Max
@@ -59,7 +59,7 @@ theorem minimal_iff [DecidableEq V] (X : V → Point I) (k : ℕ) :
     by_cases hi : i ∈ hits X u
     · rw [card_erase_of_mem hi] at hu
       exact ⟨u, hi, by omega⟩
-    · rw [erase_eq_of_not_mem hi] at hu
+    · rw [erase_eq_of_notMem hi] at hu
       omega
 
 /-- The paper's f(d,t) is the greatest element of this set. -/
