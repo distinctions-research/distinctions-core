@@ -12,20 +12,14 @@ jobs:
       fail-fast: false
       matrix:
         entry:
-          - project: QuantumWalk
-            id: preflight001
-          - project: Renewal
-            id: preflight002
-          - project: Literature
-            id: preflight003
-          - project: distinctions-research/Planar/Lean
-            id: preflight004
+          - project: BaranyKalai
+            id: preflight005
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:
       repository: ${{ github.repository }}
-      commit: "436b3a8dc70fc2502cd7260f37d4e5c60d920e5b"
+      commit: "20fa6b1ed5657787cd3bd5cc7b5fe346c6d05ec6"
       pipeline_commit: "e6254aed82dfc3bace3b4a7109c2c29a1cca56e8"
       request_id: ${{ matrix.entry.id }}
       mode: full
       execution_profile: palomar-standard-v1
-      options: '{"project_path":"${{ matrix.entry.project }}","comparator_config_path":"${{ matrix.entry.project }}/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
+      options: '{"project_path":"${{ matrix.entry.project }}","comparator_config_path":"${{ matrix.entry.project }}/comparator.json","authorization_relationship":"I have approval from a responsible author or maintainer"}'
