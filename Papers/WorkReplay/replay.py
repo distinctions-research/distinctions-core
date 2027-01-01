@@ -64,6 +64,9 @@ def main():
     verify_files()
     jobs = [(paper, case) for paper, cases in CASES.items()
             if args.paper in ("all", paper) for case in cases]
+    if args.paper != "beginnings":
+        subprocess.run([sys.executable, "-B", ROOT / "work/confluence/check_residual.py"],
+                       check=True)
     if args.paper != "work":
         subprocess.run([sys.executable, "-B", ROOT / "beginnings/dating/check_residual.py"],
                        check=True)

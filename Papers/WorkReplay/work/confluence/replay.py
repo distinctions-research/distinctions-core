@@ -1,5 +1,5 @@
 """Deterministic checks for the repeated encounter law. NumPy and SciPy."""
-from math import ceil
+from math import ceil, isfinite
 from random import Random
 from functools import reduce
 from operator import xor
@@ -99,6 +99,16 @@ def cycle(R,L,C,k,show=True):
         print("  Relative-speed units. Openings",O,"closings",Z)
         print(f"  {len(events)} events, every contrast checked, all displays and cargo restored.")
 
+def late_gap_report(e60, e120, e240):
+    # CPU kernels differ in the last digits of the converged solution.
+    # Check each absolute error before rounding for the transcript.
+    limit = 1e-11
+    for t, error in ((60, e60), (120, e120), (240, e240)):
+        if not isfinite(error) or not 0 <= error <= limit:
+            raise ArithmeticError(f"Max gap error at t={t} outside [0, {limit:g}]: {error!r}")
+    return f"  max gap errors at t=60,120,240 each <= {limit:g}"
+
+
 def formation(N,C,alpha,vstar,seed):
     rng=np.random.default_rng(seed)
     # Same-direction gap indexing follows the direction of travel.
@@ -123,8 +133,10 @@ def formation(N,C,alpha,vstar,seed):
     assert np.max(np.diff(energy))<1e-10
     assert np.max(np.abs(G[-1]-target))<1e-9
     print(f"  N={N}, unique slowest row {slow}, h={h:.6f}, guard={target[slow]:.6f}")
-    print("  max gap errors t=0,10,30,60,120,240:",
-          " ".join(f"{np.max(abs(sol.sol(t)-target)):.3g}" for t in (0,10,30,60,120,240)))
+    def gap_error(t):
+        return np.max(abs(sol.sol(t)-target))
+    print("  max gap errors t=0,10,30:", *(f"{gap_error(t):.3g}" for t in (0,10,30)))
+    print(late_gap_report(gap_error(60), gap_error(120), gap_error(240)))
     # Change origin for auditing the asymptotic state, no change to dynamics.
     return np.roll(target,-slow-1)[:-1],lambda t: np.roll(sol.sol(t),-slow-1)[:-1]
 

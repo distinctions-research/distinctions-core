@@ -23,6 +23,12 @@ Each run verifies the local file digests, executes the selected calculations in 
 * In `beginnings/core/`, the Python programs test capacity, state counts, finite current responses and return delays. The C++ experiment `meeting.cc` follows pairs through the first change in population or the end of the observation interval. The second, `population.cc`, samples whole rings at specified ages, including trials in which no new group forms.
 * The two studies share four unchanged packet modules in `shared/`. Each has its own `kin/`, `confluence/` and `dating/` tests. A finite enumeration establishes what happens on its tested inputs. Sample averages and numerical solutions do not prove a general limit.
 
+## Spacing errors after convergence
+
+In *When Work Keeps Its Own Time*, the spacing experiment reports the largest absolute gap error at each observation. At times 0, 10 and 30 it prints three significant digits as before. At times 60, 120 and 240 it checks each unrounded error against the closed interval [0, 10⁻¹¹] before printing a fixed summary. The late bound is 100 times tighter than the original final-state check of 10⁻⁹. Both checks run.
+
+The choice of CPU kernel affects the last digits. For the twelve-row example at time 60, two runs gave 3.89 and 3.91 times 10⁻¹². Run `python3 -B work/confluence/check_residual.py` here to test both runs and the boundary at each observation. The test rejects negative and nonfinite errors and the first representable value above the limit.
+
 ## The repeated-offer residual
 
 In *When Two Beginnings Meet*, different linear algebra libraries can produce maximum absolute errors of 2.44 or 2.89 times 10⁻¹⁵ for the same matrix identity. The test in `beginnings/dating/replay.py` compares the unrounded residual with the closed interval [0, 10⁻¹²]. It rejects nonfinite values and emits a fixed line after a pass. The stored line is still checked exactly. Other calculations retain their own accuracy tests and reference outputs.
