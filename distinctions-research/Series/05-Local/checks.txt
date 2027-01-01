@@ -1,0 +1,83 @@
+
+### pricecheck.py
+Linear-size pairs: s=1..100, both ranks, every profile, every unit input.
+s=100: 502 active inputs, 202 outputs, private cost 102, public costs 1 and 101.
+Expanding subcubes: 262,124 nonzero differences for s=1..16.
+All difference weight classes checked through s=100.
+Parity lists: m=2, even cost 1, odd cost 0.
+Parity lists: m=4, even cost 2, odd cost 1.
+Parity lists: m=8, even cost 5, odd cost 4.
+Parity lists: m=16, even cost 12, odd cost 11.
+All price checks passed.
+
+### paddingcheck.py
+p=5, q=2, d=25: 773 active inputs, 21 triangle substitutions.
+p=7, q=3, d=49: 3,571 active inputs, 2 triangle substitutions.
+p=11, q=3, d=121: 14,517 active inputs, 43 triangle substitutions.
+p=13, q=4, d=169: 32,319 active inputs, 51 triangle substitutions.
+Four rows, eight active inputs: 319,770 distinct triple profiles, 59,070 lists admit a one-bit protocol.
+
+### ratecheck.py
+Swaps: ten pairs through d=64, all ranks, single and pair views, complemented triples.
+Rank count and moment inequality: all shapes from 1x1 to 4x4.
+Cut bound: 12,340 (q,a,e) triples through q=40.
+Greedy subspace covers: every radius through length 9.
+Perfect-cover obstruction q=5, a=1, e=1: no compatible residual family.
+Perfect-cover obstruction q=7, a=2, e=1: no compatible residual family.
+Perfect-cover obstruction q=7, a=1, e=2: no compatible residual family.
+Guarded blocks: exactly two bad starts for h=2,3,4. Odds bound on a product grid through h=5.
+
+### stabcheck.py
+Three inputs: 65,536 ordered pairs, 1,164 independent on every face.
+Two interpolation bounds: k=2..128, exact arithmetic.
+Parity h=2, n=2: 16 allocations, 81 faces, max TV=1/8.
+Parity h=3, n=2: 64 allocations, 729 faces, max TV=17/512.
+Parity h=4, n=2: 256 allocations, 6561 faces, max TV=97/8192.
+Parity h=3, n=3: 512 allocations, 19683 faces, max TV=17/512.
+Oracle gadgets: h=0..3, m=1,2,4, all Fourier weights and gate sensitivities.
+J=8, h=8: TV <= 1/16, bad <= 17/8192, I <= 256.
+J=8, h=16: TV <= 1/4096, bad <= 33/536870912, I <= 512.
+J=8, h=32: TV <= 1/268435456, bad <= 65/2305843009213693952, I <= 1024.
+J=8, h=64: TV <= 1/1152921504606846976, bad <= 129/42535295865117307932921825928971026432, I <= 2048.
+Address intervals: s=6,8. Scalar checks: h=3..128. Error bound ≈ 0.28940363.
+All stability checks passed.
+
+### geomcheck.py
+Sleeve m=2: 7 legal states, 1 intervals with k>1, all ruled out by propagation.
+Sleeve m=3: 13 legal states, 5 intervals with k>1, all ruled out by propagation.
+Sleeve m=4: 25 legal states, 15 intervals with k>1, all ruled out by propagation.
+Block graphs n=3: 3 growth histories, 0 glued examples with K>=2.
+Block graphs n=4: 12 growth histories, 8 glued examples with K>=2.
+Block graphs n=5: 60 growth histories, 52 glued examples with K>=2.
+Block graphs n=6: 360 growth histories, 344 glued examples with K>=2.
+Scalar checks passed for all h=1,...,8.
+Grid (1, 1): 97 detailed states, 9 labels, 9409 ordered intervals.
+Grid (2, 3): 165 detailed states, 20 labels, 27225 ordered intervals.
+Grid (1, 1, 1): 993 detailed states, 27 labels, 986049 ordered intervals.
+All legal-space checks passed.
+
+### productcheck.py
+3 vertices, history 0, K=1, 168 words, 299 bits.
+3 vertices, history 1, K=1, 168 words, 299 bits.
+3 vertices, history 2, K=1, 168 words, 243 bits.
+4 vertices, history 0, K=2, 320 words, 587 bits.
+4 vertices, history 1, K=1, 320 words, 587 bits.
+4 vertices, history 2, K=1, 320 words, 587 bits.
+4 vertices, history 3, K=2, 320 words, 507 bits.
+4 vertices, history 4, K=1, 321 words, 587 bits.
+4 vertices, history 5, K=2, 320 words, 587 bits.
+4 vertices, history 6, K=1, 320 words, 587 bits.
+4 vertices, history 7, K=2, 320 words, 507 bits.
+4 vertices, history 8, K=2, 320 words, 507 bits.
+4 vertices, history 9, K=2, 320 words, 507 bits.
+4 vertices, history 10, K=2, 320 words, 507 bits.
+4 vertices, history 11, K=2, 320 words, 427 bits.
+5 vertices, history 0, K=3, 779 words, 1456 bits.
+5 vertices, history 1, K=2, 521 words, 971 bits.
+5 vertices, history 7, K=1, 520 words, 971 bits.
+5 vertices, history 11, K=1, 522 words, 971 bits.
+5 vertices, history 18, K=2, 520 words, 867 bits.
+5 vertices, history 59, K=3, 779 words, 988 bits.
+Passed 21 growth histories, 1,802,267 unordered pairs of distinct detailed words.
+
+All six suites passed.

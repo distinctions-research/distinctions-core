@@ -1,0 +1,36 @@
+== last_bit.py ==
+201 rows and columns, full rank. 12 symbols, 31 gates, 8 equations.
+Protocol unit inputs, dimensions 1 through 30: 93465
+Cyclic group of order 31, residual repairs checked: 78
+Matrix export matches compiler.
+== sparse.py ==
+Sparse task d=409, N=221, partial sums=1, copies=103. Rank and substitution verified.
+== mixtures.py ==
+Both required=False, d=249, N=146, 181272 basis inputs in 90 mixtures.
+Both required=True, d=263, N=154, 191464 basis inputs in 90 mixtures.
+== cost4.py ==
+144 instances, 864 greedy orders, 12096 entropy tests
+10440 unordered pooled pairs including 144 identical pairs, exact and one-error optima checked
+== cycle4.py ==
+Generators (2,), d=65, N=35, 7800 unit inputs, extra bit at [1, 3, 5, 7, 9, 11, 13, 15].
+Generators (3,), d=113, N=62, 13560 unit inputs, extra bit at [1, 2, 4, 5, 7, 8, 10, 11, 13, 14].
+Generators (7,), d=305, N=170, 36600 unit inputs, extra bit at [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15].
+Generators (3, 5), d=325, N=181, 39000 unit inputs, extra bit at [1, 2, 4, 7].
+Two-type example: 16 positive attainable count vectors, 35250 unit inputs.
+Five one-message optimizations, 100 edge protocols and 3900 cycle count vectors passed.
+Full cycle matrices and local decoding verified on 4725 unit inputs across 117 count vectors.
+== mix4.py ==
+Pair: all 256 inputs, physical and dual enumerators agree.
+Cubic bound: 262,144 row tuples up to signs. 2 maximize the absolute bound.
+Cycles: ranks for multiples of 6 through 120, full dual enumerators at 6 and 12.
+Endpoint inequalities verified by rational arithmetic.
+Exact affine n=2: 2 matrices, 1 permutation classes, 1 enumerators, 2 ties with pairing.
+Exact affine n=4: 112 matrices, 7 permutation classes, 7 enumerators, 12 ties with pairing.
+Exact affine n=6: 111,104 matrices, 186 permutation classes, 185 enumerators, 120 ties with pairing.
+All pooled checks passed.
+== pairs.cpp ==
+2519736 1
+256 1024 1792 1888 1472 944 448 128 16 
+== mix4eight.cpp ==
+n=8: 1806106624 matrices, 46784 permutation classes, 46772 enumerators, 1680 ties with pairing.
+All finite checks passed.

@@ -1,0 +1,1843 @@
+[[page 1]]
+DISTINCTIONS      /   TIME AND RECORDS                                                         RESEARCH NOTE
+
+Where the Arrow Begins
+Can a closed world supply its own ready memories? A reversible construction, two
+sharp selection bounds and a test of the gravitational return law.
+
+The experiment
+Put an unannounced bit in the path of a moving front. Every individual spin of the detector is
+fair. After the front passes, a relative sign reveals the bit. Change the bit just before contact
+and the record follows the change. Run the same universe backwards and the growing trail
+becomes a disappearing one.
+We build this experiment with a translation-invariant equilibrium law and a fixed reversible
+local update. The front occurs as a fluctuation. Its occurrence probability, its reliability and
+the evidence for its orientation can all be computed separately. A second construction lets a
+single moving register collect an entire word using a critical magnet.
+
+  The central distinction. Correlation in the material can supply a ready state. Motion
+  through that material can supply an order of writes. Selecting one order as the experienced
+  past costs additional information. The three resources obey different laws.
+
+Guide to the argument
+I Selection. Which present properties establish a direction? How often can trustworthy
+records originate under a reversible law?
+II Formation. A finite-range example, its thermal cost and its failure modes. The con-
+struction exhibits actual sensitivity to interventions.
+III Scale. A phase transition in the length of a recoverable past, the number of disjoint
+readers and the cost of preserving their agreement.
+IV Time and geometry. An autonomous stream of comparisons, the price of detecting
+the parent’s weak gravitational signal and the logical qubit forced by optimality. See §§35–44
+for the main link between branches.
+
+The main result for weak signals
+With one parallel phase exposure per site, the minimum entropy deficit for limiting trace
+distance d is 12 Λ(arcsin d)2 + o(Λ) in the scaling regime of §36. At that price, the probe
+necessarily loses all bounded contrasts with zero mean. For d > 0 its active response reduces
+to one logical qubit.
+Working results for review. Logarithms are natural unless marked. No priority claim is intended.
+
+Where the Arrow Begins /      Working paper                                             29 December 2026   1
+
+[[page 2]]
+DISTINCTIONS     /   TIME AND RECORDS                                              01   SELECTION
+
+Three tests for a memory
+A photograph can be convincing even when its apparent subject never existed. A
+memory theory needs a way to distinguish a convincing state from a working record-
+ing process.
+Let a finite system have a stationary path law P , a reversal involution J on states, and
+invariance of P under xt 7→ Jx−t . For a deterministic bijection U this holds when JU J = U −1
+and the initial law is invariant under both U and J. An index t counts repetitions of the same
+interaction rule. It supplies neither a physical duration nor a distinguished sign.
+
+1     Does the state predict?
+A reader sees a variable Y and outputs d(Y ). For a uniform label X in K alternatives, success
+above 1/K is evidence of a statistical record. A common cause, a copied label and a lucky
+selection among trials can all produce it.
+
+2     Does the material register new information?
+At a declared input port replace X by a fresh independent label without adjusting the memory.
+Use the same decoder. Require high success uniformly over input words, or explicitly declare
+an average criterion. A successful trial under this test establishes a response to an intervention.
+It does not say how often the port was ready without a technician.
+
+3     Which side of the record was the input?
+Define mirror events H − and H + by comparing the same even record to a target in each half
+of a two-sided history. Every even present condition S of positive probability obeys
+
+                                    P (H − | S) = P (H + | S).                                 (1)
+
+The reversal map exchanges the two events and leaves the conditioning set invariant. This
+includes any even snapshot announcing that the system is alive, accurate, complex or about
+to replicate.
+
+    A state with two useful directions is allowed by (1). A state giving the correct answer
+    only for one orientation is allowed too, provided the opposite orientation has its matching
+    weight. A direction read from motion is a different conditioning variable.
+
+Where the Arrow Begins /   Working paper                                    29 December 2026      2
+
+[[page 3]]
+DISTINCTIONS      /   TIME AND RECORDS                                                          02   SELECTION
+
+Why a green light can lie
+Start with the most disordered possible material. Give the detector an arbitrarily
+elaborate reversible contact and allow it to certify its own success from its entire
+output.
+Take X uniform in K labels and S0 independent and uniform on D memory states. The input
+is preserved. A reversible contact must have the form
+
+                                    (x, s) 7−→ (x, πx s),        Y = π X S0
+
+with each πx a permutation. Everything accessible to the certifier apart from the input belongs
+in Y .
+Proposition 1. For any flag F computed from Y with positive acceptance probability and
+any decoder based on the same data,
+
+                                         P (d(Y ) = X | F ) = 1/K.
+
+For any proposed good history B one consequently has
+
+                                 P (B | F ) P (d(Y ) = X | B, F ) ≤ 1/K.                                      (2)
+
+The product is interpreted as a joint conditional probability. Independent coins can be in-
+cluded in the flag and decoder.
+Proof. Each conditional output law is uniform. Conditioning on output information leaves X
+uniform. Restrict the success event to B to obtain (2). For sharpness take D = K, Y = S0 +X
+modulo K, d(Y ) = Y , B = {S0 = 0}. A true write always succeeds on B and even a selective
+green light leaves its posterior probability at 1/K.                                      □
+
+A quantum version
+With a classical unchanged control and conditional unitaries on I/D, all output states still
+coincide. Every instrument on the output, including any postselection, is blind to the label.
+Access to a purifying register changes the system boundary. Section 8 prices precisely the
+departure from a uniform state that these tests require.
+The same obstruction holds for a Gibbs distribution if every conditional contact preserves that very distribution.
+In equilibrium examples below the energy includes the input and the phase of the apparatus. The memory Hamil-
+tonian conditional on those variables changes across the write.
+
+Where the Arrow Begins /       Working paper                                            29 December 2026        3
+
+[[page 4]]
+DISTINCTIONS   /   TIME AND RECORDS                                                 03   SELECTION
+
+The cost of a trustworthy launch
+Let P be a stationary detailed-balance Markov chain. All microscopic states are even. A
+launch F at time −T guarantees a recognizable present condition S at zero. Both are events
+on the indicated single states. Set Q = P (· | F ),
+
+                    λ = P (F )/P (S),       a = Q(H − ),   b = Q(H + ),   a ≥ b.
+
+The hits use their respective half histories of length T and the present. Assume a > 0 and
+P (F ) > 0.
+Theorem 2. Both inequalities below hold, with π the stationary marginal and kl binary
+relative entropy,
+
+                              b
+                   λ≤                   ,      D(Q−T kπ) − D(Q0 kπ) ≥ kl(akb).                   (3)
+                        a2 + b(1 − a)
+
+Proof. Average over x ∼ P0 (· | S), writing h = P (F | x), u = P (H − | x, F ) (zero when
+h = 0), v = P (H + | x). Reversibility gives v = P (H − | x) ≥ hu. Independence of past and
+future given x gives
+
+                    Eh = λ,       Ehu = λa,     λb = Ehv ≥ Eh2 u ≥ (λa)2 /Eu.
+
+Now Eu ≤ 1 − Eh(1 − u) = 1 − λ(1 − a). This proves the first bound. For the second, relative
+entropy of the selected past path against the stationary past equals the cost at −T , since
+transitions are unchanged. Decompose it at time zero. The remaining conditional divergence
+compares the selected past given x with the reversed future given x under Q, by detailed
+balance and the Markov property. Averaging with Q0 and projecting onto the hit gives the
+binary bound.                                                                             □
+
+  For a perfect record of an M -way event with mirror success 1/M , at most one in M
+  present opportunities can come from such a launch. The Markov state must be complete
+  and even. Hiding a velocity changes the conclusion.
+
+Where the Arrow Begins /   Working paper                                      29 December 2026    4
+
+[[page 5]]
+DISTINCTIONS      /   TIME AND RECORDS                                                       04    SELECTION
+
+How much a hidden direction changes
+Sharpness of the first bound in (3)
+Alternate between a blank phase (y, f ) and a record phase (r, g). At the blank, y is uniform
+on M ≥ 2 labels, f an independent Bernoulli variable of mean λ. If f = 1, write (y, 1) with
+probability a and otherwise a uniformly wrong label with g = 0. If f = 0, write a uniformly
+wrong label with g = 1. Return by the Bayes reverse of this channel. With equal phase
+probabilities the chain obeys detailed balance.
+Launch at a blank with f = 1, take S to be the record phase and T = 1. Compare r to the
+adjacent blank labels. At g = 1 the mirror match probability is λa/[1 − λ(1 − a)], and at
+g = 0 it is zero. Hence b = λa2 /[1 − λ(1 − a)]. The dynamics attain equality.
+
+A general stationary film
+For an even S allow arbitrary hidden reversal parity. The stationary conditional law of the
+two hit indicators dominates both λq and λq ⊤ , where q is their law under Q. Their pointwise
+maximum has mass 1 + |a − b|. Thus
+
+                                           λ ≤ (1 + |a − b|)−1 .                                           (4)
+
+This is sharp for the stated hit test. Use a three-phase orbit −1, 0, 1 with reversal negating
+phase and exchanging two stored hit bits. Give those bits the symmetric law max(q, q ⊤ )/(1 +
+|a − b|). At phase −1 thin by an independent uniform tag with acceptance probability
+q/ max(q, q ⊤ ), zero where undefined. Keep the tag fixed through the orbit. A finite split
+of the tag at the finitely many acceptance thresholds suffices. At phase zero the hit pair
+has the desired conditional law. One may realize the bits by storing a uniform record and
+adjacent matching or uniformly wrong labels.
+For a = 1, b = 1/M the new ceiling tends to one half. The construction preloads the answers. It shows precisely
+why the occurrence and intervention tests cannot be substituted for one another.
+
+Where the Arrow Begins /      Working paper                                           29 December 2026       5
+
+[[page 6]]
+DISTINCTIONS     /   TIME AND RECORDS                                                     05   FORMATION
+
+A reversible world with writing fronts
+Remove the laboratory schedule. Take a ring with the same local degrees of freedom
+and the same rule at every site. The ring size can be arbitrary.
+At site i let Ai , Bi , Xi be bits. There are r pairs of signs (Lih , Yih ), h = 1, . . . , r. Define
+zi = Ai ⊕ Bi and the involution C that multiplies every Yih by (−1)zi Xi . Let S shift A one
+site right and B one site left. Everything else stays. The complete update and time reversal
+are
+                                 U = CSC,      J(A, B) = (B, A).
+Here J leaves all the other variables alone. Since JC = CJ, JU J = U −1 . This is an
+autonomous range-one rule. Equivalently, compute the new z from neighbors and flip Y
+precisely where Xi = 1 and zi changes.
+
+A local equilibrium with full support
+For finite κ, g > 0 take probability proportional to
+                   (                                                          )
+                       X                                   X
+                exp κ      (−1)Ai +Ai+1 + (−1)Bi +Bi+1 + g   Lih Yih (−1)zi Xi .                         (5)
+                          i                                         i,h
+
+In coordinates after applying C, the exponent separates into two independent Ising chains
+and independent pair energies. The inputs are iid fair. S preserves that separated energy
+exactly, so U preserves (5), including its energy on each orbit. The law is also J-invariant.
+
+  Every sign is fair. The relative defects Dih = Lih Yih (−1)zi Xi are constants of motion,
+  independent of the two chains and all inputs, with P (Dih = −1) = p = (1 + e2g )−1 . The
+  bath supplies a biased relation between two fair variables.
+
+We count contact steps, with no varying drive. Equilibrium sampling is an assumption. The constants of motion
+rule out general mixing into this equilibrium.
+
+Where the Arrow Begins /      Working paper                                         29 December 2026       6
+
+[[page 7]]
+DISTINCTIONS                /   TIME AND RECORDS                                                06    FORMATION
+
+Changing a symbol before it is written
+For j = 0, . . . , T − 1 and t = 0, . . . , T , ask for a clean sweep
+
+                                 ET = {zj (t) = 1{t>j} },    zj (t) = Aj−t (0) ⊕ Bj+t (0).
+
+Before contact j → j + 1, replace Xj by any requested bit xj . Since zj = 0, this leaves Djh
+and the energy unchanged. No other site needs adjusting. From then through contact T ,
+every pair there reads
+                                   Ljh Yjh = Djh (−1)xj .                                (6)
+For odd r, majority has error er = P (Bin(r, p) > r/2) for every word. All prefixes are correct
+with probability (1 − er )T , conditional on the sweep. The same formula holds for the original
+random inputs. Replacing a bit is a diagnostic intervention. The unperturbed model needs
+no external supply of labels.
+                         A growing record           The same film reversed         A second front arrives
+                16
+Contact index
+
+                8
+
+                0
+                     0          7            15 0            7             15 0                7               15
+                                Site                         Site                              Site
+Each column is a physical site. Dark cells have z = 1 and expose the local label through their relative signs. Light
+cells have z = 0 and expose only defects. The last panel introduces an opposing wall. The vertical axis counts
+updates.
+
+What persists
+A reader needs the recorded strip, the local gates and a majority test. The trail survives until
+another front reaches it. On a ring the two chains return after one circumference. For an
+unchanged landscape every write has then been undone. No label has been destroyed. This
+is an extended record in material, with no claim that a single moving particle can carry it all.
+
+Where the Arrow Begins /               Working paper                                      29 December 2026          7
+
+[[page 8]]
+DISTINCTIONS    /   TIME AND RECORDS                                             07   FORMATION
+
+The price of a clean history
+Take the infinite-volume zero-field law of (5), or a fixed finite window in the ring limit. Each
+chain starts with a fair bit and independent bond flips of probability q = (1 + e2κ )−1 . On a
+finite ring the flips are conditioned on even parity. The formulas below use the infinite chain.
+Theorem 3. The exact occurrence probability at a specified origin is
+
+                           P (ET ) = 12 q(1 − q)4T −3 + (1 − q)q 4T −3 .                       (7)
+
+Multiply by (1 − er )T for a sweep with all majority readings correct.
+Proof. A particular solution has A0l = 1{l<0} on [−T, T − 1] and Bs0 = 0 on [0, 2T − 1]. For
+another solution the differences at l = j −t and s = j +t must agree. There are two connected
+components, one per parity. Indeed entries (j, t) can move along either diagonal, keeping one
+index fixed. These moves connect each checkerboard color of the rectangle for T ≥ 2 (move
+to the first column and use two-step returns there). At T = 1 the two isolated edges give the
+same count. Thus there are four solutions. Two keep the original flip count one. The two
+alternating offsets complement every bond, giving 4T − 3 flips among 4T − 2 bonds. Each
+initial pair has weight 1/4.                                                               □
+
+The order of limits matters
+At any fixed 0 < q < 1/2, long sweeps are exponentially rare. If materials can vary with
+target length, q = 1/(4T − 2) gives P (ET ) ∼ 1/(8eT ). This order is optimal within this
+family by maximizing the first term and bounding the second by 2−(4T −3) . The adjustment
+requires κ ∼ (log T )/2. With fixed p < 1/2, r = O(log T ) suffices for high joint reliability by
+the binomial tail bound.
+For T = 100, p = 0.1, r = 19 and q = 1/398, the probability of a clean sweep is 0.00046274 and its
+conditional word fidelity is 0.999607. At q = 0.1 the sweep probability falls to 3.41 × 10−20 .
+
+Where the Arrow Begins /   Working paper                                    29 December 2026    8
+
+[[page 9]]
+DISTINCTIONS    /   TIME AND RECORDS                                                  08   FORMATION
+
+Can the apparatus know its orientation?
+The universe contains a test for the front. Whether that test supplies a past depends
+on exactly which degrees of freedom the reader can inspect.
+Inspecting the two chain segments in the proof of (7) decides ET exactly from one state.
+Reversing that state exchanges the two chains and selects the reverse-time sweep JET . The
+conditions on these segments are distributed over O(T ) sites. No instantaneous local observer
+is granted this decision for free.
+Corollary 4. Both directions can be ready at once. For T ≥ 2,
+
+                      P (ET ∩ JET ) = 12 q 2 (1 − q)6T −4 + (1 − q)2 q 6T −4 .                      (8)
+
+Proof. For T ≥ 2 the two parity offsets in the two solutions must agree, since A and B
+agree on their constrained nonnegative overlaps with their respective offsets. At T = 1 the
+separate value is 2q 2 (1 − q)2 , since the two opposite pairs of bonds each need exactly one flip
+and A0 = B0 . For T ≥ 2 the two chains each equal 1{l<0} plus the same parity offsets on
+[−T, 2T − 1]. Count the two ordinary and two alternating solutions as before.                   □
+
+A test with exactly one direction
+On the symmetric difference of the two sweep events the sign of 1ET − 1JET selects a reliable
+direction of growth. It is odd under J. If only the unordered fact that a sweep is available is
+known, neither direction wins. At the intersection, the same initial material can record away
+from the central state on both sides. When q = 1/(4T − 2) the conditional fraction of such
+two-sided preparations among forward launches is asymptotic to e−1/2 /(4T ).
+
+  This model gives local beginnings without an initial cosmic boundary condition. What
+  appears spontaneously is an interval of readiness within a specified equilibrium theory.
+  We supplied the interaction, the material, the readout convention and a time-reversal
+  operation. We did not derive those ingredients from an arbitrary set of interactions.
+
+Where the Arrow Begins /   Working paper                                         29 December 2026    9
+
+[[page 10]]
+DISTINCTIONS   /   TIME AND RECORDS                                          08A   FORMATION
+
+How long a past will a typical world contain?
+A rare history at a chosen origin and a long history somewhere in the material are
+different questions. We can compute both with the same equilibrium rule.
+Fix 0 < q < 1/2, p < 1/2 and odd r, independently of volume. Take a single infinite
+equilibrium sample. Among starting sites 1, . . . , L at the same central time, let TL be the
+longest clean sweep whose every majority reading is correct. Allow the needed neighborhoods
+outside the search interval. Then almost surely
+
+                                TL                  1
+                            lim      =                              .                      (8a)
+                           L→∞ log L   −4 log(1 − q) − log(1 − er )
+
+Proof. Let c be the positive denominator. By (7), the probability of a length-T success lies
+between two fixed positive constants times e−cT . The event is nested in T because success
+means that every prefix reads correctly. A union bound gives an upper tail CLe−cT for TL ≥ T .
+For the other direction use origins spaced 3T apart. The tested chain segments and defect
+sets are disjoint. Scan from left to right, conditioning on all preceding tested data. By the
+binary Markov transition rule each of the four starting bit pairs has conditional probability
+at least q 2 even given both earlier chain segments. The fresh bond flips and relative defects
+inside the next test are independent of prior tests. Thus each test succeeds with conditional
+probability at least C ′ e−cT for a fixed C ′ > 0. The chance of no successes is at most
+
+                                    exp[−C ′ bL/(3T )ce−cT ].
+
+Take L = 2k , T rounded from (1 ± ϵ) log L/c. The corresponding upper and lower failure
+probabilities are summable in k. Borel–Cantelli, monotonicity between successive dyadic
+sizes and a countable sequence ϵ ↓ 0 give (8a).                                      □
+
+  Arbitrarily long reliable local beginnings occur almost surely somewhere in this infinite
+  equilibrium. At a prescribed location the probability of an infinite sweep is zero. The
+  construction identifies no observer-selection law that would make a randomly encountered
+  record typical of the longest such regions.
+
+Where the Arrow Begins /   Working paper                                29 December 2026     10
+
+[[page 11]]
+DISTINCTIONS       /   TIME AND RECORDS                                                            09   FORMATION
+
+The thermodynamic ledger
+A growing record need not produce heat on each step. Account for the part of the
+apparatus that was already structured.
+Take one site conditional on a specified front. Write M for its r sign pairs and ν0 for their
+ready distribution. Let u be uniform. The conditional permutation in (6) preserves H(M | X),
+hence after writing a fair bit
+
+                                  r[log 2 − h(p)] = I(X; M ) + D(PM ku),                                           (9)
+                                  |      {z     }
+                                       D(ν0 ∥u)
+
+where h(p) = −p log p − (1 − p) log(1 − p). For one pair the residual term vanishes. With
+many pairs it includes the agreement among readers that remains after the input is hidden.
+The error test implies I(X; M ) ≥ log 2 − h(er ).
+Here u is a counting reference. It is generally different from the thermal law. The relative
+entropy of the full stationary ensemble against (5) stays zero. Comparing the law conditioned
+on a particular sweep with the same equilibrium costs exactly − log P (ET ) nats. A reversible
+microscopic update transports that cost unchanged. The two terms in (9) cannot be added
+to the sweep cost as independent heat bills.
+
+What would dissipate?
+Suppose an auxiliary reset device must reset an unknown classical memory with access to
+classical side information Z. Under isothermal contact at temperature T , a cyclic, degenerate
+logical Hamiltonian and an ideal reset preserving Z, the entropy decrease is kB H(M | Z) for
+the jointly retained registers. A bath initially thermal and independent must receive at least
+kB T H(M | Z) heat. Indeed unitary or bijective evolution forces the bath’s entropy gain to
+be at least the register loss, and Gibbs relative entropy bounds that gain by heat divided by
+temperature. Other work stores must be entropy neutral.
+The sweep changes the Hamiltonian conditional on the gate and reverses by using the same labels. It never per-
+forms that auxiliary reset. The local disturbance of a stored label, an irreversible reset and loss of access are three
+different experiments.
+
+Where the Arrow Begins /        Working paper                                              29 December 2026         11
+
+[[page 12]]
+DISTINCTIONS      /   TIME AND RECORDS                                                      10   FORMATION
+
+Why the trail cannot fit through a tiny cut
+The first construction lets the record occupy the sites it describes. A traveling ob-
+server that detaches a copy of the entire past has a harder problem.
+At one instant let the region M contain the entire reader. A label X is a function of exterior
+variables E. Suppose a separator B makes M and E conditionally independent, as in a
+local classical Gibbs law with all boundary variables included. Assume X is uniform on K
+alternatives. Then
+
+                           Pguess (X | M ) ≤ Pguess (X | B) ≤ min(1, |B|/K).                              (10)
+
+Indeed the best decision from M can be simulated using B. Sum maxx P (X = x, B = b) ≤
+1/K over the possible b.
+
+A bound for soft links
+Alternatively take a cut into two sides with dimensionless energy HM + HE + V (M, E). Let
+∆ = max V − min V . For every exterior state the conditional law of M is bounded above by
+e∆ times the decoupled Gibbs law of M . This follows by bounding the unnormalized density
+and its partition sum separately. Averaging over the exterior conditional on X and summing
+the decoder cells gives
+                                        Pguess ≤ e∆ /K.                               (11)
+If a successful reading additionally requires a flag of probability f , and the decoder itself
+uses only M , then f (1 − ϵ) is bounded by the same right side for error ϵ on accepted trials.
+Conditional independence within the selected ensemble should never be presumed without
+checking it.
+
+  At bounded energy per link and bounded local dimension, a reliable equilibrium copy of
+  an independent exterior word requires a cut of size proportional to the word entropy, or
+  an appropriately rare selection. A changing past with no surviving exterior representation
+  need not satisfy this static cut hypothesis.
+
+The next experiment lets a long-range material hold a word. Equation (11) says exactly where an attempt to make
+the whole construction local needs further work.
+
+Where the Arrow Begins /      Working paper                                         29 December 2026        12
+
+[[page 13]]
+DISTINCTIONS       /   TIME AND RECORDS                                                             11   CAPACITY
+
+Exactly how much can a memory register?
+Return to a fresh uniform independent label, K alternatives, unchanged by contact. The
+material now has an arbitrary law µ on D states. Let Lµ (f ) be the mass in the largest f D
+probabilities, linearly interpolated for fractional counts. This is its Lorenz curve in descending
+order.
+Theorem 5. Over arbitrary conditional permutations and all decoders with no access to the
+source,
+                                  Popt = Lµ (1/K).                                   (12)
+Proof. A deterministic decoder suffices. If its cells have sizes kx , the most mass that permu-
+tation x can deliver into cell x is Lµ (kx /D). This is achievable independently for every x.
+The descending slopes make Lµ concave, so the average is bounded by Lµ (1/K). Balanced
+cell sizes differing by at most one attain the interpolated value.                          □
+For a quantum memory with eigenvalues µ, classical controls and unitary encoders, write Ex
+for a decoding POVM. Each conditional success is at most Lµ (Tr Ex /D) by filling the largest
+eigenvalues first with diagonal weights in [0, 1]. The same concavity proves (12), attained by
+basis permutations and a projective decoder. This statement concerns classical messages.
+
+The cost of an attempted write
+If µ is Gibbs for a fixed energy H at inverse temperature β, the mean work of ideal isolated
+cyclic drives implementing the permutations satisfies
+                                  X
+                        βEW = K1     D(πx µkµ) = I(X; Y ) + D(PY kµ).                   (13)
+                                           x
+
+The first equality uses entropy preservation. The second expands the logarithm via PY . In
+particular a nontrivial write with the same initial and final Hamiltonian has a positive average
+work bill. Equation (5) uses the changing gate to evade the fixed-Hamiltonian premise.
+The operation class in (12) can be highly nonlocal. Its elementary proof is an application of majorization. The ques-
+tion below is whether one fixed sequence of simple interactions reaches its scaling for an entire accumulating his-
+tory.
+
+Where the Arrow Begins /       Working paper                                             29 December 2026         13
+
+[[page 14]]
+DISTINCTIONS   /   TIME AND RECORDS                                              12   CAPACITY
+
+One contact per bit, every prefix
+Let the material consist of n signs s, and u be uniform. Choose independent uniform sign
+masks v1 , v2 , . . . once as part of the device. A bit xj either leaves the material alone or
+multiplies it componentwise by vj . After t contacts the observed pattern is
+
+                                                Y
+                                                t
+                                                   x
+                                           Y =s   vj j .
+                                                 j=1
+
+To decode a word of known length, undo each candidate product and choose a pattern of
+maximal µ-likelihood. The computation may be expensive. A physical gate can have bounded
+depth across spins if one assumes parallel access to the input at every spin.
+Theorem 6. Set K = 2T , Z(s) = log[µ(s)/u(s)]. For every c > 0 a fixed sequence of T
+masks exists for which the probability of correct decoding of every prefix, uniformly over the
+input, satisfies
+
+      Pµ {Z ≥ log K + c} − e−c ≤ Pall ≤ Lµ (1/K) ≤ Pµ {Z ≥ log K − c} + e−c .              (14)
+
+The upper bounds apply to average success over uniform words or worst-word success, with
+the first upper bound using just the last read.
+Proof. For a given s, each nonzero difference word multiplies it by a uniform mask in the
+design ensemble. The uniform mass of patterns of likelihood at least µ(s) is at most e−Z(s) .
+A union bound covers all K − 1 competitors. Every shorter difference word extends by zeros.
+The event of strict success therefore works for all prefixes and all true inputs, even adaptive
+ones. Average and fix one design. Conversely a set of uniform mass 1/K lying below the
+lower threshold in (14) contributes at most e−c , with fractional points allowed.            □
+
+  The proof also bounds the mean failure of random designs. When the lower bound tends
+  to one, almost every random design succeeds in probability over the material. No search
+  for a favorable code is needed. A decoder still needs the interactions and the elapsed
+  prefix length.
+
+Where the Arrow Begins /   Working paper                                29 December 2026     14
+
+[[page 15]]
+DISTINCTIONS   /   TIME AND RECORDS                                                             13   CAPACITY
+
+A history that carries its own length
+Telling a decoder which prefix to read can smuggle a clock into the experiment. One
+extra binary coordinate removes the need to supply the current age.
+Associate to each word of length t ≤ T the binary vector
+
+                       c(x) = (x1 , . . . , xt , 1, 0, . . . , 0) ⊕ e1 ∈ {0, 1}T +1 .
+
+The empty word maps to zero. Removing the fixed offset, the last one marks the end even
+for a word of all zeros. The codes for all possible prefixes are distinct. Extending by bit xj
+changes the mask by exactly
+                                           1⊕x
+                                          vj j vj+1 .                                     (15)
+For a single decoder over every age and every word there are at most 2T +1 − 1 distinct
+nonzero differences. Thus the lower bound in (14) holds with K = 2T +1 . This includes a
+reliable empty-state test. The upper bound using the last read still holds with K = 2T . For
+uniform sampling over the set of all distinct prefixes, (12) uses K = 2T +1 − 1.
+
+Where are the instructions?
+Place the two masks for step j at edge j of a path. The current edge supplies the interaction.
+The reader knows the family of edge masks but receives neither the current vertex nor a timer.
+No counter increments outside the memory. The finite path and the terminal convention are
+designed. The observer can infer how much has been written but cannot infer an absolute
+temporal direction from this code.
+
+An obstruction that holds for any design
+For the data-only experiment with a fair T -bit word, Fano’s inequality and entropy preserva-
+tion give
+                        (1 − ϵ)T log 2 − h(ϵ) ≤ I(X; Y ) ≤ D(µku).
+This mean budget can be much too generous. The probability of finding enough usable bias
+in a particular sample is what governs (14). The next example exhibits a regime in which
+the mean grows without bound and still overestimates the reliable length by an unbounded
+factor.
+
+Where the Arrow Begins /   Working paper                                                29 December 2026   15
+
+[[page 16]]
+DISTINCTIONS   /   TIME AND RECORDS                                               14   CAPACITY
+
+The same register can write in both directions
+Put static fair independent labels Xj on the path edges. A particle traverses a periodic
+sequence of vertices
+                              0, 1, . . . , T − 1, T, T − 1, . . . , 1.
+Equivalently its phase l belongs to a cycle of length 2T , with vertex t(l) = min(l, 2T − l) for
+representatives 0 ≤ l < 2T . Crossing an edge in either direction applies (15). Each operation
+is its own inverse. Write Vt (X) for the cumulative sign mask at vertex t.
+Proposition 7. The joint law
+                                                  1
+                               P (l, X, Y ) =         µ V t(l) (X)Y                         (16)
+                                                2T 2T
+is stationary, has full support if µ does, and is invariant under reversal l 7→ −l leaving X, Y
+fixed. Conditional on vertex zero, the same sample can accurately record arbitrary prefixes
+along either direction of time with the bound of §13.
+Proof. The change of coordinates s = Vt(l) (X)Y reduces the dynamics to a cycle shift with
+fixed s, X. Reflection inverts that shift. At zero the mask is the identity and X is independent
+of Y . The two outward histories both realize (15) in increasing edge order. Before the first
+crossing of edge j its label is absent from the prefix and can be changed independently. On
+return, crossing the same unchanged edge erases its contribution.                             □
+
+What was paid in advance?
+In the stationary sample the turning point has probability 1/(2T ). Counting it as a selected
+preparation costs log(2T ) nats. The conditional material contributes its own nonuniformity
+relative to uniform counting. The effective energy − log µ(Vt (X)Y ) can depend on every
+previous label. This is the long-range price identified by (11). Coupling the particle only at
+the current edge during the update does not make the stationary measure a local Gibbs law.
+
+  The length is a physical reading of the register. At an interior vertex it says the same
+  thing on the way out and the way back. A visible age and a choice of the sign of time are
+  inequivalent observables.
+
+Where the Arrow Begins /   Working paper                                 29 December 2026     16
+
+[[page 17]]
+DISTINCTIONS      /   TIME AND RECORDS                                                         15   CAPACITY
+
+A thermal transition in recoverable history
+Use a zero-field Curie–Weiss magnet. Each spin is fair for every finite n. For b ≥ 0 define
+                           X
+                           n
+                                                     2                             2
+                      M=         si ,   µn,b = u ebM /(2n) /Zn ,     Zn = Eu ebM /(2n) .
+                           i=1
+
+The decoder chooses the candidate of greatest absolute magnetization after undoing its mask.
+A global reversal of all signs makes no difference. The initial orientation of the magnet is
+never supplied.
+Theorem 8. For the history with internal length from §13, the following limits are attainable
+by fixed masks, and the converses apply to arbitrary conditional permutations at the last read.
+Disordered phase. For fixed 0 ≤ b < 1, even one bit has limiting optimal success at most
+                                            √
+                                        2Φ(− 1 − b Φ−1 (3/4)) < 1.
+
+This value is attained in the single known-length binary experiment. Φ is the standard normal
+distribution function.
+                                      √                                √
+Critical window. Let b = 1 + λ/ n with fixed real λ, and T log 2/ n → c ∈ [0, ∞). The
+optimal probability of a completely correct history, including its length and all intermediate
+reads, tends to
+                     P (Wλ2 /2 > c) ,    fλ (w) = Cλ exp(λw2 /2 − w4 /12).                (17)
+Here fλ is the density of Wλ . Reliable storage with error tending to zero is possible exactly
+          √
+for T = o( n).
+Ordered phase. At fixed b > 1, let m > 0 solve m = tanh(bm) and I(m) = log 2 − h((1 +
+m)/2). The success tends to one below the rate T log 2/n = I(m) by a fixed margin and to
+                                    √
+zero above it. The transition on the n scale is given in §17.
+The Curie--Weiss limit laws and information-spectrum method have established precedents. The operational task
+here demands one incremental contact rule and a decoder that recognizes the empty state, every length and every
+history.
+
+Where the Arrow Begins /      Working paper                                            29 December 2026     17
+
+[[page 18]]
+DISTINCTIONS     /   TIME AND RECORDS                                                     16   CAPACITY
+
+Proof of the critical law
+For b > 0 introduce a real variable z with density proportional to exp[nFb (z)], where
+
+                                    Fb (z) = log cosh z − z 2 /(2b).
+
+Conditional on z, spins are iid with mean tanh z. Completing the square in the Gaussian
+integral gives this mixture exactly, including
+                                        p      Z
+                                 Zn = n/(2πb) enFb (z) dz.
+
+              √
+For b = 1 + λ/ n, scale z = n−1/4 w. Then
+
+                                 nFb (n−1/4 w) −→ λw2 /2 − w4 /12.
+
+Near zero the exponent is bounded above by Cw2 − c0 w4 , with c0 > 0, by Taylor’s theorem.
+On any fixed annulus away from zero F1 < 0 by tanh z < z for z > 0, and outside a large
+interval the negative quadratic dominates uniformly. These estimates give convergence of all
+fixed polynomial moments and log Zn = 14 log n + O(1).
+Conditional spin fluctuations have variance at most n. Since n1/4 tanh z has the same limit
+as n1/4 z, it follows that M/n3/4 ⇒ Wλ . The information in a sample relative to uniform
+counting is                                     2
+                         log(µn,b /u)   b M         log Zn
+                             √        =           −   √    ⇒ Wλ2 /2.
+                               n        2 n3/4          n
+Take the slack in (14) to be n1/4 , including the extra coordinate in the lower bound. Both
+thresholds approach the same continuity point. This proves (17). Tightness handles c = ∞ by
+the upper bound. A subsequence bounded away from zero in scaled length has nonvanishing
+error. Conversely at c = 0 there is no atom at zero.                                                    □
+                                    √
+The mean relative entropy divided by n tends to EWλ /2. Uniform integrability follows from the mixture mo-
+                                                    2
+                                                                                                √
+ment bounds and the bounded fourth central moments of sums of independent signs after scaling by n.
+
+Where the Arrow Begins /    Working paper                                        29 December 2026      18
+
+[[page 19]]
+DISTINCTIONS   /   TIME AND RECORDS                                               17   CAPACITY
+
+Away from the transition
+Warm material
+                   √
+For 0 < b < 1, M/ n under the uniform reference tends to a standard Gaussian. Reweighting
+by exp(bM 2 /2n) gives the Gaussian of variance (1−b)−1 . This passage is justified by the bound
+            √
+Pu (|M | > y n) ≤ 2e−y /2 , also with any fixed polynomial weight. Thus Zn → (1 − b)−1/2 and
+                        2
+
+                                                b
+                            D(µn,b ku) → 2 1
+                                                    + log(1 − b) .
+                                               1−b
+                                                                 √
+The top half of the uniform counting volume is selected by |M |/ n above a threshold tending
+to Φ−1 (3/4). The limiting Gaussian has no mass at that boundary. Equation (12) gives the
+binary formula. For b = 0 the answer is exactly one half.
+
+Cold material and the width of the transition
+For b > 1, the exponent for M/n = y is nGb (y) with Gb (y) = by 2 /2 − I(y). The positive
+stationary equation by = atanh y has exactly one solution m ∈ (0, 1) because atanh(y)/y
+increases from one to infinity. The only maxima are ±m, and
+
+                             σ 2 = −1/G′′b (m) = [(1 − m2 )−1 − b]−1 .
+
+Stirling’s formula gives a smooth positive prefactor times n−1/2 near each maximum. Outside
+these neighborhoods the entropy bound on binomial coefficients gives an exponentially small
+relative contribution. Within them Taylor expansion, dominated by a Gaussian in the scaled
+                                                   √
+displacement, gives log Zn = nGb (m) + O(1) and n(|M |/n − m) ⇒ N (0, σ 2 ).
+                             √
+Hence [log(µn,b /u) − nI(m)]/ n tends to a centered Gaussian of standard deviation bmσ. For
+                     √       √
+T log 2 = nI(m) + s n + o( n), (14) gives
+                                     opt
+                                    Pall −→ Φ(−s/(bmσ)).                                    (18)
+
+This also proves the fixed-margin conclusions by tightness.                                   □
+
+Where the Arrow Begins /   Working paper                                 29 December 2026     19
+
+[[page 20]]
+DISTINCTIONS      /   TIME AND RECORDS                                                            18   CAPACITY
+
+How many observers can read one bit?
+A single joint decoder might access the entire magnet. Split the same material into
+disjoint fragments and ask each fragment to infer one common bit with no commu-
+nication.
+At zero input perform no action. At one input flip half the spins in every fragment. A reader
+receives 2m0 spins, split evenly into groups with sums U, V . Under either hypothesis the
+likelihood is the integral of exp[z(U ± V )]/ cosh2m0 z against the symmetric mixture of §16,
+up to a common constant. It increases with |U ± V |. Thus the optimal equal-prior decision
+compares the signs of the two sums, randomizing ties.
+Given z, let e(z) be the probability that a majority of m0 spins misreads the sign of z, counting
+a tie by half. The exact one-reader error for either input is
+
+                                           d(z) = 2e(z)(1 − e(z)).
+
+Disjoint readers have independent errors conditional on z and the label if they use independent
+fair tie decisions. Their unconditional errors can be strongly correlated.
+                                              √
+Theorem 9. In the critical window, if 2m0 / n → ℓ ∈ (0, ∞) then the one-reader error tends
+to
+                                                       p
+                              E[2Φ(a)Φ(−a)],       a = ℓ/2|Wλ |.
+               √                                       √
+For 2m0 = o( n) the error tends to 1/2. For 2m0   n it tends to zero.
+Proof. Conditional on z = n−1/4 w, apply the binomial central limit theorem to each half. The
+                             √
+standardized displacement is m0 sinh |z|. For bounded fragment size use direct convergence
+to fair spins. For diverging standardized displacement use the variance bound. Integrate
+using the dominated scaling in §16.                                                        □
+A compact reader accessing O(td ) spins in t local signal steps needs at least order n1/(2d) steps for nonvanishing
+advantage in this experiment. This is a lower bound from the accessible volume given a signal cone. The mean-field
+magnet does not itself enforce finite propagation speed.
+
+Where the Arrow Begins /       Working paper                                           29 December 2026         20
+
+[[page 21]]
+DISTINCTIONS   /   TIME AND RECORDS                                                19   CAPACITY
+
+Every reader right on the same trial
+Use R disjoint fragments each of size 2m0 = 2bn/(2R)c. Here R counts readers only. Give
+each the preceding decision rule. This is a joint reliability calculation for that rule, with no
+claim of optimality over coordinated strategies.
+                                       √
+Theorem 10. If R → ∞ and R log R/ n → c ∈ [0, ∞] then
+
+                                E[(1 − d(z))R ] −→ P (Wλ2 > 4c).                             (19)
+
+Thus for this architecture a common bit survives every read with vanishing total error precisely
+                   √
+when R log R = o( n), including bounded R.
+Proof. Fix w 6= 0 and z = n−1/4 w. When 0 < c < ∞, m0 z 2 ∼ w2 log R/(2c). For z > 0
+compare the lower binomial tail to the fair law of the sum S of m0 signs. Its likelihood ratio
+                                                                                   √
+is ezS /(cosh z)m0 . The Chernoff upper bound is (cosh z)−m0 . Restricting to − m0 ≤ S < 0
+                            √
+gives the lower bound c1 e−z m0 (cosh z)−m0 for a fixed c1 > 0 by the fair central limit theorem.
+Reflection handles z < 0. Hence
+
+                                  log d(z)/ log R → −w2 /(4c).
+
+The conditional probability of no errors tends to one or zero according as w2 is greater or less
+than 4c. Equality has zero limiting measure. For c = 0 the same upper bound gives Rd → 0.
+For c = ∞ the lower bound gives Rd → ∞ whenever m0 → ∞, and bounded groups retain
+nonzero error. Integrating proves (19).                                                       □
+
+  The random field that makes agreement possible is also the source of common failures.
+  Replacing the conditional error by its mean before taking the Rth power gives the wrong
+  answer. Agreement with one another is weaker still than agreement with the input.
+
+Where the Arrow Begins /   Working paper                                  29 December 2026     21
+
+[[page 22]]
+DISTINCTIONS                        /   TIME AND RECORDS                                                           20    CAPACITY
+
+What the finite systems actually do
+                                                                                           √
+At b = 1, W04 /12 has the gamma law with shape 1/4 and unit rate. For a word of T ∼ s n
+bits, (17) gives the upper gamma tail at (s log 2)2 /3. The coefficients s for limiting success
+50%, 90% and 99% are approximately 0.52221, 0.02053 and 0.0002053. These are asymptotic
+coefficients. A fraction of a bit is not an available message.
+                                    All prefixes of one word                               All readers of one bit
+                         1.0                                               1.0
+                                                                  256                                                         1,024
+                                                                  4,096                                                       16,384
+                         0.8                                      65,536   0.8                                                262,144
+                                                                  Limit                                                       Limit
+Probability of success
+
+                         0.6                                               0.6
+
+                         0.4                                               0.4
+
+                         0.2                                               0.2
+
+                         0.0                                               0.0
+                            0.0   0.5     1.0      1.5      2.0     2.5       0.0   0.2    0.4   0.6   0.8   1.0        1.2      1.4
+                                         Word length T/ n                                 Number of readers RlogR/ n
+
+Left, solid curves are optimal final success from (12). Dotted curves are rigorous ensemble lower bounds for every
+known-age prefix. Right, the integral in (19) by quadrature, before taking its limit. Legend numbers are spin counts.
+Convergence of the simultaneous-reader test is especially slow.
+
+A point with a tight finite bracket
+At n = 1,048,576, T = 1,024, the computed lower and upper estimates for known-age histories
+are 0.32473 and 0.32517. The limit is 0.32347. For the lower estimate, sum over the exact
+magnetization histogram with conditional failure bounded by
+
+                                                     min{1, (2T − 1)Pu (|M ′ | ≥ |M |)}.
+
+Here M ′ is the uniform competitor magnetization. For the self-timed bound replace T by
+T + 1 in this expression. At n = 65,536 the joint success of 8, 32 and 128 readers is about
+0.7424, 0.3349 and 0.00274.
+The numerical values use double precision, with log-domain counting and one-dimensional adaptive quadrature.
+The probability inequalities are analytic. The computations are reproducible approximations, not interval certifi-
+cates.
+
+Where the Arrow Begins /                        Working paper                                          29 December 2026                 22
+
+[[page 23]]
+DISTINCTIONS     /   TIME AND RECORDS                                                  21   MAINTENANCE
+
+The cost of preserving a common past
+Take a finite product space with uniform reference u, reversible permutation U and J-even
+launch law ν. Suppose k disjoint readers with fixed J-even outputs each decode age t and the
+same word Wt exactly under U t ν for 0 ≤ t ≤ T . Put ht = H(Wt ), m0 = mT = 1 and mt = 2
+otherwise.
+Theorem 11. The initial nonuniformity must satisfy
+                                                                            !
+                                                    X
+                                                    T
+                                                             1/k
+                               D(νku) ≥ k log              mt e(k−1)ht /k       .                      (20)
+                                                     t=0
+
+One may take mT = 2 for T > 0 if the two endpoint laws at ±T have disjoint support.
+Proof. Mix ages with any law q, using both signs equiprobably when mt = 2 and the positive
+sign otherwise. For either sign the word and age have the same joint law by reversal. Distinct
+ages have disjoint supports. At an interior age, the full state distinguishes signs because one
+more update produces age t + 1 or t − 1. The mixture ω thus satisfies
+
+                               D(νku) = D(ωku) + H(q) + Eq log mt .
+
+The relative entropy of ω against the product reference dominates the total correlation of the
+reader outputs, by data processing and the product structure. Since the outputs coincide this
+is exactly (k − 1)(H(q) + Eq ht ). Optimize over q with the log-sum-exp identity.           □
+For one reader this already costs log(2T ) at T ≥ 1. The phase cycle in (16) spends exactly this
+much on selecting its turning point. For multiple readers preserving a length-T fair binary
+word, (20) costs at least (k − 1)T log 2. At a single time with word error at most ϵ per reader,
+the same total correlation argument using H(W    ci | W ) and H(W | Wci ) bounds the loss by at
+most 2k[h(ϵ) + ϵT log 2] for ϵ ≤ 1/2.
+Full support at launch prevents an exact nonconstant age. The approximate and exact statements must be kept
+separate.
+
+Where the Arrow Begins /     Working paper                                          29 December 2026     23
+
+[[page 24]]
+DISTINCTIONS   /   TIME AND RECORDS                                           22   MAINTENANCE
+
+Which part of this price is unavoidable?
+The bound in (20) can be approached without overhead in an engineered finite sys-
+tem. It also explains why a display that refreshes in place can be much cheaper than
+an archive.
+Let d = bk0 with integer b0 ≥ 2 and take independent uniform letters, so ht = t log d. Choose
+a large even integer a. Each local reader has a cell of size Nt for each possible length-t word,
+                                                                           P
+where Nt is abT0 −t mt rounded up to even. The local dimension is D = t dt Nt .
+                     1/k
+
+At age zero take all N0k = ak dT joint points, labeled by a full word and an auxiliary index
+in [ak ]. Each initiates one cycle. For a common prefix of length t, the reader product cell
+has room for mt ak dT −t points, one per compatible full word, index and sign. At interior
+ages choose the sign points as pairs under a local involution that swaps entries within each
+nonzero-age cell and fixes age zero.
+At T use mT = 1 and choose the involution to fix the entire age-T cells as well. The cycles
+are 0, +1, . . . , +T, −(T − 1), . . . , −1 with matching word and index. Leave all unused points
+stationary. The selected cycles are closed under the involution, so the resulting permutation
+reverses exactly. Launch uniformly on the age-zero product. Then
+                                                            X 1/k
+                         D(νku) = k log(D/N0 ) −→ k log         mt dt(k−1)/k .
+                                                           t
+
+This proves sharpness in this family. The construction uses extensive hidden instructions and
+does not optimize locality.
+
+A different service
+For a changing display, take a cyclic tape of independent uniform letters and k − 1 follower
+cells equal to its first symbol. Subtract that symbol from every follower modulo d, shift the
+tape, then add the new first symbol. The update is reversible. All displays agree forever at
+initial cost (k − 1) log d. Earlier displayed symbols need not be available from the display.
+Recirculating a tape supplies no new independent randomness after one lap.
+
+Where the Arrow Begins /   Working paper                                  29 December 2026    24
+
+[[page 25]]
+DISTINCTIONS   /   TIME AND RECORDS                                                23   GRAVITY
+
+The parent branch changes the target
+The new handoff, Gravity to the thermodynamics branch, asks whether an autonomous
+observer can form records while concealing which subsystem paid for them. This is
+a precise condition on an entire escaping history.
+In The Price of a Lost Record, §§3–6, a returned unitary W on n slots contributes a comparison
+charge proportional to n − < Tr W . A weak binary route record has Holevo information
+
+                                   ξ2
+                                      (1 − < Tr W/n) + O(ξ 4 ).
+                                   4
+Distinct challengeable junctions can make that charge extensive in the route length. The
+parent explicitly excludes counting the same report many times. It also reports four interval-
+certified local solutions on a 23-site system. Those certificates concern specified finite equa-
+tions. I have read the handoff and manuscript, without independently rerunning the interval
+proofs.
+The proposed gravitational and matter contributions depend on common settings z. Denote
+the full signed scalar by S(z). Protect superpositions of z and z + hv against leakage in K
+independent report cycles as
+
+                             h → 0,        Kh2 → ∞,       Kh4 → 0.                          (21)
+
+The parent shows that a clean binary report of probability affine in S tests Dv S = 0. A
+stationary point can be a saddle. If separate records escape, a variation canceling in the total
+can still be detected.
+
+The two tasks answered here
+We give a trajectory criterion for precisely this failure, including timing information. We then
+build an exact physical register for additive angles and a finite-alphabet implementation of the
+parent’s residual penalty. For black-box coherent returns we give an approximate construction
+with a controlled error in the joint limit (21).
+
+  A local update can implement a specified score. Nothing in the construction forces nature
+  to choose that score. The sign, coupling strength, isolation of the comparison route and
+  computational access to the terms remain physical hypotheses.
+
+Where the Arrow Begins /   Working paper                                 29 December 2026     25
+
+[[page 26]]
+DISTINCTIONS      /   TIME AND RECORDS                                                             24   GRAVITY
+
+When a whole trajectory tells only one story
+Suppose a finite escaping trajectory Y = (Y1 , . . . , YL ), including silence, delays, labels and
+termination, has a positive C 2 law on a fixed finite support. Pad stopped paths with deter-
+ministic symbols. For each reachable prefix a and possible next symbol b put
+
+                                  sa,b = ∇ log Pz (b | a),        g = ∇S(z).
+
+Theorem 12. The trajectory Fisher matrix satisfies
+                        X                                \
+                  F =      Pz (a, b) sa,b s⊤
+                                           a,b , ker F =   ker s⊤
+                                                                a,b .                                       (22)
+                                  a,b                                    a,b
+
+Here Pz (a, b) is the prefix probability. At g 6= 0, exact first-order sensitivity only to the total,
+with some sensitivity retained, holds iff F = cgg ⊤ for c > 0. Equivalently every conditional
+score is parallel to g and at least one is nonzero. At g = 0 one needs F = 0.
+Proof. The full score is the sum of conditional scores. Each increment has conditional mean
+zero, so the cross terms vanish. Every remaining term is positive semidefinite with positive
+weight, proving the kernel statement and the equivalence.                                 □
+On a regular neighborhood this criterion at all points implies that the path law depends
+locally only on S. Indeed use S as one coordinate and hold it fixed. All transverse derivatives
+vanish. Global dependence requires connected level sets or a check across their components.
+Rank one alone can track the wrong scalar.
+
+Consequences for coherent protection
+                                         P p
+For the classical trajectory affinity B = y Pz (y)Pz+hv (y), one has 1 − B = h2 v ⊤ F v/8 +
+o(h2 ). If v ∈ ker F the deficit is O(h4 ) by Taylor expansion of each square root. The
+parent’s fidelity proof applies to the complete transcript. Sufficiency requires control over
+other escaping phases and purifications. We treat those explicitly below.
+Changing supports, singular amplitudes and nonregular statistical models require separate tests. An endpoint Fish-
+er matrix does not certify the intermediate emissions.
+
+Where the Arrow Begins /       Working paper                                           29 December 2026        26
+
+[[page 27]]
+DISTINCTIONS      /   TIME AND RECORDS                                                             25   GRAVITY
+
+The first public record has a causal constraint
+Corollary 13. Take independent local settings zi in a finite-speed circuit. Assume the initial
+apparatus is independent of them and their only influences enter at their own sites. Suppose
+at a regular point that all public records together obey (22) with F = cgg ⊤ . Any first-order
+informative public marginal must have in its past cone every site at which ∂i S 6= 0.
+Proof. The score of a marginal is the conditional mean of the full score and is therefore parallel
+to g. Outside the cone the partial derivative of its probability must be zero by locality. A
+single missing nonzero component forces the entire marginal score to vanish.                    □
+With signal speed v∗ and two active sites at distance D, a single informative report cannot
+arrive before D/(2v∗ ) after simultaneous independent interventions. For an extended support
+the bound is its minimum covering radius divided by v∗ . For an informative joint correlation
+use the union of the past cones. Individual shares can be completely uninformative. The
+conclusion concerns the party who actually has access to the information.
+
+A small leak can dominate a large cancellation
+Let a flag independent of z reveal a private partial score with probability δ. Otherwise
+release only a valid pooled report. If the private experiment has positive directional Fisher
+information f along Dv S = 0, the full directional information is δf . For fixed regular channels
+the accumulated affinity vanishes when Kδh2 → ∞. The leak becomes negligible for this
+statistical test when Kδh2 → 0. An unflagged mixture requires its own calculation.
+
+  A counterexample uses two probabilities 1/2+x and 1/2−x. Their average never changes.
+  A revealed fair route has information 1/(1/4−x2 ) about x. Revealing the route with small
+  fixed probability still destroys protection in the limit (21).
+
+Initial correlations that encode the settings in advance can defeat the cone argument. This is why the independent
+replacement test of §§1 and 6 matters for the gravity program.
+
+Where the Arrow Begins /       Working paper                                           29 December 2026        27
+
+[[page 28]]
+DISTINCTIONS   /   TIME AND RECORDS                                                 26   GRAVITY
+
+A thermal pair that publishes only the total
+         P
+Let S = i si and θ = θ0 + αS, with α 6= 0 chosen so |θ| < π/4 on the patch. Prepare two
+qubits in the ordinary full-rank pair state
+
+                             τη = (I + ηZ ⊗ Z)/4,        0 < η < 1,
+
+where X, Y, Z now denote Pauli matrices. Both qubits separately are maximally mixed.
+A traveling second qubit receives a rotation e−iαsi Y at contribution i, with one fixed offset
+rotation. All these gates commute. The entire output, including any fixed initial purification,
+depends only on θ provided no private work history escapes.
+Theorem 14. Reading Z ⊗ X at the end gives
+
+                                                     4η 2 α2 cos2 2θ
+                    p+ = 21 (1 + η sin 2θ),    F =                   ∇S ∇S ⊤ .                (23)
+                                                     1 − η sin 2θ
+                                                           2    2
+
+Even if the whole output and its purification escape, the control coherence factor between
+two settings is exactly cos(θ′ − θ) per pair.
+Proof. Rotate the second Z into Z cos 2θ + X sin 2θ. For the coherence compute Tr[τη (I ⊗
+     ′
+e−i(θ −θ)Y )]. The second marginal is uniform. This computation is independent of the purifi-
+cation and any subsequent common readout isometry.                                        □
+For K independent pairs the factor is cosK (θ′ − θ). Under (21) it tends to one if Dv S = 0, and
+to zero otherwise. The unrecovered reference entanglement fidelity is (1 + cosK (θ′ − θ))/2 for
+the resulting qubit dephasing. The terminal classical probability need only be locally sensitive
+to the total. Its sine shape makes an affine response unnecessary.
+
+  A pair with η = 0 has no public classical signal. A purification can still carry information.
+  Classical invisibility and physical protection are separate requirements. The proof handles
+  both for the stated device.
+
+Where the Arrow Begins /   Working paper                                   29 December 2026     28
+
+[[page 29]]
+DISTINCTIONS      /   TIME AND RECORDS                                                             27    GRAVITY
+
+A positive price for repeated reconstruction
+Use the parent’s four-dimensional periodic word graph. Its averaging operator keeps a site
+with probability 1/2 and moves to each of eight signed primitive neighbors with probability
+1/16. Write Q = I − P and L = 16Q. For a field z with any fixed number of real components,
+
+                           x0 = 0,      xj+1 = P z + Qxj ,          z − xm = Qm z.
+
+The positive penalty is Em = kQm zk22 . The proposed total in the parent is Sλ = SC −
+λEm /2. A binary sign of mean εr has relative entropy ε2 r2 /2 + O(ε4 r4 ) against a fair sign.
+Summing with r = (Qm z)x gives a positive information coefficient. Physically publishing
+those individual signs would generally violate (22).
+
+Direct evaluation without intermediate reports
+For fixed m, self-adjointness gives the exact identity
+                                          X
+                                   Em =      (Q2m )xy zx · zy .                                              (24)
+                                                  x,y
+
+The range is at most 2m. A predetermined tour can apply a rotation per nonzero pair and
+component, with coefficients from (24) and the sign in Sλ . The update requires access to both
+values for each gate, or reversible transport of one to the other. Route and dwell times are
+independent of z. Retrace each transport. The angles add before any public output. No one
+needs to store the sequence x1 , . . . , xm .
+
+What this costs
+The number of offsets is bounded by (4m+1)4 in four dimensions. With fixed-range swaps and
+bounded payload dimension the local work per site is bounded at fixed m and precision, while
+the sequential tour time can grow with volume. Real-valued product rotations require analog
+interaction access. A finite-alphabet alternative on the next page implements the residual
+itself with initially unknown work registers.
+This evaluates the penalty under a supplied rule. It assumes contact with z as well as the averages. Inverting P to
+reconstruct residual data from P z alone can be impossible if P has a kernel.
+
+Where the Arrow Begins /       Working paper                                           29 December 2026         29
+
+[[page 30]]
+DISTINCTIONS       /   TIME AND RECORDS                                                              28   GRAVITY
+
+An exact calculation with unknown scratch
+Take settings on a finite numerical grid, zx,i = ax,i /D with integer |ax,i | ≤ A and positive
+integer D. Let r = Lm a entrywise by component. The signed integer stencil L has center
+weight 8 and eight neighbor weights −1. It can be applied repeatedly by expanding walks,
+without storing any intermediate value. Use one scratch register d of modulus M0 in an
+arbitrary state at the chosen entry.
+Theorem 15. Assume reversible modular additions of the stencil terms and rotations con-
+trolled by the residue held in the register. There is a circuit returning the scratch exactly and
+applying the angle 4πr2 /M0 to the traveling qubit, modulo 2π. The scratch may be entangled
+with an inaccessible reference.
+Proof. For f (d) = 2πd2 /M0 apply three rotations about Y with total angle
+
+                         f (d + r) + f (d − r) − 2f (d) ≡ 4πr2 /M0            (mod 2π).                        (25)
+
+Obtain each offset by adding r or −r modulo M0 and undo it immediately after the controlled
+rotation. The square is well defined modulo M0 and the linear terms cancel. The total unitary
+on scratch and probe is the identity on scratch tensored with the desired rotation for every
+basis value, hence for every state by linearity.                                           □
+Summing all entries gives 4πD2 162m Em /M0 . Reversing rotation signs realizes a negative
+coefficient. A rational multiple is realized by changing the period and integer repetitions.
+General coefficients require a compatible choice of overall gain, analog access as in (24), or
+approximation. A nonlinear periodic reading of an extensive angle can alias total values.
+Operation on a known local patch with a calibrated offset avoids this, or one can enlarge the
+modulus.
+The exact implementation is for a specified digital field. It alone does not justify derivatives with respect to real
+settings. In particular rounding a continuous parameter before taking h → 0 can make every apparent derivative
+vanish.
+
+Where the Arrow Begins /       Working paper                                             29 December 2026         30
+
+[[page 31]]
+DISTINCTIONS   /   TIME AND RECORDS                                              29   GRAVITY
+
+A return without a clean payload
+The geometric contribution is harder. A device may have access to a controlled uni-
+tary traversal and its inverse, yet have no gate whose angle is its trace. A symmetry
+average supplies that angle in a controlled limit.
+Let W (z) be a smooth unitary on n payload slots. On a probe qubit and payload form the
+Hermitian involution
+                                   !
+                            0 W
+                   XW =      †
+                                     = diag(W, I)(X ⊗ I) diag(W † , I).
+                           W     0
+
+Thus its small rotations use a traversal and inverse around a fixed qubit rotation. Conjugate
+by a fixed qubit basis change B with BXB † = Y . Call the result H. Let Vjk be all n2 cyclic
+shifts composed with diagonal Fourier phases. For a = 0, 1 form
+
+                                Hajk = (Y a ⊗ Vjk )H(Y a ⊗ Vjk )† .
+
+Theorem 16. The arithmetic mean of these generators is
+                                            < Tr W
+                                      H=           Y ⊗ I.                                 (26)
+                                               n
+A symmetric product of their small rotations, repeated B0 times with total duration τ , con-
+verges in operator norm and in first derivatives to e−iτ H with error O(B0−2 ) on any fixed
+smooth compact parameter patch.
+Proof. The phase average kills off-diagonal payload entries and the shift average replaces the
+diagonal by its mean. Before the qubit basis change, the resulting qubit matrix has upper
+off-diagonal entry Tr W/n. Averaging about Y after the basis change keeps exactly its real
+component along Y . For the product estimate see §30.                                       □
+
+  The average is over generators in a coherent pulse sequence. Sampling a random con-
+  jugation and logging the choice creates a different channel. The limiting operator acts
+  trivially on the payload, even when the initial payload is correlated with a reference.
+
+Where the Arrow Begins /   Working paper                               29 December 2026     31
+
+[[page 32]]
+DISTINCTIONS      /   TIME AND RECORDS                                                                30       GRAVITY
+
+How clean must the return be?
+List the N = 2n2 conjugate generators as Hj . For one step of duration d = τ /B0 apply
+
+                                            Y
+                                            N                        Y
+                                                                     1
+                                                      −idHj /(2N )
+                                  F (d) =         e                        e−idHj /(2N ) .
+                                            j=1                      j=N
+
+                                                                                                           2
+The linear coefficient is −iH. Since F (−d)F (d) = I, its quadratic coefficient is −H /2. The
+local difference from e−idH and its first parameter derivative are O(|d|3 ) by the product series
+and bounded first derivatives. Telescoping B0 factors proves the estimate in §29. When
+differentiating the telescoping sum, a partial product has derivative norm at most CB0 |d|,
+which stays bounded. The constants here concern a fixed apparatus and duration.
+
+Joint weak-variation limit
+Combine finitely many such blocks and exact matter and residual rotations. Write U for the
+ideal output unitary and UB for its implementation with B = B0 subdivisions. If Dv S = 0,
+the ideal change is O(h2 ), so
+
+                               kUB (z + hv) − UB (z)k ≤ C(h2 + |h|B −2 ).
+
+For any fixed initial purification the overlap magnitude of the two outputs is at least one
+minus half the square of this bound. Thus K fresh trials retain asymptotically unit coherence
+magnitude when
+                                 Kh4 → 0,      Kh2 /B 4 → 0.                             (27)
+A known relative phase may require a compensating control rotation. For nonstationary di-
+rections the terminal probabilities retain a nonzero derivative for large B by first-derivative
+convergence and (23), so the classical transcript alone suffices to distinguish them when
+Kh2 → ∞.
+For example K   |h|−3 and B   |h|−1/2 work. There are O(n2 B) controlled traversals per return term and
+trial. The construction does not meet a one-traversal budget. It gives no uniform bound as the graph, duration and
+number of contributions grow.
+
+Where the Arrow Begins /       Working paper                                                 29 December 2026       32
+
+[[page 33]]
+DISTINCTIONS       /   TIME AND RECORDS                                                                31   GRAVITY
+
+A finite autonomous stream of reports
+Package the rotations, transports and reversible arithmetic into one static rule. A
+stream can then form in an oriented interval, with the reverse interval cleaning the
+same material.
+For finite settings and resources compile a list of gates G1 , . . . , GL including K trials. Let
+Vt = Gt · · · G1 with V0 = I. Carry a gate position l on the reflected cycle of §14, now of length
+2L. Set                       X
+                          V=      |lihl| ⊗ Vt(l) ,  U = V(shift ⊗ I)V † .
+                                      l
+
+This applies the next gate on the outward path and the corresponding inverse on the return.
+A localized head can carry the position along the prescribed tour. For a finite local gate
+list, insert nearest-neighbor routing swaps and their inverses where needed. The global clock
+notation specifies the legal one-head sector. A translation-invariant thermal preparation of
+that sector is an additional problem.
+Let σ contain thermal pairs, arbitrary independent scratch and independent payloads across
+trials. The law V(I2L /(2L) ⊗ σ)V † is stationary. Phase reflection inverts the update. This is
+a circuit reversal involution, with no claim of a particular microscopic antiunitary for every
+chosen gate. At phase zero the apparatus is uncorrelated with the settings if prepared so in σ.
+Each finished trial places its thermal pair in a separate output location. No interior register
+is released. Assume recovery or isolation of the private path through each completed trial.
+
+  During the outward interval a reader can collect the ordered output pairs. In the reverse
+  interval the circuit needs them back. A permanently detached archive, a continuously
+  monitored controller or a reservoir that decoheres each gate would change this model.
+  The law can exhibit reliable oriented episodes but does not privilege one of the two
+  directions.
+
+This is an existence construction for fixed finite instructions. It prescribes a reusable apparatus. It does not derive
+the gate list or the availability of inverse traversals from persistence.
+
+Where the Arrow Begins /        Working paper                                              29 December 2026         33
+
+[[page 34]]
+DISTINCTIONS   /   TIME AND RECORDS                                                 32   GRAVITY
+
+What the reservoir must supply
+Preparation and entropy
+At the phase-zero launch of §31 the selection cost against the stationary state is log(2L) nats.
+For a pure selected phase and a product of K thermal pairs, with other finite registers uniform
+and independent, the total deficit against uniform counting is exactly
+
+                               log(2L) + K[log 2 − h((1 + η)/2)].                            (28)
+
+The eigenvalues (1 + η)/4 and (1 − η)/4 both have multiplicity two. The first term is a
+clock preparation. The second is the preexisting correlation of the report material. A unitary
+preserves the total deficit. Exact independent output pairs of this spectrum already require
+the second term by monotonicity under discarding other registers.
+If the price is assessed in the coupled stationary law instead, the pair preparation is included
+in the reference. That law can encode nonlocal setting dependence at later phases. The
+two prices answer different physical questions. Selecting the turning point is even. Selecting
+which side is to be called forward requires an extra orientation convention or a correlated
+odd variable. Exactly picking one of two equally likely disjoint branches costs log 2 in relative
+entropy against their mixture.
+
+Space, time and information
+An integer stencil pass in (25) can be compiled by enumerating at most 9m signed walks
+per component. Transport each required value to the scratch by swaps along the walk and
+undo those swaps, using a predetermined order. This uses O(m9m ) elementary transports
+per entry for fixed local precision, with word-size costs for modular arithmetic. The order is
+deliberately conservative. The linear size of the output archive scales with K. The energy of
+the controller and the cost of synthesizing its instructions are outside this ledger.
+
+  With one trial completed and private registers subsequently released, (25) restores even
+  unknown scratch. Equation (26) restores the payload in the limit at a quantified rate.
+  Both conclusions fail if the trajectory leaks in the middle. A public record of every work
+  step is incompatible with the proposed balance in generic independent directions.
+
+Where the Arrow Begins /   Working paper                                  29 December 2026     34
+
+[[page 35]]
+DISTINCTIONS   /   TIME AND RECORDS                                                33   GRAVITY
+
+A count can reveal every contributor
+A compelling alternative is to drop every label and publish only the number of sites
+reporting success. Even if the hidden labels are perfectly inaccessible, this procedure
+can fail.
+Let independent Bernoulli sites have probabilities 0 < pi (z) < 1 and release only their sum
+C. Partition indices at the working point into groups G with common probability pG . For
+                      P
+each group form uG = i∈G ∇pi .
+Theorem 17. The range of the Fisher matrix of C is exactly span{uG }. In particular with
+the probabilities themselves as independent parameters its rank is the number of distinct
+probability values.
+Proof. Every count has positive probability. A direction v is invisible iff the probability
+generating polynomial has zero directional derivative. Its logarithmic derivative as a rational
+function is
+                                Dv EtC    X (t − 1) v ⊤ uG
+                                        =                    .
+                                 EtC       G
+                                              1 + pG (t − 1)
+The poles 1 − 1/pG are distinct and the numerators do not vanish at their respective poles
+unless v ⊤ uG = 0. Thus the kernel is precisely the common annihilator.                 □
+
+A direct counterexample
+For p1 = 1/2 + x and p2 = 1/2 − x, the count has constant mean one, while the probability
+of two successes is 1/4 − x2 . Away from zero this reveals a canceling change to first order. At
+zero the count loses that first derivative. The distribution still changes at second order.
+When all pi = p at the working point, the conditional pattern given C is uniform among
+subsets of size C. For N sites the Fisher matrix is exactly
+                                         P        P
+                                        ( i ∇pi )( i ∇pi )⊤
+                                  FC =                      .
+                                            N p(1 − p)
+                                   P
+Indeed the count score is (C −N p) i ∇pi /[N p(1−p)]. The formula quantifies the information
+retained at a balanced operating point. It is a statement about the count alone. A route,
+timing tag or purifying environment can increase the observable rank.
+
+Where the Arrow Begins /   Working paper                                 29 December 2026    35
+
+[[page 36]]
+DISTINCTIONS   /   TIME AND RECORDS                                                    34   GRAVITY
+
+A weak signal can separate the two costs
+Take pi = p∗ + εsi (z) for fixed 0 < p∗ < 1, fixed finite N and smooth bounded local terms,
+         P
+with S =    si . The count probability vector has the expansion
+
+                                                                    c − N p∗
+                    Pz = P∗ + εS(z)b + O(ε2 ),      bc = P∗ (c)                  ,
+                                                                  N p∗ (1 − p∗ )
+
+where P∗ is binomial. The expansion holds in first derivatives by polynomial dependence.
+The first-order response in a canceling direction thus has size O(ε2 ) rather than the generic
+O(ε).
+Corollary 18. For K independent repetitions, the count distinguishes any fixed direction
+with Dv S 6= 0 while becoming insensitive to every fixed direction with Dv S = 0 if
+
+                           Kh2 ε2 → ∞,     Kh2 ε4 → 0,   Kh4 ε2 → 0.                             (29)
+
+Proof. At a stationary direction the probability difference is O(hε2 + h2 ε). All probabili-
+ties stay bounded below for fixed N . The single-copy affinity deficit is bounded by a con-
+stant times the squared difference. In a nonstationary direction its leading coefficient is
+(hεDv S)2 /[8N p∗ (1 − p∗ )]. Taking Kth powers proves both claims.                      □
+
+A coherent implementation with fixed passes per trial
+Scale the probe angle in §26 to εS and use just one symmetric sweep per return term in §30
+at duration proportional to ε. Its local error including first derivatives is O(ε3 ). Thus the
+complete purified output difference in a stationary direction is O(|h|ε3 + h2 ε). The same proof
+works with Kh2 ε6 → 0 in place of the middle condition in (29). For example K   |h|−3 and
+ε = |h|1/3 satisfy both versions.
+
+  Simply releasing the count need not clean the underlying quantum records. The coherent
+  implementation uses a single probe to combine the terms before output. Its cost in graph
+  size remains substantial.
+
+Where the Arrow Begins /   Working paper                                      29 December 2026     36
+
+[[page 37]]
+DISTINCTIONS                 /   TIME AND RECORDS                                                                                         35   GRAVITY
+
+Two numerical checks on hidden information
+                                 Hiding the payload                                                                Publishing only a count
+                                                    Operator error                                       100    Total variation
+                                                    Derivative error                                            Canceling variation
+
+                                                                       Directional Fisher information
+                10 2                                                                                    10 2
+Spectral norm
+
+                                                                                                        10 4
+                10 3
+                                                                                                        10 6
+                10 4                                                                                    10 8
+                                                                                                        10 10
+                10 5
+                       100                  101                                                                        10 2            10 1
+                                 Symmetric subdivisions                                                                   Local contrast
+Left, a three-slot unitary with noncommuting conjugations at duration 1.3. Right, a four-site count with unequal
+local contrasts. Every plotted value comes from explicit finite matrix or polynomial operations.
+
+Coherent traversal
+For the return calculation we differentiate every factor analytically and propagate the deriva-
+tive through matrix products. With one symmetric sweep the spectral errors for the uni-
+tary and its derivative are 0.0307 and 0.0486. At 64 subdivisions they are 7.20 × 10−6 and
+1.03 × 10−5 . Halving the single-sweep duration from 0.05 to 0.025 divides the derivative error
+by approximately eight. These are the quadratic subdivision law and cubic weak-pulse law of
+§§30 and 34.
+
+Visible count
+We compute the entire count distribution by convolving Bernoulli polynomials, differen-
+tiate each probability and form the Fisher matrix. Probability settings (0.5, 0.5, 0.5, 0.5),
+(0.3, 0.3, 0.6, 0.6) and (0.1, 0.3, 0.4, 0.5) give ranks one, two and four. At pi = 0.5 + εsi with
+s = (0.4, −0.3, 0.2, −0.1) the two directions are (1, 1, 1, 1)/2 and (1, −1, 1, −1)/2 in s. The
+final halving of contrast divides their information by factors 4.00001 and 16.00007.
+
+Exact discrete controls
+The supplied script checks the modular cancellation (25) on every scratch value for four
+moduli, including repeated wraparound. It verifies (24) with integer stencils on a 3 × 4 × 5 × 6
+torus through five passes. The front script enumerates all 4,096 ring states for three input
+bits, two moving layers and one relative-sign bit per site. It tests all 256 intervention words
+for an eight-site trail at zero defects.
+
+Where the Arrow Begins /                  Working paper                                                                          29 December 2026   37
+
+[[page 38]]
+DISTINCTIONS        /   TIME AND RECORDS                                                             36   RESOLUTION
+
+What if every contribution is too small?
+The parent supplement poses a harder test. A fixed continuum perturbation pro-
+duces tiny rotations at a very large number of contacts. Independent reports lose it.
+Can the material itself collect the signal while forgetting every canceling variation?
+In the parent observer supplement the important scales are N of order R13 available junctions
+and h of order R−7 per rotation. From here on R is the gravitational scale. Use the parent’s
+restricted rotation access, remove the known common baseline and choose the sign basis of
+each rotation. Test a profile v by one parallel layer
+                                                             !
+                                                    XN
+                                 U (v) = exp −ih       v i Zi .
+                                                                 i=1
+
+We consider bounded profiles and allow arbitrary initial states of these N qubits. No interme-
+diate steps or data-dependent workspace enter this layer. The question concerns the entropy
+deficit DN = D(ρkI/2N ) of the probes. Creating correlations and implementing readout may
+be very costly even at small DN .
+
+A more general scaling regime
+            √
+Let h > 0, h N → 0 and hN → ∞. Define
+                                                 1                     Λ
+                                         Λ=          → ∞,                → 0.
+                                                N h2                   N
+An independent fair sign background has accumulated phase variance at most kvk2∞ /Λ. The
+parent’s nominal exponents give Λ = R exactly when N = R13 and h = R−7 . This calculation
+keeps one exposure per factor. Repeated queries on one pure probe are a different resource
+model.
+
+  We derive a family of possible control responses and the least preparation deficit for each.
+  In the scalar case it gives the sharp cost of a detectable aggregate signal. At the optimum
+  every bounded zero-mean contrast disappears, even to a party holding the entire final
+  probe and its purification.
+
+The signal tested here is the mean of the profile or a prespecified projection. Opposite local curvatures can cancel.
+A calibration with zero integral can be invisible by design. This is a test of an operational perturbation, not a detector
+of all gravitational fields.
+
+Where the Arrow Begins /         Working paper                                               29 December 2026          38
+
+[[page 39]]
+DISTINCTIONS   /   TIME AND RECORDS                                                 37   RESOLUTION
+
+A variational law for weak comparisons
+                                                                         P
+Choose bounded vectors fi ∈ Rd of fixed dimension with GN = N −1 i fi fi⊤ → G > 0. Test
+profiles vi = t⊤ fi . For any initial probe, let s have its diagonal distribution pN in the joint
+sign basis. The overlap of two fixed purifications related by the test is precisely
+                                                  ⊤
+                                                                     X
+                       gN (t) = Tr(ρU (v)) = Ee−it XN ,     XN = h       f i si .            (30)
+                                                                           i
+
+Theorem 19. If DN /Λ is bounded, the laws of XN are tight. Every subsequential weak limit
+ν has finite second moment and, along that subsequence,
+                                                    Z
+                             lim inf DN /Λ ≥    1
+                                                2
+                                                        x⊤ G−1 x ν( dx).                          (31)
+
+Conversely every such ν is attained with equality in the limit. Thus at bounded normalized
+cost the possible limiting overlaps are exactly the characteristic functions of finite-second-
+moment laws. The cost is a second moment, including any mean phase.
+
+Lower bound
+               −1/2 P
+                               √                                ⊤
+                        fi si / N . Under uniform signs u, Eu ea Y ≤ e∥a∥ /2 by cosh x ≤ ex /2 .
+                                                                         2                 2
+Write Y = GN
+                √     i
+Integrate a = b Z over standard Gaussian Z ∈ Rd . For 0 < b < 1 this gives Eu eb∥Y ∥ /2 ≤
+                                                                                         2
+
+(1 − b)−d/2 . Dephasing and the entropy variational bound give
+
+                                           bΛ                 d
+                     DN ≥ D(pN ku) ≥          E[XN⊤ G−1
+                                                     N XN ] +   log(1 − b).                       (32)
+                                            2                 2
+Indeed tilt u by the tested exponential and use nonnegative relative entropy against the tilted
+law. Take b = 1−Λ−1 . Uniform second moment bounds give tightness. Truncate the quadratic
+form to bounded continuous functions and then remove the truncation to obtain (31).
+
+Where the Arrow Begins /   Working paper                                       29 December 2026     39
+
+[[page 40]]
+DISTINCTIONS   /   TIME AND RECORDS                                               38   RESOLUTION
+
+How the material attains the bound
+A mixture of almost fair local signs
+Draw a vector x ∼ ν. For now assume bounded support. Conditional on x, choose indepen-
+dent signs with means
+                                                f ⊤ G−1 x
+                                       mi (x) = i N .                                (33)
+                                                   Nh
+These are uniformly small since N h → ∞. Conditional expectation of XN is exactly x and
+the covariance is bounded by GN /Λ in positive matrix order. Thus XN ⇒ ν. Use the mixture
+as a diagonal state, with the latent label integrated out.
+Convexity of relative entropy bounds the cost of the mixture by the mean of the product
+costs. Using I(m) = log 2 − hbin ((1 + m)/2) = m2 /2 + O(m4 ),
+                                 X                             Λ
+                      DN ≤ E x        I(mi (x)) ≤ (1 + o(1))     Eν [x⊤ G−1
+                                                                         N x].
+                                  i
+                                                               2
+
+For unbounded ν, first replace x by zero when kxk > bN with bN → ∞ and bN = o(N h).
+Uniform smallness, convergence and the cost bound still hold by integrability. This proves
+the converse.                                                                           □
+
+The effective variable selected by the material
+                                             P                                        P
+For any bounded profile v let cN (v) = N −1 i vi fi . In this design the phase A = h i vi si has
+conditional mean cN (v)⊤ G−1N x and conditional variance at most kvk∞ /Λ. Hence the response
+                                                                       2
+
+sees precisely these prescribed projections, up to a vanishing error. In particular any bounded
+sequence with cN (v) → 0 acts asymptotically as the identity on the initial purified state in
+vector norm.
+
+  A diagonal probe alone cannot display the phase. Equation (30) concerns coherent con-
+  trol or joint access to a reference. Section 39 supplies a probe-only measurement while
+  retaining the same leading preparation cost. The construction specifies a state. It does
+  not make the physical preparation of its correlations free.
+
+Where the Arrow Begins /   Working paper                                     29 December 2026   40
+
+[[page 41]]
+DISTINCTIONS       /   TIME AND RECORDS                                                         39   RESOLUTION
+
+The sharp price of a visible difference
+Take fi = 1. Compare no change with the uniform profile vi = 1. Let dN be the trace distance
+between the two resulting probe states, with the convention 21 k · k1 . The optimal equal-prior
+success probability is (1 + dN )/2.
+Theorem 20. For dN → d ∈ [0, 1] the least asymptotic normalized deficit is
+
+                                      inf lim inf DN /Λ = 12 (arcsin d)2 .                                    (34)
+
+Equality is achievable while every bounded profile of vanishing average is invisible even on a
+purification. The probes can all have maximally mixed one-site marginals for N ≥ 2.
+                                                                            p
+Proof. Tracing out a purification cannot increase trace distance, so dN ≤ 1 − |gN (1)|2 . The
+function y 7→ (arccos y)2 is decreasing and convex on [−1, 1] since sin a − a cos a ≥ 0 on [0, π].
+            P
+With M =       si this implies
+
+                E(hM )2 ≥ E(arccos(cos hM ))2 ≥ (arccos <gN (1))2 ≥ (arcsin dN )2 .
+
+Insert in (32). For the upper bound take a = arcsin d and use (33) with a symmetric pair of
+latent values ±a. Its sign law p is invariant under s 7→ −s. For each unordered pair {s, −s}
+replace its two diagonal masses by the pure superposition
+                                           √            X
+                      |cs i = (|si + |−si)/ 2,    ρ=        2p(s)|cs ihcs |.
+                                                                   {s,−s}
+
+The diagonal is unchanged. The cost increases by exactly log 2, one bit for the whole probe.
+Each orthogonal two-dimensional block has trace distance | sin(hM )| after the change, so
+dN = Ep | sin(hM )| → sin a. All canceling-profile bounds in §38 depend only on the diagonal.
+Single-site marginals are uniform by symmetry and loss of the off-diagonal terms on tracing
+out any other site.                                                                        □
+This is a sharp result for one parallel phase exposure and the specified counting reference. It gives no lower bound
+on arbitrary sequential query protocols or on heat released by a laboratory device.
+
+Where the Arrow Begins /       Working paper                                            29 December 2026         41
+
+[[page 42]]
+DISTINCTIONS      /   TIME AND RECORDS                                                      40   RESOLUTION
+
+Optimality forces forgetting
+The most useful converse does not require the probe to be built according to our
+construction. The entropy budget alone limits every canceled variation.
+          P                       P
+Let Av = h vi si and let v̄ = N −1 vi . For N ≥ 2, Λ > 1, any probe and any mean-zero v
+         P
+with N −1 vi2 ≤ 1, one has
+
+                                          2(DN + log Λ)
+                                 EA2v ≤                 − (arcsin dN )2 .                                  (35)
+                                             Λ−1
+
+Proof. For nonzero v normalize it to unit empirical mean square. Apply (32) to the two
+orthonormal profiles 1 and the normalized v with b = 1 − Λ−1 . The Gram matrix is exactly
+the identity. Bound the constant component from below by the Jensen step of §39. Rescaling
+can only decrease the remaining second moment. The zero case follows by comparison to any
+normalized contrast.                                                                    □
+Corollary 21. Whenever dN → d and DN /Λ → (arcsin d)2 /2, every mean-zero perturbation
+of bounded empirical mean square acts as the identity asymptotically, uniformly on this class
+for a common bound. Indeed for every purification |Ψi,
+
+                          k(U (v) − I)|Ψik2 = 2E(1 − cos Av ) ≤ EA2v −→ 0.
+
+The identity on the auxiliary factor is implicit. This bounds every subsequent measurement
+and applies to arbitrary baselines by commutativity. No symmetry of the probe was assumed.
+The profiles are chosen independently of microscopic sign outcomes.
+
+  At this scale, the optimal detector of an aggregate is necessarily blind to contrasts that
+  leave that aggregate unchanged. For a suboptimal detector, (35) gives the additional
+  deficit needed for a nonvanishing response to one more independent variation.
+
+Uniformity over separate test directions is weaker than access to many repetitions or a coherent adaptively con-
+trolled sequence of tests. For a growing number of copies the rate in (35) matters.
+
+Where the Arrow Begins /      Working paper                                          29 December 2026        42
+
+[[page 43]]
+DISTINCTIONS   /   TIME AND RECORDS                                            41   RESOLUTION
+
+Even the response curve is forced
+Corollary 22. At the optimum of Corollary 21, let a = arcsin d. For every sequence of
+bounded profiles with mean approaching v̄,
+
+                                    Tr[ρU (v)] −→ cos(av̄).                                 (36)
+
+Proof. The scalar bound gives E(hM )2 → a2 . On every weakly convergent subsequence with
+limit W , Fatou’s inequality gives EW 2 ≤ a2 and bounded continuity gives |Ee−iW | ≤ cos a.
+The Jensen chain of §39 must be equality. Strict convexity forces cos W constant, while
+W 2 = (arccos(cos W ))2 forces |W | ≤ π. Thus |W | = a. The real part of the overlap equals
+cos a, forcing the imaginary part to vanish. For a > 0 this gives equal masses on ±a, and
+for a = 0 a point mass at zero. All subsequences have this law by tightness. Subtracting the
+mean profile changes the overlap by a vanishing amount by (35).                           □
+
+A physical readout for the attaining family
+For the state of §39 read the parity F = X ⊗N of local Pauli X measurements. Its expectation
+after exposure tends to
+                                   Ep cos(2Av ) −→ cos(2av̄).
+Thus d = 1 gives asymptotically perfect discrimination of a uniform unit shift from zero by
+parity. At other d that readout gives total variation d2 . The optimal distance in (34) allows
+blockwise Helstrom measurements. A known offset moves a parity measurement to a point of
+nonzero slope for a signed local test.
+The pair superpositions may be prepared by sampling the other signs conditional on s1 = +1,
+preparing one qubit in |+i and coherently flipping every other sign on its second branch. This
+needs coherent fanout or time for local transport. Reducing the block coherence to a fraction
+η ∈ (0, 1) gives full rank for positive p, reduces the parity signal and distance by η, and adds
+log 2 − hbin ((1 + η)/2) to the diagonal deficit.
+
+Where the Arrow Begins /   Working paper                                 29 December 2026     43
+
+[[page 44]]
+DISTINCTIONS      /   TIME AND RECORDS                                                        42   RESOLUTION
+
+The same magnet supplies the required scale
+Return to the equilibrium material of §15. This time no latent two-point distribution
+is designed. Tune the distance below the ordinary Curie--Weiss transition.
+Assume also Λ2 /N → 0 and put bN = 1 − κ/Λ for fixed κ > 0. Use the same sign law µN,bN .
+Then
+            hM ⇒ N (0, 1/κ), D(µN,bN ku)/Λ → 1/(2κ), gN (t) → e−t /(2κ) .
+                                                                      2
+                                                                                   (37)
+Proof. In §16 put z = y/(N h). The exponent tends to −κy 2 /2 because the quartic correction
+is O(y 4 Λ2 /N ). The inequality log cosh z ≤ z 2 /2 gives a uniform integrable Gaussian envelope
+with all polynomial moments. Conditional fluctuations of hM have variance at most 1/Λ,
+and N h tanh z → y. Hence the claimed first and second moments converge. The normal-
+ization obeys log ZN = 21 log(Λ/κ) + o(1). Substitute into the Gibbs log density. For every
+bounded mean-zero profile the conditional mean phase is zero and the phase variance is at
+most kvk2∞ /Λ.                                                                                 □
+Adding the same one bit of parity coherence yields the visible response exp(−2v̄ 2 /κ). This
+law attains (31) for a Gaussian response. The two-point design is more economical when the
+objective is a fixed binary trace distance.
+
+  At the parent’s nominal N = R13 and h = R−7 , the susceptibility scale is R and the
+  material deficit is of order R nats. A probe approaching perfect discrimination costs at
+  least (π 2 /8)R + o(R) in this model. The symmetric two-component construction attains
+  this leading cost. Its mean local bias conditional on the hidden sign is only π/(2R6 ).
+
+The exponents of the parent calculation were inputs. These results do not derive spacetime dimension or a gravita-
+tional equation. They answer how much initial nonuniformity suffices to see a prescribed small collective rotation
+at that scale.
+
+Where the Arrow Begins /       Working paper                                           29 December 2026        44
+
+[[page 45]]
+DISTINCTIONS      /   TIME AND RECORDS                                                        43   RESOLUTION
+
+The active part is one logical qubit
+The limiting cosine in (36) could have been a statistical accident. Saturation of the
+visible trace distance actually forces a coherent two-dimensional response inside the
+probe.
+Theorem 23. Assume Corollary 21 and d > 0. There are identifications VN of the probe
+Hilbert space with a qubit times a spectator space, independent of v, and states σN on the
+spectator, such that
+
+                             VN U (v)ρU (v)† VN† ≃ e−iav̄Z |+ih+|eiav̄Z ⊗ σN .                              (38)
+                       √
+Here |+i = (|0i + |1i)/ 2, v̄ is the actual empirical mean and ≃ means trace distance tending
+to zero uniformly for bounded empirical mean square.
+Proof. Split the sign basis by the sign of M , breaking ties in opposite ways for s and −s. The
+two sectors have equal dimension. Denote the resulting involution by ZL . The proof of §41
+gives |hM | → a in probability. Consequently U (v) on the initial purification can be replaced
+by e−iav̄ZL with vanishing vector error. Indeed first remove the centered component by (35),
+then bound the squared error by the expectation of min(4, v̄ 2 (|hM | − a)2 ).
+Write the cross block of ρ between the two sectors as C. A relative phase rotation e−ixZL
+changes the state by trace distance exactly 2| sin x|kCk1 , by taking the singular values of the
+off-diagonal difference. At x = a the limit is d = sin a > 0. Hence kCk1 → 1/2.
+Choose the bases within the two sectors by a singular value decomposition so that the cross
+block becomes positive. In this tensor identification the reduced qubit has probability 1/2 +
+kCk1 → 1 on |+i. Project the full purification onto this qubit and normalize. Its trace
+distance from the original purification tends to zero by their overlap. Removing the reference
+and applying the qubit rotations proves (38).                                               □
+This is an encoding statement for a family of states. The basis change could be extremely nonlocal. The derivation
+assumes quantum kinematics and supplies only a one-axis orbit.
+
+Where the Arrow Begins /       Working paper                                           29 December 2026        45
+
+[[page 46]]
+DISTINCTIONS       /    TIME AND RECORDS                                                         44   RESOLUTION
+
+Testing the separation across scales
+For the two-component construction, put δ = a/(N h). The exact overlap at constant shift t
+and at a half-positive, half-negative unit contrast are
+
+                  gN (t) = <(cos ht + iδ sin ht)N ,         gbal = (1 − (1 − δ 2 ) sin2 h)N/2 .
+
+The second formula takes even N . The visible parity difference from the null is (1 − gN (2))/2
+                                                                                  p
+in total variation. Even a reader of the purification has trace distance at most 1 − gbal 2
+                                                                                             in
+the balanced test.
+         Observable signal and leakage bound                                 Control coherence
+ 1.0                                                        1.0
+
+ 0.8                                                        0.5
+ 0.6
+                                      Unit mean
+                                      Balanced contrast     0.0
+ 0.4
+
+ 0.2                                                        0.5
+                                                                                        R=2
+                                                                                        R = 16
+ 0.0                                                                                    Limit
+                                                            1.0
+            101          102      103     104         105         2          1          0           1        2
+                       Comparison scale R                                        Mean profile shift
+
+Exact scalar formulas at a = π/2, N = R13 , h = R−7 . Left, an attainable aggregate signal and an upper bound
+on canceled leakage. Right, the overlap converges to the forced cosine. A small overlap alone need not imply high
+probe-only distance at finite size.
+
+At R = 2 the actual distance, computed by a binomial sum, is 0.79128, despite an overlap of
+magnitude below 0.000025. At R = 128 the parity difference alone already exceeds 0.9922.
+The entropy deficit lies between N I(δ) and N I(δ) + log 2, since forgetting a fair latent sign
+increases entropy by at most one bit and adding block coherence spends one bit. Dividing by
+R gives an interval of width log 2/R about the limiting cost.
+
+What becomes distinguishable
+By (38), two bounded profiles with means v̄, w̄ have asymptotic probe distance | sin(a(v̄ −
+w̄))| + o(1). There are periodic aliases. Independently resolving many local components
+requires different probes or a larger budget. A scalar response does not determine a local
+tensor field.
+
+Where the Arrow Begins /        Working paper                                           29 December 2026         46
+
+[[page 47]]
+DISTINCTIONS    /   TIME AND RECORDS                                               45   SYNTHESIS
+
+What the two branches can now test
+The variational principle and the sensing principle
+At a fixed graph, protection under K extremely precise repeated trials is a first-derivative
+condition on the entire escaped state. The rank criterion and the cleaned arithmetic address
+this condition. In the growing-graph experiment, a different limit selects an effective aggre-
+gate. Minimum entropy deficit at given distinguishability suppresses all resolved contrasts in
+one exposure and forces the logical orbit in (38).
+The two statements cannot be exchanged without a rate. For the attaining family with exactly
+canceled bounded perturbations, K independent trials have vanishing additional distinguish-
+ing power if K = o(Λ), by the conditional variance bound and multiplication of affinities. For
+general near-optimal probes use K times the right side of (35). A fixed-graph leak can still
+dominate as K grows.
+
+A concrete next calculation on the parent graph
+Compute the baseline-subtracted signed changes of the implemented local rotations on two
+profiles, one with a calibrated collective variation and one with equal and opposite contri-
+butions from matter and geometry. Verify the accessible phase generator before counting
+contacts. Normalize the sampled amplitudes and their Gram matrix as in §37. For each
+finite graph compare independent bits, a probe matched to the mean, and one matched to
+the contrast. Check the interpolating inequality (35), including route and length information.
+The contrast-matched probe should restore exactly the signal that the mean-matched probe
+loses.
+
+The open physical problem
+The reversible front supplies a local readiness interval but has no long-range coherent collector.
+The optimal aggregate collector has a highly organized phase reference but no derivation of
+its autonomous formation. A single finite-range model that prepares, transports, protects
+and eventually reuses this collective degree of freedom at the sharp budget would unite those
+results. The preparation time, admissible interactions and disturbance by observers must
+then be counted.
+
+  The present work establishes a mechanism for local record growth, a sharp price for a
+  specified collective response and a conditional law of what must become inaccessible. It
+  leaves the sign of cosmic time, the origin of the comparison interaction and the dynamics
+  selecting a gravitational history open.
+
+Where the Arrow Begins /   Working paper                                  29 December 2026     47
+
+[[page 48]]
+DISTINCTIONS       /   TIME AND RECORDS                                                        46    PROVENANCE
+
+How to audit the claims
+Distinctions manuscripts
+The Laws of Forgetting, §§32–33, supplies the stationary reversal obstruction and the question
+of an internally supplied environment. The Physics of Forgetting, Theorems 2–3, concerns
+access and composition. The present conditional permutations define a separate experiment.
+When Interactions Make Spacetime, §§5–10, supplies the return and scale conventions. The
+follow-up The Price of a Lost Record, §§3–6 and 10, its observer supplement Survival and Re-
+turn, and the 29 December handoff supply the weak binary protection test, repeated residual
+and resolution problem. In particular the parent supplement already gives the full-transcript
+gradient criterion. Our §24 writes it as a sum over all conditional emissions.
+
+Records, coding and thermal material
+For the problem of reliable past knowledge see Wolpert and Kipper and Mlodinow and Brun.
+For reset and finite reservoirs see Reeb and Wolf. For nonuniformity and Lorenz curves see
+Gour et al. The threshold argument in §12 is closely related to Verdú and Han’s information-
+spectrum methods. For magnetization limits see Ellis and Newman. The critical marginal
+scale itself has prior literature, including Gantert, Löwe and Schnappinger and the work
+discussed there. For the other regimes see Jalowy et al. A distinct measurement model using
+a magnet and phonon bath is due to Allahverdyan, Balian and Nieuwenhuizen.
+
+Coherent comparisons
+For dynamical symmetrization see Zanardi. For more efficient simulation under different
+access assumptions see Low and Chuang. For related aggregate sensing, see Bugalho et al. and
+Ho et al. For metrology at fixed mixed-state spectrum see Fiderer, Fraïsse and Braun. These
+are important antecedents. The specific claims to review here are the normalized entropy
+price at finite trace distance, the uniform contrast bound, and rigidity of the saturating orbit
+in §§37–43.
+The accompanying archive includes the paper source, scripts, numerical tables, figure files and a short gravity hand-
+off. The calculations are synthetic and the proofs have not been machine-checked or peer reviewed. Literature
+references are selective.
+
+Where the Arrow Begins /       Working paper                                             29 December 2026         48

@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Distinctions · Computational experiments</title>
+<style>
+:root{--ink:#172b40;--teal:#00695e;--rust:#a44720;--light:#ebf3f2;--line:#bdd1d0;--muted:#496671}
+*{box-sizing:border-box}body{margin:auto;color:var(--ink);font:16px/1.55 system-ui,sans-serif;background:#f5f7f5}main{max-width:930px;margin:auto;padding:4vw 22px}h1,h2,h3{line-height:1.14;margin:.5em 0}h1{font:600 clamp(29px,5vw,46px)/1.09 Georgia,serif;letter-spacing:-.02em}h2{font-size:24px}h3{font-size:17px}p{margin:.75em 0}nav{display:flex;gap:10px;flex-wrap:wrap;margin:1.4em 0}nav a{font-size:14px;text-decoration:none;border-bottom:2px solid var(--teal);color:var(--teal)}.pre{color:var(--teal);font-size:12px;letter-spacing:.12em;font-weight:720}section{padding:clamp(16px,3vw,32px);margin:20px 0;background:white;border:1px solid #dbe5e4;border-radius:14px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.card{padding:15px;background:var(--light);border-radius:9px}.annot,small{font-size:14px;color:var(--muted)}input[type=range]{width:100%;accent-color:var(--teal)}.num{float:right;color:var(--teal)}.result{color:var(--teal);font-weight:650;font-variant-numeric:tabular-nums}.rack{display:flex;gap:6px;align-items:center;justify-content:center;margin:.6em auto;font-variant-numeric:tabular-nums}.rack>span,.rack>button{border:1px solid var(--line);font:600 20px/1.3 monospace;text-align:center;width:42px;padding:7px 0;background:#fff;border-radius:6px;color:var(--ink)}.rack b{font:600 16px Georgia,serif;width:35px;text-align:right;padding-right:6px}.rack button{cursor:pointer;border:2px solid var(--teal)}.rack button[aria-pressed=true],.rack span.on{color:white;background:var(--teal)}.rack button:hover{box-shadow:0 0 0 2px #aac}button:focus-visible{outline:3px solid #cc5226;outline-offset:2px}.code{font:600 17px/1.6 monospace;color:var(--teal)}svg{max-width:100%;display:block;margin:auto}table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:.52em .3em;border-bottom:1px solid #e1eaea}th{text-align:left;font-weight:540}aside{margin-top:1em;padding:.1em 1em;background:#f9f4ee;border-left:3px solid var(--rust)}.key{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}.row{display:flex;justify-content:space-between;align-items:baseline;gap:15px}label{font-weight:600}.step{display:block;font-size:13px;color:var(--muted);font-weight:400}footer{font-size:14px;color:var(--muted)}
+@media(max-width:680px){.grid{grid-template-columns:1fr;gap:12px}main{padding:20px 12px}.rack>span,.rack>button{width:39px}section{padding:16px}table{font-size:14px}nav{gap:14px}h2{font-size:21px}}
+</style></head><body><main>
+<div class="pre">DISTINCTIONS &nbsp;/&nbsp; COMPUTATION &nbsp;·&nbsp; 25 DEC 2026</div>
+<h1>How two computations share a message</h1>
+<p>Change the input bits, compare the exact prices and try a rare-event experiment. Everything runs locally. Section numbers refer to <em>Computing together, observing separately</em>.</p>
+<nav><a href="#pair">01 · Paired inputs</a><a href="#distortion">02 · Error budget</a><a href="#anonymous">03 · Observations</a><a href="#rare">04 · Dependence</a></nav>
+<section id="pair"><div class="pre">01 &nbsp; / &nbsp; §§1–1.1</div><h2>Four readers, one broadcast</h2>
+<p>Each reader sees just its own column of the two input rows. Reader 1 wants the parity of all four bits in each row. Readers 2, 3 and 4 omit bits 4, 2 and 3 respectively. Call this transformation <b>J</b>.</p>
+<div class="grid"><div><h3>Tap any private bit</h3><div id="x" class="rack"></div><div id="y" class="rack"></div>
+<div class="card"><h3>Broadcast &nbsp; M = Jx ⊕ y</h3><div id="m" class="rack"></div></div></div>
+<div><h3>Decoded answers</h3><div id="a" class="rack"></div><div id="b" class="rack"></div>
+<div class="card"><span class="code">Jx = M ⊕ y<br>Jy = JM ⊕ M ⊕ x ⊕ y</span><div class="annot" id="valid" aria-live="polite"></div></div></div></div>
+<p>The sender knows both input rows. Every reader can compute <b>JM</b> from the four public bits. All other operations in its two formulas use just the reader's own column. The identity making this work is <b>J² = J + I</b> over the binary field.</p>
+<label for="n">Number of instances <span class="num" id="nv"></span></label><input id="n" type="range" value="5" max="24" min="1" step="1">
+<p class="result" id="exact"></p><div class="annot">Natural ownership, all answers exact. When the batch is odd the last instance adds three bits. The proof rules out every nonlinear strategy saving that last extra bit.</div></section>
+<section id="distortion"><div class="pre">02 &nbsp; / &nbsp; §§4–6.2</div><h2>How much does an allowed error save?</h2>
+<p>Allow some wrong answers over a long batch. The sender can code across the entire batch. The two exact rates differ only in how many instances a reader can use together.</p>
+<label for="delta">Average errors per four-bit instance <span class="num" id="dv"></span></label><input id="delta" type="range" value="45" min="0" max="200" step="1">
+<div id="curve"></div><table><tr><th><i class="key" style="background:#a44720"></i>Separate reads</th><td id="r1"></td></tr><tr><th><i class="key" style="background:#00695e"></i>Paired reads</th><td id="r2"></td></tr><tr><th><i class="key" style="background:#536f80"></i>Unrestricted lower bound</th><td id="r3"></td></tr></table>
+<p class="annot">Rates in bits per instance. Unrestricted readers can always imitate paired readers. The gap between the green and dashed curves remains open here. The rounded display can hide small differences.</p></section>
+<section id="anonymous"><div class="pre">03 &nbsp; / &nbsp; §§8–13</div><h2>What do a few output rows reveal?</h2>
+<p>Imagine a list of switches. Each switch flips a subset of the answers. The observer can select any few answers and inspect the effects of every switch, but there are no persistent switch names across inspections.</p>
+<div class="grid"><div class="card"><h3>Three rows, fixed easy budget</h3><label for="budget">Easy bits <span class="num" id="bv"></span></label>
+<input id="budget" type="range" value="2" min="2" max="9" step="1">
+<div class="result" id="coef"></div><p class="annot">The sharp leading coefficient of the input count needed to hide a price approaching one bit per output. The easy budget stays fixed as d grows.</p></div>
+<div class="card"><h3>Four rows, growing budget</h3><label for="degree">Polynomial degree limit <span class="num" id="mv"></span></label>
+<input id="degree" type="range" value="2" min="1" max="7" step="1">
+<div class="result" id="exponent"></div><p class="annot">The cheap construction also pays logarithmic factors. This is an existence result. The lower bound on its exponent concerns just the incidence method of §9.</p></div></div>
+<p>For degree two, each of four inspected polynomials can agree with a chosen polynomial at two positions. Nine positions guarantee one missed by all four. Toggling it pairs columns with identical observations.</p></section>
+<section id="rare"><div class="pre">04 &nbsp; / &nbsp; §§17.1–17.2</div><h2>When two rare events become visible</h2>
+<p>On each independent word of fair bits, one observer watches for all zeros and the other for all ones. Each reports whether its own event occurred at least once. Neither sees the other's events.</p>
+<label for="k">Bits per word <span class="num" id="kv"></span></label><input id="k" type="range" min="2" max="20" value="8">
+<label for="mult">Number of words <span class="num" id="copies"></span></label><input id="mult" type="range" min="-4" max="4" step=".25" value="0">
+<table><tr><th>One-word discrepancy ε</th><td id="eps"></td></tr><tr><th>Discrepancy after both ORs</th><td id="gap"></td></tr><tr><th>Ratio to √ε</th><td id="ratio"></td></tr><tr><th>Upper bound √(ε/2)</th><td id="ub"></td></tr></table>
+<aside><p>Set the number of words to 2<sup>k</sup> and raise k. Absolute dependence shrinks, but its ratio to √ε tends to about 0.1914. The disparity is measured by total variation from the product of marginals.</p></aside></section>
+<footer>All calculations use fixed formulas from the note. The examples distinguish fixed ownership from free reassignment, and finite exact cost from asymptotic rate.</footer>
+<script>
+"use strict";
+const $=s=>document.getElementById(s);
+let x=5,y=6;
+function parity(v){v^=v>>2;return (v^(v>>1))&1}
+function J(t){return [15,7,13,11].reduce((z,r,i)=>z|(parity(t&r)<<i),0)}
+function row(id,name,v,allow){
+ let h='<b>'+name+'</b>';
+ for(let i=0;i<4;i++){
+   let w=(v>>i)&1;
+   h+=allow?'<button type="button" aria-label="Input '+name+' reader '+(i+1)+'" aria-pressed="'+Boolean(w)+'" onclick="flip(\''+id+'\','+i+')">'+w+'</button>':'<span class="'+(w?'on':'')+'">'+w+'</span>';
+ }
+ $(id).innerHTML=h;
+}
+function flip(id,i){if(id==='x')x^=1<<i;else y^=1<<i;draw();$(id).querySelectorAll('button')[i].focus()}
+function draw(){
+ let m=J(x)^y,a=m^y,b=J(m)^m^x^y;
+ row('x','x',x,true);row('y','y',y,true);row('m','M',m,false);row('a','Jx',a,false);row('b','Jy',b,false);
+ $('valid').textContent=(a===J(x)&&b===J(y))?'Both rows verified against direct evaluation.':'Mismatch';
+}
+function batch(){
+ const n=+$('n').value;$('nv').textContent=n;
+ $('exact').textContent=3*n+' bits separately · '+(2*n+n%2)+' bits pooled · '+(n-n%2)+' bits saved';
+}
+function rate(d,w){
+ if(d<=0)return w===1?3:2;if(d>=2)return 0;
+ let a=w===1?[2,2,6,6]:[1,0,0,3,7,4,0,1],l=0,r=1,z;
+ for(let j=0;j<60;j++){
+   z=(l+r)/2;
+   if(a.reduce((y,x,i)=>y+x*(i-d*w)*z**i,0)>0)r=z;else l=z;
+ }
+ return Math.max(0,d*Math.log2(z)-Math.log2(a.reduce((v,x,i)=>v+x*z**i,0)/16)/w);
+}
+function lower(d){let p=d/4;return p?2*(1+p*Math.log2(p)+(1-p)*Math.log2(1-p)):2}
+const X=d=>55+284*d,Y=v=>232-68*v,C=['#a44720','#00695e','#536f80'],F=[d=>rate(d,1),d=>rate(d,2),lower];
+let base='<svg viewBox="0 0 660 276" role="img" aria-label="Bits per instance versus allowed errors" font-family="system-ui" font-size="16" fill="#496671">';
+for(let j=0;j<4;j++)base+='<path d="M55 '+Y(j)+' h568" stroke="#d3e2e2"/><text x="27" y="'+(Y(j)+5)+'">'+j+'</text>';
+for(let j=0;j<=4;j++)base+='<text x="'+X(j/2)+'" y="257" text-anchor="middle">'+j/2+'</text>';
+F.forEach((f,j)=>{base+='<path fill="none" stroke-width="3" stroke="'+C[j]+'" '+(j===2?'stroke-dasharray="6,4"':'')+' d="M'+Array.from({length:201},(_,i)=>X(i/100)+','+Y(f(i/100))).join(' L')+'"/>'});
+function plot(){
+ let d=+$('delta').value/100;
+ $('dv').textContent=d.toFixed(2);
+ let svg=base+'<path d="M'+X(d)+' 22 V232" stroke="#172b40" opacity=".5"/>';
+ F.forEach((f,j)=>{let a=f(d);$('r'+(j+1)).textContent=a.toFixed(4)+' bits';svg+='<circle cx="'+X(d)+'" cy="'+Y(a)+'" fill="'+C[j]+'" r="5"/>'});
+ $('curve').innerHTML=svg+'</svg>';
+}
+function views(){
+ let b=+$('budget').value,m=+$('degree').value+1;
+ $('bv').textContent=b;$('mv').textContent=m-1;
+ $('coef').textContent='D ≈ '+(2/Math.sqrt(2**(b-1))).toFixed(5)+' × d^(3/2)';
+ $('exponent').textContent='Exponent 1/'+m+' · '+(2**(4*(m-1))+1).toLocaleString('en-US')+' inputs per output';
+}
+function rare(){
+ let k=+$('k').value,p=2**(-k),n=Math.max(1,Math.round(2**(k+Number($('mult').value)))),e=2*p*p;
+ let a=2*n*Math.log1p(-p),b=n*Math.log1p(-2*p),g=-2*Math.exp(a)*Math.expm1(b-a);
+ $('kv').textContent=k;$('copies').textContent=n.toLocaleString('en-US');
+ $('eps').textContent=e.toExponential(5);$('gap').textContent=g.toExponential(5);
+ $('ratio').textContent=(g/Math.sqrt(e)).toFixed(7);$('ub').textContent=p.toExponential(5);
+ return g;
+}
+for(const [id,f] of Object.entries({n:batch,delta:plot,budget:views,degree:views,k:rare,mult:rare}))$(id).oninput=f;
+draw();batch();plot();views();rare();
+</script></main></body></html>

@@ -1,0 +1,587 @@
+What One Link Remembers
+Common World · DCCLXI–DCCLXVI   /   Research draft
+Source paper   What_One_Link_Remembers.pdf
+
+Can a receiver chosen in advance tell that a distant exchange changed, once the original carriers have left?
+
+The same jobs give two very different answers
+
+Keep only the incoming and outgoing order. Even the best choice of waiting time loses the distinction with distance. Sample the order repeatedly and the local fluctuations reveal a signed count conserved by every ordinary service. Flipping one distant decision can shift that count by two.
+
+On a large finite path, one odd link detects the shift with vanishing error. After a long unobserved interval it matches a reader of the entire status history. Closing the path with inconsistent signs eliminates that enduring signal. For fair status bits, a shift occurs in one quarter of the trials with a flipped decision. The resulting success rate for distinguishing ordinary from flipped is $5/8$ under equal priors. It reaches $3/4$ when the varied encounter is known to be active.
+
+The price of that answer. The receiver uses a readable order contrast, two long observation windows, a population scale and memory to accumulate samples. The local encounter law gains no scheduler or measuring device. Autonomous accumulation remains open.
+
+DCCLXI--DCCLXVI / Written proofs, exact finite checks and simulated paths
+
+§ 1   DCCLXI / 01   /   Three experiments that look alike
+
+The last result, After the First Carriers Leave, followed two versions of the same unfolding history. One varied exchange could change deliveries arbitrarily far away. For each distance the proof found a successful encounter after seeing the history. This leaves a different physical question. Can a customer waiting at a particular link tell which history happened?
+
+What counts as evidence
+
+Fix the receiving link $e$, the source link $f$ and the observation rule in advance. Take the two alternatives with equal prior probability. For record laws $P_0,P_1$ the best success probability is
+
+    \frac{1+\TV(P_0,P_1)}{2},\qquad \TV(P_0,P_1)=\sup_A|P_1(A)-P_0(A)|.
+
+This compares the statistics of one actual record across alternatives. The receiver never sees the other realization. We study three records.
+
+Record | Result | Scope
+
+Later operations alone | Exactly blind | No retained correlation with the earlier state
+
+Net order of $m$ occupied pairs | Uniform bound $C 2^{m/2}e^{-c r^{2/3}}$ | Common window, distance $r$, receiver links on one side
+
+Repeated orders at one odd link | Recovers a signed count change in $\{0,\pm2\}$ | Long polynomial windows on a finite open path
+
+Two meanings of changing the exchange
+
+In the forced test the chosen registers stay in one alternative and trade in the other. In the flip test one alternative follows the ordinary local rule and the other reverses that one choice. The questions coincide up to relabeling at a known source type. They can give different answers when its type is hidden. We give both answers.
+
+The sustained signal concerns a defect in an ordinary conservation law. A normal encounter preserves that law. Detecting a defect does not tell us which normal encounter happened or when it happened.
+
+§ 2   DCCLXI / 02   /   What the population actually does
+
+On a path, each site carries two binary status registers. Initially their values are independent with probability $p$ of one. Each link has a frozen sign $s$, independently odd ($s=1$) with probability $\theta$. Both parameters lie strictly between zero and one. Each link rings at rate one. A service chooses one register at each end independently and uniformly.
+
+Call the chosen bits $x,y$ and the others $v,w$. Put $h=x⊕ y$. An ordinary service carries out the following operations in the logical frame. Here $F$ trades its indicated pair.
+
+    F_{B}^{h}\;F_{vw}^{h}\;F_{xy}^{s}.
+
+$B$ is the ordinary busy cargo pair on this link. The service therefore reverses its order exactly on disagreement. Each rule for fixed choices is an involution and preserves the total number of ones. One inserted service on $f$ changes only the last exponent in the comparison. All other services on $f$ continue.
+
+Why existing obligations survive
+
+In the inherited construction the occupied waiting jobs have a status-controlled frame $D=\prod_j F_{C_j}^{b_j}$. The physical motion is $D V D$ for the displayed logical motion $V$. Intermediate $D$'s cancel. Each waiting job and its reference are untouched after decoding, for every sequence, including the varied call. The ordinary pair still performs its prescribed exchanges.
+
+We ask about distinguishable ordinary order states, or an equivalent accessible contrast, in the definite status histories. A statistic of those classical orders need not be a permissible nondisturbing measurement on an arbitrary coherent cargo superposition. No extra observation channel is silently included in the logical identity claim.
+
+Which geometry is used
+
+The short-time and net-order results apply on the previously obtained path limit and on finite paths as specified below. The long-record proof takes an open path of size $n$ and lets its observation time grow with $n$. A typical fixed-radius limit of a larger formation process does not by itself license that joint limit. The rate law, persistent signs and available windows are inputs to the finite theorem.
+
+§ 3   DCCLXI / 03   /   A conservation law hidden in the calls
+
+Write $a_i$ for the number of ones at site $i$, $z_i=a_i-1$ and $M_i=1-z_i^2$. A mixed site has $M_i=1$. The four role choices give the complete count process below. Omitted transitions leave the counts unchanged.
+
+Link | Count change | Probability per call
+
+Odd | $02\leftrightarrow20$ | $1$
+
+Odd | $01\leftrightarrow10, 12\leftrightarrow21$ | $1/2$ in each direction
+
+Even | $02,20\to11$ | $1$
+
+Even | $11\to02, 11\to20$ | $1/4$ each
+
+For each fixed sign field the count chain is reversible for product weights $((1-p)^2,2p(1-p),p^2)$. There is no need to assume it is irreducible.
+
+Deriving all additive invariants of the counts
+
+Any one-site score up to a constant has the form $c_i z_i+d_i z_i^2$. On an odd link the exchanges force both coefficients to agree across the link. On an even link compare the scores of $02$ and $20$ with $11$. The two equations give $c_i=c_{i+1}$ and $d_i=-d_{i+1}$. Conversely these conditions suffice.
+
+Choose an orientation and put $\sigma_{i+1}=(2s_i-1)\sigma_i$. The complete space of additive invariants, modulo constants, on a connected path is therefore
+
+    \boxed{ L=\sum_i z_i,\qquad q=\sum_i \sigma_i z_i^2. }
+
+Equivalently $Q=\sum_i\sigma_i M_i=\sum_i\sigma_i-q$. The cost of extending this description to a graph is explicit. The product of $2s_i-1$ around each cycle must be positive for the second additive invariant to exist. A single inconsistent cycle forces every $d_i$ to vanish in that component. This is an algebraic criterion only.
+
+The signs $\sigma$ label two classes for the proof. No service stores a class label or queries a map of the path.
+
+§ 4   DCCLXI / 04   /   What a changed call can leave behind
+
+Put $\beta=2p(1-p)$ and $\rho=1-\beta$. At the varied call $h=x⊕ y$ and $g=v⊕ w$ are independent with parameter $\beta$. If $h=0$, exchanging the selected positions changes no statuses. If $h=1$, flipping the selected action toggles both final mixed indicators relative to ordinary service.
+
+Native type | Class signs | Jump condition | Chance
+
+Odd | same | $h=1,\ g=1$ | $\beta^2$
+
+Even | opposite | $h=1,\ g=0$ | $\beta(1-\beta)$
+
+In the first row the indicators agree, so the two changes add. In the second row they disagree and the opposite signs make the changes add. Thus $\Delta q$ is zero or $\pm2$. The jump probability in the flip arm is
+
+    J_*=\theta\beta^2+(1-\theta)\beta(1-\beta).
+
+The benchmark with full access to the count
+
+In the ordinary arm the pair $(q_{\rm before},q_{\rm after})$ lives on the diagonal. The altered arm has the same first marginal. Relative to the ordinary arm every diagonal mass can only decrease. Total variation is precisely the mass that left the diagonal, $J_*$. The bit $\lfloor q/2\rfloor\bmod 2$ already detects every such jump, even for negative integers. Later we attain this benchmark from one suitable distant link. Page 26 extends this optimum to separated status records.
+
+Why the past is necessary
+
+Every fixed-role map preserves the product input, even conditioned on $h=1$ at the varied call. More precisely, the conditional input law then is the product law restricted to that event, and both maps preserve the restriction. The two post-call status distributions agree. All subsequent clocks, choices and operations computed from them have the same law. A receiver with no earlier reference and no direct access to the intervention is blind.
+
+This also explains why $q$ cannot be read as a vote for one hypothesis in isolation. Its level has the same distribution in both arms. Its change can distinguish them.
+
+§ 5   DCCLXII / 05   /   The first distant order response
+
+Let $e=(0,1)$ and $f=(r,r+1)$ with $r\ge1$. Write $\Delta_r$ for the probability of final reversal under forced trade minus that under forced stay. Read the incoming order at $-t_-$ and the outgoing order at $t_+$. Use the stationary inner product on statuses with signs fixed.
+
+For a service at link $i$ let $K_i$ average its four role operations on functions, multiplying by $(-1)^h$ only at $e$. Put $H=\sum_i(I-K_i)$, $a_t=e^{-tH}1$ and $D_f=K_{f,0}-K_{f,1}$. Each signed operation is still a self-adjoint involution, so $H\ge0$. Poisson expansion and reversal of the earlier window give
+
+    \Delta_r=\half\langle a_{t_-},D_f a_{t_+}\rangle.
+
+The operator $D_f$ kills any function left of $f$. Each side needs at least one ordered traversal of the $r$ consecutive links. In particular
+
+    |\Delta_r|\le \mathbb{P}\{\operatorname{Pois}(t_-)\ge r\} \mathbb{P}\{\operatorname{Pois}(t_+)\ge r\}.
+
+The first nonzero term
+
+For equal windows,
+
+    \Delta_r(t,t)=C_r\frac{t^{2r}}{(r!)^2}+O_r(t^{2r+1}).
+
+At $p=1/2$ and $\theta=1/4$ the sign-averaged answer is
+
+    C_r=\frac1{32}\left[ \left(\frac{4+\sqrt3}{16}\right)^{r-1}+ \left(\frac{4-\sqrt3}{16}\right)^{r-1}\right].
+
+In particular $C_1=1/16$. For general $p$, $C_1=(1-(1-2p)^4)/16$.
+
+To verify positivity, run an earlier and a later traversal from the source outwards. Pair the earlier input with the input obtained by swapping the two central deciding registers. Conditional on the shared fresh words and signs, the two differences have independent roles and independent starting passengers. Their product becomes a square, as detailed next.
+
+§ 6   DCCLXII / 06   /   Can the original four stay away?
+
+Mark all four status registers at the varied service. Let $P_0,P_1$ be the receiver order signs in the two backwards histories paired by the central swap and $M_0',M_1'$ the later signs in the two alternatives. Let $E$ require that no mark ever touches either receiver site throughout any of the four histories. The swap exchanges the two later alternatives and leaves $E$ invariant. Its signed contribution is
+
+    \Delta_r^{(4)}=\tfrac14\E[\ind_E(P_0-P_1)(M'_0-M'_1)].
+
+This is an exact piece of the observable gap. The second earlier history is a change of variables in the integral. The observer cannot select $E$.
+
+On the shortest traversals put $k=r-1$. Given their common fresh words and signs, start paired advancing words $(0,y),(1,y)$ with their slots marked and $y$ an independent Bernoulli bit of density $p$. Average the final difference of $1-a_i$ over the roles and $y$ to obtain $d$. Let $b$ be the same average restricted to a mark arriving in either arm. The common far endpoint contributes $\rho$ and the source disagreement contributes $\beta$. Independence between traversals given the shared data gives
+
+    C_r=\frac{\beta\rho}{4}\E d^2,\qquad C_r^{(4)}=\frac{\beta\rho}{4}\E(d-b)^2 .
+
+Take all $k$ signs even and fresh words alternating $00,11,\ldots$. Only $y=1$ contributes. Each step after the first can flush the remaining marks with probability $1/2$ while preserving the oriented difference. Hence for $k\ge2$
+
+    C_r^{(4)}\ge\frac{\beta\rho}4 (1-\theta)^k (1-p)^{2\lceil k/2\rceil}p^{2\lfloor k/2\rfloor}p^2(1-2^{1-k})^2>0 .
+
+A finite span certificate in the replay strengthens this to every fixed sign word for $r\ge5$. At $r=3,4$ some words fail at this order.
+
+A deciding register can stay put while it changes which passengers move. A different register can carry the change at the next service. Both histories can be distinguished through entirely different material.
+
+§ 7   DCCLXII / 07   /   How much of the first response survives?
+
+For $\theta=1/4$ and every fixed interior $p$, $C_r^{(4)}/C_r$ tends to one exponentially. These are exact transfer ratios rounded for display.
+
+$p$ | $r=3$ | $r=8$ | $r=16$ | $r=32$
+
+$1/2$ | .118421 | .819008 | .994358 | .999997
+
+$1/4$ | .108124 | .736954 | .978700 | .999886
+
+$1/9$ | .094998 | .523367 | .845274 | .985216
+
+Why the rates separate
+
+Work backwards from $1-a_i$. Use the linear and quadratic coefficients in the incoming variable $m=1-a_i$. Except for an immaterial overall minus sign, the two transfers with fresh value $m$ are
+
+    T_0=\frac12\begin{pmatrix}-m^2&-m\\m&1\end{pmatrix}, \qquad T_1=\frac12\begin{pmatrix}-(1+m^2)&0\\m&-1\end{pmatrix}.
+
+Set $\mathcal V(A)=\E T_s A T_s^\top$ on symmetric matrices. With $v=(1,1-2p)^\top$, $e_1=(1,0)^\top$, we have $\E d^2=v^\top\mathcal V^k(e_1e_1^\top)v$. The determinant of $I/4-\mathcal V$ is
+
+    -3p^2(1-p)^2(5p^2-5p+4)/128<0 .
+
+Thus there is a real eigenvalue above $1/4$. One forward and one dual step make the input and test positive definite, so the mode contributes a lower bound. In contrast, $\E b^2$ requires surviving marks in two copies. At fixed marked bit values only their two companion bits vary. All four resulting nonnegative four-state matrices have radii below $1/4$. The exact polynomial and continuity checks appear in Symmetric.md. Cauchy--Schwarz now bounds the relative error exponentially.
+
+Do not interchange the limits
+
+The table concerns signed coefficients as $t\downarrow0$ first. It does not measure a fraction of successful trials. At almost every common positive age the full gap is nonzero at every finite distance. Its mean absolute value over any fixed positive age interval has logarithm $-2r\log r+O(r)$. The continuation and interpolation proofs are in Receiver.md.
+
+§ 8   DCCLXIII / 08   /   Why waiting cannot save a final order
+
+Take $m$ links to the left of $f$, with the nearest at index distance $r$. Read their net order bits over one common interval $[-u,v]$. For either comparison, including the sign field as side information and averaging over it,
+
+    \boxed{ \TV(P_0,P_1)\le \min\{1,C\sqrt{2^m-1}\exp(-c r^{2/3})\}. }
+
+The constants depend on $p,\theta$ only. The estimate is uniform in both lengths. A fixed advantage within this class requires $m=\Omega(r^{2/3})$. Sufficiency at that size is open.
+
+First bound / the time needed to arrive
+
+Each nonempty subset $S$ of the record gives a Fourier character. Multiply calls on every link in $S$ by their order signs to define $H_S$. Its response is the matrix element of $D_f$ between $a_t^S=e^{-tH_S}1$ on the two sides. Put the rightmost tilted edge at index zero. Group functions by the last site needed to evaluate them using successive orthogonal conditional-expectation differences. The first group contains all functions through site zero.
+
+One call extends support by at most one site. The off-diagonal blocks of $H_S$ have norm at most one since only the boundary edge couples consecutive layers. Weight layer $j$ by $e^{\lambda j}$. The symmetric part of the conjugated generator loses at most $2(\cosh\lambda-1)$ in its lower bound. Integrating the squared norm gives, at and beyond the source,
+
+    \|\mathrm{Proj}_{\ge r}a_t^S\|_2\le e^{-G(r,t)},\qquad G(r,t)=\sup_{\lambda\ge0}\{\lambda r-2t(\cosh\lambda-1)\}.
+
+Only this tail enters on each side, by self-adjointness. For $t\le r^{4/3}$ use $\lambda=r^{-1/3}/4$ to get $G\ge r^{2/3}/8$.
+
+This part also works for different fixed observation intervals. The next step uses a common window, so the complete bound is restricted to that case.
+
+§ 9   DCCLXIII / 09   /   How an order erases its own evidence
+
+Second bound / the time available to forget
+
+A service sequence can restore every status while reversing the tested order. For the rightmost tested edge 0 and its untested neighbor 1, a word $iab$ means edge $i$, left choice $a$, right choice $b$.
+
+Signs | Six starting bits | Restoring word
+
+$0,*$ | $000100$ | $001$
+
+$1,0$ | $000111$ | $001,\ 100,\ 000,\ 110,\ 011$
+
+$1,1$ | $000101$ | $001,\ 101,\ 001,\ 111,\ 011$
+
+Prepare the three sites from three disjoint zones to their right and undo the preparations after the loop. Each zone of length $R$ has a positive linear number of usable even pairs except on mass $Ce^{-cR}$. An even pair with two ones can be set to any such pair in at most two calls. Move it left across consecutive odd links by whole-site swaps. At each earlier even link keep the displaced letters in cyclic order behind the new pair. This costs $O(R)$ steps.
+
+The displaced order limits the number of possible inputs at any step to a constant given the three supply indices, the step edge and the signs. Average over the available choices of supply. The $O(R^3)$ triples cancel the $O(R^{-3})$ choice weights. Telescoping signed differences around the loop costs $O(R)$ by Cauchy--Schwarz. With $B$ the bad probability conditional on signs,
+
+    \|g\|_2^2\le CR\langle g,H_Sg\rangle+B\|g\|_\infty^2,\qquad \E B\le C e^{-cR}.
+
+Apply this to $a_t^S$ with sup norm at most one and differentiate its squared norm. The mean squared norm is bounded by $e^{-ct/R}+Ce^{-cR}$. Take $R$ of order $\sqrt t$ on the infinite path. On a finite path take $R$ of order $r^{2/3}$ for $t\ge r^{4/3}$, fitting the three zones before $f$ for large $r$.
+
+Combine both sides by Cauchy--Schwarz over the common signs. Group characters by rightmost edge and apply Parseval within each group. The sum of square roots of group sizes is at most $(1+\sqrt2)\sqrt{2^m-1}$. This proves the bound. The full path multiplicity argument is in Limits.md.
+
+§ 10   DCCLXIV / 10   /   How a time record escapes that bound
+
+Take a finite open path. The receiver may be its first edge, and the varied opportunity its last. Neither is chosen according to the outcome. A polynomial in $n$ will suffice for the two observation lengths, though the proof gives no practical degree.
+
+A local statistic available from ordinary orders
+
+Let $H_k$ be the probability of crossing on every one of $k$ consecutive calls to the same link alone, conditional on its current counts. On an odd link a service may permute its two counts, so $h_*=(1-z_i z_j)/2$ is unchanged. Consequently
+
+    H_k=h_*^k,\qquad 1-4H_1+4H_2=z_i^2 z_j^2 .
+
+The right side detects two homogeneous sites. The receiver can estimate its time mean without observing a status.
+
+For example divide the window into triples of bins of width $\delta=n^{-8}$. Let $B_i$ be the change in order over bin $i$. Average $\delta^{-k}B_1\cdots B_k$ over groups for $k=1,2,3$. The leading way to score is one call per required bin and no touching neighbor during those bins. All additional possibilities have probability $O(\delta^{k+1})$. The conditional bias is $O(\delta)$. Centered scores are bounded martingale differences of size $O(\delta^{-3})$. The group-start error relative to time averages is $O(n\delta)$ with high probability by counting all jumps. A sufficiently large polynomial gives errors $O(n^{-3})$ with failure below any requested inverse power.
+
+A different implementation when local calls are visible
+
+Merge the $v$ opportunity streams touching the two endpoints. For each consecutive pair score $v^2(-1)^{h_1+h_2}$ if both are the receiver's own and zero otherwise. Its conditional expectation before the first label is $z_i^2z_j^2$. At an endpoint $v=2$. Overlapping scores split by index parity into two martingale estimates. The compensated Poisson sum controls conversion to physical time.
+
+The first implementation pays for a fine sampling grid. The second pays for labels of touching calls, including failed opportunities. Neither asks a service to wait or repeat.
+
+§ 11   DCCLXIV / 11   /   Why local averages represent a class
+
+This is the geometric step. Use the count letters $c_i=\sigma_i z_i\in\{-1,0,1\}$. An odd edge swaps different letters with positive rate. On an even edge a pair of equal letters may be changed into any equal pair via $00$ in at most two transitions. Here zero denotes a real mixed site.
+
+Lemma / a transposition in a short interval
+
+For each $D>0$, except on stationary mass $O(n^{-D})$, every two consecutive members $i,j$ of a sign class can have their letters interchanged by $O(\log^2 n)$ legal count transitions, restoring all other letters. Only a neighborhood of length $C_D\log n$ is used.
+
+Preparation. An even edge with equal letters is a supply. On disjoint candidate pairs its probability is $6(1-\theta)p^2(1-p)^2$. Given a supply to the right, set one target letter recursively. At an odd edge set the next letter to the target and swap. At an even edge set the next letter equal to the current one and change the resulting pair. Stop at the supply. This costs at most two steps per traversed edge. Make a whole interval zero from left to right using successive disjoint supplies farther right. Keep this path for reversal.
+
+Transport. A letter $x$ can move into a zero at the next site of its class if at least one intervening site is zero. With no intervening sites use the odd edge. Otherwise all intervening sites are of the other class. Move a zero to their last position by odd swaps. Create $(x,x)$ there and at the destination, move the new intervening $x$ to their first position and erase it with the original $x$. Move the new zero to the former blank position. All intervening letters are restored.
+
+§ 12   DCCLXIV / 12   /   A legal swap without a supplied route
+
+Interchange. Write $+$ for the class of $i,j$ and $\ell$ for the number of intervening $-$ sites. If $\ell=0$, use the odd edge. Otherwise prepare a zero interval strictly after $j$ containing three successive $+$ sites, then at least $\ell$ further $-$ sites. Use the reflected construction when there is more room on the left.
+
+Move the letter of $j$ to the last of the three $+$ sites. Evacuate the intervening $-$ letters rightmost first to the $-$ positions beyond the triple, farthest destination first. Each crossed $+$ run still contains a zero, including the run holding the parked letter. Move the letter at $i$ to the penultimate site of the triple and swap the two parked letters by an odd call.
+
+Return along the same routes with the new letter values, first to $i$, then restoring the $-$ letters in reverse order, then to $j$. The transport steps are chosen for the current letters. The zero interval is now exactly as prepared. Reverse the preparation itself. All changes outside $i,j$ are undone at count level.
+
+Why enough room is typical
+
+A gap of length $\ell>0$ consists of a run of $\ell-1$ odd links between two even links. A geometric tail and a union bound give $\max\ell=O_D(\log n)$. A block of five link signs $11011$ gives three consecutive sites of each class, regardless of orientation. Independent disjoint blocks within a sufficiently long logarithmic interval supply the triple, and blocks in a second such interval supply enough opposite positions. In a third, longer interval disjoint candidate pairs give more than enough supplies for the entire first two intervals. Each failure probability can be made $O(n^{-D-2})$ by the binomial exponential bound. Union over starting sites and orientations proves the claim.
+
+Each complete transported letter costs at most a constant times the interval length because successive gaps are disjoint. There are $O(\log n)$ letters and preparations. Each nontrivial count transition has rate at least $1/4$.
+
+The proof uses possible paths in the state space. The physical law never locates a supply, assigns a destination, chooses a triple or runs a reverse program. The next step turns existence of those paths into a bound on the actual unscheduled motion.
+
+§ 13   DCCLXIV / 13   /   An averaging theorem without ergodicity
+
+Let $\pi$ denote the joint stationary measure on frozen signs and counts. Let $P_t=e^{-tH_0}$ denote the ordinary count semigroup, with $\mathcal E(g)=\langle g,H_0g\rangle_\pi$. Use $\Pi$ to average over permutations within each sign class, keeping the signs fixed.
+
+From a path to an inequality
+
+For one transposition $\tau$ in the lemma, telescope the change of a bounded function $g$ along its path, square and apply Cauchy--Schwarz. On a fixed local interval there are at most $3^{C_D\log n}$ count words. Stationary ratios between two local words are at most $(\min_i\pi_{\rm site}(i))^{-C_D\log n}$. Both are polynomial for fixed $D,p,\theta$. The rest of the input is unchanged. Summing over choices of interval and step and using the rate bound costs only another polynomial. Hence
+
+    \|g-g\circ\tau\|_2^2\le n^B\mathcal E(g)+O(n^{-D})\|g\|_\infty^2.
+
+A sign-dependent permutation decomposes into at most $n^2$ such swaps. Each one preserves $\pi$, so the triangle inequality suffices. For $|f|\le1$, $F=f-\Pi f$, self-adjointness of the group average gives
+
+    |\langle F,g\rangle|\le n^{B'}\sqrt{\mathcal E(g)} +O(n^{2-D/2})\|g\|_\infty .
+
+The constants may change when $D$ increases.
+
+From energy to the actual service history
+
+Set $g=P_t F$. The spectral inequality $\lambda e^{-2t\lambda}\le1/(2et)$ gives $\mathcal E(g)\le\|F\|_2^2/(2et)$. Integrate the stationary covariance to obtain
+
+    \E_\pi\!\left[\left(T^{-1}\int_0^T F(\eta_t) \dd t\right)^2\right] \le C\left(n^{B'}/\sqrt T+n^{2-D/2}\right).
+
+Choose $D$ first and then $T=n^B$ with a sufficiently large new exponent. Chebyshev and a union bound give arbitrary polynomial precision and reliability for polynomially many bounded tests. This includes a local pair times any bounded function of the class totals. The result replaces an observable by its class average inside the time average. It does not assume the totals themselves have equilibrated.
+
+§ 14   DCCLXV / 14   /   The cost of fluctuations
+
+Orient the two classes so that the odd receiving edge lies in $+$. Their sizes are $a,b$ with $a+b=n$. Define the four fluctuating totals
+
+    U=\sum_+ z_i^2, V=\sum_-z_i^2, X=\sum_+ z_i, Y=\sum_-z_i .
+
+Thus $q=U-V$ and $L=X+Y$. Use an overbar for a time average and write $u,v,x,y$ for the four means. Put $\mu=2p-1$ and $J=\sqrt{n\log n}$.
+
+With arbitrarily high polynomial probability throughout either polynomial window, $a-b=O(J)$, $U=\rho a+O(J)$, $X=\mu a+O(J)$ and likewise for $V,Y$. For the first estimate sum the bounded martingale differences $\sigma_{i+1}-(2\theta-1)\sigma_i$. For the others the single-time law remains product even at specified jump indices. Use bounded-sum tails and a union bound. The two windows can be dependent.
+
+Only even calls change these totals
+
+After class averaging, an even link sees a uniform pair from opposite classes. From the count table the conditional mean increments and raw squared increments satisfy
+
+    \begin{aligned} 2ab F_U&=ab-aV-bU+XY,\\ 2ab F_X&=UY-XV,\\ 2ab G_{UU}=2ab G_{XX}&=UV-XY+(a-U)(b-V). \end{aligned}
+
+Telescope $U,X,U^2,X^2$ and subtract their integrated drifts. The martingale variances are $O(Tn^3)$ since total rate is $O(n)$ and each square changes by $O(n)$. Divide by $T$ times the number of even links, typically of order $n$. Apply the preceding replacement theorem to every drift and normalized multiplier. With errors smaller than $n^{-9}$ one obtains, for $Z=U,X$,
+
+    \av{F_Z}\simeq0,\qquad 2\av{(Z-\bar Z)F_Z}+\av{G_{ZZ}}\simeq0 .
+
+This is the point where the local motion supplies a correction that an independent-site approximation would miss.
+
+§ 15   DCCLXV / 15   /   Subtracting the unknown background
+
+Substitute $V=U-q$ and $Y=L-X$. The centered $F_U$ equals $-n(U-u)/(2ab)+O(J^2/n^2)$. The centered $F_X$ equals $-\rho n(X-x)/(2ab)+O(J^2/n^2)$. Both $G$'s equal $\beta^2+O(J/n)$. Multiplying by centered totals and using the drift balances gives
+
+    \Var_t U=\frac{ab}{n}\beta^2+O(J^3/n),\qquad \Var_t X=\frac{ab}{\rho n}\beta^2+O(J^3/n).
+
+These are temporal variances within each window. Their leading terms are the same across the two windows.
+
+Let $\Delta$ mean after minus before, $\ell=L/n$, $d=a-b$, $w=x-a\ell$. The $X$ drift gives
+
+    x=\frac{Lu}{2u-q}+O(J^2/n)=\frac L2+\frac{Lq}{2\rho n}+O(J^2/n).
+
+Thus $w=O(J)$ and $\Delta w=O(J^2/n)$ since the impulse changes $q$ by at most two. Now
+
+    \frac{\av{XY}}{ab}=\ell^2-\frac{d\ell w+w^2+\Var_t X}{ab}, \qquad n u=ab+a q+\av{XY}+O(n^{-8}).
+
+The first expression changes by $O(J^3/n^3)$, so $\Delta(u/a)=\Delta q/n+O(J^3/n^3)$.
+
+Only the local order trace enters the answer
+
+With $\widehat H_k$ from page 11, put $\widehat A=1-4\widehat H_1+4\widehat H_2$. At an odd link the averaging theorem gives, for $m=u/a$,
+
+    \widehat A=\frac{\av{U(U-1)}}{a(a-1)}+O(n^{-3}) =m^2+\frac{\Var_t U-a m(1-m)}{a(a-1)}+O(n^{-3}).
+
+The correction is $O(1/n)$ but changes by only $O(J^3/n^3)$. The receiver computes
+
+    \boxed{\ R=n\sqrt{\max(0,\widehat A)},\qquad \Delta R=\Delta q+O\!\left((\log n)^{3/2}/\sqrt n\right).\ }
+
+Neither $a,b$ nor the field of signs is an input. The individual level $R$ can be far from $q$. The signed change is recovered by rounding the difference.
+
+§ 16   DCCLXV / 16   /   One bit across the unobserved interval
+
+The receiver can retain just $B=\lfloor R/2\rfloor\bmod 2$ from the first window. A shift by two flips this bit. Because the estimate has a small error, a proof must also rule out systematically landing at the rounding boundaries.
+
+A deterministic threshold works
+
+The expansion on the preceding page gives, with $\rho=1-\beta$,
+
+    R=R_0+O(J^3/n^2), R_0=b+q-\beta+c_n L^2/n, c_n=\frac bn-\frac{(q/\rho)^2-d^2}{4an}=\frac12+O(J/n).
+
+Indeed $w=\ell(q/\rho-d)/2+O(J^2/n)$. In the square-root expansion the leading $\Var_t U$ correction cancels the $-\Var_t X/a$ term up to $O(J^3/n^2)$.
+
+Condition on signs and which initial sites are homogeneous. This fixes $q$ and $c_n$. For $M$ homogeneous sites, $L$ has law $2\operatorname{Bin}(M,p^2/\rho)-M$. Typically $M=\rho n+O(J)$. Split the independent sum in half, and let $D$ be the second half minus an independent copy. Cauchy--Schwarz over the first half and the two-point characteristic function give
+
+    |\E e^{\pi i k R_0}|^2 \le \E_D e^{-cn\|2k c_n D/n\|_{\mathbb R/\mathbb Z}^2} \le C(1/k+1/\sqrt n)+2 e^{-c'n/k^2}.
+
+For the last inequality restrict to $|D|\le n/(4k)$ and sum the Gaussian using the $O(n^{-1/2})$ maximum binomial atom. The tail gives the exponential term.
+
+Take $H=\lfloor n^{1/3}\rfloor$. Average $H^{-2}|\sum_{j=0}^{H-1}e^{2\pi i jt}|^2$ at $t=R_0/2$. It is bounded below by a positive constant within $1/(4H)$ of an integer. The frequency bound gives probability $O(H^{-1/2})$ there. Since $J^3/n^2=o(1/H)$,
+
+    \mathbb{P}\{B_{\rm pre}⊕ B_{\rm post}\ne\ind_{\Delta q\ne0}\} =O(n^{-1/6}).
+
+This needs no shared random offset. The changed bit answers one yes/no question. Recovering the sign of a jump by subtraction uses the fuller earlier estimate.
+
+§ 17   DCCLXV / 17   /   Who can read it?
+
+A link can identify its own type
+
+On either type $\widehat H_1=\beta+O(J/n)$. A third rapid crossing tests how the preceding two calls changed the local state. The four input categories are equal homogeneous, opposite homogeneous, one mixed, both mixed. Their triple-crossing probabilities are $(0,1,1/8,1/8)$ for odd and $(0,1/2,1/8,1/4)$ for even. Class replacement and concentration therefore give
+
+    8\widehat H_3= 2\beta+\begin{cases}3\beta^2 &\text{odd},\\ 2\beta^2 &\text{even}\end{cases} +O(J/n).
+
+Compare to $2\widehat H_1+(5/2)\widehat H_1^2$. The gap stays positive for every fixed interior density. It suffices to check the receiver type in the later window, so an unclassified fixed receiver still needs just one earlier bit. On an even receiver this test abstains.
+
+Equal-prior success of the jump test
+
+For ordinary versus flipped, answer flipped on a detected jump and ordinary otherwise. At an odd receiver the success tends to $(1+J_*)/2$. At a single preassigned link of unknown type, it tends to $(1+\theta J_*)/2$. One can instead prospect a predetermined region of $w$ links, choosing its first odd link by an earlier local calibration. Its failure probability is $\le(1-\theta)^w+o(1)$. Selection or metadata must be charged if used.
+
+For forced stay versus forced trade at an eligible receiver with hidden source sign, the jump probabilities are $\theta\beta^2$ and $(1-\theta)\beta\rho$. The magnitude of their difference is the gap this record attains. An exact cancellation says nothing about a more capable observer.
+
+$p=1/2,\ \theta=1/4$ | Odd receiver | One blind placement
+
+Ordinary vs flipped | $5/8$ | $17/32$
+
+Ordinary vs flipped, active | $3/4$ | $9/16$
+
+Forced stay vs trade, hidden type | $9/16$ | $33/64$
+
+These are attainable asymptotic values for the stated decision rules. Page 26 gives the stronger optimum for separated histories under ordinary versus flipped.
+
+§ 18   DCCLXVI / 18   /   Where the original registers are now
+
+The short-window test excluded every visit. The long windows can contain many visits by the four founders. We can still prove dilution at any specified late sample on the path. For a tag initially at any fixed slot, any target slot $j$ and $t$ above a sufficiently large polynomial in $n$,
+
+    \mathbb{P}\{\mathrm{tag}_t=j\}\le C/n.
+
+This statement averages over the stationary preparation and frozen signs.
+
+A loop that gives one label many possible locations
+
+Write $2a+b$ for the chosen roles on one edge. The words $010232$ on even and $012312$ on odd restore all four bits. When the right site is mixed, independently relabeling the slots on each side lets either designated left label move right. The replay checks all inputs. Orient the path from the target $j$ toward its longer side.
+
+Use the first disjoint candidate supply strictly ahead of the current site to prepare the next site mixed. This is the count preparation on page 12, lifted to an actual role sequence. Perform the six-call loop and undo the preparation with precisely the reversed roles. All bits return. The label is strictly farther forward, since the preparation never touched its initial site. The label cannot have passed the far end of the chosen supply.
+
+Repeat on the unchanged bits. With failure mass $O(n^{-D})$ the chosen half contains $c n$ disjoint supplies and no gap longer than $C_D\log n$, by the binomial and geometric tails. A step can pass at most its first eligible supply. Hence at least $c'n$ distinct slots are reached by successive loops of logarithmic support. Preparations and inverses can affect ordinary cargo, which does not control any transition here.
+
+Turning possibilities into probabilities
+
+Use the stationary law of ordinary bits, signs and a uniform tag. It is reversible because each fixed-role marked service is an involution. From one specified starting slot the density $g_t$ has $0\le g_t\le2n$, squared norm at most $2n$ and energy at most $n/(et)$. Its sum over tag positions for each configuration is $2n$ since the status marginal stays stationary. The next page gives the comparison.
+
+§ 19   DCCLXVI / 19   /   What dilution proves
+
+Let $\eta$ denote the untagged state, including signs. For each successful loop above with starting slot $k$ and final slot $k'$, integrate the squared difference of $g_t(\eta,k)$ and $g_t(\eta,k')$ over the good untagged states. It is bounded by $n^B\mathcal E_{\rm tag}(g_t)$. To see this, telescope over the local roles. For any transition, the interval, starting slot and step index cost polynomial factors, the interval has at most $4^{C_D\log n}$ possible input words, and the bits outside it are unchanged. Binary weights agree and passing to a uniform tag costs $2n$. This count permits state-dependent starting slots.
+
+Sum the resulting norm bounds over at most $2n$ loops and average over the first $c'n$ distinct destinations. The sum rule for $g_t$ now yields
+
+    \mathbb{P}\{\mathrm{tag}_t=j\} =\frac1{2n}\E_\eta g_t(\eta,j) \le \frac1{c'n}+n^{B'}t^{-1/2}+O(n^{-D}).
+
+Choose $D>2$ and $t$ sufficiently large. Reversibility gives the same result backwards. Immediately after the varied call all four tags together still occupy the source slots. The post-call bits are stationary, so the union bound applies on both sides and in both alternatives.
+
+A quiet interval around the unknown event
+
+Take observation windows $[-2T,-T]$ and $[T,2T]$ with sufficiently large polynomial $T$. The impulse can occur at any preassigned time in $[-T/2,T/2]$. Each observation window has an unchanged sector. The receiver need not be told the exact instant of the impulse. At each deterministic sample the probability that any founder is at the two receiver sites is $O(1/n)$. The expected fraction of such samples is also $O(1/n)$.
+
+A necessary caution. The measured change in the raw frequency is itself of order $1/n$. A vanishing fraction of visits does not prove that deleting all visits leaves the long-record statistic intact. The strict exclusion theorem on page 7 concerns the early signal. Establishing both properties in one experiment remains open.
+
+§ 20   DCCLXVI / 20   /   How slow is the effect in actual paths?
+
+We simulated ordinary role-level calls on open paths with $p=1/2$, $\theta=1/4$, an odd first link and one flipped last-link call. The $n-2$ separation is fixed before sampling. Independent earlier and later schedules start at the central states, the earlier one run backwards by reversibility. Each stream keeps all calls, including those on the source. Uniform edge choices implement the event order of equal-rate Poisson clocks.
+
+At the receiver, group consecutive calls touching its two sites into disjoint pairs. On pairs both on the first link use $(-1)^{h_1+h_2}$ and divide by the number of accepted pairs. This is a count-based variant of the labelled sampler, with no fine time grid. It requires access to local opportunity labels. The proof on page 11 uses all starts with intensity normalization. This experiment tests the related disjoint-pair implementation.
+
+Sites | Trials | Pairs per side | Exact rounded $\Delta R$ | Mean $|\Delta R-\Delta q|$
+
+12 | 384 | 262,144 | 96.9% | 0.208
+
+24 | 384 | 262,144 | 79.4% | 0.332
+
+48 | 384 | 262,144 | 34.6% | 0.935
+
+48 | 128 | 262,144 | 36.7% | 0.879
+
+48 | 128 | 1,048,576 | 71.1% | 0.443
+
+48 | 128 | 4,194,304 | 93.0% | 0.241
+
+The last three rows extend the same first 128 seeds of the 48-site run, using a new simulation from the same central state seeds. The first-window length changes which random numbers feed the second window. Within the extension all three rows are nested. There were 30 jumps among 128 cases. Always reporting zero would recover 98 of 128 changes. At the largest budget, rounding recovered 119.
+
+The simulation also compared a single prior bit, with a shared uniform offset in the floor for this finite diagnostic. It fired in 28 of 30 jump cases and 7 of 98 non-jump cases at the longest budget. The deterministic threshold theorem needs no offset. These numbers estimate recovery of a jump in the flipped arm, a different target from guessing the intervention.
+
+§ 21   DCCLXVI / 21   /   Is there any other durable evidence?
+
+The local averaging lemma has a stronger consequence. First close the path into a ring if desired. In the consistent case $\prod_i(2s_i-1)=1$ around the ring, retain $S=(L,q)$. On an open path use the same pair. On an inconsistent ring use $S=L$ alone. The two ring cases are individually typical conditional ensembles, since their probabilities tend to $1/2$ for fixed interior $\theta$.
+
+Theorem / loss of all the other status information
+
+Fix the signs for the definitions below. Let $\nu$ be the product law on ordered binary slots, $P_t$ their actual transition kernel, and $\nu_S$ the law conditioned on the indicated sector. For every $K>0$ there is a finite $B$ such that for $t\ge n^B$
+
+    \boxed{ \E_s \E_{\xi\sim\nu} \TV\!\left(P_t(\xi,\cdot),\nu_{S(\xi)}\right)\le n^{-K}. }
+
+The sign expectation may be conditioned on either ring type. Constants can depend on $p,\theta,K$. Rare frozen configurations need not mix at all. This is an averaged statement over initial inputs. The sector here concerns status bits only. Tags, cargo states, protected jobs and absolute labels are outside the kernel.
+
+Why the inconsistent cycle mixes more completely
+
+Lift the inconsistent ring to two turns and assign signs there. Each original site appears exactly once in the $+$ class of the lift. Successive $+$ representatives have logarithmic gaps with high probability. The short interchange proof on pages 12–13 works inside each local interval since its projection is injective, even where the drawn seam was placed. Transposing successive representatives therefore generates all site permutations downstairs. On a consistent ring or path the corresponding swaps generate permutations within each class.
+
+This argument uses only a local orientation on each interval. Bad-event bounds for intervals crossing an arbitrary seam follow from the same iid word bounds and a union over origins before conditioning on ring type. No site has to recognize that it lives on a cycle.
+
+The local sign rule is the same in both rings. A single global inconsistency changes which distinctions can survive long enough to be read from the status history.
+
+§ 22   DCCLXVI / 22   /   From count permutations to all binary slots
+
+First lift each legal count path to a sequence of actual role choices. The counts at the end are correct but orientations within mixed sites may have changed. To flip a particular mixed site, use a supply beyond a neighboring site to prepare that neighbor. On an even edge prepare it mixed, then go through an opposite homogeneous pair and back, choosing the required orientations. On an odd edge prepare it homogeneous, trade the mixed count out and back, choosing its returning orientation. Reverse the neighbor preparation exactly. The target alone is reversed.
+
+For a count path of logarithmic support, repair all affected orientations this way. When sites are swapped, prescribe the desired swapped orientations. The additional supplies can be taken beyond either end of the original interval on the longer available side. Preparation may cross other sites but its inverse restores them. A disjoint supply beyond the interval is untouched by the original path and reusable after each repair. Thus each generator has logarithmic support and polynomial path length, with the same arbitrarily small polynomial exceptional mass. The eight two-call cases are checked in sectors.py.
+
+The remaining states after permutations
+
+Let $\Pi$ now average over within-site and available site permutations. Project the ordinary generator onto its invariant functions under these permutations. Its rates between orbits are conditional mean rates. We use it only for a quadratic-form bound.
+
+For a consistent orientation let $x_k,y_k$ count $c_i=\sigma_i z_i=k$ in the two classes, $k\in\{-1,0,1\}$. Their differences $d_k=x_k-y_k$ are fixed by
+
+    \sum_k d_k=a-b,\qquad d_1-d_{-1}=L,\qquad d_1+d_{-1}=q .
+
+Write $t_k=\min(x_k,y_k)$. The three $t_k$ have a fixed sum. Each even edge draws a uniform opposite-class pair after projection. An equal pair of letters $k$ can become a pair of zeros, or vice versa, with probabilities $1$ or $1/4$ for $k\ne0$. Therefore one unit of $t$ can move through zero between any two colors. Each feasible direct step has rate at least $1/(4n^2)$ provided an even edge exists. Absence of even edges has exponentially small probability and may be treated as exceptional.
+
+§ 23   DCCLXVI / 23   /   Why the last few counts equilibrate
+
+Conditional on $L$, every binary configuration has the same weight. The mass of an orbit at fixed $L,q$ is proportional to
+
+    W(t)=\frac{2^{x_0+y_0}}{\prod_{k=-1}^1 x_k! y_k!}.
+
+The exponent counts independent mixed-site orientations. Each factor as a function of $t_k$ has successive ratios $4^{[k=0]}/((x_k+1)(y_k+1))$, decreasing with $t_k$.
+
+Choose a maximizer $t^*$. Move one unit from any coordinate above its optimum to any coordinate below its optimum. Weight cannot decrease. Indeed the gain ratio for the deficient coordinate is at least the ratio of its last unit at the maximum. The lost ratio at the excess coordinate is at most the ratio of its first extra unit there. Optimality orders those two ratios. If a transfer between nonzero colors must pass through zero, its one intermediate weight is at least the previous weight divided by $4n^2$, by the same factorial formula.
+
+An inconsistent ring
+
+Here only the total number $W$ of homogeneous sites remains after permutation, at fixed $L$. Its allowed values run from $|L|$ to $n$ in steps of two within the correct parity. Up to normalization their weights are
+
+    \frac{2^{n-W}}{((W+L)/2)! ((W-L)/2)! (n-W)!}.
+
+The ratio for increasing $W$ by two is $(n-W)(n-W-1)/((W+2)^2-L^2)$, decreasing along the interval. Opposite homogeneous sites and pairs of mixed sites on even links realize the two directions, with every nonzero rate at least inverse polynomial.
+
+A polynomial energy comparison
+
+In either case there are polynomially many orbits per sector. Join each to its maximum by the paths above. For an orbit function, bound variance by the squared difference from the value at that maximum. Telescope on each path. Its length is $O(n)$, and the weight of the starting orbit is at most polynomial times the weight of any visited orbit. The rate lower bound and the polynomial number of starts give
+
+    \|\Pi g-\E_\nu[g\mid S]\|_2^2\le n^c\mathcal E(\Pi g).
+
+The exponent here is absolute. No lower bound on the minimum mass of a full binary configuration has entered.
+
+§ 24   DCCLXVI / 24   /   Why the bound holds for full records
+
+For initial word $\xi$ set $f_t(\eta)=P_t(\xi,\eta)/\nu(\eta)$ and $g_t=\sqrt{f_t}$. At each $\eta$, stationarity gives $\E_{\xi\sim\nu}g_t(\eta)^2=1$. This identity is essential. A worst-case density bound could be exponential.
+
+Repeat the local path comparison for $g_t$ in binary slots. On failure of a swap $\tau$, retain the error as the integral over the bad set of $2(g_t^2+(g_t\circ\tau)^2)$. Averaging over starts costs exactly four times its mass. Each permutation preserves $\nu$. Telescoping the generators and averaging the permutations gives, for arbitrary $D$ with an adjusted path constant,
+
+    \E\|g_t-\Pi g_t\|^2\le n^{c_D}\E\mathcal E(g_t)+O(n^{-D}).
+
+Expectations here include signs and stationary starts. Exceptional sign fields cost their probability since $\|g_t\|_2=1$. The generator has norm at most $2n$, hence
+
+$\mathcal E(\Pi g_t)\le2\mathcal E(g_t)+4n\|g_t-\Pi g_t\|^2$.
+
+With the preceding orbit bound and a larger initial $D$, the same form of estimate holds for $\|g_t-\E_\nu[g_t\mid S]\|^2$.
+
+Averaging entropy loss avoids a small-state assumption
+
+By reversibility and $(u-v)(\log u-\log v)\ge4(\sqrt u-\sqrt v)^2$,
+
+    -\frac{\dd}{\dd t}\E_\nu[f_t\log f_t]\ge4\mathcal E(g_t).
+
+Use positive times on the communicating component, taking the limit at zero. Initial relative entropy is $-\log\nu(\xi)=O_p(n)$ for fixed $p$. Thus some common time in $[T/2,T]$ has mean energy $O_p(n/T)$. Here the subscript indicates dependence on $p$.
+
+The square root of the sector density is the unit vector $h=\ind_{\{S=S(\xi)\}}/\sqrt{\nu(S=S(\xi))}$. Since $g_t$ is supported there and nonnegative, its squared distance to $h$ is $2(1-\langle g_t,h\rangle)$, at most twice the squared residual after projection. Total variation is at most this unsquared distance by Cauchy--Schwarz. Choose $D$ and then the polynomial $T$ sufficiently large. Contraction toward the stationary sector law gives the assertion at all later times.
+
+§ 25   DCCLXVI / 25   /   One link reaches the global limit
+
+The experiment with a gap
+
+Allow an observer the entire earlier status history, and the entire later one. Reveal signs, roles and all cargo changes computed within those histories. Leave a long unobserved interval between the varied call and the later record. There is no other way to carry evidence through that interval except the status process and the observer's saved earlier record. In particular a cargo order increment measured across the gap, a register identity or a log of the omitted calls would be extra data.
+
+Couple the early record identically under the ordinary and flipped hypotheses, including the state and chosen roles just before the variation if desired. Conditional on each resulting post-call state, replace the law at the end of the gap by equilibrium in its sector. Each replacement costs $O(n^{-K})$ in joint total variation, by the averaged theorem and the marginal product law. Generating any length of subsequent record cannot increase this cost. The ideal future laws are identical when there is no jump. They have disjoint sector support when there is a jump.
+
+    \begin{array}{ll} \text{Path or consistent ring} & \TV_{\rm full}= J_*+o(1),\\[3pt] \text{Inconsistent ring} & \TV_{\rm full}= O(n^{-K}). \end{array}
+
+For the consistent ring the conditional source-type probability differs from $\theta$ by exponentially little. Conditioning on an odd receiver likewise preserves the limit. On the first line reading the sector before and after attains the lower bound. Pages 11–18 attain the same limit using ordinary order samples at just one odd link, no global sign map and one earlier bit. The local proof applies on a consistent ring by using the same short intervals around each gap. On the second line $L$ never changes, even under the forced alternatives.
+
+What is sharp. With a sufficiently long gap and this record model, an eligible single link asymptotically extracts all the discrimination available from the entire status history for ordinary versus flipped. A single inconsistent circuit removes that persistent advantage even for a reader of unlimited size.
+
+This distinguishes long-lived evidence from transient order effects. A service can still change actual deliveries on an inconsistent ring. The theorem concerns the ability to identify that variation from separated records.
+
+§ 26   DCCLXVI / 26   /   What the observer still owes
+
+One old bit, many uses
+
+A fixed bank of endpoint orders loses the signal. A time record can retain it because the probability of repeated crossing depends on the local counts. The normal law creates a conserved imbalance. It keeps supplying samples of that same imbalance through ordinary work. The receiver does not have to identify a messenger, trace a route or know either class size.
+
+The statistic takes $O(\log n)$ working bits for a fixed polynomial sampling budget. It needs a distinguishable order contrast. A counter, timing or marked local calls, a comparison boundary and a procedure for isolating its retained bit are resources. An irreversible counter cleared for free would violate the closed-world accounting. This proof concerns information in a record. It has not synthesized the closed observer that stores and clears it.
+
+Where the other branches enter
+
+System Theory. The moving-cut construction uses one restricted initial distinction to support many questions about dependent data. Its self-dating extension charges at least $H(J)-\mathbb{P}(0<J<n)$ bits in its two-sided presence geometry. Our two windows can bracket an unknown event, but they do not name its age. No growing set of independent historical answers is recovered.
+
+Recursion. In What Travels After They Leave, a moving algebra carries operations exactly in one law. Its separate random-call construction gives order covariance of size $r^{-2}$ with local bias and new matter. Here a fixed link recovers a conserved change from fluctuations. No fresh matter is assumed in this finite status process.
+
+Lean and collision work. The sign around a newly closed path selects which records can endure. This gives a boundary test for colliding paths even if activity continues in both cases.
+
+Next experiment. Can an occupied resident accumulate the two-call statistic using the same reversible services, carry its reference through an unannounced change and return its working space while all old jobs remain correct? Test ordinary versus flipped and forced stay versus trade separately. Require a ledger for the timing information, old correlations and every residual register.
+
+The accompanying replay includes proof supplements, finite operator checks, the local path constructor, tag words, simulation sources and run tables. The asymptotic arguments are written proofs awaiting independent review.

@@ -1,0 +1,798 @@
+[[page 1]]
+DISTINCTIONS             /    49F                                                          28 DEC 2026
+
+Where to look next
+A learner builds a record of possible inputs from the measurements it
+discovers. What survives a sudden change in which inputs matter?
+
+  What a 27-bit record buys
+  Paid episodes per job, averaged in blocks of four. The vocabulary changes after job 12.
+
+                 Restart                       Retain until full                  Cold survey
+
+  16000
+
+      0
+          4               8               12                16               20                 24
+
+          Horizontal labels give the last job in each block. Means over twelve paired lineages.
+
+The cost of incomplete experience
+Inputs the observer has never met and inputs that its record can no longer distinguish
+both make future searches harder. Their costs can multiply.
+
+A second chance to learn
+The learner can treat overflow as a reason to begin a new record. In a controlled
+experiment this restores the ability to find relevant inputs after an unannounced
+change.
+
+MATHEMATICS / WORKING PROOFS                                                       Access and inheritance
+
+[[page 2]]
+DISTINCTIONS       /    49F                                                       Access and inheritance
+
+Learning what will matter by changing where to
+look
+The next job may require a relationship we have never encountered. Even its output can
+move to a fresh location, and the direction of its effect can reverse. What can an earlier
+learner prepare?
+We give a sharp learning curve in a model with a shared but unknown set of possible inputs.
+At every job the learner has to discover a new measurement. It receives no indication of
+which earlier measurements are relevant or which parts of them will survive. It can run
+paid experiments and keep a bounded record between jobs. The record it learns to use is a
+collection of regions to inspect. As more regions become relevant the learner can lower the
+resolution of the record, repeatedly, without reconstructing its original history.
+Three effects have separate prices. An input that has never mattered has to be found. A
+previously used input may be expensive to locate because the record blurred its address.
+Even with perfect recall the learner must demonstrate that a new relationship is real. We
+obtain matching lower bounds for arbitrary learning rules in the regimes specified below.
+We also price a single handoff when some inputs can move adversarially and only a few
+physical connections can be changed between measurements.
+
+1. A future task that has no passive signature
+There are n early inputs and r late outputs. An instrument sees a panel of at most b early
+inputs and all r late outputs. Each episode costs one unit. Between consecutive episodes of
+a job at most h new early inputs may enter the panel. The first panel of a job is free to
+choose. We assume
+                       1 ≤ d ≤ a ≤ b,     n ≥ 4b,   1 ≤ h ≤ b,   r ≥ max(2, b).
+The group size d is fixed. Results allow constants depending only on d and the error
+probability 0 < e < 1/2, also fixed. All logs in costs are natural. Storage and entropy are in
+bits.
+Within one job the useful input group S has size d, the useful output is i, and σ is an
+unknown sign. At each episode draw independent fair early signs X1 , . . . , Xn . The useful
+late sign is
+                        Yi = σGη             Pr(η = −1) = e.                             (1)
+                                  Y
+                                     Xv ,
+                                          v∈S
+Other outputs are independent fair signs. All new randomness is independent across episodes
+and of the past. In practice the learner sets the sign G of an intervention. In service G is
+fresh, fair and hidden, and the learner must predict it from one new episode. Practice and
+service have the same response law. A useful experiment can therefore be recognized by its
+response to a controlled variable. The learner chooses a panel before seeing the episode’s
+signs.
+No true group, true output or correctness indicator is returned after a job. Even observing
+all inputs and outputs passively with independent hidden G would give the same distribution
+
+28 December 2026   /     Working proofs                                                               2
+
+[[page 3]]
+DISTINCTIONS       /    49F                                                    Access and inheritance
+
+for every task. The fresh sign G in (1) removes the entire dependence in the observed
+joint law. The shared vocabulary defined below is likewise invisible to passive observation.
+Control is the source of relevance evidence here.
+
+Learning a decoder versus recovering the mechanism
+Write γ = 1 − 2e. Knowing the triple (S, i, σ) gives service accuracy (1 + γ)/2. We require
+the learner to produce a decoder with accuracy at least (1 + 0.8γ)/2 on the job, except with
+probability at most δ over learning. One may equivalently require exact recovery of the
+triple for the cost bounds.
+Proof. A decoder, even if granted all the raw signs in service, has conditional mean output
+f (X, Y ) ∈ [−1, 1]. The signs (X, Y ) have the uniform product law during service. The
+conditional mean of G is γσYi v∈S Xv . Hence to achieve the required accuracy, f must have
+                                Q
+
+inner product at least 0.8 with the signed monomial σYi v∈S Xv . The unsigned monomials
+                                                          Q
+
+are orthonormal. The sum of squared coefficients is at most Ef 2 ≤ 1 by subtracting the
+orthogonal projection. Two squared coefficients of size 0.82 cannot fit. One can extract the
+unique qualifying coefficient and its sign, allowing unlimited computation. Conversely an
+identified triple gives the optimal decoder using just d contacts. □
+The model bills access and inter-job storage. It grants temporary working memory, arithmetic,
+arbitrary candidate comparisons and uncharged computation between experiments. A late
+bank of growing size is read in parallel.
+
+2. The learning curve with a bounded record
+An unknown set A of a out of n inputs is drawn uniformly once. On each job the environment
+independently chooses a uniform d-subset of A, a uniform output among r = n and a fair
+polarity. Thus complete rules can turn over even while the input vocabulary remains stable.
+The learner keeps at most B bits between jobs, meaning no more than 2B states, with B a
+nonnegative integer. Independent public coins are allowed. Elapsed time, old outputs and
+old working memory cannot carry additional state. A job number can be supplied.
+Let U be the number of distinct inputs actually used on the first k jobs, and J the number
+of inputs of job k + 1 missing from their union. These quantities describe the experiment to
+the analyst. Neither is supplied to the learner. Put
+                        n
+                   x=     ,    y(u) = max{1, x 2−B/u } (u > 0),          y(0) = 1.
+                        b
+
+If U = 0 then J = d. We use 0 ≤ k ≤ n and require failure at most δ = n−(d+2) on each
+job, averaged over the environment and learner. This stringent confidence level prevents an
+apparently cheap solution from simply ignoring rare expensive tasks. The exponent can be
+increased to any fixed larger constant with corresponding changes in constants.
+Theorem 1. If h ≥ b/ ln n, the optimal expected cost of job k + 1 is
+                                                 h              i
+                                         Θ ln n E xJ y(U )d−J        .                           (2)
+
+28 December 2026   /    Working proofs                                                             3
+
+[[page 4]]
+DISTINCTIONS       /   49F                                                Access and inheritance
+
+One online learner achieves the bound simultaneously at all these ages. It need not know a
+or k. The lower bound permits unlimited effort on the first k jobs and even disclosure of
+their true triples after acquisition. The upper bound requires no such disclosures.
+When the record  can hold any previously encountered set of size at most a, for example if
+2B ≥ ai=0 ni , the optimum for every admissible h is
+    P
+
+                                               b
+
+                               Θ ln n + ln n +   E[xJ − 1] .                                (3)
+                                               h
+
+Thus a genuinely new input costs a factor x in the search, while each previously used input
+costs a factor y(U ) until the record has enough resolution. These factors multiply within a
+job. Multiplying across the inputs before averaging preserves the dependence between the
+novelty of a future group and the amount of compression already needed. A record that
+paid for one resolution early in development may have to pay for a coarser one later.
+The proof has three parts. First we price the evidence needed on a particular group. Next
+we count how many plausible groups can be inspected at low cost. Finally we construct a
+record that changes its resolution using only the choices the learner has already made.
+
+3. A price for looking at the right inputs
+In the null experiment Q every late sign is fair and independent, with all other rules
+unchanged. Call an episode a visit to S if the panel contains S. Until the first visit the
+experiment with useful group S is identical to the null experiment, since at least one fresh
+factor in (1) is missing. It may also remain difficult to distinguish the two for many visits.
+The location of the useful output is unknown.
+Condition on a starting record and any public seed. Let PS be the law averaged over a
+uniform output and fair polarity, held fixed for the job. We call S good in this conditional
+problem if its average probability of acquisition failure is at most 1/8. Write tS for its
+expected cost, and NS (t) for the number of visits by time t. After stopping we can pad a
+run with arbitrary legal panels.
+Lemma 1. For a good group S and integer t ≥ 8tS , there is a positive constant c such that
+
+                                     Q{NS (t) ≥ c ln r} ≥ 1/3.                              (4)
+
+Consequently tS ≳ ln r. The same conclusion (4) holds at a deterministic deadline t with
+success at least 7/8.
+Proof. Stop informative observations after v visits, replacing later observations by the null
+law. In the truncated experiment with a fixed output and polarity, the likelihood ratio
+relative to Q gains a factor
+                                    1 + γσGYi
+                                                Y
+                                                    Xℓ
+                                                   ℓ∈S
+
+at each retained visit. Conditional on the past and current chosen action this factor has
+null mean one, null second moment 1 + γ 2 , and null cross moment one with the factor of
+a different output. For opposite polarities at the same output the cross moment is 1 − γ 2 .
+
+28 December 2026   /   Working proofs                                                         4
+
+[[page 5]]
+DISTINCTIONS       /   49F                                                   Access and inheritance
+
+The panel choices can depend on previous answers. The rules for those choices are identical
+functions of a common history under either law.
+Thus the likelihood product for any two distinct hypotheses has null expectation at most
+one. Each individual likelihood has second moment at most (1 + γ 2 )v . To see the latter
+with random visit counts, divide its square by (1 + γ 2 ) raised to the number of retained
+visits so far. This gives a nonnegative martingale of expectation one at the bounded horizon.
+Averaging over 2r hypotheses gives the bound
+                                                     (1 + γ 2 )v − 1
+                                  EQ [(L − 1)2 ] ≤
+                                                          2r
+on the mixture likelihood L.
+The probability of successfully naming a hypothesis by time t with at most v visits in
+the original experiment is at most 2v /(2r). Indeed on those events the likelihood for each
+hypothesis is at most 2v , and the decision events are disjoint. For r ≥ 16 use v = ⌊(log2 r)/4⌋,
+and for smaller r use zero. The previous bound on success is at most 1/4. By Markov’s
+inequality and goodness, the probability of succeeding by t is at least 3/4. The event of
+making a (v + 1)st visit therefore has probability at least 1/2. Its law agrees under the
+original and truncated mixtures, since this decision precedes the answer to that visit. Total
+variation between the truncated mixture and the null is at most half the square root of the
+displayed second moment bound, less than 1/6. This proves (4), since v + 1 ≳ ln r. At a
+fixed deadline omit the use of Markov’s inequality. □
+For a good group, the chance of producing a correct answer without any episode is bounded
+by 1/(2r). This supplies the constant lower bound on tS needed to ignore integer roundings.
+In particular, for any starting record the number of good groups with tS ≤ t is at most
+                                                !
+                                              b
+                                            C   t/ ln r.                                       (5)
+                                              d
+Apply (4) at ⌈8t⌉ and sum null expectations of visit counts. Each null panel visits at most
+ d groups. A larger panel may require many moves to reach. In t episodes the number of
+ b
+
+distinct groups ever visited is bounded by
+                                                     b−1
+                                        !                     !
+                                        b
+                                          + (t − 1)h     .                                     (6)
+                                        d            d−1
+Charge each new group to a newly introduced member. A panel smaller than d creates none.
+
+4. How the record limits a future search
+Write D for the actual union of the first k input groups, so U = |D|. Given its size u, this
+set is uniform. Conditional on D and all earlier tasks and outcomes, the other a − u active
+inputs are uniform among −k
+                           the remaining n − u. Indeed every old ordered list of groups has
+the same probability ad     under every A containing their union. All subsequent practice
+data on those jobs depend only on their triples. In particular
+                                                          a−u  u
+                                                           j   d−j
+                                Pr(J = j | U = u) =          a     .                           (7)
+                                                             d
+
+28 December 2026   /   Working proofs                                                            5
+
+[[page 6]]
+DISTINCTIONS       /   49F                                                  Access and inheritance
+
+Given D and J = j, the new group is the union of a uniform (d − j)-subset of D and a
+uniform j-subset of its complement, independently. This remains true after conditioning on
+the record R produced from the past.
+
+Entropy left after compression
+All entropies in the next calculation condition on U = u, J = j and any independent public
+seed. Put ℓ = d − j. Write O for the old part of the new group and F for the fresh part.
+Let (n)u = n(n − 1) · · · (n − u + 1). For u > 0 give D an independent uniform ordering
+V1 , . . . , Vu . Then
+                              H(V1 , . . . , Vu | R) ≥ log2 (n)u − B.
+The first ℓ entries have at least ℓ/u of that conditional entropy. Indeed conditional ex-
+changeability and the rule that conditioning cannot increase entropy imply that successive
+conditional entropies are nonincreasing. Their prefix sum dominates the corresponding
+fraction of their total. Removing the order costs log2 (ℓ!) bits. Thus
+
+                             H(O | R) ≥ (ℓ/u) log2 (n)u − B − log2 (ℓ!).
+
+Also H(F | O, R) ≥ H(F | O, R, D) = log2 n−u
+                                          j . Passing from the pair (O, F ) to its union
+
+S costs at most log2 dj bits. Because u ≤ n/4 we obtain
+
+                                        2H(S|R) ≳ nd 2−ℓB/u .                                 (8)
+
+When u = 0, take the factor on the right to be one. All d inputs are then fresh.
+
+From entropy to acquisition cost
+For each record, assign each group a score t′S equal to its conditional expected cost if good,
+and xd ln n otherwise. By (5), and since there are at most nd groups in total, the rank of
+S in increasing order of score is at most Cbd t′S / ln n, including any deterministic tie order.
+Given the record this rank determines the group.
+A positive integer of mean v has entropy at most log2 (ev). Compare its distribution to the
+geometric distribution of mean v using nonnegative relative entropy, treating v = 1 directly.
+Apply this bound to the rank, dropping conditioning on R after making the rank. Together
+with (8) it gives
+                           E[t′S | U = u, J = j] ≳ ln n xd 2−ℓB/u .                      (9)
+The score of a good group uses its conditional cost given R, S. Revealing u, j cannot change
+the new job’s law once R, S are fixed. We have suppressed public seeds, which may be
+averaged at the end.
+
+A separate obstruction for new locations
+Even disclosing the entire old union leaves j fresh addresses. Fix the old data, D and j. For
+any fixed panel the conditional mass of groups it contains is at most (b/(n − u))j . The old
+part can only decrease it. Integrate (4) over the conditional group distribution. The null
+
+28 December 2026   /   Working proofs                                                           6
+
+[[page 7]]
+DISTINCTIONS       /   49F                                                Access and inheritance
+
+history depends on the starting information but is independent of the new group. We find
+that good groups costing at most t have total conditional mass at most
+
+                                          Cd t/(xj ln n).                                  (10)
+
+Here and below the implicit constants can also depend on e. Indeed each of those groups
+needs order ln n null visits in expectation by time ⌈8t⌉. For j = 0 the one-group lower bound
+suffices.
+Take t = cd xj ln n small enough in (10). At least half the conditional mass is on expensive
+or bad groups. The unconditional mass of bad groups is at most 8δ. Since xj ≤ xd this
+subtracts at most O(δxd ln n) from the resulting lower bound. Converting the artificial scores
+back to real costs in (9) costs at most the same amount. This term is O(n−2 ln n), absorbed
+using the unconditional Ω(ln n) lower bound from Lemma 1 on good groups. Taking the
+larger of the two resulting expectation bounds proves the lower half of (2), since
+
+                                  max(xj , xd 2−ℓB/u ) = xj y(u)ℓ .
+
+The case u = 0 uses j = d. A maximum of two expectations controls the expectation of the
+maximum up to a factor of two.
+
+When reconnecting the panel takes time
+Suppose j ≥ 1. In the null process a hit by time t requires visiting all j fresh addresses
+simultaneously. Ignoring the old ones, (6) with j in place of d bounds the conditional hit
+probability by
+                          j + th j−1
+                          b       b−1
+
+                              n−u      ≤ (1/3)j + Cd (th/b)x−j .                      (11)
+                                    j
+
+On the other hand, a good group costing at most t/8 must have null hit probability at least
+5/8 by time t. By then the true success probability is at least 3/4. Correctness without a
+hit contributes at most 1/(2n) ≤ 1/8, and the first hit is decided before the laws diverge.
+Taking t a sufficiently small constant times (b/h)xj , rounded down, leaves a fixed positive
+fraction of the mass on expensive or bad groups. If the rounding gives zero use the constant
+lower bound on good groups. The previous averaging argument applies with a possible
+subtraction O(δxd b/h) = O(1/n). This proves the movement contribution in (3), since xj − 1
+is comparable to xj for j ≥ 1. For j = 0 the first panel can already contain all old inputs.
+
+5. A record that can coarsen itself
+We describe a deterministic online data structure. It receives successive estimated groups
+and must represent a superset W of their union. If the union size is u, it uses at most B
+bits and guarantees
+                           |W | ≤ C u + n2−B/u          (u > 0)                        (12)
+for an absolute constant C. The record does not have to know u. It uses no unrecorded
+counter. A convenient convention for an empty history is W = [n].
+
+28 December 2026   /   Working proofs                                                         7
+
+[[page 8]]
+DISTINCTIONS       /   49F                                                          Access and inheritance
+
+When B < 8 take W = [n] permanently. Otherwise use a nested sequence of partitions.
+Place addresses in increasing order at the leaves of a balanced dyadic partition with N
+leaves, where N is the least power of two at least n. Unused leaves are empty. For integer
+1 ≤ c ≤ ⌊B/8⌋ define q(c) as the largest power of two at most
+                                            min{N, c 2B/c /16}.
+Use only c ≤ n. The function q(c) is nonincreasing because c2B/c decreases in this range.
+At level c keep a set of at most c occupied bins among the q(c) bins. Their union is W . The
+budget for all possible levels at once is sufficient. Indeed q(c) ≥ c and
+                               c                               c
+                                                      eq(c)
+                                     !
+                                 q(c)
+
+                                                                   ≤ 2B (e/16)c .
+                               X
+                                              ≤
+                               i=0
+                                        i               c
+
+For the first inequality expand (1 + c/q)q and use (c/q)i ≥ (c/q)c for i ≤ c. Summing the
+geometric bound leaves room for the empty state and a permanent all-sites state.
+Start at c = 1 on arrival of the first group. Insert the bins of all new addresses. If there
+are more than c occupied bins, increase c by one and map the bins to their unique coarser
+parents, repeating if needed. If the largest admissible c overflows, use all sites. In a nonempty
+history every increase was forced by more than c distinct occupied bins. Hence the new
+level is always at most the number of distinct addresses seen. The occupied bins are exactly
+those intersecting the estimated union at the current resolution by nesting. When q(c) = N ,
+the record represents the union exactly. Otherwise
+                             |W | ≤ cN/q(c) ≤ 64n 2−B/c ≤ 64n 2−B/u .
+Overflow requires u > B/8, where (12) holds for the all-sites state. This proves (12). If
+there is enough memory for an exact set, the learner may instead keep that set and return
+to the empty state on overflow caused by mistakes.
+The record loses distinctions among earlier addresses when new evidence requires more
+space. It keeps every region still capable of containing a useful address. The cost of lost
+resolution will be paid in later experiments.
+
+Using the record
+Given a superset W , write w = |W | and z = max(1, w/b). In stage j = 0, 1, . . . , d cover
+groups made from d−j sites of W and j arbitrary sites of [n]. Partition W and [n] separately
+into blocks of at most ⌊b/d⌋ sites. Take unions of the indicated numbers of blocks, allowing
+repeats, and pad or leave short as desired. Each union fits a panel and the number through
+stage j is
+                                        Od z d−j xj ,                                    (13)
+
+since 1 ≤ z ≤ x. At stage zero use a single panel if w ≤ b. For an empty record begin with
+unrestricted search.
+Test a panel by holding it fixed for Cd ln n episodes with independently randomized, recorded
+G. For each d-subset L of this panel and output i′ , average
+                                                        Y
+                                               GYi′           Xℓ .
+                                                       ℓ∈L
+
+28 December 2026   /   Working proofs                                                                   8
+
+[[page 9]]
+DISTINCTIONS       /   49F                                                   Access and inheritance
+
+A true candidate has mean σγ. Every false candidate has mean zero by an uncancelled
+independent sign. Test absolute value at γ/2 and use the sign of the average. The probability
+of a mistaken classification is at most 2 exp(−tγ 2 /8) after t episodes, by the bounded-average
+inequality for independent signs. This bound holds conditionally on the history before
+the test. A union bound over the polynomial number of panels and candidates makes all
+classifications on any job correct with probability at least 1 − n−(d+6) , using a sufficiently
+large constant depending on d, e. Stop at a detection. If no candidate was found, declare a
+default triple. In either case insert only the inferred input group, never a truth label.
+With no earlier error W contains the true old union. The search therefore succeeds by
+stage J on correct tests. Moving between panels takes at most ⌈b/h⌉ extra episodes, whose
+observations we may ignore. By (12) we have z ≲ y(U ) for U > 0, since U ≤ a ≤ b. Thus
+when h ≥ b/ ln n, (13) proves the upper half of (2). With exact retention, stage zero needs
+only the free initial placement and one test. If J ≥ 1 the cost is at most CxJ (ln n + b/h),
+giving (3) at all speeds.
+Even with a corrupted record the last stage covers every possible group. The job costs at
+most O(xd (ln n + b/h)) on every path. For k ≤ n the probability of any classification mistake
+through the current job is at most (k + 1)n−(d+6) , so charging that maximum cost on the
+exceptional event preserves the claimed orders. In particular the upper scheme achieves
+higher reliability than required. This completes Theorem 1. □
+
+6. The time course of improvement
+In the exact-retention case an explicit polynomial describes (3). Define
+                                            !       !
+                                        a−j   a
+                              θj =                           (1 ≤ j ≤ d).
+                                         d    d
+
+With the conventions that impossible choices give zero and θj0 = 1,
+
+                                                d
+                                                   !
+                                                  d
+                                 E[x − 1] =                 (x − 1)j θjk .                    (14)
+                                                X
+                                        J
+
+                                                j=1
+                                                        j
+
+To see this, condition on the next target group. For each of its members let Iv indicate that
+it never appeared in the past. Expand v [1 + (x − 1)Iv ]. Each fixed j-subset is missed by a
+                                        Q
+
+past group with probability θj , independently between jobs.
+At first the learner pays the full d-way search cost. Each order of novelty decays at its
+own rate. For a > d we have θ1 = 1 − d/a and θj ≤ θ1j by multiplying successive avoidance
+probabilities. Consequently the cost reaches order ln n precisely when the following expression
+is bounded, up to the constants of the theorem.
+                                           b
+
+                                     1+        (x − 1)(1 − d/a)k .                            (15)
+                                        h ln n
+
+Necessity follows from the first term. For sufficiency put z = (x − 1)θ1k and bound (14) by
+(1 + z)d − 1. The factor outside z in (15) is at least one. Thus when (15) is bounded the
+
+28 December 2026   /   Working proofs                                                            9
+
+[[page 10]]
+DISTINCTIONS       /     49F                                                Access and inheritance
+
+polynomial is Od (z) with constants allowed to depend on that bound. If a = d, one past job
+suffices to exhibit the full vocabulary.
+For example, with inexpensive movement and fixed d, take n/b growing slowly, say ln a, and
+a = b. About (a/d) ln ln a successful jobs suffice for order ln n acquisition cost. The expected
+number of unseen inputs can still be of order a/ ln a. Finding a useful future measurement
+cheaply and having exhausted the vocabulary occur at different times.
+With finite memory, (2) can be evaluated by a one-dimensional recursion. Start at zero
+occupied sites. Given U = u, increment by j with probabilities (7). Average xj y(u)d−j
+against the current distribution and (7). This is an exact expression for the factor in the
+asymptotic law, without fitting any hidden constants. If essentially every possible input has
+already occurred, the factor approaches max(1, x2−B/a )d at fixed dimensions. Once B/a
+exceeds log2 (n/b), further gains in the order of the mature acquisition cost must come from
+a different source.
+
+Incomplete experience versus a vague record
+Consider two learners with the same uncertainty about the next input. One has seen exact
+addresses for most inputs but a few have never appeared. The other has encountered
+everything but merged the addresses within coarse regions. Even when the mean number
+of plausible locations is comparable, the two situations can have different costs at low
+movement speed. A known small region may fit immediately. One genuine outsider can
+require reconnecting across the entire apparatus. Equation (14) quantifies the price of the
+first such outsider even when simultaneous novelties have grown rare.
+
+7. One handoff under adversarial local changes
+We now return to the partial-access question left by Learning what to measure from how
+it changes, §10. A donor knows A exactly. Before the future group is chosen it writes
+a deterministic B-bit message. The next d-input measurement may use up to s inputs
+outside A, where 0 ≤ s ≤ d. Equivalently it can be drawn from a vocabulary after at
+most s replacements. Every legal group, output and polarity must be recoverable with
+failure probability at most δ ≤ 1/8, for every A. Count the deterministic episode budget
+required, allowing randomized acquisition. A fixed schedule preselects its panels, including
+any randomization, from the message alone. Decoding is unrestricted in both cases.
+Put
+                       y = max{1, x2−B/a },     Λ = xs y d−s ,   H = ln(r/δ).
+
+Theorem 2. For 1 ≤ s ≤ d the optimal budgets are
+
+                                   adaptive Θ Λ[H + b/h] ,
+
+                                                                                             (16)
+                                   fixed    Θ Λ[H + ln Λ + b/h] .
+
+28 December 2026   /      Working proofs                                                      10
+
+[[page 11]]
+DISTINCTIONS       /   49F                                                Access and inheritance
+
+For s = 0 let w be the smallest size of supersets that suffice to cover all a-subsets with 2B
+supersets. Define Λ0 = max{1, (w/b)d }. For δ ≤ 1/(8n) the optimal budgets are
+
+                             adaptive Θ Λ0 H + (Λ0 − 1)b/h ,
+
+                                                                                           (17)
+                             fixed    Θ Λ0 [H + ln Λ0 ] + (Λ0 − 1)b/h .
+
+The stronger confidence in (17) only concerns movement close to the one-panel threshold.
+With s = 0 and h ≥ b/H the same formulas hold for every δ ≤ 1/8. In particular w ≤ b
+eliminates movement completely, and when w = b + 1 the movement term inside the order
+estimate is only of order 1/h, absorbed by the measurement cost. The threshold is expressed
+through a finite covering number so the result can be used even for small amounts of extra
+memory.
+Each possible outsider replaces one factor of y by x. No record of the old vocabulary can
+lower the order of the worst-case bill if all d inputs may be new. If only one input may move,
+memory can still eliminate d − 1 factors of the original search. These statements charge for
+the measurement the future job actually requests. They are distinct from demanding all
+groups be reconstructed at once.
+
+Upper bounds
+For s ≥ 1 encode the old set using (12) applied directly to its a addresses. Cover all legal
+groups by (13) through stage s. This takes L = Od (Λ) panels. For s = 0 transmit a superset
+index from an optimal covering. Its set of w addresses can be covered in L = Od (Λ0 ) panels.
+The movement overhead is Od ((Λ0 − 1)b/h + 1). To verify this near the threshold, if w ≤ b
+use one panel. If t = w − b is positive and at most b/(d + 1), choose a base panel of b
+addresses. Choose d + 1 disjoint groups of t base members. For each group remove it and
+insert all t extra addresses. Any d-subset avoids at least one removed group, hence lies in
+one of the panels. Consecutive panels differ by t entries. For larger w, changing an entire
+panel each time gives the stated order by (13), since then Λ0 − 1 ≳d Λ0 .
+Assign each possible group to exactly one containing panel. Only its assigned panel is used
+for testing that group. With a fixed schedule spend C(H + ln L) episodes per panel, giving
+reliability by the same threshold test as in §5. Indeed 2r db ≤ 2rd+1 and the union bound
+costs only a constant multiple of ln r per panel plus ln(L/δ).
+For the adaptive bound follow the same panel order. At each panel run consecutive batches
+of ⌈CH⌉ episodes. After each batch retain a signed candidate only if its cumulative mean
+signed score is at least γ/2 and it has survived all previous batches. Advance immediately if
+nothing remains. After
+                                     M = 1 + ⌈ln(2L)/H⌉
+batches on a panel, accept any remaining candidate and stop. A sufficiently large C bounds
+the probability of any false survival to batch j on a given panel by exp(−4Hj), and of
+the true candidate failing the cumulative test at that batch by the same amount. The
+statements follow by imagining all batches drawn even after stopping. All false candidates
+have zero mean or, in the case of the opposite sign of the true candidate, negative mean.
+Summing over L possible false final decisions and over batches of the one true candidate
+costs less than δ/2.
+
+28 December 2026   /   Working proofs                                                       11
+
+[[page 12]]
+DISTINCTIONS       /   49F                                                  Access and inheritance
+
+Impose a cap of 2L + M batches. A false panel taking at least 1 + q batches requires false
+survival at q for q ≥ 1. Presample independent tapes for different panels. If at least L extra
+batches are spent on false panels, there are nonnegative integers qi summing to L on at
+most L indices witnessing it. There are at most 4L such lists. Their joint tail bound is
+at most 4L exp(−4HL) < δ/2. The true panel uses at most M batches regardless. Since
+M H = O(H + ln L) and ln L ≤ L, the deterministic cap costs O(LH) measurement episodes.
+Only one traversal is needed. This establishes both upper bounds.
+
+How many demands can share a message?
+We give two lower bounds for the family of legal groups after a message. First fix a single A
+and any prescribed d − s members of it, then range over all choices of s outsiders. For s ≥ 1
+this produces at least cd ns groups. A single panel reaches at most bs . The first panel covers
+at most a fraction (b/(n − a))s ≤ 1/3 and at most hbs−1 new groups enter per additional
+episode.
+Second choose a largest message class of old a-sets, of size at least na 2−B . Take a uniformly
+
+random member, order it uniformly and take the first d − s positions. The prefix entropy
+argument of §4 shows that the union of its possible (d − s)-subsets has size at least
+cd (n2−B/a )d−s . Extend each such subset in all ways by s further addresses, with at most
+ d
+ s duplicate counts. Every resulting group is legal for some member of the class. We have
+obtained at least
+                                     cd (n2−B/a )d−s ns                                     (18)
+groups, of which a panel reaches at most bd . Denote the number of groups in a chosen family
+by V and the maximum number in any one panel by v. Between these two families one can
+choose V /v ≳ Λ, and V ≳ Λ.
+For s = 0, (12) gives w ≤ C(a + n2−B/a ). If w is much larger than b, (18) gives V /v ≳ Λ0 .
+For w = O(b) one group suffices for this last estimate. All legal groups obtained from a
+single class must be served by the same starting state.
+
+Reliability, search and motion
+For each group the deterministic-deadline version of (4) implies at least c ln r visits in
+null expectation. There is a separate confidence cost. For a fixed group pick an output
+and polarity that the learner declares with null probability at most 1/(2r). Under that
+alternative it declares them with probability at least 1 − δ. Relative entropy in nats, in the
+direction from null to alternative, is at least
+
+                             (1 − 1/(2r)) ln(1/δ) − ln 2 ≳ ln(1/δ)
+
+by grouping on that declaration. Factoring the likelihoods one episode at a time, the same
+divergence is − 12 ln(1 − γ 2 ) times the null expected number of visits to this group. This
+constant is finite because e > 0. Sum both visit bounds over groups. With at most v visits
+per episode we need Ω((V /v)H) episodes.
+For a fixed schedule also charge for the size of the search. The 2rV alternative declarations
+have null probabilities summing to at most one, so at least half have probability at most
+
+28 December 2026   /   Working proofs                                                         12
+
+[[page 13]]
+DISTINCTIONS       /   49F                                                    Access and inheritance
+
+1/(rV ). For each of these, divergence from alternative to null is at least (1 − δ) ln(rV ) − ln 2.
+When rV is large this is Ω(ln(rV )). When small the previous bound suffices. The per-visit
+divergence is bounded and expected visit counts are identical for the alternative and null
+since the schedule is fixed conditional on its seed. Summing over alternatives and dividing
+by 2r yields Ω((V /v) ln(rV )) episodes. This gives the fixed-schedule term in (16) and (17).
+Finally each legal group must be visited with null probability at least 1 − 2δ. The event
+of never visiting it has the same law for either polarity, and the decisions can be correct
+for at most one of those polarities on that event. For s ≥ 1 the first family therefore forces
+Ω(xs b/h) movement by its count of new groups. When y exceeds a sufficiently large constant,
+(18) and (6) force Ω(Λb/h). Together these bounds cover every y. For s = 0 the same
+argument covers w sufficiently large relative to b. In the remaining range some class has
+an address union of size at least w by the definition of w. Every address in that union
+belongs to a legal group. Thus the expected number of distinct addresses reached is at least
+(1 − 2δ)w. If δ ≤ 1/(8n) and w > b, at least w − b − 1/4 additional entries are needed in
+expectation. This is order w − b, comparable to (Λ0 − 1)b for w = O(b). When h ≥ b/H,
+movement is absorbed into the measurement term regardless. This proves Theorem 2. □
+
+8. Learning again without a change detector
+The memory needed to survive an unannounced replacement of the entire vocabulary might
+appear much larger than the memory needed to learn one vocabulary. For cumulative cost
+in this model there is no order penalty at full retention. The same record can signal its own
+failure.
+Consider a fixed segmentation into successive periods of lengths L1 , . . . , Lp with total at
+most n. Each period has a vocabulary of size a, with independent uniform groups drawn
+from it for that period. Outputs, polarity and raw signs are fresh as in Theorem 1. The
+learner sees no boundaries. Use r = n and the confidence level of Theorem 1. The memory
+can represent every set of at most a sites.
+Theorem 3. Uniformly for all such segmentations, a single learner has worst-case expected
+total cost over vocabulary choices of order at most
+                             p h                                      i
+                                   Li ln n + (ln n + b/h)xd min(Li , a) .                      (19)
+                             X
+
+                             i=1
+
+A matching lower bound holds for independent uniform vocabularies in successive periods,
+even granting change announcements and all earlier true groups. In particular the minimax
+order is the same with or without boundary announcements.
+Proof. Within a fresh period, sum (3) using (14). The sum of each θjk over 0 ≤ k < L is
+(1 − θjL )/(1 − θj ). For fixed d we have d/a ≤ 1 − θj ≤ jd/a by the chance of seeing a specified
+member and the union bound. The geometric sum is therefore comparable to min(L, a).
+This follows also from 1 − θjL ≥ 1 − exp[−L(1 − θj )]. The sum of the coefficients with j ≥ 1
+is xd − 1, comparable to xd . This proves the lower bound because the independent past
+before each period is merely an independent seed once the period begins.
+
+28 December 2026   /   Working proofs                                                           13
+
+[[page 14]]
+DISTINCTIONS       /   49F                                                      Access and inheritance
+
+For the upper bound maintain the exact union, with one change to §5. Whenever inserting
+an acquired group would exceed a stored sites, erase the old set and start again with that
+group. First work on the ideal path of correct acquisitions. Between a real boundary and
+the next overflow, the stored set contains all sites seen since the boundary, possibly with
+irrelevant older locations as well. It fits a panel. Thus on every task before and including
+the overflow task, the cost bound in §5 applies with at most as many missing inputs as a
+fresh learner would face at the same age. At the first job, when the record may be empty,
+use the unrestricted bound. Summing over this possibly shortened prefix costs at most
+the full fresh-period bound in expectation, since costs are nonnegative and the bound is
+pointwise in the number of missing sites.
+After the first overflow in a period there can be no further overflow in that period. All
+retained inputs now belong to its vocabulary. Conditional on the overflow time and previous
+groups, the remaining groups are independent uniform samples from that vocabulary.
+Their total expected cost is bounded by another full fresh-period bound, even ignoring the
+triggering group. This proves (19) up to a constant factor. The ideal comparison requires
+no conditioning on future correct measurements. Couple the actual run to the ideal choices
+until its first error, then apply the maximum cost and union bound from §5. □
+This result depends on a known upper bound a that is tight enough to trigger a useful reset.
+It does not identify the best old entries to preserve under partial changes. Recovering a
+fresh vocabulary is itself charged in the worst case, so a full restart can be affordable here.
+If the environment repeatedly moves a single rare site, the comparison to a full restart can
+be a poor one.
+
+9. Checks and a finite implementation
+A curve with no fitted coefficients
+The file profile.csv evaluates the dimensionless expectation in (2) using (7), with n = 4096,
+a = b = 64 and d = 3. The rows below are factors in an order bound, not predicted numbers
+of paid episodes. The program also evaluates the exact-retention factor by (14).
+
+              Completed jobs      Inputs seen, mean   128 bits   256 bits   Exact set
+              0                                0.00    262144     262144      262144
+              10                              24.40     63821      62481       62481
+              30                              48.84     11945       4169        3793
+              50                              58.20      6188        576         278
+              100                             63.47      4253      83.36        3.41
+              200                             64.00      4097      64.14        1.01
+
+In this example 256 bits and exact memory have almost identical early curves. Their
+late limits differ by a factor of 64 in the formula. The extra column in the file forces one
+previously impossible outsider and draws the other two inputs from the old vocabulary. It
+evaluates the corresponding full-memory weighted novelty moment. Even after essentially
+complete experience this factor tends to 64 instead of one.
+
+28 December 2026   /   Working proofs                                                             14
+
+[[page 15]]
+DISTINCTIONS       /   49F                                                      Access and inheritance
+
+A simulated learner with a handoff between jobs
+We ran a finite experiment with n = r = 49, a = b = 7, h = 1, d = 2 and e = 1/16. Each
+of 12 seeds, 49001 through 49012, has 24 successive jobs. In the first twelve jobs the task
+uses a random pair from a fixed random seven-site vocabulary. At job 13 that vocabulary is
+replaced by a disjoint random set of seven. No announcement is given. This is an extreme
+change case within the upper bound of Theorem 3. Its lower bound concerns independently
+sampled vocabularies.
+Each test reads 512 consecutive episodes from one panel and applies the signed score of §5
+at threshold 7/16. Detector code gets a dictionary of the observed early words, the actuator
+trace and all late words. Words pack observations along time. No measurement uses an
+unobserved early word. The meter charges 512 episodes per tested panel plus one discarded
+reconfiguration episode for each newly introduced input after the first panel. The schedule
+may always ignore answers during reconfiguration. The environment is independent across
+episodes, so the simulator skips drawing discarded answers. Test blocks at the same job and
+ordinal test position share the raw episode stream across policies.
+For the cold survey identify each site with a point of the 7 by 7 array modulo seven. Take
+the 49 lines y = sx + c and seven vertical lines. Every pair lies on exactly one such line by
+ordinary division modulo seven. This is minimal for predetermined complete pair coverage
+since each panel contains 21 pairs and there are 1,176 pairs. The fixed order is slope
+then intercept, followed by the vertical lines. A recipient with a record orders the lines
+by decreasing number of pairs having both members in the record’s set, breaking ties by
+the number with one member and then the original order. If its set has two through seven
+entries, it first tests that set padded to seven by the smallest remaining indices, suppressing
+a duplicate line if present. These concrete schedules are for the simulation. The general
+upper bounds use the block schedules in the proofs.
+The five policies differ only in the state updated after detection.
+
+• Cold keeps nothing.
+• First stores the first detected pair permanently.
+• Coarse uses the dyadic rule with 18 bits. On levels one through seven the numbers
+  of bins are 64, 64, 32, 16, 16, 16, 16. Exact state counting, including empty and overflow
+  states, fits the budget. Overflow permanently switches to all sites.
+• Exact stores the union up to seven sites. On overflow it permanently switches to all
+  sites. This needs 27 bits including the overflow state.
+• Restart uses the same 27 bits. Overflow starts a new record containing the triggering
+  pair.
+
+The table reports mean paid episodes per job, averaged within blocks of four jobs and across
+the 12 seeds. All 1,440 job-policy runs recovered the correct triple. The same 288 tasks were
+shared across five policies. Observations within a lineage are dependent.
+                       Record     1–4    5–8    9–12    13–16   17–20   21–24
+                       Cold     15451   15613   13549   12760   13527   15386
+
+28 December 2026   /   Working proofs                                                             15
+
+[[page 16]]
+DISTINCTIONS       /   49F                                                    Access and inheritance
+
+                       Record     1–4    5–8   9–12   13–16   17–20   21–24
+                       First     10592 12536   7133 12525 15853 15162
+                       Coarse    11392 10125   7057 13531 13527 15386
+                       Exact      9642  4540    739 13491 13527 15386
+                       Restart    9642  4540    739 9671 3309 1192
+
+Across all 24 jobs the restart rule cost a mean 116,373 episodes per lineage against 345,144
+for the cold survey. It cost less on all 12 paired lineages. The intervention that changes
+exact retention into restart has no effect before overflow. Its effect here is on subsequent
+acquisition. In the last four jobs the unchanged exact policy had fallen back to the cold
+survey in every lineage. The 18-bit policy lost much of the benefit even before the change.
+Discarding the old address set is worthwhile in this example because all of its addresses
+have ceased to matter.
+The raw record is runs.csv. The code also verifies the truncated likelihood estimates on
+98,304 finite adaptive paths, checks novelty moments by enumeration, and checks short-move
+covers and dyadic memory budgets. None of those finite experiments is the proof of a rate.
+
+10. Which part of relevance emerged?
+There is no supplied list of useful addresses or privileged position for the next task. The
+learner improves the policy of where to measure by inserting only the locations discovered
+by the current measurement policy. New tasks compose those locations into previously
+unseen combinations. A record can thus become more useful at directing the very process
+that updates it, and can resume this improvement after its vocabulary fails.
+The source of consequential evidence is specified. The learner receives a manipulable sign, a
+family of candidate relations, a storage scheme and a cost function. It also receives a restart
+rule in the final comparison. These results price the recursive acquisition of a relevance
+record within that structure. They do not explain the origin of the manipulator or require
+the learner to invent the learning rule.
+Two open problems are particularly close. Can one match the entire learning curve with
+severe movement limits and a compressed record near the one-panel threshold? Can an
+observer learn when to preserve most old inputs and when to restart while competing with a
+comparator charged only for the true local changes? Equation (16) prices one local handoff
+with a known change bound. Equation (19) prices repeated handoffs with no announcement
+but allows the more expensive comparator. Closing the space between them would require
+using the observed pattern of failed searches as evidence about future relevance.
+
+28 December 2026   /   Working proofs                                                           16

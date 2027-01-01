@@ -1,0 +1,860 @@
+module	path	theorems	imports	imported_by
+Distinctions	distinctions-lean/Distinctions.lean	0	Distinctions.Arrow.Cost Distinctions.Autonomy.Crossing Distinctions.Autonomy.Intervals Distinctions.Autonomy.Repair Distinctions.Before.Order Distinctions.Before.Register Distinctions.Before.Relations Distinctions.Before.Repair Distinctions.BeforeObservers.Cube Distinctions.BeforeObservers.Maintenance Distinctions.Blind.Minimax Distinctions.Capacity.Controls Distinctions.Capacity.Symmetric Distinctions.Checks.Contracts Distinctions.Closure.Tests Distinctions.Collision.Matrix Distinctions.Cones.Order Distinctions.Cones.Serial Distinctions.Core.FiniteLanguage Distinctions.Dimension.Example Distinctions.Emergence.Information Distinctions.Fifty.Expected Distinctions.Forgetting.Controls Distinctions.Forgetting.Schedule Distinctions.Forgetting.Swap Distinctions.Formation.AnalyticPrice Distinctions.Formation.FirstPassage Distinctions.Front.Position Distinctions.Front.Retarded Distinctions.Front.Shortcut Distinctions.Gravity.Account Distinctions.Gravity.Front Distinctions.Gravity.Matter Distinctions.Gravity.Price Distinctions.Gravity.Reciprocity Distinctions.Memory.BanksQuartic Distinctions.Memory.Dense Distinctions.Memory.FinitePulsePrivacy Distinctions.Memory.FiniteTransport Distinctions.Memory.Parallel Distinctions.Memory.Retention Distinctions.Memory.TriangleProbe Distinctions.Memory.TriangleSampling Distinctions.Memory.Uniform Distinctions.Observer.BorrowThreshold Distinctions.Observer.ColdSupply Distinctions.Observer.ColdTime Distinctions.Observer.DarkPort Distinctions.Observer.DeadlineChannel Distinctions.Observer.DeadlineGame Distinctions.Observer.EncounterAngularHistory Distinctions.Observer.EncounterAngularReadout Distinctions.Observer.EncounterAngularTight Distinctions.Observer.EncounterBand Distinctions.Observer.EncounterCone Distinctions.Observer.EncounterCycleExample Distinctions.Observer.EncounterCycleOptimal Distinctions.Observer.EncounterCycleSuccessor Distinctions.Observer.EncounterDefect Distinctions.Observer.EncounterEntropyCapacity Distinctions.Observer.EncounterFloor Distinctions.Observer.EncounterLoanEdges Distinctions.Observer.EncounterLoanOverlap Distinctions.Observer.EncounterLoanUnitary Distinctions.Observer.EncounterLoanWidth Distinctions.Observer.EncounterPartnerCartesian Distinctions.Observer.EncounterPartnerOptimum Distinctions.Observer.EncounterRank Distinctions.Observer.EncounterTrafficGaps Distinctions.Observer.EncounterTurnDecoder Distinctions.Observer.FirstCornerCost Distinctions.Observer.FirstReplacement Distinctions.Observer.FirstSliceSpan Distinctions.Observer.FlagReadout Distinctions.Observer.ForcedClock Distinctions.Observer.Forecast Distinctions.Observer.FormationException Distinctions.Observer.FormationOptimum Distinctions.Observer.FormationRecovery Distinctions.Observer.Horizon Distinctions.Observer.Inverse Distinctions.Observer.LearnerOptimal Distinctions.Observer.LearnerSpectrum Distinctions.Observer.MarkedReturn Distinctions.Observer.MemorySwitchRelease Distinctions.Observer.MemorySwitchSignal Distinctions.Observer.MixedSource Distinctions.Observer.MotionRankWindow Distinctions.Observer.MovingCode Distinctions.Observer.NoiseQubit Distinctions.Observer.PartnerChangeOptimum Distinctions.Observer.PersistenceGradientOrder Distinctions.Observer.PersistenceGradientWitness Distinctions.Observer.ProbeRun Distinctions.Observer.ProtectedReadout Distinctions.Observer.QuantumHistory Distinctions.Observer.RallyAgain Distinctions.Observer.RallyCarriers Distinctions.Observer.RallyChoices Distinctions.Observer.RallyFormation Distinctions.Observer.RallyGasJobs Distinctions.Observer.RallyGasMean Distinctions.Observer.RallyLost Distinctions.Observer.RallyLostAudit Distinctions.Observer.RallyLostMean Distinctions.Observer.RallyOddStatic Distinctions.Observer.RallyShift Distinctions.Observer.RallyTransferRoots Distinctions.Observer.RawService Distinctions.Observer.Receiver Distinctions.Observer.RefillReport Distinctions.Observer.RefillSwap Distinctions.Observer.Reflections Distinctions.Observer.RenewalAccessGate Distinctions.Observer.RenewalCutSites Distinctions.Observer.RenewalParityPath Distinctions.Observer.RenewalShift Distinctions.Observer.RenewalStale Distinctions.Observer.RenewalTrain Distinctions.Observer.RenewalVisitOrder Distinctions.Observer.RepairFilter Distinctions.Observer.RepairTail Distinctions.Observer.ResetAlternatives Distinctions.Observer.ResetRank Distinctions.Observer.Residues Distinctions.Observer.ReturnCarrierProfile Distinctions.Observer.ReturnCarrierSeven Distinctions.Observer.ReturnCharges Distinctions.Observer.ReturnEchoExact Distinctions.Observer.ReturnErase Distinctions.Observer.ReturnExact Distinctions.Observer.ReturnFlight Distinctions.Observer.ReturnHeat Distinctions.Observer.ReturnHomeCycle Distinctions.Observer.ReturnHomeDefect Distinctions.Observer.ReturnHomeSharp Distinctions.Observer.ReturnLoss Distinctions.Observer.ReturnMiss Distinctions.Observer.ReturnRole Distinctions.Observer.ReturnRoomClock Distinctions.Observer.ReturnRoomDecoder Distinctions.Observer.ReturnRoomDiagonals Distinctions.Observer.ReturnRoomFrames Distinctions.Observer.ReturnRoomLoans Distinctions.Observer.ReturnRoomMixture Distinctions.Observer.ReturnRoomTrace Distinctions.Observer.ReturnStar Distinctions.Observer.ReturnTight Distinctions.Observer.ServiceGateAges Distinctions.Observer.ServiceGateQueue Distinctions.Observer.ServiceGateWindow Distinctions.Observer.Shutter Distinctions.Observer.SustainEchoCertificate Distinctions.Observer.SustainEchoPrice Distinctions.Observer.SustainLifetime Distinctions.Observer.SustainOrigins Distinctions.Observer.SustainPlaces Distinctions.Observer.SustainPlacesBracket Distinctions.Observer.SustainPlacesProjection Distinctions.Observer.SustainReunionAccess Distinctions.Observer.SustainRouteDual Distinctions.Observer.SustainSlotGap Distinctions.Observer.SustainSupply Distinctions.Observer.SustainTripRoad Distinctions.Observer.SustainWindow Distinctions.Observer.ThreeRepair Distinctions.Observer.TransferBell Distinctions.Observer.TransferEven Distinctions.Observer.Weight Distinctions.Observer.WitnessAccessParity Distinctions.Observer.WitnessAccessPhase Distinctions.Observer.WitnessAccessTest Distinctions.Observer.WitnessBoundary Distinctions.Observer.WitnessComplete Distinctions.Observer.WitnessFormationArchive Distinctions.Observer.WitnessFormationCones Distinctions.Observer.WitnessFormationFixation Distinctions.Observer.WitnessFormationOrbit Distinctions.Observer.WitnessFormationRobust Distinctions.Observer.WitnessGasDeadline Distinctions.Observer.WitnessGasMatching Distinctions.Observer.WitnessGasRealize Distinctions.Observer.WitnessGasRecycling Distinctions.Observer.WitnessGasSample Distinctions.Observer.WitnessGasStart Distinctions.Observer.WitnessMergeBarrier Distinctions.Observer.WitnessMergeDebt Distinctions.Observer.WitnessMergeIslands Distinctions.Observer.WitnessMergeLine Distinctions.Observer.WitnessMergePressure Distinctions.Observer.WitnessRepairAttainment Distinctions.Observer.WitnessRepairRigidity Distinctions.Observer.WriterOmissionAngle Distinctions.Physics.BranchTrace Distinctions.Physics.Estimator Distinctions.Physics.Flags Distinctions.Physics.RecoilNoise Distinctions.Physics.RecoilSharp Distinctions.Physics.Saturation Distinctions.Physics.ThreeSpin Distinctions.Probe.FiniteCommuting Distinctions.Probe.RemoteMatrix Distinctions.Radiation.Basis Distinctions.Radiation.Silence Distinctions.Records.FirstMemory Distinctions.Records.Leakage Distinctions.Records.Repair Distinctions.Records.Response Distinctions.Return.Periods Distinctions.Return.Profile Distinctions.Reverse.Return Distinctions.Scale.Chain Distinctions.Transport.Checks Distinctions.TwoDeletions.Uniform Distinctions.Work.Clock Distinctions.Work.Gram Distinctions.Work.Synthesis	
+Distinctions.Arrow.Cost	distinctions-lean/Distinctions/Arrow/Cost.lean	13	Distinctions.Arrow.Examples Distinctions.Core.FiniteProbInfo	Distinctions
+Distinctions.Arrow.Examples	distinctions-lean/Distinctions/Arrow/Examples.lean	15	Distinctions.Arrow.Involutions	Distinctions.Arrow.Cost
+Distinctions.Arrow.Involutions	distinctions-lean/Distinctions/Arrow/Involutions.lean	6		Distinctions.Arrow.Examples
+Distinctions.Autonomy.Crossing	distinctions-lean/Distinctions/Autonomy/Crossing.lean	9	Distinctions.Core.FiniteProbInfo	Distinctions
+Distinctions.Autonomy.Intervals	distinctions-lean/Distinctions/Autonomy/Intervals.lean	3	Distinctions.Autonomy.Placement	Distinctions
+Distinctions.Autonomy.Placement	distinctions-lean/Distinctions/Autonomy/Placement.lean	11	Distinctions.Core.FiniteProbInfo	Distinctions.Autonomy.Intervals
+Distinctions.Autonomy.Repair	distinctions-lean/Distinctions/Autonomy/Repair.lean	12	Distinctions.Core.FiniteProbInfo	Distinctions
+Distinctions.Before.Order	distinctions-lean/Distinctions/Before/Order.lean	15		Distinctions
+Distinctions.Before.Register	distinctions-lean/Distinctions/Before/Register.lean	2		Distinctions
+Distinctions.Before.Relations	distinctions-lean/Distinctions/Before/Relations.lean	13		Distinctions
+Distinctions.Before.Repair	distinctions-lean/Distinctions/Before/Repair.lean	3		Distinctions
+Distinctions.BeforeObservers.Cube	distinctions-lean/Distinctions/BeforeObservers/Cube.lean	28	Distinctions.Emergence.Influence	Distinctions
+Distinctions.BeforeObservers.Maintenance	distinctions-lean/Distinctions/BeforeObservers/Maintenance.lean	8	Distinctions.Core.FiniteProbInfo	Distinctions
+Distinctions.Blind.Archive	distinctions-lean/Distinctions/Blind/Archive.lean	6	Distinctions.Blind.Fiber	Distinctions.Blind.Quaternion
+Distinctions.Blind.Doublet	distinctions-lean/Distinctions/Blind/Doublet.lean	8	Distinctions.Blind.Fiber	Distinctions.Blind.Quaternion
+Distinctions.Blind.Fiber	distinctions-lean/Distinctions/Blind/Fiber.lean	7	Distinctions.Physics.Gram	Distinctions.Blind.Archive Distinctions.Blind.Doublet
+Distinctions.Blind.Minimax	distinctions-lean/Distinctions/Blind/Minimax.lean	13	Distinctions.Blind.Tangent	Distinctions
+Distinctions.Blind.Projective	distinctions-lean/Distinctions/Blind/Projective.lean	11	Distinctions.Blind.Quaternion	Distinctions.Blind.Selection
+Distinctions.Blind.Quaternion	distinctions-lean/Distinctions/Blind/Quaternion.lean	13	Distinctions.Blind.Archive Distinctions.Blind.Doublet	Distinctions.Blind.Projective
+Distinctions.Blind.Selection	distinctions-lean/Distinctions/Blind/Selection.lean	5	Distinctions.Blind.Projective	Distinctions.Blind.Tangent
+Distinctions.Blind.Tangent	distinctions-lean/Distinctions/Blind/Tangent.lean	9	Distinctions.Blind.Selection	Distinctions.Blind.Minimax
+Distinctions.Capacity.Controls	distinctions-lean/Distinctions/Capacity/Controls.lean	3	Distinctions.Capacity.Probe	Distinctions
+Distinctions.Capacity.Current	distinctions-lean/Distinctions/Capacity/Current.lean	10	Distinctions.Capacity.Reconstruction Distinctions.Core.FiniteProbInfo	Distinctions.Capacity.Dissipation Distinctions.Gravity.Account
+Distinctions.Capacity.Dissipation	distinctions-lean/Distinctions/Capacity/Dissipation.lean	10	Distinctions.Capacity.Current	Distinctions.Capacity.Evolution
+Distinctions.Capacity.Evolution	distinctions-lean/Distinctions/Capacity/Evolution.lean	9	Distinctions.Capacity.Dissipation Distinctions.Memory.Flow	Distinctions.Capacity.Probe
+Distinctions.Capacity.Integrability	distinctions-lean/Distinctions/Capacity/Integrability.lean	8		Distinctions.Capacity.Reconstruction
+Distinctions.Capacity.Probe	distinctions-lean/Distinctions/Capacity/Probe.lean	3	Distinctions.Capacity.Evolution	Distinctions.Capacity.Controls Distinctions.Capacity.Symmetric
+Distinctions.Capacity.Reconstruction	distinctions-lean/Distinctions/Capacity/Reconstruction.lean	12	Distinctions.Capacity.Integrability	Distinctions.Capacity.Current Distinctions.Checks.Contracts
+Distinctions.Capacity.Symmetric	distinctions-lean/Distinctions/Capacity/Symmetric.lean	4	Distinctions.Capacity.Probe	Distinctions
+Distinctions.Checks.Contracts	distinctions-lean/Distinctions/Checks/Contracts.lean	0	Distinctions.Capacity.Reconstruction Distinctions.Memory.Selection Distinctions.Return.Charge	Distinctions
+Distinctions.Closure.Ordered	distinctions-lean/Distinctions/Closure/Ordered.lean	4		Distinctions.Closure.Tests
+Distinctions.Closure.Tests	distinctions-lean/Distinctions/Closure/Tests.lean	6	Distinctions.Closure.Ordered	Distinctions
+Distinctions.Collision.Matrix	distinctions-lean/Distinctions/Collision/Matrix.lean	2	Distinctions.Collision.Row	Distinctions
+Distinctions.Collision.Row	distinctions-lean/Distinctions/Collision/Row.lean	6		Distinctions.Collision.Matrix
+Distinctions.Comparison.Cyclic	distinctions-lean/Distinctions/Comparison/Cyclic.lean	8	Distinctions.Comparison.Orthogonal	Distinctions.Comparison.Representation
+Distinctions.Comparison.Dimension	distinctions-lean/Distinctions/Comparison/Dimension.lean	11	Distinctions.Comparison.Representation	Distinctions.Comparison.Subkernel Distinctions.Probe.Comparison
+Distinctions.Comparison.Fairness	distinctions-lean/Distinctions/Comparison/Fairness.lean	4	Distinctions.Comparison.Positive	Distinctions.Comparison.TwoMoves
+Distinctions.Comparison.Moments	distinctions-lean/Distinctions/Comparison/Moments.lean	8		Distinctions.Comparison.Scaled
+Distinctions.Comparison.Orthogonal	distinctions-lean/Distinctions/Comparison/Orthogonal.lean	3	Distinctions.Comparison.TwoMoves	Distinctions.Comparison.Cyclic
+Distinctions.Comparison.Positive	distinctions-lean/Distinctions/Comparison/Positive.lean	5	Distinctions.Comparison.Reciprocity	Distinctions.Comparison.Fairness
+Distinctions.Comparison.Profiles	distinctions-lean/Distinctions/Comparison/Profiles.lean	3		Distinctions.Comparison.Scaled
+Distinctions.Comparison.Reciprocity	distinctions-lean/Distinctions/Comparison/Reciprocity.lean	2	Distinctions.Comparison.Scaled	Distinctions.Comparison.Positive
+Distinctions.Comparison.Representation	distinctions-lean/Distinctions/Comparison/Representation.lean	8	Distinctions.Comparison.Cyclic	Distinctions.Comparison.Dimension Distinctions.Probe.Alice
+Distinctions.Comparison.Scaled	distinctions-lean/Distinctions/Comparison/Scaled.lean	4	Distinctions.Comparison.Moments Distinctions.Comparison.Profiles	Distinctions.Comparison.Reciprocity
+Distinctions.Comparison.Subkernel	distinctions-lean/Distinctions/Comparison/Subkernel.lean	8	Distinctions.Comparison.Dimension	Distinctions.Probe.FiniteCommuting
+Distinctions.Comparison.TwoMoves	distinctions-lean/Distinctions/Comparison/TwoMoves.lean	3	Distinctions.Comparison.Fairness	Distinctions.Comparison.Orthogonal
+Distinctions.Cones.Allocation	distinctions-lean/Distinctions/Cones/Allocation.lean	11	Distinctions.Cones.Relay	Distinctions.Cones.Capacity
+Distinctions.Cones.Capacity	distinctions-lean/Distinctions/Cones/Capacity.lean	5	Distinctions.Cones.Allocation Distinctions.Cones.Records	Distinctions.Cones.DoubleProtocol
+Distinctions.Cones.Chain	distinctions-lean/Distinctions/Cones/Chain.lean	8	Distinctions.Cones.Direction Distinctions.Cones.Relay	Distinctions.Cones.Cut
+Distinctions.Cones.Cut	distinctions-lean/Distinctions/Cones/Cut.lean	4	Distinctions.Cones.Chain Distinctions.Physics.BranchTests	Distinctions.Cones.Phase
+Distinctions.Cones.Direction	distinctions-lean/Distinctions/Cones/Direction.lean	11	Distinctions.Physics.Swaps	Distinctions.Cones.Chain
+Distinctions.Cones.Double	distinctions-lean/Distinctions/Cones/Double.lean	19	Distinctions.Cones.Single	Distinctions.Cones.DoubleProtocol
+Distinctions.Cones.DoubleProtocol	distinctions-lean/Distinctions/Cones/DoubleProtocol.lean	8	Distinctions.Cones.Capacity Distinctions.Cones.Double	Distinctions.Cones.Serial
+Distinctions.Cones.Order	distinctions-lean/Distinctions/Cones/Order.lean	22	Distinctions.Physics.Tensor	Distinctions
+Distinctions.Cones.Phase	distinctions-lean/Distinctions/Cones/Phase.lean	7	Distinctions.Cones.Cut Distinctions.Physics.SpeedHelstrom	Distinctions.Cones.Single
+Distinctions.Cones.Records	distinctions-lean/Distinctions/Cones/Records.lean	8	Distinctions.Cones.Single	Distinctions.Cones.Capacity
+Distinctions.Cones.Relay	distinctions-lean/Distinctions/Cones/Relay.lean	4	Distinctions.Core.FiniteProbInfo	Distinctions.Cones.Allocation Distinctions.Cones.Chain
+Distinctions.Cones.Serial	distinctions-lean/Distinctions/Cones/Serial.lean	2	Distinctions.Cones.DoubleProtocol	Distinctions
+Distinctions.Cones.Single	distinctions-lean/Distinctions/Cones/Single.lean	5	Distinctions.Cones.Phase Distinctions.Physics.RecoilSpin	Distinctions.Cones.Double Distinctions.Cones.Records
+Distinctions.Core.FiniteGroupAvg	distinctions-lean/Distinctions/Core/FiniteGroupAvg.lean	13	Distinctions.Core.FiniteProbInfo	Distinctions.Physics.Inventory
+Distinctions.Core.FiniteLanguage	distinctions-lean/Distinctions/Core/FiniteLanguage.lean	32		Distinctions
+Distinctions.Core.FiniteMatrixQuantum	distinctions-lean/Distinctions/Core/FiniteMatrixQuantum.lean	20		Distinctions.Dimension.Bloch Distinctions.Dimension.Example Distinctions.Observer.FirstCorner Distinctions.Observer.FormationConfidence Distinctions.Observer.ResetAlternatives Distinctions.Observer.TransferEnergy Distinctions.Physics.Sharp Distinctions.Probe.RemoteMatrix Distinctions.Return.Damage
+Distinctions.Core.FiniteProbInfo	distinctions-lean/Distinctions/Core/FiniteProbInfo.lean	16		Distinctions.Arrow.Cost Distinctions.Autonomy.Crossing Distinctions.Autonomy.Placement Distinctions.Autonomy.Repair Distinctions.BeforeObservers.Maintenance Distinctions.Capacity.Current Distinctions.Cones.Relay Distinctions.Core.FiniteGroupAvg Distinctions.Emergence.SmallTime Distinctions.Forgetting.Replacement Distinctions.Memory.Banks Distinctions.Memory.Retention Distinctions.Observer.ColdTime Distinctions.Observer.Formation Distinctions.Return.Challenged
+Distinctions.Dimension.Bloch	distinctions-lean/Distinctions/Dimension/Bloch.lean	15	Distinctions.Core.FiniteMatrixQuantum Distinctions.Memory.Geometry	Distinctions.Front.Tomography Distinctions.Memory.Selection Distinctions.Observer.NoiseQubit
+Distinctions.Dimension.Bracket	distinctions-lean/Distinctions/Dimension/Bracket.lean	7		Distinctions.Dimension.Peak Distinctions.Intertwiner.Slices
+Distinctions.Dimension.Example	distinctions-lean/Distinctions/Dimension/Example.lean	19	Distinctions.Core.FiniteMatrixQuantum	Distinctions
+Distinctions.Dimension.MarginalTangent	distinctions-lean/Distinctions/Dimension/MarginalTangent.lean	2		Distinctions.Dimension.Peak Distinctions.Marginals.Tangent
+Distinctions.Dimension.NoExtraPlane	distinctions-lean/Distinctions/Dimension/NoExtraPlane.lean	2		Distinctions.Dimension.Peak Distinctions.Intertwiner.Slices
+Distinctions.Dimension.Peak	distinctions-lean/Distinctions/Dimension/Peak.lean	6	Distinctions.Dimension.Bracket Distinctions.Dimension.MarginalTangent Distinctions.Dimension.NoExtraPlane	Distinctions.Dimension.Triple
+Distinctions.Dimension.Reciprocity	distinctions-lean/Distinctions/Dimension/Reciprocity.lean	4	Distinctions.Memory.Registration	Distinctions.Marginals.Reciprocal
+Distinctions.Dimension.Three	distinctions-lean/Distinctions/Dimension/Three.lean	8	Distinctions.Dimension.Triple	Distinctions.Intertwiner.Reduction
+Distinctions.Dimension.TraceMotion	distinctions-lean/Distinctions/Dimension/TraceMotion.lean	2	Distinctions.Memory.Onset	Distinctions.Marginals.Motion Distinctions.Memory.Selection
+Distinctions.Dimension.Triple	distinctions-lean/Distinctions/Dimension/Triple.lean	3	Distinctions.Dimension.Peak	Distinctions.Dimension.Three
+Distinctions.Dimension.Wire	distinctions-lean/Distinctions/Dimension/Wire.lean	17	Distinctions.Intertwiner.Setup Distinctions.Memory.FixedReadout	Distinctions.Intertwiner.OrbitSpan
+Distinctions.Emergence.HalfWindow	distinctions-lean/Distinctions/Emergence/HalfWindow.lean	13		Distinctions.Emergence.Influence Distinctions.Emergence.WindowPaths
+Distinctions.Emergence.Influence	distinctions-lean/Distinctions/Emergence/Influence.lean	11	Distinctions.Emergence.HalfWindow	Distinctions.BeforeObservers.Cube
+Distinctions.Emergence.Information	distinctions-lean/Distinctions/Emergence/Information.lean	13	Distinctions.Emergence.SmallTime	Distinctions
+Distinctions.Emergence.SmallTime	distinctions-lean/Distinctions/Emergence/SmallTime.lean	42	Distinctions.Core.FiniteProbInfo Distinctions.Emergence.WindowPaths	Distinctions.Emergence.Information
+Distinctions.Emergence.WindowPaths	distinctions-lean/Distinctions/Emergence/WindowPaths.lean	8	Distinctions.Emergence.HalfWindow	Distinctions.Emergence.SmallTime
+Distinctions.Fifty.Adaptive	distinctions-lean/Distinctions/Fifty/Adaptive.lean	14		Distinctions.Fifty.Audit
+Distinctions.Fifty.Audit	distinctions-lean/Distinctions/Fifty/Audit.lean	11	Distinctions.Fifty.Adaptive Distinctions.Fifty.Counterexample	Distinctions.Fifty.Quadratic
+Distinctions.Fifty.Counterexample	distinctions-lean/Distinctions/Fifty/Counterexample.lean	5	Distinctions.Fifty.Flats Distinctions.Fifty.Rank	Distinctions.Fifty.Audit
+Distinctions.Fifty.Data	distinctions-lean/Distinctions/Fifty/Data.lean	4		Distinctions.Fifty.Flats Distinctions.Fifty.Lower
+Distinctions.Fifty.Expected	distinctions-lean/Distinctions/Fifty/Expected.lean	9	Distinctions.Fifty.Recurrence	Distinctions
+Distinctions.Fifty.Flats	distinctions-lean/Distinctions/Fifty/Flats.lean	33	Distinctions.Fifty.Data	Distinctions.Fifty.Counterexample
+Distinctions.Fifty.Lower	distinctions-lean/Distinctions/Fifty/Lower.lean	13	Distinctions.Fifty.Data	Distinctions.Fifty.Rank
+Distinctions.Fifty.Quadratic	distinctions-lean/Distinctions/Fifty/Quadratic.lean	7	Distinctions.Fifty.Audit	Distinctions.Fifty.Random
+Distinctions.Fifty.Random	distinctions-lean/Distinctions/Fifty/Random.lean	3	Distinctions.Fifty.Quadratic	Distinctions.Fifty.Recurrence
+Distinctions.Fifty.Rank	distinctions-lean/Distinctions/Fifty/Rank.lean	7	Distinctions.Fifty.Lower	Distinctions.Fifty.Counterexample
+Distinctions.Fifty.Recurrence	distinctions-lean/Distinctions/Fifty/Recurrence.lean	3	Distinctions.Fifty.Random	Distinctions.Fifty.Expected
+Distinctions.Flight.Minimum	distinctions-lean/Distinctions/Flight/Minimum.lean	5	Distinctions.Flight.Windows	Distinctions.Radiation.Axis
+Distinctions.Flight.Radical	distinctions-lean/Distinctions/Flight/Radical.lean	5		Distinctions.Flight.Windows
+Distinctions.Flight.Stability	distinctions-lean/Distinctions/Flight/Stability.lean	4	Distinctions.Flight.Windows	Distinctions.Radiation.Stress
+Distinctions.Flight.Windows	distinctions-lean/Distinctions/Flight/Windows.lean	11	Distinctions.Flight.Radical	Distinctions.Flight.Minimum Distinctions.Flight.Stability
+Distinctions.Forgetting.Conditional	distinctions-lean/Distinctions/Forgetting/Conditional.lean	4	Distinctions.Forgetting.Replacement	Distinctions.Forgetting.Transport
+Distinctions.Forgetting.Controls	distinctions-lean/Distinctions/Forgetting/Controls.lean	6	Distinctions.Forgetting.Fluctuation	Distinctions
+Distinctions.Forgetting.Films	distinctions-lean/Distinctions/Forgetting/Films.lean	9	Distinctions.Forgetting.Fluctuation	Distinctions.Forgetting.Swap
+Distinctions.Forgetting.Fluctuation	distinctions-lean/Distinctions/Forgetting/Fluctuation.lean	12	Distinctions.Forgetting.Transport	Distinctions.Forgetting.Controls Distinctions.Forgetting.Films
+Distinctions.Forgetting.Replacement	distinctions-lean/Distinctions/Forgetting/Replacement.lean	19	Distinctions.Core.FiniteProbInfo	Distinctions.Forgetting.Conditional Distinctions.Return.Profile
+Distinctions.Forgetting.Reset	distinctions-lean/Distinctions/Forgetting/Reset.lean	8	Distinctions.Forgetting.Transport	Distinctions.Forgetting.Schedule Distinctions.Work.Clock
+Distinctions.Forgetting.Schedule	distinctions-lean/Distinctions/Forgetting/Schedule.lean	3	Distinctions.Forgetting.Reset	Distinctions
+Distinctions.Forgetting.Swap	distinctions-lean/Distinctions/Forgetting/Swap.lean	5	Distinctions.Forgetting.Films	Distinctions
+Distinctions.Forgetting.Transport	distinctions-lean/Distinctions/Forgetting/Transport.lean	15	Distinctions.Forgetting.Conditional	Distinctions.Forgetting.Fluctuation Distinctions.Forgetting.Reset
+Distinctions.Formation.Analytic	distinctions-lean/Distinctions/Formation/Analytic.lean	4	Distinctions.Formation.Rate	Distinctions.Formation.AnalyticGiant Distinctions.Formation.AnalyticTilt
+Distinctions.Formation.AnalyticGiant	distinctions-lean/Distinctions/Formation/AnalyticGiant.lean	6	Distinctions.Formation.Analytic	Distinctions.Formation.AnalyticPrice
+Distinctions.Formation.AnalyticPrice	distinctions-lean/Distinctions/Formation/AnalyticPrice.lean	14	Distinctions.Formation.AnalyticGiant Distinctions.Formation.AnalyticTilt Distinctions.Formation.Launch	Distinctions
+Distinctions.Formation.AnalyticTilt	distinctions-lean/Distinctions/Formation/AnalyticTilt.lean	10	Distinctions.Formation.Analytic	Distinctions.Formation.AnalyticPrice
+Distinctions.Formation.Barriers	distinctions-lean/Distinctions/Formation/Barriers.lean	12	Distinctions.Formation.Polynomial	Distinctions.Formation.Launch
+Distinctions.Formation.Finite	distinctions-lean/Distinctions/Formation/Finite.lean	8		Distinctions.Formation.Uniqueness
+Distinctions.Formation.FirstPassage	distinctions-lean/Distinctions/Formation/FirstPassage.lean	30	Distinctions.Formation.Uniformization	Distinctions
+Distinctions.Formation.Launch	distinctions-lean/Distinctions/Formation/Launch.lean	10	Distinctions.Formation.Barriers	Distinctions.Formation.AnalyticPrice
+Distinctions.Formation.Polynomial	distinctions-lean/Distinctions/Formation/Polynomial.lean	7		Distinctions.Formation.Barriers
+Distinctions.Formation.Rate	distinctions-lean/Distinctions/Formation/Rate.lean	5		Distinctions.Formation.Analytic
+Distinctions.Formation.Uniformization	distinctions-lean/Distinctions/Formation/Uniformization.lean	14	Distinctions.Formation.Uniqueness	Distinctions.Formation.FirstPassage
+Distinctions.Formation.Uniqueness	distinctions-lean/Distinctions/Formation/Uniqueness.lean	11	Distinctions.Formation.Finite	Distinctions.Formation.Uniformization
+Distinctions.Fresh.Completion	distinctions-lean/Distinctions/Fresh/Completion.lean	1	Distinctions.Memory.Onset	Distinctions.Fresh.Partner
+Distinctions.Fresh.OneParameter	distinctions-lean/Distinctions/Fresh/OneParameter.lean	3	Distinctions.Memory.Onset	Distinctions.Memory.Selection
+Distinctions.Fresh.Partner	distinctions-lean/Distinctions/Fresh/Partner.lean	4	Distinctions.Fresh.Completion Distinctions.Intertwiner.Setup	Distinctions.Intertwiner.OrbitSpan
+Distinctions.Front.Archive	distinctions-lean/Distinctions/Front/Archive.lean	4	Distinctions.Front.Scaling	Distinctions.Front.Shortcut
+Distinctions.Front.Cone	distinctions-lean/Distinctions/Front/Cone.lean	6	Distinctions.Front.Tomography	Distinctions.Front.Position
+Distinctions.Front.Cost	distinctions-lean/Distinctions/Front/Cost.lean	11		Distinctions.Front.Relay
+Distinctions.Front.Position	distinctions-lean/Distinctions/Front/Position.lean	4	Distinctions.Front.Cone	Distinctions
+Distinctions.Front.Relay	distinctions-lean/Distinctions/Front/Relay.lean	7	Distinctions.Front.Cost	Distinctions.Front.Scaling
+Distinctions.Front.Retarded	distinctions-lean/Distinctions/Front/Retarded.lean	9		Distinctions
+Distinctions.Front.Scaling	distinctions-lean/Distinctions/Front/Scaling.lean	3	Distinctions.Front.Relay	Distinctions.Front.Archive
+Distinctions.Front.Shortcut	distinctions-lean/Distinctions/Front/Shortcut.lean	7	Distinctions.Front.Archive	Distinctions
+Distinctions.Front.Tomography	distinctions-lean/Distinctions/Front/Tomography.lean	3	Distinctions.Dimension.Bloch	Distinctions.Front.Cone
+Distinctions.Gravity.Account	distinctions-lean/Distinctions/Gravity/Account.lean	5	Distinctions.Capacity.Current Distinctions.Return.Challenged Distinctions.Return.Charge	Distinctions
+Distinctions.Gravity.Front	distinctions-lean/Distinctions/Gravity/Front.lean	12		Distinctions
+Distinctions.Gravity.Matter	distinctions-lean/Distinctions/Gravity/Matter.lean	5	Distinctions.Gravity.Ward	Distinctions
+Distinctions.Gravity.Price	distinctions-lean/Distinctions/Gravity/Price.lean	6		Distinctions
+Distinctions.Gravity.Reciprocity	distinctions-lean/Distinctions/Gravity/Reciprocity.lean	4		Distinctions
+Distinctions.Gravity.Ward	distinctions-lean/Distinctions/Gravity/Ward.lean	4		Distinctions.Gravity.Matter
+Distinctions.Intertwiner.Extract	distinctions-lean/Distinctions/Intertwiner/Extract.lean	3		Distinctions.Intertwiner.Slices
+Distinctions.Intertwiner.Generators	distinctions-lean/Distinctions/Intertwiner/Generators.lean	5	Distinctions.Intertwiner.Setup	Distinctions.Intertwiner.Reduction Distinctions.Marginals.Reciprocal
+Distinctions.Intertwiner.OrbitSpan	distinctions-lean/Distinctions/Intertwiner/OrbitSpan.lean	5	Distinctions.Dimension.Wire Distinctions.Fresh.Partner Distinctions.Intertwiner.Reduction	Distinctions.Memory.Selection
+Distinctions.Intertwiner.Reduction	distinctions-lean/Distinctions/Intertwiner/Reduction.lean	3	Distinctions.Dimension.Three Distinctions.Intertwiner.Generators	Distinctions.Intertwiner.OrbitSpan
+Distinctions.Intertwiner.Setup	distinctions-lean/Distinctions/Intertwiner/Setup.lean	0	Distinctions.Intertwiner.Slices Distinctions.Memory.Onset	Distinctions.Dimension.Wire Distinctions.Fresh.Partner Distinctions.Intertwiner.Generators Distinctions.Marginals.Tangent
+Distinctions.Intertwiner.Slices	distinctions-lean/Distinctions/Intertwiner/Slices.lean	1	Distinctions.Dimension.Bracket Distinctions.Dimension.NoExtraPlane Distinctions.Intertwiner.Extract	Distinctions.Intertwiner.Setup
+Distinctions.Marginals.Decoupled	distinctions-lean/Distinctions/Marginals/Decoupled.lean	4	Distinctions.Marginals.Tangent	Distinctions.Marginals.Motion Distinctions.Marginals.Reciprocal
+Distinctions.Marginals.Motion	distinctions-lean/Distinctions/Marginals/Motion.lean	3	Distinctions.Dimension.TraceMotion Distinctions.Marginals.Decoupled	Distinctions.Memory.Selection
+Distinctions.Marginals.Reciprocal	distinctions-lean/Distinctions/Marginals/Reciprocal.lean	5	Distinctions.Dimension.Reciprocity Distinctions.Intertwiner.Generators Distinctions.Marginals.Decoupled	Distinctions.Memory.Selection
+Distinctions.Marginals.Tangent	distinctions-lean/Distinctions/Marginals/Tangent.lean	7	Distinctions.Dimension.MarginalTangent Distinctions.Intertwiner.Setup	Distinctions.Marginals.Decoupled
+Distinctions.Memory.Ball	distinctions-lean/Distinctions/Memory/Ball.lean	4	Distinctions.Memory.Coverage Distinctions.Memory.RoundEuclidean	Distinctions.Memory.Operational
+Distinctions.Memory.Banks	distinctions-lean/Distinctions/Memory/Banks.lean	11	Distinctions.Core.FiniteProbInfo	Distinctions.Memory.BanksFeedback
+Distinctions.Memory.BanksBounds	distinctions-lean/Distinctions/Memory/BanksBounds.lean	7	Distinctions.Memory.BanksFeedback	Distinctions.Memory.BanksSeparation
+Distinctions.Memory.BanksFeedback	distinctions-lean/Distinctions/Memory/BanksFeedback.lean	12	Distinctions.Memory.Banks	Distinctions.Memory.BanksBounds
+Distinctions.Memory.BanksQuartic	distinctions-lean/Distinctions/Memory/BanksQuartic.lean	17	Distinctions.Memory.BanksSeparation	Distinctions
+Distinctions.Memory.BanksSeparation	distinctions-lean/Distinctions/Memory/BanksSeparation.lean	6	Distinctions.Memory.BanksBounds	Distinctions.Memory.BanksQuartic
+Distinctions.Memory.Branch	distinctions-lean/Distinctions/Memory/Branch.lean	7	Distinctions.Memory.Tangent	Distinctions.Memory.BranchSelector
+Distinctions.Memory.BranchReader	distinctions-lean/Distinctions/Memory/BranchReader.lean	1	Distinctions.Memory.BranchSelector	Distinctions.Memory.Geometry
+Distinctions.Memory.BranchSelector	distinctions-lean/Distinctions/Memory/BranchSelector.lean	11	Distinctions.Memory.Branch	Distinctions.Memory.BranchReader Distinctions.Memory.Circuit Distinctions.Memory.Controls
+Distinctions.Memory.Circuit	distinctions-lean/Distinctions/Memory/Circuit.lean	8	Distinctions.Memory.BranchSelector Distinctions.Memory.MetricSkew	Distinctions.Memory.Coverage
+Distinctions.Memory.ClosedControls	distinctions-lean/Distinctions/Memory/ClosedControls.lean	6	Distinctions.Memory.Controls	Distinctions.Memory.ClosedControlsChannels
+Distinctions.Memory.ClosedControlsChannels	distinctions-lean/Distinctions/Memory/ClosedControlsChannels.lean	2	Distinctions.Memory.ClosedControls	Distinctions.Memory.Operational
+Distinctions.Memory.Controls	distinctions-lean/Distinctions/Memory/Controls.lean	6	Distinctions.Memory.BranchSelector Distinctions.Memory.CriticalConstrained	Distinctions.Memory.ClosedControls Distinctions.Memory.Coverage
+Distinctions.Memory.Coverage	distinctions-lean/Distinctions/Memory/Coverage.lean	4	Distinctions.Memory.Circuit Distinctions.Memory.Controls Distinctions.Memory.Orbit Distinctions.Memory.RoundBoundary	Distinctions.Memory.Ball Distinctions.Memory.Transitive
+Distinctions.Memory.Critical	distinctions-lean/Distinctions/Memory/Critical.lean	3	Distinctions.Memory.CriticalJet	Distinctions.Memory.CriticalConstrained
+Distinctions.Memory.CriticalChart	distinctions-lean/Distinctions/Memory/CriticalChart.lean	2		Distinctions.Memory.CriticalJet
+Distinctions.Memory.CriticalConstrained	distinctions-lean/Distinctions/Memory/CriticalConstrained.lean	7	Distinctions.Memory.Critical	Distinctions.Memory.Controls
+Distinctions.Memory.CriticalJet	distinctions-lean/Distinctions/Memory/CriticalJet.lean	2	Distinctions.Memory.CriticalChart	Distinctions.Memory.Critical
+Distinctions.Memory.Dense	distinctions-lean/Distinctions/Memory/Dense.lean	7	Distinctions.Memory.Geometry	Distinctions
+Distinctions.Memory.ExactTrace	distinctions-lean/Distinctions/Memory/ExactTrace.lean	6	Distinctions.Memory.Trace	Distinctions.Memory.Leakage
+Distinctions.Memory.FinitePulse	distinctions-lean/Distinctions/Memory/FinitePulse.lean	8	Distinctions.Memory.Reciprocity Distinctions.Probe.RemoteKernel	Distinctions.Memory.FinitePulseGeometry
+Distinctions.Memory.FinitePulseBell	distinctions-lean/Distinctions/Memory/FinitePulseBell.lean	5	Distinctions.Memory.FinitePulseGeometry	Distinctions.Memory.FinitePulseSource
+Distinctions.Memory.FinitePulseGeometry	distinctions-lean/Distinctions/Memory/FinitePulseGeometry.lean	14	Distinctions.Memory.FinitePulse	Distinctions.Memory.FinitePulseBell
+Distinctions.Memory.FinitePulsePrivacy	distinctions-lean/Distinctions/Memory/FinitePulsePrivacy.lean	6	Distinctions.Memory.FinitePulseRotation	Distinctions
+Distinctions.Memory.FinitePulseRotation	distinctions-lean/Distinctions/Memory/FinitePulseRotation.lean	3	Distinctions.Memory.FinitePulseSource	Distinctions.Memory.FinitePulsePrivacy
+Distinctions.Memory.FinitePulseSource	distinctions-lean/Distinctions/Memory/FinitePulseSource.lean	15	Distinctions.Memory.FinitePulseBell Distinctions.Memory.FinitePulseWords	Distinctions.Memory.FinitePulseRotation
+Distinctions.Memory.FinitePulseWords	distinctions-lean/Distinctions/Memory/FinitePulseWords.lean	11	Distinctions.Memory.Reciprocity	Distinctions.Memory.FinitePulseSource
+Distinctions.Memory.FiniteTransport	distinctions-lean/Distinctions/Memory/FiniteTransport.lean	2	Distinctions.Memory.Geometry	Distinctions
+Distinctions.Memory.FixedReadout	distinctions-lean/Distinctions/Memory/FixedReadout.lean	3	Distinctions.Memory.Geometry	Distinctions.Dimension.Wire
+Distinctions.Memory.Flow	distinctions-lean/Distinctions/Memory/Flow.lean	6		Distinctions.Capacity.Evolution Distinctions.Memory.LocalGroup
+Distinctions.Memory.Gauge	distinctions-lean/Distinctions/Memory/Gauge.lean	7	Distinctions.Memory.Transfer	Distinctions.Memory.RoundCenter Distinctions.Memory.Stability Distinctions.Memory.Tangent
+Distinctions.Memory.Geometry	distinctions-lean/Distinctions/Memory/Geometry.lean	4	Distinctions.Memory.BranchReader Distinctions.Memory.RoundEffects Distinctions.Memory.SmallSteps	Distinctions.Dimension.Bloch Distinctions.Memory.Dense Distinctions.Memory.FiniteTransport Distinctions.Memory.FixedReadout Distinctions.Memory.Interaction Distinctions.Memory.Moving Distinctions.Memory.Trace
+Distinctions.Memory.Interaction	distinctions-lean/Distinctions/Memory/Interaction.lean	3	Distinctions.Memory.Geometry	Distinctions.Memory.MotionLift Distinctions.Memory.Spectator
+Distinctions.Memory.Leakage	distinctions-lean/Distinctions/Memory/Leakage.lean	5	Distinctions.Memory.ExactTrace	Distinctions.Memory.Onset
+Distinctions.Memory.LocalGroup	distinctions-lean/Distinctions/Memory/LocalGroup.lean	4	Distinctions.Memory.Flow Distinctions.Memory.Transfer	Distinctions.Memory.Transitive
+Distinctions.Memory.Metric	distinctions-lean/Distinctions/Memory/Metric.lean	11	Distinctions.Memory.MetricForm	Distinctions.Memory.MetricSkew Distinctions.Memory.Purity
+Distinctions.Memory.MetricForm	distinctions-lean/Distinctions/Memory/MetricForm.lean	7	Distinctions.Memory.Transfer	Distinctions.Memory.Metric Distinctions.Memory.RoundCoordinates
+Distinctions.Memory.MetricSkew	distinctions-lean/Distinctions/Memory/MetricSkew.lean	8	Distinctions.Memory.Metric	Distinctions.Memory.Circuit
+Distinctions.Memory.MotionLift	distinctions-lean/Distinctions/Memory/MotionLift.lean	1	Distinctions.Memory.Interaction	Distinctions.Memory.Onset
+Distinctions.Memory.Moving	distinctions-lean/Distinctions/Memory/Moving.lean	3	Distinctions.Memory.Geometry	Distinctions.Memory.Onset
+Distinctions.Memory.Onset	distinctions-lean/Distinctions/Memory/Onset.lean	1	Distinctions.Memory.Leakage Distinctions.Memory.MotionLift Distinctions.Memory.Moving Distinctions.Memory.Spectator	Distinctions.Dimension.TraceMotion Distinctions.Fresh.Completion Distinctions.Fresh.OneParameter Distinctions.Intertwiner.Setup
+Distinctions.Memory.Operational	distinctions-lean/Distinctions/Memory/Operational.lean	5	Distinctions.Memory.Ball Distinctions.Memory.ClosedControlsChannels Distinctions.Memory.Transitive	Distinctions.Memory.SmallSteps
+Distinctions.Memory.Orbit	distinctions-lean/Distinctions/Memory/Orbit.lean	3	Distinctions.Memory.OrbitMoment	Distinctions.Memory.Coverage
+Distinctions.Memory.OrbitMoment	distinctions-lean/Distinctions/Memory/OrbitMoment.lean	2	Distinctions.Memory.OrbitSplit	Distinctions.Memory.Orbit
+Distinctions.Memory.OrbitSplit	distinctions-lean/Distinctions/Memory/OrbitSplit.lean	8		Distinctions.Memory.OrbitMoment
+Distinctions.Memory.Parallel	distinctions-lean/Distinctions/Memory/Parallel.lean	5		Distinctions
+Distinctions.Memory.Purity	distinctions-lean/Distinctions/Memory/Purity.lean	8	Distinctions.Memory.Metric Distinctions.Memory.Registration	Distinctions.Memory.Tangent
+Distinctions.Memory.Reciprocity	distinctions-lean/Distinctions/Memory/Reciprocity.lean	7		Distinctions.Memory.FinitePulse Distinctions.Memory.FinitePulseWords
+Distinctions.Memory.Registration	distinctions-lean/Distinctions/Memory/Registration.lean	10	Distinctions.Memory.Transfer	Distinctions.Dimension.Reciprocity Distinctions.Memory.Purity Distinctions.Memory.RoundEffects Distinctions.Memory.Uniform
+Distinctions.Memory.Retention	distinctions-lean/Distinctions/Memory/Retention.lean	17	Distinctions.Core.FiniteProbInfo	Distinctions
+Distinctions.Memory.Round	distinctions-lean/Distinctions/Memory/Round.lean	7	Distinctions.Memory.RoundCoordinates Distinctions.Memory.RoundPath	Distinctions.Memory.RoundBoundary
+Distinctions.Memory.RoundBoundary	distinctions-lean/Distinctions/Memory/RoundBoundary.lean	4	Distinctions.Memory.Round	Distinctions.Memory.Coverage Distinctions.Memory.RoundInterval
+Distinctions.Memory.RoundCenter	distinctions-lean/Distinctions/Memory/RoundCenter.lean	5	Distinctions.Memory.Gauge Distinctions.Memory.RoundInterval	Distinctions.Memory.RoundEuclidean
+Distinctions.Memory.RoundCoordinates	distinctions-lean/Distinctions/Memory/RoundCoordinates.lean	13	Distinctions.Memory.MetricForm	Distinctions.Memory.Round
+Distinctions.Memory.RoundEffects	distinctions-lean/Distinctions/Memory/RoundEffects.lean	4	Distinctions.Memory.Registration Distinctions.Memory.RoundEuclidean	Distinctions.Memory.Geometry
+Distinctions.Memory.RoundEuclidean	distinctions-lean/Distinctions/Memory/RoundEuclidean.lean	6	Distinctions.Memory.RoundCenter	Distinctions.Memory.Ball Distinctions.Memory.RoundEffects
+Distinctions.Memory.RoundInterval	distinctions-lean/Distinctions/Memory/RoundInterval.lean	6	Distinctions.Memory.RoundBoundary	Distinctions.Memory.RoundCenter
+Distinctions.Memory.RoundPath	distinctions-lean/Distinctions/Memory/RoundPath.lean	3		Distinctions.Memory.Round
+Distinctions.Memory.Selection	distinctions-lean/Distinctions/Memory/Selection.lean	3	Distinctions.Dimension.Bloch Distinctions.Dimension.TraceMotion Distinctions.Fresh.OneParameter Distinctions.Intertwiner.OrbitSpan Distinctions.Marginals.Motion Distinctions.Marginals.Reciprocal	Distinctions.Checks.Contracts
+Distinctions.Memory.SmallSteps	distinctions-lean/Distinctions/Memory/SmallSteps.lean	6	Distinctions.Memory.Operational	Distinctions.Memory.Geometry
+Distinctions.Memory.Spectator	distinctions-lean/Distinctions/Memory/Spectator.lean	3	Distinctions.Memory.Interaction Distinctions.Memory.Trace	Distinctions.Memory.Onset
+Distinctions.Memory.Stability	distinctions-lean/Distinctions/Memory/Stability.lean	4	Distinctions.Memory.Gauge	Distinctions.Memory.Uniform
+Distinctions.Memory.States	distinctions-lean/Distinctions/Memory/States.lean	8		Distinctions.Memory.Transfer
+Distinctions.Memory.Tangent	distinctions-lean/Distinctions/Memory/Tangent.lean	9	Distinctions.Memory.Gauge Distinctions.Memory.Purity	Distinctions.Memory.Branch
+Distinctions.Memory.Trace	distinctions-lean/Distinctions/Memory/Trace.lean	6	Distinctions.Memory.Geometry	Distinctions.Memory.ExactTrace Distinctions.Memory.Spectator
+Distinctions.Memory.Transfer	distinctions-lean/Distinctions/Memory/Transfer.lean	6	Distinctions.Memory.States	Distinctions.Memory.Gauge Distinctions.Memory.LocalGroup Distinctions.Memory.MetricForm Distinctions.Memory.Registration
+Distinctions.Memory.Transitive	distinctions-lean/Distinctions/Memory/Transitive.lean	7	Distinctions.Memory.Coverage Distinctions.Memory.LocalGroup	Distinctions.Memory.Operational
+Distinctions.Memory.Triangle	distinctions-lean/Distinctions/Memory/Triangle.lean	10		Distinctions.Memory.TriangleProbe
+Distinctions.Memory.TriangleProbe	distinctions-lean/Distinctions/Memory/TriangleProbe.lean	6	Distinctions.Memory.Triangle Distinctions.Probe.FiveSharp	Distinctions
+Distinctions.Memory.TriangleSampling	distinctions-lean/Distinctions/Memory/TriangleSampling.lean	6	Distinctions.Memory.TriangleSpectral Distinctions.Probe.FiveReturn	Distinctions
+Distinctions.Memory.TriangleSpectral	distinctions-lean/Distinctions/Memory/TriangleSpectral.lean	21		Distinctions.Memory.TriangleSampling
+Distinctions.Memory.Uniform	distinctions-lean/Distinctions/Memory/Uniform.lean	5	Distinctions.Memory.Registration Distinctions.Memory.Stability	Distinctions
+Distinctions.Observer.AgeRecord	distinctions-lean/Distinctions/Observer/AgeRecord.lean	20		Distinctions.Observer.ForcedClock
+Distinctions.Observer.Alternating	distinctions-lean/Distinctions/Observer/Alternating.lean	12	Distinctions.Observer.PreservedTest	Distinctions.Observer.LocalRepair
+Distinctions.Observer.BorrowLaunch	distinctions-lean/Distinctions/Observer/BorrowLaunch.lean	5	Distinctions.Observer.BorrowService	Distinctions.Observer.BorrowSupport
+Distinctions.Observer.BorrowPacket	distinctions-lean/Distinctions/Observer/BorrowPacket.lean	6	Distinctions.Observer.BorrowPermutation	Distinctions.Observer.BorrowStock Distinctions.Observer.BorrowSupport
+Distinctions.Observer.BorrowPermutation	distinctions-lean/Distinctions/Observer/BorrowPermutation.lean	6	Distinctions.Observer.BorrowSector	Distinctions.Observer.BorrowPacket
+Distinctions.Observer.BorrowSector	distinctions-lean/Distinctions/Observer/BorrowSector.lean	7	Distinctions.Observer.BorrowService	Distinctions.Observer.BorrowPermutation Distinctions.Observer.RenewalAccess
+Distinctions.Observer.BorrowService	distinctions-lean/Distinctions/Observer/BorrowService.lean	3	Distinctions.Observer.ServiceGatePacking	Distinctions.Observer.BorrowLaunch Distinctions.Observer.BorrowSector
+Distinctions.Observer.BorrowStock	distinctions-lean/Distinctions/Observer/BorrowStock.lean	9	Distinctions.Observer.BorrowPacket	Distinctions.Observer.BorrowThreshold
+Distinctions.Observer.BorrowSupport	distinctions-lean/Distinctions/Observer/BorrowSupport.lean	4	Distinctions.Observer.BorrowLaunch Distinctions.Observer.BorrowPacket	Distinctions.Observer.BorrowThreshold
+Distinctions.Observer.BorrowThreshold	distinctions-lean/Distinctions/Observer/BorrowThreshold.lean	13	Distinctions.Observer.BorrowStock Distinctions.Observer.BorrowSupport	Distinctions
+Distinctions.Observer.ColdSupply	distinctions-lean/Distinctions/Observer/ColdSupply.lean	11		Distinctions
+Distinctions.Observer.ColdTime	distinctions-lean/Distinctions/Observer/ColdTime.lean	8	Distinctions.Core.FiniteProbInfo	Distinctions
+Distinctions.Observer.CollisionCut	distinctions-lean/Distinctions/Observer/CollisionCut.lean	25	Distinctions.Observer.QuantumDate	Distinctions.Observer.CollisionSchedule
+Distinctions.Observer.CollisionSchedule	distinctions-lean/Distinctions/Observer/CollisionSchedule.lean	6	Distinctions.Observer.CollisionCut Distinctions.Observer.QuantumSchedule	Distinctions.Observer.LearnerLines
+Distinctions.Observer.DarkPort	distinctions-lean/Distinctions/Observer/DarkPort.lean	6		Distinctions
+Distinctions.Observer.Deadline	distinctions-lean/Distinctions/Observer/Deadline.lean	3	Distinctions.Observer.Scheduled	Distinctions.Observer.DeadlineLocal Distinctions.Observer.DeadlineLower
+Distinctions.Observer.DeadlineBit	distinctions-lean/Distinctions/Observer/DeadlineBit.lean	2	Distinctions.Observer.DeadlineThree	Distinctions.Observer.DeadlineOracle
+Distinctions.Observer.DeadlineChannel	distinctions-lean/Distinctions/Observer/DeadlineChannel.lean	8	Distinctions.Observer.DeadlineLast Distinctions.Observer.DeadlineOracle	Distinctions
+Distinctions.Observer.DeadlineCollision	distinctions-lean/Distinctions/Observer/DeadlineCollision.lean	1	Distinctions.Observer.DeadlineFresh	Distinctions.Observer.DeadlineThree
+Distinctions.Observer.DeadlineFork	distinctions-lean/Distinctions/Observer/DeadlineFork.lean	2	Distinctions.Observer.DeadlineThree	Distinctions.Observer.DeadlineOracle
+Distinctions.Observer.DeadlineFresh	distinctions-lean/Distinctions/Observer/DeadlineFresh.lean	8	Distinctions.Observer.DeadlineOptimal	Distinctions.Observer.DeadlineCollision Distinctions.Observer.DeadlinePressure
+Distinctions.Observer.DeadlineGame	distinctions-lean/Distinctions/Observer/DeadlineGame.lean	2	Distinctions.Observer.DeadlineOptimal	Distinctions
+Distinctions.Observer.DeadlineLast	distinctions-lean/Distinctions/Observer/DeadlineLast.lean	3	Distinctions.Observer.DeadlineThree	Distinctions.Observer.DeadlineChannel
+Distinctions.Observer.DeadlineLocal	distinctions-lean/Distinctions/Observer/DeadlineLocal.lean	5	Distinctions.Observer.Deadline	Distinctions.Observer.DeadlinePolicy
+Distinctions.Observer.DeadlineLower	distinctions-lean/Distinctions/Observer/DeadlineLower.lean	6	Distinctions.Observer.Deadline	Distinctions.Observer.DeadlineOptimal
+Distinctions.Observer.DeadlineOptimal	distinctions-lean/Distinctions/Observer/DeadlineOptimal.lean	7	Distinctions.Observer.DeadlineLower Distinctions.Observer.DeadlinePolicy	Distinctions.Observer.DeadlineFresh Distinctions.Observer.DeadlineGame
+Distinctions.Observer.DeadlineOracle	distinctions-lean/Distinctions/Observer/DeadlineOracle.lean	4	Distinctions.Observer.DeadlineBit Distinctions.Observer.DeadlineFork	Distinctions.Observer.DeadlineChannel
+Distinctions.Observer.DeadlinePolicy	distinctions-lean/Distinctions/Observer/DeadlinePolicy.lean	5	Distinctions.Observer.DeadlineLocal	Distinctions.Observer.DeadlineOptimal
+Distinctions.Observer.DeadlinePressure	distinctions-lean/Distinctions/Observer/DeadlinePressure.lean	6	Distinctions.Observer.DeadlineFresh	Distinctions.Observer.DeadlineThree
+Distinctions.Observer.DeadlineThree	distinctions-lean/Distinctions/Observer/DeadlineThree.lean	4	Distinctions.Observer.DeadlineCollision Distinctions.Observer.DeadlinePressure	Distinctions.Observer.DeadlineBit Distinctions.Observer.DeadlineFork Distinctions.Observer.DeadlineLast
+Distinctions.Observer.EncounterAngularArm	distinctions-lean/Distinctions/Observer/EncounterAngularArm.lean	10	Distinctions.Observer.EncounterAngularAxes	Distinctions.Observer.EncounterAngularCycle
+Distinctions.Observer.EncounterAngularAxes	distinctions-lean/Distinctions/Observer/EncounterAngularAxes.lean	8		Distinctions.Observer.EncounterAngularArm Distinctions.Observer.EncounterAngularBound
+Distinctions.Observer.EncounterAngularBound	distinctions-lean/Distinctions/Observer/EncounterAngularBound.lean	6	Distinctions.Observer.EncounterAngularAxes	Distinctions.Observer.EncounterAngularTight
+Distinctions.Observer.EncounterAngularCycle	distinctions-lean/Distinctions/Observer/EncounterAngularCycle.lean	8	Distinctions.Observer.EncounterAngularArm	Distinctions.Observer.EncounterAngularPair
+Distinctions.Observer.EncounterAngularHistory	distinctions-lean/Distinctions/Observer/EncounterAngularHistory.lean	6	Distinctions.Observer.EncounterAngularPair	Distinctions
+Distinctions.Observer.EncounterAngularMarginals	distinctions-lean/Distinctions/Observer/EncounterAngularMarginals.lean	9	Distinctions.Observer.EncounterAngularPair	Distinctions.Observer.EncounterAngularTight Distinctions.Observer.EncounterAngularWeight
+Distinctions.Observer.EncounterAngularPair	distinctions-lean/Distinctions/Observer/EncounterAngularPair.lean	6	Distinctions.Observer.EncounterAngularCycle	Distinctions.Observer.EncounterAngularHistory Distinctions.Observer.EncounterAngularMarginals
+Distinctions.Observer.EncounterAngularReadout	distinctions-lean/Distinctions/Observer/EncounterAngularReadout.lean	3	Distinctions.Observer.EncounterAngularScore	Distinctions
+Distinctions.Observer.EncounterAngularScore	distinctions-lean/Distinctions/Observer/EncounterAngularScore.lean	4	Distinctions.Observer.EncounterAngularWeight	Distinctions.Observer.EncounterAngularReadout
+Distinctions.Observer.EncounterAngularTight	distinctions-lean/Distinctions/Observer/EncounterAngularTight.lean	7	Distinctions.Observer.EncounterAngularBound Distinctions.Observer.EncounterAngularMarginals	Distinctions
+Distinctions.Observer.EncounterAngularWeight	distinctions-lean/Distinctions/Observer/EncounterAngularWeight.lean	7	Distinctions.Observer.EncounterAngularMarginals	Distinctions.Observer.EncounterAngularScore
+Distinctions.Observer.EncounterBand	distinctions-lean/Distinctions/Observer/EncounterBand.lean	6	Distinctions.Observer.EncounterRecoil	Distinctions
+Distinctions.Observer.EncounterCone	distinctions-lean/Distinctions/Observer/EncounterCone.lean	8	Distinctions.Observer.EncounterDisk Distinctions.Observer.EncounterOrder	Distinctions
+Distinctions.Observer.EncounterCycleBounds	distinctions-lean/Distinctions/Observer/EncounterCycleBounds.lean	7	Distinctions.Observer.EncounterCyclePacking Distinctions.Observer.EncounterCycleRatio	Distinctions.Observer.EncounterCycleRate
+Distinctions.Observer.EncounterCycleExample	distinctions-lean/Distinctions/Observer/EncounterCycleExample.lean	3	Distinctions.Observer.EncounterCycleRate	Distinctions
+Distinctions.Observer.EncounterCycleOptimal	distinctions-lean/Distinctions/Observer/EncounterCycleOptimal.lean	7	Distinctions.Observer.EncounterCycleWitness	Distinctions
+Distinctions.Observer.EncounterCycleOrbit	distinctions-lean/Distinctions/Observer/EncounterCycleOrbit.lean	7		Distinctions.Observer.EncounterCycleSuccessor Distinctions.Observer.EncounterCycleWitness
+Distinctions.Observer.EncounterCyclePacking	distinctions-lean/Distinctions/Observer/EncounterCyclePacking.lean	10		Distinctions.Observer.EncounterCycleBounds Distinctions.Observer.EncounterCycleWitness
+Distinctions.Observer.EncounterCyclePriority	distinctions-lean/Distinctions/Observer/EncounterCyclePriority.lean	7		Distinctions.Observer.EncounterCycleSuccessor
+Distinctions.Observer.EncounterCycleRate	distinctions-lean/Distinctions/Observer/EncounterCycleRate.lean	4	Distinctions.Observer.EncounterCycleBounds Distinctions.Observer.EncounterCycleWitness	Distinctions.Observer.EncounterCycleExample
+Distinctions.Observer.EncounterCycleRatio	distinctions-lean/Distinctions/Observer/EncounterCycleRatio.lean	5	Distinctions.Observer.EncounterCycleSpin	Distinctions.Observer.EncounterCycleBounds
+Distinctions.Observer.EncounterCycleSpin	distinctions-lean/Distinctions/Observer/EncounterCycleSpin.lean	6		Distinctions.Observer.EncounterCycleRatio Distinctions.Observer.EncounterDisk
+Distinctions.Observer.EncounterCycleSuccessor	distinctions-lean/Distinctions/Observer/EncounterCycleSuccessor.lean	6	Distinctions.Observer.EncounterCycleOrbit Distinctions.Observer.EncounterCyclePriority	Distinctions
+Distinctions.Observer.EncounterCycleWitness	distinctions-lean/Distinctions/Observer/EncounterCycleWitness.lean	7	Distinctions.Observer.EncounterCycleOrbit Distinctions.Observer.EncounterCyclePacking	Distinctions.Observer.EncounterCycleOptimal Distinctions.Observer.EncounterCycleRate
+Distinctions.Observer.EncounterDefect	distinctions-lean/Distinctions/Observer/EncounterDefect.lean	11		Distinctions
+Distinctions.Observer.EncounterDisk	distinctions-lean/Distinctions/Observer/EncounterDisk.lean	3	Distinctions.Observer.EncounterCycleSpin Distinctions.Observer.EncounterPhase Distinctions.Observer.EncounterTrace	Distinctions.Observer.EncounterCone
+Distinctions.Observer.EncounterEntropyBalance	distinctions-lean/Distinctions/Observer/EncounterEntropyBalance.lean	7		Distinctions.Observer.EncounterEntropyGibbs Distinctions.Observer.SustainEchoSupply
+Distinctions.Observer.EncounterEntropyCapacity	distinctions-lean/Distinctions/Observer/EncounterEntropyCapacity.lean	3	Distinctions.Observer.EncounterEntropyGibbs	Distinctions
+Distinctions.Observer.EncounterEntropyGibbs	distinctions-lean/Distinctions/Observer/EncounterEntropyGibbs.lean	4	Distinctions.Observer.EncounterEntropyBalance	Distinctions.Observer.EncounterEntropyCapacity
+Distinctions.Observer.EncounterFive	distinctions-lean/Distinctions/Observer/EncounterFive.lean	5	Distinctions.Observer.EncounterFour	Distinctions.Observer.EncounterRank
+Distinctions.Observer.EncounterFloor	distinctions-lean/Distinctions/Observer/EncounterFloor.lean	3	Distinctions.Observer.EncounterLoss Distinctions.Observer.EncounterMoment	Distinctions
+Distinctions.Observer.EncounterFour	distinctions-lean/Distinctions/Observer/EncounterFour.lean	9	Distinctions.Observer.EncounterPhase	Distinctions.Observer.EncounterFive Distinctions.Observer.EncounterLoss
+Distinctions.Observer.EncounterLoanEdges	distinctions-lean/Distinctions/Observer/EncounterLoanEdges.lean	5		Distinctions
+Distinctions.Observer.EncounterLoanFront	distinctions-lean/Distinctions/Observer/EncounterLoanFront.lean	9	Distinctions.Observer.EncounterLoanMarks	Distinctions.Observer.EncounterLoanLaws
+Distinctions.Observer.EncounterLoanLaws	distinctions-lean/Distinctions/Observer/EncounterLoanLaws.lean	6	Distinctions.Observer.EncounterLoanFront	Distinctions.Observer.EncounterLoanOverlap
+Distinctions.Observer.EncounterLoanMarks	distinctions-lean/Distinctions/Observer/EncounterLoanMarks.lean	11		Distinctions.Observer.EncounterLoanFront
+Distinctions.Observer.EncounterLoanOverlap	distinctions-lean/Distinctions/Observer/EncounterLoanOverlap.lean	3	Distinctions.Observer.EncounterLoanLaws Distinctions.Observer.EncounterLoanWork	Distinctions
+Distinctions.Observer.EncounterLoanPauli	distinctions-lean/Distinctions/Observer/EncounterLoanPauli.lean	9	Distinctions.Observer.EncounterLoanRoot	Distinctions.Observer.EncounterLoanWork
+Distinctions.Observer.EncounterLoanPulse	distinctions-lean/Distinctions/Observer/EncounterLoanPulse.lean	5		Distinctions.Observer.EncounterLoanRoot
+Distinctions.Observer.EncounterLoanRoot	distinctions-lean/Distinctions/Observer/EncounterLoanRoot.lean	8	Distinctions.Observer.EncounterLoanPulse	Distinctions.Observer.EncounterLoanPauli
+Distinctions.Observer.EncounterLoanSlots	distinctions-lean/Distinctions/Observer/EncounterLoanSlots.lean	5		Distinctions.Observer.EncounterLoanUnitary Distinctions.Observer.EncounterLoanWork
+Distinctions.Observer.EncounterLoanUnitary	distinctions-lean/Distinctions/Observer/EncounterLoanUnitary.lean	3	Distinctions.Observer.EncounterLoanSlots	Distinctions
+Distinctions.Observer.EncounterLoanWidth	distinctions-lean/Distinctions/Observer/EncounterLoanWidth.lean	2		Distinctions
+Distinctions.Observer.EncounterLoanWork	distinctions-lean/Distinctions/Observer/EncounterLoanWork.lean	3	Distinctions.Observer.EncounterLoanPauli Distinctions.Observer.EncounterLoanSlots	Distinctions.Observer.EncounterLoanOverlap
+Distinctions.Observer.EncounterLoss	distinctions-lean/Distinctions/Observer/EncounterLoss.lean	5	Distinctions.Observer.EncounterFour	Distinctions.Observer.EncounterFloor
+Distinctions.Observer.EncounterMoment	distinctions-lean/Distinctions/Observer/EncounterMoment.lean	3	Distinctions.Observer.EncounterOrder	Distinctions.Observer.EncounterFloor
+Distinctions.Observer.EncounterOrder	distinctions-lean/Distinctions/Observer/EncounterOrder.lean	8		Distinctions.Observer.EncounterCone Distinctions.Observer.EncounterMoment
+Distinctions.Observer.EncounterPartnerBisector	distinctions-lean/Distinctions/Observer/EncounterPartnerBisector.lean	7	Distinctions.Observer.EncounterPartnerStation	Distinctions.Observer.EncounterPartnerOptimum
+Distinctions.Observer.EncounterPartnerBound	distinctions-lean/Distinctions/Observer/EncounterPartnerBound.lean	3		Distinctions.Observer.EncounterPartnerCartesian Distinctions.Observer.EncounterPartnerStation
+Distinctions.Observer.EncounterPartnerCartesian	distinctions-lean/Distinctions/Observer/EncounterPartnerCartesian.lean	3	Distinctions.Observer.EncounterPartnerBound	Distinctions
+Distinctions.Observer.EncounterPartnerOptimum	distinctions-lean/Distinctions/Observer/EncounterPartnerOptimum.lean	5	Distinctions.Observer.EncounterPartnerBisector	Distinctions
+Distinctions.Observer.EncounterPartnerStation	distinctions-lean/Distinctions/Observer/EncounterPartnerStation.lean	7	Distinctions.Observer.EncounterPartnerBound	Distinctions.Observer.EncounterPartnerBisector
+Distinctions.Observer.EncounterPhase	distinctions-lean/Distinctions/Observer/EncounterPhase.lean	9		Distinctions.Observer.EncounterDisk Distinctions.Observer.EncounterFour
+Distinctions.Observer.EncounterRank	distinctions-lean/Distinctions/Observer/EncounterRank.lean	6	Distinctions.Observer.EncounterFive	Distinctions
+Distinctions.Observer.EncounterRecoil	distinctions-lean/Distinctions/Observer/EncounterRecoil.lean	3		Distinctions.Observer.EncounterBand
+Distinctions.Observer.EncounterTrace	distinctions-lean/Distinctions/Observer/EncounterTrace.lean	4		Distinctions.Observer.EncounterDisk
+Distinctions.Observer.EncounterTrafficFresh	distinctions-lean/Distinctions/Observer/EncounterTrafficFresh.lean	9	Distinctions.Observer.EncounterTrafficHistory	Distinctions.Observer.EncounterTrafficGaps
+Distinctions.Observer.EncounterTrafficGaps	distinctions-lean/Distinctions/Observer/EncounterTrafficGaps.lean	10	Distinctions.Observer.EncounterTrafficFresh	Distinctions
+Distinctions.Observer.EncounterTrafficHistory	distinctions-lean/Distinctions/Observer/EncounterTrafficHistory.lean	4	Distinctions.Observer.EncounterTrafficLift	Distinctions.Observer.EncounterTrafficFresh
+Distinctions.Observer.EncounterTrafficLift	distinctions-lean/Distinctions/Observer/EncounterTrafficLift.lean	15		Distinctions.Observer.EncounterTrafficHistory
+Distinctions.Observer.EncounterTurnDecoder	distinctions-lean/Distinctions/Observer/EncounterTurnDecoder.lean	6	Distinctions.Observer.EncounterTurnEnvelope	Distinctions
+Distinctions.Observer.EncounterTurnEnvelope	distinctions-lean/Distinctions/Observer/EncounterTurnEnvelope.lean	7	Distinctions.Observer.EncounterTurnSector	Distinctions.Observer.EncounterTurnDecoder
+Distinctions.Observer.EncounterTurnSector	distinctions-lean/Distinctions/Observer/EncounterTurnSector.lean	6		Distinctions.Observer.EncounterTurnEnvelope
+Distinctions.Observer.FirstAnchor	distinctions-lean/Distinctions/Observer/FirstAnchor.lean	3	Distinctions.Observer.FirstHistory	Distinctions.Observer.FirstService
+Distinctions.Observer.FirstAxes	distinctions-lean/Distinctions/Observer/FirstAxes.lean	7	Distinctions.Observer.FirstService	Distinctions.Observer.FirstExperiment
+Distinctions.Observer.FirstConverse	distinctions-lean/Distinctions/Observer/FirstConverse.lean	3	Distinctions.Observer.FirstHistory Distinctions.Observer.FirstPackingHorizon	Distinctions.Observer.FirstCoordinates
+Distinctions.Observer.FirstCoordinates	distinctions-lean/Distinctions/Observer/FirstCoordinates.lean	8	Distinctions.Observer.FirstConverse	Distinctions.Observer.FirstService
+Distinctions.Observer.FirstCorner	distinctions-lean/Distinctions/Observer/FirstCorner.lean	6	Distinctions.Core.FiniteMatrixQuantum	Distinctions.Observer.FirstCornerBounds Distinctions.Observer.FirstDecision
+Distinctions.Observer.FirstCornerAlignment	distinctions-lean/Distinctions/Observer/FirstCornerAlignment.lean	7	Distinctions.Observer.FirstCornerFocus Distinctions.Observer.PartnerChange	Distinctions.Observer.FirstCornerIsometry
+Distinctions.Observer.FirstCornerBounds	distinctions-lean/Distinctions/Observer/FirstCornerBounds.lean	6	Distinctions.Observer.FirstCorner	Distinctions.Observer.FirstCornerCost Distinctions.Observer.FirstCornerFocus
+Distinctions.Observer.FirstCornerCost	distinctions-lean/Distinctions/Observer/FirstCornerCost.lean	4	Distinctions.Observer.FirstCornerBounds	Distinctions
+Distinctions.Observer.FirstCornerFocus	distinctions-lean/Distinctions/Observer/FirstCornerFocus.lean	3	Distinctions.Observer.FirstCornerBounds	Distinctions.Observer.FirstCornerAlignment
+Distinctions.Observer.FirstCornerIsometry	distinctions-lean/Distinctions/Observer/FirstCornerIsometry.lean	4	Distinctions.Observer.FirstCornerAlignment Distinctions.Observer.FirstDecision	Distinctions.Observer.FirstDecisionSite
+Distinctions.Observer.FirstDecision	distinctions-lean/Distinctions/Observer/FirstDecision.lean	8	Distinctions.Observer.FirstCorner Distinctions.Observer.PartnerChange	Distinctions.Observer.FirstCornerIsometry
+Distinctions.Observer.FirstDecisionFamily	distinctions-lean/Distinctions/Observer/FirstDecisionFamily.lean	2	Distinctions.Observer.FirstDecisionSite Distinctions.Observer.FirstSlice	Distinctions.Observer.FirstPrograms
+Distinctions.Observer.FirstDecisionSite	distinctions-lean/Distinctions/Observer/FirstDecisionSite.lean	6	Distinctions.Observer.FirstCornerIsometry	Distinctions.Observer.FirstDecisionFamily Distinctions.Observer.FirstEffect Distinctions.Observer.FirstFrames
+Distinctions.Observer.FirstEffect	distinctions-lean/Distinctions/Observer/FirstEffect.lean	6	Distinctions.Observer.FirstDecisionSite Distinctions.Physics.Tensor	Distinctions.Observer.FirstExperiment
+Distinctions.Observer.FirstExperiment	distinctions-lean/Distinctions/Observer/FirstExperiment.lean	1	Distinctions.Observer.FirstAxes Distinctions.Observer.FirstEffect Distinctions.Observer.FirstPrograms	Distinctions.Observer.FirstReplacement
+Distinctions.Observer.FirstFrames	distinctions-lean/Distinctions/Observer/FirstFrames.lean	5	Distinctions.Observer.FirstDecisionSite Distinctions.Observer.FirstOverlap	Distinctions.Observer.FirstHistory
+Distinctions.Observer.FirstHistory	distinctions-lean/Distinctions/Observer/FirstHistory.lean	6	Distinctions.Observer.FirstFrames	Distinctions.Observer.FirstAnchor Distinctions.Observer.FirstConverse Distinctions.Observer.FirstOrder Distinctions.Observer.FirstRotation
+Distinctions.Observer.FirstHit	distinctions-lean/Distinctions/Observer/FirstHit.lean	5	Distinctions.Observer.Retirement	Distinctions.Observer.ForcedClock
+Distinctions.Observer.FirstOrder	distinctions-lean/Distinctions/Observer/FirstOrder.lean	10	Distinctions.Observer.FirstHistory	Distinctions.Observer.FirstService
+Distinctions.Observer.FirstOriented	distinctions-lean/Distinctions/Observer/FirstOriented.lean	3	Distinctions.Observer.FirstService	Distinctions.Observer.FirstPair
+Distinctions.Observer.FirstOverlap	distinctions-lean/Distinctions/Observer/FirstOverlap.lean	6	Distinctions.Observer.FirstRows	Distinctions.Observer.FirstFrames
+Distinctions.Observer.FirstPacking	distinctions-lean/Distinctions/Observer/FirstPacking.lean	2	Distinctions.Observer.FirstPackingRows Distinctions.Observer.TransferRank	Distinctions.Observer.FirstPackingGolden Distinctions.Observer.FirstRows
+Distinctions.Observer.FirstPackingArc	distinctions-lean/Distinctions/Observer/FirstPackingArc.lean	9		Distinctions.Observer.FirstPackingOrder
+Distinctions.Observer.FirstPackingGolden	distinctions-lean/Distinctions/Observer/FirstPackingGolden.lean	1	Distinctions.Observer.FirstPacking Distinctions.Observer.FirstPackingOrder	Distinctions.Observer.FirstPackingHorizon
+Distinctions.Observer.FirstPackingHorizon	distinctions-lean/Distinctions/Observer/FirstPackingHorizon.lean	3	Distinctions.Observer.FirstPackingGolden	Distinctions.Observer.FirstConverse Distinctions.Observer.FirstRotation
+Distinctions.Observer.FirstPackingOrder	distinctions-lean/Distinctions/Observer/FirstPackingOrder.lean	4	Distinctions.Observer.FirstPackingArc	Distinctions.Observer.FirstPackingGolden
+Distinctions.Observer.FirstPackingRows	distinctions-lean/Distinctions/Observer/FirstPackingRows.lean	5		Distinctions.Observer.FirstPacking
+Distinctions.Observer.FirstPadding	distinctions-lean/Distinctions/Observer/FirstPadding.lean	3	Distinctions.Observer.FirstSlice	Distinctions.Observer.FirstPrograms
+Distinctions.Observer.FirstPair	distinctions-lean/Distinctions/Observer/FirstPair.lean	3	Distinctions.Observer.FirstOriented	Distinctions.Observer.FirstPrograms
+Distinctions.Observer.FirstPrograms	distinctions-lean/Distinctions/Observer/FirstPrograms.lean	2	Distinctions.Observer.FirstDecisionFamily Distinctions.Observer.FirstPadding Distinctions.Observer.FirstPair Distinctions.Observer.FirstSliceErase	Distinctions.Observer.FirstExperiment
+Distinctions.Observer.FirstReplacement	distinctions-lean/Distinctions/Observer/FirstReplacement.lean	8	Distinctions.Observer.FirstExperiment	Distinctions
+Distinctions.Observer.FirstRotation	distinctions-lean/Distinctions/Observer/FirstRotation.lean	5	Distinctions.Observer.FirstHistory Distinctions.Observer.FirstPackingHorizon	Distinctions.Observer.FirstService
+Distinctions.Observer.FirstRows	distinctions-lean/Distinctions/Observer/FirstRows.lean	4	Distinctions.Observer.FirstPacking	Distinctions.Observer.FirstOverlap
+Distinctions.Observer.FirstService	distinctions-lean/Distinctions/Observer/FirstService.lean	3	Distinctions.Observer.FirstAnchor Distinctions.Observer.FirstCoordinates Distinctions.Observer.FirstOrder Distinctions.Observer.FirstRotation	Distinctions.Observer.FirstAxes Distinctions.Observer.FirstOriented
+Distinctions.Observer.FirstSlice	distinctions-lean/Distinctions/Observer/FirstSlice.lean	6		Distinctions.Observer.FirstDecisionFamily Distinctions.Observer.FirstPadding Distinctions.Observer.FirstSliceErase Distinctions.Observer.FirstSliceSpan
+Distinctions.Observer.FirstSliceErase	distinctions-lean/Distinctions/Observer/FirstSliceErase.lean	3	Distinctions.Observer.FirstSlice	Distinctions.Observer.FirstPrograms
+Distinctions.Observer.FirstSliceSpan	distinctions-lean/Distinctions/Observer/FirstSliceSpan.lean	3	Distinctions.Observer.FirstSlice	Distinctions
+Distinctions.Observer.FlagReadout	distinctions-lean/Distinctions/Observer/FlagReadout.lean	15		Distinctions
+Distinctions.Observer.ForcedClock	distinctions-lean/Distinctions/Observer/ForcedClock.lean	10	Distinctions.Observer.AgeRecord Distinctions.Observer.FirstHit Distinctions.Observer.VirtualTest	Distinctions
+Distinctions.Observer.Forecast	distinctions-lean/Distinctions/Observer/Forecast.lean	6		Distinctions
+Distinctions.Observer.Formation	distinctions-lean/Distinctions/Observer/Formation.lean	12	Distinctions.Core.FiniteProbInfo	Distinctions.Observer.FormationSpectrum
+Distinctions.Observer.FormationBell	distinctions-lean/Distinctions/Observer/FormationBell.lean	2	Distinctions.Observer.FormationConfidence	Distinctions.Observer.FormationPPT
+Distinctions.Observer.FormationComparison	distinctions-lean/Distinctions/Observer/FormationComparison.lean	9	Distinctions.Observer.FormationRead	Distinctions.Observer.FormationYield
+Distinctions.Observer.FormationConfidence	distinctions-lean/Distinctions/Observer/FormationConfidence.lean	9	Distinctions.Core.FiniteMatrixQuantum Distinctions.Observer.FormationCurve Distinctions.Observer.FormationResource Distinctions.Observer.FormationSpectral Distinctions.Observer.FormationTriplet Distinctions.Observer.FormationYield Distinctions.Observer.ResourceBound	Distinctions.Observer.FormationBell Distinctions.Observer.FormationCorners Distinctions.Observer.FormationLift Distinctions.Observer.FormationMix
+Distinctions.Observer.FormationCorners	distinctions-lean/Distinctions/Observer/FormationCorners.lean	24	Distinctions.Observer.FormationConfidence	Distinctions.Observer.FormationPossible
+Distinctions.Observer.FormationCurve	distinctions-lean/Distinctions/Observer/FormationCurve.lean	12		Distinctions.Observer.FormationConfidence
+Distinctions.Observer.FormationException	distinctions-lean/Distinctions/Observer/FormationException.lean	4		Distinctions
+Distinctions.Observer.FormationExchange	distinctions-lean/Distinctions/Observer/FormationExchange.lean	11		Distinctions.Observer.FormationExchangeSector Distinctions.Observer.FormationRead
+Distinctions.Observer.FormationExchangeCensus	distinctions-lean/Distinctions/Observer/FormationExchangeCensus.lean	10	Distinctions.Observer.FormationExchangeSector	Distinctions.Observer.FormationExchangeTrace
+Distinctions.Observer.FormationExchangeSector	distinctions-lean/Distinctions/Observer/FormationExchangeSector.lean	22	Distinctions.Observer.FormationExchange	Distinctions.Observer.FormationExchangeCensus
+Distinctions.Observer.FormationExchangeTrace	distinctions-lean/Distinctions/Observer/FormationExchangeTrace.lean	7	Distinctions.Observer.FormationExchangeCensus	Distinctions.Observer.FormationYield
+Distinctions.Observer.FormationLift	distinctions-lean/Distinctions/Observer/FormationLift.lean	3	Distinctions.Observer.FormationConfidence	Distinctions.Observer.FormationPPT
+Distinctions.Observer.FormationMix	distinctions-lean/Distinctions/Observer/FormationMix.lean	7	Distinctions.Observer.FormationConfidence	Distinctions.Observer.FormationPPT Distinctions.Observer.FormationPossible
+Distinctions.Observer.FormationOptimum	distinctions-lean/Distinctions/Observer/FormationOptimum.lean	3	Distinctions.Observer.FormationPPT Distinctions.Observer.FormationPossible	Distinctions
+Distinctions.Observer.FormationPPT	distinctions-lean/Distinctions/Observer/FormationPPT.lean	16	Distinctions.Observer.FormationBell Distinctions.Observer.FormationLift Distinctions.Observer.FormationMix	Distinctions.Observer.FormationOptimum
+Distinctions.Observer.FormationPossible	distinctions-lean/Distinctions/Observer/FormationPossible.lean	5	Distinctions.Observer.FormationCorners Distinctions.Observer.FormationMix	Distinctions.Observer.FormationOptimum
+Distinctions.Observer.FormationRead	distinctions-lean/Distinctions/Observer/FormationRead.lean	6	Distinctions.Observer.FormationExchange Distinctions.Observer.SeparatedRead	Distinctions.Observer.FormationComparison Distinctions.Observer.FormationResource Distinctions.Observer.FormationTriplet
+Distinctions.Observer.FormationRecovery	distinctions-lean/Distinctions/Observer/FormationRecovery.lean	2	Distinctions.Observer.FormationSpectrum	Distinctions
+Distinctions.Observer.FormationResource	distinctions-lean/Distinctions/Observer/FormationResource.lean	8	Distinctions.Observer.FormationRead	Distinctions.Observer.FormationConfidence
+Distinctions.Observer.FormationSpectral	distinctions-lean/Distinctions/Observer/FormationSpectral.lean	7	Distinctions.Observer.FormationYield	Distinctions.Observer.FormationConfidence
+Distinctions.Observer.FormationSpectrum	distinctions-lean/Distinctions/Observer/FormationSpectrum.lean	6	Distinctions.Observer.Formation	Distinctions.Observer.FormationRecovery
+Distinctions.Observer.FormationTriplet	distinctions-lean/Distinctions/Observer/FormationTriplet.lean	4	Distinctions.Observer.FormationRead	Distinctions.Observer.FormationConfidence
+Distinctions.Observer.FormationYield	distinctions-lean/Distinctions/Observer/FormationYield.lean	7	Distinctions.Observer.FormationComparison Distinctions.Observer.FormationExchangeTrace	Distinctions.Observer.FormationConfidence Distinctions.Observer.FormationSpectral
+Distinctions.Observer.FrameBudget	distinctions-lean/Distinctions/Observer/FrameBudget.lean	4		Distinctions.Observer.MatchingRate
+Distinctions.Observer.Horizon	distinctions-lean/Distinctions/Observer/Horizon.lean	30		Distinctions
+Distinctions.Observer.Inverse	distinctions-lean/Distinctions/Observer/Inverse.lean	6		Distinctions
+Distinctions.Observer.LearnerBlocks	distinctions-lean/Distinctions/Observer/LearnerBlocks.lean	2	Distinctions.Observer.LearnerLines	Distinctions.Observer.LearnerOptimal
+Distinctions.Observer.LearnerExposure	distinctions-lean/Distinctions/Observer/LearnerExposure.lean	5	Distinctions.Observer.LearnerLines	Distinctions.Observer.LearnerOptimal
+Distinctions.Observer.LearnerGate	distinctions-lean/Distinctions/Observer/LearnerGate.lean	12	Distinctions.Observer.Scheduled	Distinctions.Observer.LearnerHistory Distinctions.Observer.LearnerQuantum
+Distinctions.Observer.LearnerHistory	distinctions-lean/Distinctions/Observer/LearnerHistory.lean	7	Distinctions.Observer.LearnerGate	Distinctions.Observer.LearnerLines Distinctions.Observer.LearnerReversal
+Distinctions.Observer.LearnerLines	distinctions-lean/Distinctions/Observer/LearnerLines.lean	2	Distinctions.Observer.CollisionSchedule Distinctions.Observer.LearnerHistory Distinctions.Observer.LearnerQuantum	Distinctions.Observer.LearnerBlocks Distinctions.Observer.LearnerExposure Distinctions.Observer.LearnerTests
+Distinctions.Observer.LearnerOptimal	distinctions-lean/Distinctions/Observer/LearnerOptimal.lean	11	Distinctions.Observer.LearnerBlocks Distinctions.Observer.LearnerExposure Distinctions.Observer.LearnerTests	Distinctions
+Distinctions.Observer.LearnerPaths	distinctions-lean/Distinctions/Observer/LearnerPaths.lean	7	Distinctions.Observer.LearnerQuantum	Distinctions.Observer.LearnerReversal
+Distinctions.Observer.LearnerQuantum	distinctions-lean/Distinctions/Observer/LearnerQuantum.lean	5	Distinctions.Observer.LearnerGate Distinctions.Observer.PerfectVisit	Distinctions.Observer.LearnerLines Distinctions.Observer.LearnerPaths
+Distinctions.Observer.LearnerReversal	distinctions-lean/Distinctions/Observer/LearnerReversal.lean	11	Distinctions.Observer.LearnerHistory Distinctions.Observer.LearnerPaths	Distinctions.Observer.LearnerSpectrum
+Distinctions.Observer.LearnerSpectrum	distinctions-lean/Distinctions/Observer/LearnerSpectrum.lean	25	Distinctions.Observer.LearnerReversal Distinctions.Observer.PhaseFilter	Distinctions
+Distinctions.Observer.LearnerTests	distinctions-lean/Distinctions/Observer/LearnerTests.lean	6	Distinctions.Observer.LearnerLines	Distinctions.Observer.LearnerOptimal
+Distinctions.Observer.LocalRepair	distinctions-lean/Distinctions/Observer/LocalRepair.lean	12	Distinctions.Observer.Alternating Distinctions.Observer.Successor	Distinctions.Observer.Reflections Distinctions.Observer.RepairLaw
+Distinctions.Observer.MarkedReturn	distinctions-lean/Distinctions/Observer/MarkedReturn.lean	4	Distinctions.Observer.PhaseFilter Distinctions.Observer.QuietBranch	Distinctions
+Distinctions.Observer.MatchingCriterion	distinctions-lean/Distinctions/Observer/MatchingCriterion.lean	5	Distinctions.Observer.MatchingRate Distinctions.Observer.PairingEntropy	Distinctions.Observer.ServiceGateBudget
+Distinctions.Observer.MatchingRate	distinctions-lean/Distinctions/Observer/MatchingRate.lean	10	Distinctions.Observer.FrameBudget Distinctions.Observer.MatchingSpan Distinctions.Observer.Pairing	Distinctions.Observer.MatchingCriterion
+Distinctions.Observer.MatchingSpan	distinctions-lean/Distinctions/Observer/MatchingSpan.lean	9		Distinctions.Observer.MatchingRate
+Distinctions.Observer.MemorySwitch	distinctions-lean/Distinctions/Observer/MemorySwitch.lean	8		Distinctions.Observer.MemorySwitchCluster Distinctions.Observer.MemorySwitchReadout Distinctions.Observer.MemorySwitchRelease
+Distinctions.Observer.MemorySwitchCluster	distinctions-lean/Distinctions/Observer/MemorySwitchCluster.lean	7	Distinctions.Observer.MemorySwitch	Distinctions.Observer.MemorySwitchSignal
+Distinctions.Observer.MemorySwitchReadout	distinctions-lean/Distinctions/Observer/MemorySwitchReadout.lean	2	Distinctions.Observer.MemorySwitch	Distinctions.Observer.MemorySwitchSignal
+Distinctions.Observer.MemorySwitchRelease	distinctions-lean/Distinctions/Observer/MemorySwitchRelease.lean	3	Distinctions.Observer.MemorySwitch Distinctions.Observer.MemorySwitchTape	Distinctions
+Distinctions.Observer.MemorySwitchSignal	distinctions-lean/Distinctions/Observer/MemorySwitchSignal.lean	3	Distinctions.Observer.MemorySwitchCluster Distinctions.Observer.MemorySwitchReadout	Distinctions
+Distinctions.Observer.MemorySwitchTape	distinctions-lean/Distinctions/Observer/MemorySwitchTape.lean	7		Distinctions.Observer.MemorySwitchRelease
+Distinctions.Observer.MixedSource	distinctions-lean/Distinctions/Observer/MixedSource.lean	10		Distinctions
+Distinctions.Observer.MotionRank	distinctions-lean/Distinctions/Observer/MotionRank.lean	9	Distinctions.Observer.MotionRankGate	Distinctions.Observer.MotionRankSharp
+Distinctions.Observer.MotionRankGate	distinctions-lean/Distinctions/Observer/MotionRankGate.lean	16		Distinctions.Observer.MotionRank Distinctions.Observer.RenewalWindow
+Distinctions.Observer.MotionRankHistory	distinctions-lean/Distinctions/Observer/MotionRankHistory.lean	6	Distinctions.Observer.MotionRankSector	Distinctions.Observer.MotionRankLift
+Distinctions.Observer.MotionRankLift	distinctions-lean/Distinctions/Observer/MotionRankLift.lean	5	Distinctions.Observer.MotionRankHistory Distinctions.Observer.MotionRankTorque	Distinctions.Observer.MotionRankLocal
+Distinctions.Observer.MotionRankLocal	distinctions-lean/Distinctions/Observer/MotionRankLocal.lean	2	Distinctions.Observer.MotionRankLift	Distinctions.Observer.MotionRankWindow
+Distinctions.Observer.MotionRankSector	distinctions-lean/Distinctions/Observer/MotionRankSector.lean	2		Distinctions.Observer.MotionRankHistory
+Distinctions.Observer.MotionRankSharp	distinctions-lean/Distinctions/Observer/MotionRankSharp.lean	6	Distinctions.Observer.MotionRank	Distinctions.Observer.MotionRankWindow
+Distinctions.Observer.MotionRankTorque	distinctions-lean/Distinctions/Observer/MotionRankTorque.lean	6		Distinctions.Observer.MotionRankLift
+Distinctions.Observer.MotionRankWindow	distinctions-lean/Distinctions/Observer/MotionRankWindow.lean	6	Distinctions.Observer.MotionRankLocal Distinctions.Observer.MotionRankSharp	Distinctions
+Distinctions.Observer.MovingCode	distinctions-lean/Distinctions/Observer/MovingCode.lean	18	Distinctions.Observer.PerfectVisit	Distinctions
+Distinctions.Observer.NoiseQubit	distinctions-lean/Distinctions/Observer/NoiseQubit.lean	17	Distinctions.Dimension.Bloch Distinctions.Observer.NoiseWordExample	Distinctions
+Distinctions.Observer.NoiseWord	distinctions-lean/Distinctions/Observer/NoiseWord.lean	26		Distinctions.Observer.NoiseWordExample
+Distinctions.Observer.NoiseWordExample	distinctions-lean/Distinctions/Observer/NoiseWordExample.lean	8	Distinctions.Observer.NoiseWord	Distinctions.Observer.NoiseQubit
+Distinctions.Observer.Pace	distinctions-lean/Distinctions/Observer/Pace.lean	10		Distinctions.Observer.ToneExchange
+Distinctions.Observer.Pairing	distinctions-lean/Distinctions/Observer/Pairing.lean	16		Distinctions.Observer.MatchingRate Distinctions.Observer.PairingEntropy
+Distinctions.Observer.PairingEntropy	distinctions-lean/Distinctions/Observer/PairingEntropy.lean	14	Distinctions.Observer.Pairing	Distinctions.Observer.MatchingCriterion
+Distinctions.Observer.PartnerChange	distinctions-lean/Distinctions/Observer/PartnerChange.lean	8		Distinctions.Observer.FirstCornerAlignment Distinctions.Observer.FirstDecision Distinctions.Observer.PartnerChangeCycles Distinctions.Observer.RefillGeometry
+Distinctions.Observer.PartnerChangeCycles	distinctions-lean/Distinctions/Observer/PartnerChangeCycles.lean	11	Distinctions.Observer.PartnerChange	Distinctions.Observer.PartnerChangeLayout Distinctions.Observer.PartnerChangeParity Distinctions.Observer.TransferRank
+Distinctions.Observer.PartnerChangeLayout	distinctions-lean/Distinctions/Observer/PartnerChangeLayout.lean	6	Distinctions.Observer.PartnerChangeCycles	Distinctions.Observer.PartnerChangeSelector
+Distinctions.Observer.PartnerChangeOptimum	distinctions-lean/Distinctions/Observer/PartnerChangeOptimum.lean	6	Distinctions.Observer.PartnerChangeSelector Distinctions.Observer.PartnerChangeSharp	Distinctions
+Distinctions.Observer.PartnerChangeParity	distinctions-lean/Distinctions/Observer/PartnerChangeParity.lean	7	Distinctions.Observer.PartnerChangeCycles	Distinctions.Observer.PartnerChangeSharp
+Distinctions.Observer.PartnerChangeSelector	distinctions-lean/Distinctions/Observer/PartnerChangeSelector.lean	4	Distinctions.Observer.PartnerChangeLayout	Distinctions.Observer.PartnerChangeOptimum
+Distinctions.Observer.PartnerChangeSharp	distinctions-lean/Distinctions/Observer/PartnerChangeSharp.lean	8	Distinctions.Observer.PartnerChangeParity	Distinctions.Observer.PartnerChangeOptimum
+Distinctions.Observer.PerfectVisit	distinctions-lean/Distinctions/Observer/PerfectVisit.lean	11		Distinctions.Observer.LearnerQuantum Distinctions.Observer.MovingCode Distinctions.Observer.QuantumDate
+Distinctions.Observer.PersistenceGradient	distinctions-lean/Distinctions/Observer/PersistenceGradient.lean	12	Distinctions.Observer.SeparatedRead	Distinctions.Observer.PersistenceGradientOrder Distinctions.Observer.PersistenceGradientWitness
+Distinctions.Observer.PersistenceGradientOrder	distinctions-lean/Distinctions/Observer/PersistenceGradientOrder.lean	3	Distinctions.Observer.PersistenceGradient	Distinctions
+Distinctions.Observer.PersistenceGradientWitness	distinctions-lean/Distinctions/Observer/PersistenceGradientWitness.lean	3	Distinctions.Observer.PersistenceGradient Distinctions.Physics.Correlated Distinctions.Physics.SpeedHelstrom	Distinctions
+Distinctions.Observer.PhaseFilter	distinctions-lean/Distinctions/Observer/PhaseFilter.lean	7	Distinctions.Observer.ToneExchange	Distinctions.Observer.LearnerSpectrum Distinctions.Observer.MarkedReturn
+Distinctions.Observer.PreservedTest	distinctions-lean/Distinctions/Observer/PreservedTest.lean	5		Distinctions.Observer.Alternating Distinctions.Observer.ProtectedReadout Distinctions.Observer.QuietBranch
+Distinctions.Observer.ProbeBudget	distinctions-lean/Distinctions/Observer/ProbeBudget.lean	4	Distinctions.Observer.ProbeScale	Distinctions.Observer.ProbeCount Distinctions.Observer.ProbePath Distinctions.Observer.ProbePotential
+Distinctions.Observer.ProbeCount	distinctions-lean/Distinctions/Observer/ProbeCount.lean	4	Distinctions.Observer.ProbeBudget	Distinctions.Observer.ProbePath Distinctions.Observer.ProbePotential
+Distinctions.Observer.ProbePath	distinctions-lean/Distinctions/Observer/ProbePath.lean	4	Distinctions.Observer.ProbeBudget Distinctions.Observer.ProbeCount	Distinctions.Observer.ProbeRun
+Distinctions.Observer.ProbePotential	distinctions-lean/Distinctions/Observer/ProbePotential.lean	3	Distinctions.Observer.ProbeBudget Distinctions.Observer.ProbeCount	Distinctions.Observer.ProbeRun
+Distinctions.Observer.ProbeRun	distinctions-lean/Distinctions/Observer/ProbeRun.lean	4	Distinctions.Observer.ProbePath Distinctions.Observer.ProbePotential	Distinctions
+Distinctions.Observer.ProbeScale	distinctions-lean/Distinctions/Observer/ProbeScale.lean	8		Distinctions.Observer.ProbeBudget
+Distinctions.Observer.ProtectedReadout	distinctions-lean/Distinctions/Observer/ProtectedReadout.lean	2	Distinctions.Observer.PreservedTest Distinctions.Observer.Successor Distinctions.Observer.ThreeTests	Distinctions
+Distinctions.Observer.QuantumDate	distinctions-lean/Distinctions/Observer/QuantumDate.lean	16	Distinctions.Observer.PerfectVisit	Distinctions.Observer.CollisionCut Distinctions.Observer.QuantumSchedule
+Distinctions.Observer.QuantumHistory	distinctions-lean/Distinctions/Observer/QuantumHistory.lean	8	Distinctions.Observer.QuantumSchedule	Distinctions
+Distinctions.Observer.QuantumSchedule	distinctions-lean/Distinctions/Observer/QuantumSchedule.lean	9	Distinctions.Observer.QuantumDate	Distinctions.Observer.CollisionSchedule Distinctions.Observer.QuantumHistory
+Distinctions.Observer.QuietBranch	distinctions-lean/Distinctions/Observer/QuietBranch.lean	5	Distinctions.Observer.PreservedTest	Distinctions.Observer.MarkedReturn
+Distinctions.Observer.RallyAgain	distinctions-lean/Distinctions/Observer/RallyAgain.lean	48		Distinctions
+Distinctions.Observer.RallyBlind	distinctions-lean/Distinctions/Observer/RallyBlind.lean	13	Distinctions.Observer.RallySize	Distinctions.Observer.RallyCodes
+Distinctions.Observer.RallyCarriers	distinctions-lean/Distinctions/Observer/RallyCarriers.lean	7		Distinctions
+Distinctions.Observer.RallyChoices	distinctions-lean/Distinctions/Observer/RallyChoices.lean	9	Distinctions.Observer.RallyCodes Distinctions.Observer.RallyOddWaveSharp	Distinctions
+Distinctions.Observer.RallyCodes	distinctions-lean/Distinctions/Observer/RallyCodes.lean	3	Distinctions.Observer.RallyBlind	Distinctions.Observer.RallyChoices
+Distinctions.Observer.RallyFormation	distinctions-lean/Distinctions/Observer/RallyFormation.lean	5		Distinctions
+Distinctions.Observer.RallyGas	distinctions-lean/Distinctions/Observer/RallyGas.lean	36		Distinctions.Observer.RallyGasJobs Distinctions.Observer.RallyGasReader
+Distinctions.Observer.RallyGasCount	distinctions-lean/Distinctions/Observer/RallyGasCount.lean	13	Distinctions.Observer.RallyGasReader	Distinctions.Observer.RallyGasFib
+Distinctions.Observer.RallyGasFib	distinctions-lean/Distinctions/Observer/RallyGasFib.lean	6	Distinctions.Observer.RallyGasCount	Distinctions.Observer.RallyGasRuns
+Distinctions.Observer.RallyGasJobs	distinctions-lean/Distinctions/Observer/RallyGasJobs.lean	6	Distinctions.Observer.RallyGas	Distinctions
+Distinctions.Observer.RallyGasMean	distinctions-lean/Distinctions/Observer/RallyGasMean.lean	7	Distinctions.Observer.RallyGasRuns	Distinctions
+Distinctions.Observer.RallyGasReader	distinctions-lean/Distinctions/Observer/RallyGasReader.lean	5	Distinctions.Observer.RallyGas	Distinctions.Observer.RallyGasCount
+Distinctions.Observer.RallyGasRuns	distinctions-lean/Distinctions/Observer/RallyGasRuns.lean	18	Distinctions.Observer.RallyGasFib	Distinctions.Observer.RallyGasMean
+Distinctions.Observer.RallyInverse	distinctions-lean/Distinctions/Observer/RallyInverse.lean	0	Distinctions.Observer.RallyTwinSharp	Distinctions.Observer.RallyMidpoint Distinctions.Observer.RallyOdd Distinctions.Observer.RallyShift
+Distinctions.Observer.RallyLost	distinctions-lean/Distinctions/Observer/RallyLost.lean	38		Distinctions
+Distinctions.Observer.RallyLostAudit	distinctions-lean/Distinctions/Observer/RallyLostAudit.lean	8	Distinctions.Observer.RallyLostReverse Distinctions.Observer.RallyLostThird	Distinctions
+Distinctions.Observer.RallyLostGas	distinctions-lean/Distinctions/Observer/RallyLostGas.lean	14		Distinctions.Observer.RallyLostReverse Distinctions.Observer.RallyLostThird
+Distinctions.Observer.RallyLostMean	distinctions-lean/Distinctions/Observer/RallyLostMean.lean	10	Distinctions.Observer.RallyLostRun	Distinctions
+Distinctions.Observer.RallyLostReverse	distinctions-lean/Distinctions/Observer/RallyLostReverse.lean	18	Distinctions.Observer.RallyLostGas	Distinctions.Observer.RallyLostAudit
+Distinctions.Observer.RallyLostRun	distinctions-lean/Distinctions/Observer/RallyLostRun.lean	7	Distinctions.Observer.RallyLostThird	Distinctions.Observer.RallyLostMean
+Distinctions.Observer.RallyLostThird	distinctions-lean/Distinctions/Observer/RallyLostThird.lean	7	Distinctions.Observer.RallyLostGas	Distinctions.Observer.RallyLostAudit Distinctions.Observer.RallyLostRun
+Distinctions.Observer.RallyMidpoint	distinctions-lean/Distinctions/Observer/RallyMidpoint.lean	7	Distinctions.Observer.RallyInverse	Distinctions.Observer.RallySize
+Distinctions.Observer.RallyOdd	distinctions-lean/Distinctions/Observer/RallyOdd.lean	11	Distinctions.Observer.RallyInverse	Distinctions.Observer.RallyOddSharp Distinctions.Observer.RallyOddWave
+Distinctions.Observer.RallyOddSharp	distinctions-lean/Distinctions/Observer/RallyOddSharp.lean	11	Distinctions.Observer.RallyOdd	Distinctions.Observer.RallyOddStatic Distinctions.Observer.RallySize
+Distinctions.Observer.RallyOddStatic	distinctions-lean/Distinctions/Observer/RallyOddStatic.lean	5	Distinctions.Observer.RallyOddSharp	Distinctions
+Distinctions.Observer.RallyOddWave	distinctions-lean/Distinctions/Observer/RallyOddWave.lean	11	Distinctions.Observer.RallyOdd	Distinctions.Observer.RallyOddWaveSharp
+Distinctions.Observer.RallyOddWaveSharp	distinctions-lean/Distinctions/Observer/RallyOddWaveSharp.lean	5	Distinctions.Observer.RallyOddWave	Distinctions.Observer.RallyChoices
+Distinctions.Observer.RallyShift	distinctions-lean/Distinctions/Observer/RallyShift.lean	10	Distinctions.Observer.RallyInverse Distinctions.Observer.RallyTwinSharp	Distinctions
+Distinctions.Observer.RallySize	distinctions-lean/Distinctions/Observer/RallySize.lean	3	Distinctions.Observer.RallyMidpoint Distinctions.Observer.RallyOddSharp	Distinctions.Observer.RallyBlind
+Distinctions.Observer.RallyTransfer	distinctions-lean/Distinctions/Observer/RallyTransfer.lean	37		Distinctions.Observer.RallyTransferStrip
+Distinctions.Observer.RallyTransferAncestry	distinctions-lean/Distinctions/Observer/RallyTransferAncestry.lean	9	Distinctions.Observer.RallyTransferStrip	Distinctions.Observer.RallyTransferRoots
+Distinctions.Observer.RallyTransferRoots	distinctions-lean/Distinctions/Observer/RallyTransferRoots.lean	8	Distinctions.Observer.RallyTransferAncestry Distinctions.Observer.RallyTransferTurn	Distinctions
+Distinctions.Observer.RallyTransferStrip	distinctions-lean/Distinctions/Observer/RallyTransferStrip.lean	10	Distinctions.Observer.RallyTransfer	Distinctions.Observer.RallyTransferAncestry Distinctions.Observer.RallyTransferTurn
+Distinctions.Observer.RallyTransferTurn	distinctions-lean/Distinctions/Observer/RallyTransferTurn.lean	15	Distinctions.Observer.RallyTransferStrip	Distinctions.Observer.RallyTransferRoots
+Distinctions.Observer.RallyTwin	distinctions-lean/Distinctions/Observer/RallyTwin.lean	7		Distinctions.Observer.RallyTwinSharp
+Distinctions.Observer.RallyTwinSharp	distinctions-lean/Distinctions/Observer/RallyTwinSharp.lean	5	Distinctions.Observer.RallyTwin	Distinctions.Observer.RallyInverse Distinctions.Observer.RallyShift
+Distinctions.Observer.RawPairs	distinctions-lean/Distinctions/Observer/RawPairs.lean	8		Distinctions.Observer.RawService
+Distinctions.Observer.RawScore	distinctions-lean/Distinctions/Observer/RawScore.lean	27		Distinctions.Observer.RawService
+Distinctions.Observer.RawService	distinctions-lean/Distinctions/Observer/RawService.lean	8	Distinctions.Observer.RawPairs Distinctions.Observer.RawScore	Distinctions
+Distinctions.Observer.Receiver	distinctions-lean/Distinctions/Observer/Receiver.lean	17		Distinctions
+Distinctions.Observer.RefillAddress	distinctions-lean/Distinctions/Observer/RefillAddress.lean	9	Distinctions.Observer.RefillOverlap	Distinctions.Observer.RefillFidelity
+Distinctions.Observer.RefillFidelity	distinctions-lean/Distinctions/Observer/RefillFidelity.lean	19	Distinctions.Observer.RefillAddress	Distinctions.Observer.RefillPair
+Distinctions.Observer.RefillGeometry	distinctions-lean/Distinctions/Observer/RefillGeometry.lean	11	Distinctions.Observer.PartnerChange	Distinctions.Observer.RefillOverlap
+Distinctions.Observer.RefillOverlap	distinctions-lean/Distinctions/Observer/RefillOverlap.lean	6	Distinctions.Observer.RefillGeometry	Distinctions.Observer.RefillAddress Distinctions.Observer.RefillSwap
+Distinctions.Observer.RefillPair	distinctions-lean/Distinctions/Observer/RefillPair.lean	14	Distinctions.Observer.RefillFidelity	Distinctions.Observer.RefillPolar
+Distinctions.Observer.RefillPolar	distinctions-lean/Distinctions/Observer/RefillPolar.lean	11	Distinctions.Observer.RefillPair	Distinctions.Observer.RefillReport
+Distinctions.Observer.RefillReport	distinctions-lean/Distinctions/Observer/RefillReport.lean	7	Distinctions.Observer.RefillPolar	Distinctions
+Distinctions.Observer.RefillSwap	distinctions-lean/Distinctions/Observer/RefillSwap.lean	4	Distinctions.Observer.RefillOverlap	Distinctions
+Distinctions.Observer.Reflections	distinctions-lean/Distinctions/Observer/Reflections.lean	14	Distinctions.Observer.LocalRepair Distinctions.Observer.RotationSum	Distinctions
+Distinctions.Observer.RenewalAccess	distinctions-lean/Distinctions/Observer/RenewalAccess.lean	2	Distinctions.Observer.BorrowSector	Distinctions.Observer.RenewalAccessGate
+Distinctions.Observer.RenewalAccessGate	distinctions-lean/Distinctions/Observer/RenewalAccessGate.lean	5	Distinctions.Observer.RenewalAccess	Distinctions
+Distinctions.Observer.RenewalCell	distinctions-lean/Distinctions/Observer/RenewalCell.lean	9		Distinctions.Observer.RenewalSpacing
+Distinctions.Observer.RenewalCode	distinctions-lean/Distinctions/Observer/RenewalCode.lean	7	Distinctions.Observer.RenewalDeadline	Distinctions.Observer.RenewalUpdate
+Distinctions.Observer.RenewalCrossing	distinctions-lean/Distinctions/Observer/RenewalCrossing.lean	6	Distinctions.Observer.RenewalLayout	Distinctions.Observer.RenewalDeadline
+Distinctions.Observer.RenewalCut	distinctions-lean/Distinctions/Observer/RenewalCut.lean	7	Distinctions.Observer.ServiceGatePacking	Distinctions.Observer.RenewalCutRate
+Distinctions.Observer.RenewalCutRate	distinctions-lean/Distinctions/Observer/RenewalCutRate.lean	9	Distinctions.Observer.RenewalCut	Distinctions.Observer.RenewalCutSites
+Distinctions.Observer.RenewalCutSites	distinctions-lean/Distinctions/Observer/RenewalCutSites.lean	3	Distinctions.Observer.RenewalCutRate	Distinctions
+Distinctions.Observer.RenewalCycle	distinctions-lean/Distinctions/Observer/RenewalCycle.lean	5	Distinctions.Observer.RenewalUpdate	Distinctions.Observer.RenewalTrace
+Distinctions.Observer.RenewalDeadline	distinctions-lean/Distinctions/Observer/RenewalDeadline.lean	5	Distinctions.Observer.RenewalCrossing	Distinctions.Observer.RenewalCode
+Distinctions.Observer.RenewalLayout	distinctions-lean/Distinctions/Observer/RenewalLayout.lean	9	Distinctions.Observer.RenewalWindow	Distinctions.Observer.RenewalCrossing
+Distinctions.Observer.RenewalLine	distinctions-lean/Distinctions/Observer/RenewalLine.lean	8	Distinctions.Observer.RenewalSpacing	Distinctions.Observer.RenewalReverse
+Distinctions.Observer.RenewalLocal	distinctions-lean/Distinctions/Observer/RenewalLocal.lean	3	Distinctions.Observer.RenewalReverse	Distinctions.Observer.RenewalShift Distinctions.Observer.RenewalTrain
+Distinctions.Observer.RenewalParity	distinctions-lean/Distinctions/Observer/RenewalParity.lean	6		Distinctions.Observer.RenewalParityPath
+Distinctions.Observer.RenewalParityPath	distinctions-lean/Distinctions/Observer/RenewalParityPath.lean	16	Distinctions.Observer.RenewalParity	Distinctions
+Distinctions.Observer.RenewalReverse	distinctions-lean/Distinctions/Observer/RenewalReverse.lean	3	Distinctions.Observer.RenewalLine	Distinctions.Observer.RenewalLocal Distinctions.Observer.RenewalWindow
+Distinctions.Observer.RenewalShift	distinctions-lean/Distinctions/Observer/RenewalShift.lean	7	Distinctions.Observer.RenewalLocal Distinctions.Observer.RenewalUpdate	Distinctions
+Distinctions.Observer.RenewalSpacing	distinctions-lean/Distinctions/Observer/RenewalSpacing.lean	10	Distinctions.Observer.RenewalCell	Distinctions.Observer.RenewalLine
+Distinctions.Observer.RenewalStale	distinctions-lean/Distinctions/Observer/RenewalStale.lean	7	Distinctions.Observer.RenewalTrace	Distinctions
+Distinctions.Observer.RenewalTrace	distinctions-lean/Distinctions/Observer/RenewalTrace.lean	3	Distinctions.Observer.RenewalCycle	Distinctions.Observer.RenewalStale
+Distinctions.Observer.RenewalTrain	distinctions-lean/Distinctions/Observer/RenewalTrain.lean	7	Distinctions.Observer.RenewalLocal Distinctions.Observer.RenewalWindow	Distinctions
+Distinctions.Observer.RenewalUpdate	distinctions-lean/Distinctions/Observer/RenewalUpdate.lean	4	Distinctions.Observer.RenewalCode	Distinctions.Observer.RenewalCycle Distinctions.Observer.RenewalShift
+Distinctions.Observer.RenewalVisitOrder	distinctions-lean/Distinctions/Observer/RenewalVisitOrder.lean	3		Distinctions
+Distinctions.Observer.RenewalWindow	distinctions-lean/Distinctions/Observer/RenewalWindow.lean	4	Distinctions.Observer.MotionRankGate Distinctions.Observer.RenewalReverse	Distinctions.Observer.RenewalLayout Distinctions.Observer.RenewalTrain
+Distinctions.Observer.RepairFilter	distinctions-lean/Distinctions/Observer/RepairFilter.lean	28		Distinctions
+Distinctions.Observer.RepairLaw	distinctions-lean/Distinctions/Observer/RepairLaw.lean	14	Distinctions.Observer.LocalRepair	Distinctions.Observer.ThreeRepair
+Distinctions.Observer.RepairTail	distinctions-lean/Distinctions/Observer/RepairTail.lean	18		Distinctions
+Distinctions.Observer.ResetAlternatives	distinctions-lean/Distinctions/Observer/ResetAlternatives.lean	12	Distinctions.Core.FiniteMatrixQuantum	Distinctions
+Distinctions.Observer.ResetRank	distinctions-lean/Distinctions/Observer/ResetRank.lean	8		Distinctions
+Distinctions.Observer.Residues	distinctions-lean/Distinctions/Observer/Residues.lean	12		Distinctions
+Distinctions.Observer.ResourceBound	distinctions-lean/Distinctions/Observer/ResourceBound.lean	2	Distinctions.Observer.SeparatedRead	Distinctions.Observer.FormationConfidence
+Distinctions.Observer.Retirement	distinctions-lean/Distinctions/Observer/Retirement.lean	19		Distinctions.Observer.FirstHit
+Distinctions.Observer.ReturnArrow	distinctions-lean/Distinctions/Observer/ReturnArrow.lean	4	Distinctions.Observer.ReturnGap Distinctions.Observer.ReturnSigns	Distinctions.Observer.ReturnStation
+Distinctions.Observer.ReturnBlock	distinctions-lean/Distinctions/Observer/ReturnBlock.lean	3	Distinctions.Observer.ReturnInfo	Distinctions.Observer.ReturnExact
+Distinctions.Observer.ReturnCarrierAngles	distinctions-lean/Distinctions/Observer/ReturnCarrierAngles.lean	5	Distinctions.Observer.ReturnCarrierRigidity	Distinctions.Observer.ReturnCarrierSelection
+Distinctions.Observer.ReturnCarrierBasis	distinctions-lean/Distinctions/Observer/ReturnCarrierBasis.lean	5	Distinctions.Observer.ReturnCarrierSlides	Distinctions.Observer.ReturnCarrierSelection
+Distinctions.Observer.ReturnCarrierContinuation	distinctions-lean/Distinctions/Observer/ReturnCarrierContinuation.lean	6	Distinctions.Observer.ReturnCarrierQubits	Distinctions.Observer.ReturnCarrierProfile
+Distinctions.Observer.ReturnCarrierPhase	distinctions-lean/Distinctions/Observer/ReturnCarrierPhase.lean	7		Distinctions.Observer.ReturnCarrierQubits
+Distinctions.Observer.ReturnCarrierPorts	distinctions-lean/Distinctions/Observer/ReturnCarrierPorts.lean	4	Distinctions.Observer.ReturnCarrierSplit	Distinctions.Observer.ReturnCarrierRigidity Distinctions.Observer.ReturnCarrierSlides
+Distinctions.Observer.ReturnCarrierProfile	distinctions-lean/Distinctions/Observer/ReturnCarrierProfile.lean	11	Distinctions.Observer.ReturnCarrierContinuation	Distinctions
+Distinctions.Observer.ReturnCarrierQubits	distinctions-lean/Distinctions/Observer/ReturnCarrierQubits.lean	12	Distinctions.Observer.ReturnCarrierPhase	Distinctions.Observer.ReturnCarrierContinuation Distinctions.Observer.ReturnCarrierSplit
+Distinctions.Observer.ReturnCarrierReadout	distinctions-lean/Distinctions/Observer/ReturnCarrierReadout.lean	3	Distinctions.Observer.ReturnCarrierSelection	Distinctions.Observer.ReturnCarrierSeven
+Distinctions.Observer.ReturnCarrierRigidity	distinctions-lean/Distinctions/Observer/ReturnCarrierRigidity.lean	8	Distinctions.Observer.ReturnCarrierPorts	Distinctions.Observer.ReturnCarrierAngles
+Distinctions.Observer.ReturnCarrierSelection	distinctions-lean/Distinctions/Observer/ReturnCarrierSelection.lean	6	Distinctions.Observer.ReturnCarrierAngles Distinctions.Observer.ReturnCarrierBasis	Distinctions.Observer.ReturnCarrierReadout
+Distinctions.Observer.ReturnCarrierSeven	distinctions-lean/Distinctions/Observer/ReturnCarrierSeven.lean	3	Distinctions.Observer.ReturnCarrierReadout	Distinctions
+Distinctions.Observer.ReturnCarrierSlides	distinctions-lean/Distinctions/Observer/ReturnCarrierSlides.lean	5	Distinctions.Observer.ReturnCarrierPorts	Distinctions.Observer.ReturnCarrierBasis
+Distinctions.Observer.ReturnCarrierSplit	distinctions-lean/Distinctions/Observer/ReturnCarrierSplit.lean	7	Distinctions.Observer.ReturnCarrierQubits	Distinctions.Observer.ReturnCarrierPorts
+Distinctions.Observer.ReturnCharges	distinctions-lean/Distinctions/Observer/ReturnCharges.lean	14		Distinctions
+Distinctions.Observer.ReturnCode	distinctions-lean/Distinctions/Observer/ReturnCode.lean	5	Distinctions.Observer.ReturnGap Distinctions.Observer.ReturnTransfer	Distinctions.Observer.ReturnInfo
+Distinctions.Observer.ReturnEchoCalendar	distinctions-lean/Distinctions/Observer/ReturnEchoCalendar.lean	10	Distinctions.Observer.ReturnEchoQueue	Distinctions.Observer.ReturnEchoPressure
+Distinctions.Observer.ReturnEchoCircuit	distinctions-lean/Distinctions/Observer/ReturnEchoCircuit.lean	6	Distinctions.Observer.ReturnEchoGate	Distinctions.Observer.ReturnEchoWindow
+Distinctions.Observer.ReturnEchoDecode	distinctions-lean/Distinctions/Observer/ReturnEchoDecode.lean	4	Distinctions.Observer.ReturnEchoPressure	Distinctions.Observer.ReturnEchoGate
+Distinctions.Observer.ReturnEchoDelay	distinctions-lean/Distinctions/Observer/ReturnEchoDelay.lean	8	Distinctions.Observer.ReturnEchoPeriod	Distinctions.Observer.ReturnEchoWindow
+Distinctions.Observer.ReturnEchoExact	distinctions-lean/Distinctions/Observer/ReturnEchoExact.lean	4	Distinctions.Observer.ReturnEchoWindow	Distinctions
+Distinctions.Observer.ReturnEchoGate	distinctions-lean/Distinctions/Observer/ReturnEchoGate.lean	3	Distinctions.Observer.ReturnEchoDecode	Distinctions.Observer.ReturnEchoCircuit
+Distinctions.Observer.ReturnEchoPeriod	distinctions-lean/Distinctions/Observer/ReturnEchoPeriod.lean	7	Distinctions.Observer.ReturnEchoPressure	Distinctions.Observer.ReturnEchoDelay
+Distinctions.Observer.ReturnEchoPressure	distinctions-lean/Distinctions/Observer/ReturnEchoPressure.lean	10	Distinctions.Observer.ReturnEchoCalendar	Distinctions.Observer.ReturnEchoDecode Distinctions.Observer.ReturnEchoPeriod
+Distinctions.Observer.ReturnEchoQueue	distinctions-lean/Distinctions/Observer/ReturnEchoQueue.lean	5		Distinctions.Observer.ReturnEchoCalendar
+Distinctions.Observer.ReturnEchoWindow	distinctions-lean/Distinctions/Observer/ReturnEchoWindow.lean	4	Distinctions.Observer.ReturnEchoCircuit Distinctions.Observer.ReturnEchoDelay	Distinctions.Observer.ReturnEchoExact
+Distinctions.Observer.ReturnErase	distinctions-lean/Distinctions/Observer/ReturnErase.lean	2		Distinctions
+Distinctions.Observer.ReturnExact	distinctions-lean/Distinctions/Observer/ReturnExact.lean	9	Distinctions.Observer.ReturnBlock Distinctions.Observer.ReturnSeed	Distinctions
+Distinctions.Observer.ReturnFlight	distinctions-lean/Distinctions/Observer/ReturnFlight.lean	22		Distinctions
+Distinctions.Observer.ReturnGap	distinctions-lean/Distinctions/Observer/ReturnGap.lean	8		Distinctions.Observer.ReturnArrow Distinctions.Observer.ReturnCode
+Distinctions.Observer.ReturnHandoff	distinctions-lean/Distinctions/Observer/ReturnHandoff.lean	7		Distinctions.Observer.ReturnWord
+Distinctions.Observer.ReturnHeat	distinctions-lean/Distinctions/Observer/ReturnHeat.lean	3	Distinctions.Observer.ReturnStation	Distinctions
+Distinctions.Observer.ReturnHome	distinctions-lean/Distinctions/Observer/ReturnHome.lean	27		Distinctions.Observer.ReturnHomeCycle Distinctions.Observer.ReturnHomeDefect Distinctions.Observer.ReturnHomeOrbit
+Distinctions.Observer.ReturnHomeCycle	distinctions-lean/Distinctions/Observer/ReturnHomeCycle.lean	14	Distinctions.Observer.ReturnHome	Distinctions
+Distinctions.Observer.ReturnHomeDefect	distinctions-lean/Distinctions/Observer/ReturnHomeDefect.lean	11	Distinctions.Observer.ReturnHome	Distinctions
+Distinctions.Observer.ReturnHomeOrbit	distinctions-lean/Distinctions/Observer/ReturnHomeOrbit.lean	15	Distinctions.Observer.ReturnHome	Distinctions.Observer.ReturnHomeSharp
+Distinctions.Observer.ReturnHomeSharp	distinctions-lean/Distinctions/Observer/ReturnHomeSharp.lean	12	Distinctions.Observer.ReturnHomeOrbit	Distinctions
+Distinctions.Observer.ReturnInfo	distinctions-lean/Distinctions/Observer/ReturnInfo.lean	3	Distinctions.Observer.ReturnCode	Distinctions.Observer.ReturnBlock Distinctions.Observer.ReturnStation
+Distinctions.Observer.ReturnLoss	distinctions-lean/Distinctions/Observer/ReturnLoss.lean	13		Distinctions
+Distinctions.Observer.ReturnMiss	distinctions-lean/Distinctions/Observer/ReturnMiss.lean	7		Distinctions
+Distinctions.Observer.ReturnPath	distinctions-lean/Distinctions/Observer/ReturnPath.lean	2		Distinctions.Observer.ReturnTransfer
+Distinctions.Observer.ReturnRole	distinctions-lean/Distinctions/Observer/ReturnRole.lean	9		Distinctions
+Distinctions.Observer.ReturnRoomClassify	distinctions-lean/Distinctions/Observer/ReturnRoomClassify.lean	5	Distinctions.Observer.ReturnRoomMask	Distinctions.Observer.ReturnRoomConvention
+Distinctions.Observer.ReturnRoomClock	distinctions-lean/Distinctions/Observer/ReturnRoomClock.lean	6		Distinctions
+Distinctions.Observer.ReturnRoomConvention	distinctions-lean/Distinctions/Observer/ReturnRoomConvention.lean	7	Distinctions.Observer.ReturnRoomClassify	Distinctions.Observer.ReturnRoomMailbox
+Distinctions.Observer.ReturnRoomDecoder	distinctions-lean/Distinctions/Observer/ReturnRoomDecoder.lean	3	Distinctions.Observer.ReturnRoomErrors	Distinctions
+Distinctions.Observer.ReturnRoomDiagonals	distinctions-lean/Distinctions/Observer/ReturnRoomDiagonals.lean	6	Distinctions.Observer.ReturnRoomMailbox	Distinctions
+Distinctions.Observer.ReturnRoomErrors	distinctions-lean/Distinctions/Observer/ReturnRoomErrors.lean	6		Distinctions.Observer.ReturnRoomDecoder Distinctions.Observer.ReturnRoomMixture
+Distinctions.Observer.ReturnRoomFrames	distinctions-lean/Distinctions/Observer/ReturnRoomFrames.lean	10		Distinctions
+Distinctions.Observer.ReturnRoomLoans	distinctions-lean/Distinctions/Observer/ReturnRoomLoans.lean	8		Distinctions
+Distinctions.Observer.ReturnRoomMailbox	distinctions-lean/Distinctions/Observer/ReturnRoomMailbox.lean	8	Distinctions.Observer.ReturnRoomConvention	Distinctions.Observer.ReturnRoomDiagonals Distinctions.Observer.ReturnRoomMixture
+Distinctions.Observer.ReturnRoomMask	distinctions-lean/Distinctions/Observer/ReturnRoomMask.lean	16		Distinctions.Observer.ReturnRoomClassify
+Distinctions.Observer.ReturnRoomMixture	distinctions-lean/Distinctions/Observer/ReturnRoomMixture.lean	3	Distinctions.Observer.ReturnRoomErrors Distinctions.Observer.ReturnRoomMailbox	Distinctions
+Distinctions.Observer.ReturnRoomOutlet	distinctions-lean/Distinctions/Observer/ReturnRoomOutlet.lean	7		Distinctions.Observer.ReturnRoomTrace
+Distinctions.Observer.ReturnRoomTrace	distinctions-lean/Distinctions/Observer/ReturnRoomTrace.lean	5	Distinctions.Observer.ReturnRoomOutlet	Distinctions
+Distinctions.Observer.ReturnSeed	distinctions-lean/Distinctions/Observer/ReturnSeed.lean	4	Distinctions.Observer.ReturnWord	Distinctions.Observer.ReturnExact
+Distinctions.Observer.ReturnSigns	distinctions-lean/Distinctions/Observer/ReturnSigns.lean	13		Distinctions.Observer.ReturnArrow
+Distinctions.Observer.ReturnStar	distinctions-lean/Distinctions/Observer/ReturnStar.lean	38		Distinctions
+Distinctions.Observer.ReturnStation	distinctions-lean/Distinctions/Observer/ReturnStation.lean	4	Distinctions.Observer.ReturnArrow Distinctions.Observer.ReturnInfo	Distinctions.Observer.ReturnHeat
+Distinctions.Observer.ReturnTight	distinctions-lean/Distinctions/Observer/ReturnTight.lean	9	Distinctions.Observer.ReturnTransfer	Distinctions
+Distinctions.Observer.ReturnTransfer	distinctions-lean/Distinctions/Observer/ReturnTransfer.lean	7	Distinctions.Observer.ReturnPath	Distinctions.Observer.ReturnCode Distinctions.Observer.ReturnTight Distinctions.Observer.ReturnWord
+Distinctions.Observer.ReturnWord	distinctions-lean/Distinctions/Observer/ReturnWord.lean	3	Distinctions.Observer.ReturnHandoff Distinctions.Observer.ReturnTransfer	Distinctions.Observer.ReturnSeed
+Distinctions.Observer.RotationSum	distinctions-lean/Distinctions/Observer/RotationSum.lean	12		Distinctions.Observer.Reflections
+Distinctions.Observer.Scheduled	distinctions-lean/Distinctions/Observer/Scheduled.lean	30		Distinctions.Observer.Deadline Distinctions.Observer.LearnerGate
+Distinctions.Observer.SeparatedRead	distinctions-lean/Distinctions/Observer/SeparatedRead.lean	7	Distinctions.Physics.Tensor	Distinctions.Observer.FormationRead Distinctions.Observer.PersistenceGradient Distinctions.Observer.ResourceBound
+Distinctions.Observer.ServiceGate	distinctions-lean/Distinctions/Observer/ServiceGate.lean	8		Distinctions.Observer.ServiceGateTrigger
+Distinctions.Observer.ServiceGateAges	distinctions-lean/Distinctions/Observer/ServiceGateAges.lean	2	Distinctions.Observer.ServiceGateBudget Distinctions.Observer.ServiceGateLeak Distinctions.Observer.ServiceGatePacking Distinctions.Observer.ServiceGateRank	Distinctions
+Distinctions.Observer.ServiceGateBudget	distinctions-lean/Distinctions/Observer/ServiceGateBudget.lean	4	Distinctions.Observer.MatchingCriterion	Distinctions.Observer.ServiceGateAges
+Distinctions.Observer.ServiceGateLeak	distinctions-lean/Distinctions/Observer/ServiceGateLeak.lean	6	Distinctions.Observer.ServiceGateTrigger	Distinctions.Observer.ServiceGateAges
+Distinctions.Observer.ServiceGatePacking	distinctions-lean/Distinctions/Observer/ServiceGatePacking.lean	3	Distinctions.Observer.ServiceGateSharing	Distinctions.Observer.BorrowService Distinctions.Observer.RenewalCut Distinctions.Observer.ServiceGateAges
+Distinctions.Observer.ServiceGateQueue	distinctions-lean/Distinctions/Observer/ServiceGateQueue.lean	15	Distinctions.Observer.ServiceGateTrigger	Distinctions
+Distinctions.Observer.ServiceGateRank	distinctions-lean/Distinctions/Observer/ServiceGateRank.lean	6		Distinctions.Observer.ServiceGateAges
+Distinctions.Observer.ServiceGateSharing	distinctions-lean/Distinctions/Observer/ServiceGateSharing.lean	11	Distinctions.Observer.ServiceGateTrigger	Distinctions.Observer.ServiceGatePacking
+Distinctions.Observer.ServiceGateTrigger	distinctions-lean/Distinctions/Observer/ServiceGateTrigger.lean	3	Distinctions.Observer.ServiceGate	Distinctions.Observer.ServiceGateLeak Distinctions.Observer.ServiceGateQueue Distinctions.Observer.ServiceGateSharing
+Distinctions.Observer.ServiceGateWindow	distinctions-lean/Distinctions/Observer/ServiceGateWindow.lean	9		Distinctions
+Distinctions.Observer.Shutter	distinctions-lean/Distinctions/Observer/Shutter.lean	32		Distinctions
+Distinctions.Observer.Successor	distinctions-lean/Distinctions/Observer/Successor.lean	8		Distinctions.Observer.LocalRepair Distinctions.Observer.ProtectedReadout
+Distinctions.Observer.SustainBand	distinctions-lean/Distinctions/Observer/SustainBand.lean	2	Distinctions.Observer.SustainKernel	Distinctions.Observer.SustainCapital
+Distinctions.Observer.SustainBridge	distinctions-lean/Distinctions/Observer/SustainBridge.lean	26	Distinctions.Observer.SustainCounts Distinctions.Observer.SustainGate Distinctions.Observer.SustainKernel	Distinctions.Observer.SustainCohort Distinctions.Observer.SustainJoint
+Distinctions.Observer.SustainCapital	distinctions-lean/Distinctions/Observer/SustainCapital.lean	3	Distinctions.Observer.SustainBand	Distinctions.Observer.SustainService
+Distinctions.Observer.SustainCohort	distinctions-lean/Distinctions/Observer/SustainCohort.lean	8	Distinctions.Observer.SustainBridge Distinctions.Observer.SustainCoverage Distinctions.Observer.SustainReceipts Distinctions.Observer.SustainTail	Distinctions.Observer.SustainWindow
+Distinctions.Observer.SustainCounts	distinctions-lean/Distinctions/Observer/SustainCounts.lean	32		Distinctions.Observer.SustainBridge
+Distinctions.Observer.SustainCoverage	distinctions-lean/Distinctions/Observer/SustainCoverage.lean	29		Distinctions.Observer.SustainCohort Distinctions.Observer.SustainExample Distinctions.Observer.SustainJoint
+Distinctions.Observer.SustainCycle	distinctions-lean/Distinctions/Observer/SustainCycle.lean	2	Distinctions.Observer.SustainService Distinctions.Observer.SustainStart	Distinctions.Observer.SustainTail
+Distinctions.Observer.SustainDuration	distinctions-lean/Distinctions/Observer/SustainDuration.lean	5	Distinctions.Observer.SustainTariff	Distinctions.Observer.SustainWindow
+Distinctions.Observer.SustainEcho	distinctions-lean/Distinctions/Observer/SustainEcho.lean	44		Distinctions.Observer.SustainEchoCertificate Distinctions.Observer.SustainEchoPrice
+Distinctions.Observer.SustainEchoCertificate	distinctions-lean/Distinctions/Observer/SustainEchoCertificate.lean	10	Distinctions.Observer.SustainEcho	Distinctions
+Distinctions.Observer.SustainEchoPrice	distinctions-lean/Distinctions/Observer/SustainEchoPrice.lean	12	Distinctions.Observer.SustainEcho Distinctions.Observer.SustainEchoSupply	Distinctions
+Distinctions.Observer.SustainEchoSupply	distinctions-lean/Distinctions/Observer/SustainEchoSupply.lean	8	Distinctions.Observer.EncounterEntropyBalance	Distinctions.Observer.SustainEchoPrice
+Distinctions.Observer.SustainEscape	distinctions-lean/Distinctions/Observer/SustainEscape.lean	1	Distinctions.Observer.SustainKernel	Distinctions.Observer.SustainGrowth Distinctions.Observer.SustainStart
+Distinctions.Observer.SustainExample	distinctions-lean/Distinctions/Observer/SustainExample.lean	5	Distinctions.Observer.SustainCoverage Distinctions.Observer.SustainTail	Distinctions.Observer.SustainWindow
+Distinctions.Observer.SustainFlow	distinctions-lean/Distinctions/Observer/SustainFlow.lean	6		Distinctions.Observer.SustainKernel
+Distinctions.Observer.SustainGate	distinctions-lean/Distinctions/Observer/SustainGate.lean	12		Distinctions.Observer.SustainBridge
+Distinctions.Observer.SustainGrowth	distinctions-lean/Distinctions/Observer/SustainGrowth.lean	3	Distinctions.Observer.SustainEscape	Distinctions.Observer.SustainTail
+Distinctions.Observer.SustainJoint	distinctions-lean/Distinctions/Observer/SustainJoint.lean	4	Distinctions.Observer.SustainBridge Distinctions.Observer.SustainCoverage	Distinctions.Observer.SustainReceipts
+Distinctions.Observer.SustainKernel	distinctions-lean/Distinctions/Observer/SustainKernel.lean	9	Distinctions.Observer.SustainFlow	Distinctions.Observer.SustainBand Distinctions.Observer.SustainBridge Distinctions.Observer.SustainEscape Distinctions.Observer.SustainTariff
+Distinctions.Observer.SustainLifetime	distinctions-lean/Distinctions/Observer/SustainLifetime.lean	27		Distinctions
+Distinctions.Observer.SustainOrigins	distinctions-lean/Distinctions/Observer/SustainOrigins.lean	46		Distinctions
+Distinctions.Observer.SustainPlaces	distinctions-lean/Distinctions/Observer/SustainPlaces.lean	44		Distinctions
+Distinctions.Observer.SustainPlacesBlocks	distinctions-lean/Distinctions/Observer/SustainPlacesBlocks.lean	14		Distinctions.Observer.SustainPlacesPair
+Distinctions.Observer.SustainPlacesBracket	distinctions-lean/Distinctions/Observer/SustainPlacesBracket.lean	2		Distinctions
+Distinctions.Observer.SustainPlacesCubic	distinctions-lean/Distinctions/Observer/SustainPlacesCubic.lean	8	Distinctions.Observer.SustainPlacesPair	Distinctions.Observer.SustainPlacesDecision
+Distinctions.Observer.SustainPlacesDecision	distinctions-lean/Distinctions/Observer/SustainPlacesDecision.lean	3	Distinctions.Observer.SustainPlacesCubic	Distinctions.Observer.SustainPlacesProjection
+Distinctions.Observer.SustainPlacesPair	distinctions-lean/Distinctions/Observer/SustainPlacesPair.lean	11	Distinctions.Observer.SustainPlacesBlocks	Distinctions.Observer.SustainPlacesCubic
+Distinctions.Observer.SustainPlacesProjection	distinctions-lean/Distinctions/Observer/SustainPlacesProjection.lean	3	Distinctions.Observer.SustainPlacesDecision	Distinctions
+Distinctions.Observer.SustainReceipts	distinctions-lean/Distinctions/Observer/SustainReceipts.lean	3	Distinctions.Observer.SustainJoint	Distinctions.Observer.SustainCohort Distinctions.Observer.SustainSupply
+Distinctions.Observer.SustainReunion	distinctions-lean/Distinctions/Observer/SustainReunion.lean	37		Distinctions.Observer.SustainReunionDecision
+Distinctions.Observer.SustainReunionAccess	distinctions-lean/Distinctions/Observer/SustainReunionAccess.lean	4	Distinctions.Observer.SustainReunionRank Distinctions.Observer.SustainReunionRate	Distinctions
+Distinctions.Observer.SustainReunionDecision	distinctions-lean/Distinctions/Observer/SustainReunionDecision.lean	7	Distinctions.Observer.SustainReunion Distinctions.Observer.SustainTrip	Distinctions.Observer.SustainReunionOrder Distinctions.Observer.SustainReunionRate
+Distinctions.Observer.SustainReunionFresh	distinctions-lean/Distinctions/Observer/SustainReunionFresh.lean	5	Distinctions.Observer.SustainTripLaunch	Distinctions.Observer.SustainReunionRate
+Distinctions.Observer.SustainReunionOrder	distinctions-lean/Distinctions/Observer/SustainReunionOrder.lean	7	Distinctions.Observer.SustainReunionDecision	Distinctions.Observer.SustainReunionRank
+Distinctions.Observer.SustainReunionRank	distinctions-lean/Distinctions/Observer/SustainReunionRank.lean	6	Distinctions.Observer.SustainReunionOrder Distinctions.Observer.SustainTripCount	Distinctions.Observer.SustainReunionAccess
+Distinctions.Observer.SustainReunionRate	distinctions-lean/Distinctions/Observer/SustainReunionRate.lean	8	Distinctions.Observer.SustainReunionDecision Distinctions.Observer.SustainReunionFresh	Distinctions.Observer.SustainReunionAccess
+Distinctions.Observer.SustainRouteColumns	distinctions-lean/Distinctions/Observer/SustainRouteColumns.lean	7	Distinctions.Observer.SustainRoutePulse	Distinctions.Observer.SustainRouteSixteen
+Distinctions.Observer.SustainRouteDual	distinctions-lean/Distinctions/Observer/SustainRouteDual.lean	8	Distinctions.Observer.SustainRouteSixteen	Distinctions
+Distinctions.Observer.SustainRoutePulse	distinctions-lean/Distinctions/Observer/SustainRoutePulse.lean	23		Distinctions.Observer.SustainRouteColumns
+Distinctions.Observer.SustainRouteSixteen	distinctions-lean/Distinctions/Observer/SustainRouteSixteen.lean	8	Distinctions.Observer.SustainRouteColumns	Distinctions.Observer.SustainRouteDual
+Distinctions.Observer.SustainService	distinctions-lean/Distinctions/Observer/SustainService.lean	4	Distinctions.Observer.SustainCapital	Distinctions.Observer.SustainCycle
+Distinctions.Observer.SustainSlot	distinctions-lean/Distinctions/Observer/SustainSlot.lean	10		Distinctions.Observer.SustainSlotMean
+Distinctions.Observer.SustainSlotBias	distinctions-lean/Distinctions/Observer/SustainSlotBias.lean	7	Distinctions.Observer.SustainSlotMean	Distinctions.Observer.SustainSlotSharp
+Distinctions.Observer.SustainSlotGap	distinctions-lean/Distinctions/Observer/SustainSlotGap.lean	6	Distinctions.Observer.SustainSlotSharp	Distinctions
+Distinctions.Observer.SustainSlotMean	distinctions-lean/Distinctions/Observer/SustainSlotMean.lean	9	Distinctions.Observer.SustainSlot Distinctions.Observer.SustainSlotOrbit	Distinctions.Observer.SustainSlotBias
+Distinctions.Observer.SustainSlotOrbit	distinctions-lean/Distinctions/Observer/SustainSlotOrbit.lean	15		Distinctions.Observer.SustainSlotMean
+Distinctions.Observer.SustainSlotSharp	distinctions-lean/Distinctions/Observer/SustainSlotSharp.lean	9	Distinctions.Observer.SustainSlotBias	Distinctions.Observer.SustainSlotGap
+Distinctions.Observer.SustainStart	distinctions-lean/Distinctions/Observer/SustainStart.lean	4	Distinctions.Observer.SustainEscape	Distinctions.Observer.SustainCycle
+Distinctions.Observer.SustainSupply	distinctions-lean/Distinctions/Observer/SustainSupply.lean	6	Distinctions.Observer.SustainReceipts	Distinctions
+Distinctions.Observer.SustainTail	distinctions-lean/Distinctions/Observer/SustainTail.lean	3	Distinctions.Observer.SustainCycle Distinctions.Observer.SustainGrowth	Distinctions.Observer.SustainCohort Distinctions.Observer.SustainExample
+Distinctions.Observer.SustainTariff	distinctions-lean/Distinctions/Observer/SustainTariff.lean	3	Distinctions.Observer.SustainKernel	Distinctions.Observer.SustainDuration
+Distinctions.Observer.SustainTrip	distinctions-lean/Distinctions/Observer/SustainTrip.lean	8	Distinctions.Observer.WitnessTurnPopulation	Distinctions.Observer.SustainReunionDecision Distinctions.Observer.SustainTripLift
+Distinctions.Observer.SustainTripCount	distinctions-lean/Distinctions/Observer/SustainTripCount.lean	8	Distinctions.Observer.SustainTripLift	Distinctions.Observer.SustainReunionRank Distinctions.Observer.SustainTripCut
+Distinctions.Observer.SustainTripCut	distinctions-lean/Distinctions/Observer/SustainTripCut.lean	11	Distinctions.Observer.SustainTripCount	Distinctions.Observer.SustainTripLaunch
+Distinctions.Observer.SustainTripLaunch	distinctions-lean/Distinctions/Observer/SustainTripLaunch.lean	13	Distinctions.Observer.SustainTripCut	Distinctions.Observer.SustainReunionFresh Distinctions.Observer.SustainTripReturn
+Distinctions.Observer.SustainTripLift	distinctions-lean/Distinctions/Observer/SustainTripLift.lean	7	Distinctions.Observer.SustainTrip	Distinctions.Observer.SustainTripCount
+Distinctions.Observer.SustainTripReturn	distinctions-lean/Distinctions/Observer/SustainTripReturn.lean	9	Distinctions.Observer.SustainTripLaunch Distinctions.Observer.WitnessTurnResult	Distinctions.Observer.SustainTripRoad
+Distinctions.Observer.SustainTripRoad	distinctions-lean/Distinctions/Observer/SustainTripRoad.lean	11	Distinctions.Observer.SustainTripReturn	Distinctions
+Distinctions.Observer.SustainWindow	distinctions-lean/Distinctions/Observer/SustainWindow.lean	3	Distinctions.Observer.SustainCohort Distinctions.Observer.SustainDuration Distinctions.Observer.SustainExample	Distinctions
+Distinctions.Observer.ThreeRepair	distinctions-lean/Distinctions/Observer/ThreeRepair.lean	5	Distinctions.Observer.RepairLaw Distinctions.Observer.ThreeTests	Distinctions
+Distinctions.Observer.ThreeTests	distinctions-lean/Distinctions/Observer/ThreeTests.lean	15		Distinctions.Observer.ProtectedReadout Distinctions.Observer.ThreeRepair
+Distinctions.Observer.ToneExchange	distinctions-lean/Distinctions/Observer/ToneExchange.lean	28	Distinctions.Observer.Pace	Distinctions.Observer.PhaseFilter
+Distinctions.Observer.TransferBell	distinctions-lean/Distinctions/Observer/TransferBell.lean	6	Distinctions.Observer.TransferDecision Distinctions.Observer.TransferRotation	Distinctions
+Distinctions.Observer.TransferBound	distinctions-lean/Distinctions/Observer/TransferBound.lean	6	Distinctions.Observer.TransferEnergy Distinctions.Observer.TransferRank Distinctions.Observer.TransferScalar	Distinctions.Observer.TransferDecision Distinctions.Observer.TransferRotation Distinctions.Observer.WriterOmission
+Distinctions.Observer.TransferDecision	distinctions-lean/Distinctions/Observer/TransferDecision.lean	8	Distinctions.Observer.TransferBound Distinctions.Observer.TransferUnitary Distinctions.Physics.SpeedHelstrom	Distinctions.Observer.TransferBell
+Distinctions.Observer.TransferEnergy	distinctions-lean/Distinctions/Observer/TransferEnergy.lean	10	Distinctions.Core.FiniteMatrixQuantum	Distinctions.Observer.TransferBound Distinctions.Observer.TransferUnitary
+Distinctions.Observer.TransferEven	distinctions-lean/Distinctions/Observer/TransferEven.lean	13	Distinctions.Observer.TransferRotation Distinctions.Physics.Tensor	Distinctions
+Distinctions.Observer.TransferRank	distinctions-lean/Distinctions/Observer/TransferRank.lean	4	Distinctions.Observer.PartnerChangeCycles	Distinctions.Observer.FirstPacking Distinctions.Observer.TransferBound Distinctions.Observer.TransferUnitary
+Distinctions.Observer.TransferRotation	distinctions-lean/Distinctions/Observer/TransferRotation.lean	12	Distinctions.Observer.TransferBound Distinctions.Observer.TransferUnitary	Distinctions.Observer.TransferBell Distinctions.Observer.TransferEven
+Distinctions.Observer.TransferScalar	distinctions-lean/Distinctions/Observer/TransferScalar.lean	3		Distinctions.Observer.TransferBound
+Distinctions.Observer.TransferUnitary	distinctions-lean/Distinctions/Observer/TransferUnitary.lean	6	Distinctions.Observer.TransferEnergy Distinctions.Observer.TransferRank	Distinctions.Observer.TransferDecision Distinctions.Observer.TransferRotation
+Distinctions.Observer.VirtualTest	distinctions-lean/Distinctions/Observer/VirtualTest.lean	10		Distinctions.Observer.ForcedClock
+Distinctions.Observer.Weight	distinctions-lean/Distinctions/Observer/Weight.lean	13		Distinctions
+Distinctions.Observer.WitnessAccess	distinctions-lean/Distinctions/Observer/WitnessAccess.lean	68		Distinctions.Observer.WitnessAccessParity
+Distinctions.Observer.WitnessAccessCoefficients	distinctions-lean/Distinctions/Observer/WitnessAccessCoefficients.lean	5	Distinctions.Observer.WitnessAccessResident	Distinctions.Observer.WitnessAccessProduct
+Distinctions.Observer.WitnessAccessParity	distinctions-lean/Distinctions/Observer/WitnessAccessParity.lean	2	Distinctions.Observer.WitnessAccess	Distinctions
+Distinctions.Observer.WitnessAccessPhase	distinctions-lean/Distinctions/Observer/WitnessAccessPhase.lean	2	Distinctions.Observer.WitnessAccessResident	Distinctions
+Distinctions.Observer.WitnessAccessProduct	distinctions-lean/Distinctions/Observer/WitnessAccessProduct.lean	7	Distinctions.Observer.WitnessAccessCoefficients	Distinctions.Observer.WitnessAccessTest
+Distinctions.Observer.WitnessAccessResident	distinctions-lean/Distinctions/Observer/WitnessAccessResident.lean	6		Distinctions.Observer.WitnessAccessCoefficients Distinctions.Observer.WitnessAccessPhase
+Distinctions.Observer.WitnessAccessSignal	distinctions-lean/Distinctions/Observer/WitnessAccessSignal.lean	21		Distinctions.Observer.WitnessAccessTest
+Distinctions.Observer.WitnessAccessTest	distinctions-lean/Distinctions/Observer/WitnessAccessTest.lean	1	Distinctions.Observer.WitnessAccessProduct Distinctions.Observer.WitnessAccessSignal	Distinctions
+Distinctions.Observer.WitnessBalance	distinctions-lean/Distinctions/Observer/WitnessBalance.lean	4	Distinctions.Observer.WitnessOrientation	Distinctions.Observer.WitnessFour
+Distinctions.Observer.WitnessBoundary	distinctions-lean/Distinctions/Observer/WitnessBoundary.lean	3	Distinctions.Observer.WitnessCompact	Distinctions
+Distinctions.Observer.WitnessCompact	distinctions-lean/Distinctions/Observer/WitnessCompact.lean	13	Distinctions.Observer.WitnessDephase	Distinctions.Observer.WitnessBoundary
+Distinctions.Observer.WitnessComplete	distinctions-lean/Distinctions/Observer/WitnessComplete.lean	3	Distinctions.Observer.WitnessService Distinctions.Observer.WitnessSplit	Distinctions
+Distinctions.Observer.WitnessCore	distinctions-lean/Distinctions/Observer/WitnessCore.lean	15		Distinctions.Observer.WitnessDual
+Distinctions.Observer.WitnessDephase	distinctions-lean/Distinctions/Observer/WitnessDephase.lean	8	Distinctions.Observer.WitnessExample	Distinctions.Observer.WitnessCompact
+Distinctions.Observer.WitnessDimension	distinctions-lean/Distinctions/Observer/WitnessDimension.lean	8	Distinctions.Observer.WitnessStates	Distinctions.Observer.WitnessOrientation
+Distinctions.Observer.WitnessDual	distinctions-lean/Distinctions/Observer/WitnessDual.lean	8	Distinctions.Observer.WitnessCore Distinctions.Observer.WitnessStates	Distinctions.Observer.WitnessService
+Distinctions.Observer.WitnessExample	distinctions-lean/Distinctions/Observer/WitnessExample.lean	10	Distinctions.Observer.WitnessFour	Distinctions.Observer.WitnessDephase
+Distinctions.Observer.WitnessFormation	distinctions-lean/Distinctions/Observer/WitnessFormation.lean	11		Distinctions.Observer.WitnessFormationArchive
+Distinctions.Observer.WitnessFormationArchive	distinctions-lean/Distinctions/Observer/WitnessFormationArchive.lean	8	Distinctions.Observer.WitnessFormation	Distinctions
+Distinctions.Observer.WitnessFormationCones	distinctions-lean/Distinctions/Observer/WitnessFormationCones.lean	6		Distinctions
+Distinctions.Observer.WitnessFormationFixation	distinctions-lean/Distinctions/Observer/WitnessFormationFixation.lean	10		Distinctions
+Distinctions.Observer.WitnessFormationOdd	distinctions-lean/Distinctions/Observer/WitnessFormationOdd.lean	9		Distinctions.Observer.WitnessFormationOrbit Distinctions.Observer.WitnessFormationRobust
+Distinctions.Observer.WitnessFormationOrbit	distinctions-lean/Distinctions/Observer/WitnessFormationOrbit.lean	5	Distinctions.Observer.WitnessFormationOdd	Distinctions
+Distinctions.Observer.WitnessFormationRobust	distinctions-lean/Distinctions/Observer/WitnessFormationRobust.lean	2	Distinctions.Observer.WitnessFormationOdd	Distinctions
+Distinctions.Observer.WitnessFour	distinctions-lean/Distinctions/Observer/WitnessFour.lean	4	Distinctions.Observer.WitnessBalance Distinctions.Observer.WitnessService	Distinctions.Observer.WitnessExample
+Distinctions.Observer.WitnessGasBridge	distinctions-lean/Distinctions/Observer/WitnessGasBridge.lean	6	Distinctions.Observer.WitnessGasPatch	Distinctions.Observer.WitnessGasCount Distinctions.Observer.WitnessGasRealize
+Distinctions.Observer.WitnessGasCone	distinctions-lean/Distinctions/Observer/WitnessGasCone.lean	12	Distinctions.Observer.WitnessGasEcho	Distinctions.Observer.WitnessGasDiamond
+Distinctions.Observer.WitnessGasCount	distinctions-lean/Distinctions/Observer/WitnessGasCount.lean	7	Distinctions.Observer.WitnessGasBridge	Distinctions.Observer.WitnessGasSample Distinctions.Observer.WitnessGasStart
+Distinctions.Observer.WitnessGasCross	distinctions-lean/Distinctions/Observer/WitnessGasCross.lean	7	Distinctions.Observer.WitnessGasEcho	Distinctions.Observer.WitnessGasDiamond
+Distinctions.Observer.WitnessGasDeadline	distinctions-lean/Distinctions/Observer/WitnessGasDeadline.lean	7		Distinctions
+Distinctions.Observer.WitnessGasDiamond	distinctions-lean/Distinctions/Observer/WitnessGasDiamond.lean	9	Distinctions.Observer.WitnessGasCone Distinctions.Observer.WitnessGasCross	Distinctions.Observer.WitnessGasPatch
+Distinctions.Observer.WitnessGasEcho	distinctions-lean/Distinctions/Observer/WitnessGasEcho.lean	13		Distinctions.Observer.WitnessGasCone Distinctions.Observer.WitnessGasCross
+Distinctions.Observer.WitnessGasJunction	distinctions-lean/Distinctions/Observer/WitnessGasJunction.lean	12		Distinctions.Observer.WitnessGasMatching
+Distinctions.Observer.WitnessGasMatching	distinctions-lean/Distinctions/Observer/WitnessGasMatching.lean	2	Distinctions.Observer.WitnessGasJunction	Distinctions
+Distinctions.Observer.WitnessGasPatch	distinctions-lean/Distinctions/Observer/WitnessGasPatch.lean	6	Distinctions.Observer.WitnessGasDiamond	Distinctions.Observer.WitnessGasBridge
+Distinctions.Observer.WitnessGasRealize	distinctions-lean/Distinctions/Observer/WitnessGasRealize.lean	7	Distinctions.Observer.WitnessGasBridge	Distinctions
+Distinctions.Observer.WitnessGasRecycling	distinctions-lean/Distinctions/Observer/WitnessGasRecycling.lean	8		Distinctions
+Distinctions.Observer.WitnessGasSample	distinctions-lean/Distinctions/Observer/WitnessGasSample.lean	6	Distinctions.Observer.WitnessGasCount	Distinctions
+Distinctions.Observer.WitnessGasStart	distinctions-lean/Distinctions/Observer/WitnessGasStart.lean	9	Distinctions.Observer.WitnessGasCount	Distinctions
+Distinctions.Observer.WitnessMergeBarrier	distinctions-lean/Distinctions/Observer/WitnessMergeBarrier.lean	5		Distinctions
+Distinctions.Observer.WitnessMergeCompiler	distinctions-lean/Distinctions/Observer/WitnessMergeCompiler.lean	5	Distinctions.Observer.WitnessMergeShield	Distinctions.Observer.WitnessMergePhases Distinctions.Observer.WitnessMergeRates
+Distinctions.Observer.WitnessMergeDebt	distinctions-lean/Distinctions/Observer/WitnessMergeDebt.lean	27		Distinctions
+Distinctions.Observer.WitnessMergeFloor	distinctions-lean/Distinctions/Observer/WitnessMergeFloor.lean	5	Distinctions.Observer.WitnessMergeShield Distinctions.Observer.WitnessMergeToll	Distinctions.Observer.WitnessMergeRates
+Distinctions.Observer.WitnessMergeIslands	distinctions-lean/Distinctions/Observer/WitnessMergeIslands.lean	4	Distinctions.Observer.WitnessMergePin	Distinctions
+Distinctions.Observer.WitnessMergeLine	distinctions-lean/Distinctions/Observer/WitnessMergeLine.lean	26		Distinctions
+Distinctions.Observer.WitnessMergePhases	distinctions-lean/Distinctions/Observer/WitnessMergePhases.lean	4	Distinctions.Observer.WitnessMergeCompiler	Distinctions.Observer.WitnessMergePin Distinctions.Observer.WitnessMergePressure
+Distinctions.Observer.WitnessMergePin	distinctions-lean/Distinctions/Observer/WitnessMergePin.lean	3	Distinctions.Observer.WitnessMergePhases	Distinctions.Observer.WitnessMergeIslands
+Distinctions.Observer.WitnessMergePressure	distinctions-lean/Distinctions/Observer/WitnessMergePressure.lean	2	Distinctions.Observer.WitnessMergePhases Distinctions.Observer.WitnessMergeRates	Distinctions
+Distinctions.Observer.WitnessMergePrice	distinctions-lean/Distinctions/Observer/WitnessMergePrice.lean	2		Distinctions.Observer.WitnessMergeToll
+Distinctions.Observer.WitnessMergeRates	distinctions-lean/Distinctions/Observer/WitnessMergeRates.lean	5	Distinctions.Observer.WitnessMergeCompiler Distinctions.Observer.WitnessMergeFloor	Distinctions.Observer.WitnessMergePressure
+Distinctions.Observer.WitnessMergeSeven	distinctions-lean/Distinctions/Observer/WitnessMergeSeven.lean	30		Distinctions.Observer.WitnessMergeShield
+Distinctions.Observer.WitnessMergeShield	distinctions-lean/Distinctions/Observer/WitnessMergeShield.lean	6	Distinctions.Observer.WitnessMergeSeven	Distinctions.Observer.WitnessMergeCompiler Distinctions.Observer.WitnessMergeFloor
+Distinctions.Observer.WitnessMergeToll	distinctions-lean/Distinctions/Observer/WitnessMergeToll.lean	2	Distinctions.Observer.WitnessMergePrice	Distinctions.Observer.WitnessMergeFloor
+Distinctions.Observer.WitnessOrientation	distinctions-lean/Distinctions/Observer/WitnessOrientation.lean	8	Distinctions.Observer.WitnessDimension	Distinctions.Observer.WitnessBalance Distinctions.Observer.WitnessService
+Distinctions.Observer.WitnessRepair	distinctions-lean/Distinctions/Observer/WitnessRepair.lean	57		Distinctions.Observer.WitnessRepairTrack
+Distinctions.Observer.WitnessRepairAttainment	distinctions-lean/Distinctions/Observer/WitnessRepairAttainment.lean	5	Distinctions.Observer.WitnessRepairTrack	Distinctions
+Distinctions.Observer.WitnessRepairCycle	distinctions-lean/Distinctions/Observer/WitnessRepairCycle.lean	15	Distinctions.Observer.WitnessRepairPrice	Distinctions.Observer.WitnessRepairRigidity Distinctions.Observer.WitnessRepairTrack
+Distinctions.Observer.WitnessRepairPrice	distinctions-lean/Distinctions/Observer/WitnessRepairPrice.lean	8	Distinctions.Observer.WitnessRepairWindow	Distinctions.Observer.WitnessRepairCycle
+Distinctions.Observer.WitnessRepairRigidity	distinctions-lean/Distinctions/Observer/WitnessRepairRigidity.lean	4	Distinctions.Observer.WitnessRepairCycle	Distinctions
+Distinctions.Observer.WitnessRepairTrack	distinctions-lean/Distinctions/Observer/WitnessRepairTrack.lean	8	Distinctions.Observer.WitnessRepair Distinctions.Observer.WitnessRepairCycle	Distinctions.Observer.WitnessRepairAttainment
+Distinctions.Observer.WitnessRepairWindow	distinctions-lean/Distinctions/Observer/WitnessRepairWindow.lean	9		Distinctions.Observer.WitnessRepairPrice
+Distinctions.Observer.WitnessService	distinctions-lean/Distinctions/Observer/WitnessService.lean	5	Distinctions.Observer.WitnessDual Distinctions.Observer.WitnessOrientation	Distinctions.Observer.WitnessComplete Distinctions.Observer.WitnessFour
+Distinctions.Observer.WitnessSharp	distinctions-lean/Distinctions/Observer/WitnessSharp.lean	8		Distinctions.Observer.WitnessStates
+Distinctions.Observer.WitnessSplit	distinctions-lean/Distinctions/Observer/WitnessSplit.lean	4	Distinctions.Observer.WitnessStates	Distinctions.Observer.WitnessComplete
+Distinctions.Observer.WitnessStates	distinctions-lean/Distinctions/Observer/WitnessStates.lean	7	Distinctions.Observer.WitnessSharp Distinctions.Observer.WitnessTrace	Distinctions.Observer.WitnessDimension Distinctions.Observer.WitnessDual Distinctions.Observer.WitnessSplit
+Distinctions.Observer.WitnessTrace	distinctions-lean/Distinctions/Observer/WitnessTrace.lean	28		Distinctions.Observer.WitnessStates
+Distinctions.Observer.WitnessTurn	distinctions-lean/Distinctions/Observer/WitnessTurn.lean	15		Distinctions.Observer.WitnessTurnRoute
+Distinctions.Observer.WitnessTurnEcho	distinctions-lean/Distinctions/Observer/WitnessTurnEcho.lean	10	Distinctions.Observer.WitnessTurnRoute	Distinctions.Observer.WitnessTurnJob
+Distinctions.Observer.WitnessTurnJob	distinctions-lean/Distinctions/Observer/WitnessTurnJob.lean	2	Distinctions.Observer.WitnessTurnEcho	Distinctions.Observer.WitnessTurnResult
+Distinctions.Observer.WitnessTurnLift	distinctions-lean/Distinctions/Observer/WitnessTurnLift.lean	1	Distinctions.Observer.WitnessTurnRoute	Distinctions.Observer.WitnessTurnResult
+Distinctions.Observer.WitnessTurnPopulation	distinctions-lean/Distinctions/Observer/WitnessTurnPopulation.lean	9	Distinctions.Observer.WitnessTurnRoute	Distinctions.Observer.SustainTrip Distinctions.Observer.WitnessTurnResult
+Distinctions.Observer.WitnessTurnResult	distinctions-lean/Distinctions/Observer/WitnessTurnResult.lean	2	Distinctions.Observer.WitnessTurnJob Distinctions.Observer.WitnessTurnLift Distinctions.Observer.WitnessTurnPopulation Distinctions.Observer.WitnessTurnToggle	Distinctions.Observer.SustainTripReturn
+Distinctions.Observer.WitnessTurnRoute	distinctions-lean/Distinctions/Observer/WitnessTurnRoute.lean	13	Distinctions.Observer.WitnessTurn	Distinctions.Observer.WitnessTurnEcho Distinctions.Observer.WitnessTurnLift Distinctions.Observer.WitnessTurnPopulation
+Distinctions.Observer.WitnessTurnScale	distinctions-lean/Distinctions/Observer/WitnessTurnScale.lean	5		Distinctions.Observer.WitnessTurnToggle
+Distinctions.Observer.WitnessTurnToggle	distinctions-lean/Distinctions/Observer/WitnessTurnToggle.lean	5	Distinctions.Observer.WitnessTurnScale	Distinctions.Observer.WitnessTurnResult
+Distinctions.Observer.WriterOmission	distinctions-lean/Distinctions/Observer/WriterOmission.lean	11	Distinctions.Observer.TransferBound	Distinctions.Observer.WriterOmissionPhases
+Distinctions.Observer.WriterOmissionAngle	distinctions-lean/Distinctions/Observer/WriterOmissionAngle.lean	6	Distinctions.Observer.WriterOmissionContact	Distinctions
+Distinctions.Observer.WriterOmissionContact	distinctions-lean/Distinctions/Observer/WriterOmissionContact.lean	8	Distinctions.Observer.WriterOmissionPhases	Distinctions.Observer.WriterOmissionAngle
+Distinctions.Observer.WriterOmissionPhases	distinctions-lean/Distinctions/Observer/WriterOmissionPhases.lean	6	Distinctions.Observer.WriterOmission	Distinctions.Observer.WriterOmissionContact
+Distinctions.Physics.Blocks	distinctions-lean/Distinctions/Physics/Blocks.lean	7	Distinctions.Physics.Inventory	Distinctions.Physics.Estimator
+Distinctions.Physics.BranchBias	distinctions-lean/Distinctions/Physics/BranchBias.lean	6	Distinctions.Physics.BranchThreshold	Distinctions.Physics.BranchTrace
+Distinctions.Physics.BranchTests	distinctions-lean/Distinctions/Physics/BranchTests.lean	7	Distinctions.Physics.Branches	Distinctions.Cones.Cut Distinctions.Physics.BranchThreshold
+Distinctions.Physics.BranchThreshold	distinctions-lean/Distinctions/Physics/BranchThreshold.lean	7	Distinctions.Physics.BranchTests	Distinctions.Physics.BranchBias
+Distinctions.Physics.BranchTrace	distinctions-lean/Distinctions/Physics/BranchTrace.lean	5	Distinctions.Physics.BranchBias Distinctions.Physics.SpeedHelstrom	Distinctions
+Distinctions.Physics.Branches	distinctions-lean/Distinctions/Physics/Branches.lean	9	Distinctions.Physics.Gram	Distinctions.Physics.BranchTests
+Distinctions.Physics.CHSH	distinctions-lean/Distinctions/Physics/CHSH.lean	5	Distinctions.Physics.Tensor	Distinctions.Physics.QubitTests Distinctions.Physics.SpeedVariance Distinctions.Physics.Swaps Distinctions.Physics.WitnessAxes
+Distinctions.Physics.Correlated	distinctions-lean/Distinctions/Physics/Correlated.lean	5	Distinctions.Physics.Product	Distinctions.Observer.PersistenceGradientWitness Distinctions.Physics.Flags
+Distinctions.Physics.Correlation	distinctions-lean/Distinctions/Physics/Correlation.lean	6	Distinctions.Physics.Reduction	Distinctions.Physics.Optimization
+Distinctions.Physics.Estimator	distinctions-lean/Distinctions/Physics/Estimator.lean	3	Distinctions.Physics.Blocks	Distinctions
+Distinctions.Physics.Flags	distinctions-lean/Distinctions/Physics/Flags.lean	8	Distinctions.Physics.Correlated	Distinctions
+Distinctions.Physics.Gram	distinctions-lean/Distinctions/Physics/Gram.lean	5	Distinctions.Physics.Product	Distinctions.Blind.Fiber Distinctions.Physics.Branches
+Distinctions.Physics.Inventory	distinctions-lean/Distinctions/Physics/Inventory.lean	8	Distinctions.Core.FiniteGroupAvg	Distinctions.Physics.Blocks
+Distinctions.Physics.Optimization	distinctions-lean/Distinctions/Physics/Optimization.lean	8	Distinctions.Physics.Correlation Distinctions.Physics.Swaps	Distinctions.Physics.Product
+Distinctions.Physics.Product	distinctions-lean/Distinctions/Physics/Product.lean	5	Distinctions.Physics.Optimization	Distinctions.Physics.Correlated Distinctions.Physics.Gram
+Distinctions.Physics.QubitTests	distinctions-lean/Distinctions/Physics/QubitTests.lean	4	Distinctions.Physics.CHSH	Distinctions.Physics.RecoilSpin Distinctions.Physics.Reduction Distinctions.Physics.SpeedHelstrom
+Distinctions.Physics.Recoil	distinctions-lean/Distinctions/Physics/Recoil.lean	10	Distinctions.Physics.Sharp	Distinctions.Physics.RecoilProduct Distinctions.Physics.SpeedVariance
+Distinctions.Physics.RecoilCuts	distinctions-lean/Distinctions/Physics/RecoilCuts.lean	12	Distinctions.Physics.RecoilDynamics	Distinctions.Physics.RecoilTrace Distinctions.Physics.SpeedTensor
+Distinctions.Physics.RecoilDynamics	distinctions-lean/Distinctions/Physics/RecoilDynamics.lean	4	Distinctions.Physics.RecoilProduct Distinctions.Physics.SpeedLocal	Distinctions.Physics.RecoilCuts Distinctions.Physics.RecoilPacking
+Distinctions.Physics.RecoilExact	distinctions-lean/Distinctions/Physics/RecoilExact.lean	7	Distinctions.Physics.SpeedTensor	Distinctions.Physics.RecoilSharp
+Distinctions.Physics.RecoilNoise	distinctions-lean/Distinctions/Physics/RecoilNoise.lean	4	Distinctions.Physics.RecoilTrace	Distinctions
+Distinctions.Physics.RecoilPacking	distinctions-lean/Distinctions/Physics/RecoilPacking.lean	5	Distinctions.Physics.RecoilDynamics	Distinctions.Physics.RecoilTrace
+Distinctions.Physics.RecoilProduct	distinctions-lean/Distinctions/Physics/RecoilProduct.lean	7	Distinctions.Physics.Recoil Distinctions.Physics.RecoilSpin Distinctions.Physics.Tensor	Distinctions.Physics.RecoilDynamics
+Distinctions.Physics.RecoilSharp	distinctions-lean/Distinctions/Physics/RecoilSharp.lean	5	Distinctions.Physics.RecoilExact Distinctions.Physics.RecoilTrace	Distinctions
+Distinctions.Physics.RecoilSpin	distinctions-lean/Distinctions/Physics/RecoilSpin.lean	11	Distinctions.Physics.QubitTests	Distinctions.Cones.Single Distinctions.Physics.RecoilProduct
+Distinctions.Physics.RecoilTrace	distinctions-lean/Distinctions/Physics/RecoilTrace.lean	16	Distinctions.Physics.RecoilCuts Distinctions.Physics.RecoilPacking Distinctions.Physics.SpeedHelstrom	Distinctions.Physics.RecoilNoise Distinctions.Physics.RecoilSharp
+Distinctions.Physics.Reduction	distinctions-lean/Distinctions/Physics/Reduction.lean	6	Distinctions.Physics.QubitTests	Distinctions.Physics.Correlation Distinctions.Physics.Witness
+Distinctions.Physics.Saturation	distinctions-lean/Distinctions/Physics/Saturation.lean	6	Distinctions.Physics.Swaps Distinctions.Physics.Witness	Distinctions
+Distinctions.Physics.Sharp	distinctions-lean/Distinctions/Physics/Sharp.lean	5	Distinctions.Core.FiniteMatrixQuantum	Distinctions.Physics.Recoil Distinctions.Physics.Tensor
+Distinctions.Physics.SpeedAngle	distinctions-lean/Distinctions/Physics/SpeedAngle.lean	3		Distinctions.Physics.SpeedUnitary
+Distinctions.Physics.SpeedHelstrom	distinctions-lean/Distinctions/Physics/SpeedHelstrom.lean	7	Distinctions.Physics.QubitTests Distinctions.Physics.SpeedLocal Distinctions.Physics.Tensor	Distinctions.Cones.Phase Distinctions.Observer.PersistenceGradientWitness Distinctions.Observer.TransferDecision Distinctions.Physics.BranchTrace Distinctions.Physics.RecoilTrace
+Distinctions.Physics.SpeedLocal	distinctions-lean/Distinctions/Physics/SpeedLocal.lean	9	Distinctions.Physics.SpeedUnitary	Distinctions.Physics.RecoilDynamics Distinctions.Physics.SpeedHelstrom
+Distinctions.Physics.SpeedTensor	distinctions-lean/Distinctions/Physics/SpeedTensor.lean	6	Distinctions.Physics.RecoilCuts	Distinctions.Physics.RecoilExact
+Distinctions.Physics.SpeedUnitary	distinctions-lean/Distinctions/Physics/SpeedUnitary.lean	11	Distinctions.Physics.SpeedAngle Distinctions.Physics.SpeedVariance	Distinctions.Physics.SpeedLocal
+Distinctions.Physics.SpeedVariance	distinctions-lean/Distinctions/Physics/SpeedVariance.lean	8	Distinctions.Physics.CHSH Distinctions.Physics.Recoil	Distinctions.Physics.SpeedUnitary
+Distinctions.Physics.Swaps	distinctions-lean/Distinctions/Physics/Swaps.lean	11	Distinctions.Physics.CHSH	Distinctions.Cones.Direction Distinctions.Physics.Optimization Distinctions.Physics.Saturation Distinctions.Physics.ThreeSpin
+Distinctions.Physics.Tensor	distinctions-lean/Distinctions/Physics/Tensor.lean	11	Distinctions.Physics.Sharp	Distinctions.Cones.Order Distinctions.Observer.FirstEffect Distinctions.Observer.SeparatedRead Distinctions.Observer.TransferEven Distinctions.Physics.CHSH Distinctions.Physics.RecoilProduct Distinctions.Physics.SpeedHelstrom
+Distinctions.Physics.ThreeSpin	distinctions-lean/Distinctions/Physics/ThreeSpin.lean	46	Distinctions.Physics.Swaps	Distinctions
+Distinctions.Physics.Witness	distinctions-lean/Distinctions/Physics/Witness.lean	3	Distinctions.Physics.Reduction Distinctions.Physics.WitnessSpin	Distinctions.Physics.Saturation
+Distinctions.Physics.WitnessAxes	distinctions-lean/Distinctions/Physics/WitnessAxes.lean	2	Distinctions.Physics.CHSH	Distinctions.Physics.WitnessSpin
+Distinctions.Physics.WitnessSpin	distinctions-lean/Distinctions/Physics/WitnessSpin.lean	4	Distinctions.Physics.WitnessAxes	Distinctions.Physics.Witness
+Distinctions.Probe.Alice	distinctions-lean/Distinctions/Probe/Alice.lean	9	Distinctions.Comparison.Representation	Distinctions.Probe.FiniteCommuting
+Distinctions.Probe.Comparison	distinctions-lean/Distinctions/Probe/Comparison.lean	5	Distinctions.Comparison.Dimension Distinctions.Probe.Series	Distinctions.Probe.RemoteEffects
+Distinctions.Probe.Counts	distinctions-lean/Distinctions/Probe/Counts.lean	26	Distinctions.Probe.RemotePulse	Distinctions.Probe.SignedCounts
+Distinctions.Probe.Cubic	distinctions-lean/Distinctions/Probe/Cubic.lean	6	Distinctions.Probe.Weak	Distinctions.Probe.RankCounts Distinctions.Probe.SignedCounts
+Distinctions.Probe.EvenPowers	distinctions-lean/Distinctions/Probe/EvenPowers.lean	6	Distinctions.Probe.Spectrum	Distinctions.Probe.Insertions
+Distinctions.Probe.FiniteCommuting	distinctions-lean/Distinctions/Probe/FiniteCommuting.lean	1	Distinctions.Comparison.Subkernel Distinctions.Probe.Alice Distinctions.Probe.RemoteEffects	Distinctions
+Distinctions.Probe.Five	distinctions-lean/Distinctions/Probe/Five.lean	8		Distinctions.Probe.FiveReturn Distinctions.Probe.Quartic
+Distinctions.Probe.FiveCalibration	distinctions-lean/Distinctions/Probe/FiveCalibration.lean	14	Distinctions.Probe.FiveMotion	Distinctions.Probe.FiveFair
+Distinctions.Probe.FiveFair	distinctions-lean/Distinctions/Probe/FiveFair.lean	25	Distinctions.Probe.FiveCalibration	Distinctions.Probe.FiveSharp
+Distinctions.Probe.FiveMotion	distinctions-lean/Distinctions/Probe/FiveMotion.lean	15	Distinctions.Probe.FiveReturn Distinctions.Probe.Quartic	Distinctions.Probe.FiveCalibration
+Distinctions.Probe.FiveReturn	distinctions-lean/Distinctions/Probe/FiveReturn.lean	4	Distinctions.Probe.Five	Distinctions.Memory.TriangleSampling Distinctions.Probe.FiveMotion
+Distinctions.Probe.FiveSharp	distinctions-lean/Distinctions/Probe/FiveSharp.lean	14	Distinctions.Probe.FiveFair	Distinctions.Memory.TriangleProbe
+Distinctions.Probe.Insertions	distinctions-lean/Distinctions/Probe/Insertions.lean	5	Distinctions.Probe.EvenPowers	Distinctions.Probe.Weak
+Distinctions.Probe.Modes	distinctions-lean/Distinctions/Probe/Modes.lean	10		Distinctions.Probe.Roots
+Distinctions.Probe.Monogamy	distinctions-lean/Distinctions/Probe/Monogamy.lean	14		Distinctions.Probe.RemoteRecord
+Distinctions.Probe.Quartic	distinctions-lean/Distinctions/Probe/Quartic.lean	14	Distinctions.Probe.Five	Distinctions.Probe.FiveMotion
+Distinctions.Probe.RankCounts	distinctions-lean/Distinctions/Probe/RankCounts.lean	6	Distinctions.Probe.Cubic	Distinctions.Probe.Series
+Distinctions.Probe.RemoteEffects	distinctions-lean/Distinctions/Probe/RemoteEffects.lean	6	Distinctions.Probe.Comparison	Distinctions.Probe.FiniteCommuting
+Distinctions.Probe.RemoteKernel	distinctions-lean/Distinctions/Probe/RemoteKernel.lean	5	Distinctions.Probe.RemoteRecord	Distinctions.Memory.FinitePulse Distinctions.Probe.RemoteMatrix Distinctions.Probe.RemotePulse
+Distinctions.Probe.RemoteMatrix	distinctions-lean/Distinctions/Probe/RemoteMatrix.lean	8	Distinctions.Core.FiniteMatrixQuantum Distinctions.Probe.RemoteKernel	Distinctions
+Distinctions.Probe.RemotePulse	distinctions-lean/Distinctions/Probe/RemotePulse.lean	9	Distinctions.Probe.RemoteKernel	Distinctions.Probe.Counts
+Distinctions.Probe.RemoteRecord	distinctions-lean/Distinctions/Probe/RemoteRecord.lean	15	Distinctions.Probe.Monogamy	Distinctions.Probe.RemoteKernel
+Distinctions.Probe.Roots	distinctions-lean/Distinctions/Probe/Roots.lean	4	Distinctions.Probe.Modes	Distinctions.Probe.Spectrum
+Distinctions.Probe.Series	distinctions-lean/Distinctions/Probe/Series.lean	2	Distinctions.Probe.RankCounts Distinctions.Probe.SignedCounts	Distinctions.Probe.Comparison
+Distinctions.Probe.SignedCounts	distinctions-lean/Distinctions/Probe/SignedCounts.lean	8	Distinctions.Probe.Counts Distinctions.Probe.Cubic	Distinctions.Probe.Series
+Distinctions.Probe.Spectrum	distinctions-lean/Distinctions/Probe/Spectrum.lean	3	Distinctions.Probe.Roots	Distinctions.Probe.EvenPowers
+Distinctions.Probe.Weak	distinctions-lean/Distinctions/Probe/Weak.lean	5	Distinctions.Probe.Insertions	Distinctions.Probe.Cubic
+Distinctions.Radiation.Axis	distinctions-lean/Distinctions/Radiation/Axis.lean	4	Distinctions.Flight.Minimum Distinctions.Radiation.Stress	Distinctions.Radiation.Shell
+Distinctions.Radiation.Basis	distinctions-lean/Distinctions/Radiation/Basis.lean	8	Distinctions.Radiation.Pulse	Distinctions
+Distinctions.Radiation.Patch	distinctions-lean/Distinctions/Radiation/Patch.lean	9	Distinctions.Radiation.Pulse	Distinctions.Radiation.Silence
+Distinctions.Radiation.Pulse	distinctions-lean/Distinctions/Radiation/Pulse.lean	4	Distinctions.Radiation.Shell	Distinctions.Radiation.Basis Distinctions.Radiation.Patch
+Distinctions.Radiation.Shell	distinctions-lean/Distinctions/Radiation/Shell.lean	8	Distinctions.Radiation.Axis	Distinctions.Radiation.Pulse
+Distinctions.Radiation.Silence	distinctions-lean/Distinctions/Radiation/Silence.lean	3	Distinctions.Radiation.Patch	Distinctions
+Distinctions.Radiation.Stress	distinctions-lean/Distinctions/Radiation/Stress.lean	6	Distinctions.Flight.Stability	Distinctions.Radiation.Axis
+Distinctions.Records.FirstMemory	distinctions-lean/Distinctions/Records/FirstMemory.lean	9		Distinctions
+Distinctions.Records.Leakage	distinctions-lean/Distinctions/Records/Leakage.lean	8		Distinctions
+Distinctions.Records.Repair	distinctions-lean/Distinctions/Records/Repair.lean	9		Distinctions
+Distinctions.Records.Response	distinctions-lean/Distinctions/Records/Response.lean	14		Distinctions
+Distinctions.Return.Challenged	distinctions-lean/Distinctions/Return/Challenged.lean	4	Distinctions.Core.FiniteProbInfo Distinctions.Return.Survival	Distinctions.Gravity.Account
+Distinctions.Return.Charge	distinctions-lean/Distinctions/Return/Charge.lean	5	Distinctions.Return.Damage Distinctions.Return.Diagonal Distinctions.Return.Scalar Distinctions.Return.Survival	Distinctions.Checks.Contracts Distinctions.Gravity.Account Distinctions.Return.Periods
+Distinctions.Return.Damage	distinctions-lean/Distinctions/Return/Damage.lean	8	Distinctions.Core.FiniteMatrixQuantum	Distinctions.Return.Charge
+Distinctions.Return.Diagonal	distinctions-lean/Distinctions/Return/Diagonal.lean	4		Distinctions.Return.Charge
+Distinctions.Return.Periods	distinctions-lean/Distinctions/Return/Periods.lean	7	Distinctions.Return.Charge	Distinctions
+Distinctions.Return.Profile	distinctions-lean/Distinctions/Return/Profile.lean	7	Distinctions.Forgetting.Replacement Distinctions.Return.Survival	Distinctions
+Distinctions.Return.Scalar	distinctions-lean/Distinctions/Return/Scalar.lean	4		Distinctions.Return.Charge
+Distinctions.Return.Survival	distinctions-lean/Distinctions/Return/Survival.lean	5		Distinctions.Return.Challenged Distinctions.Return.Charge Distinctions.Return.Profile
+Distinctions.Reverse.Return	distinctions-lean/Distinctions/Reverse/Return.lean	10		Distinctions
+Distinctions.Scale.Chain	distinctions-lean/Distinctions/Scale/Chain.lean	14		Distinctions
+Distinctions.Transport.Checks	distinctions-lean/Distinctions/Transport/Checks.lean	14		Distinctions
+Distinctions.TwoDeletions.Exact	distinctions-lean/Distinctions/TwoDeletions/Exact.lean	13	Distinctions.TwoDeletions.Split	Distinctions.TwoDeletions.Geometry
+Distinctions.TwoDeletions.Exterior	distinctions-lean/Distinctions/TwoDeletions/Exterior.lean	6	Distinctions.TwoDeletions.Pairs	Distinctions.TwoDeletions.SmallPairs
+Distinctions.TwoDeletions.FanBound	distinctions-lean/Distinctions/TwoDeletions/FanBound.lean	4	Distinctions.TwoDeletions.LowRank	Distinctions.TwoDeletions.Residual
+Distinctions.TwoDeletions.Geometry	distinctions-lean/Distinctions/TwoDeletions/Geometry.lean	14	Distinctions.TwoDeletions.Exact	Distinctions.TwoDeletions.SmallDimensions
+Distinctions.TwoDeletions.LowRank	distinctions-lean/Distinctions/TwoDeletions/LowRank.lean	10	Distinctions.TwoDeletions.SmallPairs	Distinctions.TwoDeletions.FanBound
+Distinctions.TwoDeletions.Optimum	distinctions-lean/Distinctions/TwoDeletions/Optimum.lean	3	Distinctions.TwoDeletions.Simplex	Distinctions.TwoDeletions.Pairs Distinctions.TwoDeletions.Split
+Distinctions.TwoDeletions.Pairs	distinctions-lean/Distinctions/TwoDeletions/Pairs.lean	13	Distinctions.TwoDeletions.Optimum	Distinctions.TwoDeletions.Exterior
+Distinctions.TwoDeletions.Reduction	distinctions-lean/Distinctions/TwoDeletions/Reduction.lean	8		Distinctions.TwoDeletions.Simplex
+Distinctions.TwoDeletions.Residual	distinctions-lean/Distinctions/TwoDeletions/Residual.lean	7	Distinctions.TwoDeletions.FanBound	Distinctions.TwoDeletions.SmallDimensions
+Distinctions.TwoDeletions.Simplex	distinctions-lean/Distinctions/TwoDeletions/Simplex.lean	6	Distinctions.TwoDeletions.Reduction	Distinctions.TwoDeletions.Optimum
+Distinctions.TwoDeletions.SmallDimensions	distinctions-lean/Distinctions/TwoDeletions/SmallDimensions.lean	6	Distinctions.TwoDeletions.Geometry Distinctions.TwoDeletions.Residual	Distinctions.TwoDeletions.Uniform
+Distinctions.TwoDeletions.SmallPairs	distinctions-lean/Distinctions/TwoDeletions/SmallPairs.lean	5	Distinctions.TwoDeletions.Exterior	Distinctions.TwoDeletions.LowRank
+Distinctions.TwoDeletions.Split	distinctions-lean/Distinctions/TwoDeletions/Split.lean	6	Distinctions.TwoDeletions.Optimum	Distinctions.TwoDeletions.Exact
+Distinctions.TwoDeletions.Uniform	distinctions-lean/Distinctions/TwoDeletions/Uniform.lean	7	Distinctions.TwoDeletions.SmallDimensions	Distinctions
+Distinctions.Work.Clock	distinctions-lean/Distinctions/Work/Clock.lean	11	Distinctions.Forgetting.Reset	Distinctions
+Distinctions.Work.Gradient	distinctions-lean/Distinctions/Work/Gradient.lean	6	Distinctions.Work.Meter	Distinctions.Work.Modes
+Distinctions.Work.Gram	distinctions-lean/Distinctions/Work/Gram.lean	5	Distinctions.Work.Modes	Distinctions
+Distinctions.Work.Meter	distinctions-lean/Distinctions/Work/Meter.lean	7		Distinctions.Work.Gradient
+Distinctions.Work.Modes	distinctions-lean/Distinctions/Work/Modes.lean	8	Distinctions.Work.Gradient	Distinctions.Work.Gram Distinctions.Work.Synthesis
+Distinctions.Work.Synthesis	distinctions-lean/Distinctions/Work/Synthesis.lean	3	Distinctions.Work.Modes	Distinctions

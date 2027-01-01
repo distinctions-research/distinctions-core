@@ -1,0 +1,1854 @@
+[[page 1]]
+DISTINCTIONS                        /   GRAVITY                                                                           SYNTHESIS
+
+DISTINCTIONS                        /   GRAVITY AND CAUSALITY
+
+The Cost of Listening Across a Horizon
+If the entire receiver gravitates, can it still learn the direction of a message before the
+message arrives?
+                              1
+                                                                                  Address separation
+                                                                                  Remain
+                                                                                         ing reac
+ Angle on the unit space
+
+                                                                                                  h of ligh
+                                                                                                            t
+                             0.1    Tim
+                                        e of
+                                               the
+                                                     read
+                                                            ing
+
+                            0.01
+
+                           0.001
+                               64                      1,024                  16,384                  262,144            4,194,304
+                                                                             Number of slots
+
+An√expanding closed model with fixed gravitational constants and initial density. The detector reads at angular time
+3/ N . In the shaded region light emitted at launch cannot cover the gap even in the entire remaining future. The
+receiver has an existing comparison contact across that gap.
+
+A counterexample and a way to detect it
+Yes, under the energy assumptions studied here. We solve a gravitational model with the
+receiver included, then build an internal clock that converts a phase into two readable bits.
+The apparent shortcut has a price the energy budget misses. Turning a clock in one laboratory
+can disturb what another laboratory weighs.
+
+Two independent limits
+Independent clock tests can force the duration times summed energy range to grow as k 2
+across k regions. With initially blank material, another limit appears. If both laboratories
+must wait for a first excitation, the fastest time scales as N −1/4 , matching the exponent of
+this model’s remaining angular lifetime.
+
+     These results distinguish two possible causal structures in a model. No experiment here
+     transmits a signal faster than light through a local relativistic field. The open question is
+     what makes every realizable comparison respect the metric.
+
+Working paper · 29 December 2026 · With three calculation supplements and a numerical replay
+
+The Cost of Listening Across a Horizon                            /   Working paper                             29 December 2026     1
+
+[[page 2]]
+DISTINCTIONS      /   GRAVITY                                                    01   ROADMAP
+
+The two experiments that must agree
+A message and a ruler
+Two observers assign positions using records that contain information only in joint correla-
+tions. A freely moving record travels at a definite rate in that space. A receiver compares
+the moving record with a stored address. In the preceding round the receiver could infer a
+direction early from a slight change in phase. We now include the receiver’s energy in the
+geometry that defines both distance and elapsed time.
+
+The answer depends on which operations are available
+Allow comparison with every letter from the start, impose a positive source and solve the
+Einstein equations. The observer can still extract a bit early. In one expanding family,
+even the two ends of the entire metric light path fail to span the address separation. The
+conditional matter dynamics then have a route the metric does not register. Alternatively
+require the observer to leave distant energy readings unchanged when it operates a local clock.
+In §§20–26 the strength of this requirement is made quantitative. No commutation relation
+for evolved observables is assumed. A single average of nonnegative work readings tests the
+crucial equal-time condition.
+
+Where to start
+Sections 2–7 describe the model and finite probabilities. Sections 8–14 construct the au-
+tonomous receiver. Sections 15–19 examine the price of clocks, geometry and localization.
+Sections 20–26 give the propagation result and the physical hypotheses needed to turn it into
+a speed bound. Sections 27–29 cover precision, refinement and readout. For the new result
+with blank material go to §§30–44. Section 32 states the autonomous construction, §35 shows
+the horizon and §§41–43 prove a sharp hierarchy of access times. Section 44 reconnects the
+result to charge.
+
+  The logical form is important. The first construction disproves sufficiency of a list of
+  assumptions. It is deliberately allowed to have spatially extended interactions. The second
+  result identifies a stronger, experimentally meaningful condition which that construction
+  fails. We do not prove that all persistent observers must satisfy the condition.
+
+The Cost of Listening Across a Horizon   /   Working paper               29 December 2026       2
+
+[[page 3]]
+DISTINCTIONS      /    GRAVITY                                                                   02   ADDRESSES
+
+What the receiver can touch
+Use the two-dimensional subspace |00i, |11i of a qubit pair. Write Z for the first-wing Pauli
+matrix and set
+                                        √
+                      w = (|00i + |11i)/ 2,         v = e−idZ w,         d = arctan(1/2).
+
+These are points on the round family of maximally entangled letters. Up to sign the quaternion
+coordinates give unit RP3 . Distance is arccos |hw, vi| = d. Each wing separately has a constant
+tracial state. The direction is an initially selected eigenvalue s = ±1 of one sender pilot. Let
+      PN
+J =      i=1 Zi on the moving letters. The generator sJ is the corresponding block of one
+constant controlled Hamiltonian. A free positive launch arrives at v at angular time d. The
+receiver never measures the direction bit directly.
+
+A comparison available throughout the flight
+Prepare N signal letters w and N reference letters v. On each pair of letters compare them
+with the antisymmetric projection
+                                                      X
+                  Qi = (I − Swapi,i′ )/2,       M=           Qi ,   qs (η) = 21 sin2 (d − sη).
+                                                       i
+
+The last expression is the free mean per slot. Initially q = 1/10, σ 2 = q(1 − q) = 9/100 and
+qs′ (0) = −sκ with κ = 2/5. We evolve the actual operators. Replacing M by its mean at all
+times would discard the main difficulty.
+
+The replacement rule
+Divide a flight generator by N to get its microscopic normalization. An average of identical
+one-slot terms, each allowed to touch a common finite controller, agrees exactly with the
+average over a uniformly retained half. Slots can be permuted freely. Both primary receivers
+pass this test on all inputs. This rule does not require any spatial grid or impose spatial
+range.
+
+The Cost of Listening Across a Horizon   /   Working paper                             29 December 2026       3
+
+[[page 4]]
+DISTINCTIONS      /   GRAVITY                                                            03   GRAVITATION
+
+Making the apparatus gravitate
+Use the closed metric g = a(η)2 ( dη 2 − h0 ), with h0 the unit round metric on projective three-
+space of volume V0 = π 2 . In units c = ℏ = 1 take T = αG − Bg, α = 1/(8πGN ) > 0, B ≥ 0.
+Light traverses unit angular distance per unit conformal time η. The proper duration for a
+                    R
+comoving reader is a dη.
+
+The matter assumption
+Let H ≥ 0 include every modeled gate, clock, reference offset, support and stored reserve.
+Use the proper generator H/a and count its full expectation in the source. The simplest
+assignment distributes this energy uniformly. For E = hHi and P = E/V0 , it gives
+
+                                i∂η ψ = Hψ,        ρ = P/a4 ,       p = ρ/3.
+
+Uniform virtual work gives the pressure by differentiating E/a against the volume V0 a3 .
+Isotropy and the pointwise distribution are assumed. Source conservation holds since E is
+constant. In particular a reversible gate does not add its past work again to the energy. A
+scalar added to make the generator positive really weighs something here.
+
+The complete homogeneous equations
+The normal and spatial equations, or direct substitution of the metric, give
+
+                      a′2 = P/(3α) − a2 + Ba4 /(3α),            a′′ = −a + 2Ba3 /(3α).
+
+The second equation also applies at a turning point. Momentum density and the mixed
+Einstein components vanish. We take the expectation value as a classical source, with no
+collapse or quantum dynamics of the metric.
+
+  This is an exact solution scheme for a stipulated semiclassical source. The matter law uses
+  a common conformal scale and an extended comparison. Neither its spatial distribution
+  nor a covariant local matter action follows from the energy spectrum. Section 18 tests a
+  less uniform assignment.
+
+The Cost of Listening Across a Horizon   /   Working paper                        29 December 2026      4
+
+[[page 5]]
+DISTINCTIONS      /   GRAVITY                                              04    A CHANGING RADIUS
+
+What a moment of rest would imply
+If a′ = 0 then E = V0 (3αa2 − Ba4 ). Any operation costing E ≥ c1 N demands
+                              r
+                                 c1 N            9α2 V0
+                          a≥          ,    E≤            (B > 0).
+                                3αV0              4B
+
+Both follow immediately, the second by maximizing over a2 . The previous work’s resolution
+obstruction concerned precisely this kind of slice. One cannot take a sequence of larger and
+larger inventories at fixed positive B through such a slice.
+
+An exact dynamical comparison at fixed constants
+For B = 0 choose the maximum at η = 0. The solution on |η| < π/2 is
+
+                                   a = a0 cos η,        a20 = E/(3αV0 ).
+                                √
+If E = CN , a reading at T = τ / N takes comoving proper time
+                                                             p
+                                   ∆t = a0 sin T −→ τ         C/(3αV0 ).
+
+The distance at launch is a0 d and diverges. The bit can arrive in a bounded proper interval
+even though the geometry has paid for its entire apparatus. A signal constrained to the metric
+                                                          √
+would take a0 sin d. The cost in proper energy grows like N .
+
+A useful distinction
+The energy put into H concerns a complete finite experiment. The energy of a stationary
+collection of working registers per unit reference volume is a different way to specify the same
+gravitational input, once counted over the volume. We do not count one movable device once
+at every destination.
+
+  The assumption that a slice of zero mean expansion exists is consequential. Dropping it
+  changes the exponent of the radius and makes a stronger test possible at fixed B > 0.
+
+The Cost of Listening Across a Horizon   /   Working paper                      29 December 2026   5
+
+[[page 6]]
+DISTINCTIONS      /   GRAVITY                                                             05   THE HORIZON
+
+The entire future can be too short
+Keep α, B > 0 and the density ρ0 at launch fixed. For E = CN choose the expanding
+solution from a0 = (E/(V0 ρ0 ))1/4 . For large N , P > 9α2 /(4B), so there is no turning point.
+Set z = a0 /a. The remaining angular distance reachable by a light ray is
+                                √ Z 1
+                                  3α                dz
+                           η∞ =           p                         .
+                                 a0 0       B + ρ0 z 4 − 3αz 2 /a20
+
+Replacing the upper limit by infinity gives the full conformal duration, including the past
+down to the big bang. Both scale as N −1/4 . Indeed z 2 /(B + ρ0 z 4 ) is bounded and the limiting
+integrand is integrable at both ends.
+
+Theorem 1. For any fixed τ, d > 0, sufficiently large N obey
+                            √
+                         τ / N < η∞ < d,         ∆tread ∼ τ (C/(V0 ρ0 ))1/4 N −1/4 .
+
+Proof. The first statement follows from the integral. In the rescaled variable u = a0 η, z starts
+at one with uniformly bounded derivative near launch. During the reading u = O(N −1/4 ), so
+z = 1 + O(N −1/4 ). Integrate a0 /z in η.                                                                 □
+
+This is an event horizon for the metric. The comoving reader has infinite future proper time.
+The energy density stays bounded on the future history. In particular this effect does not rely
+on approaching a future singularity.
+
+  The shortening of proper time is paid for. The whole conformal inventory grows like
+  N , the initial proper energy like N 3/4 , and the number of comparison contacts like N .
+  Localizing those contacts would be a new condition.
+
+The Cost of Listening Across a Horizon   /   Working paper                             29 December 2026   6
+
+[[page 7]]
+DISTINCTIONS                                       /   GRAVITY                                                              06    A FINITE LISTENER
+
+A receiver with just two branches
+Let b, a denote bypass and active controller states, prepared with equal amplitudes. Consider
+
+                                                          Hs = N I + sJ + gN q|bihb| + gM |aiha|,                  g = 5/6.
+
+Each slot term is positive. Giving the bypass a reference energy gN q matches the launch
+means. Complex conjugation followed by logical bit flips on both letters fixes the preparation
+and interchanges the two generators. Thus their entire energy distributions coincide, including
+
+                                                                    E = 13N/12,          Var(Hs ) = 33N/32.
+
+The opposite messages therefore source exactly the same geometry in §3. No gravitational
+measurement of the total energy reveals the direction.
+
+The calculation is a four-dimensional one
+Conditional on a branch every slot evolves independently. For ζ = w ⊗ v define
+
+                                                                     ℓs (T ) = hζ|eiT (sZ+gqI) e−iT (sZ+gQ) |ζi.
+
+The controller coherence is ℓN
+                             s /2. A fixed Pauli Y readout in the b, a basis has success
+pY = 1/2 + =(ℓN
+              + − ℓ− )/4 for equal priors. The second-order expansion gives
+                   N
+
+                                                                       √
+                                                                ℓs (τ / N )N −→ exp[−g 2 σ 2 τ 2 /2 + isgκτ 2 /2].
+
+                                       1.0
+                                                                                                          64-slot arrival
+        Correct sign, fixed detector
+
+                                                 64 slots
+                                       0.8       Large-size limit
+
+                                       0.6
+
+                                       0.4
+
+                                             0                 1               2            3                4                5            6
+                                                                                    Conformal time × √N
+
+The phase is linear in the coupling. The loss of visibility is quadratic in it. The finite detector supplement derives the
+exact formula, encloses its values by rational arithmetic and gives an optimization at fixed target probability.
+
+The Cost of Listening Across a Horizon                                     /   Working paper                                29 December 2026     7
+
+[[page 8]]
+DISTINCTIONS      /   GRAVITY                                                           07   FINITE EXAMPLE
+
+Reading beyond a metric horizon
+           √
+Take T = 3/ N , α = B = ρ0 = 1 in the chosen units. The table uses the complete two-branch
+Hamiltonian of §6. It prices the phase in the controller before extraction. An independent
+readout device would add to those numbers.
+
+                         Slots           T        η∞   Proper time      Correct sign
+
+                            64   .37500      1.18101          .72833           .86446
+                        1,024    .09375       .51045          .34382           .87592
+                        4,096    .04688       .35457          .23538           .87634
+                       65,536    .01172       .17506          .11278           .87647
+
+The separation is d = 0.4636476 . . .. Durations use the same evolving geometry in both branches. The last two
+rows have a phase signal before the remaining angular reach runs out.
+
+A finite margin without relying on quadrature
+At N = 65,536, 9 < a0 < 10. By inversion z 7→ 1/z the whole duration is twice the future
+integral. Completing the square in z 2 bounds that duration by
+                                       √
+                                      2 3
+                                p                < 0.386 < d.
+                               9 1 − 9/(4 · 94 )
+             p
+Also η∞ ≥      3/2/10 > T . The exact probability lies between 0.876465870005 and
+                                              p
+0.876465870006. The certificate uses r =         1 + g 2 /4 = 13/12 to reduce the one-slot
+exponential to sines and cosines with rational arguments, then interval powers.
+
+The remaining issue
+An external Y measurement at exactly the right time can conceal a clock, a phase standard
+and a mechanism to store the answer. An invariant measurement with no timing resource
+cannot simply select this instant. We now give an independent construction which writes two
+output records autonomously. The numerical success above is not assigned to that different
+device.
+
+The Cost of Listening Across a Horizon   /   Working paper                           29 December 2026       8
+
+[[page 9]]
+DISTINCTIONS      /   GRAVITY                                         08   MAIN CONSTRUCTION
+
+Two copies with no timed intervention
+Theorem 2. For any prescribed error ϵ > 0 there is a fixed finite controller and a family
+of positive time-independent conformal generators on N identical slots. Their microscopic
+generators pass exact half replacement. At fixed positive α, B, ρ0 , both output bits store the
+chosen sign with joint success at least 1 − ϵ throughout
+                                              √            √
+                                         5π/(6 N ) ≤ η ≤ π/ N
+
+for all sufficiently large N , although η∞ < d. The receiver, its contact and clock are included
+in E = CN . The direction is the only initial change. The complete state during the reading
+is close to a free moving word, original reference, evolved clock and definite classical outputs
+in vector norm.
+
+The idea
+The motion changes the mean mismatch slightly. An initial fluctuation in the mismatch can
+be just as large as the effect being sought. Couple for an interval, reverse the sign and couple
+for the same integrated strength. The initial fluctuation cancels. Motion changes what the
+second interval sees, leaving a relative phase. An internal counter performs both operations
+and copies the answer after the second interval.
+
+What is prepared
+The sender and reference letters are the powers in §2. They are independent between slots
+and contain Bell correlations within each letter. A single shared pilot starts with the desired
+                                           √
+sign. The receiving coin is in (|bi + |ai)/ 2, two output bits are blank, m clock spins are
+in |0i, a binary auxiliary label is zero and one number qubit per slot is zero. No delocalized
+excitation, correlated clock hand, or outcome is supplied.
+
+  The receiver has a finite, specified holding interval. The construction uses given letter
+  preparation and a designed collective control of the clock. It proves autonomous operation
+  over the interval, without claiming spontaneous formation of the entire equipment or
+  unlimited permanent storage.
+
+The Cost of Listening Across a Horizon   /   Working paper                 29 December 2026    9
+
+[[page 10]]
+DISTINCTIONS      /   GRAVITY                                                      09   THE INTERNAL CLOCK
+
+Obtaining the faster clock from blanks
+             √                                     Pm                         −1
+                                                                                   P
+Write u =        N η for analysis. Put Pc =           ℓ=1 Xℓ /2 and A = m              ℓ |1ih1|ℓ for the clock
+                                                                             P                        †
+drive and occupied fraction. On the slot number qubits let J+ =                    i |1ih0|i , J− = J+ . Using
+an auxiliary label p put
+
+                             Lc = |1ih0|p J+ + |0ih1|p J− ,       H c = Pc L c .
+                                             P
+The pair |0ip |0N i, |1ip WN with WN = N −1/2 i |0 . . . 1i . . . 0i is invariant. On this pair
+     √
+Lc = N X. Thus in u-time the clock runs with the two generator signs ±Pc . Both give
+exactly the same occupation law,
+
+                                    mA ∼ Binomial(m, sin2 (u/2))
+
+on the freely evolving clock. The two signs label orthogonal components. One need never
+select a component. The actual coupled device is controlled by A, not by an imposed u.
+
+A useful norm estimate including the endpoints
+                                           √                                √       √
+For 0 ≤ u ≤ π let ϑ(A) = 2 arcsin A. The two unit vectors ( 1 − A, A) and
+(cos(u/2), sin(u/2)) have chord length at least |ϑ(A) − u|/π. The expected squared chord is
+at most 1/m. Indeed bound each square-root difference squared by the squared probability
+difference divided by the corresponding true probability, then use the binomial variance. The
+endpoints are deterministic. For Lipschitz f and the free clock vector cu ,
+                                                                    √
+                                k(f (ϑ(A)) − f (u))cu k ≤ π Lip(f )/ m.
+                      √
+The matrix element N is generated by N fixed transitions. The full operator, including states never occupied,
+has a larger energy range and is priced accordingly.
+
+The Cost of Listening Across a Horizon   /   Working paper                           29 December 2026      10
+
+[[page 11]]
+DISTINCTIONS                                     /   GRAVITY                                                                                 10   ECHO
+
+A signed comparison that erases the noise
+Put h = π/3 and choose a function of the clock angle,
+                                  
+                                  
+                                    sin2 (3u),   0 ≤ u ≤ h,
+                                  
+                                  
+                           f (u) = − sin2 (3u), h ≤ u ≤ 2h,
+                                  
+                                  
+                                  
+                                  0,             2h ≤ u ≤ π.
+                                                                      Ru                                 Ru
+It is 3-Lipschitz. Set F (u) =                                        0
+                                                                           f (v) dv and G(u) =            0
+                                                                                                               vf (v) dv. For u ≥ 2h, F = 0 and
+G = −h2 /2. On the entire interval |F | ≤ h/2. Choose λ = π/(κh2 ).
+     Clock fraction and coupling
+
+                                    1.0                                              Clock fraction
+
+                                    0.5
+
+                                    0.0
+
+                                   −0.5
+                                              The second pulse reverses                                                               Read
+                                              the first comparison.
+                                   −1.0
+                                          0                                    π/3                               2π/3        5π/6                 π
+                                                                                        Internal clock angle
+
+The two lobes are the values the freely evolving clock is designed to produce. The matrix in the actual device is a
+fixed function of the occupation operator.
+
+The full Hamiltonian before copying
+For Π = |aiha| take
+
+            Hs = CN I + sJ + Pc Lc + λΠf (ϑ(A))(M − N qI),                                                     C = 1 + m/2 + λ + r,     r ≥ 0.
+
+The constant r is any additional conformally scaled inventory charge per slot. Every summand
+in the decomposition into slots is positive after inclusion of its scalar C. The three nonscalar
+norms per term are bounded by 1, m/2, λ. The mean is exactly E = CN . Its variance is
+N (1 + m/4) since the clock starts at zero and the comparison term annihilates the input. The
+two signs again have identical full spectra in the prepared states by the antiunitary of §6. All
+controls are independent of N at fixed m.
+
+The Cost of Listening Across a Horizon                                     /    Working paper                              29 December 2026           11
+
+[[page 12]]
+DISTINCTIONS      /   GRAVITY                                                        11    OPERATOR ESTIMATE
+
+What the moving record actually does
+Work in the interaction picture of the scalar, free sender and free clock. The u-time interaction
+on the active branch is the free conjugate of the clock mask times λDs (u), with
+                                  √              √
+                         eisJu/ N M e−isJu/ N − N qI                                 √
+                Ds (u) =             √               ,               XN = (M − N qI)/ N .
+                                       N
+Write Cs = is[J, M ]/N . For one slot k[Z, Q]k ≤ 1 by the swap formula, and k[Z, [Z, Q]]k ≤ 2.
+Distinct slots commute. Taylor’s theorem therefore gives
+                                                                 √
+                                      kDs (u) − XN − uCs k ≤ u2 / N .
+
+On the initial letters ξ = (w ⊗ v)N the mean of Cs is −sκ and its standard deviation is at
+       √
+most 1/ N . The first fluctuation cannot be dropped, since kXN ξk = σ at every size.
+
+A trial vector retaining the whole fluctuation
+On the active branch leave the clock alone in this picture and use
+
+                                 ϕs (u) = exp[−iλ(F (u)XN − sκG(u))]ξ.
+                                                                         √
+The generator of this vector is λf (u)(XN − sκu). Since k[Cs , XN ]k ≤ 2/ N , integrating the
+derivative under conjugation gives
+
+                                                     1 + 2λ|F (u)|  1 + λh
+                               k(Cs + sκ)ϕs k ≤          √         ≤ √     .
+                                                           N           N
+Consequently the error of the letter generator on the trial vector, before multiplying by the
+clock mask, is at most
+                                                                     √
+                            k(Ds − XN + sκu)ϕs k ≤ [u(1 + λh) + u2 ]/ N .
+
+All estimates are on actual vectors of the joint experiment. A large operator norm on an atypical letter pattern is
+allowed. No stochastic input or classical time profile has been substituted into the apparatus.
+
+The Cost of Listening Across a Horizon   /   Working paper                             29 December 2026         12
+
+[[page 13]]
+DISTINCTIONS      /   GRAVITY                                          12   HOLDING THE ANSWER
+
+Two flags in a single constant generator
+Split the residual of the trial state into the actual mask times the letter error, and the mask
+error times XN − sκu. The mask has norm at most one. Since XN commutes with the trial
+phase, k(XN − sκu)ϕs k ≤ σ + κu. Integrate §§9 and 11 against the exact unitary propagator
+up to at most π. The resulting vector norm bound is
+
+                         3πλ         κπ 2     λ    (1 + λh)π 2 π 3
+                   e0 = √      πσ +         +√                +      .
+                           m          2        N        2       3
+
+On the plateau the letter fluctuation cancels and the active phase is −is. Thus the receiving
+                                    √
+coin is close to χs = (|bi − is|ai)/ 2, a pair of orthogonal states.
+
+Recording without a switching command
+Choose a unitary V with V |χs , 00i = |χs , bs bs i for the two distinct bit values bs . Extend Hs
+by two blank bits. Conjugate it once in the design by W equal to V when A ≥ 7/8, and
+identity otherwise. The input is fixed by W , so the resulting evolution is W e−iHs η on that
+input. This changes no spectral price, positivity or one-slot replacement property. Only the
+clock transitions across the threshold need carry the copying gate. In 5π/6 ≤ u ≤ π, the
+probability of missing the threshold on the free clock is bounded by its variance divided by
+b2 , where b = sin2 (5π/12) − 7/8 > 0. Replacing the controlled copy on the ideal state by a
+                                √
+definite copy costs at most 1/(b m) in norm. Both outputs are therefore jointly correct with
+probability at least
+                                                           √
+                                             1 − (e0 + 1/(b m))2 .
+
+Choose m first and N second. Theorem 1 now proves the horizon claim.                            □
+
+The Cost of Listening Across a Horizon   /   Working paper                  29 December 2026   13
+
+[[page 14]]
+DISTINCTIONS      /   GRAVITY                                                   13   FINITE BUDGET
+
+One explicit universe with the clock included
+Take α = B = ρ0 = 1, m = 108 , N = 1014 , r = 1. These are sufficient numbers for
+a conservative analytic bound. We make no claim that a device of this size is practical or
+remotely optimal.
+
+                      Quantity                                Value or bound
+
+                      Full charge coefficient C per slot       50,000,009.162
+                      Launch radius a0                            150,026.36
+                      Address angle d                                0.46365
+                      Remaining angular reach                   1.0703 · 10−5
+                      End of the record interval                3.1416 · 10−7
+                      Proper time at that end                        0.04805
+                      Total vector error bound                      < 0.0215
+                      Both flags correct at any one reading        > 99.95%
+
+The last line is a pointwise guarantee throughout the interval. Continuous monitoring or
+repeated interventions are different experiments. The flag states are produced by the constant
+generator. A further observer reading them would require an account of its own.
+
+How to check the scales
+The finite bound does not require solving an exponentially large matrix. For exam-
+                                                                              p
+ple 150,000 < a0 < 151,000. As in §7, the future integral lies between          3/2/a0 and
+√      p
+  3/(a0 1 − 9/(4a40 )). This already separates the reading, horizon and address with a wide
+margin. The durations in the table use numerical quadrature and a second integration of the
+scale equation.
+
+  The phase has become a pair of actual records. The contact was wired into every compar-
+  ison slot from the beginning. Spatially separate construction of that contact is precisely
+  what the model has not established.
+
+The Cost of Listening Across a Horizon   /   Working paper                29 December 2026      14
+
+[[page 15]]
+DISTINCTIONS      /   GRAVITY                                                              14   WHERE THE COST GOES
+
+What happens when every spare part is charged?
+The clock pays an extensive offset even though the occupied excitation number never exceeds
+one in its carrier. The reference and the two output bits can be degenerate. Allow an
+additional positive scalar charge RN , with the same conformal scaling. Include it in the
+initial density and keep B, α, ρ0 fixed. The time evolution of the registers is unchanged by
+the shift.
+                                                           √
+Corollary. Let EN = CN + RN → ∞. A fixed scaled reading τ / N fits within the future
+whenever EN = o(N 2 ). If EN /N 2 → ∞ it eventually does not fit. At the threshold compare
+                                              1/4                            Z 1
+                                  EN                                √                 dz
+                        τ                             with   I0 =       3α         p           .
+                                N 2 V 0 ρ0                                    0     B + ρ0 z 4
+
+Proof. Multiply the horizon integral by a0 and apply §5. Strict inequalities of the limiting
+constants decide the two cases. At equality use the finite integral.                                               □
+
+Any fixed positive price for every dormant letter, spare bit or copy leaves the conclusion
+intact. A charge growing quadratically is consequential. This criterion applies to this timing
+law. It is not a proof that a quadratic inventory must block all possible listening devices.
+Changing the gaps or the equation of state can change the conclusion.
+
+Two kinds of lifetime
+Under B = 0 a fixed angular window is available near maximum size. The independent
+preparation supplement uses that regime. At fixed positive B the supercritical family has
+only O(N −1/4 ) angular time in its entire history. A preparation requiring constant angular
+duration cannot be appended there. The rapid clock uses a supplied initial state instead.
+
+  Shrinking the available future cannot exclude the demonstrated contact at linear cost. It
+  can exclude a specific way of building it. Combining a slow startup with a fast measure-
+  ment would conceal that difference.
+
+The Cost of Listening Across a Horizon        /     Working paper                               29 December 2026   15
+
+[[page 16]]
+DISTINCTIONS      /   GRAVITY                                             15   A LIMIT ON EARLY READINGS
+
+Why the inverse square appears
+The finite supplement treats an entire detector family with unrestricted internal dimension,
+                                                         X
+                      Hs = N I + sJ + F,           F =       Pj (M ) ⊗ Kj ,    Kj ≥ 0.
+                                                         j
+
+Here Pj projects onto j mismatches. For Kj = K + jD with K, D ≥ 0, take any sequence of
+early readings TN → 0 with receiver trace distance at least δ > 0 in the limit. Then
+                                                    √
+                                                1 − 1 − δ2
+                              lim inf EN TN ≥ p
+                                          2
+                                                             .
+                                               2 (1 − q)/q
+
+No operator norm bound on the electronics is needed. The sign and signal are inaccessible,
+and the initial letters have the product distribution in §2. The bound extends to uniformly
+controlled relative variation of neighboring Kj ’s with a changed constant. The shifted pulse
+of §10 has this property on fixed interior intervals since its contact term including shift is
+uniformly positive there.
+
+The proof mechanism
+The initial count is binomial. Changing the electronics far outside its central interval changes
+early evolution exponentially little. The free J can cross only one count boundary per power,
+so the Dyson tail pays for traversing the omitted interval, independently of the internal
+frequencies. In the retained interval one has a relative commutator bound
+
+                                   |hx, [J, F ]yi| ≤ L kF 1/2 xk kF 1/2 yk.
+
+Compensate the two trajectories by the sender rotation e−2itJ . Only the commutator with the
+electronics remains in the overlap derivative. The relative form bound makes this derivative
+          √
+at most 2 E+ E− sinh(Lt) on the clipped system. Integration gives the inverse square. The
+supplement proves the tail and singular-value estimates, including the case of a kernel.
+
+  This lower bound concerns a channel whose only signal access is the mismatch count.
+  Additional independent wires need a new argument. Sections 6 and 8–12 achieve the time
+  exponent with a linear total charge.
+
+The Cost of Listening Across a Horizon   /   Working paper                        29 December 2026    16
+
+[[page 17]]
+DISTINCTIONS      /   GRAVITY                                                    16   INITIAL CONDITIONS
+
+Did this universe have time to build its records?
+There is a serious catch. The short reading of §13 requires a prepared address. The
+time available to prepare it is itself determined by the gravitating inventory.
+
+Theorem 3. Fix α, B > 0 in the supercritical expanding family and let EN → ∞. Suppose
+the complete microscopic generator KN = HN /N satisfies the branch’s replacement rule
+
+                             DN = KN − UN/2,N KN/2 ,               N kDN k → 0
+
+at dyadic sizes. Here Ur,N averages over uniformly chosen injections of r slots and retains
+the common controller. Define D1 = K1 . Across the entire history the change in expectation
+                      P
+of any mean Y = N −1 i Pi of identical one-slot projections tends to zero, uniformly in the
+initial state.
+                              P
+Proof. Telescope KN =             r≤N Ur,N Dr      over dyadic r. The top term contributes at most
+2N kDN k to the derivative. For r ≤ N/2 write S for a sampled subset and
+                                                X              r X
+                                         LS =         Pi −         Pi .
+                                                             N −r
+                                                i∈S               i∈S
+                                                                   /
+
+In the commutator with an injection supported on S, LS replaces N Y exactly. Counting the
+one- and two-slot inclusion probabilities gives
+
+                                                  rN 2
+                                EL2S =                      Y (I − Y ) ≤ rI.
+                                             (N − r)(N − 1)
+                                                                √
+Cauchy–Schwarz on each input vector bounds the contribution by 2 rkDr k. The sum con-
+                                                                                      −1/4
+verges by the replacement hypothesis. The full conformal lifetime is O(EN                    ) by §5. Inte-
+grating proves the claim.                                                                                □
+
+  Every separable pair has overlap probability at most 1/2 with a fixed Bell state by its
+  Schmidt coefficients and convexity. Reaching mean Bell overlap 1 − o(1) from separable
+  pairs is therefore impossible under these conditions.
+
+The Cost of Listening Across a Horizon   /     Working paper                      29 December 2026      17
+
+[[page 18]]
+DISTINCTIONS      /   GRAVITY                                        17   RELAXING REPLACEMENT
+
+The price of creating the medium
+                     P
+Suppose instead HN = X hX with each term involving at most b slots and any controller,
+   P
+and X khX k ≤ C0 EN . This last condition prices the available interaction strengths relative
+to the actual occupied energy. It need not follow from semiboundedness. For any Y of §16
+we have k[HN , Y ]k ≤ 2bC0 EN /N . Multiplication by the full lifetime in §5 gives
+
+                                                             3/4
+                                         |∆hY i| ≤ C1 bC0 EN /N.
+
+Thus a fixed change at bounded b, C0 requires
+
+                                               EN = Ω(N 4/3 ).
+
+The exponent is attainable for the preparation task
+Use the positive pair generator uN (I + Ylog ) on each slot, where Ylog is Pauli Y on |00i, |11i
+and zero off that subspace. From |00i this rotates into w at π/(4uN ) up to phase. Choose
+uN = cN 1/3 . The mean charge is cN 4/3 , the norm sum twice that, and the remaining duration
+from fixed density is asymptotic to a positive constant times c−1/4 N −1/3 . A large enough fixed
+c fits the preparation into the future. Arbitrary fixed target phases can be set by the transverse
+rotation axis. This achieves the order for making letters alone. Its coefficient depends on size
+and violates the earlier replacement rule. The proper slot frequency at launch, uN /a0 , is now
+of constant order.
+
+  There is a real distinction between having the correlations, making them, and building
+  a device that does both preparation and measurement. Theorem 3 excludes one route
+  to the second task. It does not prohibit sparse observers, different expansion histories,
+  inherited records or ordinary classical product addresses.
+
+The Cost of Listening Across a Horizon   /   Working paper                 29 December 2026    18
+
+[[page 19]]
+DISTINCTIONS      /   GRAVITY                                           18    STRUCTURED GRAVITY
+
+Can the source be less uniform?
+The simplest source distributes the energy of a joint gate uniformly. To challenge that
+choice the local-source supplement builds a nonround example. It specifies two separated
+response profiles, a stress tensor for all states and an exact metric on the two histories.
+The engineering is substantial and worth exposing. On a unit compact three-space (Σ, h)
+choose smooth disjoint density profiles fA , fB of integral one. Split a signed conformal gen-
+erator H = A + L. Suppress rapid matrix oscillations of a candidate endpoint charge A0
+by A = (I + τ 2 ad2H )−1 A0 , where adH X = [H, X]. For DX = i[H, X], A, DA, D2 A have
+norms O(N ) if kA0 k = O(N ) at fixed smoothing time. The smoothed charge still detect-
+s noncommutation. Solve ∆F = fA − fB . Let S[u] be trace free with divergence du and
+P [u] = (uh − S[u])/3. The supplement chooses a deformation of projective space and sym-
+metric profiles satisfying the elliptic compatibility conditions. Put
+
+                       ρb = fA A + fB L,                      j = −∇F DA,
+                       p = P [fA ]A + P [fB ]L + S[F ]D2 A.
+
+Then Db
+      ρ + div j = 0, Dj + div p = 0, and trh p = ρb. Rescaling orthonormal components by
+a−4 preserves spacetime conservation. A sufficiently large, counted positive radiation reserve
+proportional to N enforces the dominant energy condition for all states.
+
+  The tensor is nonlocal. Its pressures depend on an elliptic solve over the slice. It provides
+  a countertest of what conservation and causal energy flux can enforce without a separate
+  locality law.
+
+The Cost of Listening Across a Horizon   /   Working paper                   29 December 2026   19
+
+[[page 20]]
+DISTINCTIONS      /   GRAVITY                                                   19   SOLUTIONS AND LIMITS
+
+Paying for the supporting matter
+Include a second machine with signed generator −H ∗ , where the star means entrywise conju-
+gation, and oppositely conjugated signed stresses. Both copies have positive stock. Share one
+direction bit and conjugate the known preparations. The two states evolve as ψs ⊗ ψs up to
+phase. All signed mean stresses cancel pointwise. The first controller still reads its bit. The
+paid inventory CN remains as radiation. Operator fluctuations need not cancel.
+
+Which geometry solves the equations?
+For the nonround h of the supplement add a nonlinear sigma field given by the identity map
+to a second copy with fixed target metric Fσ = α Ric(h) − λ0 h > 0. Its field equation follows
+by contracted Bianchi and full rank of the spatial differential. Its spatial stress supplies the
+anisotropic part of the Einstein tensor. All components agree for
+                               CN      λ0 2  B 4                          λ0    2B 3
+                      a′2 =          −   a +    a,              a′′ = −      a+    a.
+                              3α Volh 2α     3α                           2α    3α
+The same fixed h, Fσ , α, B work for all sizes. The horizon scaling persists for B > 0 at fixed
+initial radiation density. The field was selected to support this background. A metric variation
+to first order is supplied, without a generally covariant matter action.
+
+A long history that admits assembly
+For a different family take unit round h, B = 0, 0 < λ0 < 2α and just one uniformly charged
+                                                                  p
+device plus this field. The scale factor is a cosine of frequency λ0 /(2α) and amplitude
+p
+  2E/(3λ0 V0 ). Choose λ0 small enough to contain the finite preparation and hold intervals
+of the internal-reading supplement. That device starts with slot blanks, produces the Bell
+letters, drives its own excitation and stores early copies. It has no permanent metric horizon
+between the chosen sites. It demonstrates why the history assumption in §16 matters.
+No partner machine is needed in the round example. The supplement gives the price and errors of the preparation
+route separately from the fast clock in §§8--13.
+
+The Cost of Listening Across a Horizon   /   Working paper                           29 December 2026       20
+
+[[page 21]]
+DISTINCTIONS      /   GRAVITY                                                             20   FOUR READINGS
+
+Where the apparent shortcut lives
+Can two independently operated terminals on opposite sides of a gap account for the charge
+of this interaction? Change a source setting i and a receiver setting j independently. Include
+the rest of the installation in all four energy readings Eij . Form
+
+                                         M = E11 − E10 − E01 + E00 .
+
+Suppose changing the sender disturbs remote integrated density by at most ϵA in absolute
+integral for either receiver setting, and similarly for the receiver with ϵB . Here remote means
+outside the corresponding terminal neighborhood, the two neighborhoods being disjoint. Split
+the spatial integral into the sender neighborhood and its complement and take the mixed
+differences in the favorable order. Then
+
+                                               |M| ≤ 2(ϵA + ϵB ).
+
+The measurement exposes the contact
+In §6 move the incoming angle from 0 to −h1 within a small sender region. At the receiv-
+er change the active population from zero to p. All single-terminal contributions and the
+reference offset cancel. The mixed charge in conformal units is
+                                              gN p
+                                    M=             [sin2 (d + h1 ) − sin2 d].
+                                               2
+Even p = 1/N gives a nonvanishing discrepancy. In the echo experiment replace gp by the
+change of λhΠf (ϑ(A))i. That test requires access to a clock setting while the contact is active.
+These are diagnostic variations, not the two messages themselves.
+
+  In the elementary model the receiver is already comparing against every sender letter. The
+  mixed reading shows that assigning those two knobs to disjoint, independently addressable
+  regions with exactly local energy response is impossible. A real mediator would require
+  its own account.
+The full-product version in the local-source supplement shows that vanishing mixed differences eliminate every
+direct traceless two-terminal term on the tested cut. This alone cannot rule out a later interaction through other
+matter.
+
+The Cost of Listening Across a Horizon    /   Working paper                            29 December 2026        21
+
+[[page 22]]
+DISTINCTIONS      /   GRAVITY                                             21   AN OPERATIONAL CONDITION
+
+Can one clock heat another?
+Use a finite space of dimension D, normalized trace trD and kXk22,D = trD (X † X). A clock
+generator A is the measured energy coupled to a variation of local proper time. We need the
+ability to run controlled comparisons of these time advances. This is an additional physical
+premise.
+
+One calibration state
+For a self-adjoint A choose b > 0 with bkA − trD (A)Ik < 1 and prepare the passive state
+
+                                    ρA = D−1 [I − b(A − trD (A)I)].
+
+For any unitary U , the change of the mean reading is exactly
+                                                           b
+                             WA (U ) = Tr ρA (U † AU − A) = k[A, U ]k22,D .
+                                                           2
+Expand the square and use cyclicity. This is a way of measuring incompatibility through an
+energy change on one specified input. It is unnecessary to postulate a geometric commutator
+algebra. If U = e−itB , where B = B † , then
+
+                                             WA′′ (0) = bk[A, B]k22,D .
+
+For |t| diam(B) ≤ π, diagonalize B and apply 2|x|/π ≤ |eix − 1| ≤ |x| to every spectral
+difference. Thus
+                        4                2WA (e−itB )
+                          k[A, B]k 2
+                                   2,D ≤              ≤ k[A, B]k22,D .
+                       π2                   bt2
+An exact zero at one sufficiently small nonzero duration suffices. The same static identity
+tests an encoder unitary or a binary reflection at a readout port.
+
+  Nonnegative work alone permits every unitary in this test. The proposed condition is
+  zero remote work on the tilted input. If that state cannot be prepared, a small reading
+  on an ordinary blank does not establish this conclusion.
+
+The Cost of Listening Across a Horizon   /    Working paper                        29 December 2026   22
+
+[[page 23]]
+DISTINCTIONS      /   GRAVITY                                                                  22   A SINGLE AVERAGE
+
+Testing many regions without a grid
+Choose k bands separating a sender from a receiver. They can be formed from weighted
+regions of a continuous field. Their measured generators hi must sum to H. There is no
+assumed tensor factor at a band, and we have yet to assume any propagation law. The index
+records the order of nested separating cuts.
+
+A randomized work experiment
+Independently mark each band with probability 1/2. Let A sum the marked generators
+with independent random signs. Let B sum the generators whose own band and immediate
+neighbors are all unmarked, with fresh independent signs. Use a common sufficiently small
+tilt b. Then
+                                               X
+                         EWA′′ (0)/b =                  pij k[hi , hj ]k22,D ,   pij ≥ 1/16.
+                                              |i−j|>1
+
+Indeed a contributing ordered pair needs one specified mark and at most three specified
+absences. Averaging the squares over signs kills every other cross term, including reversed
+pairs. Thus one nonnegative average is zero exactly when disjoint clock advances commute
+at this resolution. Section 21 supplies a finite-duration version. One average can still require
+many preparations and time reversals.
+
+How the comparison is caught
+For the logical letters of §6, test the sender term J against gM |aiha|. The one-slot commutator
+of Z with Q has norm one on the two unlike-index states and vanishes on the other two. Its
+normalized squared trace is 1/2. The different-slot cross terms vanish and the active-controller
+trace contributes another half. Hence
+
+                                         k[J, gM |aiha|]k22,D = g 2 N/4.
+
+A proposed disjoint clock assignment of these terms fails strongly. More generally the endpoint
+split of §18 has nonzero clock commutator whenever [A0 , H] 6= 0, since smoothing multiplies
+each matrix element by a positive number. The uniform assignment in §3 instead lacks the
+required independent terminal controls.
+Signed generators here are relative clock comparisons. Realizing them is stronger than knowing a single, always
+positive global lapse.
+
+The Cost of Listening Across a Horizon    /     Working paper                              29 December 2026       23
+
+[[page 24]]
+DISTINCTIONS      /   GRAVITY                                                               23   PROPAGATION
+
+A speed bound from clock readings
+Index the bands from the encoder to the detector. Suppose the test in §22 gives zero. Let
+the message be a choice between the identity and a unitary U , and the output a Hermitian
+contraction B with binary effect (I + B)/2. Assume
+
+                      [U, B] = 0,        [U, hi ] = 0 (i > 1),      [B, hi ] = 0 (i < k).
+
+These are equal-time port tests. In particular the encoder must leave every remote clock
+energy unchanged in §21. A general effect can be tested via a dilation if its extra systems are
+                                                 P
+included. Write wi = λmax (hi ) − λmin (hi ), W = i wi .
+
+Theorem 4. For the absolute difference ∆ in yes probabilities at time t starting from any
+common state before encoding,
+                                         (               )
+                                      |t|k Y
+                        ∆(t) ≤ min 1,        wi              ≤ min{1, (eW |t|/k 2 )k }.
+                                       k! i
+
+                                                  Pk
+Proof. Write Bi (t) for evolution under            j=i hj , and Bk+1 = B. The difference Di = Bi −Bi+1
+is an integral of i[hi , Bi+1 (s)] conjugated by the i-tail propagator. For i < k, hi commutes
+with Bi+2 (s) since it commutes with its generator and with B. Replace Bi+1 in the integrand
+by Di+1 . Centering each spectrum gives
+                                   Z t
+                     kDi (t)k ≤ wi     kDi+1 (s)k ds,                kDk (t)k ≤ wk t
+                                              0
+
+for t ≥ 0. Only D1 contributes to the probability difference, since U commutes with B2 (t).
+Iterate, then use arithmetic–geometric mean and k! ≥ (k/e)k . Reverse time for negative t. □
+The bound refers to summed spectral ranges in the same time units. Replacing these by the occupied mean energy
+requires another argument.
+
+The Cost of Listening Across a Horizon    /   Working paper                          29 December 2026      24
+
+[[page 25]]
+DISTINCTIONS                       /   GRAVITY                                                                      24   SHARPNESS
+
+A chain that reaches the quadratic scale
+Take k + 1 two-state sites, numbered 0, . . . , k, and define anticommuting Hermitian unitaries
+γj = Z0 · · · Zj−1 Xj . Put
+                                                                               p
+                                   hj = 21 wj (I + iγj−1 γj ),       wj = Ω2    j(k + 1 − j),        1 ≤ j ≤ k.
+
+Each term is positive and acts on just two neighbors because the strings cancel. Use U = Zk ,
+B = X0 , with the band order reversed from §23. Start states 0, . . . , k − 1 in positive Z
+eigenstates and site k in a positive X eigenstate. The equations for γj (t) close with skew
+tridiagonal matrix having upper entries wj . This is the real spin-k/2 rotation. Equivalently
+rotate k two-state vectors through angle Ωt/2 in their real plane. In the symmetric occupation
+                                 p
+basis the raising coefficients are j(k + 1 − j). The corner amplitude is the product of the
+k rotation sines. Only that corner changes sign under encoding, so
+
+                                                             ∆(t) = | sin(Ωt/2)|k .
+                                        Q
+At small time the coefficient is exactly   wj /k!. At perfect transfer t∗ = π/Ω, W t∗ /k 2 →
+                                  p
+π 2 /16 by the Riemann integral of x(1 − x). The exponent two is necessary. The optimal
+constant for general bands remains open.
+                         1.0
+                                  Summed width bound
+    Distinguishability
+
+                         0.8
+                                                                                                 Product
+                         0.6                                                                     bound
+
+                         0.4
+
+                         0.2
+                                                                                                                 Exact chain
+                         0.0
+                            0.0               0.2                0.4                  0.6                  0.8                 1.0
+                                                             Fraction of perfect transfer time
+
+Twenty-four bands. The shaded region is the allowed range from the product of widths. The dashed bound uses
+only their sum and the exact factorial. The comparison uses the familiar engineered spin-transfer profile.
+
+The Cost of Listening Across a Horizon                   /   Working paper                                 29 December 2026          25
+
+[[page 26]]
+DISTINCTIONS      /   GRAVITY                                             25   GRAVITATIONAL BUDGET
+
+When does the energy actually constrain speed?
+Positivity alone does not ensure W = O(kHk). For example on a single-particle line let each
+                                √
+hi project onto (|i − 1i + |ii)/ 2. Distant terms commute and W = k but kHk ≤ 2 by the
+quadratic form. The same particle cannot maximize every separated band at once.
+
+A sufficient physical test
+Assume nonnegative bands, each parity class admitting a state that maximizes all its individ-
+ual energies simultaneously. Then W ≤ 2kHk. More generally require W ≤ CE measured
+against the actual gravitating energy, in a common time convention. Even simultaneous
+preparation needs a further ratio kHk/E. This distinguishes dormant high-energy levels from
+the occupied inventory. On a maximal round slice (§4), suppose that for separation d one
+can test k ≥ a0 d/ℓ ordered bands at fixed proper scale ℓ, with W ≤ CE in conformal units.
+For fixed ∆ ≥ δ > 0, §23 implies
+
+                                               k 2 δ 1/k     d2 δ 1/k
+                                         T ≥             ≥            .
+                                                eCE        3eCαV0 ℓ2
+
+In particular the N −1/2 reading law at fixed angle cannot pass all these clock and capacity
+tests as a0 → ∞. At B = 0 the corresponding lower bound on proper time before π/2 follows
+by applying a0 sin T , when the lower bound on T fits.
+
+  This argument used the whole world’s energy. The bound is quadratic in angle. It has
+  not selected the speed of light. On the expanding fixed-density slices E grows as a40 , and
+  the same calculation alone allows T of order N −1/2 . A smaller, genuinely regional energy
+  account would matter.
+
+The Cost of Listening Across a Horizon   /   Working paper                     29 December 2026   26
+
+[[page 27]]
+DISTINCTIONS      /   GRAVITY                                                   26    A LOCAL BOTTLENECK
+
+One small laboratory can stop the fast readout
+An especially inexpensive test needs only one separator. Let H = HL + h + HR , with
+[HL , HR ] = 0, [U, HR ] = [B, HL ] = [U, B] = 0. Internal interactions on either side may
+be arbitrary. Remove h. Then the output is independent of U at every time. Restoring h
+changes each evolved contraction by at most diam(h)T by Duhamel. Hence
+
+                                             ∆(T ) ≤ diam(h) T.
+
+In a band decomposition one may use any band as h. The other two pieces commute by the
+work test.
+
+What a bounded apparatus would imply
+At launch let the separator fit in a proper region of volume Vc , mean density at most ρc , with
+its proper spectral range bounded by Cc ρc Vc . If these constants are independent of N , then
+its conformal range is at most a0 Cc ρc Vc . At the fast readout on §5’s family with E = CN ,
+                                   √
+                              ∆(τ / N ) ≤ Cc ρc Vc τ (C/(V0 ρ0 ))1/4 N −1/4 .
+
+It tends to zero. In particular, a detector with order-one advantage must evade at least one
+of the stated conditions. Spatial concentration of a clock term does not follow from a bound
+on average density. Conversely, a small mean does not exclude a nearly empty but very wide
+spectral band.
+
+A conditional linear scale
+If a length L can be covered by k ≥ L/ℓ clock bands each of proper range at most w∗ , §23
+gives a0 T ≥ Lδ 1/k /(eℓw∗ ). This is linear in distance, with a speed fixed by a local frequency
+and range. It leaves open why different types of matter should share exactly one speed.
+The conclusions concern one common conformal generator. Equating an instantaneous proper range to a time-
+integrated budget in a general varying spacetime would require an additional evolution estimate.
+
+The Cost of Listening Across a Horizon   /   Working paper                           29 December 2026   27
+
+[[page 28]]
+DISTINCTIONS       /   GRAVITY                                                                  27   PRECISION
+
+If the remote heating is small
+                                                                                                     Q
+Use t ≥ 0, keep the port tests exact and put ϵ2 = EWA′′ (0)/b in §22. Let pk = tk                        i wi /k!.
+Denote by X the Hermitian difference of the encoded and unencoded evolved yes effects. Then
+there is a split
+                                                                             √         √
+                       X = X0 + R,        kX0 k ≤ pk ,             kRk2,D ≤ 4 k ϵ t2 e2 W t .
+
+Proof. In the recursion of §23 the extra term at level i has integrand i[hi , Bi+2 (s)]. Commuting
+hi back through that later evolution bounds its normalized Hilbert–Schmidt norm by
+                                              X                           √
+                                         2s           k[hi , hj ]k2,D ≤ 8s k ϵ
+                                              j≥i+2
+
+                                                                                    √
+by the exact endpoint condition and §22. Upon one integration this costs at most 4t2 k ϵ.
+Propagate each error through the earlier integrals. Both norms are unitarily invariant, and
+commutation costs at most the diameter. The sum of amplification factors is bounded by
+
+                                  X
+                                  k−1 r Y
+                                     t
+                                        r                  X (W t)r           √
+                                                  wj ≤                    ≤ e2 W t ,
+                                  r=0
+                                         r! j=1            r≥0
+                                                                  (r!)2
+
+since the sum of products over distinct indices is at most W r /r!. The ideal term retains its
+operator bound, and taking half the difference across U does not increase either bound.                        □
+
+The price of extrapolating to an organized state
+For any input density matrix ρ,
+                                                            p
+                                   | Tr ρX| ≤ pk +               D Tr ρ2 kRk2,D .
+
+Dimension matters. Exact zero on the specified passive probes is decisive, while approximate
+zero may be consistent with order-one signalling on a highly organized subspace. The square-
+root amplification and exponential factor are sufficient estimates, with no claim of optimality.
+
+The Cost of Listening Across a Horizon    /     Working paper                            29 December 2026      28
+
+[[page 29]]
+DISTINCTIONS      /   GRAVITY                                                        28   ORGANIZATION
+
+How a working observer can evade an audit
+For a sharper interpretation let Π project onto |R| > γ in §27. Then trD Π ≤ kRk22,D /γ 2 .
+Since kXk ≤ 1,
+                                  | Tr ρX| ≤ pk + γ + (1 + pk ) Tr(ρΠ).
+
+Even if the projection is tiny under the calibration ensemble, it can contain almost all of the
+material’s working states.
+
+An explicit example from the Common World branch
+Give the apparatus n independent authorization bits. Let its disputed contact operate only
+when their mean spin exceeds r0 > 0. A tracial test gives that sector weight exp[−nI(r0 ) +
+o(n)] with
+                           I(r) = 21 [(1 + r) log(1 + r) + (1 − r) log(1 − r)].
+
+This follows from the upper binomial coefficient at the threshold and at most n + 1 terms.
+The all-up register behaves exactly like the original device. A hard threshold is already
+a counterexample to naive extrapolation. Memo CVI describes a smooth implementation
+compatible with the branch’s approximate replacement test.
+
+The threshold from the other direction
+Use a tracial remainder and independent bits polarized to r. On a typical string the log
+likelihood relative to tracial, divided by n, converges to I(r) by the law of large numbers. For
+any positive contraction of tracial mean at most e−nλ+o(n) , its expectation in this organized
+state tends to zero if I(r) < λ. Bound the typical contribution by en(I(r)+δ) times the tracial
+expectation and the rest by the tail probability. A threshold between r(λ) and r proves the
+converse for I(r) > λ, where I(r(λ)) = λ.
+
+  The same binary rate function arose when certifying a record’s weight. Here it measures
+  the fraction of hardware states on which a new interaction can hide. It does not follow
+  that actual physical detectors possess these additional bits.
+
+The Cost of Listening Across a Horizon   /   Working paper                        29 December 2026   29
+
+[[page 30]]
+DISTINCTIONS      /   GRAVITY                                               29   LIMITS OF CLOCK TESTS
+
+Why exact refinement would stop all motion
+An attractive shortcut is to demand the tests of §23 at every resolution all the way down to
+zero band thickness. In a fixed finite quantum machine this is too strong.
+
+A fixed pair of ports
+Hold H, U, B fixed and assume arbitrarily large k are possible. For any r choose k > r.
+The first r nested commutators of B with H commute with U . Indeed at depth zero only
+hk can contribute at the next step. At each step the set of possible indices expands by at
+most one toward the encoder, by the Jacobi identity and the band tests. The same argument
+covers r = 0. Thus [U, eitH Be−itH ] = 0 for all t by norm convergence for bounded H, even if
+the individual widths diverge under refinement. More generally a finite machine with a signal
+identically zero on an open time interval and fixed time-independent dynamics has that signal
+zero forever by analyticity. A continuum front needs a different limit or a different class of
+evolutions.
+
+Timing an invariant measurement
+At a prescribed cut, use a fresh independent bank of charge F ≥ 0, in the same state at either
+cut. A fixed verdict commuting with H + F has gain
+                                                               p
+                                 |p(T ) − p(0)| ≤ min{T σF ,    2T hF i}.
+
+Move the time translation to the bank with reversed sign. Purify it and integrate the centered
+speed, or use |1 − eix |2 ≤ 2|x|. The finite supplement builds a 512-level bank of mean 511/24
+for §7’s 64 slots. A single calibrated effect gives chance at zero and 0.80318683 success at 3/8.
+It assumes access to global energy projectors.
+
+  Requiring an encoder itself to commute with the complete generator and the initial verdict
+  would also prevent all signalling. Equality of mean energy for a particular input is a much
+  weaker condition.
+
+The Cost of Listening Across a Horizon   /   Working paper                       29 December 2026   30
+
+[[page 31]]
+DISTINCTIONS      /   GRAVITY                                                  30   FRESH MATTER
+
+The loophole in the preparation bound
+A universe can run out of time to make strong records in most slots, yet have time to
+make one excellent record across all its slots.
+
+Theorem 3 rules out a macroscopic change in a frequency. It leaves room for a change of
+order N −1/4 per letter. There is a useful coincidence of powers here. We first derive the fastest
+possible readout in a class which includes private clocks and arbitrary internal feedback. Then
+we put a reader reaching that scale back into the expanding world.
+
+Two laboratories sharing initially blank matter
+Use N matter sites in a product vector Ω. There are two private controllers, Alice’s and
+Bob’s. Their initial state can be entangled with each other, independently of the matter.
+Alice makes a choice by a local trace-preserving operation. Each lab has arbitrary private
+dynamics, including clocks, ancillas and memory. There is no direct channel between labs.
+Matter evolves under a common H0 (t) acting on matter alone. Either lab can touch any
+matter sites through terms of VA (t) or VB (t), with each term acting on only one lab. The
+terms of H0 and the combined contacts separately have order at most k in matter and sum
+of norms at most J per matter site. All dimensions are finite. Assume piecewise continuous
+dynamics. No distances, graph degree or bounds on private drives are required.
+
+What the blank must do
+For every contact term on sites Y require
+
+                                             VY (t)(|ΩY i ⊗ Ilab ) = 0.
+
+A purely private action on the blank can be subtracted into the private drive. This condition
+excludes a port that can write directly into empty matter. It allows strong comparison once
+something has been prepared there.
+
+  The laboratories, hardware and allowed contacts are given. The product assumption con-
+  cerns initial states. A prepared interaction network can itself carry considerable structure.
+
+The Cost of Listening Across a Horizon   /    Working paper               29 December 2026     31
+
+[[page 32]]
+DISTINCTIONS       /   GRAVITY                                                            31   THE FOURTH ROOT
+
+A speed limit with two private controllers
+Theorem 5. Let ∆B (t) be the largest probability difference Bob can observe for two choices
+by Alice, with elapsed time measured from the blank. For 2kJt ≤ 1/2,
+                                                             √
+                                       ∆B (t) ≤ min{1, 12kJ 2 N t2 }.
+
+Proof. Move only the matter to the interaction picture of H0 . Compress each transformed
+contact onto Ω, obtaining two effective private drives. These may be large but still act on
+separate laboratories. Under this trial dynamics the matter stays in Ω and Bob’s marginal is
+independent of Alice’s choice. Use purifications, retaining local environments. Expand each
+transformed contact in ordered commutators with H0 . Since the free evolution acts only on
+matter, terms of grade p involve at most k(p + 1) matter sites. Before time integration the
+maximal sum of norms incident on a given site obeys
+
+                                     S0 ≤ J,          Sp+1 ≤ 2Jk(p + 2)Sp .
+
+For a site already present, sum all new free terms meeting the old support, paying Jk(p + 1).
+For a site in the new term, sum that term first and then the old terms meeting any of its at
+most k sites, paying Jk. The commutator costs two. Integrating the simplex, the sum for
+p ≥ 1 is bounded by
+                                           X
+                                       J         (p + 1)(2kJt)p ≤ 12kJ 2 t.
+                                           p≥1
+
+Subtract the blank compression term by term and apply to the trial vector. Grade zero
+vanishes. The other vectors have norm at most the original term norm, and are orthogonal
+for disjoint matter supports because each leaves an excitation on its own set. This remains
+true with shared quantum states of the controllers. Sum squared incident totals over sites to
+bound the squared residual by N (12kJ 2 t)2 . Integrating the norm and adding the two histories
+proves the result.                                                                                                □
+A choice at an intermediate time is allowed. Dilate it into a private operation. A common jump in the exact and trial
+histories does not enlarge their separation.
+
+The Cost of Listening Across a Horizon     /     Working paper                           29 December 2026         32
+
+[[page 33]]
+DISTINCTIONS      /   GRAVITY                                          32   AN EXACT SCALE MATCH
+
+The clock and the horizon shrink together
+Theorem 6. Fix α = B = ρ0 = 1 in §5. For each ϵ > 0, there are fixed finite components,
+constants C, D > 0, and positive time-independent generators of charge CN in the prepared
+state. They obey exact replacement at orders one and two. Write
+                                 √             Z 1
+                                                      dz
+                       1/4
+                n = N , D = 3(V0 /C)       1/4
+                                                   √        ,  v = nt/D.
+                                                0    1 + z4
+
+Here t = η is conformal time, so v∞ = 1 + OC (n−2 ) by §5. Start every qubit in a separate
+pure state, including the blank matter, controls and flags. For all sufficiently large N either
+experiment works.
+
+Autonomous launch
+Give Alice a sign at launch. Without further input, at any one v ∈ [.94, .99] two flags of Bob
+agree with it with joint probability at least 1 − ϵ. The private clocks never interact directly.
+The contacts annihilate blank matter as in §30. This attains the time exponent of Theorem
+5.
+
+Late intervention
+Give Alice a neutral pilot until any v ∈ [.76, .78]. Change only that pilot to either sign. All
+prior preparations agree and both choices leave the mean charge exactly unchanged. The same
+conclusion holds on the same interval. No timed control of the receiver or of the interaction
+is supplied. In this version the intervention is the external message input.
+
+A conditional geometric statement
+With the local address identification of §39, the endpoints at the late choice have separated
+by more than twice the remaining angular reach of light. Both addresses move at less than
+unit speed on the experiment. The message is read with the same gravitational solution for
+either choice.
+
+     Here the endpoint separation shrinks in angular units and stays finite in proper units. It
+     is a different family of addresses from §2. No correlation is supplied in the initial state.
+     The Hamiltonian still has a comparison across addresses built into it.
+
+The Cost of Listening Across a Horizon   /   Working paper                  29 December 2026    33
+
+[[page 34]]
+DISTINCTIONS      /    GRAVITY                                                            33   WEAK LETTERS
+
+What a blank pair can do in a short time
+For each of two installations take two tracks r = ±1 in each slot. Each track has logical
+letters S, R, both initially zero, with logical basis |00i, |11i. Pauli matrices in this part act on
+logical letters. Extend them by invariant blocks if desired. The common bare drive and the
+comparison in one track are
+
+                       hr = gXS + rgYR ,         Qr = (I − SwapS,R )/2,        g = 1/2.
+
+Each installation’s pointer is initially the equal superposition of tracks. Until readout its
+                                                               P
+branch r adds κQr in just that track of every slot. Put Mr = i Qri in one installation. The
+constants j, κ > 0 here are independent of the symbols of §2.
+
+An ideal schedule only for the proof
+Set A = .80D, L = .92D. From t = A/n the first installation adds sj(ZS − I) in both tracks
+per slot, the second the opposite, with s = ±1. At L/n replace the comparison on each
+installation by κ(M+ + M− )/2, independent of the pointer. It then retains its reduced state.
+Sections 36–38 implement both changes by private clocks.
+
+The one-track calculation
+Until the second change let ur be the free-to-active overlap, with the free state in the bra and
+the comparison present only in the ket. At t ≤ L/n the free excited-to-ground ratios are
+
+                      zS = −igt + sjg(t2 − A2 /n2 )+ + Oj (t3 ),      zR = rgt + O(t3 ).
+
+Indeed the sender ratio solves ż = −ig(1 − z 2 ) + 2isj z 1t>A/n . Thus the free comparison
+probability, from the squared determinant divided by twice the normalizing factors, is
+
+                               qr = g 2 t2 − srjg 2 t(t2 − A2 /n2 )+ + Oj (t4 ).
+
+The response depends on the orientation of a weak amplitude. The leading, much larger probability is common to
+both tracks.
+
+The Cost of Listening Across a Horizon   /   Working paper                          29 December 2026       34
+
+[[page 35]]
+DISTINCTIONS      /   GRAVITY                                                                   34    INTERFERENCE
+
+Adding the weak comparisons coherently
+Write Q(t) for one comparison in the free frame of its track. On its logical vacuum ξ, Q(t)ξ =
+tbr + Oj (t2 ) with br = −iQr hr ξ and kbr k = g. The command annihilates ξ. The two end
+factors in the ordered second term therefore give g 2 tu + Oj (n−3 ) for u < t ≤ L/n. For every
+higher term the two end factors still cost Oj (n−2 ), while intermediate factors have norm at
+most one. The ordered volumes sum to Oj (n−3 ) starting at order three. Thus at L/n
+                                         Z L/n
+                       log ur = −iκ              qr (t) dt − κ2 g 2 L4 /(8n4 ) + Oj,κ (n−5 ).
+                                          0
+
+The first-order term is Oj (n−3 ), so squaring it in the logarithm is harmless. In the first
+installation the off-diagonal element of the pointer, multiplied by two, is
+
+                                                   V = e−κ g L /4 ,
+                                                             2 2   4
+                [u+ u− ]N −→ V eisϕ ,                                    ϕ = 12 κjg 2 (L2 − A2 )2 .
+
+Take C = 6j, κ = π/[jg 2 (L2 − A2 )2 ]. Since D ∝ j −1/4 , this κ is constant. Now ϕ = π/2,
+and 1 − V = O(j −1 ). The two signs have asymptotically opposite Y readings with success
+(1 + V )/2 for each. Copy the positive imaginary part as the positive sign, accounting for the
+convention on Y .
+
+  The common phase grows like n. It cancels between the two branches. A fourth-order
+  phase and a fourth-order loss of visibility survive. Dropping the second ordered term
+  would predict perfect fidelity at fixed j, which is incorrect.
+
+The Cost of Listening Across a Horizon    /   Working paper                              29 December 2026       35
+
+[[page 36]]
+DISTINCTIONS                           /   GRAVITY                                                     35     WHAT THE METRIC SEES
+
+The size of the remaining gap
+                                                                               Separation
+  Angle in units of D / n
+
+                            0.6
+                                                                               Twice the remaining
+                                                                                  reach of light
+                            0.4                                                                                     Both
+                                                                                                                    flags
+
+                            0.2
+                                     Late choice
+
+                            0.0
+                              0.68                   0.76        0.80                0.86              0.92                  1.00
+                                                            Fraction of the available conformal time
+
+Leading large-N angles. The dashed lines mark the onset of the command and the end of the differential compari-
+son in the ideal schedule. The shaded intervals mark admissible times for the late choice and the readout.
+                                         √
+The leading separation in units D/n is v/ 2 by §39. At the earliest choice it is 0.5374, whereas
+the total distance two light signals starting at the endpoints can close in the entire remaining
+future is 0.48 + o(1). The gap increases throughout the input window. This comparison uses
+the full future, even if neither apparatus survives until its end.
+
+Numerical check before adding clocks
+The ideal schedule can be evaluated without simulating the archive. Multiply two four-
+dimensional exponentials for each branch, then take powers of the overlaps. Here are equal-
+prior successes for the signed Y test, with n = 103 corresponding to N = 1012 .
+
+                                                            j             D       n = 103     n→∞
+
+                                                        100         0.575036     0.514176   0.514175
+                                                      1,000         0.323366     0.850152   0.850127
+                                                     10,000         0.181842     0.982460   0.982498
+
+Numerical values shown to six decimals. The finite coherences for opposite commands need not be exact conju-
+gates. The code evaluates both. These entries test the interference formula only. The bounds for the complete
+apparatus take j sufficiently large first, then N sufficiently large depending on j .
+
+The Cost of Listening Across a Horizon                          /    Working paper                            29 December 2026      36
+
+[[page 37]]
+DISTINCTIONS      /   GRAVITY                                      36   AN INTERNAL FOURTH-ROOT CLOCK
+
+Making a slow hand out of two fast drives
+Each laboratory has its own clock. Use the construction Pc , Lc of §9 with m = dj 5/4 e clock
+spins. Denote the i-th term of Lc by li . Give it a fresh bank of N auxiliary spins, initially
+zero. Take the fixed clock Hamiltonian
+                                      P                                 √              p
+                    ω X aux      X      b̸=i Yb
+                                               aux
+                                                                            2πm         2π/m
+          Hhand = −     Xi + βPc   li              ,               ω=           ,   β=       .
+                    2 i          i
+                                       N   −  1                             D            D
+
+The spectator average leaves out i for exact sampling consistency. After division by N this
+is an average over singletons and ordered distinct pairs, unchanged by sampling any retained
+set of size at least two.
+
+A trial state and its error
+Let the auxiliary spins rotate freely, with mean Y = sin(ωt). In the other clock term use
+instead ωt. On the invariant pair of §9 the integrated angle is now
+                                              √
+                                             β N ωt2 /2 = πv 2 .
+
+Both signs of the rotation give binomial occupation with parameter p(v) = sin2 (πv 2 /2). The
+actual average over all auxiliary spins differs from ωt in vector norm on the free state by at
+                                                  √
+most N −1/2 + |ωt|3 /6. It multiplies Lc , of norm N on this pair. Leaving out i costs at most
+2/N per term in operator norm. Thus the instantaneous residual is at most
+                                                   √
+                                         β(m/2) 3 + N |ωt|3 /6 .
+
+Integrated up to D/n this is Oj (n−1 ). We insert this trial state directly into the joint equation,
+avoiding multiplication of its error by the large contact norm.
+
+  The rotations start at zero. The first supplies a growing mean. Integrating that mean in
+  the second produces a hand whose angle grows quadratically in elapsed time. No external
+  pulse sets the rate.
+
+The Cost of Listening Across a Horizon   /   Working paper                          29 December 2026   37
+
+[[page 38]]
+DISTINCTIONS      /   GRAVITY                                                    37    COMPLETE GENERATOR
+
+Two independent clocks and one source
+Let Fx project onto occupied clock fraction at least p(x) in the indicated clock. Use a three-
+                                                     P
+state pilot Zp with eigenvalues 0, ±1. Define Ob = i,r (ZS,bir − I) in installation b = 1, 2.
+Add the command
+                                                   A
+                                             jZp F.80 (O1 − O2 ).
+
+For each installation use its own pointer Zptr with eigenvalues r. The actual comparison is
+                              κ
+                                 M+ + M− + Zptr (I − F.92
+                                                       B
+                                                          )(M+ − M− ) .
+                              2
+Its blocks are κMr or the positive average. Keeping the common term on throughout is
+important. It eliminates a large, unnecessary clock disturbance.
+
+Counting the expense
+Sum both clocks, both comparisons, the command, all bare drives and 6jN I. The possible
+negative part per slot is bounded by
+
+                            4j + 8g + ω + βm = 4j + O(1) + O(j 7/8 ) < 6j
+
+for large j. Here each Ob lies in [−4N, 0]. All omitted mean terms vanish initially, so E = 6jN
+exactly. Site averages and the clock pair averages pass exact replacement for retained sizes at
+least two. The choice of C has thus paid for the clocks used to measure the shorter lifetime
+it implies.
+
+Writing the output
+Conjugate the entire sum by W , a copy in the first pointer’s Y basis onto two zero flags
+       B
+when F.92 = 1, identity otherwise. As in §12 the initial vector is fixed. Above the threshold
+the comparison is independent of the pointer. Only the read clock’s transitions across the
+threshold need change. This conjugation preserves the price and replacement rule.
+Clock hardware belongs to the corresponding private lab in §30. The two installations are not two labs. Alice op-
+erates the pilot across both, while Bob holds both pointers. Only the letters are the shared matter. Each shared
+contact has finite per-site cost at fixed j and annihilates the blank.
+
+The Cost of Listening Across a Horizon   /   Working paper                            29 December 2026        38
+
+[[page 39]]
+DISTINCTIONS       /   GRAVITY                                                               38   ERROR ESTIMATES
+
+What it costs to replace the schedule
+Use the trial clocks of §36 and the actual ideal-schedule letter and pointer state ψ of §33,
+undoing W . For x = .80, .92 the norm of the error replacing the step 1v≥x by Fx on the trial
+clock is at most
+                                                                |p(v) − p(x)|
+                              e−mcx (v−x) ,
+                                    2      2
+                                                    cx = min                  > 0,
+                                                          0≤v≤1    |v − x|
+extending at x by p′ (x). This is the square root of the binomial tail bound, obtained by the
+exponential moment method with centered log moment at most u2 /8. Its integral in v is
+O(m−1/2 ).
+
+Why two cancellations are necessary
+Condition on the pointer branches in the trial state. Within each branch all tracks factorize.
+                                                       √
+On one track the norm outside the blank is at most 2gt, since only the bare generator
+                                                                         √
+connects it. Comparing to a track without the swap costs at most κgt2 / 2 in vector norm
+by integration. A sender excitation probability therefore changes by at most 2κg 2 t3 . Without
+swap the opposite commands have exactly equal excitation probabilities by ZS times complex
+conjugation. Centering about this common value gives
+                                                      √
+                                   k(O1 − O2 )ψk = O(g N t + κg 2 N t3 ).
+
+Indeed the conditional variances add, and each is O(g 2 t2 ). For M+ − M− compare with tracks
+having neither command nor swap. The identical argument uses κ + 2j in place of κ, since
+both perturbations annihilate the blank and the unperturbed comparisons are equal. These
+bounds hold in every branch, with absolute constants.
+
+The integrated residual
+Multiply by the command and comparison strengths and integrate against the clock errors.
+The total vector error is bounded by
+
+                  −1         (j + κ)gD2 + κ(j + κ)g 2 D4
+            Oj (n ) + O                 √                  = Oj (n−1 ) + O(j −1/8 ).
+                                          m
+
+All constants outside the first term are uniform at large j . This ordering of limits is essential. Taking j to infinity
+first at fixed N is unjustified.
+
+The Cost of Listening Across a Horizon     /   Working paper                               29 December 2026          39
+
+[[page 40]]
+DISTINCTIONS      /   GRAVITY                                            39   MEASURABLE POSITIONS
+
+Do the addresses survive the comparison?
+Use b = |0ih1| of a logical letter. Our additional geometric identification takes the real and
+imaginary parts of the empirical mean of b as tangent coordinates near a common origin in
+a great projective plane of the unit space. Apply the round exponential map. This matches
+the pure-letter angular distance to leading order near zero. It extends the reading convention
+to mixed letters.
+
+A bound on the actual state
+In one track let P project onto its two-letter blank. Deleting the bare drive of this track leaves
+                                                                      √
+this sector invariant under every other term. Thus k(1 − P )Ψ(t)k ≤ 2gt, including the clock
+and control. For b on S or R, respectively, set u = −ig or rg. The operator i[H, b] − uI
+annihilates P on the right, since bP = 0 and only the bare drive can excite the blank. Its
+norm is bounded independently of N at fixed j. For the mean BM of the lowering operators
+on M slots, integrate in the Heisenberg picture starting from zero. The pilot operation and
+the copying transformation commute with these letters. Hence
+
+                                                       †
+                                                                                    √
+              k(BM − ut)Ψ(t)k = Oj (t2 ),           k(BM − ūt)Ψ(t)k ≤ Oj (t2 ) + 1/ M ,
+
+              †
+where k[BM , BM ]k ≤ 1/M . Measure real and imaginary parts on disjoint halves. Each root
+mean square error is Oj (n−2 ) at t ≤ D/n, smaller than the 1/n separation. These are possible
+tests on repetitions. They need no independence of slots after interaction.
+
+Motion
+The same derivative estimate gives speed g + Oj (1/n) < 1 for both mean paths. The distance
+  √
+is 2gt + Oj (t2 ) by normal coordinates. Section 35’s strict gap follows. Both physical halves
+of a logical letter are needed for the phase reading. No inference of azimuth from either half
+alone is intended.
+
+  This proves resolvability in the stipulated chart. It does not locate the pointer hardware
+  by solving a local field equation. Several address tracks are available to that hardware
+  through the Hamiltonian.
+
+The Cost of Listening Across a Horizon   /   Working paper                    29 December 2026   40
+
+[[page 41]]
+DISTINCTIONS      /   GRAVITY                                                      40   THE CHOICE
+
+The same universe until the message is sent
+Work in the frame undoing the controlled copy. With the pilot at zero, exchange of the two
+installations leaves the initial state and the entire dynamics invariant. The receiver clock is
+common to the two pointers, so the argument is exact even while it becomes entangled with
+them. In the physical frame the symmetry is W Swap12 W † . At any cut in the input window
+rotate only the pilot from zero to s. The mean charge change is exactly
+
+                                                   A
+                                         δE = sjhF.80 (O1 − O2 )i = 0.
+
+The two post-choice states also have identical complete charge distributions to each other,
+by the dressed exchange combined with reversal of the pilot. Equality to the pre-choice
+distribution has not been assumed. For the homogeneous source in §3 the two histories have
+the same E, hence the same metric, including across the input event.
+
+Completion of Theorem 6
+The ideal command is off until v = .80 so either input convention produces the same ideal
+experiment from that point. The error bound in §38 covers both, uniformly in the allowed cut.
+For v ≥ .94 the probability of missing the copy threshold on the trial clock is exponentially
+small in m. A controlled copy of a pointer measurement into two flags gives joint success equal
+to the single-pointer success when the threshold is crossed. The ideal pointer is constant after
+v = .92. Vector errors bound the discrepancy of any one event probability. Equations in §§34
+and 38 now give joint error at most
+
+                                    O(j −1 ) + O(j −1/8 ) + oN →∞ | j (1).
+
+Choose j first and N second. Section 39 gives the location estimate on the actual states. □
+
+  The late choice is a specified input operation. It need not commute with total charge on
+  arbitrary states. The launch version needs no such operation in flight. Neither version
+  derives the comparison hardware, a local stress for the pilot, or an unrestricted free choice
+  from the expansion.
+
+The Cost of Listening Across a Horizon    /   Working paper                  29 December 2026   41
+
+[[page 42]]
+DISTINCTIONS      /   GRAVITY                                                           41   THE SHARPER BOUND
+
+Why the receiver sees the square of the error
+The compression proof in §31 deliberately bounded the entire vector. The receiver cannot
+see everything in that vector. The Common World branch observed that tracing over matter
+gives a second power. This changes the prediction for very weak signals.
+
+Project before taking the trace
+In the free matter frame let P project onto the blank times both controllers, R = I − P . Let
+K(t) be the transformed generator and set
+                                                                       Z t
+                              Λ(t) = kRK(t)P k,               I(t) =         Λ(s) ds.
+                                                                        0
+                                                                                       √
+The orthogonality proof in §31 was uniform over controller vectors. Hence Λ(t) ≤ 12kJ 2 N t.
+The two block equations relative to P, R, integrating out each diagonal block by its unitary
+propagator, give
+
+                         kRΨ(t)k ≤ I(t),            kP Ψ(t) − Ψtrial (t)k ≤ I(t)2 /2.
+
+For the first use kP Ψk ≤ 1. For the second integrate Λ(s)I(s). The trial lies in P and evolves
+with P KP . Arbitrary private jumps preserve the splitting. After tracing out matter the two
+cross terms vanish exactly. The missing-sector contribution has trace norm at most I 2 . The
+difference of the two rank-one operators in the blank sector costs at most twice the vector
+difference, another I 2 . Divide by two for trace distance and add the two choices. Thus in
+Theorem 5’s regime
+                                         ∆B (t) ≤ min{1, 72k 2 J 4 N t4 }.
+
+A stability version
+If the initial centered action of the contacts has summed incident norms at most d per site
+at each time, retain grade zero in §31. Counting the centered action as the norm of the
+component orthogonal to the local blank gives
+
+                                         ∆B (t) ≤ 2N (dt + 6kJ 2 t2 )2 .
+
+At the horizon scale the critical size of this imperfection for the bound is d ∼ N −1/4 . A
+nonzero imperfection may leave this regime.
+
+The Cost of Listening Across a Horizon    /   Working paper                              29 December 2026   42
+
+[[page 43]]
+DISTINCTIONS      /   GRAVITY                                                     42   LEVELS OF ACCESS
+
+Which contacts survive an expanding horizon?
+Let m now denote the first allowed order of contact with the freely evolving blank. Precisely,
+require the centered contact vectors of §31 to vanish through grade m − 1, including under
+time ordering. This holds, for example, if the free generator has order k0 and each contact
+annihilates all configurations on its support with at most (m − 1)k0 departures from blank,
+for m ≥ 1. Expand a nested commutator into products. There are at most m − 1 free
+terms to the right of the contact, establishing the assertion. Keeping just grades p ≥ m gives
+          √
+Λ(t) ≤ Cm N tm for small t at fixed budgets. Section 41 yields
+
+                                                       ′
+                                             ∆B (t) ≤ Cm N t2m+2 .
+
+The rate is optimal for every m, including m = 0 with no restriction on grade zero. Section
+43 gives a two-controller example.
+
+           Access to the blank                       Earliest scale   At t ∼ N −1/4
+
+           Direct action                             N −1/2           Earlier signals possible
+           First order                               N −1/4           Constants decide
+           Second order                              N −1/6           O(N −1/2 ) gap
+           Order m ≥ 2                               N −1/(2m+2)      O(N (1−m)/2 ) gap
+
+A general limit on gravitational loading
+In §5’s expanding family, even the full lifetime is O(E −1/4 ). Requiring a probability gap
+bounded below therefore demands
+
+                                              E = O N 2/(m+1) .
+
+This assumes size-independent contact budgets in conformal units. For E proportional to N ,
+the first-order case is exactly marginal. A higher order on both ports removes every fixed gap
+within this history. This rules out the channel at that load. It says nothing against observers
+with pre-existing memory, private dynamics or alternative contacts.
+
+The Cost of Listening Across a Horizon   /   Working paper                       29 December 2026    43
+
+[[page 44]]
+DISTINCTIONS      /   GRAVITY                                                43      SHARPNESS AT EVERY ORDER
+
+A small example with the exact exponent
+Give each of N sites m blank switches and one blank meter. Rotate the switches with the
+sum of their Pauli X’s. Let P select all switches excited, with P = I for m = 0. In sender
+sign s = ±1 and receiver pointer branch r = ±1 use the common contact block
+
+                                 P ⊗ (saXmeter + rbYmeter ),           a, b > 0.
+
+These are two separate controlled interactions. A scalar m+a+b per site makes their sum with
+the drive positive. At order m the common free-frame switch vector is P (t)Ω = tm u+O(tm+1 ),
+kuk = 1, since sinm t gives the excitation amplitude. Fewer than m excitations cannot activate
+either contact.
+
+The first nonzero contribution
+Write I = tm+1 /(m + 1). The first Dyson term is −iI u ⊗ (saX + rbY )|0i + O(tm+2 ) and
+its vacuum expectation vanishes exactly. In the second term the two endpoint vectors give
+a vacuum amplitude −(a2 + b2 )I 2 /2 + O(t2m+3 ). Higher terms have two endpoint factors of
+order tm and at least three integrations. The cross product of the first terms for the two
+branches uses
+                           h0|(saX − bY )(saX + bY )|0i = a2 − b2 + 2isab.
+
+The normalized pointer coherence is therefore
+                                                                             N
+                                      1 + (−2b2 + 2isab)I 2 + O(t2m+3 )          .
+
+For N t2m+2 → 0 the signed Y probability gap is asymptotic to 2abN t2m+2 /(m + 1)2 . At fixed
+positive N t2m+2 the limit is an exponential with adjustable phase and nonzero visibility. This
+proves sharpness without a spatial interpretation.
+The replay uses a symmetric switch basis, exact generator exponentials evaluated at high precision, and both signs.
+For t = 10−3 , N = t−2m−2 , a = 2, b = .3, the six gaps for m = 0, . . . , 5 agree with their limits within
+2 · 10−6 .
+
+The Cost of Listening Across a Horizon    /   Working paper                              29 December 2026       44
+
+[[page 45]]
+DISTINCTIONS       /    GRAVITY                                                          44    CLOSING THE LOOP
+
+The gravitational diagnostic on the new reader
+In the experiment of Theorem 6 the two messages cost the same total energy. Can the
+independent charge test in §20 still see what went across the gap?
+
+Four preparations, at each chosen time
+Replay the bare sender paths for each command in the first installation. Prepare the same two
+free references in either case. Independently set its pointer to either track and the clocks to
+their active configuration, with all spectators held fixed. These product calibrations require
+control beyond the two actual histories. Label the four charges by command and pointer
+choice. Private terms cancel. For A < u < L, at t = u/n, the mixed charge is
+                                              (+)  (+)  (−)  (−)
+                                   M(t) = κN q+ − q− − q+ + q−
+                                          = −4κjg 2 n u(u2 − A2 ) + Oj (1).
+
+Here subscript is track and superscript is command. The estimate is uniform by §33. Conse-
+quently
+                   Z L/n
+                             M(t) dt = −κjg 2 (L2 − A2 )2 + Oj (1/n) = −π + Oj (1/n).
+                       A/n
+
+The limit is minus the relative phase between the two message predictions. It survives even
+though the charged energy in each actual run agrees exactly.
+
+No choice of time units hides the effect
+On the common background the instantaneous proper charge is M/a and proper duration is
+a dt. The integral is unchanged. Apply §20’s two-terminal estimate to the four preparations.
+Any allocation with local response outside each terminal bounded by ϵA , ϵB must satisfy
+                                               Z L/n
+                                     lim inf           (ϵA + ϵB ) dt ≥ π/2.
+                                      N →∞      A/n
+
+The charges here are calibration readings on a fixed background. The statement assumes those preparations are
+allowed and the two controls are assigned to disjoint regions. It does not infer a stress distribution from an inter-
+ference probability alone.
+
+The Cost of Listening Across a Horizon    /    Working paper                             29 December 2026         45
+
+[[page 46]]
+DISTINCTIONS      /   GRAVITY                                                45   IMPLICATIONS
+
+What is left of the universal constraint?
+Gravity limits how long the shared material has to develop. The way the laboratories
+touch that material determines whether the available time is enough.
+
+Three distinct statements
+1.   A gravitational energy budget can select an order of interaction. For the
+expanding extensive family there is a sharp boundary at first-order accessibility of the blank.
+For higher orders the best attainable probability difference tends to zero. At first order an
+appreciable difference is possible. Access order is a property of the allowed operations and
+the state. The theory has not yet selected it. 2. The same budget fails to pick out a
+unique cone. The equations hold for the specified mean source, yet the observer can receive
+information across a metric horizon via an existing comparison. Preparing an impressive initial
+archive was one possible loophole. The weak-letter construction removes that requirement.
+It still uses a designed interaction that reaches the relevant matter. Its empirical coordinates
+do not establish the physical location of every part of a reader. 3. Independent clocks
+can expose that interaction. A total charge common to two messages hides the effect.
+Independent differential readings reveal a finite integrated response. More generally, zero
+remote work on suitable preparations and the port tests give the propagation inequality of
+§23. That inequality makes quantitative demands on any proposed assignment of the controls
+to separating regions.
+
+The remaining experiment
+Take two laboratories that can prepare, lend, return and recalibrate the same clock. Can
+all readings in a closed cycle agree if a distant adjustment changes the assigned local energy
+but no intermediate record ever carries that adjustment? To answer this one must say what
+returns unchanged, which preparations are permitted and which matter counts as intermedi-
+ate. Equating spatial disjointness with commutation would put the desired conclusion in the
+premise.
+
+  The next target is a derivation or counterexample for local clock independence under
+  exchange and reuse. Even a proof would still need a conversion of local frequency range
+  into a universal speed and a limit admitting a genuine front.
+
+The Cost of Listening Across a Horizon   /   Working paper               29 December 2026    46
+
+[[page 47]]
+DISTINCTIONS       /   GRAVITY                                                         46   SOURCES AND AUDIT
+
+What was proved, computed and assumed
+Relation to the ongoing work
+This follows What a Record Weighs and the Common World branch’s The Price of a Front.
+Its companion, The Observer Builds a Listener, §§23B–28, develops the short-time bound
+and weak addresses. Sections 36–40 here complete the internal timing argument. The pack-
+et includes the working exchanges. CII–CVI motivate the blank transition, internal tim-
+ing and organized-state caveat. CVII–CVIII supply the moving weak letters and interfer-
+ence calculation. CIX–CXI supply the initial bound, projection improvement and hierarchy.
+LXXII–LXXVI develop the paired intervention, autonomous clocks, separate private con-
+trollers, address measurement and minimal example. Preliminary memos retain their original
+assumptions. The statements in this paper specify the final versions tested here.
+
+Established points of comparison
+D. Tong, Cosmology, §1 covers the background geometry, radiation, horizons and Friedmann
+dynamics. R. Geroch, Faster Than Light? discusses the distinction between causal structures
+of different systems. Our finite comparison Hamiltonians are not examples of local hyperbolic
+field equations. S. Bravyi, M. Hastings and F. Verstraete give the Lieb–Robinson context
+for effective propagation. The transfer profile in §24 draws on M. Christandl, N. Datta, A.
+Ekert and A. Landahl. For related localization subtleties see G. Hegerfeldt. Section 29 uses
+only bounded-generator analyticity. C. Teitelboim, How commutators of constraints reflect the
+spacetime structure, relates hypersurface evolution and constraint brackets. Our disjoint-clock
+tests do not supply the full hypersurface deformation algebra.
+
+Verification scope
+The packet’s Lean 4 development audits 30 theorems. These include commutator reach, a
+finite-time propagation estimate for specified isometric flows, a weighted zero test and an all-
+resolution obstruction. The work identity on density matrices, Einstein source, preparation
+estimates, charged autonomous machines and fourth-root hierarchy are analytic arguments
+outside that formalization. The replay distinguishes rational certificates, numerical matrix
+checks and evaluations of analytic bounds.
+This is a research draft. The sources provide context for the constructions. No priority claim or experimental vali-
+dation is implied.
+
+The Cost of Listening Across a Horizon    /   Working paper                             29 December 2026         47

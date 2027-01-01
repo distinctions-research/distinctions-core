@@ -1,0 +1,226 @@
+[[page 1]]
+DISTINCTIONS / TRIAD                                                                         01 / TOURNAMENT
+
+Tidehold / Learning against a rival
+Two growing Triads competed for three forts over four seasons. The pair with a shared
+inventor narrowly beat the original local search. Extending the local credit horizon had a
+much larger effect and reversed that matchup.
+
+Shared inventor against each alternative
+Forts is the returning map. Winter was held out. Each row covers 48 independent rivalries after 512 updates.
+Match score counts a draw as half a win. A score of 50% is even.
+
+ Opponent                       Forts              95% interval               Winter                95% interval
+
+ Native 32                   54.87%            50.49 to 59.23               58.04%              53.86 to 62.30
+
+ Native 8                    50.57%            46.95 to 54.06               53.06%              48.76 to 57.34
+
+ Private                     52.88%            48.86 to 56.87               51.43%              47.60 to 55.29
+
+ Half-data shared            51.31%            47.37 to 55.21               50.39%              46.75 to 54.13
+
+ Random proposals            52.76%            49.33 to 56.07               51.92%              48.70 to 55.17
+
+ Frozen inventor             50.58%            46.24 to 54.97               31.22%              27.32 to 35.22
+
+The planned comparison was shared against native 32 on Forts. Shared scored 54.87% over 24,576
+mirrored games. At update 64, before either student used its inventor’s learned advice, the same
+comparison already favored the active search interface at 62.37%. The lead cannot be attributed to
+sharing alone.
+
+What changed with three-turn credit?
+
+ Opponent                       One turn         Three turns             Change                 95% interval, pp
+
+ Native 32                      56.01%              34.93%           −21.08 pp               −29.54 to −13.01
+
+ Private                        52.96%              54.59%             +1.63 pp                  −4.74 to 8.00
+
+These exploratory retrainings compare the same 24 seeds and deals at both horizons. The original study used 48
+seeds, so its estimates differ from the one-turn column here.
+
+   A narrower finding about sharing
+   Shared scored 54.59% against private with three-turn credit, with a 95% interval of 50.92 to
+   58.38%. The change in this advantage across horizons remains uncertain. Both lost to native 32.
+
+TIDEHOLD    /   DECEMBER 2026                                                                            01 / 05
+
+[[page 2]]
+DISTINCTIONS / TRIAD                                                                             02 / EVOLUTION
+
+More gates, uneven progress
+Each rivalry kept its players, weights and read caches through Forts, Raids, Siege and a
+return to Forts. I tested frozen players on the original Forts rules throughout, including after
+the rules changed in training.
+
+Match score against a fixed random player on Forts
+   Shared                    Native 32                     Frozen inventor
+
+                  Forts                    Raids                       Siege                     Forts
+
+ 70%
+
+ 50%
+
+ 30%
+
+ 10%
+       0                        128                        256                     384                          512
+
+Updates per student. Shading marks the training season. Test rules are constant.
+
+What an older player retained
+
+ Update              Student gates        Inventor gates          Gate reads       vs. random            vs. age 128
+
+ 64                          41.7                    0.6                 6.7             75.8%                    —
+
+ 128                         79.0                   13.7                 8.8             74.3%                    —
+
+ 256                        153.1                   31.1                10.3             60.6%               35.1%
+
+ 384                        226.3                   41.9                10.7             41.3%               19.2%
+
+ 512                        303.2                  53.3                 11.0             72.8%              50.6%
+
+Shared condition. Gate reads count how many of 12 observations came from student-built gates in the last eight
+updates. The last column averages cross-play against both students at update 128.
+
+   Recovery on returning to Forts
+   At update 512 the pair scored 81.6% against its Siege checkpoint and 50.6% against its first Forts
+   checkpoint. It recovered much of its earlier game without a clear long-run lead.
+
+TIDEHOLD    /   DECEMBER 2026                                                                               02 / 05
+
+[[page 3]]
+DISTINCTIONS / TRIAD                                                                    03 / CREDIT ASSIGNMENT
+
+The value of giving up an order
+Banking uses up a deployment but powers later moves. I changed one randomly selected
+bank offer in each of 640 games per rivalry. The two continuations used identical deals. Both
+policies could respond to the changed board.
+
+What happened when the shared pair banked?
+
+ Before the offer                  Banked               Now             Next           Final lead           Score Δ
+
+ Empty, none saved                 32.3%              −0.93            +2.81               +4.23          +7.84 pp
+
+ In stock, none saved               20.1%             −0.93            +2.22               +3.63          +7.20 pp
+
+ Already saved once                 25.3%             −1.47            +0.03               −1.76          −2.98 pp
+
+Banked is the policy’s observed choice rate. Now, Next and Final lead give the mean change in point margin from
+forcing the bank choice instead of deploying. Score Δ counts wins plus half draws.
+
+Did the students learn when to save?
+
+ Search                       Empty, 1 turn          Empty, 3 turns            Saved, 1 turn         Saved, 3 turns
+
+ Shared                             31.1%                   65.4%                    25.6%                  26.5%
+
+ Private                             29.4%                  65.9%                    25.5%                  29.4%
+
+ Native 32                           25.3%                  73.5%                    21.0%                  19.1%
+
+Banking frequency by local credit horizon in 24 paired retrainings. The students visit different states under the two
+learning rules. Each column conditions on that policy’s own decisions.
+
+Each student originally learned from the current turn. The longer return averaged the current and next
+two point margins with weights of 1, 0.8 and 0.64. The inventor already used the final match outcome to
+evaluate proposed edits. The longer local horizon made later supply benefits visible during fitting and
+selection.
+
+   How often did longer credit beat the original version?
+   In direct matches between the two horizons, the three-turn students scored 87.8% with a shared
+   inventor, 86.4% with private inventors and 93.4% with native 32. This shows sensitivity to delayed
+   credit. Explicit planning remains unproven.
+
+TIDEHOLD     /   DECEMBER 2026                                                                               03 / 05
+
+[[page 4]]
+DISTINCTIONS / TRIAD                                                                       04 / OPPONENT SWITCH
+
+A counterstrategy that traveled poorly
+One scripted player, Quartermaster, saved once when low and protected the convoy. Even
+with three-turn credit, the shared players scored only 1.18% against it. I tested what
+happened when they could train against that rival directly.
+Before the switch / Frozen checkpoint challenge
+
+ Training rule                              Random               Rush             Raider           Quartermaster
+
+ Shared, one turn                          72.77%            99.45%              1.61%                    0.00%
+
+ Shared, three turns                       95.26%           100.00%             15.87%                    1.18%
+
+ Private, three turns                      94.36%           100.00%             13.80%                    0.64%
+
+ Native 32, three turns                    98.34%           100.00%             28.77%                    3.08%
+
+Rush prioritizes the current convoy and never saves. Raider targets weak enemy positions. All scripts act on the
+same visible offer bits. The one-turn row covers 48 pairs. The other rows cover 24.
+
+After 128 more updates / Shared inventor
+
+ Test opponent                      Kept rival           Switched          Difference            95% interval, pp
+
+ Quartermaster                        0.64%                6.38%           +5.74 pp                 3.68 to 7.96
+
+ Raider                              14.71%                9.41%           −5.31 pp               −8.05 to −2.53
+
+ Random                              95.79%               83.49%          −12.30 pp              −14.80 to −9.81
+
+I reconstructed each three-turn rivalry at update 512 and ran two continuations. One branch kept its
+learning rival. In the other, both students faced Quartermaster. The inventor stayed frozen in both. The
+students retained their full graphs and private caches.
+
+Exposure to Quartermaster improved scores against it in every condition on average. The gain was
++3.45 points with private inventors and +12.80 with native 32. The latter reached 15.1%.
+
+   The gap persisted
+   The players adapted to the training rival, yet their scores against the other opponents fell.
+   Quartermaster remained dominant. It was selected for this follow-up after the initial tests.
+
+TIDEHOLD   /     DECEMBER 2026                                                                             04 / 05
+
+[[page 5]]
+DISTINCTIONS / TRIAD                                                                        05 / PROTOCOL
+
+How to read the experiment
+Tidehold is an original partial-information game designed for the Triad learner. It puts
+delayed benefits and an adapting opponent into the same training loop. Each rivalry keeps
+two independent local graphs.
+
+ 1      A match lasts 16 turns
+On each turn every player privately chooses one of two offers four times. A fort order adds two force, or
+four by spending an available supply. Banking yields three supplies after settlement, capped at four.
+Orders resolve together. A coarse supply signal can hint at opposing spending. A moving convoy makes
+one fort more valuable.
+
+Forts has slowly decaying control. Raids rewards captures. Siege preserves defenses and pays for
+holding. The unseen Winter variant pays triple every fourth turn and banks only two supplies. Winter also
+activates a flag on bank offers. Rewards are fully competitive.
+
+ 2      What the rivals share
+The shared inventor picks 12 signals to inspect and composes eight Boolean programs per player. Each
+local learner fits and checks the edits on disjoint data. Every 64 updates the inventor grows and refits
+using full-match effects of proposed edits from both sides. The two rivals cannot see each other’s private
+readings or proposed moves.
+
+The private condition trains two inventors. The half-data condition alternates which player supplies credit.
+Random keeps the same interface and local fitting with random proposals. Frozen uses the earlier
+460-gate inventor. Native 8 and Native 32 run local search with 8 or 32 fits and access to all marginal
+summaries.
+
+ 3      What the numbers can support
+The main panel covered 11,010,048 self-play games across seven conditions. The three-turn rerun added
+2,359,296 games. Inventor credit used extra simulations. The primary score compares equal student
+experience with unequal search costs. The external 3D harness was outside this study.
+
+     Uncertainty and replay
+     Intervals resample full rivalries 20,000 times. Only shared versus native 32 on returning Forts with
+     one-turn credit was primary. The remaining comparisons are exploratory. The offline viewer runs
+     one seed’s real circuits. The lab contains all per-seed scores.
+
+TIDEHOLD    /   DECEMBER 2026                                                                       05 / 05

@@ -1,0 +1,239 @@
+\section{What perfect continuation forces}
+\label{sec:continuation}
+
+Imagine stopping a relay while a message is still inside. It entered
+through one of two channels. To continue, it must leave through the
+other. If this almost always happens, how much of the entry can we
+recover by examining the relay now?
+
+Inspect a pending job at an ordinary instant in stationary traffic. This
+weights each job by its duration. Counting each start once can give a
+different success rate. We first derive the law for the inspection
+experiment \cite[\S\S 36--38]{inherits}.
+
+\subsection{From exit probabilities to a record of entry}
+
+Use a finite direct sum of matrix algebras with faithful normalized trace
+$\tau$. On Hermitian matrices write $\langle A,B\rangle=\tau(AB)$ and
+$\|A\|_2^2=\tau(A^2)$. Reversal $\Theta$ is a positive orthogonal
+involution fixing $I$. Let $S_u$ be the completely positive survival
+semigroup on effects. For exit rates $a_\pm\geq 0$ assume
+\[
+ S_u^\dagger=\Theta S_u\Theta,\qquad
+ -\left.\frac{d}{du}S_u I\right|_{u=0}=a_++a_-,
+ \qquad \lim_{u\to\infty}S_u I=0.
+\]
+Stationary entry densities per unit pending mass are assumed to be
+$\Theta a_\pm$. The state used by this Markov description must include
+the memory relevant to future exits.
+
+The eventual exit effects are $E_\pm=\int_0^\infty S_u a_\pm\,du$.
+They sum to $I$ by integration of $-d(S_u I)/du$. Material that entered
+through channel $j$ has density
+$\int_0^\infty S_u^\dagger\Theta a_j\,du=\Theta E_j$ at inspection.
+Consequently the joint probability of entry $j$ and exit $k$ is
+$\tau((\Theta E_j)E_k)$. This pairing is the only dynamical input
+needed below. Put
+\[
+ B=E_+-E_-,\qquad B_e=(B+\Theta B)/2,\qquad B_o=(B-\Theta B)/2 .
+\]
+
+\begin{theorem}[Continuation deficit and stability]\label{thm:continuation}
+The probability $p$ of unlike channels obeys
+\[
+ \boxed{\,2(1-p)=\tau(I-B^2)+2\|B_e\|_2^2\,}.
+\]
+Thus $p=1$ exactly when $B^2=I$ and $\Theta B=-B$.
+If reversal acts by entrywise conjugation within each block, perfection
+requires every block to have even dimension and gives a real orthogonal
+complex structure $\mathcal I=iB$ on each.
+
+In a single conjugation block of dimension $d$, let $\epsilon$ be zero
+for even $d$ and one for odd $d$. There is a Hermitian $Q$ with
+$\Theta Q=-Q$ whose square is a projection of rank $d-\epsilon$ such that
+\[
+ \|B-Q\|_2^2\leq 2(1-p)-\epsilon/d .
+\]
+In particular $p\leq 1-1/(2d)$ in odd dimension, sharply in this model.
+\end{theorem}
+
+\begin{proof}
+The product of the channel signs has expectation
+\[
+ 1-2p=\langle\Theta B,B\rangle=\|B_e\|_2^2-\|B_o\|_2^2.
+\]
+Orthogonality gives the identity. Since $-I\leq B\leq I$, both costs are
+nonnegative. Faithfulness gives the equality conditions. Under conjugation
+an odd Hermitian involution makes $iB$ real and skew symmetric with square
+$-I$. Such a matrix pairs each unit vector with a perpendicular unit
+vector and preserves the orthogonal complement of their plane.
+
+For stability, $iB_o$ is real skew symmetric of operator norm at most one
+because $B_o$ is the half-difference of two contractions.
+In an orthonormal real basis it splits into planes with matrices
+$\left(\begin{smallmatrix}0&-\lambda\\ \lambda&0\end{smallmatrix}\right)$,
+$0\leq\lambda\leq1$, and $\epsilon$ spare zero directions. Indeed a unit
+eigenvector of $B_o^2$ of eigenvalue $\lambda^2>0$ pairs with its image
+under $iB_o/\lambda$. Pair the kernel directions arbitrarily. Replace
+every planar amplitude by one, leaving the spare line unchanged, to
+obtain $iQ$. Since $(1-\lambda)^2\leq 1-\lambda^2$,
+\[
+ \|B-Q\|_2^2
+ =\|B_e\|_2^2+\frac2d\sum_{\rm planes}(1-\lambda)^2
+ \leq \|B_e\|_2^2+1-\epsilon/d-\|B_o\|_2^2 .
+\]
+The sign correlation gives the bound. To attain the probability ceiling
+with $B=Q$, take
+$S_u A=e^{-u}A$, $a_\pm=(I\pm Q)/2$ and the prescribed reversed entries.
+\end{proof}
+
+The two costs have different meanings. The first measures the failure of
+the exit effects to be projections. The second penalizes the part of the
+exit bias unchanged by reversal. Beating one half requires only
+$\|B_o\|_2^2>\|B_e\|_2^2$. A classical description whose states are all
+fixed by reversal cannot do this. Two classical states exchanged by
+reversal can, with opposite deterministic exit signs and equal weights.
+
+\subsection{Which mistakes select a quarter-turn?}
+
+A different route to a real map squaring to $-I$ starts with a discrete
+repair rule \cite[\S\S 4--5, 7--11]{missed}. Here the map acts on the
+difference between two reports. This argument requires its own assumptions
+about which mistakes remain possible and who must see a change.
+
+In a single file of trading reports a challenge $a\in\mathbb Z/3$ elicits
+a verdict and updates a report by
+\[
+ q=e(c-a),\qquad (e,c)\longmapsto(-e,-c-a),
+ \qquad e\in\{1,-1\},\quad c\in\mathbb Z/3 .
+\]
+Zero leaves the customer idle but still changes the report sign. The other verdicts select which of two roles
+receives the edit. Two reports are equivalent if every common challenge
+sequence elicits the same required answers. Permission alone identifies
+$c$ by its unique idle challenge, and the next $c$ is independent of $e$.
+Asking also for the target distinguishes $e$ on either active challenge.
+There are therefore six target classes.
+
+Suppose a single offer may or may not have been carried out. The two
+possibilities differ in future permissions precisely when $a\ne c$.
+Number the classes by $z\bmod 6$ with $z\bmod 3=c$ and $(-1)^z=e$.
+The active alternatives reverse the sign and change the residue, giving
+$z\pm1$. Counting idle occurrences too would add $z+3$ and give
+$K_{3,3}$ in place of the cycle.
+
+Give two holders equal positive numbers of independent ports, $n$ in total. Protect
+as many messages as possible when the recipient sees both candidates for
+one uncertain active edit. Protected messages form an independent set in
+the product of the cycles. At most half the vertices fit, by counting
+incident edges in this regular graph. Equality leaves the complement
+independent too. Connectedness and the inclusion of all agreements select
+even total parity. Thus the visible words are $L_n/6\mathbb Z^n$, where
+\[
+ L_n=\{z\in\mathbb Z^n:\ \textstyle\sum_i z_i\ \text{is even}\},
+ \qquad \Delta_n=\{\pm e_i\pm e_j:i<j\}.
+\]
+Here $e_i$ are coordinate vectors. Two uncertain distinct ports permit
+exactly the competing displacements $\Delta_n$, since changing just one
+would reverse parity.
+
+\begin{proposition}[Sharing two uncertain edits]
+Retain histories modulo a full-rank lattice $\Lambda\subseteq6\mathbb Z^n$.
+Suppose a bijection of $L_n/\Lambda$ preserves adjacency by $\Delta_n$ and
+each input change $2e_i$ changes both holders' visible outputs.
+Then $n=4$, so $L_4=D_4$.
+
+If diagonal histories $(x,x)$ are fixed and one-sided changes
+$(1,\pm1)$ also reach both outputs, the only possible lifts fixing zero
+are the two inverse maps
+\[
+ U(m+v,m-v)=(m+Av,m-Av),\qquad
+ A=\pm\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\]
+Both work on $L_4/6L_4$. Neither works on the visible words alone.
+\end{proposition}
+
+\begin{proof}
+For each $r\in\Delta_n$ the output increment $\delta_r(x)$ has a unique
+representative in $\Delta_n$. At each $x$ these representatives permute
+the steps. Comparing two paths around a square gives
+\[
+ \delta_r(x+b)-\delta_r(x)=\delta_b(x+r)-\delta_b(x).
+\]
+The equality lifts to integers since each discrepancy has magnitude at
+most four per coordinate. Sum over $b\in\Delta_n$. The right side
+vanishes, so each coordinate of $\delta_r$ equals its neighbor average.
+A maximum propagates throughout the finite connected graph.
+
+For clarity, the steps generate $L_n$ because the consecutive differences
+$e_i-e_{i+1}$ together with $e_{n-1}+e_n$ have determinant of absolute
+value two. The constant increments respect reversal and every sum of
+two steps which is a step, again by the period bound. Every step reduces
+to this basis by such sums. Differences telescope, $e_i+e_n$ for
+$i<n-1$ uses $e_i-e_{n-1}$ and the last basis vector, and $e_i+e_j$
+for $i<j<n$ uses $e_i+e_n$ and $e_j-e_n$. Hence the map is affine
+with linear part $U$ permuting the steps. Thus $UL_n=L_n$. A path
+representing a period closes in the quotient, so $U\Lambda\subseteq \Lambda$,
+with equality by index. The identity
+$\sum_{r\in\Delta_n}rr^\top=4(n-1)I$ forces orthogonality.
+
+The integral vector $U(2e_i)$ has squared length four. Visibility rules
+out a single entry $\pm2$, leaving four entries $\pm1$. Integrality of
+$U(e_i+e_j)$ forces every column to have half-integral entries on the
+same four rows. Unit length exhausts the column there. Full rank gives
+$n=4$.
+
+Fixing diagonal histories fixes the origin and the diagonal basis steps
+exactly. Orthogonality preserves the opposite subspace, giving the
+displayed form with $A$ orthogonal. The steps $(e_i,-e_i)$ make $A$ a
+signed permutation. A diagonal choice loses one output on an axis.
+An exchange with equal signs loses one on a diagonal. The two remaining
+choices preserve integrality by even total parity, preserve the coordinate
+sum, and permute the shortest nonzero vectors of $L_4$. They pass the
+visibility tests and square to exchange of the holders.
+
+Finally, $U(6k)$ vanishes modulo six exactly when $\sum_i k_i$ is even,
+since every entry of $2U$ is $\pm1$. Otherwise all four outputs shift by
+three. Thus each of the $648$ visible words needs at least two histories.
+The invariant period lattice $6L_4$ gives exactly $1296$ states, so one
+additional bit suffices.
+\end{proof}
+
+\subsection{What an independent comparison can measure}
+
+The same steps constrain a reusable comparison \cite[\S\S 7--10]{ruler}.
+Let $C$ assign a reversible action to two words of steps from $\Delta_4$.
+In either argument concatenation composes actions, reversals cancel, and
+two steps may be replaced by their sum whenever it is a step. Require
+neutral pairs of steps to act trivially. These are perpendicular pairs,
+recognizable among distinct nonopposites because neither sum nor difference
+is a step.
+
+\begin{proposition}
+There is one action $T$ such that for integer word displacements $v,w$,
+\[
+ C(v,w)=T^{v\cdot w}.
+\]
+It is nontrivial if any pair of steps of inner product one acts nontrivially.
+\end{proposition}
+
+\begin{proof}
+Expand $C(aa',bb')$ in the two possible orders and cancel the outer
+factors. The actions $C(a,b')$ and $C(a',b)$ commute. Thus words may be
+reordered, and the basis reductions above make the comparison depend only
+on displacements. For $r=e_1+e_2$ the kernel of $w\mapsto r\cdot w$
+in $L_4$ is generated by the neutral steps $e_1-e_2,e_3\pm e_4$.
+The image contains one. Relabeling coordinates and signs gives
+$C(r,w)=T_r^{r\cdot w}$ for every step $r$.
+
+If $r\cdot b=1$, then $r-b$ is a step. Choose a step $w$ using the
+signed coordinate unique to $r$ and the spare coordinate. Then
+$r\cdot w=1$ and $b\cdot w=0$. Expanding $C(r-b,w)$ gives
+$T_{r-b}=T_r$. Choosing instead the coordinate unique to $b$ gives
+$T_{r-b}^{-1}=T_b^{-1}$. These links connect all steps, since one may
+keep a signed coordinate and change the other, using a spare position to
+reverse a sign. Expansion in the first argument proves the formula.
+\end{proof}
+
+A finite-order $T$ reports the integer pairing only modulo its order.
+The geometry here concerns possible changes of answers. Identifying its
+coordinates with physical directions would require a further argument.

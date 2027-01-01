@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; base-uri 'none'">
+<title>What comes home? · Distinctions</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="ring.css">
+<script src="ring.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the ring</a>
+<div class="frame">
+<nav class="mast" aria-label="Collection"><a class="name" href="../index.html">Distinctions</a>
+<a href="../Read.html#Guide/Home.md">The argument</a><a href="../Explore.html">Find a result</a></nav>
+<main id="main">
+<header>
+<div class="flag">Closed motion &nbsp; / &nbsp; Experiment</div>
+<h1>What comes home?</h1>
+<p>Launch one changed bit from site zero. After one step the two first words agree at every site. Take one more step and the mismatch reappears at the other end of the row. Nothing has left the ring.</p>
+</header>
+<noscript>Enable JavaScript to trace the two-bit words. With five sites, the whole ring first returns after 40 steps.</noscript>
+<section id="experiment" hidden aria-label="Two rays meeting at each site">
+<div class="toolbar">
+<label for="size">Sites <select id="size"></select></label>
+<button id="parity">Change parity</button>
+<strong id="period"></strong>
+</div>
+<div class="circuit">
+<div class="ends"><span>← Wrap to last site</span><span>One column per site</span></div>
+<table id="tape" aria-label="First words and mismatches"></table>
+<p class="legend"><b>a</b> First word on the positive ray &nbsp; <b>e</b> Mismatch between first words <i>a</i> and <i>b</i>. A dot means 00.</p>
+</div>
+<div class="toolbar">
+<button id="prev" aria-label="Previous step">−</button>
+<label for="depth" id="place">Depth</label>
+<button id="next" aria-label="Next step">+</button>
+<input id="depth" type="range" min="0" max="40" value="0">
+</div>
+<div class="jumps" id="jumps" aria-label="Jump to a depth" role="group"></div>
+<div class="details">
+<section>
+<h2>All four words at site zero</h2>
+<table class="origin">
+<thead><tr><th>Depth</th><th colspan="2">Positive ray</th><th colspan="2">Negative ray</th></tr>
+<tr><th></th><th>a</th><th>x</th><th>b</th><th>y</th></tr></thead>
+<tbody><tr><th>Launch</th><td>10</td><td>00</td><td>00</td><td>00</td></tr>
+<tr id="current"></tr></tbody></table>
+<p>Underlined words differ from launch.</p>
+</section>
+<section aria-live="polite" aria-atomic="true">
+<h2 id="status"></h2>
+<p id="report"></p>
+<p id="whole"></p>
+</section>
+</div>
+</section>
+<article>
+<h2>How to follow the mismatch</h2>
+<p>Each site holds two rays, (a, x) and (b, y). Every letter stands for two bits. Compute e = a ⊕ b by adding corresponding bits modulo two. Every two steps, e moves one site to the left and swaps its bits. Site zero sends its mismatch to the last site.</p>
+<p>Try depth 2N on an even ring of N sites. The original mismatch is back, yet the first word at site zero is 00. On an odd ring the mismatch returns with its bits swapped. At depth 4N its original order is restored, but the first word still differs.</p>
+<details><summary>The exact update rule</summary>
+<p>Write S for the swap of the two bits. At every site form two outputs</p>
+<p class="formula">(y, x ⊕ S(y ⊕ a)) &nbsp; and &nbsp; (x, x ⊕ S(y ⊕ b)).</p>
+<p>Site i keeps its first output and takes the second output of site i + 1, wrapping around the ring. Update all sites simultaneously. The depths 4N for even N and 8N for odd N return every starting configuration. This launch requires the full time even if you inspect only the pair at site zero.</p></details>
+<a href="../Read.html#Guide/Home.md">Read the return proof →</a>
+</article>
+</main>
+</div>
+</body>
+</html>

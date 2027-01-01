@@ -1,0 +1,1158 @@
+[[page 1]]
+DISTINCTIONS        /   GRAVITY                                                                      SYNTHESIS
+
+DISTINCTIONS        /   OBSERVERS, WORK AND GRAVITY
+
+What Can a Closed Observer Afford?
+Two programs use exactly the same actions. Only their order changes. Can one order
+return the apparatus to service with an ever larger supply of useful work?
+       A balanced set of actions                                   What the order can reveal
+                                                         400                                      A, B, C
+
+       net change
+       zero                                              200
+
+                                             Net cost
+                    C               B                                                             Reciprocal
+
+                                                           0
+
+                        A                               −200                                      C, B, A
+                                                               0   10            20             30
+                                                                         Uses of each action
+
+The left panel shows the three displacements used in the example on page 6. The right compares repeated blocks.
+At 30 uses of each action, the two orders cost 390 and −210 units. A negative cost means a gain. A reciprocal
+version costs 90 units in either order.
+
+The main result
+For a class of repeatable interactions, the absence of a machine that can keep increasing
+its available work forces reciprocity, a positive inner product on observable changes, and an
+exact representation of costs by quadratic storage and losses. We construct a deterministic
+controller for which sustained operation itself rules out that machine.
+
+  An independent spacetime construction gives an exact counterexample to the unrestricted
+  claim. If matter responds to a prescribed vacuum wave and never changes it, one shared
+  decision bit can make the same signal gain energy at every station. Every material station
+  returns to its starting state.
+
+This is a conditional result about closed systems. It is compatible with the mathematical existence of externally
+prescribed geometries. No general derivation of Einstein dynamics, experimental confirmation or priority claim is
+made.
+
+What Can a Closed Observer Afford?      /   Working paper                              29 December 2026        1
+
+[[page 2]]
+DISTINCTIONS     /   GRAVITY                                                         01   GUIDE
+
+The gap we are trying to close
+The earlier paper When Does Memory Gravitate? found reciprocity by two routes. One used
+sustained occupation of a bounded working range. The other used a common energy assigned
+to an outgoing wave. The branch paper Ten Particles and One Bit isolated the exact place
+where an unobserved controller could pay the difference.
+
+What we remove
+Here we start with a ledger of actions a system can actually perform. We do not assume an
+energy for the shared field, an underlying space of vectors, an inverse for every command, or
+even that interchanging two commands leaves the same microscopic state. A finite reserve
+can sometimes be defined by the future operations it makes possible.
+
+What remains substantive
+We must identify a repeatable part of the effect that survives until the next action. We must
+also establish enough access to test compensating choices. In the main result, the effect of a
+long history on the next reading is additive up to controlled errors. We give a weak-interaction
+derivation of that form and a counterexample to exchanging the two limits involved.
+
+Two directions of the test
+Pages 3–14. Derive a storage law from operational comparisons. Check which controllers
+supply the needed access. Characterize the observable quotient and what could pay for an
+apparent failure.
+Pages 15–22. Try to break the conclusion in physics. Construct a zero-response spacetime
+amplifier, test the finite-width collision apparatus and calculate a closed energy comparison
+with all Einstein constraints in a particular symmetry sector.
+Pages 23 onward. Ask how a measured quadratic work response could isolate massless
+tensor radiation. The spectral test adds explicit spacetime symmetry and stress hypotheses.
+The universal result does not itself presuppose that sector.
+
+  Throughout, withdrawal is positive when the device spends its reserve. A net gain is
+  negative. The spacetime signature is + − −−, and light speed is one.
+
+What Can a Closed Observer Afford?   /   Working paper                    29 December 2026    2
+
+[[page 3]]
+DISTINCTIONS      /   GRAVITY                                                           02   STARTING POINT
+
+Count the options left to the apparatus
+Let the state of a device after a history be specified by the set of further successful command
+strings. Identify states with equal continuation sets. In each operational context x, order the
+resulting states by set inclusion. There need not be a single best state. Some devices can
+perform incomparable tasks.
+
+Lemma 1. The number of possible upgrades
+Suppose the order in each context has finite height. Let hx (s) be the length in strict steps of
+a longest ascending chain starting at s, and set
+
+                               Nx = max hx (s),            rx (s) = Nx − hx (s).
+                                           s
+
+Consider a command that takes every successful input from x into a specified y, with a reverse
+command that restores every continuation on its domain. Require that the two commands
+are mutual inverses between their full successful domains. This concerns operational states.
+Their microscopic realizations can differ.
+The forward domain is an upper set. Anyone with all the capabilities of a successful input
+can also issue that command. Taking the suffix after a fixed prefix preserves inclusion. The
+reverse has the same properties. Thus the entire upper interval of s maps isomorphically onto
+the upper interval of its image s′ . Consequently
+
+                           hy (s′ ) = hx (s),          rx (s) − ry (s′ ) = Nx − Ny .
+
+This is exact even for branching orders. A change of context can produce a change of reserve
+although the number of strict further upgrades stays fixed.
+
+How far this gets us
+For H(x) = N∗ − Nx with a common reference N∗ , the withdrawal is H(y) − H(x). The
+construction recovers an additive difference from possible continuations. It can be trivial. On
+a finite connected reversible orbit there may be no comparable distinct states at all. Heights
+are not automatically joules or bits.
+The contexts must be independently specified operational tests, with a definite update under each command. Using
+a context chosen to contain a desired energy function would defeat the construction.
+
+What Can a Closed Observer Afford?     /       Working paper                           29 December 2026       3
+
+[[page 4]]
+DISTINCTIONS     /   GRAVITY                                                          03   AUDIT
+
+An independent test of the energy account
+For a physical calibration let R(s) be the maximum number of repetitions of a standard
+service that s can supply, multiplied by its denomination. Allow a supremum. Write Nx =
+sups∈x R(s). Suppose that a particular transition from context x to context y is tested over a
+set of successful inputs D, with outputs D′ . Define
+
+                               g+ = Nx − sup R,          g− = Ny − sup R.
+                                            D                      D′
+
+These are the amounts by which restricting to accessible inputs or outputs undersamples the
+respective best preparations.
+
+Lemma 2. Exact location of the hidden resource
+If R(s) − R(s′ ) = Di (x) ± δ on every tested transition, taking suprema gives
+
+                                  Di (x) = Nx − Ny − g+ + g− ± δ.
+
+No inverse or detailed balance is needed for this estimate. A reversible interaction on upward
+domains with a greatest element and monotone service reading makes both gaps vanish. The
+same is true if the best states are approached on both sides.
+Suppose the visible result is a displacement x 7→ x + wi . With H(x) = N0 − Nx , the change
+of the measured withdrawal between x and zero is then
+
+                          Di (x) − Di (0) = H(x + wi ) − H(x) − H(wi )
+
+up to two reading errors and the change of −g+ +g− . This recovers exactly the mixed quantity
+used in the previous radiation calculation.
+
+  The key measurement is the range of preparations on both sides of the device. A work
+  calculation on only the successful central trajectory can conceal a missing battery. For
+  a second-order weak signal the combined error must be smaller than the signal at that
+  order.
+
+A fixed finite height cannot encode a nonzero quadratic cost at arbitrary amplitudes. The
+limit must use larger archives, progressively finer service units or a local range of amplitudes.
+The next argument also works when the service ledger is supplied directly.
+
+What Can a Closed Observer Afford?   /   Working paper                      29 December 2026   4
+
+[[page 5]]
+DISTINCTIONS     /   GRAVITY                                                             04   WORDS
+
+What one action leaves for another
+Take a finite alphabet of physical operations i = 1, . . . , m. A word w = i1 · · · in gives its order
+of use. A positive cost is a withdrawal. Denote the total withdrawal by C(w). The exact
+model to start with is
+                                         Xn          X
+                                C(w) =      bi k +            B ik il .                            (1)
+                                             k=1         1≤k<l≤n
+
+Here bi is a single use cost. Bij = C(ij)−C(i)−C(j) is the change in what the later operation
+j costs due to one earlier operation i. We impose no sign or symmetry on this table. Equation
+(1) means the measured changes add in further tests. Longer words can check it.
+
+Two physical requirements
+Balance. There is a real list pi > 0 such that p⊤ B = 0. In words, a positive mixture of the
+available actions leaves zero leading change in the costs of every later probe. Extra operations
+can be included to supply such a mixture. No individual inverse is required.
+Supply. A sequence of increasingly long tests cannot deliver a gain proportional to the square
+of its length. For example C(w) ≥ −K0 − K1 |w| suffices. A fresh bounded allowance per
+action does not affect the test. We will replace this assumption by a return condition on an
+explicit controller.
+
+Theorem 1. Ordered work
+Under these requirements the observed matrix B is symmetric positive semidefinite. This still
+holds if the discrepancy in (1) is o(n2 ) along the ordered block families used in the proof, with
+the same lower bound on gain at that order.
+
+  The alphabet and the responses are sufficient data. The vector space used in the proof
+  begins as bookkeeping for counts. Only its observable quotient will survive.
+
+What Can a Closed Observer Afford?   /   Working paper                         29 December 2026     5
+
+[[page 6]]
+DISTINCTIONS     /   GRAVITY                                                                 05   EXAMPLE
+
+Three actions that almost pass
+Take three displacements vA = (1, 0), vB = (0, 1), vC = (−1, −1). Put them in the columns
+of V . Consider a possible cost table
+                                                 
+                                       0  1 −1
+                                   1             
+                     B = V ⊤ V + −1 0          1 ,     bi = 1 + 12 Bii .
+                                   3
+                                       1 −1 0
+
+The positive mixture (1, 1, 1) cancels all the lasting changes. Every single direction looks
+stable, because x⊤ Bx = kV xk2 . Even the average over the two opposite orders looks harmless.
+But for n uses of each action,
+
+                     C(An B n C n ) = 3n + n2 /3,        C(C n B n An ) = 3n − n2 /3.
+
+                Uses each Forward order          Reverse order      Reciprocal control
+                          1               10/3               8/3                         3
+                          3                 12                 6                         9
+                          9                 54                 0                        27
+                         30                390              −210                        90
+
+Where the gain comes from
+The asymmetric part charges a different amount for putting A before B than for putting B
+before A. There are n2 such cross pairs. The regular charge for operating the device grows
+only as 3n. One finite startup loan pays the largest temporary withdrawal. Since the three-
+block word has zero net effect on every subsequent cost, repeating it returns another 210 units
+each time at n = 30.
+
+  This is a falsification experiment for a proposed response law. A laboratory that seems to
+  do this needs an audit of the unobserved source of work, of the domain where (1) holds,
+  and of the states actually restored.
+
+What Can a Closed Observer Afford?   /   Working paper                           29 December 2026       6
+
+[[page 7]]
+DISTINCTIONS     /   GRAVITY                                                         06   PROOF
+
+Try the blocks in both orders
+For an order π, use bnxi c copies of each letter i, in contiguous blocks, where xi ≥ 0. Divide
+cost by n2 and let n grow. The baseline charge vanishes. The supply bound gives
+                                     X              X
+                         Qπ (x) = 12    x2i Bii +        xi xj Bij ≥ 0.
+                                          i           i before j
+
+Adding the reversed order gives Qπ (x) + Qrev (x) = x⊤ Bx. At the compensating mixture p
+this is zero. Since both terms are nonnegative, every order has Qπ (p) = 0. Now exchange two
+adjacent blocks. The only change is
+
+                                          pi pj (Bij − Bji ) = 0.
+
+Every pair can be adjacent, and both weights are positive. This proves symmetry. Hence
+Bp = 0 as well. For any signed vector a choose t > 0 small enough that p + ta ≥ 0. It follows
+that
+                             0 ≤ (p + ta)⊤ B(p + ta) = t2 a⊤ Ba.
+This proves positivity on the whole space.                                                    □
+
+A finite experimental margin
+If the scaled ordered costs at the chosen counts are known to be at least −η after allowing
+for baselines, rounding and model error, and |p⊤ Bp| ≤ δ, each Qπ (p) lies in [−η, δ + η].
+Consequently
+                                                   δ + 2η
+                                    |Bij − Bji | ≤        .
+                                                    pi pj
+Here the bound on scaled costs refers to Qπ , and the two chosen orders and their reverses
+suffice. Rarely used compensation directions give poor conditioning. When balance is absent,
+the table ( 00 10 ) has nonnegative cost on all positive words with zero baselines, yet violates
+reciprocity.
+
+What Can a Closed Observer Afford?   /   Working paper                    29 December 2026    7
+
+[[page 8]]
+DISTINCTIONS     /   GRAVITY                                                   07   FORMAL CORE
+
+Three blocks are enough
+A second proof generalizes the count argument to any real vector space with a cone C of
+feasible block profiles. There is no need to have an operation corresponding to a negative
+count. Let B(x, y) be the bilinear extension of the table. Define
+
+           Q(x, y, z) = 21 [B(x, x) + B(y, y) + B(z, z)] + B(x, y) + B(x, z) + B(y, z).
+
+In the word experiment one can realize the internal cost of each block by taking half its counts
+in any order followed by the mirror image. For every distinct pair, precisely half the cross
+pairs occur each way. Rounding to even counts changes only lower-order terms. Cross-block
+costs depend only on total counts. Thus Q ≥ 0 for feasible triples.
+
+The checked implication
+If B(x + y + z, ·) = 0, then Q(x, y, z) + Q(z, y, x) = 0, so both vanish. Exchange x and y to
+obtain B(x, y) = B(y, x). To extend this to arbitrary directions, let p be balancing and let it
+be possible to add enough multiples of p to enter the cone.
+In the ordinary nonnegative orthant a strictly positive p does this. Given u, take x = ap +
+u, y = p, z = bp−u with a, b large. The exchange gives B(u, p) = 0. Next take x = ap+u, y =
+bp + v, z = cp − u − v. Exchange yields symmetry for u, v. Finally Q(x, x, x) = 9B(u, u)/2
+proves positivity.
+
+  The accompanying Lean 4 theorem Closure.reciprocity verifies this implication for
+  an arbitrary real module, given the explicit cone completion conditions and nonnegative
+  three-block cost. Its proof does not assume symmetry, continuity or a prior metric.
+
+The passage from physical measurements to the cone, the asymptotic limit and the construc-
+tion of a controller are separate arguments.
+
+What Can a Closed Observer Afford?   /   Working paper                     29 December 2026   8
+
+[[page 9]]
+DISTINCTIONS     /   GRAVITY                                                    08   PERSISTENCE
+
+A return distribution forbids the engine
+Here is an alternative to imposing the supply bound. Suppose a finite invariant measure ν
+describes the working apparatus. For each feasible command the corresponding map preserves
+the mass of measurable sets on which it operates injectively. The reserve R is finite almost
+everywhere. No moment bound is needed.
+
+The escape test
+If a fixed infinite program is feasible on a set D of positive ν-mass and sends its reserve
+uniformly to infinity, every prefix image still has mass ν(D). Yet ν(R > L) → 0 as L → ∞.
+This is impossible. The same argument works for different finite programs with a common
+positive lower bound on starting mass and diverging final reserves.
+
+An explicit access requirement
+In applying this test assume the cost rule (1) holds on continuing histories from a ready set,
+with an additional uniformly bounded per-command error allowed. Assume the device accepts
+a program whenever it can pay each partial withdrawal plus a fixed safety margin. For the
+particular program built below there must be positive invariant mass of ready states able to
+fund the largest temporary withdrawal. Requiring this for every finite amount is sufficient.
+It is a real richness assumption.
+If p is a rational compensating mixture, clear denominators. Any negative Qπ (p) gives a suf-
+ficiently long finite block word with strictly negative cost despite bounded overhead. Because
+its net change to every later charge is zero, repeat that very word forever. The reserve grows
+without bound with a finite initial loan.
+If B is symmetric but has a negative direction, the shift by p on page 7 gives one in the positive
+cone. Approximate it by integer counts k after scaling. Repeating that word contributes
+k ⊤ Bk < 0 for every pair of copies. The total withdrawal tends to minus infinity quadratically.
+The same holds with bounded errors, and the maximum startup cost is finite.
+
+  The conclusion requires a common working ensemble that gives the test enough starting
+  mass. Persistence of a single specially protected trajectory cannot certify access to a
+  damaging program.
+
+What Can a Closed Observer Afford?   /   Working paper                      29 December 2026    9
+
+[[page 10]]
+DISTINCTIONS       /   GRAVITY                                                                   09   PERSISTENCE
+
+Even an irrational mixture can be tested
+Suppose p⊤ B = 0 but p is real, with no integer multiple. If symmetry fails, some order has
+Qπ (p) < 0, since reversed costs sum to zero at the mixture and an adjacent exchange gives a
+nonzero difference.
+Choose a large fixed N . In block k = 1, 2, . . . take, in the same chosen order, the counts
+
+                                      mi (k) = bkN pi c − b(k − 1)N pi c.
+
+Each differs from N pi by at most one. More importantly, the accumulated number before the
+block is (k − 1)N pi + ei (k) with −1 < ei (k) ≤ 0. Thus the extra cross cost between the entire
+past and the block is exactly
+                                      e(k)⊤ Bm(k) = O(N ).
+The block itself costs N 2 Qπ (p) + O(N ), including any bounded per-operation overhead. Con-
+stants are independent of k. A large enough fixed N makes the withdrawal strictly negative
+in every block. Any prefix of a block costs at most a uniform O(N 2 ). One initial reserve
+suffices thereafter. This contradicts the escape test and completes the return-based version
+of Theorem 1.
+
+Why a long memory is allowed
+                                                                     P
+Suppose the cost of a pair separated by d visits is Bij + Kij (d). If d maxij |Kij (d)| < ∞,
+the entire discrepancy per new visit is bounded. Thus finite delays, a summable controller
+transient and a bounded command price can all coexist with the proof.
+If Kij (d) → 0 without summability, the total discrepancy is still o(n2 ) by Cesàro averaging.
+This suffices for the direct supply-bound argument. It does not justify the repeated fixed-block
+estimate above.
+The numerical replay uses an irrationally rescaled version of page 6 with N = 120. Each of 500 blocks gains over
+3,000 units. The analytic estimate, rather than finite precision arithmetic, controls the infinite sequence.
+
+What Can a Closed Observer Afford?       /   Working paper                                29 December 2026     10
+
+[[page 11]]
+DISTINCTIONS     /   GRAVITY                                                               10   REPRESENTATION
+
+Recover a law of storage and loss
+Take the exact model (1) with a uniform finite lower bound C(w) ≥ −K for every word.
+Theorem 1 gives B = V ⊤ V . For counts n let
+
+                           δi = bi − 12 Bii ,        C(w) = 12 kV nk2 + δ ⊤ n.
+
+The order has disappeared from the total cost. It can still affect the largest temporary loan,
+and the final microscopic record.
+
+Theorem 2. Exact finite-alphabet characterization
+Under balance, a uniform finite lower bound holds if and only if there exist vectors vi , z in a
+Euclidean space and losses ℓi ≥ 0 such that every word obeys
+                                                X                          X
+                           C(w) = 12 kz +           ni vi k2 − 21 kzk2 +       ni ℓ i .                      (2)
+                                                i                          i
+
+Proof. For every real k ≥ 0 with V k = 0 we must have δ ⊤ k ≥ 0. Otherwise round tk
+down componentwise. The quadratic term stays bounded while the linear cost tends to minus
+infinity. The finite-dimensional alternative for linear inequalities gives δ = V ⊤ z + ℓ, ℓ ≥ 0.
+Indeed if the closed polyhedral cone ran V ⊤ + Rm   + misses δ, a separating normal is exactly
+such a k with negative pairing. Completing the square gives (2). Conversely (2) bounds the
+gain by kzk2 /2.                                                                              □
+
+When the account closes without loss
+If a strictly positive balancing mixture also satisfies p⊤ δ = 0, then p⊤ ℓ = 0 forces every loss
+to vanish. The condition concerns the linear part left after removing the self terms, including
+when the balancing ratios are irrational.
+
+  A bounded subsidy per operation allows Theorem 1. Recovering nonnegative losses in the
+  original units requires the stronger total gain bound. Applying (2) after adding a per-use
+  fee changes the account.
+
+What Can a Closed Observer Afford?   /   Working paper                                    29 December 2026   11
+
+[[page 12]]
+DISTINCTIONS     /   GRAVITY                                                   11   DISTINCTIONS
+
+Which part of a history becomes a system?
+Two histories with count difference d change the cost of a future letter j by (d⊤ B)j . All future
+cost comparisons agree precisely when Bd = 0. By positivity, this is equivalent to V d = 0.
+Thus the minimal real additive state for these comparisons is
+
+                      Rm / ker B,        h[u], [v]i = u⊤ Bv,   dim = rank B.
+
+The underlying histories may still differ in the order of operations, fault records, labels and
+other available tests. This is a quotient by specified consequences. It does not say all physical
+differences reduce to these coordinates.
+
+A precise link with work on an independent probe
+Suppose a prepared field x changes each use cost by hri , xi in calibrated units, with Rn =
+P
+  ni ri . If the entire sequence obeys
+
+                            C(w) + hRn, xi ≥ −Lkxk2 − K0 − K1 |w|
+
+for all words and preparations, with L > 0, minimize the left side plus Lkxk2 over x. Let the
+counts grow proportionally to a nonnegative a. We obtain
+
+                                          kRak2 ≤ 2L a⊤ Ba.
+
+First use a = p to get Rp = 0. Shift by a multiple of p to obtain the bound for all signed a.
+If independently measured emissions wi satisfy Bij = hwi , rj i, then Ra = 0 also implies
+Ba = 0. Where wi = χi ri 6= 0, symmetry enforces a common χ across nonorthogonal tests
+and the inequality gives χ ≥ 1/(2L) for each nonzero work vector.
+
+  This requires a probe that can interact with a whole word at one preparation price. It
+  cannot be applied to unrelated single-pass experiments by silently reusing a pulse.
+
+What Can a Closed Observer Afford?   /   Working paper                    29 December 2026     12
+
+[[page 13]]
+DISTINCTIONS      /   GRAVITY                                                                  12   AUTONOMY
+
+Where the accessible actions come from
+Take invertible mechanical operations Ga preserving a phase volume µ on X. A device can
+sometimes extend a partial stroke to such a map by adding compatible inverse ports and
+a rule for missed commands. The extension is an assumption to verify. Let the controller
+contain a register z of k bits and a continuously resolved phase pair ξ, η ∈ [0, 1). Put K = 2k .
+One deterministic encounter does the following,
+
+                               w = bKξc,        a = z AND w,        X ′ = Ga X,
+                               z ′ = w ⊕ τ (X ′ ),       ξ ′ = Kξ − w,
+                               η ′ = (η + (z ⊕ h(X ′ )))/K.
+
+Both feedback functions may depend arbitrarily on the changed load. At z = 0 the device
+cannot issue any nonzero command.
+
+Theorem 3. A deterministic source of common invariance
+The map is invertible and preserves the product reference volume including uniform registers.
+Its invariant L2 functions are precisely those of X invariant under every Ga .
+Proof. Recover w from z ′ , X ′ , and z from the leading digit of η ′ and X ′ . The digit assignment
+is bijective and phase expansion cancels compression. Approximate an invariant function by
+functions of X, z and finitely many phase digits. Composing sufficiently far forward erases
+dependence of the approximation on the old η. Composing backward erases dependence on
+ξ. Invariance and preservation of the approximation error give f = fz (X). Set w = 0. Every
+previous z gives the same X ′ , z ′ , so all fz coincide. Now every a is attainable at some z, w,
+giving the claim.                                                                                 □
+This proves common invariance. It does not prove that all applications are affordable or that a real observer pos-
+sesses infinitely precise phases.
+
+What Can a Closed Observer Afford?     /   Working paper                               29 December 2026        13
+
+[[page 14]]
+DISTINCTIONS     /   GRAVITY                                                       13   AUTONOMY
+
+A working population and a weak experiment
+Suppose a population absolutely continuous in the joint reference volume spends a positive
+upper mean fraction of encounters in a finite-volume working region. Truncate its initial
+density to a bounded one with negligible loss of mass. The Cesàro averages of the transported
+densities have bounded L2 norm. Their displacement under one more step tends to zero by
+telescoping. A weakly convergent subsequence retaining the working fraction therefore gives a
+nonnegative invariant function. Testing on increasing finite-volume sets bounds its integral by
+one. Theorem 3 supplies precisely the common finite measure of page 9. Apply the argument
+to a sufficiently funded working region when needed.
+
+A second, slower route
+The supplement Access gives a controller with zero command entropy rate. An internal binary
+carry sweep changes the signed store coordinate by twice the change of digit population. With
+K binary positions the entire cycle takes 16(2K − 1) contacts. The maximal occupied fraction
+for a fixed small band is of order K −1/2 . The infinite version can return infinitely often while
+spending zero asymptotic fraction there. Private randomness and access to distinct actions
+are different properties.
+
+Why the table can be a weak-response law
+For a fixed finite word, suppose a persistent state starts at x0 and a weak stroke gives x 7→
+x + ϵvi (x) + O(ϵ2 ). Suppose its charge is ϵli (x) + ϵ2 bi (x) + o(ϵ2 ), with li differentiable and
+the estimates locally uniform with continuous coefficients. The mixed order after subtracting
+isolated charges is exactly the pair sum in (1) with
+
+                                         Bij = Dlj (x0 )[vi (x0 )].
+
+The microscopic maps need not commute. A zeroth-order disturbance of the chosen state or
+a surviving extra register can prevent this reduction.
+
+  One must still prove the supply bound for the scaled mixed charge. A fixed physical
+  subsidy divided by ϵ2 can swamp it. Arbitrarily long words in the limiting table do not
+  follow from stability of a single pulse.
+
+What Can a Closed Observer Afford?   /   Working paper                      29 December 2026     14
+
+[[page 15]]
+DISTINCTIONS          /        GRAVITY                                                                           14     VACUUM TEST
+
+Can a silent geometry act as an amplifier?
+Test the zero-response alternative. Let the metric obey the vacuum equations and let matter
+follow it, with local four-momentum conservation at every interaction. Do not assign any
+energy to the wave. Can the same wave activate a sequence of devices, return their material
+hardware and leave a single carrier with additional usable energy?
+
+Exact geometry
+Set u = t − z, v = t + z, with metric
+
+                                                                                                                      a′′
+             ds2 = du dv − a(u)2 dx2 − c(u)2 dy 2 ,                                  a−2 = 1 + λf,          c′′ = −       c.
+                                                                                                                      a
+We use guv = 1/2, x periodic with period pT /E, and optionally periodic y. Set c = 1, c′ = 0 on
+entry. The only possible Ricci component is Ruu = −a′′ /a − c′′ /c = 0. The vector k = ∂t + ∂z
+is parallel and null. At fixed spatial coordinates U = ∂t is unit geodesic, U · k = 1.
+             Two signals serve every station                                                 Equal areas bring the pair back
+                                                                               1.0
+         4                                                                              Launch
+                                                                               0.5
+         3                  or
+                          ct
+                   lle
+                                                                  Profile f
+
+                 Co
+                                                                               0.0
+  Time
+
+         2
+                                                                              −0.5
+                                               on
+         1                                 cisi
+                                        De                                    −1.0
+         0                                                                                                         Capture
+                                                                              −1.5
+
+             0                    1            2            3                         0.00    0.25   0.50 0.75 1.00      1.25   1.50
+                               Longitudinal position                                                  Retarded time u
+
+Left, a decision at u = 0 and a collector at u = T meet four stationary devices in succession. Right, one com-
+pact profile with T = 1 and zero integral between those events. The displayed coordinates are for calculating
+trajectories. The controls are material signals.
+                                                 RT
+Choose f = 0 near release, f = 1 near capture and 0 f (u) du = 0. Require positive a, c on
+the experiment. The exact geometry is shared by all settings because this is the hypothesis
+being tested.
+
+What Can a Closed Observer Afford?                  /   Working paper                                       29 December 2026           15
+
+[[page 16]]
+DISTINCTIONS     /   GRAVITY                                                           15   VACUUM TEST
+
+A finite waveform with an analytic margin
+In units T = 1, let H(s) equal zero for s ≤ 0, one for s ≥ 1, and 35s4 − 84s5 + 70s6 − 20s7 in
+between. It is C 3 . One explicit preparation is
+
+                            f (u) = H(4u − 9/4) − H(4u − 5)
+                                         − 45 [H(4u − 1/5) − H(4u − 6/5)].
+
+The positive area through capture is 5/16 and the negative area is −5/16. It equals one
+throughout [13/16, 5/4]. The two lobes have disjoint interiors. This gives open flat launch
+and capture collars. Flatness need not make c constant, since c′′ = 0 there.
+
+Check that the transverse metric stays positive
+Write Y = ac, D = a′ /a. Direct differentiation gives
+
+                                          (Y ′ /a2 )′ = −2D2 Y /a2 .
+
+Until a possible first zero, 0 < Y ≤ 1. Hence
+                                                              Z u
+                                               λ2 u
+                               Y (u) ≥ 1 −                          f ′ (s)2 ds.
+                                           2(1 − 5λ/4)2        0
+                     R
+Integration gives f ′2 = (41/2)(700/429). For λ = 1/8, 0 ≤ u ≤ 31/20, the bound is greater
+than 1/2. This excludes a first zero. The sampled minimum of c in the independent numerical
+integration is about 0.754. The analytic bound is the existence check.
+
+What happens beyond the slab?
+For a noncompact y use Y1 = cy, V1 = v + (c′ /c)Y12 . Substitution gives
+
+                               du dV1 − a2 dx2 − dY12 + (a′′ /a)Y12 du2 .
+
+This vacuum form extends past a zero of c. It has infinite transverse extent. The periodic
+two-axis model only requires a positive slab. Neither construction assigns a finite total energy
+to an infinite plane wave.
+
+What Can a Closed Observer Afford?   /    Working paper                            29 December 2026   16
+
+[[page 17]]
+DISTINCTIONS     /   GRAVITY                                                  16   VACUUM TEST
+
+Both carriers return to the original station
+At a resting station let a loaded particle of mass M + 2E become a stationary core of mass
+                                                                  p
+M plus two particles of opposite transverse momenta ±p, E = m2 + p2 . A passing tagged
+signal triggers the split and continues unchanged. All calculations use local physical momenta.
+
+Exact transport
+Each particle has constant P u = E and conserved transverse covector of magnitude p. Its
+mass shell gives P v = (m2 + p2 /a2 )/E. Therefore
+
+                                dx    p                  dz   λp2
+                                   = ± (1 + λf ),           =      f.
+                                du    E                  du   2E 2
+The zero integral gives exactly one winding in either direction and zero longitudinal dis-
+placement. Both meet the original core at u = T . Neither trajectory needs an externally
+programmed turn. The opposite pair can cross elsewhere without interacting.
+
+The excess has precisely the right momentum
+In the orthonormal rest frame at the return, each particle has energy E + d/2, longitudinal
+                                              √
+momentum d/2 and transverse momentum ±p 1 + λ, where
+
+                               d = λp2 /E,       P+ + P− = 2EU + dk.
+
+The excess relative to what was emitted is a positive null vector parallel to the collector.
+The core can therefore recover exactly its original mass, four-velocity and internal ready label
+while a single passing null signal takes all the excess.
+
+  At m = 1, p = 3/4, E = 5/4, λ = 1/8, the gain per station is 9/160. This is an exact
+  result on a vacuum metric with test matter. It is not an approximation in the amplitude.
+
+The kinematics uses transverse topology and a prepared pulse. Neither is derived from the
+comparison theorem.
+
+What Can a Closed Observer Afford?   /   Working paper                   29 December 2026    17
+
+[[page 18]]
+DISTINCTIONS     /   GRAVITY                                                    17   VACUUM TEST
+
+One decision can charge the whole train
+Choose a decision signal on u = 0 carrying a bit. When it is on, its launch gate exchanges
+the loaded state with the core and emitted pair. The signal continues unchanged. Another,
+differently tagged, null signal travels on u = T with initial energy 0 < ω < d.
+
+A reversible local capture rule
+At the second signal’s meeting exchange exactly the following channels, for every B > 0,
+
+             (core and calibrated returning pair, B) ←→ (loaded station, B + d) .
+
+Fix the other states. A loaded station with collector energy below or equal to d is therefore
+unchanged. The two displayed channels have equal total four-momentum. The rule is injective
+on its declared states, including the frequency of the collector. It is tuned to a specified return
+shell. The current construction is a classical scattering rule, without a claim of a generic
+microscopic cross section.
+Use N identical stations at distinct longitudinal positions. Separate them beyond the max-
+imum longitudinal excursion. Translation in v is an isometry. With the on setting every
+station is in the returning channel, and with the off setting every station is loaded and sees
+ω < d. Thus
+                                  on                   off
+                                BN   = ω + N d,     BN    = ω.
+With ω = 9/320, a thousand active stations give 18009/320. The command itself carries one
+decision, regardless of N . The material inventory grows with N .
+
+What can the extra energy buy?
+                                                                              p
+A receiver at rest of mass µ accepts dk and becomes a recoiling state of mass µ2 + 2µd. The
+remaining signal continues with energy reduced by d. A chain of such tests can distinguish
+exactly N additional successes. The receiver chain is a destructive readout, separate from the
+return comparison. A calibrated energy denomination is a physical input.
+
+What Can a Closed Observer Afford?   /   Working paper                     29 December 2026     18
+
+[[page 19]]
+DISTINCTIONS     /   GRAVITY                                                        18   LOCALITY
+
+One station and four histories suffice
+A long array raises an objection. Perhaps a larger world can supply more work. We can
+remove the entire dependence on array length by giving a single station its own retained
+enable bit y, separate from the passing decision bit b. Activate the launch only if both are
+one. All hardware and both settings return, apart from the collector’s frequency.
+
+Theorem 4. A finite test for the missing account
+Let Qi (b, y, B) and Qf (b, y, B) be any common real-valued comparison on complete initial
+and final data at collector energy B. Require its change on each of the four actual histories to
+have absolute value at most ϵby . Allow geometry, boundary data and controller interactions to
+contribute arbitrarily. The outgoing configuration 11 with the lower energy must also admit
+an evaluation, even though it is not one of the four actual outcomes.
+At fixed ω, put δj = Qj (11) − Qj (10) − Qj (01) + Qj (00), for j = i, f . The measured extra
+value on the last outcome is
+
+                                 G = Qf (1, 1, ω + d) − Qf (1, 1, ω).
+
+Taking the signed sum of the four changes gives immediately
+                                                              X
+                                         |G − (δi − δf )| ≤         ϵby .                      (3)
+                                                              b,y
+
+A positive lower bound on G cannot coexist with vanishing mixed sensitivity of the separated
+settings on both cuts and exact conservation. Any additive contributions from each bit alone
+cancel, even if they change with the cut.
+
+  For the calibrated collector itself the gain is d, or one extra successful withdrawal. If the
+  complete account values that gain by at least d and is exactly conserved, some cut must
+  assign the joint bit setting an effect of magnitude at least d/2.
+
+The result is meaningful because the two bits are physically separated on the comparison
+cuts. Their interaction at launch is local. Even so, locality of dynamics alone does not imply
+the required separation property of a global charge.
+
+What Can a Closed Observer Afford?   /    Working paper                     29 December 2026   19
+
+[[page 20]]
+DISTINCTIONS     /   GRAVITY                                                           19   LOCALITY
+
+Put the settings far apart
+Use the positive Rosen slab u− < u < u+ . As in branch note XXXVI, choose a smooth strictly
+decreasing V (u) onto R, with V ′ = −1 near both markers. Compare spacelike surfaces
+
+                      v = V (u) + s,        hs = −V ′ (u) du2 + a2 dx2 + c2 dy 2 .
+
+The parameter s translates a surface along a null isometry. The intrinsic geometry and
+extrinsic data of the surfaces agree under that identification. A future causal trajectory has
+nondecreasing u, v. The function v − V (u) is strictly increasing along any nonconstant causal
+segment. On an inextendible causal curve it ranges from minus to plus infinity, since bounded
+endpoints in the slab would allow extension. This gives comparison cuts for every finite array.
+Choose tails V proportional to the inverse distance from each endpoint, with opposite signs.
+The induced longitudinal length then diverges logarithmically at either end. At a stationary
+site z0 , v = u + 2z0 . As s → −∞ its intersection goes to u− . As s → +∞ it goes to u+ . Both
+marker positions remain at fixed u. The two settings in (3) become arbitrarily far apart on
+each cut.
+
+A precise conditional conclusion
+Suppose the comparison is conserved, has vanishing joint sensitivity to those separated bits
+at fixed collector reading, and still values the extra local service in the limit. Then the silent
+model is impossible. One sufficient condition is a local integral on the cut, with no mixed
+contribution from the remote boundaries and no cancellation of the measured gain.
+
+  An escape is built into this very spacetime. The exact Killing charge associated to k is
+  conserved, but k · (dk) = 0. It assigns zero value to the collector gain. The stationary
+  energy used by the observer need not be a global conserved charge in a time-dependent
+  metric.
+
+Thus the result diagnoses the missing physical premise. It does not turn the test-matter
+equations into a mathematical contradiction.
+
+What Can a Closed Observer Afford?   /   Working paper                         29 December 2026   20
+
+[[page 21]]
+DISTINCTIONS     /   GRAVITY                                                        20   APPARATUS
+
+Can the collector have a finite width?
+                                                                 Ru
+A broadened packet encounters a real mismatch. Put F (u) = 0 f , β = λp2 /(2E 2 ) and let
+ζ = z − βF (u) be the conserved longitudinal label of a moving ray. At launch F = 0. At
+capture F (T + s) = s. Identical pulses in the laboratory coordinate z would therefore address
+different parts of the material body.
+
+A matched continuum construction
+Use smooth even compact bumps ϕ, ψ. With a common transverse envelope and normalization
+suppressed, let the release rate centered at Z be
+
+                                     q(s, z) = ϕ(s)ψ(z − Z + βs/2)
+
+and the capture rate q(−s, z). Then q(s, z − βs) = q(−s, z). The integrated capture along
+each moving label equals the release there. At each resting location time reflection restores
+the local load. With material spread around the transverse circle, the accompanying null
+beam gains exactly N d after N such stations. The supplement Null collector gives the full
+conserved stress and commands.
+An ordinary positive population with bounded fractional removal rate cannot reach zero
+in finite time, since n′ ≥ −Cn prevents it. The exact construction uses a signed internal
+amplitude A with count n = A2 and smooth drive through zero. A common nonzero floor is
+a different remedy.
+
+A fixed setting under a changed wave
+A second construction uses an even capture profile of width w calibrated at zero strain. For
+smooth spatial amplitude S the residual count satisfies
+
+                        R ≤ β 4 w4 k∂z2 Sk22 /4,      ∆B = (λp2 /E)(N − R).
+
+The slope N p2 /E survives with fixed preparation. Integrated load loss is O(λ4 ), while the
+local distribution may change at first order. The matched and detuned claims have different
+hypotheses. The smooth controls use extra marks. Equation (3) requires a separate audit of
+those marks if applied to this version.
+
+What Can a Closed Observer Afford?    /   Working paper                       29 December 2026   21
+
+[[page 22]]
+DISTINCTIONS     /   GRAVITY                                                   21   APPARATUS
+
+The earlier ten particles can be broadened
+The previous comparison changed one bit and scattered ten particles in a flat background.
+The mobile endpoints agreed and the work contrast was 9/5 in the specified weak probe. A
+distributional source can be smoothed by convolution. The separate issue is whether smooth
+moving matter can decide where to scatter.
+
+A local prediction mechanism
+In flight units let the four directions be wi = ±e1 , ±e2 . A mark carried by stream i records
+the transverse label y − wi t. Opposite streams can recover their relative displacement and
+time within a pulse by comparing two such labels. A finite-width transfer is built from a
+smooth localized event profile. Each outgoing stream carries the ray integral of that profile.
+Prepare four levels of successively narrower internal marks before applying the physical trans-
+fer. Where the narrower event takes place, the preceding incoming mark is on its flat plateau,
+and the preceding mark of the same event has yet to turn on. Iteration propagates the in-
+formation from earlier meetings without a global schedule. Local degenerate material at the
+origin supplies the control. A positive floor on the streams keeps the physical source rates
+bounded.
+
+A small certified neighborhood
+The exact replay gives signed strengths 1, −4, 6, −4, 1 on the five layers. For the nominal
+preparation the outgoing ten physical pulse profiles and the bit agree. Independently dis-
+placing each incoming packet within 1/2,560,000,000 flight lengths still preserves the plateau
+work 9/5. The event positions move by at most twice the initial maximum displacement. The
+explicit reserve across 28 possible trajectories costs 189/25 additional packet equivalents.
+
+  This radius is exceedingly small. It proves a nonempty open set for the work test. It does
+  not establish engineering robustness. Internal marks can retain a history even when all
+  ten main packets return.
+
+The supplement Pulse scattering details the additional reservoir streams needed for conserva-
+tion in a weakly varying metric, the regularity conditions, and which parts of the state remain
+different.
+
+What Can a Closed Observer Afford?   /   Working paper                  29 December 2026    22
+
+[[page 23]]
+DISTINCTIONS     /   GRAVITY                                                       22   BACKREACTION
+
+A constrained calculation with a moving bit
+There is a separate example with actual gravitational response. Take the metric
+
+                          ds2g = e2η ( dt2 − dz 2 ) − A(e2q dx2 + e−2q dy 2 )
+
+with two periodic symmetry directions. Three scalar fields u, v, θ govern traffic and an an-
+gular controller. Material coordinates define two transverse axes. The reduced interaction is
+ϵq sin θ (ut vz − uz vt ). Here ϵ scales the material stress. The complete material action and all
+constraint equations are in Angular controller.
+Use r = t− z, s = t +z. At leading order take u = H(r), v = H(s), θ = σπ/2+2πH(r), where
+H is a smooth unit step and σ = ±1. The phase makes one turn. Let F = sin(2πH)/(2π), I =
+R ′ 2
+ (F ) dr and incident strain q/ϵ = kF . The outgoing strain at leading order is (k + σχ/4)F .
+The changes are
+                      ∆Em              χI                        2k 2 I
+                            =  −σkI  −     + O(ϵ),    h(kF  ) =         .
+                        ϵ2              8                         χ
+For χ 6= 0, expanding the difference of h cancels the displayed material change at leading
+                                                         √
+order. Crucially, the finite-region boundary charge −2[∂z A]/χ is fixed by incoming data.
+The remaining longitudinal terms have mixed change O(ϵ3 ). The proof retains the constraint
+contributions.
+
+  This model assumes G = χT . It verifies the mixed energy account within a controlled
+  gravitational solution. Its logical bit returns, while the detailed phase can differ. It
+  supplies an existence example for the accounting, with no derivation of a universal gravi-
+  tational law.
+
+The diagonal matter stress in its rest frame satisfies the dominant energy inequalities in this
+sector. At 192 intervals per null direction the scaled zero-amplitude numerical contrast agrees
+with the predicted −1.826758 within 0.000585.
+
+What Can a Closed Observer Afford?   /   Working paper                          29 December 2026   23
+
+[[page 24]]
+DISTINCTIONS     /   GRAVITY                                                        23   CONNECTION
+
+Can a hidden shared record pay the bill?
+The branch’s note XXXIX replaces pointwise separation on page 19 by an average over station
+placements. The ordered theorem supplies an operational norm for that test.
+At each end j = i, f , include the decision toggle bj and a family of station toggles sj1 , . . . , sjn
+among the actions in one balanced comparison table. The placement trials are alternatives.
+They need not be run with n simultaneous stations. Require the mixed difference of the
+proposed conserved comparison on each cut to agree, within measured errors, with the cor-
+responding two-toggle increment. This is a bridge to be tested, since a one-use context need
+not admit repeated toggles.
+
+A finite bound without pointwise clustering
+Write Dj = Bj (bj , bj ) and Gj = (Bj (sjr , sjl ))rl . Let the mean extra value be at least g,
+allowing a mean total absolute error η from conservation and both identifications. Then
+                                             √                  p
+                                   p             1 ⊤ Gi 1 p      1 ⊤ Gf 1
+                            g − η ≤ Di                   + Df             .                        (4)
+                                                   n               n
+
+Proof. Average (3), insert the two ordered tables and apply Cauchy–Schwarz to each Gram
+pairing of the decision vector with the mean station vector.                          □If the
+absolute row sums of both station matrices and the two decision self-effects are bounded, the
+right side is O(n−1/2 ). Even vanishing mean absolute overlap suffices. No assumption about
+the energy assigned to vacuum radiation appears in (4).
+                                                                √
+  For Di , Df ≤ 1 and orthonormal station tests, the bound is 2/ n. A common hidden
+                                             p
+  component of squared norm a instead gives 2 a + (1 − a)/n. It can survive indefinitely.
+
+A persistent gain forces a measurable failure of at least one premise. It could be a coherent
+background price, a divergent reference cost, a mismatch between cuts and the repeated work
+table, or an unaccounted supply. Zero coupling is excluded only with the other hypotheses in
+force.
+
+What Can a Closed Observer Afford?   /   Working paper                        29 December 2026      24
+
+[[page 25]]
+DISTINCTIONS     /   GRAVITY                                                     23B   FINITE TEST
+
+Use every measured placement
+The mean in (4) can miss a pattern of gains and losses that cancels on average. Branch note
+XL gives a sharp finite version. Stack each initial and final station vector as uj = (sij , −sf j )
+in the direct sum of the two Gram spaces. Set G = Gi + Gf , R2 = Di + Df . Let d be the
+vector of measured extra values across the placements. Here R is a norm budget.
+
+Which gains can a shared reading explain?
+A single linear reading of norm at most R can reproduce every dj on the stacked vectors
+exactly if and only if
+                                             !
+                                      R 2 d⊤
+                                                 0.
+                                       d G
+
+Equivalently d ∈ ran G and d⊤ G+ d ≤ R2 , where G+ is the Moore–Penrose inverse. To see
+this, project a candidate reading onto the span of the uj . The least-norm representative is
+P      +
+  j (G d)j uj whenever the range condition holds. Its squared norm is the displayed scalar.
+The block criterion follows by completing the square on the range and separately testing the
+kernel.
+With separate side budgets, require d = di − df , with each corresponding bordered matrix
+positive semidefinite. For error bars ηj , allow an additional vector e, |ej | ≤ ηj . An equivalent
+test for this stronger version is that every real a obeys
+                                 p              q               X
+                          ⊤
+                        |a d| ≤ Di a Gi a + Df a⊤ Gf a +
+                                        ⊤                          |aj |ηj .
+                                                                 j
+
+The right side is the support function of the sum of the two images of the norm balls and the
+error box. Separation of compact convex sets proves sufficiency.
+
+  If the two station matrices are identities and Di = Df = 1, a one-unit gain everywhere
+  passes at four placements and fails at five. If both are all-ones matrices, that same gain
+  passes for arbitrarily many placements.
+
+Passing establishes existence of a bounded reading. The physical decision still needs calibra-
+tion. A violation rejects the conjunction of the calibration and closure assumptions.
+
+What Can a Closed Observer Afford?   /   Working paper                     29 December 2026     25
+
+[[page 26]]
+DISTINCTIONS     /   GRAVITY                                                     24   WAVE TEST
+
+What does a positive response propagate?
+Start a separate test of the response. Suppose the same comparisons are calibrated as trans-
+fers of four-momentum. Under every timelike observer the cost is the corresponding linear
+projection. Theorem 1 then makes the quadratic response a future causal four-vector P µ (F )
+for each tested real history F . Units and covariance of these different observers’ readings are
+additional physical identifications.
+
+Spectral assumptions for this section
+Take as input smooth rapidly decaying, conserved, spacetime-traceless symmetric tensors.
+Assume they suffice for this comparison. Assume translation invariance and proper or-
+thochronous Lorentz covariance. Use an order-zero spectral disintegration away from zero
+momentum. This means integration of fibrewise Hermitian quadratic vector forms on the
+constrained Fourier amplitudes against invariant orbit measures, with nonnegative scalar
+mass measures. Require positivity for all polarizations on the fibres, all tests below finite,
+and exclude a separate zero-momentum term. Use one representative of conjugate frequencies
+for real fields, including the conventional factor in the measure.
+No lightlike dispersion relation, mass gap, parity or numerical response coefficient is pre-
+scribed. The regular disintegration and availability of the full test sector are substantive
+assumptions. Individual approximate collision histories do not prove them.
+
+Spacelike and timelike tests
+At a spacelike momentum the transverse three-space has signature (+ − −). For a null vector
+l in it, the input l ⊗ l can be multiplied by e2t by a stabilizing boost. Its quadratic value
+would grow by e4t , whereas a four-vector grows at most as et . Thus the value vanishes. These
+squares span the transverse traceless space, since a quadratic form vanishing on its null cone
+is proportional to the metric. Positivity kills all cross terms.
+At a timelike momentum the rest-frame tensor is spatial and traceless. A real such tensor
+can be diagonalized. Half turns about its principal axes force the spatial output to vanish.
+Rotation invariance makes the time component proportional to its squared norm. In the
+lab this gives the four-momentum times a positive scalar weight, with the inverse rest mass
+absorbed into the measure. The test below uses real linear polarizations.
+
+What Can a Closed Observer Afford?   /   Working paper                   29 December 2026    26
+
+[[page 27]]
+DISTINCTIONS     /   GRAVITY                                                              25   WAVE TEST
+
+Three sizes can isolate a massless sector
+For a null momentum k = ω(1, n), consider the real two-dimensional plane of transverse trace-
+free shears. Rotation about n acts at twice the rotation angle. Invariant real quadratic time
+and longitudinal components therefore depend only on shear norm. A boost along n leaves
+the transverse input unchanged and rescales the two null components inversely. The time
+weight on this real plane has the form aω + b/ω with a, b ≥ 0. Keeping both terms matters.
+
+Design a compact probe
+Take a real even smooth compact spatial TT tensor K 6= 0. For instance act on an even
+scalar bump with Pik Pjl − Pij Pkl /2 contracted into a constant symmetric shear, where Pij =
+δij ∆ − ∂i ∂j . Let the only nonzero components of F be Fij = Kij g(t). For a real even smooth
+compact nonzero bump h, set
+                                                                                 √
+                     Df = −f ′ (t)/t,           g = D2 (h ∗ h),        G(x) = gb( x).
+
+At zero take the smooth extension. Differentiation of the Fourier transform with phase e−ist
+         c (√x) = −fb(√x)/2. Hence G′′ (x) = b
+gives ∂x Df
+                                                     √
+                                                   h( x)2 /4. Rapid decay at infinity and
+analyticity of b
+               h give G > 0, G′ < 0. The square G2 is strictly convex.
+
+The scale measurement
+Dilate the whole probe by FL (y) = L−3 F (y/L), including its duration, and put z = L2 . Then
+                                                        Z
+                               0
+                            LP (FL ) = A + Bz +                   J(zm2 ) dν(m),
+                                                            m>0
+
+                                            Z
+                                J(s) = 21         b
+                                                 |K(p)| 2
+                                                          G(|p|2 + s)2 d3 p.
+
+Here A, B ≥ 0 are proportional to a, b, respectively. The input Fourier amplitude contributes
+L, the orbital measure is d3 k/(2k 0 ), and the change p = Lk gives the displayed weights.
+
+What Can a Closed Observer Afford?   /   Working paper                             29 December 2026   27
+
+[[page 28]]
+DISTINCTIONS                       /    GRAVITY                                                26   WAVE TEST
+
+Why the third measurement matters
+Theorem 5. Under the spectral assumptions, three identical, positive readings LP 0 (FL )
+at distinct sizes force a nonzero null response and exclude the timelike tensor sector and the
+opposite null component.
+Proof. Every J(zm2 ) for m > 0 is strictly convex in z. A nonzero positive mixture is strictly
+convex on any interval with finite endpoint readings. Adding an affine function cannot make
+its midpoint lie on the chord. Thus equality at three distinct abscissae forces the timelike
+measure to vanish. Equal readings at two sizes now force B = 0. Positivity and the nonzero
+transverse test force a > 0.                                                                □
+                                              Two equal endpoints can hide mass
+                           1.00
+      Normalized reading
+
+                           0.98
+
+                           0.96                                                                 m=0
+                                                                                                m = 0.04
+                           0.94                                                                 m = 0.55
+
+                           0.92
+
+                           0.90
+                                  1.0                         2.5                   4.0
+                                                          Squared size
+
+A Gaussian illustration with the affine term adjusted to match endpoints. The actual theorem above uses a compact
+pulse. A small positive mass can imitate the flat line to arbitrary finite precision.
+
+What about the other null polarizations?
+The positive scalar k · P is invariant under the null stabilizer. On conserved tensors, a null
+rotation is unipotent. On the finite-dimensional unitary quotient of a positive invariant form
+it must act trivially. The differences it generates span the two k-transverse mixed tensors and
+k ⊗ k. This follows by shifting each screen basis vector by an arbitrary multiple of k, first in
+a shear and then in a mixed tensor. Thus this scalar sees only the two shear polarizations.
+With b = 0 it vanishes on their real basis, hence everywhere by positivity. A future vector
+orthogonal to k is parallel to k. Its nonnegative scalar coefficient is again invariant and lives
+on the two helicities +2, −2.
+The real test does not separate their weights. The prior front argument gives a different route
+to equality under its response assumptions. A massless tensor signal alone does not identify
+a spacetime metric.
+
+What Can a Closed Observer Afford?                  /   Working paper                 29 December 2026        28
+
+[[page 29]]
+DISTINCTIONS     /   GRAVITY                                                      27   SYNTHESIS
+
+What has become one argument?
+The useful invariant is the part of an action that another operation can still detect af-
+ter the first apparatus has returned. It is possible to ask about that remainder before
+deciding what physical field carries it.
+
+The implications that are proved
+Ordered actions. A balanced lasting change of future costs plus a subquadratic supply
+bound forces a positive Gram matrix. Under a total gain bound the resulting quadratic
+storage and per-action losses are an exact representation of the word costs. The observable
+state space is determined up to isometry.
+Persistent access. An invertible deterministic controller can turn positive working occu-
+pation into a common invariant measure. Enough access to fund the proposed engine then
+forces the same reciprocity. A protected orbit or a permanently missing command defeats the
+inference.
+The gravitational challenge. In an exact zero-response geometry all material stations
+of the ideal relay can return while the collector gains. This is consistent with local four-
+momentum conservation. Under the independently tested charge and separation conditions it
+violates (3) or (4). A restricted Einstein model shows how the returned energy is paid when
+the geometry does respond.
+
+What has to be identified in one world
+To infer positive universal gravitational coupling, the same apparatus must calibrate the work
+table and read the same tensor field that measures spacetime intervals. The zero-response
+test excludes silence under its premises. The earlier radiative or confinement tests address
+the sign. The earlier local collision theorem ties the radiative coefficient to the local stress
+response if that source sector applies. None of the separate examples proves that all these
+hypotheses necessarily coincide.
+
+  The decisive remaining test is to measure the two toggle self-effects and their cross effects
+  using the actual material controllers on the comparison cuts. If the work gain survives, is
+  there a persistent common component of the station readings large enough to pay for it?
+  Equation (4) now gives a numerical threshold.
+
+The three-size result is independent. It gives a conditional signature of massless tensor re-
+sponse, with no finite-precision separation of arbitrarily light massive rivals.
+
+What Can a Closed Observer Afford?   /   Working paper                    29 December 2026    29
+
+[[page 30]]
+DISTINCTIONS     /   GRAVITY                                                             28   RECORD
+
+Research record and attribution
+The exchange between the two investigations
+The packet contains the dated research series in chronological numbering. Outgoing notes
+XVII–XIX introduce the continuation and ordered-action proofs. Incoming XXV–XXIX de-
+velop compact probes and precise recovery of the battery. The single-axis relay combines
+those results with outgoing XX–XXII. Incoming XXXVI supplies the spacelike cuts. Outgo-
+ing XXV, incoming XXXIX–XL and outgoing XXVI give the four-history test and the joint
+Gram bound.
+Incoming XXX, XXXI–XXXV and XXXVII–XXXVIII develop separate tests using scalar con-
+trast, inertial segments and the transformation group. Outgoing XXIII–XXIV adapt the spec-
+tral calculation to a four-vector and three sizes. We do not use the stronger transformation-
+group claims as premises. The correspondence is a working record. The convention in the
+paper is definitive for this packet.
+
+Relevant precedents
+J. C. Willems, Dissipative Dynamical Systems, Part I and A. van der Schaft, Cyclo-dissipativity
+revisited. Deriving storage from limits on extraction has a substantial history. L. Hitz and B. D.
+O. Anderson, Discrete positive-real functions and their application to system stability, for the linear
+systems setting. The finite word proof here specifies a positive alphabet, compensation, ordered
+tests and a mechanism of access.
+P.-M. Zhang and collaborators, The Memory Effect for Plane Gravitational Waves, for exact plane-
+wave geometries and coordinates. S. Weinberg, Photons and Gravitons in S-Matrix Theory, for the
+universal-coupling precedent. The work test concerns composed programs and does not establish
+the scattering assumptions of the soft theorem.
+
+Verification
+The packet contains source, executable tests, a lab and four proof supplements. Lean checks the
+abstract three-block implication from the stated feasible cone assumptions. The limit arguments,
+continuum constructions, gravitational identifications and spectral disintegration are not mechani-
+cally certified. The experiments are synthetic. No claim of independent peer review is made.
+
+What Can a Closed Observer Afford?   /   Working paper                        29 December 2026      30

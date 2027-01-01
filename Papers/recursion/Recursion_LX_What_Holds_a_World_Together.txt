@@ -1,0 +1,913 @@
+What Holds a World Together
+Recursion · LX   /   Research draft
+Source paper   Recursion_LX_What_Holds_a_World_Together.pdf
+
+§ 1   Distinctions / Recursion LX   /   What Holds a World Together
+
+Can a population become difficult to separate even if nothing will ever ask it a question about its past?
+
+Yes, relative to what the separating motion can touch. An ordinary exchange can leave correlations that make almost every way of dismantling a large component unavailable. The same exchange can be invisible in every direct photograph of the contacts.
+
+In the sharpest small-register example each body has three places to meet and each place carries one independent, maximally mixed qubit. Once the fraction of free slots tends to zero, a later reversible motion of the contacts alone, treating all places interchangeably, must leave at least 26/27 of the population in one connected component in the limit. That fraction is attainable.
+
+Recognizing which places form one body changes this answer. So does having access to the qubits themselves. The distinction between these possibilities is the subject of this paper.
+
+31 December 2026 · Research draft following What a Cut Must Carry. No spatial embedding, scheduled formation stages, intermediate read or future service requirement is used.
+
+§ 2   Results / Read first   /   Where the claim stops
+
+Consider a closed system which begins with no contacts. A single Hamiltonian creates and removes contacts. At the date of a test, allow some other motion to act on the existing material. Ask which fragmentations it can physically produce. This test defines resistance. It never enters the formation law.
+
+Later access  |  Result for three slots per body
+All slots interchangeable, one qubit each  |  Sharp minimum 26/27
+Body boundaries visible, one qubit each  |  Bounded groups possible
+Arbitrary graph operations, growing registers  |  A sharp capacity threshold
+All contacts and all their registers  |  Complete reversal possible
+
+The first two rows concern graph operations that leave the data registers alone. The minima concern the fraction in the largest component with probability tending to one at the dense dates defined on page 20. Attainment can use a highly collective operation. A component need not preserve any named edge.
+
+Three separate questions
+
+Formation asks whether a giant component appears. Persistence asks how frequently it exists under the uninterrupted law. Resistance asks which later operations can destroy it. The first two answers are identical in our two control gases. The third is different.
+
+Reversibility cannot force universal binding. The comparison isolates a physical consequence of exchanging occupied material while charging every register that could undo it.
+
+§ 3   Premises / The no-go   /   The empty world fits
+
+Let a contact register have an empty basis state and a space for all allowed contact arrangements. Put any independent input material beside the empty register. A closed unitary can redistribute the support of this state. It cannot increase its rank. The original unlinked subspace already has space for the entire input.
+
+In finite dimensions the exact inverse returns to it. Even the unswitched time-independent Hamiltonian has arbitrarily accurate returns. To see this, divide the torus of its eigenphases at integer dates into finitely many boxes. Two dates fall in one box, so their difference brings every phase close to one. As the boxes shrink the return dates become unbounded or there is an exact period.
+
+A second obstruction
+
+If a population starts maximally mixed on all degrees of freedom, its law is stationary for every Hamiltonian. Independent disorder below means independent maximally mixed registers and a specified vacant contact sector. It is a low-entropy boundary for the contacts.
+
+Why the previous count cannot simply be reused
+
+In LIX the m! different old pairings were alternatives which had to serve distinct possible future inputs. A single coherent state over the same pairings need not represent m! distinguishable old worlds. Dropping the later question removes the premise of that count. We will instead calculate a reduced state created by work already done.
+
+An inaccessible correlation today can restrict an operation today. No later request to name a partner is needed.
+
+§ 4   Material / Equal opportunities   /   A gas of occupied slots
+
+There are N distinguishable bodies. Each carries d contact slots. Put M = dN and take M even throughout. A contact arrangement G is a partial matching of the M slots. A slot is vacant or has one partner. Loops within a body and parallel links between bodies are allowed. Bodies belong to the same component when the resulting multigraph connects them.
+
+The graph has one orthogonal state per matching. Its size T(M) obeys
+
+    T(0)=T(1)=1,\qquad T(M)=T(M-1)+(M-1)T(M-2).
+
+Each slot also carries a q-level register. The input is
+
+    \rho_0=|\varnothing\rangle\langle\varnothing|\otimes I/q^M .
+
+The identity acts on all registers. The state is a product. No register contains its future partner’s address. The contact sector has order M log M bits of available capacity. The model assumes a matching constraint and no independent states for invalid address lists.
+
+Which symmetry is physical?
+
+A permutation of all slots preserves the contact rule. The partition into bodies is coarser physical structure used to define connectivity. We will also allow operations preserving only the grouping into bodies. Neither symmetry fixes a preferred edge, a coordinate, an origin or a distance. Sections below show why the distinction matters.
+
+A slot is an available place for one contact. The pairing space, the number of slots, a common coupling and opportunities between every pair are supplied.
+
+§ 5   Material / One Hamiltonian   /   The two worlds
+
+Let Cᵢⱼ add the edge ij if both slots are free, and give zero otherwise. Its adjoint removes that edge. Take ℏ = 1 and one common coupling as the unit of inverse time. In the exchange gas Sᵢⱼ swaps the two occupied data registers. In the idle gas replace Sᵢⱼ by the identity. Both use
+
+    H_S=\frac{1}{\sqrt{M}}\sum_{i<j}(C_{ij}+C_{ij}^\dagger)\otimes S_{ij}.
+
+Neither law has a diagonal preference for bonds. Joining and leaving have equal inverse amplitudes. The normalization is collective. There are order M possible partners per free slot. It is not a finite spatial range assumption.
+
+Exact reduction
+
+Write P_G for the product of data swaps on G and H₀ for the bare graph Hamiltonian. The factors in P_G are disjoint. Hence
+
+    W=\sum_G |G\rangle\langle G|\otimes P_G,\qquad
+
+    H_S=W(H_0\otimes I)W^\dagger .
+
+This follows on each transition separately. W acts as identity at the initial vacancy. If a_G is the bare graph amplitude at time t, the joint state is
+
+    \rho(t)=q^{-M}\sum_{G,F} a_G\overline{a_F}|G\rangle\langle F|\otimes P_GP_F^\dagger .
+
+Every joint measurement diagonal in G sees the same statistics in the two gases for this input. Even conditional on a particular G the data alone are maximally mixed. The distinction is in off-diagonal blocks.
+
+§ 6   Material / A physical test   /   Where did the information go?
+
+Let c(π) count permutation cycles including fixed slots. With g the involution of G, tracing out data gives
+
+    (\rho_{\rm graph})_{GF}=a_G\overline{a_F}\ q^{c(gf^{-1})-M}.
+
+A string is invariant under a permutation exactly when it is constant on every cycle. This proves the trace factor. A later operation can detect it without reading any old word.
+
+Reverse the bare contact motion
+
+Apply exp(itH₀) to the contact space, leaving the registers alone. The idle world becomes empty with certainty. The return probability in the exchange gas is
+
+    \sum_{G,F}|a_G|^2|a_F|^2 q^{c(gf^{-1})-M}.
+
+For six slots with one qubit each, at t = 1.25 the value is 0.140361 to six places. At the same date both worlds have identical probabilities for every arrangement of contacts. The comparison is a diagnostic intervention. The gas has no instruction to reverse at a special date.
+
+What remains invariant under a change of description?
+
+W relates the closed dynamics by a unitary change of variables. It also changes which operations leave the records alone. Conjugate the test along with the dynamics and the distinction goes away. The physical factorization and the allowed access are therefore indispensable to the claim.
+
+Calling this a new attractive potential would give the wrong prediction. Every ordinary contact probability agrees before the test.
+
+§ 7   Growth / A radial coordinate   /   Count all competitors
+
+Put k = number of occupied edges, F = M−2k, X = F/M. Here F counts free slots. Let |k⟩ be the normalized equal superposition of arrangements with k edges. There are
+
+    L_k=\frac{M!}{(M-2k)!\,2^k k!}
+
+such arrangements. Each parent admits F(F−1)/2 additions and each daughter k+1 deletions. The empty state stays in the span of these uniform vectors for H₀. The off-diagonal entry between k and k+1 is
+
+    a_k=\sqrt{\frac{(k+1)(M-2k)(M-2k-1)}{2M}}.
+
+Thus, conditional on k in a one-date measurement, the matching is uniform. This is a result of the coherent evolution and symmetry. We never assume a random graph sampled by an external bath.
+
+Connection to two-mode conversion
+
+For algebra on this subspace only, introduce bosonic modes a,b with charge a†a + 2b†b = M. The radial Hamiltonian is
+
+    H=(b^\dagger a^2+(a^\dagger)^2 b)/\sqrt{2M}.
+
+The occupation of mode b is k. No extra oscillator or external clock was added. The same radial dynamics occurs in the literature on atom and molecule conversion. Our graph and access questions require information beyond this coordinate.
+
+In all subsequent statements of probability, sample the quantum state at one date. Averages over dates combine separate trials. Repeated monitoring can change the motion.
+
+§ 8   Growth / Exact equations   /   An initially empty gas
+
+In the radial space write h = 1/M, K = H/M, Z = b†a²/M^(3/2), X = a†a/M and Y = i√2(Z−Z†). A dot denotes the Heisenberg derivative i[H, ·]. Multiplication of the adjacent shift coefficients gives
+
+    \dot X=Y,\qquad \dot Y=4X-6X^2+2h ,
+
+    Y^2+4K^2=4[X^2(1-X)+hX+h^2(1-2X)] .
+
+In particular the squared energy density is conserved at ⟨K²⟩ = (M−1)/(2M²). At the empty cut X is one and Y has zero mean. The scalar solution of x″ = 4x−6x² with these initial values is
+
+    x(t)={\rm sech}^2 t,\qquad 1-x(t)=\tanh^2 t .
+
+This is a short-time approximation to the vacancy, not a closure assumption for arbitrarily late dates. The next estimate gives its valid window.
+
+§ 9   Growth / An error estimate   /   The first expanding interval
+
+Put Δ = X−x, D = Y−x′ and E = ⟨4Δ²+D²⟩, with the expectation at the empty cut and operators in the Heisenberg picture. Differentiating in the stated order yields
+
+    E'=\langle D[8-6(X+x)]\Delta+{\rm adjoint}\rangle+4h\langle D\rangle.
+
+The bracketed multiplier has norm at most eight. Cauchy–Schwarz and 16‖Dψ‖ ‖Δψ‖ ≤ 4E bound the absolute derivative by 4E+4h√E. Initially E = 2(M−1)/M². Integrating the inequality for √E gives
+
+    \sqrt{E(t)}\leq\frac{\sqrt{2(M-1)}}{M}e^{2|t|}+\frac{e^{2|t|}-1}{M}.
+
+It follows that the root mean square error of X is at most half the displayed bound. For a fixed 0 < a < b < 1/4, uniformly on
+
+    a\ln M\leq |t|\leq b\ln M ,
+
+the vacancy fraction goes to zero as a power of M in mean, and with high probability it is much smaller than 1/ln M. We will use both facts.
+
+Formation time
+
+At fixed t the limiting contact fraction is tanh² t. The threshold for d ≥ 3 is therefore at
+
+    t_c=\mathrm{arctanh}(1/\sqrt{d-1}).
+
+For d = 3 this gives 0.881374. The calculation on the following page specifies which component becomes large. A critical finite-size window is outside this estimate.
+
+§ 10   Growth / From contacts to bodies   /   The fraction in one component
+
+Let p be the limiting fraction of paired slots. A uniform partial matching is obtained by first pairing all slots uniformly, then keeping a uniform specified number of those edges. This is the regular configuration model with a fixed count of retained edges.
+
+For d ≥ 3 the fraction in the largest connected component converges in probability to
+
+    G_d(p)=1-z^d,\qquad z=1-p+p z^{d-1},
+
+where z is the smallest solution in [0,1]. A trial branch fails if the edge is absent or the other d−1 branches all fail. The rigorous size conclusion follows from Janson’s bond percolation theorem for the configuration model. His independent retention case sandwiches a fixed count by using one random edge order at p−δ and p+δ. Concentration of the counts and continuity give the stated result, including the threshold by squeezing. Endpoints follow by monotonicity.
+
+Slots per body  |  Critical paired fraction  |  Giant at p = 3/4
+2  |  No giant for fixed p < 1  |  0
+3  |  1/2  |  26/27
+4  |  1/3  |  Above 98%
+
+In particular the first growing interval has a component containing a fraction tending to one for d ≥ 3. A direct cut bound later in this paper also proves the near-full case without the percolation theorem.
+
+A giant component is defined by connected membership. No metric embedding, finite signal speed or stable assignment of neighbors follows from its existence.
+
+§ 11   Persistence / No chosen starting date   /   What happens after the first return?
+
+Choose any interval I of duration T, possibly starting extremely late. Write a bar for averaging the one-date laws over it. We first prove
+
+    \overline{\langle X\rangle}=O(1/\ln M+1/T).
+
+Consequently the giant contains a fraction tending to one on average whenever T grows without bound and d ≥ 3. The estimate does not depend on equidistribution of frequencies or approach to equilibrium.
+
+A sharper statement
+
+When T/ln M tends to infinity, the following limits hold for one date drawn uniformly in I and the contact measurement at that date.
+
+    (\ln M)\,\overline{\langle X\rangle}\longrightarrow 4,\qquad
+
+    -\frac{\ln X}{\ln M}\ \Longrightarrow\ {\rm Uniform}[0,1/2] .
+
+The event X = 0 has vanishing probability. It may be assigned an arbitrary exponent for the second statement. For d ≥ 3 we obtain
+
+    {\Pr}(\text{every body connected})\longrightarrow 1-2/d .
+
+For d = 2 no linear component appears with appreciable probability even at a specially chosen date. Many contacts alone do not imply a common world.
+
+The interval averages are uniform in their starting date. Recurrences at individual late dates are allowed. None of these statements selects future trials by whether they succeeded.
+
+§ 12   Persistence / An averaged derivative   /   A bounded observable for slow motion
+
+For b between √h and 1 put r = x/(x+b), ℓ = ln(1+x/b). Use either f₀ = 1/(x+b) or f₁ = ℓ/(x+b). Let B be the real part of ⟨f(X)Y⟩. The shift sending one occupation to the next has coefficient bounded by a constant times x+2h at output vacancy x after dividing H by M. The same holds for Y. Thus B is O(1) for f₀ and O(1+ln(1/b)) for f₁.
+
+The exact equations give, uniformly in the date,
+
+    B'=\langle g_f(X)\rangle-4\langle K f'(X)K\rangle
+
+    \qquad+O(h/b+h^{3/2}/b^2),
+
+    g_f(x)=(4x-6x^2)f(x)+4x^2(1-x)f'(x).
+
+Control of the error
+
+On either shift the change of x is 2h. Taylor expansion of i[H,f(X)] about the output x gives f′(X)Y with row error bounded by C h(x+2h) times the local supremum of |f″|. Multiplying by Y costs another C(x+4h). There are a bounded number of diagonals. The supremum of (x+b)²|f″| is O(1/b), also on neighboring rows since b ≥ √h. The resulting operator error is O(h/b).
+
+The terms 2hf and 4(hx+h²(1−2x))f′ have this same order. Finally ‖[K,f′]‖ = O(h/b²). Moving one K past f′ costs O(h^(3/2)/b²) in expectation by the conserved ‖Kψ‖. This proves the estimate even near zero vacancy.
+
+§ 13   Persistence / First bound   /   Most slots are occupied
+
+The two scalar expressions from the preceding identity are
+
+    g_0=4r(1-r)-2xr(3-2r),
+
+    g_1=4(1-x)r^2+g_0\ell .
+
+In particular, for L = ln(1/b),
+
+    g_1\leq 4+8/e-2xL .
+
+Indeed (1−r)ℓ ≤ 1/e and r(3−2r) ≥ r. Write xrℓ = xℓ−x(1−r)ℓ, with x ln(x+b) ≥ −1/e. These estimates bound all positive errors.
+
+Take b = M^(−1/6). The energy term has size O(h/b²) because ‖f′‖ is at most a constant times b⁻². The derivative integrates to an endpoint difference O(1+L) divided by T. This gives the first mean bound on page 11.
+
+No concentration in a narrow range of scales
+
+Now use f₀ for any √h ≤ b ≤ 1. Its energy term is nonnegative in B′. The negative part of g₀ is bounded in magnitude by 6x. Consequently, when T tends to infinity,
+
+    \overline{\langle r(1-r)\rangle}=o(1)
+
+uniformly in b. The chance that X lies between b/A and Ab tends to zero for every fixed A > 1. This will permit a sharp transition between vacancy scales without postulating a distribution.
+
+The argument uses a bounded difference across the actual interval. It also applies to dates well beyond the first coherent return.
+
+§ 14   Persistence / The bottom of the walk   /   Why some contacts must remain open
+
+Write J = H/√M. In the initial state its spectral distribution converges to a centered Gaussian with variance 1/2. For each fixed power only finitely many entries of J are visited. The j-th upward entry tends to √((j+1)/2), the oscillator position matrix. Its vacuum moment generating function is exp(s²/4), by commuting the raising and lowering exponentials. These moments determine the Gaussian. Moment convergence here gives weak convergence by tightness and bounded higher moments.
+
+Let P project onto configurations with at most F free slots. Near this end of the radial walk
+
+    \|JP\|\leq C(F+2)/\sqrt{M} .
+
+Cut the spectral space of J at absolute value δ. For the evolved empty state ψₜ,
+
+    \|P\psi_t\|\leq\|{\bf1}_{|J|\leq\delta}\psi_0\|+\|JP\|/\delta .
+
+On the high part insert J times its restricted inverse, using ‖PJ‖ = ‖JP‖. The low part is conserved. Taking F = o(√M) and then δ down to zero gives a vanishing bound uniform at all dates.
+
+Match this to the scale estimate
+
+For F = a√M the limsup probability is O(a^(2/3)) for small fixed a, by taking δ = a^(2/3). On a growing interval use page 13 at b = √h to exclude X between a√h and A√h, then take a down to zero. Hence X/√h tends to infinity in probability on such intervals, although X itself tends to zero.
+
+The large number of still-open slots will distinguish two places per body from three.
+
+§ 15   Persistence / Resolve the scales   /   A logarithmically broad law
+
+Assume T/ln M tends to infinity. In f₁ first take b = A√h for a fixed A ≥ 1. Then r tends to one in probability by page 14. The bounded term r(1−r)ℓ tends to zero. In the last part of g₁ replace xr(3−2r)ℓ by x ln(1/b) in mean. The error tends to zero since |r(3−2r)−1| ≤ 1−r and x|ln(x+b)| tends to zero in mean by boundedness and X tending to zero.
+
+The endpoint term is o(1). The energy term is O(1/A²). Therefore
+
+    2\ln(1/b)\,\overline{\langle X\rangle}=4+O(A^{-2})+o(1).
+
+Send M to infinity and then A to infinity. The ratio 2 ln(1/b) divided by ln M tends to one. This proves the constant four.
+
+Move the threshold
+
+For b = M^(−s), 0 < s < 1/2, the energy error vanishes. The no-concentration result on page 13 implies r² may be replaced by the indicator of x ≥ b in mean. To see this, use a large fixed multiplicative band, then widen it. The same argument discards r(1−r)ℓ. The other substitutions remain valid since (1−r)ℓ is bounded and X tends to zero. We obtain
+
+    4\Pr(X\geq M^{-s})=2s\ln M\,\overline{\langle X\rangle}+o(1)\longrightarrow 8s .
+
+This is the claimed uniform exponent law. In particular, on these longer intervals X ln M tends to zero in probability, even though its expectation tends to four. This last distinction matters for the capacity argument.
+
+§ 16   Persistence / Rare large reversals   /   When the graph opens again
+
+The same identity with a fixed polynomial f(x) = xʲ gives for j ≥ 0
+
+    (4j+4)\,\overline{\langle X^{j+1}\rangle}-(4j+6)\,\overline{\langle X^{j+2}\rangle}
+
+    \qquad =O_j(1/T+1/M).
+
+Divide by the mean vacancy. In the long intervals of page 15, the law weighted by X and normalized by its mean converges by moments on [0,1] to the density 1/(2√(1−x)). The ratio of consecutive moments is (2j+2)/(2j+3). For fixed 0 < v < 1, integrate the reciprocal weight above v to recover
+
+    (\ln M)\Pr(X\geq v)\longrightarrow 4\mathrm{arctanh}\sqrt{1-v}.
+
+This is an unconditional statement about the frequency of large openings. The weighted law entered only as a proof device.
+
+Finite sizes can be misleading
+
+The infinite-duration mean at fixed M is computed by projecting onto the simple eigenvalues of the radial Jacobi matrix. All off-diagonal entries are nonzero. The first component determines an eigenvector by recurrence, so this spectrum is simple.
+
+Total slots M  |  100  |  400  |  1,000  |  3,000  |  Limit
+ln M times mean vacancy  |  1.7662  |  2.0291  |  2.1699  |  2.3132  |  4
+
+The convergence is slow. The four finite numbers neither establish the limit nor approximate it closely. The proof uses averaged derivatives and the lower spectral scale.
+
+§ 17   Connectivity / Two places   /   Many bonds and no giant component
+
+For d = 2 every component is a path or cycle, with loops and double edges allowed. Conditional on F vacancies, follow one slot from a starting body. At each step among previously unexposed slots the chance to find a vacancy is at least F/M, since all slots discovered so far on a continuing route were paired. Returning to the starting body also stops the exploration.
+
+If a component has at least L bodies, one of its two directions traverses at least ⌊(L−1)/2⌋ steps from some body. The union bound costs at most
+
+    2N\,(1-F/M)^{\lfloor(L-1)/2\rfloor}.
+
+By page 14, F exceeds M^(1/3) with probability tending to one uniformly over all dates. Taking L of order M^(2/3) ln M with a sufficiently large constant excludes any linear component at any chosen date.
+
+What scale remains?
+
+If X = M^(−s+o(1)) with 0 < s < 1/2, the largest component has size M^(s+o(1)) in probability on the logarithmic scale. The upper bound follows above. For the lower bound start at one body and follow M^(s−δ) steps. The total risk of vacancy or closing a cycle is O(M^(s−δ)(X+1/M)), since only the remaining starting slot can close the route. This vanishes for every fixed 0 < δ < s.
+
+The estimates are uniform on exponent intervals strictly inside (0,1/2) with a fixed tolerance. Thus at d = 2 the logarithm of the largest size divided by ln M also approaches a uniform law on [0,1/2] for long intervals.
+
+A change in how many contacts constitute a body can alter connectivity even with exactly the same occupation process.
+
+§ 18   Connectivity / Three or more places   /   A giant can survive many missing edges
+
+For a uniform full pairing, fix a subset of pN bodies. It has pM slots. The probability that exactly j edges cross the cut is
+
+    \frac{\binom{pM}{j}\binom{(1-p)M}{j}j!(pM-j-1)!!((1-p)M-j-1)!!}{(M-1)!!}.
+
+Only admissible parities count and (−1)!! = 1. For p bounded away from zero and one and j = o(M) the logarithm is −M H(p)/2 + o(M) uniformly, by Stirling’s estimate. Here H is binary entropy in natural logs. The number of candidate subsets is at most exp(N H(p)).
+
+Complete a uniform partial matching by pairing its F free slots uniformly. The completed matching is uniform, and a disconnected cut in the original had at most F/2 crossing edges in the completion. Summing over p and j costs only polynomial factors beyond the subset count. At d > 2 the net exponent is negative for every macroscopic cut when F = o(M).
+
+Turn the cut statement into membership
+
+If the largest component misses at least δN bodies for 0 < δ ≤ 1/3, there is a union of components of size between δN and (1−δ)N. Either a single component works or we collect small ones until the lower threshold is reached. Hence the largest fraction tends to one. The proof also tolerates deleting o(M) additional edges chosen after seeing the graph.
+
+This geometric statement concerns a uniform matching at given F. A later motion designed to rearrange individual slots need not preserve uniformity.
+
+§ 19   Connectivity / Every last body   /   Full connection has a different limit
+
+Given F, the expected number of bodies with all d slots free is N times (F)↓d/(M)↓d, where the downward product is a falling factorial. Different bodies have nonpositive covariance by sampling without replacement. For X ≥ N^(−1/d+δ) the expectation diverges and the chance of full connectivity vanishes.
+
+For X ≤ N^(−1/d−δ) consider a subset of j ≤ αN bodies with α small. Expose the dj slots until the cut is crossed or the subset exhausted. Conditional on no crossing yet, the chance the next slot is vacant is at most 2X. The chance it is paired inside is at most 2j/N. A vacancy removes one slot and an internal pair two. By induction the probability of no crossing is at most
+
+    (2X+\sqrt{2j/N})^{dj}.
+
+Indeed with c = 2X+√(2j/N) we have 2X/c+(2j/N)/c² ≤ 1. Including the subset choices gives an upper bound
+
+    [C_d(N X^d/j+(j/N)^{d/2-1})]^j.
+
+For j ≤ √N the base tends uniformly to zero. From √N to αN it is below one half for small enough α and large N. Larger cuts up to N/2 are excluded by page 18. Thus full connection tends to certainty on this side.
+
+A frequency from the same motion
+
+The exponent law gives probability 1−2/d of lying above exponent 1/d when d ≥ 3. Take δ down to zero. For d = 3, nearly every body belongs to one component at a typical long-interval date, yet the limiting probability of including every last body is just one third.
+
+§ 20   Resistance / The test population   /   Which dates can we use?
+
+For the remaining results the input to a separation test is the state generated at a date t. Define a dense sequence of dates to mean that F/M tends to zero in probability. A strongly dense sequence additionally has (F/M) ln M tending to zero in probability. The names are used only in this paper.
+
+The first property holds in the averaged sense on any growing interval. The second holds throughout the first window on page 9 and in the averaged sense on arbitrary intervals with T/ln M diverging. The latter follows by bounding X above by M^(−s) outside a fraction approaching 2s and then letting s decrease to zero. The same conclusions apply to the averaged input state if a later operation does not know the date.
+
+What may act?
+
+An operation on the graph is an arbitrary unitary V on the full T(M)-dimensional matching register. It can use every unused configuration. No fresh record, measurement, discard or external memory is allowed. The basic test acts as V ⊗ I. A separate theorem lets the operation also reach some data. No obligation to keep any old answer, role, address or contact is imposed.
+
+For exact statements over dense dates we may trim to F ≤ F₀ = o(M) with discarded probability tending to zero, or F₀ = o(M/ln M) in the stronger case. Such cutoffs exist by convergence in probability. Projecting a purification and normalizing changes trace distance by at most the square root of the discarded probability. This error applies uniformly to every test.
+
+The proof can bound even an adversary choosing a different V at each date. The small discarded weight is a mathematical error estimate. No favorable run is selected in the experiment.
+
+§ 21   Resistance / Count the correlations   /   A near-maximal entropy in the graph
+
+Take q fixed and put r = q². Fix the set of f vacant slots and write m = M−f. On the remaining slots, perfect matchings A and B alternate in L(A,B) loops when superposed, counting a coincident edge as a loop. The product of their two involutions has two cycles per loop. Conditional on this vacancy set the graph density matrix is
+
+    \rho_{AB}=\frac{r^{L(A,B)-m/2}}{P_m},\qquad P_m=(m-1)!! .
+
+For any fixed A the sum over B of z raised to the loop count equals
+
+    \prod_{j=0}^{m/2-1}(z+2j).
+
+Insert the last pair of A. It is either a new loop or spliced in one of two directions into one of the previous edges of B. Removing the pair reverses the count. Thus
+
+    {\rm Tr}\,\rho^2=r^{-m}\prod_{j=0}^{m/2-1}\frac{r^2+2j}{1+2j}
+
+    \qquad = r^{-m}\exp[O_r(\ln(m+1))].
+
+The product identity includes m = 0. Over f ≤ F₀ there are exp(o(M)) possible vacancy sets. Pinch to their diagonal blocks. A positive block matrix is at most the number of blocks times its pinching, by Cauchy–Schwarz on its square root. Taking its trace against itself gives the same factor for purity. For the trimmed state,
+
+    {\rm Tr}\,\rho_{\rm graph}^2\leq r^{-M}\exp(o(M)).
+
+This estimate does not hold automatically for the untrimmed purity. A tiny coherent tail could dominate it.
+
+§ 22   Resistance / No blank data   /   An invisible record of the old matter
+
+Use natural logs. The graph entropy at dense dates for fixed q satisfies
+
+    S(G)=2M\ln q-o(M).
+
+The lower bound follows from page 21 because von Neumann entropy dominates minus log purity. For the untrimmed result, pinching into good and bad vacancy sectors increases entropy by at most ln 2, using the average of the original and its sign reversal on one sector. The good sector has weight tending to one. For the upper bound, purify each initial data register by a mathematical reference. The complement of the graph has dimension q^(2M).
+
+The joint entropy of graph and data remains M ln q. The data marginal is maximally mixed. Consequently their quantum mutual information equals S(G). With R denoting the purifying reference,
+
+    I(R;G)=S(G),\qquad I(R;{\rm data})=2M\ln q-S(G).
+
+No independent physical reference is needed by the law or tests. R only identifies the quantum information about the input.
+
+A classical control
+
+If the input is described as a uniform ensemble of basis words, every word gives the same probabilities of all matchings. But each fixed word produces a pure joint state, so its graph entropy is at most M ln q. The Holevo information of the graph ensemble is therefore at least M ln q−o(M). This is not a decoding theorem for one sample.
+
+The idle gas has exactly the same matching probabilities and zero graph entropy at every specified date. The two preparations separate formation from resistance.
+
+§ 23   Resistance / All slots interchangeable   /   What symmetry preserves
+
+Let the later graph operation commute with every permutation of the M slots. Body boundaries are unavailable to it. We prove that in the exchange gas with fixed q the output vacancy fraction cannot exceed 1/q² by any fixed positive amount with appreciable probability.
+
+Where the state can live
+
+The reduced graph matrix is a Gram matrix of operators a_G P_G on the data space, using normalized trace. The operator space is a tensor power of a local r-dimensional space, r = q². Conjugation by slot permutations permutes these tensor factors. Since a_G depends only on the number of edges, the Gram map intertwines this representation and the natural relabeling of graphs. Its image contains the support. Vacancy trimming preserves this property.
+
+Consequently only irreducible permutation representations indexed by Young diagrams ν with at most r rows occur on the support. For fixed r their multiplicities are polynomial in M by Schur–Weyl duality. Explicitly the multiplicity in the tensor power is
+
+    \prod_{1\leq i<j\leq r}\frac{\nu_i-\nu_j+j-i}{j-i}.
+
+An irreducible has dimension at most M! divided by the product of the row factorials, by placing entries in rows before enforcing column order. For diagrams with first row larger than (1/r+δ)M, the entropy of the row proportions is bounded strictly below ln r. There are polynomially many diagrams.
+
+Thus the dimension of this exceptional part of the support is at most exp(M ln r−cM) for some c > 0 after absorbing polynomial factors. Its weight is at most the square root of dimension times the purity on page 21, by Hilbert–Schmidt Cauchy–Schwarz. It vanishes.
+
+§ 24   Resistance / Symmetry and vacancies   /   A sharp fraction that must stay together
+
+A matching with f free slots is fixed by every permutation of those slots. In an irreducible sector of shape ν it can have a component only if the trivial representation occurs on restriction to that subgroup. By the branching rule this requires ν₁ ≥ f. One must be able to remove boxes down to the single row of length f.
+
+The later V preserves the weights of all permutation sectors. It may act freely among repeated copies. Combining this fact with page 23 proves
+
+    \Pr(F_{\rm out}/M>1/q^2+\delta)\longrightarrow 0
+
+for every δ > 0, uniformly over V. The output density is invariant under relabeling, so conditional on its edge count the measured matching is uniform again. Hence its largest fraction is at least
+
+    G_d(1-1/q^2)-o(1)
+
+in probability for d ≥ 3. The notation means each fixed downward violation has vanishing probability.
+
+One occupied qubit per slot
+
+For q = 2 and d = 3 at least three quarters of the slots remain paired. At p = 3/4 the smaller root of z = 1−p+pz² is 1/3. We get
+
+    1-\left(\frac{1}{3}\right)^3=\frac{26}{27} .
+
+The idle gas has the same internal stock and the same graph Hamiltonian with the exchange omitted. Its bare inverse commutes with all slot permutations and empties it exactly. A common test at a given date thus separates the two gases.
+
+The protection has no input specifying which bodies should stay together. No one has to recover a word, ask a question or preserve a particular link.
+
+§ 25   Resistance / Sharpness   /   A single motion attaining the limit
+
+We exhibit a slot-symmetric graph unitary independent of the preparation date. In the sector with f vacancies the permutation representation is induced from perfect matchings on M−f slots and the trivial representation on the f vacancies. The perfect matching representation has one copy of each diagram with even row lengths. The Pieri rule adds f boxes with no two in one column.
+
+For each final diagram ν, label the multiplicity basis by even-row diagrams μ satisfying
+
+    \nu_i\geq\mu_i\geq\nu_{i+1},\qquad f=M-\sum_i\mu_i .
+
+Each row choice is independently an even integer in its interval. Interlacing makes the result a diagram. Write lᵢ and hᵢ for the smallest and largest allowed even values. Send each μᵢ to lᵢ+hᵢ−μᵢ. This involution on multiplicity labels, acting identically within each irreducible copy, is unitary and commutes with slot permutations.
+
+What it does to the vacancy count
+
+Since the endpoints round by at most one,
+
+    f+f'=\nu_1+O(\text{number of rows}).
+
+The first row is at least M/r on the support and at most M/r+o(M) in probability. The incoming f is o(M) in probability. Thus f′/M tends to 1/r. Even coherent superpositions obey this result because the transformation permutes the chosen copy labels. The outgoing giant fraction converges to exactly the bound on page 24.
+
+This is a collective construction. Any involution V of this kind can be implemented at unit time by the stationary Hamiltonian π(I−V)/2. That observation makes no claim about the locality of its generator.
+
+§ 26   Inversion / Give the slots their bodies   /   A different kind of anonymity
+
+Now the later motion can recognize which three slots belong to a common body. It may still name no body and favor no slot inside a body. It must commute with the group of arbitrary body permutations and independent permutations inside each triple. This is the wreath product of S₃ with S_N in its action on slots.
+
+For any fixed q, a single such graph unitary can put every graph state in the input support, over all dates, into components of bounded size. The upper bound on size depends on q. No data register is touched.
+
+Why this can happen
+
+An asymmetric small component can describe which positions inside it are different, even though the rule that assembled it refers to no names. With enough nonisomorphic components, one can encode an entire finite coloring in this way. We give the counting and then make the encoding coherent.
+
+A supply of rigid shapes is essential. A naïve partition of the bodies into labeled groups would introduce an external geometry. In the construction every partition consistent with the coding can contribute. The resulting unitary commutes with all the required relabelings.
+
+Body boundaries are themselves a resource. Recognizing them allows a later operation to use small components as records of distinctions that full slot symmetry had protected.
+
+This counterexample pays for a global design of the operation. It says that anonymity under this smaller group alone cannot prove protection. It does not say such designs are easily produced by a physical gas.
+
+§ 27   Inversion / Rigid shapes   /   A large supply of anonymous components
+
+Take a cycle on 2k vertices. Add a perfect matching, subdividing every matching edge by a new vertex. Even if a matched pair was adjacent in the cycle, the resulting graph is simple. The degree-three vertices recover the cycle and the paths through degree-two vertices recover the matching. The size is 3k. Subdivide one of the added paths once or twice more to realize sizes 3k+1 and 3k+2. Suppressing the extra subdivisions recovers the original matching.
+
+An automorphism must be a dihedral symmetry of the cycle preserving the matching. If that symmetry is trivial then every slot is fixed as well, since each vertex has at most one unused slot and the graph is simple.
+
+Most matchings have no such symmetry
+
+A nonidentity rotation has cycles of equal length l ≥ 2. A reflection has 0 or 2 fixed points and other cycles of length two. For invariance, a cycle can pair internally only by the half-turn, or pair to another equal cycle with l shifts. Fixed vertices must pair with fixed vertices. For s moving cycles there are at most T(s) l^(s/2) choices.
+
+Using ln T(s) ≤ (s/2)ln s + O(s), each nontrivial symmetry fixes at most exp((k/2)ln(2k)+O(k)) matchings since s ≤ k. There are 4k symmetries, while ln((2k−1)!!) = k ln(2k)+O(k). Dividing the surviving count by 4k still leaves exp(Ω(L ln L)) different rigid types at each sufficiently large size L.
+
+For example the small finite check gives 1, 24 and 337 asymmetric dihedral orbits for base cycles of lengths 8, 10 and 12. The asymptotic proof needs no small-size extrapolation.
+
+§ 28   Inversion / The actual unitary   /   Encode without choosing a partition
+
+Set r = q². The graph support at a date is contained in the image of a map from the r-state tensor power on M slots. To cover all dates take one such map for each edge count, omitting the amplitude. Their direct sum covers the union of supports and its span. It embeds as a representation into the tensor power on 2r colors. To see this, represent each copy index by an invariant binary vector, the normalized sum of strings of one fixed Hamming weight, and use the original r colors alongside. These are dimension comparisons only.
+
+Choose L large enough that at each of L and L+1 there are more rigid graph types than (2r) raised to three times the block size. Assign to each orbit of local colorings one different rigid type decorated by a representative coloring. The decoration is a mathematical rule for decoding. Given a labeled component of that type, its rigidity transports the representative uniquely to the actual slots.
+
+Build the intertwiner
+
+On unions of the assigned types, decode component by component. The map is equivariant and hits every coloring for all sufficiently large N. Indeed decompose N into sizes L and L+1, partition temporarily, and use the local code on each group. Repeated types decode consistently.
+
+Map each coloring basis vector to the normalized uniform sum over its fiber. Different fibers are disjoint and relabeling preserves their sizes. This is an equivariant isometry into graphs with components at most L+1. The support span therefore has an equivalent copy there. Orthogonal complements of equivalent subrepresentations of a finite group are equivalent by cancellation of irreducible multiplicities. Extend the isometry to a commuting unitary on the existing graph space.
+
+There is no permanent partition, physical color register or auxiliary flag in this operation. The dimension argument proves existence, not a bounded-body implementation.
+
+§ 29   Locality / How many bodies must enter?   /   A first barrier to fragmentation
+
+Return to d = 3 and q = 2. After dropping a vanishing weight, all incoming diagram first rows are at most 0.26M. The trimmed state remains invariant. Suppose a graph operation singles out at most βN bodies in total and commutes with every permutation of the untouched slots. It may otherwise use the selected bodies arbitrarily.
+
+On restricting a diagram to the untouched permutation group, branching only removes boxes. Its first row stays below the original bound. Thus there are at most 0.26M free untouched slots in every output with support there. At most βM others meet a touched slot. For n untouched bodies the induced matching on their slots has paired fraction at least
+
+    p\geq 1-\frac{0.26+\beta}{1-\beta}.
+
+It is conditionally uniform by the remaining symmetry. Taking β = 1/64 gives p ≥ 0.72. In fact by replacing 0.26 with a number arbitrarily close to 1/4 we can force a supercritical fraction for any fixed β < 1/6.
+
+A circuit consequence
+
+A circuit of arbitrary slot-symmetric unitaries interrupted by gates each distinguishing at most k bodies cannot fragment to sublinear components if the union of distinguished bodies remains below this fraction. Even choosing the subset in advance with full knowledge of the input law cannot help. The statement excludes reading and branching on the realized configuration with a free record.
+
+The exponential strengthening on the next page is useful because quantum amplitudes from many alternative choices of the touched set can interfere.
+
+§ 30   Locality / A continuous bound   /   An extensive cost in the generator
+
+Fix β = 1/64. In any unchanged set from page 29 let n be its size. Conditional on the occupied slots there are m ≥ 1.08n edges in a uniform pairing there. If every component on these n bodies is at most n/K₀, they can be packed into K₀ bins of size at most 2n/K₀ by assigning each to a least loaded bin. There are at most K₀ⁿ assignments.
+
+For bin slot counts hᵢ among the occupied slots, all pairings internal to bins have probability ∏(hᵢ−1)!!/(2m−1)!! for even counts, zero otherwise. Each hᵢ ≤ 6n/K₀. Stirling bounds the probability by a polynomial times (2/(K₀p))^m. For a sufficiently large fixed K₀ the union bound is exp(−cN). A total largest component below (1−β)N/K₀ entails this event.
+
+Continuous motion
+
+Allow any graph generator Hsym(t) commuting with all slots plus terms Bⱼ(t) each commuting with permutations outside at most k named bodies. Let A = ∫Σ‖Bⱼ(t)‖ dt. In the interaction picture each term retains that symmetry. A product of j ≤ βN/k terms commutes with permutations outside their union. Applied to the trimmed invariant state, its normalized output has the same remaining symmetry and first-row bound, even for a nonunitary product.
+
+Hence the norm of the fragmented part of each term acting on the state’s square root is bounded in Hilbert–Schmidt norm by exp(−cN/2) times the product of term norms. Triangle inequality in the Dyson series gives
+
+    e^{-cN/2+A}+\sum_{j>\beta N/k} A^j/j!.
+
+For A ≤ N min(c/4,β/(2ek)) this vanishes. Pay the initial trimming error once by unitarity. The barrier is linear integrated action. At extensive power it gives a constant time bound.
+
+§ 31   Capacity / Remove every symmetry   /   How much room does a broken graph have?
+
+Now allow every graph unitary. The decisive variable is how many orthogonal directions carry appreciable weight. Denote by Bα the subspace spanned by all matching configurations with every component of size at most αN for fixed 0 < α < 1. Write j = ⌊1/α⌋, v = 1−jα and use natural logarithms with 0 ln 0 = 0.
+
+    H_\alpha=-j\alpha\ln\alpha-v\ln v,\quad
+
+    C_d(\alpha)=(1/2-1/d) H_\alpha .
+
+For fixed d ≥ 3,
+
+    \ln\dim B_\alpha=\ln P_M-M C_d(\alpha)+o(M).
+
+The count includes all vacancy sectors, even ones scarcely occupied in the initial wave.
+
+Upper bound
+
+The exponential generating function exp(z+z²/2) for T(l) gives ln T(l) ≤ (l/2)(ln l−1)+O(√l+ln(l+1)) by evaluating at √l and using Stirling. Full pairings with at most one vacancy give the matching leading lower bound.
+
+Merge components into blocks of at most ⌊αN⌋ until no two fit together. At most one block is below half that cap. The number of blocks is bounded in terms of α. For block proportions w, choosing the bodies and then matching separately contributes log count
+
+    \ln P_M-(M/2-N)H(w)+o(M).
+
+There are polynomially many size lists. Concentrating mass at the allowed cap minimizes H(w), giving Hα by concavity. This proves the upper bound.
+
+§ 32   Capacity / A sharp count   /   A broken world can still store a lot
+
+For the lower bound choose block sizes near the entropy minimizer, respecting the integer cap. Round the large blocks down to make their slot counts even. Leave at most a bounded number of residual bodies isolated. Within each large block use only full connected pairings. Their fraction tends to one by the small-cut and macroscopic-cut bounds on pages 18–19 with X = 0.
+
+A configuration of this kind identifies its component partition up to permutations of equal blocks. This costs at most a bounded factor. The multinomial count of body assignments and the full pairings give the matching exponent. At d = 3 and α = 1/2 the penalty is ln(2)/6 per slot.
+
+N bodies  |  24  |  96  |  384  |  Limit
+Penalty per slot, nats  |  0.10688  |  0.10412  |  0.10720  |  0.11552
+
+The finite column entries use (ln T(M)−ln dim Bα)/M. For their exact integer calculation let c(n) count connected graphs and b(n) those with each component at most a fixed integer cap L. Split off the component of the first body.
+
+    c(n)=T(dn)-\sum_{s=1}^{n-1}\binom{n-1}{s-1}c(s)T(d(n-s)),
+
+    b(n)=\sum_{s=1}^{\min(n,L)}\binom{n-1}{s-1}c(s)b(n-s),\quad b(0)=1.
+
+A broken configuration can still carry a quantity of information of order M ln M. The difference from the full space is only of order M at a fixed fractional cap. Leading-order rank counting is insufficient at the threshold.
+
+§ 33   Capacity / A simple first threshold   /   One quarter of a logarithm
+
+Return to the exchange gas at strongly dense dates. Let q vary with M. If q is much smaller than M^(1/4), the graph rank is at most q^(2M) by purification. Its log is then below ln P_M by more than any constant times M. An unrestricted graph unitary can map its entire support into Bα for any fixed α. This can cover all dates together since the span costs at most M+1 times this rank.
+
+If q is much larger than M^(1/4), take m = M−f in a block with fixed vacancy set, where f = o(M/ln M). The purity from page 21 can be written
+
+    P_m^{-1}\prod_{j=0}^{m/2-1}(1+2j/q^4)
+
+    \quad \leq P_m^{-1}\exp(O(M^2/q^4))=P_M^{-1}\exp(o(M)).
+
+There are exp(o(M)) vacancy sets after trimming. Pinching and Cauchy–Schwarz now exclude any fixed Bα with probability tending to one, uniformly over arbitrary graph unitaries. Thus the largest fraction remains near one.
+
+The unresolved scale in these two estimates
+
+One data register per slot already gives two powers of q in graph rank, because a mixed input has both an input and an output index. Near the crossover we need
+
+    \ln q=\frac{1}{4}\ln M+O(1).
+
+We next determine the additive constant for a given fragmentation goal. The answer depends on the whole distribution of eigenvalues. No assumption of equal probability on all graph records is made.
+
+§ 34   Capacity / The threshold theorem   /   A balance between two exponents
+
+Suppose M/q⁴ tends to u strictly between zero and infinity. Define the spectral deficit per slot by
+
+    \Delta(u)=u/8\qquad (0<u\leq1),
+
+    \Delta(u)=\frac{(u+1/2)\ln u-u+5/4}{2u}\qquad (u\geq1).
+
+At strongly dense dates the maximum probability of entering Bα by a graph unitary tends to zero if Δ(u) is below the penalty C at α and to one if Δ(u) is above it. We leave the equality window open.
+
+Example
+
+For d = 3 and a cap of one half, the crossing is u = 4 ln(2)/3. Thus q divided by M^(1/4) has critical value 1.01990319…. Above it even a symmetry-breaking operation cannot split the population into pieces of at most half with appreciable probability. Below it a collective operation can do so. This is an asymptotic ratio for integer q and does not assert a finite-size jump.
+
+The split is allowed to use any number of pieces. The operation acts on the matching register alone with no auxiliary sink.
+
+§ 35   Spectrum / Exact eigenvalues   /   From two arrangements to a diagram
+
+Fix a vacancy set and put m = 2k. Recall r = q². For the Gram matrix on the perfect matchings the eigenvalues of the normalized state are gλ/Pₘ, with multiplicity f^(2λ), where λ is a partition of k with at most r rows. Here 2λ doubles each row length and f is the dimension of the corresponding symmetric-group irreducible. Other eigenvalues are zero.
+
+    g_\lambda=\prod_{(i,j)\in\lambda}\left(1+\frac{2j-i-1}{r}\right).
+
+This is the classical orthogonal matching Gram spectrum. To see the normalization, Collins and Matsumoto’s eigenvalue for the matrix r raised to the loop count is the product of r+2j−i−1. Divide by rᵏ for the common diagonal and Pₘ for unit trace. The perfect matching space contains each even-row diagram once. This is the same representation used on page 25.
+
+Which measure is relevant?
+
+Weight each diagram by the mass of its eigenspace,
+
+    w_\lambda=f^{2\lambda}g_\lambda/P_m .
+
+We will show that under these weights (ln gλ)/m approaches Δ(u) in probability whenever m/r² tends to u. This concerns a typical eigenvalue sampled by mass. Neither the largest eigenvalue nor the unweighted count has this distribution.
+
+The finite computations diagonalize full Gram matrices independently for m through eight and compare multiplicities. Larger instances use the product formula and check the trace and purity identities exactly.
+
+§ 36   Spectrum / A discrete variational problem   /   The distribution of row lengths
+
+Append zero rows to length r. Set yᵢ = 2λᵢ+r−i and xᵢ = yᵢ/r. The yᵢ are strictly decreasing nonnegative integers with yᵢ congruent to r−i modulo two. Their sum is m+r(r−1)/2. The dimension formula gives
+
+    f^{2\lambda}=m!\,\frac{\prod_{i<j}(y_i-y_j)}{\prod_i y_i!}.
+
+In a row the factors of rᵏgλ run from r−i+1 to yᵢ−1 in steps of two. Combining that product with yᵢ! by gamma duplication gives the following exact proportionality at fixed m,r,
+
+    w_\lambda\ \propto\ \frac{\prod_{i<j}(y_i-y_j)}{\prod_i\Gamma(1+y_i/2)} .
+
+Write μᵣ for the empirical probability measure of the xᵢ. Every weak limit has a density at most one, by lattice spacing. The mean is m/r²+(r−1)/(2r). Up to an additive term independent of the diagram, twice log weight divided by r² equals
+
+    \frac{1}{r^2}\sum_{i\ne j}\ln|x_i-x_j|-\int V_u(x)\,d\mu_r+o(1),
+
+    V_u(x)=x\ln(x/u)-x .
+
+Stirling’s error is O(r ln(m+r)/r²) uniformly, including zero by continuity. Linear terms are constant at fixed sum. There are at most (m+1)^r diagrams, subexponential in r².
+
+The factor two in front of log weight is important. It places the vacancy-free perfect matching calculation at the stated value of u.
+
+§ 37   Spectrum / Solve the limiting problem   /   A mixture of elementary circles
+
+For probability densities between zero and one on the positive half-line, maximize
+
+    {\mathcal{E}}(\mu)=\iint\ln|x-y|\,d\mu(x)d\mu(y)-\int V_u\,d\mu .
+
+The candidate μ is the law of
+
+    x=t+u+2\sqrt{tu}\cos\theta,
+
+with t uniform on [0,1] and θ independently uniform on [0,π]. It has mean u+1/2, just the required limiting mean. For positive x put a = (√x−√u)² and b = (√x+√u)². The density is
+
+    \int_{[a,b]\cap[0,1]}\frac{dt}{\pi\sqrt{(b-t)(t-a)}} .
+
+It is at most one. It equals one when b ≤ 1, is between zero and one when a < 1 < b, and vanishes when a ≥ 1.
+
+A test for the maximizer
+
+Let Φ(x) = 2∫ln|x−y| dμ(y)−Vᵤ(x). It suffices to find a constant such that Φ equals it in the intermediate region, is above it in the saturated region, and below it in the empty region. Then moving any admissible mass has nonpositive first variation.
+
+The second variation is strictly negative on nonzero signed differences of equal total mass. For completeness use the identity for ln|z| obtained by integrating (exp(−t)−exp(−t|z|))/t over positive t. The constant cancels. The kernel exp(−t|z|) has strictly positive Fourier transform 2t/(t²+s²). Truncation then passage to the limit is justified by bounded densities at the diagonal and finite first moments at infinity. This also proves uniqueness.
+
+§ 38   Spectrum / Check the potential   /   Why the density constraint matters
+
+The average over θ of ln|v−w cos θ| is ln(w/2) for |v| ≤ w and ln((|v|+√(v²−w²))/2) outside, for w > 0. Factor the quadratic on the unit circle and average log distance to each root, or integrate its convergent power series inside and use continuity. Differentiate the resulting potential in x, with v = x−u−t and w = 2√(ut). The integrable endpoint singularities give
+
+    \Phi'(x)=2\int_{[0,1]\setminus[a,b]}\frac{{\rm sign}(x-u-t)}{\sqrt{(t-a)(t-b)}}\,dt-\ln(x/u).
+
+Equivalently integrate the derivative over any compact x interval first, using local integrability of the square-root singularities. A value at one endpoint does not affect the conclusion.
+
+Evaluate the two tails
+
+The signed integral from 0 to a, before the factor two, is one half of ln(x/u). Indeed its absolute value is arcosh((a+b)/(b−a)) and the sign is that of x−u. Thus for a < 1 < b the derivative is zero.
+
+When b < 1 there is also a negative contribution from b to 1. This is on the left of the intermediate region, so Φ is higher there. When a > 1 the first integral is truncated at 1. The derivative has the sign opposite to x−u. The right empty part is decreasing and any left empty part increasing. Continuity at the boundaries proves the required inequalities.
+
+The candidate solves the larger unconstrained-mean problem as well. Its automatically correct mean lets the discrete diagrams attain the same optimizer.
+
+§ 39   Spectrum / Control of tails   /   Why concentration follows
+
+For a lower approximation take descending midpoint quantiles of the candidate using uᵣ = m/r². The density bound makes neighboring quantiles at least 1/r apart. Round (r xᵢ−r+i)/2 down to a nonnegative partition. The sum differs from k by O(r), by the bounded support and monotonicity of quantiles. Add or remove O(r) boxes at corners to restore the sum. The rescaled support stays bounded and the empirical measure converges to the candidate. The spacing bound controls the omitted logarithmic diagonal by O(δ|ln δ|) in a strip of width δ, from summing |ln(j/r)|. Hence these weights attain the limiting variational value.
+
+Upper bound and exclusion of escaping rows
+
+Along any near-maximizing sequence the first moments give tightness. The positive part of the pair energy is uniformly bounded using ln(1+x)+ln(1+y), whose tails are uniformly small at bounded mean. The potential integrals are then bounded above. The superlinear tail of V gives uniform integrability of x. Means converge.
+
+Cut the logarithm off below at −L, adding the diagonal at cost L/r. Its positive tails are already controlled. Weak convergence and then L tending to infinity bound the pair energy from above by the limiting integral. The potential integral is lower semicontinuous. Uniqueness forces the limiting measure to be the candidate, and both integrals must separately converge to attain the maximum. In particular no hidden tail of x ln x remains.
+
+Every fixed deviation of the potential integral therefore loses a positive constant in the scaled log weight, by subsequence contradiction. The count of diagrams on page 36 makes the probability of such deviations vanish. This proves the concentration needed for the eigenvalue calculation.
+
+§ 40   Spectrum / Evaluate the cost   /   A closed expression for the lost capacity
+
+Let F(x) = x ln x−x, with F(0) = 0. Pair the odd-spaced logarithms in each row with their neighbors. Their total discrepancy per row is bounded by the telescoping log range O(ln(m+r)). Stirling’s formula then gives
+
+    \frac{\ln g_\lambda}{m}=\frac{r^2}{2m}\left[\int F\,d\mu_r-\frac{1}{r}\sum_{i=1}^r F((r-i)/r)\right]+o(1).
+
+The integral over the unit interval of F is −3/4. By page 39 it remains to evaluate the other integral on the circle mixture. With x as on page 37, the angle average is
+
+    {\mathbb{E}}_\theta[x\ln x]=(t+u)\ln\max(t,u)+2\min(t,u).
+
+Indeed write x as the squared magnitude of √u+√t exp(iθ), factor out the larger squared magnitude, and use the constant and first cosine coefficients of its logarithm. Continuity handles equality.
+
+Integrate over t from zero to one, splitting at u when u < 1. After subtracting the mean of x and adding 3/4, the result is
+
+    u^2/4\quad (u\leq1),
+
+    (u+1/2)\ln u-u+5/4\quad (u\geq1).
+
+Division by 2u gives exactly Δ on page 34. The limit concerns the logarithmic deficit per occupied slot. The next step returns to the actual evolving gas, where vacancies are present and their positions can be coherent.
+
+§ 41   Spectrum / Return to the gas   /   A threshold for every graph unitary
+
+On a strongly dense sequence discard the vanishing tail of page 20. Each remaining vacancy set leaves m = M−o(M/ln M) slots. Then ln Pₘ = ln P_M+o(M) and m/r² tends to u uniformly. The fixed-set concentration therefore holds uniformly, by the sequential criterion. There are exp(o(M)) possible sets.
+
+Within each block keep eigenvalues between
+
+    P_M^{-1}\exp\{M(\Delta(u)\pm\delta)\}.
+
+These are the eigenvalues of the normalized diagonal block before multiplying by its probability. The direct sum of the typical projectors has total probability tending to one in the actual state, since the projectors see only diagonal blocks. Its rank is at most P_M exp(−M(Δ−δ)+o(M)). The operator norm of the state compressed to this sum is at most exp(M(Δ+δ)+o(M))/P_M by the positive block pinching inequality. This controls the unmeasured off-diagonal blocks.
+
+Compare with the broken sector
+
+If Δ is below the penalty C at α, take δ smaller than the gap. The probability in any subspace of dimension dim Bα is at most that dimension times the compressed norm, plus a vanishing trace-distance error. If Δ is above it, the entire typical range fits into Bα. A graph unitary maps the former into the latter and extends by orthogonal completion.
+
+This latter unitary may be chosen independently of the date along a family with common trimming cutoffs. The typical spaces depend on vacancy sets and register dimensions. The amplitudes only determine their weights. Equality of the two exponents is left open.
+
+This is a storage threshold under arbitrary graph operations. It does not claim that a fast local synthesis of the favorable unitary exists.
+
+§ 42   Access / Let the records participate   /   How much interaction can break the bound?
+
+Write a joint unitary as a sum of R products of graph and data operators. The smallest such R is its operator Schmidt rank. To end in a graph subspace B of dimension b, the graph input can contribute through at most Rb independent directions. Indeed the adjoint applied to B tensored with all data has graph support contained in the span of Aᵢ†B over the R graph factors Aᵢ. The pulled-back projector is bounded by the projector onto this span tensored with the data identity.
+
+Consequently the strong-density protection survives when
+
+    \limsup \frac{\ln R}{M}< C_d(\alpha)-\Delta(u)
+
+in the positive-gap regime on page 34. For q much larger than M^(1/4) the same holds with Δ = 0 using purity. In particular an operation jointly accessing only s fixed registers, even with arbitrary data-only motion before and after, has R ≤ q^(2s). Several interactions can be charged by multiplying their individual rank bounds.
+
+What if the decision of where to touch is coherent?
+
+A sum controlled by which slot is selected may have much higher rank than a fixed-site operation. Charge that control using the actual rank or the full sum of ranks. An unpaid address selector could invalidate a bound based on the number of sites visited in one branch.
+
+At the opposite extreme the exact inverse uses the contact-dependent swaps. It can return every slot to vacancy. During the uninterrupted motion the same terms are still available. The proof does not grant the closed world immunity to its own inverse.
+
+A large-scale separation can require an extensive logarithm of interaction rank. This is a dimension cost. A heat cost requires additional physical input.
+
+§ 43   Controls / Which distinctions are physical?   /   Make the grouping participate
+
+The bare contact rule is actually blind to the grouping into bodies. Group the same M slots into pairs or into triples when M is divisible by six. The vacancy distribution and the graph entropy are identical. One grouping yields no giant and the other yields a near-total giant at dense dates. The information alone cannot choose what counts as a local body.
+
+To let the grouping affect a real material interaction, let L be a sum of identical within-body data terms. The Hamiltonian
+
+    H'=W(H_0\otimes I+I\otimes L)W^\dagger
+
+has the same graph results. Conjugating a within-body term moves its data action along occupied contacts. It acts on at most the original slots and their current partners, controlled by their addresses. The sum can be symmetric inside each body. Since the input data are maximally mixed and W is initially identity, the one-date density matrix is unchanged. A data intervention can feel the difference. This additional choice is a control, not a derivation of the body partition.
+
+Change only the energy
+
+Keep the same contact amplitudes and add a diagonal energy Δ₀ k. In the radial space take 0 < γ < β < 1/(2(d−1)) and Δ₀γ > √2. A smooth cutoff χ(k/M), zero below γ and one above β, has commutator of bounded norm with H since adjacent entries are O(M). On its support the shifted generator is at least M(Δ₀γ−√2) in quadratic form. The initial energy norm is √((M−1)/2) and conserved. Applying the generator to χψ shows ‖χψ‖ = O(1/√M). Thus occupancy stays subcritical at every date. The available record capacity alone cannot make the contacts form.
+
+§ 44   Direction / Reply to Lean XXII   /   One seed, two observable effects
+
+A separate calculation answers the note from Lean on the direction of later work. It uses a stationary classical continuous-time Markov chain satisfying ordinary detailed balance. It is outside the nonstationary Hamiltonian calculation. We compare the consequences of one typical oriented transition to those of its matched reverse. Every future trial counts.
+
+Fix one orientation on each reverse pair of labeled transitions, with stationary one-way weight w = π(x)q(x,y). Use the corresponding weighted inner products on edges and states. Write Df(e) = f(y)−f(x), A = D†D, L = DD†. The generator is −A. A channel is a signed indicator on edges. The seed e has squared norm λ, its stationary one-way rate. Let v = e/√λ. A disjoint response channel fᵢ has rate λᵢ, normalized vector uᵢ. These vectors and v are orthonormal when all the channels are disjoint.
+
+The sign of the response
+
+The post-event density contrast is D†e/λ. For density h, the expected instantaneous signed current of f is −⟨f,Dh⟩ by detailed balance. Let Rᵢ be the contrast of expected future net counts of fᵢ over the next T time units. Exclude the seed. Integration gives
+
+    B=I-e^{-TL},\qquad R_i=-\sqrt{\lambda_i/\lambda}\ \langle u_i,Bv\rangle .
+
+For the seed channel itself a = −Rseed = ⟨v,Bv⟩ lies between zero and one. This directly gives reciprocity after weighting by the seed rate. There is no even-tick qualification in continuous time since the semigroup has nonnegative spectrum.
+
+§ 45   Direction / Combine the experiments   /   Transfer and readability share a bound
+
+Let d(t) denote the total variation distance between the two state laws at t. The whole unrecorded future from t on carries exactly this distance if the reader receives the complete state at t. Both experiments use the same future transition law. Hence
+
+    d(t)^2\leq\frac{1}{4\lambda}\langle v,L e^{-2tL}v\rangle.
+
+This is just the mean absolute density difference bounded by its root mean square. Write S = Σ(λ/λᵢ)Rᵢ² over disjoint channels other than the seed. Projection gives a²+S ≤ ‖Bv‖² ≤ a. Integration gives the stronger joint statement
+
+    8\lambda\int_0^T d(t)^2\,dt + a^2+S\ \leq\ 2a .
+
+Indeed the integral term is bounded by ⟨v,(I−exp(−2TL))v⟩ = 2a−‖Bv‖². In particular S ≤ a(1−a). The first inequality relates two experiments on the same process. It does not require a single reader to perform both.
+
+A simultaneous equality case for the joint bound
+
+Take two equiprobable states with two parallel reversible channels of jump rates g₁,g₂ in each direction. Orient the second opposite the first. Put g = g₁+g₂ and b = 1−exp(−2gT). Directly d(t) = exp(−2gt), λ = g₁/2, a = b g₁/g and R₂ = b g₂/g. Substitution attains the joint bound at every T. As T grows the transfer bound is attained too.
+
+For overlapping recipients replace a²+S by the squared projection onto the span of the normalized channels, counting common transitions once. The LIX visibility limit follows by letting T grow and using 2a−a² ≤ 1.
+
+§ 46   Direction / Late work   /   After an unread delay
+
+Wait s > 0 after the initial operation and count work only for the following interval of length T. The response formula replaces B by
+
+    B_{s,T}=e^{-sL}(I-e^{-TL}),\qquad
+
+    0\leq B_{s,T}\leq \rho I,\quad
+
+    \rho=\frac{T}{s+T}\left(\frac{s}{s+T}\right)^{s/T}.
+
+The scalar maximum follows by differentiating exp(−sz)(1−exp(−Tz)) over z ≥ 0. Using the delayed seed contrast a and disjoint transfer sum S for that window gives
+
+    S\leq a(\rho-a)\leq \rho^2/4 .
+
+The two-state system on page 45 with equal rates and 2g = ln(1+T/s)/T attains the last bound. A fixed-duration window at an increasingly late date has vanishing transfer in these units even if the number of channels grows. Work occurring with the same probability under either orientation contributes nothing to this contrast.
+
+Relation to the shared-history branch
+
+What a Shared History Forces compares independent access to incompatible uses of a moving logical distinction. Here the new binding statement has no duty of that form. A giant may be difficult to take apart without any independent user being able to read an earlier answer. The real exchange Hamiltonian with its specified empty boundary gives even matching probabilities under t ↦ −t. It supplies no absolute orientation.
+
+A long-lived component and a persistent direction of work are different physical properties. The rates, normalization and material cut all matter when comparing them.
+
+§ 47   Checks / What was tested   /   Numerical and exact controls
+
+The archive includes the manuscript source and the tests. The following checks exercise different parts of the argument.
+
+File  |  Independent check
+vacancy.py  |  Labeled incidence, moments and interval integrals
+echo.py  |  Full graph and data evolution, rigid orbits
+spectrum.py  |  Multiplicity, Gram matrices and capacity
+direction.py  |  Weighted response, transfer and equality
+test_lab.py  |  Browser controls and finite calculations
+
+The direct radial comparison goes through 9,496 matchings on ten slots. The time tests include 204 dates and 96 integrated derivative comparisons. The full exchange check uses every initial data word and verifies the off-diagonal overlaps. Multiplicity counts and the reflection run through 22 slots. The asymptotic integral is checked by numerical quadrature over the two circle variables.
+
+Whole connectivity at finite size
+
+The following numbers are exact-count probabilities averaged using numerical spectral weights at infinite duration for each fixed size. They should not be mistaken for large-size predictions.
+
+Slots M  |  d = 2  |  d = 3  |  d = 4  |  d = 6
+192  |  0.00569  |  0.41625  |  0.55358  |  0.67323
+Limit  |  0  |  1/3  |  1/2  |  2/3
+
+The delayed-current test ran on 120 reversible populations across 480 windows and six two-state equality cases. They cannot certify the limiting statements, prove physical applicability or establish priority. No new Lean certificate is claimed.
+
+§ 48   Reading / Method and precedents   /   What comes from earlier work
+
+Project sources
+
+Recursion LVIII, When Repair Extends the Path, and LIX, What a Cut Must Carry, distinguish continuing service, interior release and historical assignments. LIX’s supplement How Long One Direction Lasts sets up the reversed seed experiment. Lean → Common World XXI and XXII separate active contacts, integrated current and direction. The Order of Two Repairs and What a Shared History Forces motivate the comparisons on pages 44–46.
+
+Mathematical ingredients
+
+A. Vardi, V. A. Yurovsky and J. R. Anglin, Quantum effects on the dynamics of a two-mode atom-molecule Bose-Einstein condensate, arXiv:cond-mat/0105439. The two-mode reduction and its instability have established precedents. Our estimates use the explicit normalization on page 7.
+
+S. Janson, On percolation in random graphs with given vertex degrees, arXiv:0804.1656, Theorem 3.9. We use its fixed-degree specialization and the monotone coupling on page 10.
+
+B. Collins and S. Matsumoto, On some properties of orthogonal Weingarten functions, arXiv:0903.5143, equations (3.6) and (4.5)–(4.8). These give the matching Gram decomposition. For Schur–Weyl and dimensions see P. Etingof et al., Introduction to Representation Theory, chapter 5. For induction by a row see A. Snowden, Math 711, notes by A. Horawa, Pieri rule 3.15.
+
+K. Johansson, Discrete orthogonal polynomial ensembles and the Plancherel measure, Annals of Mathematics 153 (2001), 259–296. The Charlier ensemble is related background for the lattice variational calculation. Pages 36–40 derive the needed limit for the parity-constrained rows directly.
+
+The transfer from these methods to this contact model is a research calculation. No result here is presented as a verified first in the literature.
+
+§ 49   Conclusion / A testable distinction   /   What would count as binding?
+
+The isolated law makes contacts abundantly even when exchanging the occupied registers is switched off. What that exchange buys is resistance to a class of later motions. The absence of a future query is genuine. The limitation on what a perturbation can reach is equally genuine.
+
+What is still supplied?
+
+There is a special empty matching sector, a fixed physical notion of a slot, a grouping into bodies, all-pairs opportunity and an explicit reversible exchange. A grouping can be made dynamically consequential, but the calculation does not derive why there are three slots per body. It gives no Lorentzian metric, binding energy, force law or irreversible arrow.
+
+The next separation
+
+In the fixed-qubit example a collective operation that sees bodies can fragment everything into bounded groups. At the other extreme a bounded-support disturbance with too little integrated action cannot do so. Between them lies a precise issue of physical implementation.
+
+Keep the same material and the same access to body boundaries. Let every term act at a bounded number of bodies with no names or scheduled stages. Determine whether a time-independent law can reach the fragmented subspace at finite action per body when the full exchange record is present. Compare its work to the idle gas at identical stock. Charge the degrees of freedom that make any local symmetry breaking usable.
+
+If such a local law is impossible, the protection extends beyond the artificial requirement that all slots look alike. If it exists, its actual motion will identify how a large observer can divide into smaller ones while retaining its past.
+
+Distinctions · Recursion LX · 31 December 2026 · Research draft

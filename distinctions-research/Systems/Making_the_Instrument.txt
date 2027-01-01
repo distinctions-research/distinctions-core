@@ -1,0 +1,500 @@
+[[page 1]]
+DISTINCTIONS           /   50E                                                            28 DEC 2026
+
+How many inputs should a sensor have?
+A learner can wire local observations together to reduce future checks.
+Every connection creates another opportunity to lose calibration. Which
+instruments does this tradeoff favor?
+
+  The size of a useful measurement
+  Optimal groups on a row containing twelve positive entries. Long-run prices.
+
+                      Pin loss              Group sizes               Total price
+
+                        0%                       12                    81,912
+
+                        1%                    4+4+4                    135,435
+
+                        2%                 3+3+3+3                     163,408
+
+                        9%               Twelve singles                245,760
+
+       The total price covers all 4,096 sites. The design at every site is optimized separately.
+
+The operation can be forced
+Under a sufficiently favorable cost law, even an unrestricted optimal observer has to
+isolate a complete profile with one test. That forces a conjunction of signed inputs, up
+to inversion.
+
+Learning from its own maintenance
+The observed lifetime of a single pair can teach the observer how to design a whole
+family of instruments when all contacts obey the same failure law.
+
+MATHEMATICS / WORKING PROOFS                                                           Building a sensor
+
+[[page 2]]
+DISTINCTIONS       /   50E                                                    Building a sensor
+
+How many inputs should a new instrument have?
+A learner checks whether a familiar system still works as expected. A local instrument can
+replace many expensive readings by one. It costs something to wire together. Worse, a
+change in any one of its input connections may destroy the calibration of the whole device.
+We derive an exact price for designing such instruments. The optimal operation is constrained
+even when the learner can choose arbitrary Boolean functions and direct later tests using
+earlier answers. The useful number of inputs grows in proportion to the inverse square root
+of the rate at which connections change. One retained number can therefore change the
+architecture that a later learner builds, even after the old observations and addresses are
+gone.
+
+1. An experiment that can prove a model wrong
+A site has a binary response in each of s contexts. Its old profile is the set x of contexts
+with response one. The different old profiles form a known collection D of subsets of [s].
+There is one site per profile. Assume D is closed under taking subsets. The full binary cube
+is the main example.
+At each audit the responses may have been permuted between sites. If site x now has
+profile y, a probe there computes one Boolean function of y. The learner must detect every
+nonidentity permutation with certainty and accept the unchanged system. It has to solve
+this problem anew each time, regardless of past permutations. We price the history in which
+the system continues to pass. A failure can stop the audit immediately. In particular the
+price is for remaining able to find a mistake during a long run of successful predictions.
+A probe is confined to one site and a set S of physical inputs there. The s contexts can
+be replayed within the audit. A local circuit may accumulate its result while they are
+available. The remote supervisor pays to receive its output. Without the circuit, combining
+k separately transmitted answers at the supervisor still costs k transmissions. No two sites
+share hardware. The supervisor can compute freely, including choosing further probes from
+arbitrary sites based on what it has seen.
+A new local instrument has the elementary ability to join two wires with a programmable
+binary gate. An input and its complement are available locally. For k inputs, at least
+k − 1 binary joins are needed for an output depending on all k. Indeed the underlying
+connected circuit has at least as many edges as vertices minus one, and each gate has at
+most two incoming edges. A cascade of conjunctions of chosen literals meets the bound.
+These materials are supplied. Which contacts to join, the function and the useful scale of
+assembly are design choices.
+
+2. From possible errors to an optimal instrument
+For now give a test on S a positive price w(S). We allow any truth table at that price for
+the lower bound. For attainment the hardware need only support conjunction on any chosen
+subset of S at that price. Individual inputs are always available. Write
+
+28 December 2026   /   Working proofs                                                        2
+
+[[page 3]]
+DISTINCTIONS       /    50E                                                                    Building a sensor
+
+                                                   b
+                                                   X                          X
+                       cw (T ) =       min               w(Sj ),    J(w) =          cw (T ).                (1)
+                                   S1 ∪···∪Sb ⊇T
+                                                   j=1                       T ∈D
+
+The empty cover costs zero. This is a finite optimization of the cost to cover specified
+contacts.
+Theorem 1. The exact price of the unchanged path is J(w). This remains a lower bound
+with adaptive choices, randomized order and unrestricted computation under the certainty
+requirement.
+Proof. Fix a random tape that works on every permutation. Almost every tape has this
+property since there are finitely many permutations. Follow the unchanged path. At site x
+form the consistency indicator
+
+                                                    Y
+                                   Px (y) =                  (1 + f (x) + f (y))
+                                              f asked at x
+
+over the binary field. Draw the arrow x → y for y =   ̸ x whenever Px (y) = 1. A directed
+cycle would give a permutation producing exactly this path. Each earlier answer on the
+path would justify the same next probe. Thus there is no cycle. In topological order the
+matrix [Px (y)]x,y∈D is triangular with diagonal one.
+Any function of bits in S is a multilinear polynomial on those bits. This follows by adding
+the products of signed literals that indicate the accepted input words. In expanding Px ,
+reduce repeated variables by z 2 = z. All monomials are supported on subsets of the union
+of the contacts bought at x. Monomials with supports outside D vanish on D because of
+closure under subsets. Write the evaluation matrix as the product of the coefficient matrix
+on D and the matrix [1T ⊆y ]T,y∈D . Both factors are square. The first must be invertible,
+so its determinant expansion matches every site x to a different support T with nonzero
+coefficient. The probes at x cost at least cw (T ). Sum over the sites.
+For attainment, choose a minimum cover of the old ones at each site x. Test the conjunction
+on each covered part Sj ∩ x, ignoring any unused contacts in a purchased device. If every
+test passes then x ⊆ y at every site. The total number of ones is conserved by permutation,
+so equality holds everywhere. □
+
+Constructing the operation from objections
+There is a direct origin for the conjunction in the proof. A proposed audit leaves some
+alternative profiles compatible with the old one. Find a cycle among those alternatives. At
+least one arrow in that cycle loses a one. Otherwise the profiles would form a closed chain
+of inclusions and would all coincide. Add a check at the tail of that arrow for a lost one.
+Repeating must finish, since each new check permanently deletes an arrow.
+When the only instruments are individual contacts at the same price, this procedure buys
+at most x |x| readings. By (1) it must in fact need all of them. Thus the collection
+         P
+
+of obligations can be generated by repeatedly exposing a concrete flaw in the current
+
+28 December 2026   /     Working proofs                                                                       3
+
+[[page 4]]
+DISTINCTIONS       /   50E                                                      Building a sensor
+
+test schedule. No actual occurrence of each permutation is needed. These are simulated
+objections given the old profiles and the hypothesis of a permutation.
+Now merge several obligations at one site. To preserve the ability to expose any lost one
+within a group using only one transmitted bit, the old all-ones pattern must receive one
+answer and all its strict subsets the opposite answer. Every such pattern occurs in the
+old table by closure. This determines a conjunction up to output inversion. The test can
+be built by successively joining two obligations. Theorem 1 proves that optimizing these
+mergers is globally sufficient even against methods using other logic.
+
+What low cost forces
+On the full cube suppose prices depend only on size, are strictly increasing and are strictly
+cheaper for a whole group than for every nontrivial partition of it. Then every optimal
+unchanged path has a physical test of all s inputs that isolates a single word.
+Indeed each matched support in the proof must be covered at minimum price. A nonempty
+support takes a single reading of exactly that support. Overlaps in a putative cheaper
+split could be removed by shrinking the sets. The empty support takes no reading. The
+compatibility graph has a sink, and for s ≥ 1 the untested site cannot be a sink. At the
+sink one answer must separate the old profile from every other profile. That Boolean test is
+a conjunction of signed literals or its complement. This conclusion does not assume that
+the algorithm used the merging construction.
+
+3. How long will the instrument survive?
+An installation at a site with input set S costs a(S) and each use costs b(S). Raw readings
+have zero installation cost. Installing fixes the physical connections and one output function,
+usable once per audit. A circuit that needs more work may pay more. We assume conjunctions
+attain the given tariffs. Each circuit is an independent unit for billing. Partial salvage,
+shared internal gates between outputs and moving a circuit between sites are excluded.
+With a known horizon H and no changes to connections, the exact total cost from no initial
+installations is
+
+                                        HJ(b + a/H).                                         (2)
+
+Each installation can be used at most H times. Charge a/H to each use and apply Theorem
+1 in every audit, holding the past fixed. Repeating the same minimizing cover and paying
+installation once attains the bound. In this and subsequent lower bounds it is harmless to
+fix the entire past because a change could first occur in the present audit.
+Now let an exogenous random set of connections change between successive audits, indepen-
+dently over time with an arbitrary common law. This is physical loss of calibration. It is
+distinct from a change in which profile describes a site. A fresh installation always reads
+the current profile correctly. A validity indicator tells the observer which installations need
+replacement before use. Its cost can be included in use or in a separate common maintenance
+bill. A given instrument expires with probability q(S) per interval, for example when at
+
+28 December 2026   /   Working proofs                                                          4
+
+[[page 5]]
+DISTINCTIONS       /   50E                                                      Building a sensor
+
+least one of its connections changes. Correlated losses across instruments at the same time
+are allowed. The controller has no advance warning of future changes.
+Theorem 2. Starting from no installations, let CH be the optimal expected bill on the
+unchanged response history. Write w = b + qa pointwise. For any fixed optimal set of tests
+A for w,
+
+                                                     X
+                       HJ(w) ≤ CH ≤ HJ(w) +                  (1 − q(S))a(S).                 (3)
+                                                   (x,S)∈A
+
+Thus the exact limiting expected price per audit is J(w) even if a learner can change the
+entire design after every failure.
+Proof. At the time an installation is made, conditional on all past actions and observations,
+its expected number of uses is at most 1/q(S) when q(S) > 0. This is the sum of its
+geometric survival probabilities, even if the learner skips some uses. Charge q(S)a(S) per
+use. Its expected total installation charge cannot exceed the true payment. With q(S) = 0
+no such charge is made. Sum over all installations, including those made at random times.
+Apply Theorem 1 at the effective prices in each audit. For the upper bound use the same set
+of tests each time, replacing expired devices. Each test needs 1 + (H − 1)q(S) installations
+on average. □
+A slightly stronger lower bound is (H − 1)J(w) + J(b + a). Charge the full installation
+cost on the final audit and the previous effective rate elsewhere. For an installation with h
+available dates, the expected fraction charged is bounded by q h−2          i
+                                                                 i=0 (1 − q) + (1 − q)
+                                                                                      h−1 = 1.
+                                                               P
+
+We make no claim of exact finite-horizon optimality of a fixed design with drift.
+
+What if validity is invisible?
+Suppose instead there is positive conditional probability that every inherited device is stale,
+with its outputs stuck at the old expected answers. No status reading or independent test of
+freshness is available. This event is possible for any current permutation. A new installation
+is always reliable within the current audit. Assume stale and functioning devices both give
+the old answers when profiles are unchanged.
+For zero error, the fresh tests alone must distinguish all permutations on the unchanged
+path. A cycle they failed to exclude could be hidden whenever all the old devices were stale.
+Applying Theorem 1 to the new tests gives the exact price J(b + a) every time, attained
+by fresh acquisition. Even arbitrarily rare silent failure can remove the entire value of
+reuse under certainty. This discontinuity depends on common possible failure and the loss
+criterion.
+
+4. An optimal scale of assembly
+Take equal prices for every input. The remote receiver pays L for one transmitted bit. Each
+local binary join has setup and wiring price B and running cost e, with 0 < e < L and
+B > 0. This convention includes terminating the individual wires from the contacts in
+the cost of joining them. A source test using k inputs therefore costs at least B(k − 1) to
+
+28 December 2026   /   Working proofs                                                          5
+
+[[page 6]]
+DISTINCTIONS       /    50E                                                     Building a sensor
+
+build and L + e(k − 1) to use. A cascade realizes both. There is no charge for the internal
+reasoning of the supervisor. In particular the optimization does not give local computation
+credit for an imaginary reduction in remote arithmetic.
+With no drift, comparing (2) for alternative partitions gives an exact threshold. Each merge
+saves L − e per audit but costs B. When H < B/(L − e) the best design uses individual
+contacts. When H > B/(L − e) it joins each nonempty set of obligations into one reading.
+On the full cube, the rigidity argument then forces at least one full-width detector. At
+equality both choices work.
+Let every input connection now lose calibration with probability p independently of the
+others between audits. Set A = L − e. The effective price and the best price for a row with
+j old ones are
+                                                  h                   i
+                               wk = L + (k − 1) e + B 1 − (1 − p)k        ,
+                                                                                             (4)
+                                c0 = 0,     cj = min (wk + cj−k ).
+                                                  1≤k≤j
+
+Shrinking overlaps strictly lowers cost, which justifies the partition recurrence. A group of
+size k ≥ 2 helps over k separate measurements precisely p   when B(1 − (1 − p)k ) < A. With
+B > A, there is no profitable merger at all for p ≥ 1 − 1 − A/B. The test that breaks
+this last tie uses only two inputs.
+Theorem 3. When p decreases to zero, any positive integer k∗ minimizing wk /k over
+unlimited group sizes satisfies
+                              q                               p        √
+                       k∗ ∼     A/(Bp),      min wk /k = e + 2 ABp + o( p).                  (5)
+                                              k
+                                    √
+For the full cube in a joint limit s p → ∞, the optimal long-run price divided by the
+number s2s−1 of positive entries has the same expansion.
+Proof. Exactly,
+
+                              wk /k − e = A/k + B(1 − 1/k)(1 − (1 − p)k ).
+                     p                       √
+The integer nearest    A/(Bp) gives excess 2 ABp + O(p) by expanding the last factor with
+error at most k2 p2 . The minimum exists for small p since the infinite-size limit has excess B.
+
+A minimizer has k = Ω(p−1/2 ) from the first term.                             k
+                                                 p The inequality 1−(1−p) ≥ 1−exp(−pk)
+               √
+gives pk = O( p) from the second. Thus√ u = k Bp/A lies in a compact          subinterval of the
+                                                                   √
+positive reals. Dividing the excess by ABp gives 1/u + u + O( p) uniformly there, with
+limiting minimum attained only at one. This proves (5).
+For each row the cost is at least its size times the minimum price per input. Use groups
+of size k∗ with one possible smaller remainder r. For r > 0, wr − er ≤ A + Bpr2 = O(1).
+Thus rounding up costs at most a constant per row. The excess after dividing by s2s−1 is
+            √
+O(1/s) = o( p). □
+
+28 December 2026   /     Working proofs                                                        6
+
+[[page 7]]
+DISTINCTIONS       /   50E                                                       Building a sensor
+
+What must be assembled?
+There is also a finite rigidity statement for (4). On an unchanged path that attains the
+single-audit effective minimum J(w), a sink in the compatibility graph has to distinguish its
+old word from the entire rest of the cube. Its probes must jointly touch every input. The
+price there is at least cs . Because cj is strictly increasing, the matching in Theorem 1 must
+assign that site the full set, at price exactly cs . Strict increase follows by dropping any one
+input from an optimal partition. There can be no overlaps at the sink. On disjoint groups
+each probe must isolate the old pattern in its own group. Otherwise changing just that group
+could leave the site indistinguishable. Thus the probes at this site are signed conjunctions
+up to inversion, with sizes forming a minimizing partition of s. A fixed optimal design
+attains this condition. The statement does not require every late audit of an asymptotically
+efficient policy to attain the exact instantaneous minimum.
+
+5. Which experience is worth transferring?
+Suppose new machines receive fresh site names and a new assignment of profiles. The learner
+receives their current baseline table, as does every comparator. All source addresses and
+old responses are erased. The physical rate p stays the same but is unknown. In a separate
+commissioning period, a maintenance probe can report whether one input lost calibration
+over an interval. This costs L per input inspected. Pay for m independent such readings and
+retain only their sum. The ordinary validity checks required while using installed circuits
+are included in the transmission fee. There is no announcement of a future permutation.
+Fit pb by the fraction of commissioning readings reporting a loss. Repeat the design from (4)
+computed at pb and replace expired devices. Write M = x∈D |x|. For H later audits the
+                                                           P
+
+expected total in excess of HJ(w) is bounded above by
+
+                                                     √
+                                Lm + BM + HB(s − 1)M/ m.                                      (6)
+
+Indeed |wk (pb) − wk (p)| ≤ Bk(k − 1)|pb − p| by the derivative bound. Summing over disjoint
+groups gives at most B(s − 1)M |pb − p| for any design considered. Apply this bound first
+to the chosen design and then to the true optimum. The mean absolute estimation error
+                 √
+is at most 1/(2 m) by the variance of independent bits. The middle term bounds initial
+setup in (3). With the size of the table fixed, choosing m of order H 2/3 makes this excess
+sublinear, including the commissioning charge. Only ⌈log2 (m + 1)⌉ bits need be retained
+when the schedule is public.
+That sum says nothing about a future answer. It tells the next observer how much of a
+physical experiment to build. The argument assumes that the probability of losing a
+connection transfers. Learning the relation between successive rates would be a different
+problem.
+
+28 December 2026   /   Working proofs                                                           7
+
+[[page 8]]
+DISTINCTIONS       /    50E                                                           Building a sensor
+
+A numerical example with exact averaging
+Use the full cube with s = 12 and (L, e, B) = (10, 2, 48). With no drift, six uses break
+even. The table gives the optimal grouped design on the all-ones row, and the total limiting
+expected bill across all 4,096 sites per audit. For the other rows the recurrence fits the group
+sizes to their individual numbers of ones.
+                       Loss per pin   Group sizes for 12 inputs   Price per audit
+                                  0   One group of 12                     81,912
+                              0.005   Two groups of 6                    113,260
+                              0.010   Three groups of 4                  135,435
+                              0.020   Four groups of 3                   163,408
+                              0.040   Six groups of 2                    196,616
+                              0.090   Twelve individual probes           245,760
+
+Now use p = 0.02 over 128 later audits. The mean total for a group of size k includes its
+initial installation and its expected replacements over 127 intervals. For transfer the learner
+uses the long-run design at the estimated rate. The exact average sums over the binomial
+count of lost connections. The calibration charge is included. These are finite expectations
+computed by rational arithmetic, rounded to the nearest unit.
+             Policy                                                 Total expected cost
+             Separate readings                                               31,457,280
+             Join all positive bits of each row                              26,993,581
+             Use triples and one possible remainder                          22,023,120
+             Learn from 12 paid pin observations                             26,364,501
+             Learn from 192 observations                                     22,346,294
+             Learn from 768 observations                                     21,808,545
+             Best fixed design given the true rate and horizon               21,653,405
+
+The 768 observations require just ten retained bits for their sum. The gain over always
+building triples is modest here. The shorter practice periods fail to beat that fixed rule at
+this particular rate. The last row optimizes a design used unchanged over all 128 audits
+with replacements as needed. It is not a lower bound against changing the design.
+The accompanying code separately computes optimal prices by removing one forced site at
+a time on small tables. In a successful schedule some site must be a sink, and removing
+it leaves another acyclic compatibility graph. For a single site, arbitrary Boolean tests on
+chosen supports cannot exclude more candidates than checking equality to its old word on
+every purchased support. These observations give an independent exhaustive recursion for
+small instances. The checks also evaluate actual responses to every permutation through
+eight sites, finite survival charges and all table entries.
+
+28 December 2026   /    Working proofs                                                               8
+
+[[page 9]]
+DISTINCTIONS       /   50E                                                     Building a sensor
+
+6. The instrument can teach its own successor
+The calibration study just given uses a separate training budget. Can the observer learn the
+rate from the very instruments it is still deciding whether to build? Raw probes require no
+setup and reveal no expiry. Abandoning composite tests can therefore remove a source of
+evidence that the choice was wrong.
+Consider the full cube with s ≥ 2 fixed, B > A, and H known. At each interval end the
+validity indicator of each installed device reports whether it has expired. The report is
+included in the running cost. The learner has no other source of information about the rate.
+In the lower bound we even allow observation of the entire pin reset vector at every interval.
+Thus each of the s contexts has one reset event shared across the sites using it, independent
+over contexts and intervals.
+Theorem 4. Without initial knowledge
+                                  √        of p, the smallest possible worst-case expected
+excess bill over HJ(w) is of order H. The order is the same against the optimal adaptive
+controller given p. The upper bound needs expiry reports from a single designated pair for
+learning the design. Other validity reports are still used to perform required maintenance.
+Proof. Use the pair expiry probability z = 1 − (1 − p)2 as the parameter. A pair breaks
+even at z0 = A/B. For z > z0 all composite tests lose against separate readings. For z < z0 ,
+any minimizing partition for a row with two ones uses the pair. At equality choose to join
+it. Hence the observer can always learn from this pair while it is using a design optimized
+for some z ′ ≤ z0 . The other groups need not contain this pair.
+For any partition design the effective per-audit price as a function of z is Lipschitz with
+constant K = BsM/2. Indeed qk = 1 − (1 − z)k/2 has derivative at most k/2 for k ≥ 2, and
+the singleton has zero setup. A design optimized at z ′ therefore costs at most 2K|z − z ′ |
+extra per audit. Using raw contacts below the threshold costs at most 2K(z0 − z) extra.
+Begin with one audit priced for the estimate zero. After b = 1, 2, 4, . . . consecutive active
+audits, let z̄b be the observed fraction of pair expiries. Stop building instruments for the
+rest of the horizon if
+                                                       q
+                              z̄b > z0 + ub ,   ub =   log(H/b)/b,
+
+where the logarithm is natural. Otherwise price the next min(b, H − b) audits at the estimate
+min(z0 , z̄b ). Rebuild at phase starts if needed. Even discarding the entire installation at
+every boundary adds at most BM per phase by (3). A phase length and design are fixed
+before their future reset events, so that expected price bound applies conditionally.
+Couple the pair reports to an independent sequence of Bernoulli draws of mean z continuing
+even after retirement. In an active phase the estimation error is bounded by |z̄b − z| + ub .
+The expected excess summed over such phases is at most
+
+                                   X           √            √
+                              2K         b 1/(2 b) + ub = O( H),
+                                   b<H
+
+28 December 2026   /   Working proofs                                                         9
+
+[[page 10]]
+DISTINCTIONS       /   50E                                                            Building a sensor
+
+                                                              √
+where b ranges
+          √ over−i/2
+                   powers of two. The sum divided by                H is bounded by a constant times
+P
+  i≥0 (1 + i + 1)2   .
+If z < z0 , write d = z0 −z. A premature stop at b has probability at most exp(−2b(d+ub )2 ) ≤
+(b/H)2 exp(−2bd2 ) by the bounded-average inequality. Its expected√remaining excess is
+                                                               2
+at most 2KHd times
+    P 3/2            √ this probability. Since d exp(−2bd ) = O(1/ b), summing gives
+O( b /H) = O( H). At or above the threshold stopping is harmless. This proves the
+upper bound including all phase starts.
+                                                    √
+For necessity, take two rates z0 ± d with d = c/ H for small fixed c > 0. The complete
+reset histories have total variation distance at most 1/2 if c is small enough. To see this, for
+one pin the two Bernoulli parameters u, v are in a fixed interior interval and differ by O(d).
+The mean square of the probability ratio under the second law is 1 + (u − v)2 /(v(1 − v)).
+Independence raises this to the power sH, giving at most exp(O(sc2 )). Subtract one, take
+the square root and halve to bound total variation by Cauchy–Schwarz. An independent
+random tape and all subsequent decisions preserve the bound.
+In any audit using only singletons the lower rate incurs at least Bd excess at effective prices,
+because one pair would have saved that amount. At the higher rate any audit using a
+composite device incurs at least Bd excess, since replacing it by separate readings saves at
+least that much. The sum of these two mistake probabilities is at least 1/2 in each audit by
+the total variation bound. Summing and using the expected installation accounting in (3),
+one of the two rates costs at least HBd/4 extra. The controller that knows the rate pays at
+most BM above its effective benchmark over the entire horizon. This proves both claims. □
+The observer here can learn how long to trust a twelve-input assembly by counting the
+expiries of a two-input one. This inference is possible because of a shared physical law. If
+damage rates are unrelated, successful operation of one device alone need not teach anything
+about the others.
+
+The finite cost of learning from failure
+For a numerical check we discard every installed circuit at phase boundaries, even if still
+valid. We integrate over the binomial counts of pair expiries, propagating the mass that
+remains active after each stopping test. The table gives the average cost per audit from
+the same 12-context example. These values use floating-point arithmetic. The last column
+is the limiting benchmark given the rate.
+                       Pin loss rate    128 audits   1,024 audits     Benchmark
+                                0.02      226,873        174,784         163,408
+                                0.08      283,211        246,756         238,695
+                                0.15      275,060        249,489         245,760
+
+At two percent loss, even with repeated construction the staged reader saves against separate
+measurements at both horizons. At eight percent it still loses to the raw price of 245,760
+after 1,024 audits. This is an intentionally simple procedure with a proved asymptotic rate.
+In particular, an opportunity to learn from maintenance need not pay for itself during a
+short deployment.
+
+28 December 2026   /   Working proofs                                                              10
+
+[[page 11]]
+DISTINCTIONS       /   50E                                                     Building a sensor
+
+7. What emerged, and what was supplied?
+The learner can begin with simulated disagreements about which profile a site could have. A
+cycle shows that its current audit would miss a change. Paying to rule out those possibilities
+one at a time produces obligations that can be combined physically. With sufficient lifetime,
+minimum price forces at least one operation that no single original contact provides. With
+intermediate stability, the size of that operation is chosen by the physics of losing it.
+The permutation class, trusted old profiles, the target of exact detection, local binary gates
+and the ability to check calibration are explicit assumptions. The transfer calculation prices
+the hardware and paid observations. It leaves out the cost of the baseline table, circuit
+search, simulation of objections and general computation. The new instrument is synthesized
+inside a given material and decision model. A learner able to discover an unforeseen kind of
+failure, or to invent a new material operation, requires further evidence.
+
+28 December 2026   /   Working proofs                                                       11

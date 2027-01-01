@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file: 'sha256-AdWuH78mV1oC+myGK85E6x6YAixv2T68AysR2138MMw='; script-src 'sha256-g8Gm75Cw7cE/EBYbg7mMoPrWSUatzWAhTYp+9mW5Fkg='; base-uri 'none'; form-action 'none'">
+<title>Who pays for the next reader? · Distinctions</title>
+<link rel="stylesheet" href="style.css">
+<style>
+:root{--sans:Arial,'Liberation Sans',sans-serif;--mono:'Liberation Mono',monospace;--mint:#a6e0ce;--peach:#ffbf95}
+.frame{max-width:1060px}
+header{margin:clamp(1.65rem,4vw,3rem) 0 1.55rem}
+h1{font-size:clamp(2.55rem,5vw,4.25rem);margin:.16em 0}
+h2{font-size:clamp(1.5rem,2.3vw,1.9rem)}
+header p,article p,article li{font:clamp(1.13rem,2vw,1.3rem)/1.5 var(--serif);max-width:50rem;margin:.7em 0}
+button,select{background:var(--paper);border:1px solid #829b94;border-radius:3px;padding:.52rem .68rem;min-height:2.7rem}
+button:disabled{opacity:.5;cursor:default}
+button:not(:disabled):hover{border-color:var(--sea);background:var(--wash)}
+.toolbar,.transport,.heading,.axis,.legend,.links{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem}
+.toolbar{gap:.65rem 1.25rem;border-top:1px solid var(--ink);padding:.95rem 0}
+.toolbar label,.seed{font-size:.92rem}
+.toolbar select{margin-left:.35rem;font-size:1rem}
+.seed,.transport span{margin-left:auto}
+.transport{border-top:1px solid var(--rule);padding:.8rem 0 1.05rem}
+.transport span{font-variant-numeric:tabular-nums}
+#play,#again{background:var(--sea);border-color:var(--sea);color:white;min-width:5rem}
+#play:hover,#again:hover{background:var(--ink)}
+.panels{display:grid;grid-template-columns:1fr 1fr}
+.group,.history{padding:clamp(1rem,2.5vw,1.8rem);min-width:0}
+.group{background:var(--ink);color:var(--paper);display:flex;flex-direction:column}
+.heading,.axis{justify-content:space-between}
+.heading strong,#split{font:1.08rem var(--mono)}
+#cells{display:grid;grid-template-columns:repeat(16,1fr);gap:3px;margin:1.2rem 0 .8rem}
+#cells span{display:grid;place-items:center;aspect-ratio:1;line-height:1;font-size:clamp(.9rem,1.7vw,1.35rem);font-weight:bold;border-radius:2px;background:#244449}
+#cells .pos{color:var(--mint)}
+#cells .neg{color:var(--peach)}
+#cells .launch{border-radius:50%;background:#405d60}
+#cells .peer{outline:1.5px solid #f8f2dc}
+#cells .target{background:#fff2c1;color:#09272f}
+.legend{gap:.45rem 1.25rem;font-size:.92rem;color:#d5e3de;margin-bottom:1rem}
+.legend i{font-size:1.15rem;color:#fff2c1;vertical-align:middle;font-style:normal}
+.legend span:first-child i{color:#87a4a6}
+.event{border-top:1px solid #698681;padding-top:.85rem;margin-top:auto}
+.event strong{font:1.45rem var(--serif);color:var(--mint);display:block}
+.event small{color:#ccdfd9;font: .88rem var(--mono)}.event span{display:block;margin:.35rem 0;font-size:.96rem;min-height:2.9em}
+.history{background:var(--wash)}
+.history svg{display:block;width:100%;margin:.65rem 0 .15rem;overflow:visible}
+.history path{stroke:var(--sea);fill:none;stroke-width:2;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.history .grid,.history .threshold{stroke:#a6c4b9;stroke-width:1}
+.history .threshold{stroke:#70958b;stroke-dasharray:4 5}
+.history .marker{stroke:var(--ink);stroke-width:1.25}
+#cashPath{stroke:var(--terra)}
+.axis{font-size:.82rem;color:var(--tone)}
+.axis+.heading{margin-top:1rem}
+#account{font-size:.93rem;margin:.75rem 0 0}
+.report,.example{display:grid;grid-template-columns:repeat(3,1fr);background:#f1ede1;padding:1.05rem 1.6rem;gap:1rem}
+.report strong,.example strong{display:block;font:1.45rem var(--serif);margin-top:.2rem}
+#message{margin:1rem 0 .4rem;font-size:1.1rem}
+.hint{max-width:56rem;color:var(--tone);font-size:.97rem;margin:0}
+article{max-width:48rem;margin:3rem auto}
+article h2{font-size:clamp(1.8rem,4vw,2.3rem);margin:.32rem 0}
+article section{margin-top:2rem;padding-top:1.6rem;border-top:1px solid var(--rule)}
+table{width:100%;text-align:left;border-collapse:collapse}
+td,th{border-bottom:1px solid var(--rule);padding:.6rem .4rem}
+th{color:var(--sea)}
+.example{grid-template-columns:repeat(4,1fr);padding:.95rem 1.1rem;margin:1rem 0}
+.example strong{font:1.1rem var(--mono)}
+#undoNote{display:inline-block;margin:.55rem}
+details{margin-top:1rem}
+summary{font-weight:bold;color:var(--sea)}
+.links{gap:.8rem 1.6rem}
+@media(max-width:900px){.frame{width:94%}.toolbar{gap:.45rem .7rem}.toolbar select{margin-left:0}.toolbar label{display:grid;gap:.2rem}.toolbar{align-items:end}.seed{align-self:center}#cells{gap:2px}}
+@media(max-width:760px){.panels{grid-template-columns:1fr}.frame{width:92%;max-width:540px}.seed{margin-left:0}.toolbar{justify-content:space-between}.toolbar select{padding:.45rem .28rem;font-size:.9rem}.transport span{width:100%}#cells span{font-size:clamp(.9rem,3.85vw,1.3rem)}.event span{min-height:0}.report{padding:1rem;grid-template-columns:1fr 1fr}.report .flag{font-size:.68rem}.report div:last-child{grid-column:1/-1}.report strong{font-size:1.3rem}.example{grid-template-columns:1fr 1fr}article{margin:2rem auto}.transport{gap:.4rem}.transport button{font-size:.95rem;padding:.38rem .55rem}#play{min-width:3.4rem}.legend{gap:.4rem .8rem;font-size:.85rem}}
+@media(max-width:420px){.toolbar{display:grid;grid-template-columns:1fr auto}.toolbar select{width:100%;min-width:0}.transport button{font-size:.85rem;padding:.35rem .44rem}#play{min-width:3rem}.heading strong,#split{font-size:.94rem}td,th{font-size:.91rem}.example{gap:.7rem}.legend{gap:.4rem .55rem}}
+@media(max-width:355px){.toolbar{display:flex}.toolbar label{width:100%}.group,.history{padding:.75rem}.transport button{padding:.3rem .35rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the experiment</a>
+<div class="frame">
+<nav class="mast" aria-label="Collection">
+  <a class="name" href="../index.html">Distinctions</a>
+  <a href="../Read.html#Guide/Recruitment.md">The argument</a>
+  <a href="#proof">What Lean proves</a>
+</nav>
+<main id="main">
+<header>
+  <div class="flag">Self-maintenance &nbsp; / &nbsp; Interactive experiment</div>
+  <h1>Who pays for the next reader?</h1>
+  <p>A forward trade earns three units and installs a new reader. Every attempt costs one. Can a population keep its common sign after everyone who first held it has left?</p>
+</header>
+<noscript>Enable JavaScript to operate the model. The exchange rules and theorem below are readable offline.</noscript>
+<section id="demo" hidden aria-label="Illustrative population">
+  <div class="toolbar">
+    <label>Supply <select id="fuel"><option value="good">Strong · 1 in 64 spent</option><option value="weak">Weak · 1 in 10 spent</option></select></label>
+    <label>Reserve cap <select id="cap"><option value="1024">1,024</option><option value="4096">4,096</option><option value="256">256</option></select></label>
+    <span class="seed" id="seed"></span>
+    <button id="new">New seed</button>
+  </div>
+  <div class="transport" role="group" aria-label="Advance the run">
+    <button id="play">Run</button><button id="one">+1</button><button id="hundred">+100</button>
+    <button id="many">+5,000</button><button id="reset">Restart</button>
+    <span>Attempt <strong id="clock"></strong></span>
+  </div>
+  <div class="panels">
+    <section class="group">
+      <div class="heading"><h2>128 readers</h2><span id="split"></span></div>
+      <div id="cells" role="img" aria-label="Reader signs"></div>
+      <div class="legend"><span><i>●</i> Launch cohort</span><span><i>□</i> Peer</span><span><i>■</i> Target</span></div>
+      <div class="event"><strong id="what"></strong><span id="how"></span><small id="ports"></small></div>
+    </section>
+    <section class="history">
+      <div class="heading"><h2>Plus signs</h2><strong id="plus"></strong></div>
+      <svg viewBox="0 0 440 112" role="img" aria-label="Number of plus signs over attempts, from zero to 128">
+        <path class="grid" d="M0 1H440M0 111H440"/><path class="threshold" d="M0 7.875H440M0 104.125H440"/>
+        <path class="marker" id="mark1"/><path class="trace" id="signPath"/>
+      </svg>
+      <div class="axis"><span>0–128</span><span>Dashed lines at 8 and 120</span></div>
+      <div class="heading"><h2>Reserve</h2><strong id="reserve"></strong></div>
+      <svg viewBox="0 0 440 112" role="img" aria-label="Reserve over attempts, from zero to the cap">
+        <path class="grid" d="M0 1H440M0 111H440"/>
+        <path class="marker" id="mark2"/><path class="trace" id="cashPath"/>
+      </svg>
+      <div class="axis"><span>Start</span><span id="axis"></span></div>
+      <p id="account"></p>
+    </section>
+  </div>
+  <div class="report">
+    <div><div class="flag">Launch</div><strong id="launch"></strong></div>
+    <div><div class="flag">Launch readers left</div><strong id="remaining"></strong></div>
+    <div><div class="flag">Net sales</div><strong id="net"></strong></div>
+  </div>
+  <p id="message" role="status" aria-atomic="true"></p>
+  <p class="hint">Seed 1 opens at attempt 1,800. We chose it because both supplies reach launch at the default cap. Try +5,000, then switch supplies. Supply and cap changes replay the same random numbers from the start. A negative balance stops the run. Restart begins at zero. Each run displays up to 100,000 attempts.</p>
+</section>
+<article>
+  <h2>What counts as a replacement?</h2>
+  <p>Start with 64 signs of each kind. The grid numbers sites left to right, starting at 1. Draw three different sites uniformly in order. Two are peers. The third is the target. A newcomer brings a fresh fair sign and a token.</p>
+  <table>
+    <thead><tr><th>Token</th><th>Both peers must match</th><th>Cash on hit</th></tr></thead>
+    <tbody><tr><td>Charged</td><td>The newcomer</td><td>+2</td></tr>
+    <tr><td>Spent</td><td>The outgoing reader</td><td>−4</td></tr></tbody>
+  </table>
+  <p>A hit installs the newcomer even when the sign stays the same. A charged hit sells a job for three units. A spent hit reverses a sale. Every attempt costs one unit, including a miss. The account starts full, discards excess income and stops if settlement leaves it negative.</p>
+  <details><summary>How do three readings find a port?</summary>
+    <p>Each job carries three fair bits. The first address digit says whether the first bit differs from the third. The second digit compares the second bit to the third. Four ports are possible.</p>
+    <p>The peers each read one of the first two bits. The reader being tested reads the third. A plus sign flips a bit, a minus leaves it unchanged. Compare the three readings the same way. Their address matches the job’s address exactly when all three signs agree. Even flipping all three preserves both differences.</p>
+  </details>
+  <p>When either sign first reaches 120, service begins. We mark all 128 people present at that instant. Each hit removes the target’s mark. The vertical line records launch. A dip below 112 holders of the launch sign breaks the service condition. The simulation keeps counting after a dip so you can see what happens to the money.</p>
+  <section id="undo" hidden>
+    <div class="flag">Inside one hit &nbsp; / &nbsp; Separate calculation</div>
+    <h2>Run the switch backward</h2>
+    <p>Two peers show plus. Their bits agree with the incoming sign 1. The gate swaps two pending jobs and exchanges the reader records. Press twice to restore every input bit.</p>
+    <div class="example">
+      <div><small>Reader</small><strong id="reader"></strong></div>
+      <div><small>Incoming record</small><strong id="record"></strong></div>
+      <div><small>Token</small><strong id="token"></strong></div>
+      <div><small>Jobs</small><strong id="jobs"></strong></div>
+    </div>
+    <button id="again">Apply switch</button>
+    <span id="undoNote" role="status"></span>
+    <details><summary>Why the second hit is certain</summary>
+      <p>A reader’s sign is the XOR of its axis and correction. The incoming record holds a sign and an axis. Installation writes that axis and its XOR with the sign. The exported record holds the old sign followed by the old axis.</p>
+      <p>On the return trip a spent token tests the installed sign, so both peers agree again. The switch restores the records, token and jobs. Two separate attempts still cost two tolls. The cash account and observer’s marks sit outside this reversible switch.</p>
+    </details>
+  </section>
+  <section id="proof">
+    <div class="flag">Finite theorem &nbsp; / &nbsp; 1,024 sites</div>
+    <h2>What does the proof guarantee?</h2>
+    <p>The default seed was chosen so both supplies reach launch in the smaller illustration. Change the seed to see other outcomes. The theorem uses fresh independent draws, any initial signs and a full reserve of 32,001,024 units. With one spent token in 64 on average, the probability of failing any of the following tests is below <strong>2.4 in a billion</strong>.</p>
+    <ol>
+      <li>Reach 960 readers of one sign within 8,000,000 attempts.</li>
+      <li>Keep at least 896 of that sign and a nonnegative balance through the next 4,294,967,296 attempts.</li>
+      <li>Replace everyone present at launch within the first 200,000 service attempts. Complete at least 1,420,922,091 net sales in the remaining attempts.</li>
+    </ol>
+    <p>With one spent token in ten and the same starting money, expected lifetime through the first unpaid attempt is at most 512,041,024 attempts, even with unlimited space to bank profits. Lean bounds every finite truncation. The same bound passes to the limit.</p>
+    <p>The model takes fresh material, the charge bias, the random mixer and the tariff as inputs. The display uses a repeatable pseudorandom sequence and samples the plotted history at wider intervals as the run grows.</p>
+    <div class="links"><a href="../Guide/Recruitment.md">Recruitment guide</a><a href="../distinctions-lean/Distinctions/Observer/SustainWindow.lean">Lean proof</a></div>
+  </section>
+</article>
+</main>
+<footer class="colophon"><span>Distinctions · Paid exchange</span><a href="#main">Back to the experiment</a><a href="../Explore.html">Find a result</a></footer>
+</div>
+<script>'use strict'
+// A reader is (axis, correction). A newcomer is (sign, private axis).
+const N=128, START=120, FLOOR=112
+const sense=r=>r[0]^r[1]
+const key=h=>2*(h[0]^h[2])+(h[1]^h[2])
+function gate(y,z,c,h){
+  const {reader:r,raw,charged}=c
+  const probe=charged?raw[0]:sense(r)
+  const seen=[h[0]^y,h[1]^z,h[2]^probe]
+  const hit=key(seen)===key(h)
+  const cell=hit?{reader:[raw[1],raw[0]^raw[1]],raw:[sense(r),r[0]],charged:!charged}:c
+  return {cell,hit,probe,port:key(h),read:key(seen)}
+}
+// Repeatable pseudorandom draws. Rejection removes integer bucket bias.
+function generator(seed){
+  let a=seed>>>0
+  return n=>{
+    let x
+    do{
+      a=(a+0x6D2B79F5)>>>0
+      let t=Math.imul(a^(a>>>15),a|1)
+      t^=t+Math.imul(t^(t>>>7),t|61)
+      x=(t^(t>>>14))>>>0
+    }while(x>=4294967296-4294967296%n)
+    return x%n
+  }
+}
+function begin(seed,weak,cap){
+  const draw=generator(seed)
+  const readers=Array.from({length:N},(_,i)=>{
+    const axis=draw(2)
+    return [axis,axis^(i%2)]
+  })
+  for(let i=N-1;i>0;i--){
+    const j=draw(i+1)
+    ;[readers[i],readers[j]]=[readers[j],readers[i]]
+  }
+  return {seed,weak,cap,draw,readers,plus:N/2,cash:cap,n:0,sales:0,buys:0,spill:0,
+    launched:null,side:null,remaining:null,flags:new Uint8Array(N),turnover:null,dip:null,
+    last:null,points:[[0,N/2,cap]],spacing:1}
+}
+function attempt(p){
+  if(p.cash<0)return false
+  const draw=p.draw,x=draw(N)
+  let y,z
+  do{y=draw(N)}while(y===x)
+  do{z=draw(N)}while(z===x||z===y)
+  const a=sense(p.readers[y]),b=sense(p.readers[z]),before=p.readers[x]
+  const charged=draw(320)>=(p.weak?32:5)
+  const raw=[draw(2),draw(2)],h=[draw(2),draw(2),draw(2)]
+  const trade=gate(a,b,{reader:before,raw,charged},h)
+  const delta=trade.hit?(charged?2:-4):-1
+  p.n++
+  p.spill+=Math.max(0,p.cash+delta-p.cap)
+  p.cash=Math.min(p.cap,p.cash+delta)
+  if(trade.hit){
+    if(charged)p.sales++
+    else p.buys++
+    p.readers[x]=trade.cell.reader
+    p.plus+=sense(p.readers[x])-sense(before)
+    if(p.flags[x]){
+      p.flags[x]=0
+      p.remaining--
+      if(p.remaining===0)p.turnover=p.n
+    }
+  }
+  // The launch draw belongs to startup. Mark the occupants just AFTER it.
+  if(p.launched===null&&Math.max(p.plus,N-p.plus)>=START&&p.cash>=0){
+    p.launched=p.n
+    p.side=Number(p.plus>N/2)
+    p.flags.fill(1)
+    p.remaining=N
+  }
+  if(p.launched!==null&&p.dip===null&&(p.side?p.plus:N-p.plus)<FLOOR)p.dip=p.n
+  p.last={x,y,z,a,b,before,raw,charged,trade,delta}
+  if(p.n%p.spacing===0)p.points.push([p.n,p.plus,p.cash])
+  if(p.points.length>1200){
+    p.points=p.points.filter((_,i)=>i%2===0)
+    p.spacing*=2
+  }
+  return true
+}
+function advance(p,steps){
+  for(let i=0;i<steps;i++)if(!attempt(p))break
+}
+
+const LIMIT=100000
+function mount(doc){
+  const el=id=>doc.getElementById(id)
+  const put=(id,value)=>{el(id).textContent=value}
+  const fmt=n=>n.toLocaleString('en-US')
+  const sign=b=>b?'+':'−'
+  const sites=Array.from({length:N},()=>{
+    const item=doc.createElement('span')
+    el('cells').append(item)
+    return item
+  })
+  let p,timer=null
+  function draw(){
+    const t=p.last
+    put('seed','Seed '+p.seed)
+    put('clock',fmt(p.n))
+    put('split',p.plus+' plus · '+(N-p.plus)+' minus')
+    put('plus',p.plus+' / '+N)
+    put('reserve',fmt(p.cash)+' / '+fmt(p.cap))
+    put('net',fmt(p.sales-p.buys))
+    put('account',fmt(p.sales)+' sales · '+fmt(p.buys)+' reversals · '+fmt(p.spill)+' units above cap discarded')
+    put('launch',p.launched===null?'Waiting':sign(p.side)+' at '+fmt(p.launched))
+    put('remaining',p.remaining===null?'No marks yet':p.remaining+' of '+N)
+    el('cells').setAttribute('aria-label',el('split').textContent+'. Launch occupants remaining. '+el('remaining').textContent)
+    sites.forEach((item,i)=>{
+      const v=sense(p.readers[i])
+      item.className=(v?'pos':'neg')+(p.flags[i]?' launch':'')+
+        (t&&t.x===i?' target':t&&(t.y===i||t.z===i)?' peer':'')
+      item.textContent=sign(v)
+      item.title='Site '+(i+1)+' · '+(v?'plus':'minus')+(p.flags[i]?' · present at launch':'')
+    })
+    put('ports',t?'Port '+t.trade.port.toString(2).padStart(2,'0')+' required · '+t.trade.read.toString(2).padStart(2,'0')+' selected':'')
+    if(t){
+      const {x,y,z,a,b,raw,charged,before,trade,delta}=t
+      const result=trade.hit?(charged?'Sale':'Reversal'):'Miss'
+      put('what',result+' · '+(delta>0?'+':'−')+Math.abs(delta)+(delta===-1?' unit':' units'))
+      put('how','Peers '+(y+1)+' and '+(z+1)+' show '+sign(a)+' and '+sign(b)+
+        '. '+(charged?'Charged, test newcomer ':'Spent, test outgoing ')+sign(trade.probe)+
+        '. Site '+(x+1)+' '+sign(sense(before))+' → '+sign(sense(p.readers[x]))+
+        (trade.hit&&sense(before)===raw[0]?' (new reader).':'.'))
+    }else{
+      put('what','Even split')
+      put('how','Choose +1 to follow one draw. Watch the two peers and the target.')
+    }
+    const series=p.points.slice()
+    if(series[series.length-1][0]!==p.n)series.push([p.n,p.plus,p.cash])
+    function trace(i,max){
+      return series.map(([n,k,z],j)=>(j?'L':'M')+(440*n/(p.n||1)).toFixed(2)+' '+
+        (111-110*(i===1?k:Math.max(0,z))/max).toFixed(2)).join(' ')
+    }
+    el('signPath').setAttribute('d',trace(1,N))
+    el('cashPath').setAttribute('d',trace(2,p.cap))
+    for(const id of ['mark1','mark2'])el(id).setAttribute('d',
+      p.launched===null?'':'M'+(440*p.launched/p.n).toFixed(2)+' 0V112')
+    put('axis','Attempt '+fmt(p.n))
+    const notes=[]
+    if(p.cash<0)notes.push('Stopped at the first unpaid attempt.')
+    else if(p.n===LIMIT)notes.push('Display limit reached.')
+    if(p.launched===null)notes.push('Launch requires 120 readers showing the same sign.')
+    else{
+      const held=p.side?p.plus:N-p.plus
+      notes.push(held+' now hold the launch sign. '+(p.dip===null?'It has stayed at or above 112.':
+        'It first fell below 112 at attempt '+fmt(p.dip)+'.'))
+      if(p.turnover!==null)notes.push('Everyone present at launch had left by attempt '+fmt(p.turnover)+'.')
+    }
+    put('message',notes.join(' '))
+    const end=p.cash<0||p.n>=LIMIT
+    if(end)pause()
+    for(const id of ['play','one','hundred','many'])el(id).disabled=end
+  }
+  function pause(){
+    if(timer!==null)clearInterval(timer)
+    timer=null
+    put('play','Run')
+  }
+  function go(n){
+    advance(p,Math.min(n,LIMIT-p.n))
+    draw()
+  }
+  function start(seed,n){
+    pause()
+    p=begin(seed,el('fuel').value==='weak',Number(el('cap').value))
+    go(n)
+  }
+  for(const [name,n] of [['one',1],['hundred',100],['many',5000]])
+    el(name).onclick=()=>{pause();go(n)}
+  el('play').onclick=()=>{
+    if(timer!==null)return pause()
+    put('play','Pause')
+    timer=setInterval(()=>go(30),125)
+  }
+  el('reset').onclick=()=>start(p.seed,0)
+  el('new').onclick=()=>start(p.seed+1,0)
+  el('fuel').onchange=el('cap').onchange=()=>start(p.seed,p.n)
+  let cell={reader:[0,0],raw:[1,1],charged:true}
+  function inspect(applied){
+    put('reader',cell.reader.join('')+' ('+sign(sense(cell.reader))+')')
+    put('record',cell.raw.join(''))
+    put('token',cell.charged?'Charged':'Spent')
+    put('jobs',cell.charged?'A · B':'B · A')
+    put('again',cell.charged?'Apply switch':'Reverse switch')
+    put('undoNote',!applied?'Ready.':cell.charged?'Original inputs restored.':'The installed reader shows plus.')
+  }
+  el('again').onclick=()=>{cell=gate(1,1,cell,[1,0,0]).cell;inspect(true)}
+  inspect(false)
+  start(1,1800)
+  el('demo').hidden=false
+  el('undo').hidden=false
+  return ()=>p
+}
+if(typeof document!=='undefined')mount(document)
+</script>
+</body>
+</html>

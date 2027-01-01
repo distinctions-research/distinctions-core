@@ -1,0 +1,441 @@
+[[page 1]]
+DISTINCTIONS      /   PHYSICS                                                       DIMENSION SELECTION
+
+WHAT A MEMORY MUST DO           /   RESEARCH NOTE
+
+Why three directions?
+A trace left by a reversible reader forces the two memories to influence each other.
+With continuous control on just the first wire, this reciprocity turns memory direc-
+tions into rotation generators.
+
+  Proposed theorem. Take the exact finite-dimensional registration model at commit 5bec3a5.
+  Assume the hypotheses of Registration.onset, including d = dim ker u ≥ 2, a first-wire spec-
+  tator and a reader leaving distinct residuals. Then d = 3. The connected local motions in the
+  small-step closure give SO(3). In Bloch coordinates all states and all sharp binary probabilities
+  of a complex qubit are realized.
+
+Scope and status
+This is a paper proof with separately checked Lean lemmas. The complete implication has yet to be
+assembled in Lean. The result concerns a single memory and its connected controls. The hypotheses
+do not specify an arbitrary array of memories, a complete set of instruments, or the physical dimension
+of space.
+Previous interacting-ball results classify joint theories. The narrower dimension question here admits
+a direct argument using just the marginal derivatives. The key implication is
+
+       no dependence of the right velocity on the left input       =⇒     no dependence in reverse.
+
+It holds throughout a linear space of generators. This last quantifier makes it possible to extract a
+linear correspondence between directions and rotations.
+
+Which assumptions are doing the work?
+The proof retains product span, a factorization rule for pure right marginals and a positive linear
+readout retaining the left wire. It needs no new assumption of a reversible exchange gate, no second
+spectator and no identification of the entire joint vector space with a tensor product. Product span
+remains a substantial composition hypothesis.
+Background. Masanes, Müller, Pérez-García and Augusiak, Entanglement and the three-dimensionality of the
+Bloch ball. For the separate route from fair hiding and relaxation, see The Physics of Forgetting, §§8--18. No
+priority claim is made.
+
+Why Three Directions?   /   Research note                                            28 December 2026       1
+
+[[page 2]]
+DISTINCTIONS     /   PHYSICS                                                    01    OPERATIONAL INPUT
+
+What is available on one wire
+Write V = R ⊕W for the single-memory span in the coordinates supplied by Registration.geometry.
+The state x̂ = (1, x) is physical exactly when kxk ≤ 1, and pure exactly when kxk = 1. The effects
+include (1 + n · x)/2 for every unit vector n. A connected local group in the closure acts transitively
+on the unit sphere.
+The registration hypotheses behind this statement include compact convex spanning bases, capacity
+two for the specified experiments, a reversible reader at every non-full input, a countable set of readout
+templates, closed pair controls and the prescribed wiring circuit. The ball is an output of the proof
+about registration. We use the following additional facts about the same model.
+
+The pair rules
+Write J for the joint span, π : V × V → J for the bilinear product and L, R for the marginal
+maps. Products of normalized physical inputs span J by Wiring.spans, bilinearity and local span.
+A physical z with pure Rz is π(Lz, Rz) by Pair.factor. That result uses the model’s conditional
+tomography rule.
+A calibrated reader has a nonconstant linear pointer test e and a retaining map T . On physical states
+T and L − T are positive and
+
+                                 T π(a, b) = e(b)a,      u(T z) = e(Rz).
+
+Every local motion of the transitive group has a permitted first-wire lift by Registration.first_wire.
+For an allowed gate F and normalized fresh b, Wiring.use with initial gate identity gives a body-
+preserving pair channel acting on products by
+
+                                      π(a, c) 7−→ π LF π(a, b), c .
+
+No availability of its inverse is assumed.
+
+The certified signal
+For two distinct residuals a1 , a0 and selected pointer r1 , the onset theorem gives an allowed continuous
+one-parameter group Ft . The input z0 = π(a1 , r1 ) has pure factors. For zt = Ft z0 and some κ > 0,
+
+                                   T (zt − π(Lzt , Rzt ))
+                               lim                        = κ(a1 − a0 ) 6= 0.
+                               t→0          t2
+If Lzt were pure, the positive split T zt + (L − T )zt = Lzt would force T zt = e(Rzt )Lzt . A pure Rzt
+would give factorization. Thus both marginals lose purity at every sufficiently small nonzero time.
+This strengthening is checked in TraceMotion.lean.
+
+Why Three Directions?   /   Research note                                            28 December 2026   2
+
+[[page 3]]
+DISTINCTIONS    /   PHYSICS                                             02    THE TWO MARGINALS
+
+From a trace to two linear maps
+The joint state can have complicated coordinates. Its two marginal velocities have a
+simple form on every product input.
+Call B ∈ End(J) a body generator if exp(tB) preserves the joint body for all real t. The onset
+                                                       Rδ
+group has a generator H. Indeed, for small δ > 0, C = 0 Fs ds is invertible since C/δ → I.
+            R t+δ
+Then Ft C = t Fs ds is differentiable. The group law gives Ft′ = HFt for H = F0′ and hence
+Ft = exp(tH).
+
+A velocity at an antipodal pair
+For fixed physical ŷ, the first velocity at π(x̂, ŷ) is affine in x. Its mass coordinate is zero.
+Write its spatial part as A(y)x + b(y). At each unit x the squared marginal radius has a
+two-sided maximum at time zero. Thus
+
+                                       x · A(y)x + x · b(y) = 0.
+
+Changing x to −x and subtracting gives b(y) = 0. Polarization gives A(y)T = −A(y).
+The same calculation works on the other port. The underlying lemma is checked in
+MarginalTangent.lean.
+By bilinearity, both matrices are affine in the other direction. Write skew(W ) for the skew
+linear maps. Use LW , RW for the spatial parts of L, R. For any body generator B we have
+
+                                    LW Bπ(x̂, ŷ) = (A0B + αB (y))x,
+                                                     0
+                                   RW Bπ(x̂, ŷ) = (DB + βB (x))y,
+
+where αB , βB : W → skew(W ) are linear. All four coefficients depend linearly on B by
+uniqueness on the two balls.
+
+Why the first map is nonzero
+If αH = 0, then LW H = A0H LW on products, hence on J. Consequently LW Ft = exp(tA0H )LW .
+The initial pure left marginal stays pure. Section 1 excludes this, so αH 6= 0.
+
+  The signal is quadratic on the chosen input. The nonzero linear object is the dependence
+  of a marginal velocity on the other input across all products. A zero first derivative of
+  the signal on one trajectory causes no difficulty.
+
+Why Three Directions?   /   Research note                                    28 December 2026   3
+
+[[page 4]]
+DISTINCTIONS    /   PHYSICS                                                          03   RECIPROCITY
+
+One retained question is enough
+Lemma. For every body generator B, βB = 0 implies αB = 0.
+Proof. By the product-span argument on the right,
+                                                       0
+                                    RW exp(tB) = exp(tDB )RW .
+                                                          0
+Fix t and a physical left input x̂. Write U = exp(tDB       ). The joint output as a function of
+                             ′
+y has the affine form z + B y. For unit y, its right marginal U      cy is pure, so the joint state
+factors. For some fixed a, b ∈ V , linear S, T ′ : W → V , scalar c and functional ℓ we have
+
+            L(z + B ′ y) = a + Sy,          T (z + B ′ y) = b + T ′ y,      cy) = c + ℓ(y).
+                                                                          e(U
+
+Here ℓ 6= 0 because U is onto and the test has both calibrated endpoints. Retention of the
+factorized output gives
+
+                             b + T ′ y = (c + ℓ(y))(a + Sy)         (kyk = 1).
+
+Averaging over y, −y cancels the linear terms and gives
+
+                                            ℓ(y)Sy = b − ca.
+
+A unit vector in ker ℓ exists since d ≥ 2. Thus the right side is zero. The complement of ker ℓ
+spans W and homogeneity gives S = 0. Lean checks this in Reciprocity.left_independent.
+The first marginal is independent of y for every time and every fixed x. Differentiate at t = 0
+and vary x to obtain αB = 0.                                                                 □
+
+Why the direction of this lemma matters
+We only used factorization when the right marginal is pure. This is the orientation built into
+Pair.factor. Retaining the other wire on one pointer outcome is the orientation built into
+Reader.on_product. These two different requirements fit together.
+
+  On a linear space of body generators, the implication is a kernel inclusion ker β ⊆ ker α.
+  This turns the dependence of one velocity on the other input into an equivariant linear
+  map. It is stronger than observing that one particular gate influences both outputs.
+
+Why Three Directions?   /   Research note                                        28 December 2026   4
+
+[[page 5]]
+DISTINCTIONS    /   PHYSICS                                             04    FIRST-WIRE CONTROL
+
+Which rotations may enter the proof?
+Let G ≤ O(W ) consist of the rotations or reflections g for which a linear joint body automor-
+phism g̃ exists with
+                                    g̃ π(x̂, ŷ) = π(c
+                                                     g x, ŷ).
+Product span makes the lift unique. Composition and inversion give a group. It contains the
+transitive local group by §1. Some of these body symmetries may be unavailable as physical
+gates. We use them only to reason about possible marginal velocities.
+
+The fresh-partner circuit
+For the allowed onset flow, set A(y) = A0H + αH (y). Feed ŷ as the fresh partner and use
+the circuit of §1. The resulting local channel Cy (s) starts at identity and has derivative
+(m, x) 7→ (0, A(y)x) by §2 and linear span. Each use has a joint body-preserving lift on the
+first wire. For either sign of t,
+
+                            Cy (t/n)n −→ (m, x) 7→ (m, exp(tA(y))x) .
+
+This is precisely the finite-dimensional powers limit used by Flow.powers. On a basis of
+joint products the corresponding lifted powers converge as well. Their limit preserves the
+closed joint body. The limits for the two signs are inverses by product span. Therefore
+exp(tA(y)) ∈ G for every physical ŷ and all t.
+
+The space on which reciprocity is valid
+Take the real span
+                                     M = span{g̃H g̃ −1 : g ∈ G}.
+Each conjugate generates body automorphisms. So does every finite linear combination
+P                   Q                 n
+   i ci Bi , since ( i exp(tci Bi /n)) converges to its exponential, for both signs, by the same
+powers limit. Thus §3 applies on all of M . Marginal covariance gives, with gB shorthand for
+g̃Bg̃ −1 ,
+                           αgB (y) = gαB (y)g −1 ,    βgB (x) = βB (g −1 x).
+
+  The circuit was used only on the original allowed flow. The argument never applies an
+  operational wiring assumption to an arbitrary mathematical symmetry.
+
+Why Three Directions?   /   Research note                                    28 December 2026   5
+
+[[page 6]]
+DISTINCTIONS      /   PHYSICS                                                                 05   THE KEY MAP
+
+A direction becomes a generator
+Rotating the first memory changes the input to one velocity map and the output of
+the other. This forces a correspondence between directions and rotation generators.
+By §§2–4, the map f : β(M ) → α(M ) sending βB to αB is well-defined, linear, equivariant
+and nonzero. Equip Hom(W, skew(W )) with the Hilbert–Schmidt metric. Precomposition by
+g −1 is orthogonal, so orthogonal projection onto the invariant subspace β(M ) commutes with
+it. Compose that projection with f .
+For a basis Di of skew(W ), the input space is a sum of copies of W via x 7→ (z 7→ hx, ziDi ).
+The output is determined by evaluations at basis vectors y. Some inclusion and evaluation
+therefore give a nonzero linear map
+
+                                j : W → skew(W ),           j(gx) = gj(x)g −1 .
+
+Its kernel is zero by transitivity. All j(x) with x 6= 0 have the same rank by transitivity and
+scaling.
+
+Why equivariance can be differentiated at the right generators
+Every value of j is αB (y) for some B ∈ M . By covariance it belongs to the span of g(A(r) −
+A(0))g −1 with g ∈ G and krk ≤ 1 (rescale y if necessary). Section 4 places the exponential of
+each gA(r)g −1 in G. Differentiating equivariance along each of these individual exponentials
+yields
+                                      [S, j(y)] = j(Sy).
+Both sides are linear in S. Thus the identity holds in their span, in particular for S = j(x).
+We have proved
+                                   [j(x), j(y)] = j(j(x)y) .                               (1)
+Injectivity makes [x, y] := j(x)y alternating and transfers the Jacobi identity. Skewness makes
+the Euclidean metric invariant. The differentiation and algebraic consequences are covered
+by Bracket.lean. Construction of j and the inclusion in the span are still paper steps.
+The role of the Lie bracket has changed. Equation (1) is a local identity. We never require a two-parameter family
+of pair couplings or compute its joint commutator.
+
+Why Three Directions?    /   Research note                                              28 December 2026        6
+
+[[page 7]]
+DISTINCTIONS    /   PHYSICS                                               06   RANK AND FREQUENCY
+
+One stationary axis and a rotation triple
+Lemma. ker j(x) = Rx for every nonzero x.
+Proof. Alternation gives one inclusion. Suppose an independent y also belongs to the kernel.
+Put X = j(x), Y = j(y), K = ker X. By (1), X and Y commute. Both preserve K and K ⊥ .
+For sufficiently small nonzero t, X + tY is invertible on K ⊥ . Its rank is the rank of X by §5,
+so Y must vanish on K.
+On K ⊥ , X −1 Y is symmetric since the two skew operators commute. It is nonzero since Y is
+nonzero and kills K. Take a nonzero real eigenvalue c. Then Y − cX = j(y − cx) has a kernel
+strictly larger than K, contradicting constant rank.                                     □
+
+The slowest plane
+Fix a unit x. On x⊥ , X = j(x) is skew and invertible. Let µ > 0 be its minimum speed
+on the unit sphere there. A minimizing unit vector y is an eigenvector of −X 2 at µ2 by the
+Rayleigh principle. Put z = Xy/µ. Then x, y, z are orthonormal and
+
+                                     [x, y] = µz,     [z, x] = µy.
+
+Jacobi gives [x, [y, z]] = [[x, y], z] + [y, [x, z]] = 0. Hence [y, z] is a multiple of x by the lemma.
+Its component along x is hz, [x, y]i = µ, giving [y, z] = µx.
+
+The only remaining place for an extra direction
+Let U = span{x, y, z}⊥ . Since the three rotations preserve the triple and are skew, their
+restrictions X, Y, Z to U exist and obey
+
+          [X, Y ] = µZ,      [Y, Z] = µX,   [Z, X] = µY,        kXwk ≥ µkwk       (w ∈ U ).
+
+The inequality follows from U ⊂ x⊥ . Both the rotation relations and this bound matter. A
+representation of the three rotation relations alone may have other summands.
+
+  It remains to prove U = 0. The entire implication from these restricted identities, skewness
+  and the speed bound to a trivial space is checked in Lean.
+
+Why Three Directions?   /   Research note                                      28 December 2026      7
+
+[[page 8]]
+DISTINCTIONS    /   PHYSICS                                                     07   DIMENSION
+
+Why no further plane can rotate
+Suppose U 6= 0. Choose a unit u ∈ U of least speed λ = kXuk ≥ µ there. With v = Xu/λ
+we have kvk = 1, Xv = −λu by the same Rayleigh argument. Define
+
+                                   w = Y u + Zv,      s = Y v − Zu.
+
+Using the three commutators in §6,
+
+                            Xw = Y Xu + µZu + ZXv − µY v = (λ − µ)s,
+                            Xs = Y Xv + µZv − ZXu + µY u = −(λ − µ)w.
+
+Least speed gives λ(kwk + ksk) ≤ (λ − µ)(kwk + ksk). Thus w = s = 0. Substitution yields
+
+                                     µλv = [Y, Z]u = (Y 2 + Z 2 )v.
+
+Taking the inner product with v gives µλ = −kY vk2 − kZvk2 , impossible. Hence U = 0 and
+dim W = 3 .                                                                            □
+
+Returning to physical motions
+Return to the connected group of actual local motions in closure, which acts transitively and
+orthogonally. It lies in SO(3) by connectedness. The theorem moves_somewhere supplies
+a nonconstant exponential in the attainable monoid. Both time signs are present, so this
+continuous subgroup lies in the identity component of its units. In three dimensions it runs
+through all rotations about one axis. Conjugation by the transitive group moves that axis to
+every unit vector. Axis-angle decomposition now gives the full SO(3) in this closure.
+
+Exactly what this reconstructs
+With Pauli matrices σ, write ρ(x) = (I + x · σ)/2. Its eigenvalues (1 ± kxk)/2 identify the ball
+with the trace-one positive complex 2×2 matrices. For every unit n, tr(ρ(x)ρ(n)) = (1+n·x)/2
+is the sharp probability already obtained in the same chart. Connected rotations act by
+unitary conjugation.
+
+  This identifies single-memory states, sharp binary tests and connected reversible motions
+  in closure. Choosing Pauli coordinates does not certify a cone of joint states, all instru-
+  ments, or an arbitrary number of composable quantum wires.
+
+Why Three Directions?   /    Research note                                28 December 2026      8
+
+[[page 9]]
+DISTINCTIONS      /   PHYSICS                                                  08    RELAXING COMPOSITION
+
+Where a different dimension can go
+We can state a sharper alternative without assuming that products span the whole
+pair. This is a separate conditional theorem. When changing the composite, supply
+the local geometry independently.
+Let the two normalized bodies be Euclidean balls in W and W ′ of dimensions at least two,
+possibly different. Their products span P ⊆ J. Assume compact convex spanning bases, linear
+physical marginals with the product rule, and a bilinear physical product. Suppose that on
+the physical part of P a pure right marginal implies factorization and there is one linear left-
+retaining map for a nonconstant right test with the product rule. Assume a transitive group
+of orthogonal first motions has lifts to joint body automorphisms with the right untouched.
+Let Ft = exp(tH) be a joint body flow for all real t. For each fixed right preparation, the
+channel obtained by applying Ft and keeping the left has a linear body-preserving lift with
+the right untouched, as in §1. Suppose this flow takes a product with pure first input to a
+state with impure first marginal at some time.
+
+  Alternative. Either dim W = 3, or there exists a physical product p with Hp ∈    / P . In
+  the second case, p can be chosen pure on both sides and a linear functional vanishing on
+  P has nonzero first derivative on its trajectory.
+
+Proof. If H(P ) ⊆ P , restrict to P and its intersection with the joint body. The flow preserves
+it in both directions. The first lifts and the fresh-partner channels preserve it by their product
+action. This restricted body is spanned by products, so §§2–7 apply through the dimension
+conclusion. The argument needs only the stated purity change for αH 6= 0. In §5 replace
+the input to α by W ′ and the target of β by skew(W ′ ). The copies in the domain of the
+equivariant map are still copies of W . If H(P ) ⊈ P , pure products span P , so one suffices.
+A linear functional separating Hp from P exists by finite-dimensional duality.                  □
+
+What the alternative says physically
+An extra joint direction has to participate in the motion. Merely adding invisible coordinates
+that never couple to products cannot change the selected dimension. The separating functional
+is a mathematical witness. Realizability as a specified detector requires further operational
+information.
+If both orientations satisfy these hypotheses and both marginals lose purity, the same argument applies to either
+factor. When P is invariant, it forces both dimensions to be three.
+
+Why Three Directions?    /   Research note                                             28 December 2026        9
+
+[[page 10]]
+DISTINCTIONS    /   PHYSICS                                                        09   TWO CHECKS
+
+A real pair and a misleading identity
+A pair of real two-level systems
+Let X, Z be the real Pauli matrices and J0 = ( 10 −1
+                                                  0 ). A real two-level state is a disk. The
+span of independent two-site preparations is Sym2 ⊗ Sym2 , of dimension nine. The joint real
+symmetric matrices have dimension ten. The extra direction is J0 ⊗ J0 , orthogonal to all
+product tests in the trace pairing.
+The real orthogonal group element Ut = exp(tJ0 ⊗ Z) sends the pure input |0, +i to
+                                                                    √
+                     cos t |0, +i + sin t |1, −i, |±i = (|0i ± |1i)/ 2.
+
+Both marginal purities fall to cos4 t + sin4 t for small nonzero t. The derivative of the density
+matrix already has an extra component. In fact, for ρ = |0, +ih0, +| one gets
+
+                 [J0 ⊗ Z, ρ] = |1, −ih0, +| + |0, +ih1, −| = 12 (X ⊗ Z − J0 ⊗ J0 ).
+
+This gives an explicit instance of §8. The missing component is visible at first order, while
+the purity deficit starts at second order. This is why a quadratic purity signal alone cannot
+select the dimension in a theory with hidden joint information.
+
+Why the older rank identity needs two orientations
+In five dimensions let q = e5 , D = diag(J0 , J0 , 0), P0 = e1 eT2 − e2 eT1 , L0 = −P0 . Then
+
+                 P0 ⊗ D2 = L0 ⊗ (I − qq T ),       rank L0 = 2,     dim ker L0 = 3.
+
+A single displayed identity constrains the rank of L0 and the nullity of D. In The Physics
+of Forgetting, the exchanged family supplies the nullity of L0 itself. This example tests the
+isolated inference, leaving the full two-orientation argument intact.
+
+  The fair-hiding and relaxation route needs much less local symmetry at the outset. The
+  registration route can spend its stronger transitivity result to shorten dimension selection.
+  Each proof has its own operational premises.
+
+Why Three Directions?   /   Research note                                    28 December 2026   10
+
+[[page 11]]
+DISTINCTIONS     /   PHYSICS                                                               10   FORMALIZATION
+
+The next theorem to prove in Lean
+Target the implication from the existing hypotheses of Registration.onset to finrank
+R K.Dir = 3. Keep the gate set, pair and chart fixed throughout.
+
+Checked components in the companion package
+Module                                  What it proves
+TraceMotion                             Both marginals lose purity on one fixed product under an allowed
+                                        one-parameter motion.
+MarginalTangent                         A two-sided affine velocity at the unit sphere has zero translation
+                                        and a skew linear part.
+Reciprocity                             In an affine family, a pure right marginal and one varying re-
+                                        tained readout force the left marginal to be constant.
+Bracket                                 Transitivity makes a nonzero equivariant map injective. Differ-
+                                        entiation and a span inclusion give the commutator and Jacobi
+                                        identities.
+NoExtraPlane                            A least-speed plane exists under the stated bound. The re-
+                                        stricted rotation triple with that bound acts only on the zero
+                                        space.
+
+Outstanding dependencies
+1. Encode the velocities. Obtain the derivative of the onset homomorphism, move both marginals
+into the same chart, use product span to extend their identities and connect §§2–3 to the checked
+lemmas.
+2. Construct the map. Implement §4 on a basis of products. Form M , prove kernel inclusion there
+and explicitly construct the nonzero intertwiner by §5. Verify its range lies in the span of the first
+marginal slices and their conjugates. This is the central outstanding step.
+3. Finish the dimension theorem. Prove constant rank and the kernel lemma, restrict to x⊥ and
+the complement of the triple, and connect the checked spectral results to rank. Recover the actual
+connected group and Pauli representation separately.
+
+  A complete certificate must take only the operational inputs. Neither a supplied map j nor a
+  supplied rotation triple belongs among the assumptions of that final theorem.
+
+Base project 5bec3a5 /         Lean 4.19.0 and Mathlib v4.19.0. The companion includes the checks, their output and
+the source of this note.
+
+Why Three Directions?      /   Research note                                            28 December 2026        11

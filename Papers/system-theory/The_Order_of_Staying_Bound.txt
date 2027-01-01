@@ -1,0 +1,651 @@
+The Order of Staying Bound
+System Theory   /   Research draft
+Source paper   The_Order_of_Staying_Bound.pdf
+
+Two stations share a set of fragile bonds. Each must always have a way to stay bound if the other withdraws. How much of a clock does that requirement force?
+
+Each colored block marks a time when one bond can protect the indicated station. The other station gets the same window half a cycle later. Numbers identify the physical bonds. White dividers separate labels. The fit is so tight that the windows overlap by less than one percent of their width.
+
+What we can prove
+
+For a static, local, reversible quantum system, six bonds cannot provide continuous protection. Seven can. With seven, survival forces every bond to take a turn, with nearly uniform spacing. Both ends inherit the same cyclic order. Even slightly different intrinsic rates are ruled out if service must last indefinitely.
+
+The direction has a physical witness. A correlation that changes sign under time reversal preserves the order even when the absolute phase is forgotten. In the optimal energy example the direction can be read with $98.71%$ success. Given a single sample at an unknown phase, even the best joint measurement selects an available bond less than $73.77%$ of the time. The system can nevertheless return exactly to its initial state.
+
+This is a conditional derivation of relative order and a counterexample to the claim that this order alone forces sustained entropy production. The model gives neither a cosmic sign nor a general theory of life.
+
+§ 1   READING GUIDE   /   Which problem did we actually solve?
+
+A previous argument began with a promise to hand over an unfinished job. This time the first model begins with what happens if one support disappears.
+
+I Binding and motion 3–8
+
+A local exchange interaction produces two localized modes. Interference between them periodically changes which endpoint can protect the attachment on its own. We obtain the full response from one Hamiltonian. A second criterion uses the fraction of material that would actually remain trapped.
+
+II Direction without a clock reading 9–15
+
+Continuous availability forces the number, rhythm and order of the responses. We ask whether a timeless sample carries that direction and how reliably it can be read. We also compute the cost of drawing a viable configuration at random.
+
+III From a pair to a population 16–19
+
+Independent local failures create an agreement condition between neighbors. We derive the precise tolerance for mismatched timing around a closed loop. No common numbering of the ports is assumed.
+
+IV From moving bonds to inherited work 20–26
+
+Several separate results test how far the insight travels. How many unknown responses must stay quantum? When can two users still share them? Can a moving vacancy force functional agreement even if nobody specifies who inherits whose job?
+
+What survives the tests 27–33
+
+We separate an order of responses, succession, entropy transport and irreversibility. Pages 29–31 test whether a selector can actually identify a working channel. The final pages give the assumption audit and sources. The three supplements contain extended proofs.
+
+§ 2   I / PHYSICAL MODEL   /   A failure test with no appointed successor
+
+A station has several possible attachments to its neighbor. Each attachment has a mobile constituent, an anchor spin $R$ and two supporting spins $A,B$, one from each station. Call this whole assembly a channel. All spins have dimension two. The mobile constituent can move from the anchor down a semi-infinite chain.
+
+One attachment. The mobile constituent feels the spin interaction only at site 0. The other sites have only nearest-neighbor hopping. The spin degrees of freedom stay at the anchor.
+
+The physical question
+
+Suppose one support withdraws at an arbitrary instant. Is there at least one attachment the remaining station can retain on its own? The state just before the loss must be the same irrespective of which loss we consider. A threat known in advance would be a different task.
+
+Our first standard requires an available channel with strictly negative mean energy under the remaining Hamiltonian, measured from the bottom of the escape band. This provides a binding guarantee. It is stronger than merely retaining a nonzero fraction. We also solve the corresponding problem for the retained fraction directly.
+
+We test readiness on the uninterrupted orbit. The station may select a channel. We supply no device that observes every channel without disturbance, executes the selection, restores lost arms or survives infinitely many actual removals.
+
+§ 3   I / PHYSICAL MODEL   /   One static local Hamiltonian
+
+Measure energy in units of the hopping strength $\kappa$ and time in $\hbar/\kappa$. Let $N_0=\proj{0}$ on the position space, let $P_{ij}=(I-S_{ij})/2$ project onto the singlet of spins $i,j$, and write $S_{ij}$ for interchange. Define
+
+    K=2I-\sum_{x\ge0}\big(\ket{x+1}\bra{x}+\ket{x}\bra{x+1}\big).
+
+With $P_A=P_{RA}$ and $P_B=P_{RB}$, take
+
+    \boxed{H=K-J N_0\big(P_A+P_B+\tfrac12 P_{AB}\big).}
+
+Tensor identities are implicit. Every term acts at the anchor or on neighboring sites. All coefficients are real. The interaction is invariant under joint spin rotations, physical spin reversal and interchange of the two supports. Complex conjugation in the displayed basis also reverses the flow.
+
+When an arm is absent
+
+Delete the interactions involving that arm. With only $i$ left, the Hamiltonian is $h_i=K-J N_0P_i$. Inactive spins can remain as spectators. The comparison is between alternative continuations from the same state. The removal itself is an external contingency. Work done in changing the coupling is outside the undisturbed energy budget.
+
+The intact Hamiltonian conserves its energy exactly. The two quantities $\langle h_A\rangle$ and $\langle h_B\rangle$ can vary. They are energies of alternative physical arrangements. Neither is the conserved total energy of the intact device.
+
+Why use a half-line?
+
+It supplies a real distinction between localized matter and matter that can leave every finite neighborhood. There is no absorbing boundary. Global motion stays unitary, and a finite closed rail can return escaped material.
+
+§ 4   I / PHYSICAL MODEL   /   A bond one side cannot duplicate
+
+For any position vector $f$, including one with spin-valued entries,
+
+    \br{K}=\|f_0\|^2+\sum_{x\ge0}\|f_{x+1}-f_x\|^2.
+
+Thus $K\ge N_0$. On the spin space, $P_A+P_B$ has largest eigenvalue $3/2$. One proof uses the isometries $V_A,V_B$ that insert a singlet on $RA$ or $RB$ and put a free spin on the remaining site. Choose signs so $V_A^\dagger V_B=I/2$. The two ranges have common principal cosine $1/2$. Their sum of projectors has eigenvalues $3/2,1/2,0$.
+
+Theorem 1. Exclusive binding.
+
+At $J\le4/3$ no state has both remaining energies negative. At $J\le2$ even one negative remaining energy requires entanglement between the surviving arm and the rest.
+
+Proof.
+
+    h_A+h_B\ \ge\ (2-3J/2)N_0\ \ge\ 0
+
+in the first range. If arm $i$ is separable from the rest, conditioning on position zero preserves separability of $Ri$. A product spin state has singlet probability at most $1/2$, also true for mixtures. Hence $\br{h_i}\ge(1-J/2)\br{N_0}$ in the second range. □
+
+This excludes replacing the attachment by any classical description and a separately prepared arm. It still permits pre-existing entanglement as part of the hardware.
+
+Sharpness of the first threshold
+
+Take the symmetric spin doublet of eigenvalue $3/2$. Each support has singlet fraction $3/4$. For $J>4/3$ the effective well $3J/4$ binds, giving negative energy for both supports. The next page proves the well criterion.
+
+§ 5   I / PHYSICAL MODEL   /   The two frequencies come from binding
+
+For $K-vN_0$ with $v>0$, the bulk recurrence and the endpoint equation agree on a decaying solution precisely for $v>1$. It has
+
+    \phi_v(x)=\sqrt{1-v^{-2}} v^{-x},\qquad E_v=2-v-v^{-1}.
+
+The free continuum is $[0,4]$. In the band the two characteristic roots have unit modulus, with the repeated-root solutions at the edges also nonsummable. Outside it, only one root decays and the endpoint requires $r=1/v$. This proves uniqueness.
+
+Spin reduction
+
+Set $V_+=(V_A+V_B)/\sqrt3$ and $V_-=V_A-V_B$. Their ranges are orthogonal. $P_{AB}$ vanishes on the first and is the identity on the second. The intact potential therefore has depths
+
+    v_+=3J/2,\qquad v_-=J
+
+on these two spin doublets, and vanishes on the fully symmetric quartet. At $J>1$ the bound space consists of $\phi_{v_\pm}\otimes V_\pm$ with a spectator spin. Tracing out that spin leaves a two-level system in the indicated order.
+
+A period without a driven clock
+
+The relative phase advances at angular frequency
+
+    \omega=E_{v_-}-E_{v_+}=J/2-1/(3J).
+
+At $J=4/3$ it is $5/12$. The physical period is $24\pi\hbar/(5\kappa)$. All results below use this coupling unless otherwise specified. Every link can have its own preparation, and states may be entangled across links. The intact total Hamiltonian is the sum of the separate terms. Each marginal thus evolves under its own term.
+
+§ 6   I / PHYSICAL MODEL   /   How long one bond can protect a station
+
+In the bound space let $r_\pm=1/v_\pm$ and $d_\pm=\sqrt{1-r_\pm^2}$. The kinetic energies are $2(1-r_\pm)$. At site zero the singlet amplitudes on side A are $z=(\sqrt3 d_+/2,d_-/2)^T$. Hence $h_A$ compresses to
+
+    M=\operatorname{diag}(2-2r_+,2-2r_-)-Jzz^T =\begin{pmatrix}a&-c\c&b\end{pmatrix} =\begin{pmatrix}1/4&-\sqrt7/8\\sqrt7/8&17/48\end{pmatrix}.
+
+For $h_B$ the off-diagonal sign reverses. A state with populations $p,1-p$ and lower-left coherence $q e^{i\theta}$, $0\le q\le\sqrt{p(1-p)}$, gives
+
+    E_{A,B}(t)=ap+b(1-p)\mp 2cq\cos(\omega t-\theta).
+
+The same formula applies to any reduced state in this subspace.
+
+Theorem 2. The protection window.
+
+Each station has a single open interval of negative energy per cycle, possibly empty. The two centers differ by $\pi$. Its angular half-width is at most
+
+    W=\arccos(\sqrt{ab}/c)=\arccos\sqrt{17/21}=0.45163344\ldots
+
+Proof. The numerator $ap+b(1-p)$ is at least $2\sqrt{abp(1-p)}$ by arithmetic and geometric means. The widest window uses $p=b/(a+b)$ and maximal coherence. □
+
+For $1<J\le4/3$ a negative window is possible exactly when $J>5/4$. The rank-one subtraction from the positive kinetic diagonal has a negative eigenvalue iff $J\sum_\pm z_\pm^2/[2(1-r_\pm)]>1$. The left side is $(J+3/4)/2$. This leaves a nonzero interval with alternating and exclusive protection.
+
+§ 7   I / PHYSICAL MODEL   /   How much matter would stay?
+
+If the other arm withdraws, the mass that remains localized is the expectation of
+
+    B_i=\proj{\phi_J}\otimes P_i.
+
+The mobile particle has one bound mode in the singlet sector. In the intact bound coordinates the matrix for $B_A$ is $ll^T$, where
+
+    l=\big(\tfrac{\sqrt3}2\br{\phi_J|\phi_{3J/2}}, \tfrac12\big)^T =(\sqrt{0.63},\sqrt{0.25})^T .
+
+The overlap is the sum of a geometric progression. For B the second component changes sign. The retained fraction thus follows the same phase law as the negative of the energy, with different coefficients.
+
+Why the scattering component leaves
+
+For completeness the free boundary resolvent $m(z)=\br{0|(K-z)^{-1}|0}$ satisfies $m=1/(2-z-m)$ by removing the first site. Select the root asymptotic to $-1/z$. Adding $-vN_0$ gives $m/(1-vm)$. On $(0,4)$ this has a smooth boundary density. Outside the band there is at most the pole computed on page 6. The edges have no eigenvectors. The endpoint is cyclic by the recurrence, so this describes the whole spectrum.
+
+For the continuous part, overlaps against any fixed vector tend to zero by Fourier decay of integrable densities. Consequently the mass in a finite box tends to its bound contribution. Taking the box size to infinity afterwards gives $\br{B_i}$. The argument extends to mixed states by trace-norm approximation.
+
+Negative energy guarantees $\br{B_i}\ge-\br{h_i}/|E_J|$. The converse fails. A weak guarantee on retained mass need not select any alternating behavior.
+
+§ 8   II / CONTINUOUS SERVICE   /   Six leave a gap. Seven suffice.
+
+Write $x=\omega t$ and number the channels only for calculation. A station passes at $x$ if some channel has negative remaining mean energy. It must pass at every $x$. B sees the same tests displaced by $\pi$. The favorable channel may differ between A and B.
+
+Theorem 3. Exact minimum.
+
+In the bound sector with a common rate and $J=4/3$, the minimum number of channels is seven. Every viable seven-channel state forces the same cyclic order of use at the two ends.
+
+Proof. Each channel covers at most $2W$ of the circle. Since $6W<\pi<7W$, six fail. Place seven pure widest-window states at phases $\theta_j=2\pi j/7$. Every point lies strictly closer than $W$ to a center. Product states suffice. Entanglement between channels cannot widen a marginal window.
+
+In any successful arrangement no window can be removed. The gaps $d_j$ between successive centers sum to $2\pi$ and each satisfies
+
+    2\pi-12W<d_j<2W, \qquad 0.86358\ldots <d_j<0.90327\ldots .
+
+Indeed any larger gap has an uncovered midpoint. The lower bound follows by summing the six others. At its center each channel is the unique available one. There can be overlap only with the adjacent channels. Adding $\pi$ to every center preserves their cyclic order. □
+
+The sense in which adaptation is forced
+
+A fixed choice fails. Even a fixed subset of six fails. Any strategy ready at every instant must use all seven when challenged at their exclusive times. An open-loop program that knows the phases could do this. The theorem forces changing responses and leaves learning, control and repeated recovery open.
+
+§ 9   II / CONTINUOUS SERVICE   /   An exact test using the retained fraction
+
+Let $p$ be the population of the deeper mode. For an equally spaced set of $k\ge2$ phases the largest distance to the nearest peak is $\pi/k$. Define $a'=0.63,\ b'=0.25,\ c'=\sqrt{a'b'}$.
+
+Theorem 4. Best guaranteed retention.
+
+The best possible worst-time, best-channel retained fraction in the bound sector is
+
+    F_k=\frac{a'+b'+\sqrt{(a'-b')^2+4c'^2\cos^2(\pi/k)}}{2}.
+
+Proof. Among $k$ centers some gap has length at least $2\pi/k$. At its midpoint every channel has cosine at most $\cos(\pi/k)$. The largest possible expectation there is bounded by the top eigenvalue of the matrix with diagonal $a',b'$ and off-diagonal $c'\cos(\pi/k)$. This also bounds mixed states since the latter cosine is nonnegative. Equally spaced peaks and the top eigenvector attain the bound. For energy use the lower eigenvalue with $a,b,-c$ instead. □
+
+Channels | Least worst energy | Greatest guaranteed retention
+
+6 | $+0.01097524$ | $83.27149%$
+
+7 | $-0.00040183$ | $84.49072%$
+
+8 | $-0.00786840$ | $85.29584%$
+
+The two columns optimize different preparations. A single channel can sustain $63%$ forever in its stationary deeper mode. For an $84.48%$ target, seven are necessary. Replace $M$ by $0.8448 I-ll^T$ in the window argument. Its $W$ is $0.4495033$ radians. This will give a second, stronger direction witness.
+
+The seven-channel result depends on the parameters. For example $J=1.30$ has $W=0.3505092$ and requires nine channels by the same energy criterion.
+
+§ 10   II / CONTINUOUS SERVICE   /   A rate that the population cannot choose freely
+
+Suppose the seven links have their own hopping scales, with the same dimensionless $J$. Their independent angular rates need not agree. The criterion remains negative energy at every instant. Each usable interval occupies a fraction $f_j\le u=W/\pi$ of its period.
+
+Theorem 5. Rate rigidity.
+
+If the largest rate is at most $6/5$ times the smallest, indefinite seven-channel coverage forces all rates to be equal.
+
+Proof. Let $N(t)$ count the available channels at one station. Coverage implies that every $f_j\ge 1-6u$ and the time average of $N-1$ is at most $7u-1$. Any two channels' overlap fraction is bounded by the same number.
+
+For an irrational rate ratio the overlap fraction is $f_i f_j$. To see this, first average products of trigonometric polynomials. Only the constant term survives. Approximate the indicators above and below in integral by continuous periodic functions and then by such polynomials.
+
+For distinct commensurate rates in lowest ratio $m/n$, integration over a common period keeps only paired harmonics $rn,-rm$. Each interval has Fourier coefficients at nonzero $l$ of modulus at most $1/(\pi |l|)$. Parseval or square-integrable approximation bounds the departure from $f_if_j$ by
+
+    \sum_{r\ne0}\frac{1}{\pi^2 r^2 mn}=\frac{1}{3mn}.
+
+Here $mn\ge30$. Thus any unequal pair would overlap at least
+
+    (1-6u)^2-1/90=0.00777965\ldots >7u-1=0.00631572\ldots ,
+
+a contradiction. □
+
+The rates are fixed by the Hamiltonian. Survival filters the possible rates. This proof provides no attraction toward matching rates and no uniform bound on how quickly a tiny detuning becomes visible.
+
+§ 11   II / CONTINUOUS SERVICE   /   Can unbound material hide the gap?
+
+The preceding construction lives in a small invariant subspace. The necessity results extend further. Take any normalizable joint state of the undisturbed channels, with arbitrary entanglement, and require readiness for all sufficiently late times.
+
+Theorem 6. Scattering cannot sustain the missing windows.
+
+In the common-rate energy model, even allowing scattering, six fail. Seven that succeed must have all seven bound components and obey the same order with weak inequalities on the angular limits. Rate rigidity also continues to hold in the stated band.
+
+Proof. Write $h_i=H+N_0 D_i$ with $D_i$ a finite spin operator. The first term has no cross terms between the bound and continuous subspaces. The second is finite rank and all contributions involving the continuous subspace tend to zero by page 8. For bound mass $b_j$ we get
+
+    \br{h_i(t)}= b_j E_{i,j}^{\rm bound}(t)+E_j^{\rm cont}+o(1), \qquad E_j^{\rm cont}\ge0.
+
+Here the bound term uses the normalized bound state when $b_j>0$. Any nonzero continuous mass has strictly positive continuous energy. A purely scattering channel eventually fails.
+
+Every point of the joint phase orbit recurs arbitrarily late to arbitrary accuracy. This follows by partitioning the phase torus into small cubes and subtracting sampling times in the same cube. Consequently the limiting tests with nonpositive energies must cover that orbit. Discarding the continuous penalties can only enlarge the closed windows. Endpoints have zero time density, so the length and overlap contradictions still apply. □
+
+The same argument for the finite-rank retained-mass projection uses no continuous term. The threshold $0.8448$ demands high bound weight in every needed channel. The correlation proof below handles that case directly. For the energy version of that proof, we work in the bound sector.
+
+§ 12   II / THE DIRECTION WITNESS   /   The order is written into the state
+
+Call the two bound modes $0,1$, and use Pauli $X,Y,Z$ on that pair, with identity on the spectator. Extend each by zero on the continuum. For two links define
+
+    L_{ij}=\tfrac12(X_iY_j-Y_iX_j).
+
+It has norm one. It exchanges the mode excitations $01,10$ with imaginary coefficients and annihilates $00,11$. Thus it commutes with the intact Hamiltonian for equal rates, while complex conjugation reverses its sign. The same holds for physical spin reversal because the mode basis uses real singlet intertwiners and the spectator is ignored.
+
+Theorem 7. A conserved sign for every pair.
+
+For every viable bound-sector state with seven channels, even if they are entangled, the sign of $\br{L_{ij}}$ tells whether $j$ is among the next three centers after $i$ in the order of A's protection peaks. The answer is identical for B. Its magnitude exceeds $0.012$. For the $84.48%$ retention test it exceeds $0.081$, even allowing scattering and taking the asymptotic peaks.
+
+For calculation start at any channel. Its positive comparisons point to the next three. Among those three the first points to both others. Repeating this rule recovers the whole oriented cycle without a named starting point.
+
+The invariant is a physical correlation in the two-mode spaces. Reading it in general requires joint access to complete channels. An arm alone need not have access to that information. The sign refers to an expectation, with finite-sample uncertainty.
+
+§ 13   II / THE DIRECTION WITNESS   /   Why correlations cannot reverse the verdict
+
+Proof. Write $a,b,-c$ for the entries of the applicable energy or threshold matrix. Every half-width must be at least $f=\pi-6W$. Evaluate the marginal test at displacements $\pm f$ from its center and average. In coordinates rephased to that center this gives a nonpositive expectation for
+
+    M_f=\begin{pmatrix}a&-c\cos f\c\cos f&b\end{pmatrix}, \qquad D=\sqrt{(a-b)^2+4c^2\cos^2f}.
+
+Its ground vector has transverse Bloch length $m=2c\cos f/D$. The spectral gap is $D$. Therefore each marginal misses its ideal ground projector with probability at most
+
+    \eta=\tfrac12\big[1-(a+b)/D\big].
+
+For the retention test extend the limiting matrix by $0.8448 I$ on scattering states. This exceeds its upper bound-sector eigenvalue, so the same gap estimate applies. The two ground projectors commute across channels. Both pass with probability at least $1-2\eta$. Projecting a purification onto both and renormalizing changes its trace norm distance by at most $2\sqrt{2\eta}$.
+
+In the projected state the two logical modes are a product, with arbitrary remaining spectators. The ideal expectation is $m^2\sin(\theta_j-\theta_i)/2$. A forward separation of one to three steps lies between $2\pi-12W$ and $6W$. In that range the sine is at least $\sin(6W)$. Four to six steps reverse the sign. The magnitude is bounded below by
+
+    \tfrac12 m^2\sin(6W)-2\sqrt{2\eta}.
+
+This evaluates to $0.0127193$ for energy and $0.0819942$ for retention. Both bounds are strictly positive. □
+
+The conserved comparison is an antisymmetric coherence between modes. The intact links need not exchange energy with one another.
+
+§ 14   II / THE DIRECTION WITNESS   /   Forget the time. Can we still read the order?
+
+For the equally spaced optimum use pure mode states
+
+    \ket{\psi_j}=\sqrt p \ket0+\sqrt{1-p} e^{2\pi i j/7}\ket1,\qquad 0\le j<7 .
+
+Choose spectators that carry no direction. Compare the product with its complex conjugate, with equal prior probabilities and known channel identities. Average each over a uniform common time reading. This erases every channel's own oscillation.
+
+Theorem 8. Exact error without absolute phase.
+
+The optimum joint one-sample error after time averaging is
+
+    \boxed{P_{\rm err}=\tfrac12\big[p^7+(1-p)^7\big].}
+
+Proof. The average separates sectors of fixed excitation number $k$. In each the two hypotheses have equal weight and pure logical states. Their unnormalized phase overlap, after removing the common amplitudes, is the coefficient of $z^k$ in
+
+    \prod_{j=0}^6 (1+ze^{4\pi i j/7})=1+z^7.
+
+The interior sectors distinguish the two states perfectly. The extreme sectors are identical. Guessing there gives the formula, and no measurement can do better. The sector measurements commute with the total Hamiltonian. □
+
+At the optimum energy margin $p=0.58609238$, the error is $1.29183%$. The retention optimum gives $5.77783%$. This test distinguishes two candidate arrangements. An unknown arbitrary permutation is a harder inference problem.
+
+The cost of a successful preparation
+
+With widest windows and independent uniform phases the seven circular gaps, starting at a marked channel, are uniform on the simplex of total $2\pi$. Subtracting each gap from $2W$ maps the viable region to a simplex of total $14W-2\pi<2W$. The probability is $(7W/\pi-1)^6=6.35\times10^{-14}$. This illustrative prior favors neither orientation.
+
+§ 15   III / A POPULATION   /   What connects the clocks at one station?
+
+Give each vertex of a connected finite graph seven local ports. Each incident edge provides one physical channel per port. The end-to-end pairing of ports across an edge is any bijection. A port means a distinction a station can make between its own alternatives. No station has been assigned a cyclic order.
+
+Independent possible losses
+
+At each station require that for every possible selection of one surviving candidate per port, some surviving candidate can protect the station at that time. This allows different channels in different ports to lose support independently. A selected channel is judged on the station's remaining arm as before. One tests these alternatives on the same undamaged orbit.
+
+Let $I_{v,e,k}$ be the interval where the channel from edge $e$ to local port $k$ passes at station $v$. Then
+
+    \boxed{\bigcup_{k=0}^6\ \bigcap_{e\ni v} I_{v,e,k}=S^1.}
+
+Indeed if each port has a failing alternative, those seven alternatives form a failing selection. Conversely a port with all alternatives safe defeats every selection. This equivalence uses the independence of the allowed losses, with no probability law.
+
+Why this matters
+
+Testing each neighboring bundle separately leaves the station free to maintain unrelated orders for different neighbors. Testing arbitrary mixtures removes that freedom. The requirement is deliberately strong. Correlated failures or an off-site rescue service could invalidate it.
+
+Every seven-channel selection must itself cover all times. Under the rate range of Theorem 5 all its members have identical rates. Selections differing by one member share six others, so the rate is common across the station. Connectivity propagates it to the population.
+
+§ 16   III / A POPULATION   /   A common order without common names
+
+Assume bound-sector channels, common rates, and the energy test. At one vertex choose any one incident edge for each port. Its seven centers must satisfy the narrow gap bounds of page 9. Replacing one center leaves six in place. Of the six gaps now visible, just one is a double gap. Its length exceeds $2(2\pi-12W)>2W$. The replacement must occupy it. This proves the following statement without a preferred port numbering.
+
+Theorem 9. Transport of order.
+
+Every viable vertex has a single cyclic order of its ports, independent of which neighbors remain available. Every edge takes that order to the order at the other end. Every composition of the physical pairings around a closed walk acts as a rotation of the starting order.
+
+Proof. Single replacements connect all choices at the vertex. Selecting one entire edge at each end gives the same seven physical channels with centers shifted by $\pi$. That preserves their order. A bijection from a finite cycle to itself that preserves the successor operation is fixed by the image of its first member and is therefore a rotation. □
+
+Consequences for a connected population
+
+Once the full cycle at one station is given, all others are determined. With no order supplied, a tree can admit all $(7-1)!=720$ root cycles. Relative to any one solution and its reversal, only a population-wide reversal survives. It would be incorrect to claim that the unconstrained problem always has just two solutions.
+
+A loop whose composition is a transposition cannot serve. Neither can two loops whose compositions at the same base fail to commute. Even a wiring that preserves order can fail on timing. We can calculate that obstruction exactly.
+
+§ 17   III / A POPULATION   /   Exactly when the wiring works
+
+Number each local cycle in its own order, starting anywhere. For an oriented edge $u\to v$ let the pairing send $k$ to $k+r_e$ modulo 7. Write $\|x\|_{\rm circ}$ for distance to $2\pi\mathbb Z$, $d=2\pi/7$ and $h=2W-d=0.00566898\ldots$.
+
+Theorem 10. Necessary and sufficient condition.
+
+The network admits a viable bound-state preparation exactly when cyclic orders exist making every pairing a shift and there are station phases $t_v$ with
+
+    \big\|t_v-t_u-(\pi-d r_e)\big\|_{\rm circ}<h \text{on every edge.}
+
+Proof. At a vertex the intersection for each port is nonempty, since six ports cannot cover. Lift each port's incident centers into a short interval about a point of its intersection. If their spread is $D_k$, that intersection has length at most $2W-D_k$. Open coverage implies $\sum_k D_k<14W-2\pi=7h$.
+
+Choose consistent lifts around one circuit. For each edge at that vertex average its seven lifted angles minus $kd$ to obtain $t_{v,e}$. The spread of these means is less than $h$. Such lifts are possible because each port's spread is less than $7h$ and the center gaps exceed $0.86$. Crossing an edge shifts the mean by $\pi-dr_e$ modulo $2\pi$. Indeed, reindexing a rotated sorted list wraps exactly $r_e$ entries for $0\le r_e<7$. Taking the midpoint of the means at each vertex proves necessity.
+
+Conversely split each edge discrepancy equally between its two ends. Give that edge a regular heptagon at each end about the corrected phases, with exactly antipodal matched centers. Each center is within $h/2$ of the local ideal. The widest windows then contain each ideal port sector of radius $d/2$ since $W=(d+h)/2$. Product states suffice. □
+
+§ 18   III / A POPULATION   /   Why a long loop can survive a twist
+
+For one loop of length $L$, let $r$ be the sum of the shifts around it modulo seven for a chosen set of orders. The criterion reduces to
+
+    \boxed{\|L\pi-dr\|_{\rm circ}< Lh .}
+
+Summing the local tolerances proves necessity. Splitting the principal residual equally among the edges constructs phases, proving sufficiency. For networks with many loops the common set of phases on page 18 is the criterion.
+
+At the specified coupling, the tolerance is only $0.325$ degrees per edge. Here a twist means a cyclic relabeling on closing the loop. Even and odd lengths have different targets because the two ends of one channel peak half a period apart.
+
+Identity wiring on an even loop passes. On an odd loop the same wiring misses by $\pi$ and first passes at length 555. With the most favorable nonidentity shift an odd loop misses by at least $\pi/7$ and first passes at length 81. On an even loop the smallest nonzero shift misses by $2\pi/7$, requiring length at least 160.
+
+An important qualification
+
+The same-order rule refers to the actual sequence of usable attachments along one physical orbit, transported through their physical identities. An observer can call its own reversed sequence forward if nothing else constrains what it must do with it. To rule out reversed functional orders one needs a further link between a local order and its obligations. We now study that link separately.
+
+§ 19   IV / INHERITANCE   /   The bond itself forces live quantum memory
+
+Return to the seven-channel model. No externally chosen measurement axis is needed for the following lower bound.
+
+Theorem 11. Memory at every cut.
+
+For $N$ disjoint viable seven-channel bundles, take one available arm from a chosen end of each at a given instant. To reproduce their correlations with their respective anchor spins from a classical record and a quantum store of dimension $D$, using only local decoding at the arms, requires
+
+    \log_2 D>0.232 N
+
+in the bound-sector energy version. For strict $84.48%$ retention, $\log_2 D>0.131 N$. Count every accessible quantum side resource. The individual arm choices here are fixed by the state and time, with no postselection on outcomes.
+
+Proof. By the spectral estimate on page 14, the deeper population obeys $p\ge[1+(b-a)/D_f]/2-\sqrt\eta>0.518$, where $D_f$ denotes the gap there. The two spatial orbitals overlap by $\sqrt{0.84}$. At a usable A contact the bare spin singlet fraction satisfies
+
+    \begin{aligned} s&=\tfrac14+\tfrac p2+\tfrac{\sqrt3}2\sqrt{0.84} q\cos(\omega t-\theta)\\ &>\tfrac14+\tfrac p2+1.2[ap+b(1-p)] =0.675+0.375p>0.869 . \end{aligned}
+
+B gives the same bound. The retention version has $s\ge\br{B_i}>0.8448$ directly.
+
+Averaging joint spin rotations gives the singlet of weight $s$ and a uniform triplet remainder. Concavity and unitary invariance of conditional entropy imply $S(R_i|A_i)\le h_2(s)+(1-s)\log_2 3-1$. By the chain rule and strong subadditivity these upper bounds add for $S(R^N|A^N)$. Before decoding, $S(R^N|CQ)\ge-\log_2 D$ by conditioning on the classical record $C$. Local decoding cannot lower this entropy. Substitution gives both claims. □
+
+§ 20   IV / INHERITANCE   /   What is it that cannot be settled?
+
+At each instant in the model a new support may need to take responsibility. The negative conditional entropy says something precise about what a station must preserve. It cannot detach every physical arm from the rest of the world, retain only a description, then locally recreate the required correlations from scratch.
+
+The proof permits the choice of arm to be written down and the peak times to be known exactly. In the best seven-channel construction those times fit into a simple repeating schedule. The prediction is easy. What costs quantum memory is the ability to remain bound when the support changes.
+
+Three ways to defeat a broader inference
+
+Keep a protected subsystem. The classical controller can be small if the hardware maintains the coherent bond. The memory bound charges the hardware. It cannot establish that the controller thinks quantum mechanically.
+
+React to a changing classical signal. A controller holds the latest bit $m$, a neighbor holds $x$, and they exchange bits reversibly. The old $m$ leaves in the neighbor. A reversible controlled flip lets $m$ select the next response. Even an unpredictable succession of such signals is compatible with settled classical sufficient statistics. The inputs and any fresh work bits are resources.
+
+Finish one job before the next. A constant amount of coherent storage can support arbitrarily many successive tasks when old obligations genuinely end. Page 20 gives an extensive cost in the number of simultaneous attachments. It does not give linear growth in elapsed time.
+
+Persistence forces a live part of this particular object to stay quantum. It has yet to force the object to keep an ever growing archive, to replace its caretaker, or to transmit a record of every past failure.
+
+§ 21   IV / LATE CHOICES   /   An inheritance with unknown future uses
+
+A second model sharpens what can be inferred from adaptability. An encoder receives halves of $N$ independent Bell pairs. Their other halves are inaccessible references. It keeps arbitrary classical information $C$ and a quantum system of dimension $D$. Later it must predict a reference spin outcome at a requested site in a requested direction in the $XZ$ plane. The request is independent of the preparation. A uniform delay over a half turn realizes the uniform direction experiment.
+
+Each site is equally likely. Let $e$ be mean mismatch probability, $g=1-2e$. Define
+
+    F(s)=1-h_2((1+\sqrt{s})/2),\qquad G(s)=\frac1\pi\int_0^\pi\sqrt{\cos^2 t+s\sin^2 t}\dd t .
+
+Use $G^{-1}(g)=0$ for $g\le G(0)$.
+
+Theorem 12. Live memory bound.
+
+For a uniform direction, even one randomly selected late request requires
+
+    \boxed{\log_2D\ \ge\ N F(G^{-1}(g)).}
+
+For equal probabilities of just $X$ and $Z$ replace $G(s)$ by $\sqrt{(1+s)/2}$. In both cases the lower bound is tight at zero error and at the classical threshold. The interior optimum is open.
+
+Proof, part one
+
+On the references only, build a hypothetical measurement tree conditional on $C$. At each step take the current reference's in-plane mean direction $m$ and measure perpendicular to it along $v$, giving a fair bit $Y_i$. At zero mean choose any $m$. Leave the store $Q$ intact. Let $I_i$ be the information in $Q$ about that bit at the current node. Then
+
+    \sum_i\E I_i=I(Y^N:Q|C)\le S(Q|C)\le\log_2D.
+
+Conditioning can only help the achievable predictions on average. Ignoring the earlier outcomes exactly restores each original marginal.
+
+§ 22   IV / LATE CHOICES   /   A single budget for all future questions
+
+Proof, part two
+
+At each node take a pair of optimal binary predictions on $Q$. They may be reflections, since maximizing a linear correlation over Hermitian contractions allows a sign operator. Split the two reflections into common blocks of dimension at most two by pairing conjugate eigenvalues of their product.
+
+In each block $j$ of weight $p_j$, let $T_j$ be the two-by-three matrix of correlations between the reference plane and the qubit Pauli axes. A scalar block embeds in a fixed qubit state. Write $t_j=\|T_j^Tv\|$. Predicting $Y_i$ after reading the block gives correlation $t_j$ within it. The binary error bound for conditional entropy and data processing give
+
+    I_i\ge \sum_j p_j F(t_j^2)\ge F\big(\sum_j p_j t_j^2\big).
+
+Convexity follows by integrating the power series of the inverse hyperbolic tangent in the derivative of $1-h_2((1+t)/2)$.
+
+Take requested directions $m\cos t\pm v\sin t$. In a block the correlation is at most the norm of the corresponding row combination. Averaging the two squared norms cancels the cross term, and $\|T_j^Tm\|\le1$. Cauchy--Schwarz bounds their average correlation across blocks by
+
+    \sqrt{\cos^2 t+\sin^2 t F^{-1}(I_i)}.
+
+Different pairs can require different blocks. The intact information $I_i$ bounds all of them. Integrating gives $G(F^{-1}(I_i))$. For two orthogonal directions instead, their squared row norms sum to at most $1+t_j^2$ per block. Concavity of $G$ and $F^{-1}$ finishes the proof by averaging over nodes and sites. □
+
+The supplement Memory.md gives the full derivation, an entanglement-of-formation bound and an exponential bound on the probability of passing with few errors under independent requests.
+
+§ 23   IV / LATE CHOICES   /   Quantum memory can still be shareable
+
+Suppose $k$ disjoint holders can each answer a uniform-angle question about the same reference from one encoding. Couple the marginal requests by using angles $\theta+j\pi/k$ for a uniform $\theta$. Outputs can be read together. Conditional on the signed answers, the sum of correlations is bounded by the largest norm of a signed sum of those axes. The maximizing signs put $k$ consecutive vertices of a regular $2k$-gon in one semicircle. Summing them gives
+
+    e\ \ge\ \tfrac12\left(1-\frac{1}{k\sin(\pi/(2k))}\right)
+
+for a common mean-error allowance. This argument averages over sites and permits collective encoding.
+
+Minimum whole-qubit counts certified per 1,000 pending jobs at uniform timing. The storage bound stays positive after two independent users become possible. It need not be optimal.
+
+For two users the threshold $14.64466%$ is attained. In equatorial coordinates send $\ket0$ to $\ket{00}$ and $\ket1$ to $(\ket{01}+\ket{10})/\sqrt2$, with transpose conventions matched to the reference. Three users attain $1/6$ by sending the basis states to uniform superpositions of three-bit words of weights one and two.
+
+At $16%$ error, two users are possible and three are excluded. Each needs at least 43 whole qubits per 1,000 jobs. At $17%$ exactly three can coexist. A classical record suffices for any number at $1/2-1/\pi=18.1690%$, by predicting the sign from one fixed in-plane measurement. Quantum necessity alone cannot force succession.
+
+§ 24   IV / TURNOVER   /   What one moving vacancy forces
+
+Give each station its own functional order. Departure precedes arrival in that order. Two physical cuts, 0 and 1, can occur in either order locally. Let $s_v,r_v$ count departure and arrival obligations in the local roles, fixed before assigning roles to cuts. Their totals both equal $N$. They concern the same unknown $N$-qubit workload. A successor may use any new unitary factorization. No particular transfer is required.
+
+Let $S$ be the sites pointing from cut 0 to cut 1. Write $a,c$ for departures and arrivals in $S$, and $b,d$ for those outside. The two cuts then require
+
+    a+d=N+(a-c),\qquad b+c=N-(a-c)
+
+concurrently usable qubits. Require independent disjoint laboratories for the two groups at each cut, from one common encoding. Different questions cannot change that encoding.
+
+Theorem 13. Turnover.
+
+If the access standard excludes simultaneous demands exceeding $N$, then every allowed redistribution satisfies
+
+    \sum_{v\in S}(s_v-r_v)=0.
+
+If a single slot is lost at $i$ and gained at $j$, their orientations must agree. A vacancy visiting the entire connected population in unit steps forces a common order if every step passes and each station keeps its sign.
+
+Proof. Both displayed demands are at most $N$, so $a=c$. In a unit change the sum is $\pm(\one_S(i)-\one_S(j))$. Iterate along the path. □
+
+This is a capacity argument with functional premises. If the slot counts are themselves inferred by reversing a recorded occupancy movie at selected sites, balance can already assume the conclusion. Simultaneous changes can cancel. A single free extra slot can remove the unit obstruction. The seven-bond Hamiltonian does not itself produce this vacancy path.
+
+§ 25   IV / TURNOVER   /   Can new coordinates hide an extra qubit?
+
+Theorem 14. Two laboratories at one cut.
+
+Let an unknown $N$-qubit input with reference dimension $D=2^N$ be encoded once. One user needs an $m=2^a$ dimensional factor and the other an $n=2^b$ dimensional factor in arbitrarily different coordinates. Suppose $k=a+b-N>0$. For their independent local recoveries, squared entanglement fidelities satisfy
+
+    F_A+F_B\le1+2^{-k}.
+
+Proof. Use a maximally entangled input. Each success projection pairs the user's output with its target reference factor. For the two isometries onto the success subspaces, their cross Gram matrix consists of $D/m$ by $D/n$ blocks. Each is the transpose of a submatrix of the reference change of basis divided by $\sqrt{mn}$. Its norm is at most $1/\sqrt{mn}$. Block Cauchy--Schwarz gives overlap norm at most $D/(mn)$. The norm of the sum of projections is at most one plus that overlap, by the Gram matrix of the concatenated isometries. □
+
+A one-qubit excess thus excludes simultaneous fidelity above $3/4$ per bank. The supplement Turnover.md derives the full matrix formulas, the local defect entropy bound, and tests requiring only a delayed choice of measurement.
+
+Weak local tests can miss the conflict
+
+If each user need only answer separate site questions, a collective change of basis can hide one qubit almost invisibly. Using $\binom{2d}{2}$ sites, the supplement gives a perfect hidden qubit while each original $X,Z$ probability changes by at most $1/(2\sqrt d)$. At $d=12$ this is already below the earlier sharp pair threshold. Collective questions or limits on how far one can reorganize the input can restore the obstruction.
+
+§ 26   V / LIMITS   /   A stationary object can look prepared
+
+The physical supplement gives a separate, finite-contact control. It clarifies why the alternatives tested on page 3 must share the same pre-loss state.
+
+A contact coordinate can occupy the left end, the center, or the right end. Hopping from each end requires the appropriate anchor-arm singlet. The central contact accepts both spin doublets. A single time-independent interaction preserves the trapped sector. With a particular detuning it takes a perfectly eligible attachment from one end to the other in time $\pi\sqrt5 \hbar/g$, where $g$ is the gate hopping strength. An ineligible component stays at its original endpoint and experiences no trap.
+
+Two methods of choosing the endpoint
+
+If either endpoint can be required independently on the same prior spin state, average trapping for a fair choice cannot exceed $3/4$. This is again the largest eigenvalue of $(P_A+P_B)/2$.
+
+If the endpoint label and the spin state may already be correlated, perfect retention is possible. The least mutual information between a fair label and the offered joint spin state for perfect performance is
+
+    h_2(1/4)=0.811278\ldots\ \text{bits}.
+
+The spin states required by the two labels need not be orthogonal. The supplement proves the entire information tradeoff.
+
+An equilibrium counterexample
+
+The normalized ground projector of this very contact Hamiltonian realizes that minimum exactly when conditioned on occupying an endpoint. All its mass is bound. It is stationary and all ordinary hopping currents vanish. An observer who inspected only whichever endpoint happened to be active would see perfect eligibility.
+
+A successful response to what actually happened can cost less than readiness for a change the object could not anticipate. The distinction survives even when the ground state itself supplies the correlation.
+
+§ 27   V / LIMITS   /   Why this stops short of a second law
+
+Consider the viable seven-channel construction. For each link the occupied energies differ by the same amount. After one period the entire state on the product of bound sectors returns, even with arbitrary entanglement between links. This is true for the full density operator, for every marginal, and for every record made solely of those degrees of freedom.
+
+Corollary. No sustained entropy increase from this viability condition.
+
+No bounded state function can increase strictly on every period of every viable solution. The long-time mean change of any such function per unit time on this solution is zero. Examples include the sum of the seven finite spin entropies and any fixed finite coarse graining of the positions.
+
+Proof. Evaluate the function at times $t$ and $t+nT$. It is identical. Between them its total change is bounded. □
+
+A circulating current can have a nonzero integral on a cycle. The claim concerns state functions. In this particular construction the independent intact channel energies are conserved separately. The direction witness requires no heat flow between them.
+
+What would rule out a repeat?
+
+Suppose $n$ independent fair damage bits from distinct encounters must remain recoverable with mean bit error $e<1/2$. Any accessible store, classical or quantum, without other correlated information, needs log dimension at least $n[1-h_2(e)]$ by the information chain rule and binary error bound. If the store is finite and no old questions can be retired, the continuing obligation must reach new degrees of freedom or fail.
+
+That conclusion requires distinguishable new damage and continued access to the old questions. A closed cycle can simply revisit the same alternatives. Export of information does not by itself specify heat, a temperature, or a positive thermodynamic entropy production rate.
+
+§ 28   VI / ACCESS   /   Can the object pick the right bond by itself?
+
+It is always possible to name a good bond if we know the time. Now hide the time. Give the selector the entire physical state of all seven channels at one uniformly random phase, with the preparation known.
+
+Require a classical index $j$ of a channel whose pre-measurement mean energy at A is negative. A measurement that repairs a bad channel is a different task. The selector may do any joint measurement, even a destructive one, with any independent apparatus. Assume equal rates and the bound sector.
+
+Theorem 15. The phase information limit.
+
+The chance of selecting a good channel is at most $0.844916$ (rounded up) for every preparation. In particular it is strictly below $84.5%$. The corresponding seven-channel energy-optimal product preparation on page 15 allows between $72.3369%$ and $73.7692%$ success.
+
+Proof. Purify the state. Up to a global phase the joint vector has form
+
+    \ket{\Psi(x)}=\sum_{n=0}^{7}e^{-inx}\ket{v_n},\qquad \sum_n\|v_n\|^2=1.
+
+For an outcome effect $E_j$ its probability is the squared norm of this polynomial with coefficients $E_j^{1/2}v_n$. The interval where the answer works has half-width at most $W$. Integrating this squared norm over the centered interval with measure $\dd x/(2\pi)$ gives the quadratic form of
+
+    T_{mn}(W)= \begin{cases} W/\pi &m=n,\\ \sin((m-n)W)/[\pi(m-n)]&m\ne n . \end{cases}
+
+Changing the center conjugates by diagonal phases. Widening the interval adds a positive operator. The hit probability is bounded by $\lambda_{\max}(T)$ times the sum of all coefficient norms squared over outcomes, which is one.
+
+§ 29   VI / ACCESS   /   A direction is easier to read than a phase
+
+The eight-mode eigenvalue is $0.8449156487\ldots$. The replay includes rational certificates using $W<0.451633442$ and an even trace power for the strict $0.844916$ bound. With 15 consecutive harmonics the largest eigenvalue is still below $0.99$. Reaching $99%$ therefore needs at least 16 consecutive harmonic slots in this bandwidth model. Extra dimensions at the same frequencies cannot help.
+
+Tighter bounds for the explicit product
+
+Here $v_n$ have lengths $b_n=\sqrt{\binom7n p^{7-n}(1-p)^n}$. Compress to their eight normalized directions. Average the measurement over cyclic relabelings paired with phase translations $2\pi/7$. This preserves the mean score. Its seven effects become translates of $C/7$ for $C\ge0$, $C_{nn}=1$ and $C_{07}=C_{70}=0$. These constraints follow by summing the seven roots of unity, and suffice for normalization.
+
+With actual half-width $w_p$, set $B_{mn}=b_m b_n T_{mn}(w_p)$ and set the two corner terms $07,70$ to zero. All remaining entries are nonnegative. The objective is $\Tr(BC)$. Since $|C_{mn}|\le1$, it is at most $\sum B_{mn}=0.73769151\ldots$.
+
+For a feasible lower bound take a Gram matrix of eight unit vectors. The first and last vectors are orthogonal axes. Put all six intermediate vectors along $(\sum_{j=1}^6 B_{0j},\sum_{j=1}^6 B_{7j})$, normalized. The objective is $0.72336901\ldots$. □
+
+The clock-free binary direction test succeeds $98.708%$ of the time on this preparation. Choosing a working channel even once succeeds less than $73.77%$ of the time without phase information. They are different inference tasks on the same family of states.
+
+§ 30   VI / ACCESS   /   Can the selector leave the clock intact?
+
+Suppose the object must survive the inspection with exactly its original pure state at every phase. Include every inaccessible output in the apparatus. Any such operation admits an isometric description
+
+    V\ket{\Psi(x)}=\ket{\Psi(x)}\ket{a_x}.
+
+Inner products force $\br{a_y|a_x}=1$ whenever $\br{\Psi(y)|\Psi(x)}\ne0$. The orbit is continuous. Sufficiently close pairs have nonzero overlap. A chain of them around the circle makes the apparatus state constant.
+
+The exact price of leaving the pure orbit untouched
+
+An unchanged object yields no information about phase to the apparatus. Best success is the largest individual window fraction, at most $W/\pi=14.37594%$ for all such states. The optimal-energy product gives $14.37594%$ to the displayed precision. A fixed answer achieves the widest available fraction.
+
+This proof concerns preservation of every pure input on the orbit. It does not apply to a damaging read followed by a recovery that uses a separate timing resource, or to a requirement preserving only the coarse function. Time averaging as an analyst and physically dephasing a system before service are distinct operations. A physically dephased marginal has no rotating protection peak.
+
+An additional obstruction to spontaneous formation
+
+Since $L_{ij}$ is conserved and odd under reversal, a state invariant under time reversal at a single instant has $\br{L_{ij}}=0$ for all time under this Hamiltonian. Theorem 7 therefore excludes its evolution into an unconditioned viable seven-bond bound-sector state. A symmetric mixture of two viable preparations may realize either order conditional on a branch. Its average need not pass the original operational test.
+
+The cleanest next calculation is to let selection disturb the orbit. Ask for the best joint frontier between actual retention after the loss, service at the next loss, and the information that has to leave with the discarded support.
+
+§ 31   RESEARCH RECORD   /   What was derived, what was supplied
+
+In the binding model
+
+We chose the geometry, the exchange strengths, and the standard of surviving the loss of either support. We derived the frequencies, the finite service windows, the minimum count, the common order, the conserved direction comparison and the bare-arm memory lower bound. The preparation is a resource. The equilibrium example on page 27 belongs to a different contact Hamiltonian.
+
+In the population
+
+We supplied the seven local ports at each station and asked for readiness across independent loss patterns. We derived the common cyclic order and the compatibility of the phases. No global names or initial phase were given. The timing tolerance is small. Replacing independent contingencies by one correlated loss can allow unrelated local orders.
+
+Even checking every individual loop can miss a global conflict. Four paths of length 240 between the same two vertices, with net shifts $0,1,2,4$ modulo seven, pass all individual loop tests. The four required endpoint differences cannot fit in an arc of length $480h$. Their shortest covering arc has length $4d>480h$, while the largest pairwise distance is $3d<480h$. Multiplying all shifts by any nonzero residue preserves those properties. See cycle.py.
+
+In the inheritance models
+
+We supplied unknown future uses or conserved workload and independent custody at a cut. We derived a quantum memory requirement or agreement during turnover. A common cyclic ordering of attachment opportunities, by itself, does not impose those premises.
+
+Verification
+
+The research archive contains the full source, two offline experiments and three technical supplements. The Lean files check 32 finite or scaled-arithmetic statements. The physical, information-theoretic and continuous arguments remain written proofs. Checks cover the lattice, memory witnesses, networks, recodings, phase bounds and browsers. No claim of historical priority is made.
+
+§ 32   SOURCES   /   Mathematical background
+
+Spin, binding and quantum memory
+
+A. Kay, D. Kaszlikowski and R. Ramanathan, Optimal Cloning and Singlet Monogamy. The singlet tradeoff is an established ingredient. The specific exchange well, timing and coverage calculations are derived in this report.
+
+D. Damanik, D. Hundertmark, R. Killip and B. Simon, Variational Estimates for Discrete Schrödinger Operators with Potentials of Indefinite Sign. Background on binding thresholds and half-line operators.
+
+M. A. Ballester, S. Wehner and A. Winter, State Discrimination with Post-Measurement Information. M. Berta and colleagues, The Uncertainty Principle in the Presence of Quantum Memory. These are antecedents for the late-choice models.
+
+D. Bruß, M. Cinchetti, G. M. D’Ariano and C. Macchiavello, Phase covariant quantum cloning. M. Tomamichel and colleagues, A Monogamy-of-Entanglement Game with Applications to Device-Independent Quantum Cryptography. The all-correct monogamy game and the individual mean-error standard used here are distinct objectives.
+
+Phase and recoding
+
+D. Slepian, Prolate Spheroidal Wave Functions, Fourier Analysis, and Uncertainty, V. The Discrete Case (1978). The concentration matrix on page 29 is the classical discrete prolate matrix in angular units.
+
+J. F. Adams, P. D. Lax and R. S. Phillips, On matrices whose real linear combinations are nonsingular. The supplement uses the complex Hermitian clause for its collective binary questions.
+
+Internal continuity
+
+What a Shared History Forces supplied the two-cut question this paper tests. The moving-bond construction supplies a different route to relative order. It leaves the physical creation of a reliable chain of actual repairs as the next problem.

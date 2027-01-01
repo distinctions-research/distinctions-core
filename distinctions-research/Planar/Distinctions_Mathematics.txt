@@ -1,0 +1,181 @@
+[[page 1]]
+DISTINCTIONS       /      MATHEMATICS                              16 DEC 2026       01 / 05
+
+01 / THE CHECKED RESULT
+
+When is one distinction enough?
+Imagine seven items sharing two directions. Two items cost one if they share a
+line and zero if their lines are perpendicular. Between those extremes the price is
+the absolute inner product raised to a power p. When does it pay to introduce a
+third line?
+
+       Two lines, used 4 and 3 times               A challenger, used 3, 3 and 1 times
+               Cost at p = 2 · 25                          Cost at p = 2 · 24.5
+
+Each dot counts one copy of a direction. The drawing uses a convenient competitor at p = 2.
+The cost counts ordered pairs, including each item with itself.
+
+What the proof establishes
+For an odd number m of at least three real planar unit vectors, let p* be the last
+exponent through which the balanced perpendicular pair is optimal. Adding two
+vectors strictly raises p*. The gap from two has an exact leading term.
+
+             p*(m + 2) > p*(m)              m (2 − p*(m)) → 1 / ln 2
+
+The earlier   manuscript supplied the proof strategy and the rate. The Lean
+development checks both claims of Conjecture 3.3 and the rate directly for arbitrary
+real coordinates. The classification of all later phases remains open here.
+
+Ben Av et al. / Conjecture 3.3, page 12
+
+REAL PLANE     /       LEAN 4.19.0                                 Distinctions research notes
+
+[[page 2]]
+DISTINCTIONS       /      MATHEMATICS                          16 DEC 2026       02 / 05
+
+02 / THE ARGUMENT
+
+Why two extra lines matter
+A competitor wants to spread the lines just enough to improve the squared cost.
+Leaving the perpendicular arrangement introduces many fractional overlaps.
+Below exponent two, those overlaps come with a penalty.
+
+1 Turn the lines into a question about signs
+Double every angle. A line now becomes one point on a circle, independent of
+which end we chose. Perpendicular lines become opposite points. Assigning each
+item to one of them gives a string of signs. With an odd number of items the sum
+of those signs cannot be zero.
+
+2 Charge for the overlaps a competitor creates
+Let z be a squared overlap and add up −z log z over ordered pairs to get H. This
+quantity vanishes at zero and one. Let S be the sum of the doubled-angle points.
+Any frame matching or beating the binary cost must obey
+
+                               (2 − p) H ≤ 1 − ‖S‖²
+
+Rounding the axial projections to signs bounds the saving on the right. The
+entropy term limits how far the points can spread. Together these estimates
+force any hypothetical early tie into two equal groups plus one exceptional point.
+
+3 Delete two lines
+Keep the exception. Delete a uniformly random member of each group. The
+expected saving exceeds the drop in the balanced benchmark. Some deletion
+would therefore beat the smaller optimum while it is still optimal. That contradiction
+gives strict increase. A separate comparison settles three versus five.
+
+PROOF MAP      Notes/planar-details.md    ·     Lean/Conjecture.lean
+
+REAL PLANE     /       LEAN 4.19.0                             Distinctions research notes
+
+[[page 3]]
+DISTINCTIONS     /        MATHEMATICS                          16 DEC 2026        03 / 05
+
+03 / CONNECTION TO MAX-CUT
+
+Which pairs have to disagree?
+Give each edge a request for opposite signs. A violation costs one. A binary
+assignment makes a cut in the graph. Now let each vertex choose a unit vector.
+An edge pays the length of the average of its two vectors raised to p.
+
+        All pairs / complete graph                    Neighbors / odd cycle
+
+        Threshold rises toward 2                    Threshold falls toward 1
+
+The drawings show the same nine items. On the left, doubling angles identifies
+planar vector loss with the checked frame energy, up to counting conventions.
+On the right, one binary error is unavoidable. Vectors can spread that error
+around the loop in equal angular steps.
+
+The exact cycle calculation
+For a cycle of odd length k, the minimum is the smaller of the binary cost 1 and
+the equal-step cost below. They meet at log k divided by −log sin(π / (2k)).
+
+                         Equal-step cost = k · sinᵖ(π / (2k))
+
+At p = 2 this vector formulation gives the usual semidefinite relaxation when the
+dimension is unrestricted. For p at most one, hyperplane rounding proves equality with
+the binary optimum on every weighted graph. Finding that optimum can still be hard.
+
+Goemans and Williamson / rounding                                          Notes/cuts.md
+
+RESEARCH DRAFT       /     ANALYTIC ARGUMENTS                   Distinctions research notes
+
+[[page 4]]
+DISTINCTIONS     /       MATHEMATICS                              16 DEC 2026       04 / 05
+
+04 / A TEST FOR TRAINING DYNAMICS
+
+A gain too small to see
+Three items each need to differ from the other two. Give two requests weight
+one and the last request weight w. The best binary solution violates the lightest
+edge. How much can a vector embedding improve on it?
+
+One spectral ratio
+Choose an optimal assignment and place a real number at each vertex. Sum
+weighted squared differences on violated edges, then divide by the
+corresponding sum on satisfied edges. Maximize over nonconstant placements.
+Call the result λ. On the triangle λ = 2w, for weights up to one.
+
+When λ exceeds one, a better configuration must emerge a finite distance from
+the binary optimum before p reaches two. When λ lies below one, the first gain
+just above two is exponentially small in the reciprocal of the exponent change.
+
+  Closing weight            Ratio         Gain at p = 2.02        Onset
+
+  1                         2             0.260325                Abrupt
+
+  1/2                       1             0.001113                Boundary case
+
+  1/3                       2/3           3.28 × 10⁻²⁰            Exponential
+
+These are high-precision evaluations of the triangle optimum. In the last row the gain is
+far smaller than the spacing of double-precision numbers near the binary cost of one
+third. Subtracting two ordinary loss values can erase it.
+
+The experiment I would run
+Compare a perturbed binary initialization with random starts as the edge weight
+changes. Track the optimum, the achieved loss and the geometric displacement
+separately. Repeat with a shared encoder to learn whether the geometry predicts a
+training failure.
+
+RESEARCH DRAFT       /   ANALYTIC ARGUMENTS                       Distinctions research notes
+
+[[page 5]]
+DISTINCTIONS     /           MATHEMATICS                              16 DEC 2026       05 / 05
+
+05 / RESEARCH PRIORITIES
+
+What I would verify next
+A learned representation can use a different reader for each item. The next two
+arguments allow that freedom. Both need independent verification.
+
+First, test a sharp capacity threshold
+Represent N items in d coordinates. Normalize each reader to return one on its
+own item and penalize its responses to all the others. In the range d < N < 2d, the
+proposed threshold is exactly log 3 / log 2. It even allows different readers and
+items. At the transition, a repeated pair and a singleton can become a regular
+triangle at equal cost.
+
+Notes/nullity.md         ·     Notes/nullity-extra.md
+
+Then, ask what survives at high multiplicity
+For N = qd + r with 0 < r < d, a separate argument predicts that q times the gap
+from two tends to 1 / (2 ln 2) in every fixed dimension. The key step assigns each
+item randomly to one coordinate. Integer counts then limit the improvement any
+soft representation can earn. Exact threshold equality across dimensions at finite
+q remains unresolved here.
+
+Notes/higherRate.md           ·   Notes/geometryRates.md
+
+Return to objects as intersections of distinctions
+In the balanced-question model, each probe returns a complete list of questions
+independent of it. The recovery draft predicts a threshold proportional to the
+number of people raised to the power 3/2. Each list is exponentially large. The
+interesting split is between recovering a common coordinate system and resolving
+the last two items that share a signature.
+
+Notes/recoverExtension.md            ·     Notes/check_landmarks.py
+
+Glazyrin and Park / Conjecture 5.1
+
+RESEARCH DRAFT       /       ANALYTIC ARGUMENTS                       Distinctions research notes

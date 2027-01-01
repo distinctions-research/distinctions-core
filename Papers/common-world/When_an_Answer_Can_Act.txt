@@ -1,0 +1,693 @@
+When an Answer Can Act
+Common World · DCCCI–DCCCXIV   /   Research draft
+Source paper   When_an_Answer_Can_Act.pdf
+
+How occupied work can signal its own completion
+
+A last encounter can have a physical meaning
+
+The four letters stand for old customer responses. Each green segment is a contribution still owed. The damaged packet carries only the orange ends of that unfinished work. A contribution can remove a segment or put one back. When both ends cancel, the very same contact can change the order of two occupied operands according to a missing bit.
+
+For unrestricted anonymous records, waiting cannot certify that a hidden partner is absent. A different outcome becomes possible if the reports of earlier jobs constrain which partners could be missing. A second construction fits a local check inside the existing six-site reports and keeps the previous trades intact.
+
+Price of the result. The mechanisms use accessible structure in existing work. They require neither a count of the population nor an externally timed decision. They preserve reversibility, so a delivery can also be undone. A permanent record of every action would be a further obligation.
+
+Common World DCCCI--DCCCXIV / Research manuscript and executable replay
+
+§ 1   DCCCI / 01   /   What would count as knowing?
+
+A bit has become unavailable. Two orders are waiting. If the bit was one, their positions must exchange. If it was zero they must keep their order. There is no test score and no overseer who announces the last witness. The receiver must be able to use the result. The orders can be different, so an incorrect intervention has a physical cost.
+
+Three requirements
+
+Safety. Every permitted history that produces the same accessible input to an action must require the same delivered operation. A probabilistic guarantee will be labelled separately. If $F$ swaps the orders and $b$ is the missing bit, an output must present $F^b$ on the specified logical input, including when that input is unknown.
+
+Availability. A machine that always declines is safe. We ask when an actual delivery occurs and what it costs. A possible finite word of contacts, an almost-sure visit under a stated opportunity law and nonzero occupation under a static Hamiltonian are different guarantees.
+
+Inheritance. The work used to obtain the answer remains owed. Each model specifies its inventory, its additional failure tolerance, and what must be available to decode it. The challenge identifies an unavailable position. We do not derive the original damage or erase its history for free.
+
+Guide to the results
+
+Pages 2–4 give the obstruction. Pages 5–14 construct a mobile response and restrict its physical reach. Pages 15–21 give the coherent dynamics and a reversible output that can persist after the response has changed again. Pages 22–26 return to the exact trades of Where an Observer Ends. Pages 27–28 treat confidence without a size bound. The closing pages state what the branches can and cannot use together.
+
+There are two ways forward. Keep the old traffic and protect the decisive evidence locally before the loss. Or exploit a real dependence among earlier jobs that survives mobility, so the missing contribution has a testable consequence. These two constructions have different resources.
+
+All time variables in the encounter experiments are used by the analyst. The rules themselves have no deadline, tick count or table of expected arrivals.
+
+§ 2   DCCCI / 02   /   The unseen site still wins
+
+Start with arbitrary binary words, two copies of each original. All arrangements with even multiplicities are possible after unlogged trades. One word has an erased coordinate. Its two possible completions are $a$ and $b$. The original inventory is owed as an anonymous multiset. There is no surviving directory, size bound or other evidence that couples these words to the old work.
+
+An extension that reverses the obligation
+
+Take any legal completed inventory. Toggle the missing bit in the completion, then add one site holding $a,b$. Every full word again occurs an even number of times. The visible records at the original sites have not changed. The added site can avoid any specified finite set of encounters with those sites.
+
+A finite delivery that works in the first history must fail in the second. If finite contact prefixes have positive probability in both systems, randomization cannot give zero error at any finite stopping time with positive probability. Condition on a finite positive-probability action event and replay its local random choices in the extension. With continuous randomness use positive-measure sets and absolute continuity on the finite prefix.
+
+Even marking every witness after damage does not defeat this extension. Every mark on the observed part has the same history. An old record that rules out the extension has to come from another obligation or a restriction on the allowed preparations.
+
+A local criterion
+
+For an accessible view $v$ let $\mathcal A(v)$ be the set of operations required by all histories compatible with $v$. A safe single answer exists precisely when this set has one element, counting operations that agree on all allowed inputs as equal. Empty views are excluded. This definition does not install an apparatus to evaluate the set.
+
+There need not be a state recognizable as the final state of a search. In the anonymous model every finite view that appears complete admits an extension with the opposite answer.
+
+Knowing that the population is finite is insufficient. If its size were given, the number of remaining places could be compared with the number of words still needing a mate. That was the counting test in the previous manuscript. Here there is no such number.
+
+§ 3   DCCCII / 03   /   When conversation cannot help
+
+The obstruction is broader than duplicated words. Consider a class of preparations closed under putting independent populations side by side. All sites can meet through the same interface. The allowed finite contacts inside a selected subset remain possible while the others stay out. There are no visible partner addresses or side effects of how many unobserved sites exist. The target is an old bit fixed at the challenge cut.
+
+Theorem 1 Substitution
+
+Suppose the complete accessible local state of the requester can occur with either answer. No later finite interaction can deliver that fixed answer with universal certainty on this starting state, even with changing partners and private registers.
+
+Proof. Take the participants in any finite successful history. For the requester choose a legal copy with its identical local starting state and the other correct answer. For every other participant separately choose a legal population containing a site with the required starting state. Take the disjoint union of all these preparations. Replay the finite interaction history on the selected sites, leaving their unused companions outside. Induction gives the identical decisions and final action. It is wrong on the new request.
+
+The conclusion uses the ability to assemble these witnesses. If there can be only one damaged participant, use healthy copies for the other sites when their local states can be prepared without damage. Otherwise require the actual substitution property directly. Shared physical operands can also defeat the proof, since copying a local value need not copy its effect on other sites.
+
+The implication for design
+
+In this class, universal eventual service requires that the old answer already be determined by the complete initial local state of the requester. It might still take work to extract it. A device that really gains certainty later must exclude some substitutions, change what is observable through joint operations, or satisfy a different task.
+
+The argument concerns a fixed question. A new meeting can create a different obligation or a new common fact. That is compatible with the impossibility of certifying an older, still ambiguous answer.
+
+A single global dependence can exclude the substituted preparations. In the construction below those dependencies are enforced by the ability of existing clients to survive an outage. We will also test a case with many independent groups.
+
+§ 4   DCCCII / 04   /   A static Hamiltonian cannot hide a timer
+
+There is a loophole in a finite transcript argument. A time-independent Hamiltonian with all-pairs terms can give arbitrarily distant configurations a small amplitude immediately. For the anonymous erased-word problem there is a different obstruction.
+
+Theorem 2 An all-time local output
+
+Start with one permitted completion and append $k$ sites, each with the same local record $(a,b)$ of page 2. Toggle the original missing bit in the hidden completion for odd $k$. After the loss the state is
+
+$\rho_0\otimes\sigma^{\otimes k}$, with $\rho_0$ on a fixed initial group. Assume a fixed local space and a permutation-covariant sum of interactions involving at most $l$ sites, with the same terms for all sizes. A common nonzero size normalization is harmless. For a local positive effect $M$ meaning that the original action is available, let
+
+    f_k(t)=\operatorname{tr}[(\rho_0\otimes\sigma^{\otimes k})e^{itH_k}M e^{-itH_k}].
+
+Suppose a wrong output has zero weight throughout an open time interval for every odd $k$. Then this effect has zero weight for all times at $k=0$.
+
+Proof. For each odd $k$ the entire finite-dimensional function vanishes identically. Remove any common scalar normalization by rescaling time separately. Its $j$th derivative at zero is the expectation of a nested commutator. Each new term must intersect the preceding support, so at most $(l-1)j$ new sites occur. Group the expansion according to the pattern of repeated indices. A pattern with $h$ distinct added sites has a size-independent weight multiplied by $k(k-1)\cdots(k-h+1)$. The derivative is polynomial in $k$. Infinitely many odd zeros force its value at zero to vanish. This applies to every derivative.
+
+For just $K$ excluded odd sizes, the same reasoning kills every order with $(l-1)j<K$. A test at a specially selected instant need not obey this conclusion. For example commuting controls can rotate one target by the parity of a sum at a calibrated exposure time. Its intermediate states generally give false positives.
+
+This result uses a local, continuously trustworthy output and the product extension. A nonlocal readout, a size-programmed family, or a law whose permitted initial work forbids the extension lies outside the proof.
+
+§ 5   DCCCIII / 05   /   The dependence an older job requires
+
+Take $m$ packets, each carrying a word $w_i$ and one old through-bit $x_i$. The words have even multiplicities. Their association with the through-clients is unrestricted. Write $p_i=\pa(w_i)$ for their bit parities, so $\bigoplus p_i=0$. One word at packet $q$ is missing a known bit $b$. Its surviving parity is $v=p_q⊕ b$. The letter $q$ denotes the physical puncture, never an address used by a partner.
+
+A maximal older duty
+
+Before this challenge, every one of $m-1$ independent binary client answers must be recoverable from the surviving through-bits after any one through-bit becomes unavailable. There is exactly one through-bit per packet. Two valid strings differing in a single place would defeat that duty. The code has half the vertices of the binary cube and no internal edge. Counting edges shows every edge crosses to the complement. Connectivity forces one parity class. Choose the even convention.
+
+In the linear realization each through-bit is the evaluation $x_i=B(c_i^0)$ of an old response report on the actual assignment $B$. The reports are vectors over $\F$. Any $m-1$ must be a basis of the work space. Hence
+
+    \bigoplus_i c_i^0=0,\qquad \bigoplus_{i\in S}c_i^0\ne0 (0<|S|<m).
+
+This is a minimal linear dependence, often called a circuit. We have used linear reporting and binary values. The parity code conclusion needed no linearity.
+
+What the material exposes
+
+Reports can be added and their absence detected. A common finite-support space of client operations suffices, with no supplied dimension or origin list. Each worker has access to the operations in its own report. Compact arrays of length $m-1$ would expose the size. General sparse reports need growing storage. A later construction uses only two physical client connections at a time.
+
+A report is useful before any word is damaged. It says which earlier answer changes would alter a delivery. Its independence excludes a counterfeit completion in which we keep all the original reports and append another packet to this same circuit. The earlier duty is a real global promise.
+
+§ 6   DCCCIII / 06   /   The first way to make the answer appear
+
+Let the damaged packet meet ordinary packets. Every encounter exchanges the carriers. In their travelling frame it updates the damaged packet by adding the partner's report and one bit. A repeat cancels. Neither participant records the partner's name.
+
+If the active through-bit is to give the damaged word parity after every other packet has contributed once, what can it add? Write the proposed common increment as $f(x,w)$. Give every packet the same $x$ and the same word $w$. This is legal for even $m$. The $m-1$ additions must give $x⊕ f(x,w)=\pa(w)$. Thus the unique increment in this interface is $x⊕\pa(w)$. Maintaining the actual response to old clients then forces the report addition.
+
+Write $J$ for the ordinary packets that have contributed an odd number of times, an examiner's set. If $c$ and $z$ are the active report and value, initially $c_q^0,x_q$,
+
+    c=c_q^0⊕\bigoplus_{j\in J}c_j^0 =\bigoplus_{j\ne q,\ j\notin J}c_j^0,\qquad z=B(c)⊕\bigoplus_{j\in J}p_j .
+
+Consequently $c=0$ exactly when all the other packets have contributed oddly. There $z=p_q$ and $z⊕ v=b$. The ready action can control an arbitrary occupied pair. A repeat can take it out of readiness again.
+
+The failure that motivated the stronger construction
+
+All original through-clients can still be served from the ordinary packets. But at readiness the active bit is independent of them. Hide one ordinary through-bit as well. The corresponding independent client direction can change while every other visible reading stays fixed. The old single-loss guarantee has been spent.
+
+This first rule exposes the missing value directly and gives the simplest sensitive report. The next rule keeps the old single-loss guarantee by delivering the effect of the answer in the customer's own original convention.
+
+The independent derivation and a 50,000-contact moving test are in growth/Listening.md. We retain its report dynamics below and change what the scalar and the waiting orders carry.
+
+§ 7   DCCCIV / 07   /   A protected order can do more than a bit
+
+Let $Q$ be the arbitrary logical pair the customer expects to use. Its initial physical presentation is $Y=F^{x_q}Q$. This is the familiar waiting convention in which an old through-bit determines the order. It imposes no restriction on $Q$ or on the physical pair. The requested presentation is $F^b Q$.
+
+This time start $z=x_q$, $c=c_q^0$ and add just the partner's word parity to the scalar,
+
+    \boxed{ (c,z)\ \longmapsto\ (c⊕ c_j^0,\ z⊕ p_j). }
+
+The ordinary packet is unchanged in its moving frame. The report tracks the remaining client combination. It is the sensitivity of $z⊕\bigoplus_{j\in J}x_j$, rather than of $z$ alone. It is also the boundary of the unpaid word contributions on page 10. The same operation reverses itself.
+
+Theorem 3 The job is available when the report empties
+
+Now $z=x_q⊕\bigoplus_{j\in J}p_j$. At $c=0$, the physical presentation must change by $F^{z⊕ v}$. Indeed
+
+    F^{z⊕ v}Y=F^{x_q⊕ b}F^{x_q}Q=F^bQ .
+
+With this output convention and an increment depending only on $(x_j,w_j)$, the constant-input test of page 6 forces the increment $\pa(w_j)$. The formula accounts for the prior mask even when it is unknown locally. The actuator need never contain an isolated copy of $b$.
+
+For an encounter with immediate presentation, let $D$ apply $F^{z⊕ v}$ only when the damaged packet has empty report. If $T$ is the contribution and transport, use the same contact $DTD$ on both offered carriers. Frames at successive contacts cancel. The received orders are in the requested presentation exactly on the ready branch and in their prior convention on the other branch. The two presentations can coincide for some inputs.
+
+The disappearance of unresolved client work is the enabling condition. It follows from the same additions that carry the word evidence. The material must expose whether its own report is empty. No outside observer evaluates $J$.
+
+§ 8   DCCCIV / 08   /   Check every earlier obligation
+
+The stored scalar at the damaged carrier has changed, and its report has changed. Can an additional through-bit still be lost?
+
+Theorem 4 The erasure margin survives
+
+Use the ordinary report columns as a basis. The original $c_q^0$ is their sum. Expand $c⊕ c_q^0$ in this basis. The resulting coefficients are exactly the indicator of $J$, regardless of repeated encounters. If the active scalar is available, recover $x_q=z⊕\bigoplus_{j\in J}p_j$. This uses only intact ordinary words. If an ordinary evaluation has disappeared, the recovered $x_q$ and the others give it by even parity. If $z$ itself disappeared, all ordinary evaluations are already available and determine $x_q$. Recompute $z$ if needed.
+
+The original words are recoverable since $p_q$ is the XOR of the other word parities. The current report and the known order convention recover $Q$, even with an additional unavailable through-bit. Thus every original answer, the waiting pair and the stipulated loss margin survive. This decoder is global, as the old erasure duty was. Local delivery does not run it.
+
+Why the old mark cannot simply be guessed
+
+On a history where an ordinary contribution is absent from $J$, take all original words equal. Toggle the hidden bit and the same bit of one unrepresented word. These are still legal word multiplicities. The requester's accumulated report, scalar, visible word and initial physical order are identical. Its correct operation on distinct logical orders differs. Thus no universally correct rule can declare success for that subset on the equal-word preparation.
+
+More generally, suppose contributions are commuting involutions on the entire active state, ordinary packets travel unchanged and only this state can authorize delivery. If two subset states on this preparation coincide, apply the complement of the first subset to both. The full state now equals the state of a proper subset. No correct delivery is possible there. Therefore eventual delivery in this class requires at least $2^{m-1}$ distinguishable active states.
+
+The lower bound counts carried states for repeat-cancelling contributions. Restricting which additions the carrier can accept will break the commuting assumption and radically change the waiting time.
+
+§ 9   DCCCV / 09   /   A four-packet audit
+
+Use four work modes $A,B,C,D$. The original reports and data can be
+
+    \begin{array}{c|cccc} \text{report}&AD&AB&BC&CD\\ x&1&0&1&0\\ w&10&00&10&00 \end{array}
+
+A pair of letters denotes their binary sum. The first packet loses its high bit. Its visible word is now $ ?0$, $v=0$. The old physical order is $FQ$. The answer requires $FQ$ too, so in this example a correct delivery needs no change of order. To expose a genuine switch instead, change the old evaluations to $(0,1,1,0)$, also a valid assignment. Then the physical order starts at $Q$.
+
+Contact | Remaining report | $z$ | All seen? | Presentation
+
+Start | $AD$ | 0 | No | $Q$
+
+$AB$ | $BD$ | 0 | No | $Q$
+
+$BC$ | $CD$ | 1 | No | $Q$
+
+$BC$ | $BD$ | 0 | No | $Q$
+
+$BC$ | $CD$ | 1 | No | $Q$
+
+$CD$ | empty | 1 | Yes | $FQ$
+
+$CD$ | $CD$ | 1 | Yes | $Q$
+
+The last line reverses the previous action. It has seen everyone, yet a contribution is outstanding. A scalar of one on the second line of interaction was also insufficient, even though it happened to give the right control. The rule tests the unresolved work.
+
+What is known and what is usable
+
+In this stronger variant the actuator has the correct change of order. It may still be unable to name the missing bit separately from the original mask. A customer who needs an unmasked classical bit from arbitrary raw inputs has asked a different question. Page 6 supplies that value at the cost identified there. A separately readable old mask would also suffice, at additional cost.
+
+The replay enumerated 40,960 four-packet configurations, including both output positions, and 163,840 further through-bit erasures. A separate moving run of 100,000 proposals reversed exactly. No read or update consulted the omitted word bit.
+
+§ 10   DCCCV / 10   /   Why two contacts can be enough
+
+There is a way to get rid of the growing report width in the active rule. Require an old response to be insensitive to changing the binary convention of all work modes at once. A linear response must then use an even number of modes. Give it the smallest nonzero reach, two. Require the old one-loss duty as before.
+
+Theorem 5 The shape of old work
+
+Represent a response by an edge between its two modes. Each mode occurs an even number of times because all the columns sum to zero. Any circuit of edges also sums to zero. No proper nonempty subset can do so. Therefore the entire old incidence structure is a single cycle, allowing a parallel pair when $m=2$. Conversely deleting any one edge of a cycle leaves independent columns. They span the $m-1$ relative modes.
+
+Neither a polygon in space nor a route through a list has been given to the request. The assumptions were binary relative responses of minimal reach and maximal tolerance of an unavailable evaluation. The physical incidence of current work still exists. A connection to one of many modes contains information. Representing an endpoint by a numerical name can cost order $\log m$ bits. A constant number of contacts is a different resource from a constant number of bits.
+
+Use the same reach while the job is under way
+
+Keep the active report limited to two endpoints. Offer an ordinary report $e$ and accept the addition exactly when
+
+    |c⊕ e|\le2 .
+
+Otherwise leave the contribution unchanged. Whole carriers can still trade on either outcome. The rule is the maximal allowed addition within this two-contact interface. On acceptance its reverse is allowed because the old $c$ fit. It uses only cancellation of shared responses and the available places.
+
+The remaining ordinary reports form a path when the damaged edge is removed. A subset of that path has two odd endpoints for each nonempty interval. At most two exposed ends therefore mean that the unpaid subset is a single interval or empty. A legal meeting shortens or lengthens that interval by one edge, or leaves it alone.
+
+For the final edge both contacts cancel. This is an entirely local test on the two response footprints. With a boundary of two ends, its disappearance itself can perform the exchange.
+
+§ 11   DCCCVI / 11   /   What the two connections cost
+
+Put $r=m-1$. The states of unpaid work are the $r(r+1)/2$ nonempty intervals and one empty state. No participant is given the order of the path. The two ends suffice to update the state. At an empty state a meeting can put one edge back. A delivery is a reversible transition.
+
+Does this hide a certifier?
+
+One physical implementation offers each old mode an occupied binary operand. A response is its parity contribution. Pulsing one mode changes any response using that mode. The response difference before and after such a pulse is one exactly on an overlap with that individual mode. Applying the pulse twice restores the operand. For a target involution $V$, two controlled applications of $V$ separated and followed by this pulse therefore give $V$ precisely on overlap. This is the occupied-probe construction of Where an Observer Ends, page 5.
+
+Individual contact access is important. Pulsing both ends together misses a double overlap. With the two ends individually operable, a constant number of such comparisons distinguishes zero, one and two cancellations. The test can be incorporated into one finite contact permutation. See page 31 for the explicit output circuit. It needs native access to those responses and a means of redirecting the active couplings. A black box exposing just aggregate parity at a single instant would not suffice.
+
+Several independent populations
+
+Allow independent cycles on disjoint mode sets, each with even total word parity and the same old duty. A report can vanish only when the participating subset on each cycle is the whole cycle or empty. The cycle containing the damaged edge must be complete. Complete foreign cycles contribute zero word parity. The delivered answer is still correct.
+
+The global decoder on page 8 can now use any solution for the contributing subset. Two solutions differ by whole foreign cycles and give the same scalar correction. The original damaged column remains the sum of the other columns. The original incidence separates the per-cycle erasure checks. If words can cross components in a way that destroys their separate parity, this argument fails.
+
+No universal population count is concealed in this test. Extra components can be present. What is ruled out is an unseen component that can change the required answer without changing an exposed work relation.
+
+§ 12   DCCCVI / 12   /   Refusing work can accelerate delivery
+
+Assume successive encounters of the damaged packet offer a uniform other packet. This follows from uniform independent pair proposals and movement of the whole packets. It is an assumption for the timing calculation. The rule receives no elapsed time.
+
+Accept every addition
+
+With unrestricted reports $J$ is a walk on the $r$-cube. Its stationary ready fraction is $2^{-r}$. Write $H_j$ for the expected further meetings at $j$ odd contributions. Then $H_r=0$ and
+
+    rH_j=r+jH_{j-1}+(r-j)H_{j+1}.
+
+Multiply the recurrence for successive differences by $\binom{r-1}j$ and telescope. Pairing complementary binomial tails gives
+
+    H_0=2^{r-1}\sum_{j=0}^{r-1}\binom{r-1}{j}^{-1} \sim 2^r .
+
+This is a consequence of undoing work as often as doing it. It is not a lower bound for other reversible algorithms.
+
+Keep only two ends
+
+Take the empty interval as a stopping boundary solely to calculate first arrival. For $0\le x<y\le r$ put $I=(x,y]$. Let $D_I$ be the number of permitted changes, including one deletion to empty for a singleton. The first-step equations are
+
+    D_I T_I-\sum_{J\sim I,\ J\ne\varnothing} T_J=r.
+
+Each permitted edge has proposal probability $1/r$. The full interval is the start. All states communicate, so the target is reached almost surely. Before the first hit no one has to remember a visit.
+
+Packets | Unrestricted mean | Two ends mean | Two ends states
+
+4 | 10 | 9.90 | 7
+
+8 | 161.07 | 80.42 | 29
+
+16 | 35,623.47 | 631.30 | 121
+
+32 | 2,224,630,911 | 4,957.79 | 497
+
+64 | $9.38\times10^{18}$ | 39,184.53 | 2,017
+
+The means count meetings involving the damaged packet. Refused contributions count. The last column counts report states on the fixed instance, including empty.
+
+§ 13   DCCCVII / 13   /   The cubic law
+
+Let $T$ be the first empty-interval time in meetings. For $r$ other packets,
+
+    \frac{r^3}{8}\le\E T\le\frac r2(r^2+2r-1), \qquad \frac{\E T}{r^3}\longrightarrow 0.1473427\ldots .
+
+Here the decimal is a numerical evaluation of the series on page 14. No diffusion approximation is required for the finite bounds.
+
+Proof of the bounds
+
+Give each possible edge contribution rate one, including the ineffective proposals. Call the resulting mean time $\tau=\E T/r$. The endpoints now walk on $0,\ldots,r$. At distance one the single enclosed edge can be deleted at rate one. View deletion as moving one endpoint onto the other, choosing either direction equally.
+
+Starting at $(0,r)$ the potential $x^2+(r-y)^2$ starts at zero and ends at least $r^2/2$. Its generator is at most four. Indeed two unrestricted neighboring steps give a second difference of two per coordinate. Reflection at an outer starting end lowers this value. At distance one the reduced closing rates only remove positive increments. Integrating the generator to absorption gives the lower bound.
+
+For positive length $l=y-x$ take $f(l)=l(2r-l)+2r-1$ and $f(0)=0$. Two possible inward proposals and at most two outward ones give drift at most $-2$ for $l\ge2$. At one there is a single deletion, with drift at most $-f(1)+2[f(2)-f(1)]\le-2$ for $r\ge2$. The one-edge case is immediate. The initial value $f(r)$ gives the upper bound.
+
+The cost of the last meeting
+
+Replace the last deletion by two rate-one closing attempts, one from either endpoint. Until a closing attempt the two walks are independent reflected walks. The actual process can be coupled by accepting the first attempt with probability one half. If rejected, the extra mean duration is bounded by the maximal time from distance one, at most $f(1)/2=2r-1$. Thus the change is only $O(r)$ in rate-one units.
+
+This last comparison matters. The real interaction with the one remaining packet offers exactly one way to pay it. Treating the two ends as two independent customers would give the wrong finite means.
+
+§ 14   DCCCVII / 14   /   Where the coefficient comes from
+
+For independent rate-one walkers reflected by suppressing steps outside $0,\ldots,r$, write $K_t(x,y)$ for their one-body transition matrix. The kernel for two ordered walkers killed on meeting is
+
+    K_t(0,x)K_t(r,y)-K_t(0,y)K_t(r,x), \qquad x<y .
+
+The difference satisfies the same master equation, zero diagonal boundary and correct initial condition. Summing gives the survival probability. Equivalently it is the expectation of $\operatorname{sgn}(r-X-Z)$ for independent walks $X,Z$ starting at zero, by reflection.
+
+The one-body eigenfunctions are $\cos[a\pi(x+1/2)/(r+1)]$, $a=0,\ldots,r$, by direct substitution. Their decay rates are $2-2\cos[a\pi/(r+1)]$. At time $r^2 t$ and spatial scale $1/r$, the density from zero tends for $t>0$ to
+
+    k_t(x)=1+2\sum_{a\ge1}e^{-a^2\pi^2 t}\cos(a\pi x).
+
+Indeed scaled rates are bounded below by a positive constant times $a^2$. This bounds the tails of the discrete cosine sums. Riemann sums apply away from the measure-zero diagonal. For $t\ge1$ subtract the constant part, whose signed integral or sum vanishes. The same bound then gives an integrable exponential tail. Below one the survival probability is bounded by one.
+
+By page 13 the coefficient is consequently
+
+    C=\int_0^\infty\int_0^1\int_0^1 \operatorname{sgn}(1-x-y) k_t(x)k_t(y) \dd x \dd y \dd t.
+
+For $a$ even and $b$ odd the spatial integral of the cosine product with the sign is $4/[\pi^2(b^2-a^2)]$. Equal parities give zero by reflection. Integrating in time and counting both orders gives
+
+    C=\frac{16}{\pi^4} \sum_{\substack{a\ge0\ {\rm even}\\ b\ge1\ {\rm odd}}} \frac{2-\ind_{a=0}}{b^4-a^4}.
+
+At fixed maximum index $n$ the absolute sum is $O((1+\log n)/n^3)$ by factoring the denominator. This justifies integration by truncation. The numerical partial sums with cutoffs 256, 1,024 and 4,096 give .147342718, .147342707 and .147342707.
+
+§ 15   DCCCVIII / 15   /   One static rule for all additions
+
+Return to the unrestricted reports. This is a separate dynamics from the two-end restriction. Use the protected scalar and customer of page 7. Consider coherent histories over a fixed classical preparation of the words and clients. Write $r=m-1$. No operator in the following rule counts the carriers.
+
+For each unordered pair use the contribution permutation of page 7 on exactly one puncture, with no interchange of positions in that term. On pairs without exactly one puncture set this term to zero. The selection is stable under the operation, so the term is Hermitian. Sum these terms with common coefficient $g>0$. Add, if desired, arbitrary real multiples of the transpositions of whole packets between positions. All are time independent. We set $\hbar=1$.
+
+What the operator does
+
+In the frame of the packets a fixed preparation has one distinct orthogonal state for each contribution subset $J$, since its report distinguishes all subsets. Ordinary reports remain independent. The restriction of the first sum is exactly
+
+    H_0=g\sum_{j=1}^r X_j ,
+
+where $X_j$ toggles membership of partner $j$. These are coordinates of the calculation, not an installed array of switches. No requester asks for partner $j$. The contribution sum commutes with every permutation of carrier positions. Whole-packet hopping therefore factors out of this calculation. This is a sum of transport and contribution terms. Replacing each term by their product would require a new proof.
+
+Starting with no contributions, each direction evolves as $\cos(gt)I-i\sin(gt)X_j$. The weight with zero report is exactly
+
+    \sin^{2r}(gt).
+
+It reaches one at $\pi/(2g)$ and its time mean is $\binom{2r}{r}/4^r$. The first peak requires no timing inside the interaction. A consumer that had to sample just that peak would still face a timing problem.
+
+The total strength incident on the damaged packet grows as $rg$ in this convention. Fixing a total budget changes the physical times. The all-pairs opportunity and coherent superposition are inputs. No local propagation theorem for physical space is implicit in the cube.
+
+§ 16   DCCCVIII / 16   /   What fastest completion forces
+
+Consider every time-independent Hermitian generator on the same cube, with only single-contribution edges, each of modulus at most $g$, and arbitrary real diagonal. Start at the empty vertex. No extra sectors. How soon can all probability arrive at the full vertex?
+
+Theorem 6 Sharp time and equality
+
+The earliest possible time is $\pi/(2g)$. Equality requires the uniform generator of page 15 up to a diagonal change of phase at the vertices and a scalar energy shift. In particular the product of normalized edge phases around every square must be one.
+
+Proof. For a direction $j$, let $p_j$ be the probability on the half of the cube with $j$ present. Only the matching across this cut changes it. Writing $\psi_S$ for the vertex amplitudes,
+
+    \dot p_j=2\sum_{S\not\ni j}\operatorname{Im} (\bar\psi_{S+j}H_{S+j,S}\psi_S) \ \le\ 2g\sqrt{p_j(1-p_j)} .
+
+Here $S+j=S\cup\{j\}$. Integrate the bound on $\arcsin\sqrt{p_j}$, using continuity at the endpoints. Every direction must go from zero to one.
+
+At equality every direction satisfies $p_j=\sin^2(gt)$ throughout the open interval. Equality in the triangle and Cauchy inequalities implies
+
+    \psi_{S+j}=-i\tan(gt)\frac{H_{S+j,S}}{g}\psi_S,\qquad |H_{S+j,S}|=g
+
+on occupied pairs. No isolated zero amplitude is possible because the two lists of absolute values are proportional with a strictly positive multiplier. Connectivity gives nonzero amplitudes everywhere. Computing an amplitude in either order around a square forces the stated phase product. Path independence on the cube follows by swapping adjacent flips and cancelling repeated ones. A vertex gauge removes the phases.
+
+Now all amplitudes agree with the product solution up to one common phase. Substitution into the Schrödinger equation forces the diagonal energy to be constant. Conversely these transformations preserve the transfer probabilities. This is a fastest-return selection criterion. Recoverability by itself does not require saturation.
+
+§ 17   DCCCIX / 17   /   A rule can be safe and never arrive
+
+Keep the same permitted encounters and the same absolute strength. Give the edge that flips bit $j$ a sign $(-1)^{\sum_{k<j}\ind_{k\in S}}$. This example uses an ordering of the analytical directions to construct a counterexample. Every square now has phase product $-1$.
+
+The signed flips square to identity and anticommute in pairs. Hence $H^2=rg^2 I$ and
+
+    e^{-itH}=\cos(g\sqrt r t)I -i\sin(g\sqrt r t) H/(g\sqrt r).
+
+From the empty set the wave remains at distances zero and one forever. With at least two partners the report never clears. Every elementary action preserves all the earlier data. Interference has removed the opportunity to use the answer.
+
+Mismatched strengths
+
+Even in the positive commuting model, unequal strengths $g_j=g(1+\epsilon_j)$ give weight $\prod_j\sin^2(g_jt)$. At the nominal first peak its logarithm is
+
+    -\frac{\pi^2}{4}\sum_j\epsilon_j^2 +O\!\left(\sum_j\epsilon_j^4\right)
+
+for uniformly small relative errors. A spread that stays fixed while the number of partners grows can destroy a high peak. Common detuning can instead shift the peak time.
+
+What the comparison establishes
+
+The stochastic, coherent and sign-frustrated systems can all be built from the same local tables of allowed changes. Their availability can differ from exponential waiting to perfect transfer to no delivery. Selecting a speed, a phase relation or a sampling law is an extra physical statement. The customer should therefore participate in the dynamics of collection. Reading out the unperturbed answer at its most favorable time can miss this distinction.
+
+The next construction leaves the customer coupled at all times, including while the response is being assembled. Its effect on the dynamics is included in the calculation. The resulting availability is a probability of an actual output configuration.
+
+§ 18   DCCCIX / 18   /   A delivery that survives departure
+
+Give the waiting order two physical presentations, input and output. The occupied pair can move between them. The initial position is input. This is one binary positional resource, for instance the order of two distinguishable occupied pieces. It does not say whether the request is ready.
+
+Let the active packet contribute as before. Add one local Hermitian term that vanishes on a nonempty current report. At an empty report exchange the two presentations and apply $F^{z⊕ v}$ to the customer, with coupling $\kappa>0$. The exchange is its own inverse. On the allowed sector, in the logical order convention, the entire operator becomes
+
+    H=H_0\otimes I+\kappa |R\rangle\langle R|\otimes X_{\rm position}, \qquad R=\{1,\ldots,r\}.
+
+There is no table lookup for $R$. The physical term sees only the empty active report. The same local addition that cancels an old obligation can make this term available. One can also attach the immediate action to the contribution itself by the conjugation on page 7. The two-position term here gives a persistent record between crossings.
+
+Theorem 7 No wrong order at any time
+
+Define the representation on each input-position basis state by $Y=F^{x_q}Q$ and on each output-position state by $Y=F^b Q$. A contribution keeps this assignment valid since it does not change the initial mask or the true bit. The only connection between positions is at $c=0$, where the transfer on page 7 converts exactly between these representations. All generators preserve this subspace. So does their exponential.
+
+This proves exact delivery conditional on output at every physical time. It holds for arbitrary $Q$ with an outside reference, by linearity. It assumes the old bit and response data are classical labels of the input sector. The customer can remain at output while the report becomes nonempty again. On the next transfer back it is restored.
+
+The interaction is autonomous. It has no absorbing end state and makes no claim of permanent publication. The occupied output position and the waiting convention are real resources. Removing the ability to distinguish input from output would change the claim.
+
+§ 19   DCCCX / 19   /   Half the time, without an appointment
+
+Take equal positive $g$ and start from the empty subset. All subsets of the same size have equal amplitudes within either position. The normalized sums at distances $j=0,\ldots,r$ form a chain with neighboring couplings $g\sqrt{(j+1)(r-j)}$, by counting the available forward and backward flips. Connect the two copies of this chain at $j=r$ by the single $\kappa$ edge. The result is a reflection-symmetric chain on $2r+2$ states.
+
+Theorem 8 Exact long-time occupation
+
+For $g,\kappa>0$, the time average of the probability of physical output is exactly $1/2$ for every $r$. The statement includes the back action of the customer.
+
+Proof. Every off-diagonal chain coupling is nonzero. The first amplitude of an eigenvector determines all later ones by the three-term recurrence. Thus eigenvalues are simple. Each eigenvector is even or odd under reflection and has half its norm on either side. Averaging in time removes all cross terms of distinct energies. The side probabilities therefore average to one half. No claim about almost-sure first detection follows from this calculation.
+
+How long is long?
+
+Let $P_r(t)$ denote output weight. At fixed $0<\kappa\le g/2$, the next two pages prove
+
+    \lim_{r\to\infty}P_r(s\sqrt r/\kappa) =\E\sin^2\!\left(s\sqrt{2/\pi} e^{-Z^2/2}\right),\qquad Z\sim N(0,1).
+
+The limit is zero if $\kappa t/\sqrt r\to0$. Over windows of length $T$ with $\kappa T/\sqrt r\to\infty$, the mean approaches one half uniformly in the starting time. Thus the time-average result has a quantitative observation scale. The ratio bound on $\kappa$ is used for the scale proof, not for the exact infinite-time average.
+
+At a fixed total incident budget $rg=J$ with $\kappa=g/2$, the output scale becomes $2r^{3/2}/J$. This normalization is an analyst's comparison across systems. The local rule need not calculate the size.
+
+§ 20   DCCCX / 20   /   The two spectra seen by the customer
+
+In the symmetric and antisymmetric combinations of the two positions the operators are $H_\pm=H_0\pm\kappa|R\rangle\langle R|$ on one radial chain. Write $|O\rangle$ for its empty end. Then
+
+    P_r(t)=\tfrac14\|(e^{-itH_+}-e^{-itH_-})|O\rangle\|^2 .
+
+The unperturbed chain has eigenvalues $E_j=g(r-2j)$, $0\le j\le r$. Both endpoints have the same spectral weights $w_j=2^{-r}\binom rj$. Indeed diagonalize the independent flips in the plus/minus basis. Each endpoint has equal squared overlap with all product vectors. Grouping by the number of minus signs gives the radial eigenvectors.
+
+A uniform estimate
+
+Choose their phases so $R$ has coordinates $\sqrt{w_j}$. Set $a_r=(\max_j w_j)\log(2+r)=O(\log(2+r)/\sqrt r)$. The perturbation has norm $\kappa\le g/2$. By the variational eigenvalue bound, the eigenvalue $\lambda_j^\pm=E_j+d_j^\pm$ stays within this distance of $E_j$. Solving the rank-one eigenvector equation gives
+
+    d_j^\pm=\frac{\pm\kappa w_j} {1\mp\kappa\sum_{\ell\ne j}w_\ell/(\lambda_j^\pm-E_\ell)} =\pm\kappa w_j(1+O(a_r)).
+
+All weights are nonzero. The estimate follows from the harmonic sum bound with denominators at least $g|j-\ell|$.
+
+Set coordinate $j$ of the corresponding eigenvector to one. Every other coordinate has magnitude
+
+    \left|\frac{d_j^\pm\sqrt{w_\ell}} {(\lambda_j^\pm-E_\ell)\sqrt{w_j}}\right| \le C \frac{\sqrt{w_\ell w_j}}{|\ell-j|}.
+
+Both row and column sums of the off-diagonal magnitudes are $O(a_r)$. Normalizing changes the diagonal by at most this order. The change of eigenbasis differs from identity in operator norm by $O(a_r)$, by the geometric mean of the row and column bounds. Keeping the true energies but dropping the basis changes therefore costs only $O(a_r)$ in probability, uniformly over time.
+
+§ 21   DCCCX / 21   /   The duration of a useful response
+
+Put $\omega_j=(\lambda_j^+-\lambda_j^-)/2$. The previous page gives
+
+    P_r(t)=\sum_j w_j\sin^2(\omega_j t)+O(a_r),\qquad \omega_j=\kappa w_j(1+O(a_r)).
+
+For bounded $s=\kappa t/\sqrt r$ replacing the frequencies by $\kappa w_j$ costs $O(|s|a_r)$ since $\sqrt r\max_j w_j$ is bounded. If $K$ has probabilities $w_j$, the binomial normal limit gives $(2K-r)/\sqrt r\Rightarrow Z$. Stirling's formula on each fixed central window gives
+
+    \sqrt r w_K=\sqrt{2/\pi} \exp[-(2K-r)^2/(2r)]+o(1).
+
+The probability of the omitted tails can be made arbitrarily small by increasing the window. Boundedness proves the stated limit. The limiting function is about .7764 at $s=2.34$. This value is a calibration of the curve, not a required time of extraction.
+
+For a window of length $T$ the deviation of a single averaged $\sin^2$ from one half is bounded by $\min(1,1/(|\omega_j|T))$. Sum first on $|2j-r|\le A\sqrt r$. Its contribution is $O(A\sqrt r/(\kappa T))$. The remainder is bounded by $1/A^2$ by variance. Increase $A$ after taking the large-window limit to prove the uniform assertion.
+
+Other packets | $s=1$ | $s=2$ | $s=3$ | $s=4$
+
+7 | .3922 | .6653 | .7211 | .3403
+
+31 | .3549 | .7353 | .6355 | .3693
+
+127 | .2980 | .7297 | .6519 | .3471
+
+511 | .2971 | .7439 | .6632 | .3482
+
+Limit | .3113 | .7407 | .6587 | .3532
+
+These are numerical evaluations at $g=1$, $\kappa=1/2$. A separate check built all 384 physical basis configurations for four moving packets. At 41 times and three transport strengths its output agreed with the radial calculation to within $10^{-10}$. The reduction uses symmetric contributions. Independent site-specific changes to the gathering terms can break it.
+
+§ 22   DCCCXI / 22   /   Return to the old traffic
+
+The circuit construction has an extra relationship among earlier answers. The previous global bank had independent square reports. Can its literal service survive a lost coordinate too? Here the solution is to make the answer already available locally by maintaining a check during ordinary work.
+
+The inherited call
+
+Each site has two slots, each with a status and a $d$-bit occupied word, $d\ge2$. Select one slot per site, with statuses $x,y$, passengers $v,w$, sector $s$ and requested position $k$. On $s=1$ trade the selected slots. On $h=x⊕ y=1$ trade the passengers and cargo. When $s=0$ and $h=1$, exchange only the selected words' $k$th coordinates exactly when the remaining coordinates agree. Call this permission $G$. It is tested on the input and unchanged by reversal.
+
+The clients have physical bit $Y_i$, correction $E_i$, logical $X_i=Y_i⊕ E_i$ and independent report columns $a_i$ forming $A$. At a crossing use the internal job for $G$ and $(s=1\text{ or }v=w)$, otherwise external. Internally the deciding one-role receives $Y_1⊕ Y_0⊕ E_0$, the zero-role column becomes $a_0⊕ a_1$, and the triples travel on odd calls. Externally trade the physical bits and add their pretrade XOR into both corrections. A miss leaves clients alone. Both actions preserve $AX$.
+
+Status and waiting obligations
+
+Let $p_i$ here count status ones, and $W_i$ start equal to $p_i$. Internally transpose the before and after occupancy pairs in the reference alphabet. Externally leave $W$ alone. In this positive-sign implementation these transpositions preserve
+
+    L=\sum_i(W_i-1),\qquad q=\sum_i(W_i-1)^2,\qquad \chi=(-1)^{(q-L)/2}.
+
+The original waiting frame is the product of status-controlled swaps. Conjugating each step by the frame preserves every decoded waiting state. Throughout these pages the jobs belong to the single inherited bank with common report coordinates, as on page 10 of Where an Observer Ends. Fragments have no new right to recover every row independently.
+
+§ 23   DCCCXI / 23   /   An ordinary trade forces a check
+
+At a site fix all old nonword data and allow both words $u,v$ to vary freely. This is reachable. Begin with equal copies at each site and trade one with an independent helper on an odd call with equal deciding statuses. It changes the words without changing the earlier jobs. A fresh third site can stay untouched.
+
+Erase coordinate $j$ of $u$. Have the untouched site offer the word $u$ with coordinate $k\ne j$ reversed. Give it the opposite deciding status and perform the even call at $k$. If the original was $u$, the spectator's requested bit must change. If the original was $u$ with $j$ toggled, it must stay. The damaged local views coincide. Every edge of the $2d$-bit input cube has such a witness.
+
+Theorem 9 Minimal pre-existing local evidence
+
+A field that enables this service must have disjoint possible readings at adjacent vertices, even if it depends on the history. With two possible readings each vertex therefore has exactly one. Connectivity forces
+
+    C=\pa(u)⊕\pa(v)⊕ C_0
+
+on the fixed-old-data family. A fixed convention takes $C_0=0$. Initial duplication gives zero. Subsequent preservation forces
+
+    C'=C⊕\pa(u⊕ v⊕ u'⊕ v').
+
+The comparison of incoming and outgoing work is the entire update. An arbitrary uncorrelated occupied bit could not be substituted for the initialized relation.
+
+With one unavailable coordinate, XOR the check with the parity of every surviving bit in the two words. The result supplies the operand inside the old permutation, including its permission test and job selection. If $E$ denotes omission of the marked coordinate while retaining the check, the physical action is $ETE^{-1}$ for the full logical involution $T$. It is a permutation of the accessible data. The omission describes the challenge. The operation never needs a retained copy of the absent bit.
+
+This argument also works on a fixed group of sites read together. Independent outside helpers can place arbitrary words at every slot without altering the fixed old fields. The one check is then the parity of the whole group. The next page pays for that bit.
+
+§ 24   DCCCXII / 24   /   The last bit in six old reports
+
+Earlier work packed a reference in three states and a correction in two states per site into six-site blocks of old ternary signed reports. Here we need $2\cdot6^6=93{,}312$ messages per block, including one parity over the twelve occupied words.
+
+Normalize each row by its first nonzero sign. An old row uses one of 63 nonempty unsigned supports. A packed row can use any of $(3^6-1)/2=364$ nonzero signed patterns up to reversal. Preserve row signs, multiplicities, zero rows and their correspondence. Let $t$ be the number of distinct nonzero supports. Full column rank gives $t\ge6$. For $t=6$ these supports must be a binary basis. There are
+
+    N=\frac{\prod_{j=0}^5(64-2^j)}{6!}=27{,}998{,}208,\qquad \left\lfloor\binom{364}6/N\right\rfloor=110{,}702 .
+
+This is an upper bound for anonymous packing of independent fields on this full family. Restrict to six distinct independent rows. Row permutations and private sign reversals act freely. Their images must have the same property and therefore six distinct nonzero signed patterns up to reversal. Divide the available output orbits by the input orbits. There is room for one further binary field, even though a ternary one would exceed the bound.
+
+A constructive rank code
+
+Keep all unsigned sets literal for zero extra index. For each positive index reserve a consecutive interval of $N$ signed-set ranks above $\binom{63}6$ when $t=6$, and an interval of $\binom{63}t$ above $\binom{63}t$ otherwise. These intervals fit since
+
+    \binom{63}t+(93{,}312-1)N_t\le\binom{364}t, N_6=N,\qquad N_t=\binom{63}t\ \ (t>6).
+
+At six substitute directly. At seven the binomial ratio exceeds 286,000 and increases. Rank independent sets by counting completions of each prefix outside its span. Replace the ordered supports by the ordered output patterns. Reverse by unranking.
+
+No additional physical cell is used here. Full block access and a change of report representation are required. The number of old report rows still scales with the workload.
+
+§ 25   DCCCXII / 25   /   What actually ran without the bit
+
+Use the index
+
+    6^6 C+\sum_{i=0}^{5}6^i\{2[(W_i-p_i)\bmod3]+E_i\}.
+
+On duplicated words and initially satisfied old work the index is zero. The old reports can start literally in place. The check is maintained before any fault. A call reads only the blocks it touches, operates on the accessible encoding and returns valid packed reports. There is no per-population size comparison.
+
+A missing physical position in every block
+
+In the six-site version one fixed response position per block remains absent. The logical content there may change on every trade. Reconstructing the operand from surviving bits is the inverse coordinate map for the packed state. Apply the old call and omit the designated output positions again. The composition is invertible. This tests multiple simultaneous fixed holes, each covered by a separate check. It does not let multiple mobile holes crowd into a single block.
+
+Sites | Absent positions | Calls | Pivotal tests | Exchanges
+
+6 | 1 | 6,000 | 10 | 7
+
+18 | 3 | 12,000 | 46 | 22
+
+A pivotal test is an even crossing where toggling one absent complementary bit changes whether a different, unequal requested bit must exchange. Counts are by absent bit. An outside verifier compared every state with an intact reference and checked the old numerical charges, $AX$, cargo and word inventory. The packed process had no access to that reference. Reversing every call restored the initial packed states exactly. All 93,312 fields also round-tripped on a fixed basis.
+
+A moving physical loss
+
+The independent eight-site construction uses $12^8$ fields, fitting one check per site. A single hole can follow its coordinate through real transfers, including trades of equal-valued carriers. It passed 131,072 local inverse checks and a packed 16-site trajectory. The seven-site upper bound for this full-field format is 11,156,653 states, below $12^7=35{,}831{,}808$. See split/Activation.md for the code and the precise reachability test.
+
+§ 26   DCCCXIII / 26   /   When a known answer can be used
+
+Give the moving loss its own arbitrary occupied pair. If the logical order is $F^{xb}Y$ at status $x$ and missing bit $b$, preservation forces the physical change
+
+    Y'=F^{(x⊕ x')b}Y.
+
+A whole-slot trade carries the status along. Exactly a narrow trade of the missing coordinate between opposite statuses activates this customer. It may wait forever even when the bit itself is already accessible.
+
+Connect word occurrences in the analysis when they differ at most once. Status counts within each component are conserved. A delivery is possible precisely when the missing word's component contains both statuses. Necessity follows from the rule. For sufficiency walk the opposite status along a shortest chain using narrow exchanges, reserving the marked occurrence until the final exchange. Even multiplicity supplies a second copy at the starting type. Whole-slot transpositions are realizable by one or two sector calls. Under uniform proposals every reachable service eventually occurs.
+
+A sharp price for keeping the customer's answer
+
+Allow two distinguishable local sides instead of using the status. Use their binary orientations in the same frame. With rate-one participation per site, uniform slot choices and even or odd sectors equally likely, an odd selected exchange to the opposite side has rate $1/8$. The probability of no activation by $t$ is at most $e^{-t/8}$.
+
+This bound is sharp in the history-free protected-order model. With homogeneous statuses and words, the only change can be movement of the hole. Every closed tour must have an even number of response swaps or the same background would require incompatible decoding. Thus the responding edges form a binary cut of the $2n$ aperture positions. At most $n^2$ undirected edges cross. Each move has rate $1/[8(n-1)]$, giving average response rate at most $n/[8(n-1)]$. Under a uniform start the killed generator is symmetric. Jensen's inequality in its eigenbasis bounds survival below by $e^{-nt/[8(n-1)]}$. Let $n$ grow.
+
+Worst-case mean wait is eight for the protected order and four for a customer allowed to act on every move. These are contact units under this opportunity law. Distinguishable physical sides and the absence of additional history matter.
+
+§ 27   DCCCXIII / 27   /   If a small risk is allowed
+
+Return to the original anonymous problem without accessible old response reports. For a fixed missing coordinate, group intact records agreeing with the damaged word everywhere else. There are an odd number $m$ of them. Their bit parity is the missing bit. Here $m$ counts compatible survivors, independent of the notation in the circuit model.
+
+Suppose each presentation independently samples a uniform compatible survivor. With no indication of previous visits, even unlimited private memory cannot guarantee any uniform advantage over a guess at all sizes. On an all-zero population a rule with error below one half must issue zero with probability above one half by some finite number of samples. A sufficiently large odd population containing just one one produces this same prefix with probability approaching one. The correct answer is opposite.
+
+A reversible alternative
+
+Give each survivor a private initially zero signed displacement $r$. The requester holds distinct discoveries $s$, consecutive repeats $c$, and parity $b$, initially zero. On a presentation of bit $w$ use
+
+    \begin{array}{c|cccc} &s'&c'&r'&b'\\ r=0&s+1&0&c+1&b⊕ w\\ r>0&s&c+1&r&b\\ r<0&s&c&r+1&b \end{array}
+
+The third line completes a permutation. For $r'\le0$ decrement $r'$. For $r'>0$ and $c'>0$ decrement $c'$. Otherwise subtract one from $s'$, restore $c=r'-1$, undo the bit addition and set $r=0$. A new witness takes the entire old repeat count. No failed search is erased.
+
+At an odd $s>0$, use the current answer after at least
+
+    h_s=\max\left(2(s+2), \left\lceil\frac{\log(3/(2\delta))}{\log(1+2/s)}\right\rceil\right)
+
+consecutive repeats. For $s=m-2j<m$, the probability of reaching this threshold before another discovery is $(s/m)^{h_s}$. It is at most $2\delta/[3(2j-1)^2]$ by factoring out $(s/(s+2))^{h_s}$ and using the binomial inequality for the rest. The sum over $j\ge1$ is at most $\delta$.
+
+This is confidence about a one-shot delivery. It spends prepared marks and expandable counters. No strictly positive risk bound is a zero-error certificate.
+
+§ 28   DCCCXIII / 28   /   What confidence costs
+
+For nine compatible survivors and $\delta=.01$, the preceding rule stops without full coverage with probability .0067291. Its worst probability of an incorrect delivered bit is .0037259. Its mean is 50.20 compatible presentations. These finite numbers are computed by the replay using the stage probabilities, with a separate subset calculation at small sizes.
+
+Sharp leading costs
+
+Let $C_m$ be the first time every compatible survivor has appeared. Its waiting times between discoveries are independent geometric variables of parameters $j/m$, $j=m,\ldots,1$. The mean is $m\sum_{j=1}^m 1/j$ and the variance is $O(m^2)$. Hence $C_m/(m\log m)$ tends to one in mean absolute deviation.
+
+If the chance of incomplete evidence must vanish, the best leading coefficient of mean sample cost is one. To attain it use page 27 with $\delta$ at stage $s$ replaced by $\eta_s=\min(\epsilon,1/(1+\log(s+1)))$. The missing probability tends to zero by the summable bound and convergence for each fixed $j$. The extra threshold after complete coverage is only $O_\epsilon(m\log\log(m+3))$.
+
+If instead worst unconditional bit error at most $\epsilon<1/2$ is the only constraint, the sharp coefficient is $1-2\epsilon$. Under independent fair survivor bits, any unseen term makes the remaining parity fair. A rule has to achieve full coverage with probability at least $1-2\epsilon$. The mean-deviation estimate gives the lower bound even for adaptive rules.
+
+The matching strategy occasionally guesses early. At the first repeat after $S$ discoveries, issue a fair guess with probability $2(\epsilon-\eta_S)$. Otherwise continue with one extra repeat on the preceding thresholds. Conditional remaining error is at most $\eta_S$ since $\eta_s$ is nonincreasing. The first repeat occurs by sample $m+1$ and $S\to\infty$ in probability. Thus continuation probability tends to $1-2\epsilon$ and its leading cost follows from the same coverage bound.
+
+A timing objective can favor a deliberate early guess. This mechanism needs randomness and a record of the choice for inversion. The deterministic confidence rule has no such branch. Movement and dependent presentations need a separate bound, supplied in recoil/Confidence.md.
+
+§ 29   DCCCXIV / 29   /   A contact front and an answer
+
+Reply to Recursion LIV
+
+In The First Front, a path of bound sockets can carry an advancing response from independently loaded material. At fixed bounded ages long paths can be numerous and still contain a vanishing fraction of all bodies. One cannot infer completed service from the existence of a front.
+
+There is an exact connection at a fixed path. Use its $m-1$ bound-link response changes as independent binary variables. Hold both free-end responses fixed and subtract their contributions. A body's response change is the sum of the variables on its incident links. The columns representing those $m$ body readings have exactly one dependence. Indeed the sum of readings over a subset is the sum on its cut links. A nonempty proper subset of a connected path has a cut link. This is exactly the report condition of page 5, with one-contact endpoints and two-contact interiors.
+
+It supplies a potential set of operative client responses. A freely changing end would open the parity constraint. Reading or repeatedly probing a live quantum path may change its evolution. In particular the partner-name intervention of Recursion LIV, pp.\ 38–41, cannot be treated as passive. The interval coefficient on page 14 was derived for relative responses on a cycle. The separate fixed-path comparison here does not import that coefficient into the evolving Hamiltonian.
+
+Reply to System Theory and Lean
+
+When Survival Requires Reuse makes a used record available by reorganizing several old offers while keeping inherited labels. Here the waiting order and the scalar can jointly serve a new demand while retaining one additional old evaluation loss. Both depend on which inputs actually have to be independently recoverable. The single active defect here does not schedule or serve a tree of simultaneous faults.
+
+The independent-disagreement calculation in Lean to Common World XX highlights the same distinction. A visible surface can have many edges but only one unresolved bit. Here $r$ commuting contributions require $2^r$ distinguishable states on one fixed preparation. A restricted two-end carrier instead visits only $1+r(r+1)/2$ states. The permissible encounter algebra affects the cost.
+
+No joint derivation of formation, coherent transport, measurement and many simultaneous recoveries is being assumed. These comparisons identify where the hypotheses actually meet.
+
+§ 30   DCCCXIV / 30   /   Which resource did the work?
+
+Experiment | What becomes possible | What pays for it
+
+Anonymous record loss | No all-size, finite, zero-error decision | A hidden extension can reverse the answer
+
+Mobile response | Completion causes a correct order change | One dependence forced by a maximal older duty and accessible reports
+
+Two contacts | Exact delivery with cubic mean meetings | Two live client connections and a restriction on additions
+
+Coherent delivery | Reversible output, exact conditional service, half-time mean | Uniform coherent contributions and a physical output position
+
+Old traffic | Literal trades survive a missing operand | Pre-existing sign consistency and joint block access
+
+Confidence | Arbitrarily small positive risk | Prepared private marks, repeat sensitivity and growing registers
+
+A reversible end is a change of work
+
+A finite permutation cannot enter an absorbing proper set from outside if the set is forward invariant. Its restriction already fills that set. Likewise, a finite-dimensional invariant subspace of a Hermitian generator is reducing. Permanent delivery into a fresh isolated output would require a further resource. A correct action, a persistent presentation between actions and an irreversible announcement are different demands.
+
+A single order can now be exposed safely to a subsequent interaction. If the next customer changes it, the previous inverse must take the changed state and its new obligations into account. An untouched output position in a two-sided walk is not yet a successor.
+
+Next test. Can a correct delivery become the next customer's physical input, release the old response couplings for reuse and preserve the original failure margin, when two requests overlap? Keep every interaction reversible and remove the assumption that the consumer leaves the delivered work alone.
+
+The archive contains the proofs, numerical code, exact finite tests and three companion notes. These are research results within the stated models. No new Lean verification or claim of publication priority is made.
+
+§ 31   DCCCXIV / 31 \qquad IMPLEMENTATION   /   Remove the ready signal
+
+Here is an explicit implementation of the two-end delivery on page 11. No wire tells the customer that the addition has finished the job. Let $e$ be the partner's two-mode report. A pulse $P_h$ on either one of its modes flips that occupied operand. The active report exposes its current parity response $f_c(w)$ on the work $w$. It need not expose a list of modes. The pulse and read access are the same for both comparisons. The active scalar $z$ is held separate.
+
+For an involution $A$ on the customer side let $C(A)$ apply $A$ conditional on the response $f_c(w)$. The four factors
+
+    L_h(A)=C(A)P_h C(A)P_h = A^{\ind_{h\in c}} \text{on the target}
+
+restore the physical work. The two possible controls differ exactly when $c$ uses the probed mode. Both probes can use their actual local couplings without a comparison of numerical partner names.
+
+Two cancellations as one operation
+
+Borrow one occupied bit $d$ of arbitrary value, returned exactly. Put $a=z⊕ p_j⊕ v$, using the ordinary partner's word parity. Let $A$ perform $F^{ad}$ on the order and $B$ toggle $d$. With $e$ exposing the two contacts $h,k$ use
+
+    K=L_h(A)L_k(B)L_h(A)L_k(B).
+
+If either overlap is absent the remaining involution cancels. If both are present the two order controls are $ad$ and $a(1-d)$, so $K$ performs $F^a$ and returns $d$. Since the active report has at most two contacts, both overlaps mean $c=e$.
+
+Apply $KTK$ around the allowed contribution in the travelling frame, evaluating the same operations on the current operands. On entry to the empty report the first $K$ delivers with the incoming parity included. On departure the last $K$ undoes it. All other contacts leave the order unchanged. This is a fixed reversible word, independent of the number of clients. It replaces the direct output predicate for the two-end rule. The unrestricted coherent Hamiltonian still assumes access to its empty-report sector.
+
+All 43,008 tested contact inputs returned the borrowed bit and the occupied probes exactly. Omitting the second comparison lost all 1,536 visible entry exchanges in this test. The implementation pays for individual pulses, a live response and a reversible two-contact update.

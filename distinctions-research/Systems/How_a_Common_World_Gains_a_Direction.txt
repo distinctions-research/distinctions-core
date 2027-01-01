@@ -1,0 +1,1761 @@
+[[page 1]]
+DISTINCTIONS      /   SHARED RECORDS                                                                SYNTHESIS
+
+RESEARCH NOTE /        THE PRICE OF SHARING A RECORD
+
+How a Common World
+Gains a Direction
+Two replacements should be able to meet, disagree, and leave a record from which a
+later reader can tell what changed. How many independent consequences does that
+demand?
+
+  The short answer. A reader who can predict what follows a successful encounter may
+  still have lost how often it succeeded. Keeping both answers costs exactly one extra linear
+  direction in a broad class of processes. Independent replacement puts pressure on the
+  other end of the count. Under a precise economy of carriers the two bounds meet at three
+  local directions and four public ones.
+
+What is derived here
+One recorded stream generates its own prediction questions. We solve an explicit example
+down to the optimal frequencies of the contacts that compare those predictions. A second
+model lets the encounters themselves issue the demands used to redesign them. Its fixed
+points select orthogonality, and its minimal viable sizes can be proved without a metric.
+
+Why this matters for gravity
+Nested successes of an efficient two-level memory have a causal order. Its interval and a
+second, additive measure of time can both be read from success probabilities. An exactly
+reversible record process can still display steady growth of that second quantity in either
+reading direction.
+Theorems concern operational response spaces and possible continuations. The link to spacetime events is an open
+identification problem. This working paper includes countermodels, independent assumptions, and finite checks.
+No claim of priority or formal verification is made.
+
+How a Common World Gains a Direction      /   Working paper                           29 December 2026        1
+
+[[page 2]]
+DISTINCTIONS       /   SHARED RECORDS                                                                    01   START
+
+Four places to challenge the argument
+Start with two readers who must settle a disagreement after the original apparatus
+has gone. A shared world needs enough evidence to adjudicate the differences the
+readers are free to create.
+
+1    Which differences must survive?                 §§2--5
+If the readers can choose a later yes/no question, an earlier record may merge just those
+histories with identical future answers. If they can also condition the question on an event
+and count all trials, they can expose one further direction. The proof is at the level of word
+probabilities.
+
+2    Why start at three?           §§6--12
+Use independent substitutions on both sides of a meeting. Require that the public record
+allow attribution of simultaneous average changes. Require that the same minimal type of
+carrier suffice at the meeting and in the pooled record, allowing for the event of an unsuccessful
+submission. Count dimensions. Then try removing attribution using the comparison price.
+
+3    Can the demands produce their own contacts?                       §§13--23
+We give a local relaxation with an open basin, an explicit implementation, two independent
+fault tolerance tests, and an exact minimax design from a stationary binary record. Each
+construction has a different strength. The hypotheses are kept separate.
+
+4    Is the fourth direction time?              §§24 onward
+We derive an indefinite form from undoability and forgetting, then show how to recover it
+using only contrast prices (§28C). The strongest dynamics result concerns loss along records.
+We identify an obstruction to turning the order into the actual set of events witnessed by one
+classical history.
+Notation is local to each part. All vector spaces of probabilities are real. All logarithms are natural unless marked.
+A dimension counts independent linear changes, which can exceed the number of parameters of a curved family.
+
+How a Common World Gains a Direction        /    Working paper                             29 December 2026         2
+
+[[page 3]]
+DISTINCTIONS    /   SHARED RECORDS                                                  02   RECORDS
+
+Let the stream specify the questions
+A process assigns consistent probabilities to finite words on a finite alphabet. For every history
+h of positive probability, write
+
+                    Rh (w) = P(w | h),       V = span{Rh },     u(R) = R(∅).
+
+Here w is an immediately following finite word. The empty history is included. A future
+reader can ask whether a given word occurred. Thus two histories may be merged without
+changing any such answer exactly when their residual functions agree. This gives a minimal
+predictive quotient without naming a hidden state.
+
+Randomized replacements
+A lottery over histories is evaluated before learning the lottery outcome. Its predictions are
+the corresponding convex combinations. If the report preserves all answers under random
+mixing, the induced prediction map on report mixtures is affine. Hence its affine dimension
+is at least
+                      d = dim W,       W = span{Rh − Rk } = ker(u|V ).
+Equality follows by retaining the predictions themselves. The kernel formula follows since
+u(Rh ) = 1 and the coefficients in a zero-mass combination sum to zero. Consequently dim V =
+d + 1 when d is finite.
+
+What this count buys
+An encoder that can send a nonlinear label, store unbounded precision, and decode before
+any mixtures occur faces a different problem. So does a single sampled word if the task is
+perfect recovery of its source history. All dimensions here concern response laws and linear
+mixtures. They do not give lossless bit counts.
+
+  Every word defines a legitimate potential disagreement. If two candidate reports differ,
+  some binary continuation already distinguishes them. Preserving all future yes/no answers
+  derives the task up to the chosen family of legal continuations.
+
+How a Common World Gains a Direction   /   Working paper                    29 December 2026    3
+
+[[page 4]]
+DISTINCTIONS      /   SHARED RECORDS                                                               03   RECORDS
+
+One informative event is enough
+Let Ae R(w) = R(ew) for a letter e. This defines a linear map of V into itself since Ae Rh =
+P(e | h)Rhe , interpreted as zero on impossible extensions. No new family of preparations has
+been introduced.
+Theorem 1. For a nontrivial predictive space, 0 < d < ∞,
+                                         X
+                                  W+           Ae W = V,         d 7−→ d + 1.
+                                           e
+
+In fact W + Ae W = V for any one e whose probability depends on the past. For a restricted
+set of prefixes the same jump occurs exactly when at least one allowed prefix probability
+varies.
+Proof. The functional uAe evaluates the probability of e. It is nonzero on W precisely for an
+informative letter. One such vector outside a codimension-one kernel suffices. If all one-letter
+probabilities were history independent, the chain rule would give an iid stream, so d = 0. The
+prefix variant is identical. Every further selection stays in V .                            □
+
+Necessity from pooling
+Suppose a reader merges two sets of trials of known relative size θ and 1 − θ. Let pi denote
+the success frequencies and zi the frequencies of a later event among successes. The correct
+joint answer is
+                                     θp1 z1 + (1 − θ)p2 z2 .
+The correct conditional answer divides this by θp1 + (1 − θ)p2 . Conditional answers alone
+generally determine neither. Even setting zi = 1 tests the missing mass for the joint question.
+The mass need not be an independently controllable knob. It can be a deterministic function of the entire preceding
+record. The count refers to the common linear span across the direct and selected questions.
+
+How a Common World Gains a Direction       /   Working paper                             29 December 2026        4
+
+[[page 5]]
+DISTINCTIONS      /   SHARED RECORDS                                                               04   RECORDS
+
+A finite experiment, including failure
+Finite witnesses. Histories of length at most d span V . Evaluations on words of one
+common length L ≤ d separate V .
+Proof. Starting at R∅ , adjoining the images under the letter maps builds the spans of histories
+of increasing length. A stall makes the span invariant forever. It starts at dimension one.
+The dual argument starts at u and uses pullbacks by the same maps. At the limit all word
+evaluations separate by definition. Marginalization expresses each shorter evaluation as a sum
+of evaluations at a common longer length.                                                     □
+Let R|L list the length L evaluations. A direct reader reports the next word. A selected
+reader reports the word following e if e occurs, and otherwise reports refusal ⊥. With T (R) =
+(R|L , −u(R)), both laws lie on the same alphabet,
+
+                                 p0h = δ⊥ + T Rh ,         peh = δ⊥ + T Ae Rh .
+
+The variation spaces are T W and T Ae W . The map T is injective. An opportunity count
+shared by the readers makes an explicit refusal symbol dispensable. The sum of the accepted
+frequencies already counts successes.
+
+The exact way to lose the extra direction
+Replace every refusal by an unmarked draw from a fixed normalized distribution b. The map
+becomes R|L − u(R)b. It is injective exactly when b is outside the affine hull of the normalized
+predictions. Indeed any nonzero kernel vector must have nonzero mass and can be divided by
+it. A fallback drawn from an ordinary past always destroys the extra dimension.
+For stationary streams earlier padding by averaging over predecessors suffices for common-length histories. Oth-
+erwise retain the short histories separately. An observed finite minor supplies a lower bound. Finite data alone do
+not certify the global rank ceiling.
+
+How a Common World Gains a Direction       /   Working paper                             29 December 2026        5
+
+[[page 6]]
+DISTINCTIONS    /   SHARED RECORDS                                                  05   RECORDS
+
+From disagreement to an obligation
+Let H index the histories actually encountered and Y the report. For a later test f (Y ) the
+reduction in minimum squared prediction error from knowing H is exactly
+
+                        Var(E[f (Y ) | H]) = f ⊤ Qf,       Q = CovH [pH ].
+
+This is total variance. Alternatively let a binary test click with probability 1/2 + εf (Y ) for
+sufficiently small ε. The expected gain in optimal log score is
+
+                                I(H; click) = 2ε2 f ⊤ Qf + O(ε4 ).
+
+Expand the binary entropy around 1/2. Thus Q can be measured without reading the hidden
+mechanism. Its kernel consists of tests insensitive to every positive-weight history contrast.
+
+What is chosen, what is forced
+If the apparatus must preserve the prediction advantage for every test in these units, its
+quadratic sensitivity must dominate Q. A weaker value on even one vector gives a binary
+challenge where it fails to match the leading advantage. Conversely domination suffices for
+the specified quadratic comparison. Exact simulation of the original experiment would be a
+stronger demand.
+A sum of such matrices with positive context weights has range the span of all their ranges,
+since its kernel is the intersection. Hence the dimension does not depend on the positive
+priorities. For costs we can demand protection of the most expensive context, as in §23.
+
+  Classical control. A four-symbol stationary Markov chain with transition P = (1 −
+  η)I + η11⊤ /4, 0 < η < 1, already has d = 3. Its four next-symbol laws are affinely
+  independent and the past needs only its last symbol. Theorem 1 yields four. This number
+  alone carries no quantum signature.
+
+How a Common World Gains a Direction   /   Working paper                     29 December 2026   6
+
+[[page 7]]
+DISTINCTIONS    /   SHARED RECORDS                                                    06   REPLACEMENT
+
+Start again without a local dimension
+Two roles admit finite sets X, Y of replacements. A replacement has a report profile qi , the
+list of response probabilities for possible public tests. We use the finite-dimensional affine
+hull. A scalar experiment at a meeting changes the chance of publishing x’s profile rather
+than y’s. The first variation per unit change of that chance is
+
+                                            sxy = qx − qy .
+
+Every replacement of one role must be able to meet every replacement of the other. This
+derives a rectangle of experiments from independent choice. It imposes a real restriction on
+the available contacts. It assigns no positions or distances to them.
+
+The role of a consistent identity
+Even without knowing the profiles, an array of variations has such a representation in a real
+vector space exactly when
+                               sxy − sx′ y − sxy′ + sx′ y′ = 0.
+Necessity is cancellation. For sufficiency take qx = sxy0 and qy = sx0 y0 − sx0 y . All are
+determined up to common translation. A finite array can be embedded with small common
+gain about an interior probability law. At fixed gain positivity needs a separate check.
+
+Local and public ranks
+A resident x can vary the publication probabilities against distinct peers independently, then
+forget the peer identity. Define
+
+                    Tx = spany sxy ,   Ty = spanx sxy ,       r = dim spanx,y sxy .
+
+Positive encounter weights do not change these spans. The local tests may be conducted
+separately. We do not require independent simultaneous tuning of every meeting. Section 10
+derives the same public rank with only one adjustable scalar per replacement.
+
+How a Common World Gains a Direction   /   Working paper                       29 December 2026      7
+
+[[page 8]]
+DISTINCTIONS    /   SHARED RECORDS                                           07   REPLACEMENT
+
+What a single carrier means
+An arriving message either fails to arrive or delivers one normalized response. The
+recipient must use the same readout whoever sent it.
+Let d be the unknown affine dimension of the normalized message type. An accepted profile b
+lies in a common affine space b∗ + U with dim U ≤ d. Allow a success probability p depending
+on the message and a fixed refusal b⊥ . Every output is
+
+                                   b⊥ + p(b∗ − b⊥ ) + p(b − b∗ ).
+
+Hence r ≤ d + 1. Two independently tagged types of failure or a readable sender label
+can invalidate this bound. The input at each resident is normalized. At each resident the
+peer lotteries must be simulable by mixtures of normalized inputs before one fixed local
+transformation. No peer or control label reaches the readout. Counting success and failure
+together gives an affine map. Thus dim Ti ≤ d if that resident can perform the required service
+with this type.
+
+Economy at both ends
+Require each role to use the full type somewhere,
+
+                                 max dim Tx = max dim Ty = d.                               (1)
+                                 x∈X               y∈Y
+
+This is observable as equality of two minimal linear sizes with the carrier dimension. It rules
+out a permanently idle mode for one of the two services. An otherwise unused register retained
+solely for the pooled report costs capacity. We exclude that subsidy explicitly.
+
+One way to get the lower bound
+Give each role at least three alternatives that cannot be simulated by lotteries of the others.
+These are extreme points of its own substitution hull. They guarantee two independent
+changes, since a bounded line segment has just two endpoints. A weaker premise of three
+distinct responses follows if losing any one response must leave a choice of two. Section 11
+makes this weaker premise sufficient by deriving extremality from efficiency.
+
+How a Common World Gains a Direction   /   Working paper                 29 December 2026    8
+
+[[page 9]]
+DISTINCTIONS    /   SHARED RECORDS                                               08   REPLACEMENT
+
+Recovering who changed
+Write A = spanx,x′ (qx − qx′ ) and B = spany,y′ (qy − qy′ ), with dimensions a, b. At an interior
+pair of lotteries each sufficiently small mean change in A or B is attainable. Difference two
+controlled publication mixtures to read the contrast. The public change in that mean contrast
+is δX − δY .
+Attribution test. A later reader can determine the contribution of the first role from
+the change in the pooled contrast, while either role can change independently, exactly when
+A ∩ B = 0.
+Proof. If a nonzero vector belongs to both, scale it down and move each mean by this vec-
+tor. The public record is unchanged. Conversely direct-sum decomposition recovers both
+contributions. The decision concerns changes of response laws. Lotteries with the same mean
+profile need never be distinguished.                                                      □
+
+The exact accounting identity
+With h = qx0 − qy0 and δ = 1{h∈A+B}
+                              /     ,
+
+                        Tx = B + R(qx − qy0 ),       Ty = A + R(qx0 − qy ),
+                                                                                                 (2)
+                          r = a + b − dim(A ∩ B) + δ.
+
+Subtract two entries in one row or column to recover every within-role difference. Conversely
+the anchor and these differences generate all entries.
+When attribution holds and a, b > 0, not every qx lies in qy0 + B, since this would give A ⊂ B.
+Thus the largest Tx has dimension b + 1. Similarly the largest Ty has dimension a + 1.
+
+  Independent choice only supplies the rectangle. The ability to settle a dispute after both
+  roles change supplies the direct sum. If the only obligation is mutual agreement, two
+  readers can agree while losing attribution.
+
+How a Common World Gains a Direction   /   Working paper                      29 December 2026    9
+
+[[page 10]]
+DISTINCTIONS      /   SHARED RECORDS                                                         09   REPLACEMENT
+
+Why the two bounds meet at four
+Theorem 2. Assume independent substitutions and consistent profiles, at least three ex-
+treme responses per role, attribution, and the single-carrier rule with full use (1). Then
+necessarily
+                       a = b = 2,      d = 3,    r = 4,      δ = 0.                    (3)
+No symmetry, continuous group, norm, spatial incidence or specified local dimension is used.
+Proof. From (1) and (2), a = b = d − 1 ≥ 2. Attribution gives
+
+                                 2(d − 1) ≤ r = 2(d − 1) + δ ≤ d + 1.
+
+Hence 3 ≤ d ≤ 3. Equality uses the available fourth direction and forces the two affine hulls
+to intersect. Their unique intersection need not be a realizable message.                 □
+
+Pressure on the assumptions
+If a pooled comparison can carry s additional directions beyond d, the exact requirement is
+s ≥ d − 2 + δ. A four-dimensional local type in full use on both sides needs at least two
+additional directions. An observer retaining no occurrence information has s = 0 and can
+only support d ≤ 2 under attribution and full use.
+More generally let the unused local capacities on the two sides be lX , lY relative to d. Under
+attribution with nonzero variations, (2) gives
+
+                                        r − d = d − 2 − lX − lY + δ.
+
+This locates precisely where a larger common carrier can enter the argument. A capacity in-
+equality is necessary. A physically positive implementation also needs actual transformations.
+Section 15 constructs them.
+The condition of three surviving response types is a finite fault requirement, independent of the number of coordi-
+nates of a type. Two endpoints on each of two independent lines instead give d = 2, r = 2 when their affine hulls
+meet.
+
+How a Common World Gains a Direction       /   Working paper                           29 December 2026         10
+
+[[page 11]]
+DISTINCTIONS      /   SHARED RECORDS                                                             10    FEEDBACK
+
+When encounters issue their own demands
+Take actual positive cross frequencies wxy of total one. Use all unordered pairs as possible
+alternatives in a redesign. Choose fixed units of reporting error. For example divide the
+                                        √
+probability coordinates of every qi by p∗ componentwise, for a common full-support reference
+                                                       P
+law p∗ . Call the resulting rows Zi . Unit payoffs obey y p∗ (y)f (y)2 ≤ 1. Ordinary unweighted
+squared error works as well.
+A drift ti of each replacement changes the pair report law to
+
+                                      (qi + qj )/2 + (ti − tj )(qi − qj ).
+
+This is an actual lottery near zero. Hide the pair label. With bij = ei − ej in replacement-
+                         P          ⊤
+index space and Lw =       wij bij bij , the whitened pooled variation and its squared optimal
+payoff change are
+                         D⊤ t,       D = Lw Z,       t⊤ Qt, Q = DD⊤ .
+The last identity follows by Cauchy–Schwarz with equality. Connectedness gives ker Lw = R1,
+so rank Q = r. Every substitution contrast survives in the rank despite pooling.
+
+A comparison price in these units
+For alternative strengths v ≥ 0 of total one use
+
+                                           Cv (Q) = 12 Tr D⊤ L+
+                                                              vD
+
+when the columns of D are in the range of Lv , infinity otherwise. Section 21 derives this as a
+least quadratic flow cost. Reading it as a physical preparation price imports the weak-probe
+hypotheses of the preceding paper. The reference units remain fixed during redesign.
+The replacement identities index the adjustable ports here. In §§19--23 the adjustable ports will instead be termi-
+nal report labels. These are distinct realizations of the same comparison optimization.
+
+How a Common World Gains a Direction       /   Working paper                           29 December 2026         11
+
+[[page 12]]
+DISTINCTIONS    /   SHARED RECORDS                                             11   FEEDBACK
+
+Efficiency derives attribution
+Theorem 3. Let the current encounters be connected. They minimize the cost of preserving
+their own present Q precisely when every used pair attains the largest squared separation of
+any allowed pair in the fixed response units.
+Proof. Hold D = Lw Z fixed during the redesign. On the centered subspace the derivative of
+2C towards a unit investment in pair ij is
+                                                X
+                       E − kZi − Zj k2 ,   E=      wkl kZk − Zl k2 .
+                                                               kl
+
+Indeed differentiate the inverse and use L+ w D = Z − 1Z̄. All these derivatives must be
+nonnegative, so their weighted average of zero forces equality on every used edge. Conversely
+
+                              2Cv = sup 2 Tr D⊤ P − Tr P ⊤ Lv P .
+                                           P
+
+This follows by completing the square, including infinity for a kernel mismatch. Taking P = Z
+bounds 2Cv below by 2E − E = E when the distance criterion holds. Equality holds at w.□
+
+The rectangle now does the work
+Every cross separation is equal. Subtract its squared value around a rectangle. What remains
+is
+                                   hZx − Zx′ , Zy − Zy′ i = 0.
+The within-role spaces are orthogonal in report units, hence independent in any invertible
+coordinates. Each family lies on a sphere about any opposite point. Strict convexity of
+squared distance makes every distinct member extreme in its own hull.
+
+  Thus three distinct responses per role suffice in Theorem 2 if present contacts are optimal
+  for their own task. Neither an equal-length postulate nor an externally supplied demand
+  matrix is needed. Optimality itself is an additional physical hypothesis.
+
+How a Common World Gains a Direction   /       Working paper           29 December 2026    12
+
+[[page 13]]
+DISTINCTIONS       /   SHARED RECORDS                                                                 12    FEEDBACK
+
+A constraint on more than two roles
+Under Theorems 2 and 3 the unique point o shared by the two affine planes is a center for
+both families. Orthogonality gives
+
+                                    kZx − Zy k2 = kZx − ok2 + kZy − ok2 .
+
+Each term is constant on its family. The families are subsets of two circles, with the squared
+radii adding to the common squared cross separation. When redesign can also use within-
+family contacts, each internal chord must be no longer than the cross separation. Every
+strictly positive distribution over the cross pairs then reproduces its own optimality.
+
+An obstruction without distances
+Suppose now there are several roles in a single public space of variation dimension at most
+four. For each permitted pair impose Theorem 2. Every role supplies a plane of variations.
+Pairwise attribution alone does not preclude three roles. Three disjoint-in-pairs planes can fit
+in four dimensions, for example the two coordinate planes and the diagonal in R2 ⊕ R2 .
+
+A parity rule with a common price
+If for every such pair the cross separations are constant in the same positive metric, the
+planes on neighboring roles must be orthogonal complements. Along a path they alternate
+between A and A⊥ . An odd cycle would give A = A⊥ , impossible in a positive metric. Hence
+the connected role graph is bipartite. The center propagates too, since three noncollinear
+responses determine a unique circumcenter in their plane.
+Three roles all substitutable across every pair would demand at least six orthogonal directions in the efficient mod-
+el. A triangle in an observed role graph would falsify at least one premise. This concerns roles, not arbitrary triangles
+of report ports. The two graphs have different vertices.
+
+How a Common World Gains a Direction          /   Working paper                             29 December 2026          13
+
+[[page 14]]
+DISTINCTIONS       /   SHARED RECORDS                                                                13    STABILITY
+
+How close to optimal is close enough?
+Let M be the largest allowed squared separation, m the smallest positive cross weight, ∆ =
+M − E, and ϵ = 2(Cw − inf v Cv ) for today’s task. Take a maximizing pair with incidence b
+and R = b⊤ L+w b. With total weight one, R ≥ 1 by the potential that is one on one endpoint
+and zero elsewhere.
+Quantitative test. For all 0 < t < 1,
+
+                                         ∆ ≤ ϵ(1 − t)/t + t(R − 1)M.                                               (4)
+
+Indeed at v = (1 − t)w + t δb the rank-one inverse formula gives
+
+                                      1               tM
+                              2Cv =         E−                  .
+                                     1−t         1 + t(R − 1)
+
+Insert this trial design and use 1 − 1/(1 + x) ≤ x.
+Each active squared length falls short of M by at most ∆/m. Form matrices U, V from two
+contrasts each, measured from a common base within each triple of replacements. Polarizing
+rectangles bounds each entry of U ⊤ V by ∆/m. Therefore if their smaller singular values are
+α, β > 0,
+                            2∆/m < αβ =⇒ rank[U V ] = 4.
+In
+  fact  the smallest
+                     squared singular value is bounded below by the smaller eigenvalue of
+    α2  −2∆/m
+  −2∆/m   β2
+                by testing the block Gram matrix on a pair of vectors.
+This gives a stable lower witness, especially when the actual spread of lengths is measured directly. To infer an upper
+bound of four under noise still requires a capacity bound. Very rare replacements and nearly collinear alternatives
+can make the witness weak.
+
+How a Common World Gains a Direction         /   Working paper                             29 December 2026         14
+
+[[page 15]]
+DISTINCTIONS       /   SHARED RECORDS                                                            14   FORMATION
+
+Can the contacts form?
+For fixed profiles use ẇij = wij (kZi − Zj k2 − E). This follows the marginal savings of §11
+evaluated on each current task. It increases E at a rate equal to the variance of squared
+lengths. The solution is proportional to wij (0) exp(tkZi − Zj k2 ). A unique longest pair
+monopolizes the traffic. Selection of strengths alone can destroy replacement.
+
+A local basin with no initial partition of pairs
+Take six adjustable profiles in a four-dimensional calibrated report space. For each pair above
+distance 0.8 form fij = (kZi − Zj k2 − 1)/2. Give the endpoints equal and opposite corrections,
+in aggregate
+                                  Ż = −J ⊤ f,     J = ∂f /∂Z.
+Shorter pairs exert no force. Run the strength rule simultaneously starting with all pairs
+positive. For an existence proof place three points at angles −0.38, 0, 0.38 on each of two
+                               √
+orthogonal circles of radius 1/ 2 about zero. All internal chords are below 0.6. All nine
+other lengths are one.
+At these profiles J has full row rank nine. At each first-family endpoint the three incident
+vectors are independent, by projection onto its radius and affine independence of the other
+triple. Thus a vanishing linear combination of rows has all coefficients zero.
+
+An open basin
+In a small closed ball the threshold pattern persists, λmin (JJ ⊤ ) ≥ c > 0 and kJk ≤ K. Since
+f˙ = −JJ ⊤ f , kf (t)k ≤ e−ct kf (0)k. Travel is at most Kkf (0)k/c, keeping sufficiently close
+starts inside. The profiles converge. Integrated differences of long squared lengths converge,
+while every short pair loses exponentially. All nine limiting long weights are positive.
+Exploratory trials require extra access while all pairs are active (§43). This construction assumes response plastic-
+ity, a scale and a cutoff. It proves local attraction only.
+
+How a Common World Gains a Direction        /   Working paper                            29 December 2026         15
+
+[[page 16]]
+DISTINCTIONS       /   SHARED RECORDS                                                          15   REALIZATION
+
+A single physical carrier suffices
+Here is a positive implementation of the limiting nine-contact service in §14. Use an ordinary
+complex qubit as a witness. An accepted subnormalized state is ρ = (mI + x · σ)/2. A
+tetrahedral readout on success and one refusal give probabilities
+
+                                       (1 − m,      (m + nk · x)/4)4k=1 ,
+                                             P
+where the four unit vectors sum to zero and    nk n⊤
+                                                   k = 4I/3. At m∗ = 1/2, x∗ = 0 the
+squared response norm with weights 1/p∗ is 4(δm) + 2kδxk2 /3. Thus use coordinates z =
+                                                2
+      p
+(2δm, 2/3 δx).
+Choose the circles of §14 in the (1, 2) and (3, 4) planes. Scale all six points and both distance
+thresholds by a sufficiently small common factor so the states are strictly positive with m < 1.
+                                     √
+Take the mass axis along (e2 + e4 )/ 2. At point i the unit tangent Ni = (− sin θ, cos θ) in its
+                                        √
+plane has mass component νi = cos θ/ 2. It annihilates the radius and every opposite point.
+Write its remaining components as Ni .
+
+                                            p                                  −1/2
+                              Hi = 2I +         2/3 Ni · σ/νi ,      K i = Hi         .
+Since νi2 > 2/5, Hi > I and Ki is a contraction. For j = i or any opposite j, Tr Hi ρj = 1 by
+                                               1/2    1/2
+the tangent equation. The normalized input Hi ρj Hi at resident i therefore yields precisely
+ρj on success. Mixing the inputs realizes the lotteries.
+Inputs can depend on the resident. The public readout is fixed. No independent scalar is transmitted. The four local
+targets are affinely independent in a hyperplane away from zero, so the normal with level one varies continuously.
+Strict positivity makes the construction stable for nearby triples.
+
+How a Common World Gains a Direction        /   Working paper                             29 December 2026       16
+
+[[page 17]]
+DISTINCTIONS    /   SHARED RECORDS                                                   16   FAILURE
+
+Which assumptions are doing work?
+What if exact global efficiency is too strong?
+The derivative test of §11 only needs the absence of a profitable infinitesimal reallocation
+between used alternatives to give constant cross lengths and orthogonality. It need not be
+possible to invent a brand new contact. In that weaker model internal chords may be arbi-
+trarily long. Equivalently small pairwise reallocations along a connected graph of used budget
+accounts suffice, since equality of marginal savings propagates through that graph.
+
+Three can still work
+Take two disjoint labeled copies of four affinely independent responses in a common three-
+space. Allow all cross meetings and choose the same four profiles in each copy. Every resident
+sees a full triple. The public variation still has rank three. Even avoiding duplicate profiles by
+small generic perturbations in that space preserves this count. Independent moves of the two
+means can cancel, and used lengths are unequal. Thus allowing arbitrary swaps, predicting
+accurately, and using memory fully do not force four.
+
+Five can work too
+Translate one of the two circles in §14 by a nonzero vector perpendicular to both planes in
+a fifth direction. Shrink both radii slightly to keep every cross length one. Every local span
+still has dimension three. Attribution and efficiency persist. The two affine planes miss one
+another and r = 5. A pooled representation with just one additional direction cannot carry
+this task.
+
+A useful obstruction to an overstrong model
+If all senders have one fixed affine output map on a single normalized three-dimensional input
+type, its image has affine dimension at most three. Allowing failure inside this same fixed map
+does not help. The resident-dependent transformations of §15 or the distinct event questions
+of §3 are essential. A demand for four does not create the apparatus that realizes it.
+
+How a Common World Gains a Direction   /   Working paper                  29 December 2026     17
+
+[[page 18]]
+DISTINCTIONS      /   SHARED RECORDS                                                        17   RESILIENCE
+
+An independent way to force four
+This route drops the single-carrier ceiling and the two-role rectangle, but takes full local
+dimension three as input. Assume a connected system of consistent profiles with the optimality
+of §11 over all pairs. Merge equal points, coalesce parallel contacts, and test the following
+conditions on the resulting resolved sites.
+
+Local resilience
+After deletion of any one distinct neighbor at a site the remaining incident differences still
+span its three-space Ti . Thus every site has degree at least four. By §11 all edges are diameter
+pairs. If r ≤ 3, Vázsonyi’s diameter bound in Euclidean three-space gives at most 2n − 2
+edges on n points. The degree bound gives at least 2n. Hence r ≥ 4.
+
+Public resilience
+After losing any one line of variation in the public report, every two local spaces must still
+share a nonzero variation in the quotient. This is equivalent to
+
+                                             dim(Ti ∩ Tj ) ≥ 2.
+
+Sufficiency follows by projecting the shared plane. If the intersection is a line, erase that
+line. If zero, erase a line of Ti . Neither quotient has a nonzero common variation in the
+corresponding case.
+
+Is the loss physically testable?
+                                                       P
+For a zero-sum probability change v 6= 0, write a =       vi >0 vi . From positive i emit (i, j)
+with probability −vj /a over negative j. From negative j emit (i, j) with probability vi /a over
+positive i. Each zero index emits a private label. The output vanishes on a change x just
+when xi /vi = xj /vj for every such pair and zero indices have xi = 0. This channel erases
+exactly the line Rv.
+The postprocessing may enlarge the alphabet. Losing a duplicate physical reader is a different fault. Repeated
+copies of the four tetrahedron vertices can survive such a fault while staying in three dimensions.
+
+How a Common World Gains a Direction     /   Working paper                          29 December 2026       18
+
+[[page 19]]
+DISTINCTIONS    /   SHARED RECORDS                                               18   RESILIENCE
+
+The common-plane escape
+Theorem 4. Under the two resilience conditions, suppose one site retains its full triple
+when all neighbors with its same variation space are removed. Then r = 4.
+Proof. For the upper bound choose distinct T1 , T2 , put P = T1 ∩ T2 and V = T1 + T2 . Their
+dimensions are two and four. Distinct triples must exist by the lower bound. If a triple T
+misses part of P , its intersections with T1 , T2 are distinct planes spanning T , so T ⊂ V . A
+triple containing P but outside V then meets V in exactly P and intersects T in dimension
+at most one. Public resilience forbids this. Thus in this case every triple lies in V .
+Otherwise every triple contains P . Every contact between different triples then lies in P . The
+site in the hypothesis cannot retain its full triple. This rules out the remaining case. Since
+the contact variations span the public space, §17 completes the proof.                        □
+
+Attainment and a prediction
+Use at least four distinct points on each of the two short arcs of §14. Every three cross
+differences at each site are independent. All its triples are distinct from those at other sites,
+and any two share a plane. These systems meet the theorem. Separating their centers along
+a fifth direction preserves the local redundancy, but opposite triples share only a line. One
+loss can end their ability to agree.
+
+  The two routes constrain different failures. Attribution prevents simultaneous edits from
+  disappearing in a pooled report. Resilience requires a common answer to survive a dam-
+  aged public readout. The rank-four conclusion survives changing the operational question,
+  at the cost of different premises.
+
+How a Common World Gains a Direction   /   Working paper                  29 December 2026    19
+
+[[page 20]]
+DISTINCTIONS       /   SHARED RECORDS                                                        19   RECORD DESIGN
+
+A universe with just one record stream
+Return to Theorem 1. Can its actual word frequencies select contacts without being handed
+a particular replacement task? Use a stationary stream from a fixed binary instrument. Let
+                                                       √
+X, Y, Z denote the Pauli matrices. Take 0 < c < 1, r0 = 1 − c2 , λ = c2 r02 and
+                                                    p
+               U = 12 [I − i(X + Y + Z)],   Ke = U (I + ecZ)/2, e = ±1.
+
+The initial state I/2 is fixed by the total channel. In mass and Bloch coordinates the unnor-
+malized update is
+                          Ae (p, x, y, z) = 12 (p + ecz, z + ecp, r0 x, r0 y).
+This follows from diagonal multiplication followed by the cyclic rotation Z → X → Y → Z.
+
+Three past signs and three future signs
+The first three signs s are uniform and leave normalized vector c(s3 , r0 s2 , r02 s1 ). A suffix t of
+length three tests the row (1, cr02 t3 , cr0 t2 , ct1 )/8. Consequently
+
+                              P(t | s) = (1 + λ s · t)/8,
+                         16P(e, t | s) = 1 + λ(es1 + t1 s2 + t2 s3 + et3 + r02 s1 t3 ).
+
+The direct table has ordinary rank four including the constant. The realization gives the
+matching upper bound for the infinite residual space. All data come from windows of one
+stream. There are no independent preparations of the eight histories.
+This example starts with a specified instrument, a maximally mixed initial state and physical access to the signs. It
+supplies a concrete generator of tasks. It does not derive the instrument, its timing or the supply of clean record
+material.
+
+How a Common World Gains a Direction        /   Working paper                            29 December 2026         20
+
+[[page 21]]
+DISTINCTIONS    /   SHARED RECORDS                                                          20   RECORD DESIGN
+
+Every individual service uses three
+Use the same nine labels t, ⊥ for three services. Report the next three signs, or report them
+after a specified next sign e, refusing otherwise. Write ti for the eight-entry sign column
+extended by zero and g = (18 , −8)⊤ , understood as a column. Set ℓ = λ/8. The covariances
+from §5 are
+
+                                     X
+                                     3
+                        Q0 = ℓ   2
+                                           ti t⊤
+                                               i ,
+                                     i=1
+                             ℓ2
+                        Qe =      (eg + r02 t3 )(eg + r02 t3 )⊤ + t1 t⊤       ⊤
+                                                                      1 + t2 t2 .
+                             4
+Indeed si are centered, orthogonal and of unit variance. The refusal probability contributes
+−8e in the first coefficient. Each service has rank three. Even the two sign-selected services
+alone span four.
+
+Measure the fourth direction
+Let Q = (1 − η)Q0 + η(Q+ + Q− )/2, 0 ≤ η ≤ 1. Define
+                                                                        √               √
+           a2 = 1 − η + η/4,         b2 = 1 − η + ηr04 /4,       d0 =       η/2,   A=       2a2 + b2 .
+
+Use positive square roots. With vt = (at1 , at2 , bt3 ) now denoting the three signs scaled indi-
+vidually, a factor Q = DD⊤ has rows
+
+                            Dt = ℓ(vt , d0 ),           D⊥ = ℓ(0, 0, 0, −8d0 ).
+
+The four candidate eigenvalues are 8ℓ2 a2 twice, 8ℓ2 b2 and 72ℓ2 d20 . Only the last vanishes at
+η = 0. For c = 1/2 at the minimax design of §23 the smallest positive eigenvalue is about
+0.003033.
+
+How a Common World Gains a Direction        /    Working paper                          29 December 2026    21
+
+[[page 22]]
+DISTINCTIONS    /   SHARED RECORDS                                                   21   RECORD DESIGN
+
+From a measured task to a network
+                                                                               P
+For centered rows Di , assign a vector Fij = −Fji to each pair with                j Fij = Di .   The least
+squared transport cost for strengths w is
+                                                             X kFij k2
+                                  2Cw (DD⊤ ) = min                         .
+                                                      F
+                                                             i<j
+                                                                     wij
+
+Zero strengths require zero flow. Feasibility means each positive component has zero total de-
+mand. When feasible put P = L+   w D. Subtracting the flow wij (Pi − Pj ) leaves zero divergence,
+hence vanishing cross term in the square. This proves the identity with §10.
+With total strength W0 > 0 the optimal price is H(D)2 /(2W0 ), where
+                                           X
+                              H(D) = min        kFij k
+                                                F
+                                                    i<j
+                                                             X                                          (5)
+                                           =     max               Di · Ui .
+                                               ∥Ui −Uj ∥≤1
+                                                              i
+
+Indeed Cauchy–Schwarz gives strengths proportional to flow norms. For the second equality
+the divergence maps the flow unit ball onto the unit ball of the first minimum in the centered
+space. Its support function is maxij kUi − Uj k by summation by parts. Finite-dimensional
+separation gives (5). A matching pair of witnesses proves optimality even without the general
+duality statement.
+
+Physical meaning of the cost
+This is the price from What a Closed Observer Must Carry, §§11–14. There the scaled
+entropy deficit charges independently issued weak comparison probes with a specified exposure
+covariance and a pooled task. A reusable detector, an arbitrary decoder or work measured
+in joules requires additional assumptions. The mathematical optimization here holds for the
+displayed cost by itself.
+
+How a Common World Gains a Direction   /   Working paper                       29 December 2026          22
+
+[[page 23]]
+DISTINCTIONS      /   SHARED RECORDS                                                       22   RECORD DESIGN
+
+When a refusal becomes a hub
+                                √
+Take U⊥ = 0 and Ut = (vt /(2A), 3/2). All spokes to refusal have length one. Two sign ports
+are at distance at most one, with equality exactly at antipodes t, −t.
+Send m times the outward unit difference from a terminal toward the refusal port, and k
+times the corresponding difference to its antipode, with the divergence sign of §21. Put
+                                           √                           √
+                                 m = 2ℓd0 / 3,           k = ℓ(A − d0 / 3).
+
+These are nonnegative since A2 ≥ 1/2 and d20 ≤ 1/4. The terminal equation mUt + k(Ut −
+U−t ) = Dt proves feasibility. Every nonzero flow attains equality against its dual difference,
+so
+                                                        √
+                                H = 8m + 4k = 4ℓ(A + 3d0 ).
+Each terminal has just two tight directions and they are independent. Equality forces all co-
+efficients, hence the optimizer is unique. Each strength equals W0 /H times the corresponding
+coefficient.
+                  Direct answers only                                     All three services
+
+Each dot represents an answer, not a place. The same eight terminal words use four separate pairs at left. At right
+each pair and the refusal label form a triangle. Display coordinates only show connectivity. Widths at right encode
+the solution for c = 1/2 from §23.
+
+How a Common World Gains a Direction       /   Working paper                           29 December 2026         23
+
+[[page 24]]
+DISTINCTIONS    /   SHARED RECORDS                                             23   RECORD DESIGN
+
+Remove the context weights
+Theorem 5. The design minimizing the largest price among Cw (Q0 ), Cw (Q+ ) and Cw (Q− )
+is unique. It is the mixture design of §22 at
+                                               9                     p
+               β = (10 − r04 )/4,   η∗ =             ,     H∗ = 4ℓ    3(1 + 3/(4β)).
+                                           β(3 + 4β)
+
+The minimax price is H∗2 /(2W0 ).
+Proof. For any weights the maximum dominates any mixture. For our symmetric mixture
+the optimized price is proportional to
+                                     p         p     2
+                                       3 − βη + 3η/2 .
+
+Differentiate the positive square root. Its maximum occurs at the stated interior η∗ . Freeze
+the optimal network there. Its price as a function of η is affine, since the network is connected.
+This line lies above the optimized curve and touches it at η∗ . Its slope must therefore vanish.
+The sign reversal t 7→ −t interchanges the two selected covariances and preserves the network.
+All three prices coincide, attaining the lower bound. Any other minimax network would also
+optimize the mixture, contradicting uniqueness in §22.                                         □
+
+One numerical scale
+At c = 1/2, W0 = 1, the direct price alone is 0.01318359. The minimax price is 0.01737441
+and η∗ = 0.30669906. The increase is about 31.8%. With just the two selected contexts the
+corresponding design uses η = 1 by sign symmetry.
+
+  No distribution of service requests is supplied to the minimax problem. The system
+  supplies the covariance matrices through its records. We still choose the promise to cover
+  all three services and the comparison architecture.
+
+How a Common World Gains a Direction   /   Working paper                    29 December 2026   24
+
+[[page 25]]
+DISTINCTIONS      /   SHARED RECORDS                                                                24   ORDER
+
+Four numbers do not specify a cone
+A four-dimensional predictive vector space could be the span of four classical alternatives.
+Which changes count as possible positive records? The following result starts with the process,
+without assuming a ball or any spatial rotations.
+Theorem 6. Take a stationary ergodic finite-alphabet process of minimal real predictive
+rank four. Suppose its unnormalized letter maps are continuously undoable in the following
+sense. There is one closed, pointed, full-dimensional convex cone C of admissible unnormalized
+records in the minimal space. Each nonzero letter acts by an invertible positive map with
+positive inverse and belongs to the identity component of the linear automorphisms of C.
+Then, in linear coordinates,
+                                                         p
+         C = {(p, x) : p ≥ kxk2 },            A⊤
+                                               e JAe =       det Ae J,   J = diag(1, −1, −1, −1).            (6)
+
+Take R∅ ∈ C and u ≥ 0 on C. Strict positivity follows. If u(z) = 0 on an admissible z, then
+             P                     P
+0 = uT n z = |w|=n uAw z for T = e Ae . Nonnegativity gives zero on every word, so z = 0.
+Similarly a support functional vanishing at R∅ = T n R∅ must vanish on all reachable vectors.
+The initial record is interior.
+
+Operational reading of the assumptions
+An allowed recovery with composition bI, b > 0, makes an injective outcome map undoable
+up to success. In finite dimension its inverse is positive. A continuous path of such trans-
+formations from a scalar map ensures the component condition. The path can run through
+transformations outside the recorded alphabet. We require that undoing acts on the same
+minimal description and preserves the same cone.
+Rank four can be obtained from §§2--4 and 6--9 if the normalized carrier is the minimal predictive state for this
+stream. That identification is an assumption. Dimensions of unrelated experiments cannot simply be equated. Sec-
+tions 25--27 prove the theorem.
+
+How a Common World Gains a Direction      /    Working paper                          29 December 2026        25
+
+[[page 26]]
+DISTINCTIONS    /   SHARED RECORDS                                                   25   ORDER
+
+Forgetting makes the action irreducible
+                       P
+Put v = R∅ and T = e Ae . Use column states, so successive letters act from the left. The
+word probabilities are uAw v and stationarity gives T v = v. The vectors Ah v span the minimal
+space, and the rows uAw span its dual. Zero-probability words contribute zero vectors.
+Lemma. For an ergodic stationary stream,
+
+                                           1 X n
+                                             N −1
+                                                 T −→ vu.                                   (7)
+                                           N n=0
+
+Consequently there is no nonzero proper real subspace invariant under all letter maps.
+Proof. Sandwich the average between uAw and Ah v. Each term is the probability of h and a
+subsequent w separated by n unspecified letters. Ergodicity gives the Cesàro limit P(h)P(w)
+by the mean ergodic theorem applied to cylinder indicators. The beginning of the second
+word is shifted by a fixed additional |h|, which does not affect the limit. Spanning proves (7).
+Let S be a common invariant subspace. If u vanishes on S so does every uAw , giving S = 0.
+Otherwise (7) places v in S and reachability gives S = V .                              □
+
+Why this is useful
+Unconditional forgetting eliminates a protected sector even though every retained outcome
+can be reversed probabilistically. It suffices to verify (7) directly. Neither exponential mixing
+nor a specified relaxation constant is required.
+Take the closed connected group of determinant-one cone automorphisms in the identity
+component, or a closed connected subgroup containing all determinant-normalized letters.
+By the lemma it acts irreducibly. Its real Lie algebra g ⊂ sl(4, R) acts irreducibly too, since
+a connected matrix group is generated by its exponentials.
+
+How a Common World Gains a Direction   /   Working paper                 29 December 2026    26
+
+[[page 27]]
+DISTINCTIONS    /   SHARED RECORDS                                                  26   ORDER
+
+Derive a compact part of the motion
+We give the Lie algebra step explicitly. The only general inputs here are Lie’s theorem for
+solvable complex algebras, the Cartan decomposition for real semisimple algebras and the
+compact real form construction.
+
+Remove the radical
+The complexified module is irreducible or the direct sum of two conjugate irreducibles. Indeed
+choose a minimal nonzero complex submodule. Its sum with its conjugate is real-defined and
+hence the entire complexification. Their intersection is zero unless the two coincide.
+On each irreducible constituent the solvable radical acts by scalars. To see this, choose a
+simultaneous eigenvector of the radical by Lie’s theorem. The set of possible eigencharacters
+is finite by triangularization. Exponentials of the full algebra normalize the radical, so they
+permute these characters continuously and therefore fix each one. Its common eigenspace is
+invariant under the whole algebra and exhausts the constituent.
+Trace zero now makes the radical zero on a single constituent. On conjugate halves a real
+element can act only by it, −it. For t 6= 0 its exponential at parameter π/t would be −I,
+impossible on a pointed full cone. Thus g is semisimple.
+
+A proof metric, chosen after the observations
+For a Cartan decomposition g = k+p, the compact real form k+ip acts on the complexification.
+Average a Hermitian product over its simply connected compact group. Restrict the real part
+to the real module. In these units k is skew and p symmetric. This auxiliary inner product is
+derived for the proof. It fixes no physical ruler.
+The compact closure of the rotations generated by k preserves the cone. Averaging an interior
+vector gives a fixed interior vector o. Hence k acts on o⊥ inside so(3).
+
+How a Common World Gains a Direction   /   Working paper                29 December 2026    27
+
+[[page 28]]
+DISTINCTIONS    /   SHARED RECORDS                                                 27   ORDER
+
+Why a single rotation axis fails
+A Lie subalgebra of so(3) has dimension zero, one or three, since the cross product of two
+independent generators supplies a third. Zero is impossible. The symmetric generators would
+commute and be simultaneously diagonalizable.
+Suppose the dimension is one. The real module splits orthogonally as a fixed plane F and a
+rotating plane P . Write J2 for a quarter turn on P . Conjugation by a half turn shows that
+the block diagonal and cross parts of each symmetric generator belong separately to p. A
+nonzero cross part must occur by irreducibility. It has form
+                                             !
+                                       0 T⊤
+                               ST =             , T : F → P.
+                                      T 0
+
+Also SJ2 T ∈ p. The F block of their bracket is 2T ⊤ J2 T and must vanish because the bracket
+lies in k. All available T have rank at most one.
+They have a common kernel line in F . Otherwise rotate the range of one of two rank-one
+maps with independent covectors to make their ranges independent. Their sum has rank two,
+impossible. Every diagonal symmetric generator commutes with every ST , since their bracket
+is skew and off diagonal. It preserves that common kernel in F . All cross parts kill the line
+and all rotations fix it. This contradicts irreducibility.
+
+Conclusion
+The group therefore contains all rotations of o⊥ . Averaging shows that no element of C has
+a negative component along o or a nonzero purely transverse component, by pointedness.
+The height-one section is bounded by closedness and is a rotation-invariant ball by convexity.
+Rescale its radius to one. Any automorphism carries null rays to null rays, so its pulled-back
+quadratic form vanishes on (1, n) for every unit n. Comparing antipodes and diagonalizing
+the spatial block gives a positive multiple of J. Determinants fix that multiple as in (6). □
+
+How a Common World Gains a Direction   /   Working paper               29 December 2026    28
+
+[[page 29]]
+DISTINCTIONS      /   SHARED RECORDS                                                                 28    ORDER
+
+What has been reconstructed?
+With the bounded normalization of §24 one can move the positive functional u to the time
+axis by a cone automorphism, giving a unit ball of normalized states. In these coordinates
+(p, x) represents a positive Hermitian matrix (pI + x · σ)/2. The connected transformations
+in (6) are exactly of the form
+                                        ρ 7−→ KρK †
+for invertible complex 2 by 2 matrices, up to which transformations the actual alphabet
+realizes. Indeed rotations are implemented by Pauli unitaries. A boost is conjugation by
+exp(t n · σ/2), as seen by diagonalizing along n. Rotate after taking the rest vector to the
+                                                                     P †
+desired image by a boost, and supply the scalar. Completeness gives    Ke Ke = I.
+
+Continuity has teeth
+                                                                                       P
+Here is a disconnected counterexample. Four classical states have probabilities qi > 0, i qi =
+1, not all equal. From state i report (k, π) with probability qi+k /24 for k modulo four and a
+permutation π of the four states. Move to π(i). The sum resets to uniform. Every letter is a
+positive diagonal times a permutation, undoable up to scale on the orthant.
+Take q = (4, 1, 1, 1)/7. The four cyclic shifts span, so one-letter effects and reachable states
+from the uniform start both span four. The stationary process is ergodic since a forgotten step
+resets exactly. All permutations would have to be connected to preserve this model under
+the hypothesis of §24. Orthant automorphisms permute extreme rays and their identity
+component can only scale each separately.
+The theorem identifies a single-system cone and a representation of its letter maps. A multipartite tensor law, all
+effects as physical tests, or a preferred Hamiltonian would each require more input.
+
+How a Common World Gains a Direction       /   Working paper                           29 December 2026         29
+
+[[page 30]]
+DISTINCTIONS    /   SHARED RECORDS                                        28A   RECONSTRUCTION
+
+Read the metric from inserted letters
+Corollary. Under Theorem 6 the symmetric form in (6) is unique up to scale already for
+the recorded letters. Density of their products is unnecessary.
+Proof. Suppose J ′ is another solution of all the linear equations in (6), possibly singular. Then
+M = J −1 J ′ commutes with every Ae by the common scale factors. It commutes with the
+Cesàro limit vu in (7). Therefore M v = λv and M Ah v = λAh v for each history. Reachability
+gives M = λI.                                                                                   □
+
+A finite reconstruction conditional on the rank ceiling
+Choose histories hj and suffixes wi giving an invertible 4 by 4 minor Nij = P(hj wi ). The
+finite witness of §4 allows lengths at most three. Use suffix evaluation coordinates. Then the
+inserted-letter array Nije = P(hj ewi ) gives Ae = N e N −1 . Solve
+                                                  p
+                                       A⊤
+                                        e JAe −    det Ae J = 0
+
+simultaneously on the ten entries of a symmetric matrix. The stacked linear system has rank
+nine. The signature and future orientation can be checked. The remaining scale can be fixed
+by v ⊤ Jv = 1.
+Conversely if the exact matrices have positive determinant, such a form of signature (1, 3),
+and preserve the future component containing the timelike v, they preserve that Lorentz cone,
+with positive inverse and in its identity component. Check u is nonnegative on this cone for
+the operational interpretation. This gives a compatible model. Physical availability of inverse
+controls still needs independent evidence.
+
+  An indefinite form is recoverable from words of length at most seven under the rank and
+  closure hypotheses. A poorly conditioned minor or a small ninth singular value can defeat
+  a noisy inference. Fitting ten coefficients cannot establish the global hypotheses.
+
+How a Common World Gains a Direction    /   Working paper                 29 December 2026     30
+
+[[page 31]]
+DISTINCTIONS     /   SHARED RECORDS                                             28B   RECONSTRUCTION
+
+An exact experiment with 52 probabilities
+Use the binary stream of §19 at c = 3/5, so r0 = 4/5 and the word probabilities are rational.
+Give a reader just the frequencies for four triples, the sixteen concatenations of two such
+triples, and the thirty-two concatenations with a single sign inserted. Choose the triples
+
+                        (+ + +),       (+ − −),        (− + −),        (− − +).
+
+The reader does not receive the conditional instrument or a basis of physical axes. In §28A
+use these same four words both as histories and as suffixes. The resulting determinant is
+729/3906250000. The linear equations have exact rank nine. Normalizing on the initial
+record gives                                                        
+                                 −29721 21529       14329     3079
+                            1 
+                               21529 −29721 3079            14329  
+                   Jobs =                                           .
+                          576  14329       3079 −29721 21529 
+                                  3079     14329    21529 −29721
+The eigenvalues in these coordinates are
+
+                         16,       −400/9,        −625/9,        −15625/144.
+
+Their magnitudes depend on the units of the readout. Their signs as an inertia count survive
+any invertible linear reparameterization.
+
+An independent check of forgetting
+Infer u from the history frequencies, v from suffix frequencies and T by summing the two
+reconstructed insertions. Exact multiplication yields T 3 = vu + (16/25)(I − vu). The same
+data therefore witness both the metric equations and the washout of the three normalized
+differences, conditional on rank closure.
+The script from_words.py separates generation from inference and uses rational linear algebra. The triples
+were chosen to make the worked example transparent. In an unknown source one would first need a well-
+conditioned spanning minor.
+
+How a Common World Gains a Direction    /   Working paper                        29 December 2026      31
+
+[[page 32]]
+DISTINCTIONS    /   SHARED RECORDS                                     28C   GRAVITY INTERFACE
+
+What if we can measure only prices?
+The parent manuscript Can Gravity Evolve? identifies a calibrated contrast price p(q) =
+q ⊤ P q, where P projects orthogonally onto the space of reachable output variations. This
+permits a second way to read the metric, without being given any word probabilities.
+Price reconstruction. Suppose all reachable variations on a common set of m + 1 output
+blocks form the graph
+                        G = {(x, A1 x, . . . , Am x) : x ∈ Rk }.
+Suppose the parent price applies in fixed Euclidean output units and the indicated single and
+pair contrasts are allowed. Then
+                                                   −1
+                                        Ae = Pe0 P00  .
+All shifts are determined by k(m + 1) + k(k − 1)/2 + mk 2 scalar prices. At k = 4, m = 2 this
+is 50.
+                                                                                P ⊤
+Proof. Write B = (I, A⊤              ⊤ ⊤                      ⊤   −1 ⊤
+                        1 , . . . , Am ) . Then P = B(B B) B , so P00 = (I +       e Ae Ae )
+                                                                                             −1
+
+and Pe0 = Ae P00 . All diagonal entries are single prices. Each required off-diagonal entry
+follows from
+                                   2Pij = p(ei + ej ) − p(ei ) − p(ej ).
+Obtain the first diagonal block and every block directly below it. No other off-diagonal entries
+are needed.                                                                                   □
+
+A conditioning estimate
+If the two measured blocks have operator errors at most ϵ < λmin (P00 ), then
+
+                                    be − Ae k ≤     ϵ(1 + kAe k)
+                                   kA                              .
+                                                   λmin (P00 ) − ϵ
+
+Subtract Ae Pb00 before multiplying by the estimated inverse. Large gains on the inserted
+blocks can make the direct block fragile.
+
+How a Common World Gains a Direction   /   Working paper                 29 December 2026    32
+
+[[page 33]]
+DISTINCTIONS    /   SHARED RECORDS                                      28D   GRAVITY INTERFACE
+
+Why the fourth variation is essential
+Take the unnormalized suffix evaluations as the first block. Other blocks measure the same
+suffixes with each possible letter inserted before the suffix. A variation of the source contributes
+to all blocks. For the projector derivation the blocks are parts of one linear experiment.
+Independent changes of preparation across blocks would invalidate the graph premise.
+If only normalized direct changes x ∈ W are admitted, the first projector block has rank
+three. Every Ae and Ae + be u agree there for arbitrary vector be . The graph on this restricted
+domain cannot distinguish their extensions. Physical constraints may further constrain the
+extensions, but the measured graph alone cannot do so.
+
+Get the missing variation from the stream
+Allow one additional upstream selection before the common stack of tests. By §3 varying
+histories both directly and through a single informative event generates W + Ae W = V .
+These changes can be realized jointly to first order by a fixed positive mixture of the two
+schedules and small independent changes to the history lotteries in each. Every inserted
+test acts on that same pooled subnormalized input. Count accepted frequencies per original
+opportunity.
+In §28B the first two histories have the same first sign, so their contrast after the selection
+fails to supply the missing dimension. The first and third differ in that sign. Selection on a
+minus before querying the stack supplies the fourth variation. The script from_prices.py
+checks both ranks and reconstructs both shifts exactly using only the 50 scalar prices, then
+recovers the inertia of the form.
+
+  This directly links the parent’s price projector to the occurrence direction. It requires
+  an apparatus able to pose calibrated price questions on the stacked output. Fifty is a
+  sufficient count of ideal prices. It is neither an optimality claim nor a finite-sample budget.
+  Absolute probability units and the overall scale of the form are separate calibration issues.
+
+How a Common World Gains a Direction   /   Working paper                   29 December 2026    33
+
+[[page 34]]
+DISTINCTIONS      /   SHARED RECORDS                                                      29   REALIZATION
+
+Can the records certify their own cone?
+For an explicit witness even the path assumption can be bypassed by exact probabilities. Use
+                                                  √           √
+a single four-letter instrument with matrices Ke / 2 and Ke† / 2 from §19. Both complete-
+ness and unitality hold. The forward or reverse label has conditional probability 1/2 each.
+Postselect a forward run to recover the binary tables. Since
+                                                †
+                                               K−e Ke = r0 I/2,
+
+every letter has an inverse word up to scalar. The probabilities of a word and its reversed
+adjoint word agree by the squared matrix norm with initial I/2.
+
+A finite algebraic witness at c = 1/2
+Divide the real shifts by their positive determinant fourth roots. For forward letters the result
+is Me = RBz (eγ), where R cycles the axes, tanh γ = c, and Bz is a Lorentz boost. Inverses are
+available. The two ratios M+−1 M− and M+ M−−1 supply boosts along z, x of absolute rapidity
+2γ. Their hyperbolic cosine and sine for positive signs are 5/3, 4/3.
+In the coordinates (p, x, z) write these positive boosts as Bx , Bz . Direct multiplication gives
+for C = Bx Bz Bx−1 Bz−1
+
+                  C(2, 1, 1)⊤ = (2, 1, 1)⊤ ,        Tr C = 115/81,         cos θ = 17/81.
+
+The fixed ray is timelike. In its rest frame this is a rotation, of angle irrational in units of π.
+Otherwise 2 cos θ would be both rational and an algebraic integer, hence integral. Its powers
+are dense in the full circle of rotations about this ray.
+The inverse and commutator identities are checked in the accompanying audit. This use of a specific instrument
+illustrates the abstract theorem with a second proof of the geometry.
+
+How a Common World Gains a Direction     /     Working paper                        29 December 2026       34
+
+[[page 35]]
+DISTINCTIONS       /   SHARED RECORDS                                                            30   REALIZATION
+
+Every positive continuation matters
+Conjugate the circle of §29 by a boost moving its fixed ray. In the first rest frame align the
+second ray with x. The second generator is then a nontrivial linear combination of the spatial
+rotation and a transverse boost, by conjugating the rotation matrix by Bx (t) with t 6= 0. The
+bracket with the rotation supplies the other boost. The closure therefore contains the full
+connected Lorentz group in these three coordinates.
+In particular it contains Bz (γ), so it contains the cycle R. Rotating the boost axes and taking
+brackets gives the full SO+ (1, 3). The closed cone generated by reachable history states is
+exactly the future Lorentz cone, by transitivity on timelike rays. The same holds for the
+cone generated by future word effects in dual coordinates. Positivity on all continuations now
+excludes every vector outside the first cone.
+
+A finite classical obstruction
+A finite hidden Markov realization would have a reachable linear subspace in a finite real
+coordinate space. Intersect that subspace with the nonnegative orthant. Sending a reachable
+vector to its future probabilities extends linearly to this subspace. The image is polyhedral,
+contains all reachable rays, and is nonnegative on every continuation. The two cone equalities
+force it to be the nonpolyhedral Lorentz cone. This is impossible.
+
+What an experiment could establish
+An invertible history-by-suffix minor gives predictive coordinates. Insert each letter between
+those histories and suffixes to obtain its matrix up to a common change of basis, assuming
+the rank ceiling. Section 28A reconstructs the invariant form, here also fixed by the rotations
+and one boost. Scale and future orientation are separate conventions.
+The proof uses exact probabilities and a global rank bound. It cannot be certified by an arbitrary finite noisy table.
+Infinite classical state spaces, approximations and a classical mathematical simulation with real coordinates remain
+possible.
+
+How a Common World Gains a Direction        /   Working paper                             29 December 2026         35
+
+[[page 36]]
+DISTINCTIONS      /   SHARED RECORDS                                                      31   CONTINUATIONS
+
+A causal order without a grid
+Consider the class of efficient, invertible successful branches on the reconstructed carrier. Each
+is represented by one contraction K. The success effect E = K † K predicts success on input
+ρ with probability Tr Eρ. For this section allow arbitrary further contractions.
+Theorem 7. The possible full-rank effects of a later success within this branch are exactly
+
+                                                     0 < F ≤ E.
+
+Two branches have identical continuation rights exactly when their effects agree.
+                                                                                √
+Proof. A second contraction B gives F = K † B † BK ≤ E. Conversely B = F K −1 is a
+contraction and realizes F . The largest element of this lower set is E. Equal effects also
+imply equivalence up to an output unitary by polar decomposition.                        □
+Write E = e0 I + e · σ. The interval of effects has 0 < E ≤ I and
+
+                                   F ≤E            ⇐⇒     e0 − f0 ≥ ke − f k.
+
+Thus an observer with the indicated operations encounters the order of a four-dimensional
+Minkowski diamond with the lower null boundary excluded. For a comparable pair the squared
+interval is measurable,
+
+                         det(E − F ) = min Tr[(E − F )ρ] max Tr[(E − F )ρ].
+                                               ρ                    ρ
+
+The extrema are the two eigenvalues. They are the smallest and largest chances of losing the
+second success after counting all original opportunities.
+This is an order on alternative refinements. If hidden branches are discarded inside the operation, an effect alone
+may lose future rights. The trace-preserving replacement of every input by one fixed state has effect I yet admits
+only scalar input effects afterward.
+
+How a Common World Gains a Direction       /       Working paper                       29 December 2026         36
+
+[[page 37]]
+DISTINCTIONS    /   SHARED RECORDS                                             32   CONTINUATIONS
+
+How much control does the order cost?
+Full filter availability need not be a primitive. Suppose one has independent rotations on
+system and meter, fresh pure two-state meters, arbitrary meter readouts in an orthonormal
+basis, and short adjustable uses of e−itH for one genuinely interacting two-qubit Hamiltonian.
+We allow postselection.
+Synthesis. Every full-rank qubit contraction can be synthesized on one specified record
+branch in finitely many uses, up to global phase.
+Proof. Choose the meter basis so that h1|H|0i is nonscalar on the system. Otherwise expand-
+ing in system Pauli matrices makes each nonidentity coefficient on the meter scalar, leaving
+only local terms. Set
+
+                           A(t) = h0|e−itH |0i,       B(t) = h1|e−itH |0i.
+
+Near zero A is invertible and BA−1 is nonscalar for small nonzero t by the derivative. Choose
+                                                                 p
+an eigenvalue ζ of BA−1 . The meter bra giving (B − ζA)/ 1 + |ζ|2 realizes a rank-one
+click. Its effect is pP for a rank-one projector P . Take the larger click strength over the two
+eigenvalues. This is continuous since the unordered roots vary continuously. It starts at zero
+and covers some interval [0, p0 ], p0 > 0.
+The complementary outcome therefore has effect I − pP . Correct the output unitary and
+rotate the input basis. To realize an eigenvalue 0 < λ ≤ 1 of a desired effect, take n large
+and use p = 1 − λ1/n on that eigenline n times. Repeat on the other eigenline and restore the
+desired output unitary.                                                                    □
+
+  The meter preparation matters. For H = Z ⊗ Z a fixed meter eigenstate would yield only
+  scalar multiples of unitaries. A fixed four-letter instrument can have dense normalized
+  rays while its total success weights remain discrete. No dense set of rays licenses arbitrary
+  refinements at a given price.
+
+How a Common World Gains a Direction   /   Working paper                     29 December 2026   37
+
+[[page 38]]
+DISTINCTIONS      /   SHARED RECORDS                                                   33   CONTINUATIONS
+
+A clock made of lost opportunities
+For 0 < E ≤ I define the dimensionless cost and shape
+
+           τ (E) = − 21 log det E,     PE = eτ (E) E,         d(P, Q) = arcosh     1
+                                                                                   2
+                                                                                     Tr(P −1 Q)       .
+
+The shapes have determinant one and are the unit future hyperboloid. Their distance d is
+the hyperbolic distance of curvature −1, since half the trace is the Minkowski inner product
+in Pauli coordinates.
+Exact speed limit. For E, F > 0,
+
+                             F ≤E        ⇐⇒       τ (F ) − τ (E) ≥ d(PE , PF ).                            (8)
+
+                                      −1/2      −1/2
+Indeed the two eigenvalues of PE PF PE             are e±d by trace and determinant. Multiplying
+the larger by eτ (E)−τ (F ) gives the test. Equality is possible when the next filter has a perfectly
+transmitted input direction.
+
+Operational meaning
+Since τ (K † K) = − log | det K|, this cost adds exactly under composition, even for incom-
+patible eigenbases. With r = d(I, PE ) the two success extremes are e−τ ±r . The maximum
+input-independent joint success probability of a perfect undo is
+
+                                        pundo = λmin (E) = e−τ −r .
+                                                                 √
+A scalar success effect pI must be below E. The filter               pK −1 attains the bound.
+The clock advances even for a discarded independent coin. The factor e−τ separates the uniform loss of opportu-
+nities from the directional change in a record. It is not a conversion to physical seconds.
+
+How a Common World Gains a Direction      /   Working paper                         29 December 2026        38
+
+[[page 39]]
+DISTINCTIONS    /   SHARED RECORDS                                                        34    TIME
+
+What increases on a reversible record?
+For complete efficient words w of a fixed length started at I/2, put Ew = Kw† Kw and pw =
+Tr Ew /2. Assume all letters invertible. Then
+
+                     pw = e−τw cosh rw ,        Ep τw = H(p) + Ep log cosh rw .
+
+Replacing p by a different input’s word law q changes the right side to H(q) + D(qkp) +
+Eq log cosh rw . These are identities of surprise and selectivity. The normalized vectors ew /e0w
+                              P
+are martingales under p, by a Ewa = Ew .
+                                                                                    P
+A quantitative escape law. For the same instrument at every step set g = a | det Ka |.
+Then                         Xp
+                Ep sech rw =         det Ew = g n ,    Pp (rw ≤ vn) ≤ cosh(vn)g n .
+                             |w|=n
+
+The middle equality is multiplication of determinants. Arithmetic versus geometric mean on
+each effect gives g ≤ 1, strictly below one if some outcome is informative. Markov’s inequality
+proves the bound. By summability, lim inf rw /n ≥ − log g almost surely for g < 1.
+
+Run the film both ways
+For §29, g = r0 and each step costs log(4/r0 ) with shape displacement artanh c. At c = 1/2
+the almost sure lower speed is 0.14384 per letter. The reversed adjoint process has the same
+law. Accumulating evidence from a chosen origin works in either direction on the stationary
+two-sided record.
+
+  Record selection gives a monotone cost and an oriented family of refinements. Choosing
+  a low-record boundary for a physical observer, keeping the apparatus alive and paying for
+  discarded outcomes are additional thermodynamic questions.
+
+How a Common World Gains a Direction   /   Working paper                     29 December 2026     39
+
+[[page 40]]
+DISTINCTIONS      /   SHARED RECORDS                                                        35   TRANSPORT
+
+A rotation made only of comparisons
+A successful comparison can change what a later observer calls the same direction.
+How expensive is a closed sequence that changes the frame while leaving no net pref-
+erence among inputs?
+Allow one specified branch, made of efficient filters only. Exclude freely inserted rotations. A
+way to state that restriction using swaps of preparation and test is reciprocity,
+
+                                      Tr[AKBK † ] = Tr[BKAK † ]
+
+for all positive test matrices A, B in the same calibration. Impose this on each filter along its
+own continuous invertible path from a scalar filter. It makes the superoperator self-adjoint
+for the trace pairing and positive definite as a linear operator by continuity of its nonzero
+eigenvalues. Self-adjointness gives K † = eiϕ K, since two invertible conjugating matrices
+with identical action differ by a scalar phase. Hence K is Hermitian after removing a phase.
+Opposite eigenvalue signs would make the superoperator negative on an off-diagonal variation.
+We can and do take K > 0. Conversely every positive contraction of full rank has such a
+path.
+
+The precise optimization
+For a sequence K1 , . . . , Kn of these filters require
+                                                              √
+                                              Kn · · · K1 =       p U,
+
+up to phase, where the induced rotation of the Bloch frame has principal angle θ ∈ [0, π].
+Success has probability p independent of the initial state. Count the probability of this
+particular complete transcript. We can choose the strengths and number of comparisons and
+approach a supremum.
+Reciprocity uses a calibration matching preparations to tests. Restricting the elementary operations matters. A
+directly available unitary can rotate with probability one. The bound below concerns a geometric change made
+solely from the comparison filters.
+
+How a Common World Gains a Direction      /    Working paper                        29 December 2026        40
+
+[[page 41]]
+DISTINCTIONS    /   SHARED RECORDS                                                36   TRANSPORT
+
+The filter carries a parallel frame
+Write Kj = e−τj /2 Bj with Bj > 0, det Bj = 1 and let Gj = Bj · · · B1 , Pj = G†j Gj , G0 = P0 = I.
+The Pj lie in hyperbolic three-space. By congruence invariance,
+
+                            lj = d(Pj−1 , Pj ) = d(I, Bj2 ),   τ j ≥ lj .
+
+Equality is obtained by saturating the larger eigenvalue of Kj at one. Conversely any next
+shape Pj is achieved with
+                                                      1/2
+                                  Bj = G−†    P G −1
+                                           j−1 j j−1      .
+Thus every geodesic polygon starting at I can be followed by filters at its exact perimeter
+cost.
+
+Why this is parallel transport
+The tangent frame at Pj sends traceless Hermitian X to G†j XGj . Check a single edge in the
+coordinates of its starting frame. After a fixed rotation the edge has B(s) = exp(sZ/2) and
+P (s) = cosh s I + sinh s Z. The image of Z is the unit tangent Ṗ (s). Its ambient derivative is
+P (s), normal to the hyperboloid. The other two frame vectors stay constant. The covariant
+derivatives therefore vanish. Congruence carries this proof to every edge.
+A scalar final effect is exactly a return of this polygon to I. The final normalized product is a
+unitary and the transported frame rotates by its conjugation, up to the orientation convention.
+             P
+In this case j τj = − log p.
+
+  The probability cost of a specified closed comparison transcript is bounded below in
+  negative logarithms by the perimeter of the shape loop. The remaining problem is to
+  bound rotation by that perimeter.
+
+How a Common World Gains a Direction   /   Working paper                    29 December 2026    41
+
+[[page 42]]
+DISTINCTIONS    /   SHARED RECORDS                                              37   TRANSPORT
+
+The sharp price of returning rotated
+Theorem 8.       In the model of §35 the supremal success probability for a principal angle θ
+in radians is
+                                                   √
+                                   psup (θ) = exp[− θ2 + 4πθ].                              (9)
+
+Proof. Let the shape polygon have perimeter L. Split at repeated visits to the start if needed.
+Triangulate each piece as a fan from that vertex. The loop transport is a product of triangular
+transports, since each internal radial path cancels its reverse. Each triangle lies in a totally
+geodesic hyperbolic plane. The normal is parallel and the rotation angle is the triangle area
+by Gauss–Bonnet. Principal rotation angles obey the triangle inequality in SO(3), so θ ≤ S,
+the sum of these unsigned areas.
+Develop the fan into a single hyperbolic plane. Keep each radial length, and place successive
+rays by adding each nonnegative angle at the fan vertex in the same sense. The developed
+boundary is a closed, possibly crossing polygon of perimeter L. Its signed area equals S by
+cancellation of the radial edges, also for overlapping triangles.
+For a simple loop of length l the hyperbolic isoperimetric inequality gives area at most f (l) =
+√
+  4π 2 + l2 − 2π. For a crossing polygon split at crossings into simple loops. The signed
+areas add and f is superadditive by convexity and f (0) = 0. Degenerate crossings follow by
+perturbing the vertices and continuity of signed area. Hence S ≤ f (L). Rearranging and
+using §36 gives
+                                                 √
+                                   − log p ≥ L ≥ θ2 + 4πθ.
+For sharpness take planar regular polygons enclosing area θ and tending to a circle through
+I. The plane and orientation choose the rotation axis and sense. Saturate each filter. Section
+38 computes their limiting perimeters explicitly.                                            □
+
+How a Common World Gains a Direction   /   Working paper                 29 December 2026    42
+
+[[page 43]]
+DISTINCTIONS      /   SHARED RECORDS                                                            38   TRANSPORT
+
+What the bound looks like in a device
+The right triangle from the center to a vertex and an edge midpoint gives the side length of
+a regular hyperbolic n-gon of area θ,
+
+                               cos(π/n)                             √
+           ln = 2 arcosh                      , n ≥ 4,     nln −→ θ2 + 4πθ.
+                           cos((π + θ/2)/n)
+
+Indeed its interior angle before halving is π − (2π + θ)/n by the angle defect. Apply the
+hyperbolic cosine rule for angles. The limit follows by expanding cosine and hyperbolic cosine
+to second order.
+
+                              Rotation         4 filters   32 filters   Supremum
+                              30◦           0.048466       0.072589      0.072949
+                              90◦           0.003082       0.008877      0.008983
+                              180◦          0.000056       0.000867      0.000890
+
+What is observable
+Prepare noncommuting inputs, retain exactly the chosen transcript, and measure survival and
+the final rotation of the accepted states. A measured probability above (9) would exclude
+the joint hypotheses of single-branch efficient reciprocal filters, correct calibration and no
+additional rotations. The calculation in loops.py constructs the positive matrices themselves
+and checks their product, through 512 sides.
+The curvature in this derivation is the intrinsic curvature of normalized positive shapes. The ambient space of ef-
+fects has a flat indefinite form. A material reference returned with a net rotation can reveal shape curvature even
+when no gravitational field exists.
+
+How a Common World Gains a Direction       /    Working paper                          29 December 2026         43
+
+[[page 44]]
+DISTINCTIONS    /   SHARED RECORDS                                                    39   GRAVITY
+
+A direct obstruction to gravity
+No lattice was needed for the causal diamond or for an observable rotation. Can we
+get a curved spacetime simply by giving every observer its own copy of the diamond?
+Compatibility obstruction. Suppose an event manifold admits charts onto open sets in
+the four-dimensional effect coordinates of §31, with physical future cones equal to the refine-
+ment cones in every chart. Then any compatible smooth Lorentz metric is locally conformally
+flat. If changes of chart also preserve local probabilistic mixtures, the charts define a flat affine
+structure with Lorentz similarities as linear parts.
+Proof. At each point the metric and J have identical null directions. Comparing (1, n) and
+(1, −n) as in §27 makes the metric a positive function times J in each chart. Thus its Weyl
+curvature vanishes. A mixture-preserving change of chart is affine locally by preservation of
+line segments with their parameters. Its derivative preserves the cone in both directions, so
+it is a positive scale times a Lorentz transformation. These constant derivatives give the flat
+affine connection.                                                                            □
+
+Two independent problems
+First, the full effect diamond need not be a single realized history. Sharp projections onto
+two different nonorthogonal rays cannot be simultaneous marginals of a common measure-
+ment. Indeed a joint yes-yes effect would have to be below both and hence zero. Their sum
+would have to be below I, which it is not. Even full-rank versions sufficiently close to those
+projections remain incompatible by compactness of joint effects.
+Second, even granting an identification with charts, only a restricted class of curved metrics
+passes the theorem. A generic vacuum gravitational field with nonzero Weyl curvature cannot
+arise from these order charts.
+
+  A viable transfer can put comparison cones in individual tangent spaces. It must then
+  derive how those spaces are identified along actual paths. An identification preserving all
+  orders on open neighborhoods is already too rigid.
+
+How a Common World Gains a Direction   /   Working paper                    29 December 2026     44
+
+[[page 45]]
+DISTINCTIONS      /   SHARED RECORDS                                                               40    GRAVITY
+
+What a common history can afford
+If several efficient branches are genuinely exclusive outcomes of the same experiment, their
+             P
+effects obey j Ej ≤ I. With Ej = e−τj (cosh rj I + sinh rj nj · σ) this says exactly
+
+                               X                      X
+                                    e−τj cosh rj +          e−τj sinh rj nj ≤ 1.                             (10)
+                                j                       j
+
+This is the largest eigenvalue of the sum. In the unrestricted instrument model the test is
+sufficient too. Take positive square roots and add the complementary square root, allowing
+a singular remainder. If every outcome must be invertible the remainder must be definite or
+zero. This does not assert that a specified fixed device realizes that instrument.
+
+Sharing competes with displacement
+At a common budget τj ≤ T , at most eT / cosh r exclusive records can all have displacement
+at least r. The bound is attained at equality of the scalar equation with balanced directions,
+for example antipodal pairs. If every direction is the same and every displacement is at least
+r, the bound strengthens to eT −r . A prefix-free family of histories of a single instrument obeys
+the same test by completing it with unreported leaves.
+
+A grid-free test for a proposed gravity model
+For each material clock, ask which declarations are exclusive, which are consecutive filters, and
+which are alternative experiments. Test (10) for the first, (8) for the second and measurement
+compatibility before combining the third. Compare two histories with equal final effect using
+§36. They have equal determinant cost, but can return different transported frames.
+A count of alternative control settings is not a count of exclusive records. The full-rank choice E = I/2 repeated
+three times is possible as three questions and impossible as three exclusive answers. This distinction precedes any
+continuum limit.
+
+How a Common World Gains a Direction       /   Working paper                           29 December 2026         45
+
+[[page 46]]
+DISTINCTIONS    /   SHARED RECORDS                                            41   CALIBRATION
+
+Can they discover a shared unit?
+Here is an independent count starting with only scalar readings. Each unordered pair of
+residents shares at most one unknown stimulus in an epoch. Each resident has an unknown
+positive gain and offset. Write the inverse calibration equations
+
+                                       ai rie + bi = aj rje + bj .
+
+Assume the decoder must work on an open family of interior stimulus values. Fix the common
+affine freedom by one reference chart. In true units the variation of the calibration at vertex
+i is an affine function of the true shared value ze . Thus, up to invertible coordinate changes
+at the sites, the reduced coefficient matrix is
+
+                                           [ B, diag(z)B ]
+
+with B the oriented edge-by-vertex incidence matrix after deleting the reference column.
+Identification. Generic recovery requires and suffices that two edge-disjoint spanning trees
+survive. In particular it needs at least 2n − 2 comparisons for n residents.
+Proof. Expand a full square minor along the first block of columns. Each term selects a set
+of n − 1 rows for each block and carries a distinct monomial from the second. A reduced
+incidence determinant is ±1 for a tree, by leaf removal, and zero for a disconnected edge set.
+Thus some full minor is a nonzero polynomial exactly under the stated condition.            □
+
+The additional cost of a refutable agreement
+At exactly 2n − 2 independent rows, every sufficiently small perturbation of the transcript fits
+by continuous inversion, with gains positive and stimuli interior. There is no local residual to
+contradict the proposed shared scalar. Such a test needs at least one more row. Correcting
+one corrupted encounter requires full rank after any two row deletions, hence at least 2n
+rows. Otherwise two nearby calibrations can agree on the surviving rows. Splice one missing
+comparison from each to see the ambiguity. Conversely two fits with one bad row each agree
+on enough common rows to be identical.
+
+How a Common World Gains a Direction   /   Working paper                 29 December 2026    46
+
+[[page 47]]
+DISTINCTIONS    /   SHARED RECORDS                                               42   CALIBRATION
+
+Two private draws beat one
+Let each site have a private Bernoulli source with unknown bias pi . Can one common rule
+generate sufficiently diverse stimuli?
+With one independent draw per endpoint any symmetric randomized binary comparison has
+mean
+                             zij = A + B(pi + pj ) + Cpi pj .
+For C = 0, B 6= 0, the local affine corrections fi (t) = pi (t − A)/B − p2i agree at each shared
+zij , giving the common value pi pj . If C 6= 0, set qi = pi + B/C, a = A − B 2 /C. Then
+zij = a + Cqi qj and fi (t) = (t − a)/qi + Cqi gives C(qi + qj ). A zero qi lets that chart alone
+vary by t − a. Degenerate constant stimuli fail directly. The corrections, with a common
+affine part removed, give a nonglobal ambiguity for differing biases.
+Now take two independent draws at each endpoint. Ask whether both local pairs agree
+internally and are opposite to one another. Its mean is
+
+                                 zij = p2i (1 − pj )2 + p2j (1 − pi )2 .
+
+At p = (1, 2, 4, 7, 10)/11 every one of the 45 eight-row determinants on five residents is nonzero.
+The smallest absolute value is 13993876224/1114 , checked exactly by rational elimination. All
+minors remain nonzero almost surely for independent biases with densities. This supplies
+excitation. The decoder must still allow unknown stimuli.
+
+Where the dimension jump comes from
+A simple encounter graph first admits identification at four sites and a refutable or single-
+error-correctable calibration at five. The four-site witness is in the audit. Later independent
+additive drifts act by ti − tj , of rank n − 1 on a connected graph. Minimal nominal and
+correcting designs thus require three and four drift directions. This count changes with
+multiple stimuli per pair, prior calibration, or simultaneous gain drift.
+
+How a Common World Gains a Direction   /   Working paper                   29 December 2026     47
+
+[[page 48]]
+DISTINCTIONS      /   SHARED RECORDS                                                                  43    CHECKS
+
+A numerical check of formation
+We perturbed the six profiles in §14 with independent normal coordinate errors of standard
+deviation 0.002. All fifteen unordered pairs started at equal weight. The long-pair updates
+were determined by the distance threshold alone. Traffic was integrated in log coordinates
+with the common normalization removed.
+            Largest active squared-length error                             Share of traffic per pair
+
+  10−3                                                   0.12
+
+                                                         0.10
+  10−4
+                                                         0.08
+  10−5                                                               9 retained
+                                                         0.06        6 discarded
+  10−6
+                                                         0.04
+  10−7                                                   0.02
+
+  10−8                                                   0.00
+     10−2     10−1     100     101      102    103          10−2     10−1      100     101      102        103
+                        Relaxation time                                         Relaxation time
+
+First of twelve fixed-seed runs. The initial maximum long-pair squared-length error was about 0.00372, falling to
+1.29 · 10−8 or less by time 5000. Final long weights ranged from 0.1074 to 0.1164 in this run. The slow variation
+of the last constraints is visible after the short contacts have almost disappeared.
+
+What was checked
+All twelve runs retained nine long pairs, dropped six short ones to negligible mass, passed
+the four-dimensional demand test and admitted the positive qubit construction on the nine
+retained pairs after rescaling. The exact symmetric configuration has minimum eigenvalue of
+Hi − I about 0.06225.
+
+What was supplied
+The exploration stage has four response coordinates and extra access for testing unused pairs.
+At finite times all strengths are positive. One normalized three-direction resident with a fixed
+output map cannot serve all fifteen pairs. The physical construction applies to the limiting
+cross-role service. A threshold that admits only long pairs to the operating service separates
+the stages, while still requiring an exploratory controller.
+
+How a Common World Gains a Direction      /   Working paper                             29 December 2026         48
+
+[[page 49]]
+DISTINCTIONS    /   SHARED RECORDS                                                  44   SYNTHESIS
+
+How far the implication really goes
+A consistent joint model
+Use the normalized qubit memory of §15 for the replacement service and the repeated instru-
+ment of §19 for predictions. Its history states and word effects span four by the measured
+table. The unconditioned Bloch update is (x, y, z) 7→ (z, r0 x, r0 y), whose cube is r02 I on trace-
+less coordinates. Thus the stream mixes. Each letter is continuously undoable on the positive
+cone. The tests of §§24–28 all apply. Sections 31–33 require additional interventions, which
+the controlled extension of §32 supplies.
+
+The bridge that must be checked in any new model
+After normalizing for occurrence, does the same carrier mediate the two replacement services
+and exhaust future predictions? If it does, the substitution theorem fixes its affine dimension
+at three, the predictive theorem fixes its common joint rank at four, and undoability with
+forgetting fixes the cone. A direct test is a rank-three affine history table together with the
+absence of any later test distinguishing states identified by the carrier. The second part is a
+closure requirement. A finite table alone cannot guarantee it.
+
+Four different claims
+A fourth independent response is an algebraic fact. The positivity of responses on contin-
+uations supplies an order. A physical speed limit requires that actual interventions respect
+that order. A gravity law must specify which events are accessible to which observers and
+how changes in their records alter subsequent transport. Only the first two follow in the
+mathematical models without introducing a spacetime.
+
+  A shared world becomes more demanding when a dispute must remain decidable after
+  replacements. The record must preserve enough of the missing opportunities and the
+  independent contributions to let later readers resolve that dispute. Nothing here forces
+  an arbitrary interaction space to support even the first reader.
+
+How a Common World Gains a Direction   /   Working paper                    29 December 2026     49
+
+[[page 50]]
+DISTINCTIONS      /   SHARED RECORDS                                                            45   SOURCES
+
+Sources and proof dependencies
+Earlier work in this program
+What a Closed Observer Must Carry, §§11–26, motivates the load and active contact question-
+s. Which Distinctions Survive, §§2–12, supplies the weak physical price under its specified
+scaling. The Physics of Forgetting and Why Three Directions pursue a different route to
+local dimension through memory and interaction. The current count does not import their
+three-dimensional conclusion. Can Gravity Evolve? and Gravity to the Branches motivate
+the tests on transport and physical implementation. This response makes no change to their
+field equations.
+
+Predictive models and optimization
+The residual representation belongs to the observable-operator tradition. See Jaeger, Ob-
+servable Operator Models for Discrete Stochastic Time Series, and Monràs and Winter on
+completely positive realization. The cost duality is elementary convex optimization, related
+to multi-commodity flow dynamics. Section 17 invokes the classical diameter theorem, for
+which see Swanepoel’s proof. Orthogonal circle constructions are familiar from unit distances
+and diameters.
+
+Cones, groups and measurements
+See Knapp, Lie Groups Beyond an Introduction, especially the structure theory and Cartan
+decomposition. Section 26 gives the reduction to the compact real form. For prior uses of
+Lorentz geometry in quantum effects and reference frames see Busch and Schmidt, Verstraete,
+Dehaene and De Moor, and Höhn and Müller. For weak operations and purification see
+Oreshkov and Brun and Maassen and Kümmerer.
+These references ground established ingredients and neighboring results. The particular operational implications
+and combinations are proved here for review. No literature priority claim is intended.
+
+How a Common World Gains a Direction      /   Working paper                          29 December 2026        50
+
+[[page 51]]
+DISTINCTIONS     /   SHARED RECORDS                                                           46    AUDIT
+
+Transport references and replay
+For boosts and rotation by parallel transport see Rhodes and Semon, Relativistic velocity
+space, Wigner rotation and Thomas precession. Section 37 uses Gauss–Bonnet and the clas-
+sical hyperbolic isoperimetric inequality for simple loops. See also Choe and Gulliver on the
+sharp isoperimetric inequality in hyperbolic space. The polygon argument explains why the
+planar bound is sufficient even for the nonplanar filter protocol.
+
+What is in the archive
+records.py enumerates word windows, checks probabilities against the Kraus model, check-
+s the minimax and dual certificates and verifies the commutator with rational arithmetic.
+formation.py checks local rank, the price perturbation identity, the full feedback example
+and the normalized input construction.
+loops.py forms products of actual positive filters on geodesic polygons and checks the pre-
+dicted unitaries by angle and the total success probabilities. It checks all four-letter words
+through length six at three strengths. affine_audit.py verifies the finite calibration wit-
+nesses with exact fractions.
+figures.py redraws the diagrams. The archive also contains the manuscript source, an
+interactive lab, the branch note and a replay log. The lab separates the carrier restrictions,
+the statistical question and the possible frame change. Its controls are experiments with the
+formulas.
+
+Unresolved physical issue
+The proof of §27 uses connected undoability in the minimal predictive space. The local
+construction of §14 needs calibrated plastic responses. The transport theorem prices only a
+specified outcome branch. A closed dynamics generating all of those capabilities and paying
+the full cost of its own controls has yet to be exhibited.
+Research draft, 29 December 2026. The analytic arguments need independent review. Floating-point replay
+checks implementations and examples. Exact finite computations and formal theorem-prover certificates have
+different scopes. No Lean verification of this manuscript is claimed.
+
+How a Common World Gains a Direction    /   Working paper                        29 December 2026      51

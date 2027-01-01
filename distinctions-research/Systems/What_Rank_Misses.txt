@@ -1,0 +1,399 @@
+[[page 1]]
+DISTINCTIONS           /   50D                                                            28 DEC 2026
+
+What rank misses about an audit
+Two collections of responses have the same number of independent
+features at every polynomial degree. How different can the bills for
+detecting a hidden change be?
+
+  Two collections with 37 profiles each
+  Exact price to detect every nonidentity permutation of the profiles.
+
+           Table                   Ranks                Parity tests             Quadratic
+
+             I                   1, 9, 37                   64                       36
+
+             II                  1, 9, 37                   65                       36
+
+              The ranks are those of the constant, affine and quadratic feature spaces.
+
+A negative answer to the rank question
+The one-test difference in the example grows into an unbounded factor on larger
+tables. The cost depends on which tests can be assembled and used in sequence.
+
+When a new measurement is worth building
+A shared set of products can enable the cheapest possible audit. Building those
+products independently at every site can require substantially more hardware.
+
+MATHEMATICS / WORKING PROOFS                                                       The cost of an audit
+
+[[page 2]]
+DISTINCTIONS       /   50D                                                     The cost of an audit
+
+What rank misses about the cost of a test
+A learner wants to check whether an old set of relationships still holds. It knows all the
+answers that a successful check would return. Its problem is to design enough checks to rule
+out every hidden rearrangement. How much can it infer about the price of doing so from
+the dimensions of the spaces of possible tests?
+Two tables of responses can have exactly the same dimensions at every polynomial
+degree, while the ratio of their optimal audit costs grows without bound. For one
+table a linear number of parity tests suffices. For the other almost every site needs at least
+about log2 log2 n tests, where n is the number of sites. A change in the physical instrument
+makes their optimal bills identical.
+This answers the question left in Distinctions 49H §10 and the accompanying research notes.
+We give a small finite counterexample, then prove the unbounded separation. All logarithms
+are to base two.
+
+1. The cost of ruling out unseen changes
+Let S ⊆ {0, 1}d consist of n distinct old response profiles over d contexts. Name the sites by
+their old profiles. The new profile of site x is π(x) for an unknown permutation of S. Every
+context remains available. A probe selects a single site and returns a Boolean function of its
+current profile. At degree k every polynomial of degree at most k over the binary field is
+available at unit cost. We use the multilinear convention yi2 = yi . At k = 1 we have parity
+tests with optional complementation.
+Write Ck (S) for the minimum worst-case number of probes to distinguish identity from
+every nonidentity permutation without error. The test designer sees the old table. Only
+observations are charged. Implementing a polynomial as a single physical test is a resource
+assumption.
+
+Elimination and the observable obstruction
+Follow an adaptive audit along the path on which the old table is correct. Draw an arrow
+x → y for x ̸= y if all the tests applied at x would also pass on y. Any directed cycle specifies
+an undetected change by sending each site to its successor. Conversely every undetected
+nonidentity permutation contains such a cycle. This remains true with adaptive tests since
+every passing transcript reproduces the old path.
+Consequently a successful audit admits an ordering x1 , . . . , xn in which each site’s tests
+separate that site from all later sites. Repeatedly remove a site with no outgoing arrow
+among those remaining. Conversely any such order and separating tests suffice. The old
+path can be used as a fixed list, stopping at the first discrepancy. Randomization with
+certainty cannot help since almost every tape succeeds on all finitely many permutations
+simultaneously.
+For x ∈ T ⊆ S let ck (x, T ) denote the fewest tests separating x from T \ {x}. Thus
+
+28 December 2026   /   Working proofs                                                            2
+
+[[page 3]]
+DISTINCTIONS       /     50D                                                               The cost of an audit
+
+                       Ck (T ) = min{ck (x, T ) + Ck (T \ {x})},             Ck (∅) = 0.                   (1)
+                                x∈T
+
+At k = 1 the answer set of the tests at x is an affine subspace through x. Hence c1 (x, T ) is
+the minimum codimension of such a subspace intersecting T only at x.
+
+The rank lower bound
+Write hS (j) for the binary rank of the table of all monomials of degree at most j evaluated
+on S. If site x uses cx probes on the old path, the polynomial
+
+                                Px (y) =                   (1 + f (y) + f (x))
+                                               Y
+
+                                           f tested at x
+
+has degree at most kcx . Its evaluations are one at x and zero on all later sites. These
+evaluation rows are independent by triangularity. Thus at most hS (kt) sites use at most t
+tests. Summing counts of sites with cx > t gives
+
+                                 Ck (S) ≥ Lk (S) =               (n − hS (kt)).                            (2)
+                                                           X
+
+                                                           t≥0
+
+If the supports of S are closed under taking subsets, the bound is exact. Monomials
+indexed by absent supports vanish. Those indexed by present supports are independent by
+triangularity in size order. At each site group its old one positions into sets of at most k
+and test the conjunction in each group. Passing all tests preserves every old one, hence the
+table by conservation of their total. The number of groups sums to (2).
+For arbitrary S the subtlety is that the polynomial Px has to factor into inexpensive tests
+that can all pass at x. The span used in (2) forgets this requirement.
+
+2. The first extra measurement
+Take d = 8 and n = 37. The easy table contains all words of weight at most two. The
+second contains the following words, written as unsigned integers with the low bit in the
+first position.
+
+              6, 9, 10, 15, 30, 32, 38, 53, 61, 67, 76, 79, 83, 85, 88, 92, 117, 124, 129,
+     131, 139, 147, 152, 154, 170, 178, 188, 189, 204, 205, 207, 215, 218, 228, 234, 246, 248.
+
+Both tables have ranks 1, 9, 37, 37, . . .. Direct elimination over the binary field verifies this.
+The parity lower bound is 36 + 28 = 64. The easy table attains it.
+On the second table, every two independent parity tests have all four possible
+outcomes represented at least twice. There are 4(255)(254)/6 = 43,180 distinct
+codimension-two affine subspaces, counting each pair of independent linear forms modulo
+its six ordered bases. The included check counts their intersections with the second table.
+
+28 December 2026   /     Working proofs                                                                      3
+
+[[page 4]]
+DISTINCTIONS       /   50D                                                         The cost of an audit
+
+The smallest intersection has size two, attained 35 times. One or two tests cannot begin
+elimination. At least one site must therefore pay three or more. Its contribution to the
+t = 2 term is an extra unit above (2).
+A matching audit begins at site 79 with parities having masks 1, 2 and 197. It continues for
+27 sites with two tests apiece, then uses one test at each of eight sites and none at the last.
+The check prints the full ordered list and independently validates separation from all later
+sites. Thus the exact price is 3 + 54 + 8 = 65.
+A single quadratic test can implement the indicator of any one site on either table, since the
+second rank is full at degree two. In that instrument both prices equal 36.
+
+3. Why a long sequence of inexpensive tests must leave a trace
+We now prove a lower bound using a different property of the old profiles. Define the largest
+absolute bias of a nonconstant parity on the ambient cube by
+
+                        β = max n−1           χa (x) ,        χa (x) = (−1)a·x .
+                                        X
+                              a̸=0
+                                        x∈S
+
+Let δt n be the maximum length of a list of distinct points from S in which every point can
+be separated from all later members by at most t parities. The list may omit arbitrary
+points, so δ0 = 1/n. For any audit the subsequence of sites paying at most t is such a list.
+Theorem 1. With η = max{β, 1/n},
+
+                                                          t
+                                         δt ≤ 6 · 4t η 1/2 .                                       (3)
+
+In particular, for every fixed b > 0, if β ≤ n−b then for every fixed 0 < ϵ < 1 all but o(n)
+sites in any exact parity audit require more than ⌊(1 − ϵ) log log n⌋ tests.
+Proof. We start with a bound on the number of parities that strongly favor one answer
+on a subset T of mass α = |T |/n. Let M count the distinct nonzero a with |ET χa | ≥ 2−t ,
+for uniform expectation on T . Choose a sign for each such character making its average
+positive and sum the signed characters into g. On all of S, Cauchy–Schwarz and the identity
+χa χb = χa+b give
+
+                       (αM 2−t )2 ≤ (ES 1T g)2 ≤ α ES g 2 ≤ α(M + βM 2 ).
+
+Hence M ≤ 2 · 4t /α whenever β ≤ α/(2 · 4t ).
+For t ≥ 1 take a longest list and write δ = δt . We may assume its length is at least two. Let
+T be its last half rounded up, so α ≥ δ/2. The first part has size at least δn/3.
+For each x in the first part choose independent parity constraints separating it from all
+later points. Let Ux be the span of their masks, with dimension r ≤ t. The indicator of
+agreement with x is
+
+28 December 2026   /   Working proofs                                                                4
+
+[[page 5]]
+DISTINCTIONS       /   50D                                                      The cost of an audit
+
+                                        2−r          χa (x)χa (y).
+                                              X
+
+                                              a∈Ux
+
+It vanishes identically on T . The constant term in the sum is one, so at least one nonzero
+mask in the span satisfies |ET χa | ≥ 1/(2r − 1) ≥ 2−t . This is the trace left by each short
+test.
+If δ ≥ 4 · 4t β then M ≤ 4 · 4t /δ. By grouping the first part by one such mask and its sign
+at the tested site, at least δn/(6M ) members share both. On this subsequence put the
+common mask first in a basis of each member’s constraints. Its answer is constant on the
+whole subsequence, so drop it. The remaining t − 1 tests still separate each member from
+all later ones in the subsequence. Thus
+
+                                                         δ2
+                                          δt−1 ≥               .
+                                                       24 · 4t
+Combining cases yields
+                                                            q
+                             δt ≤ max{1/n, 4 · 4 β,    t
+                                                              24 · 4t δt−1 }.
+
+Induction proves (3). At the stated t, the factor 4t grows at most polynomially in log n,
+           t                                             ϵ
+while η 1/2 decays at least as fast as 2− min{1,b}(log n) . The result follows. □
+The choice of subsequence matters. Showing that every site initially needs many tests would
+leave open whether the first few expensive measurements enable a cascade of cheap ones.
+Equation (3) bounds the size of every such cascade.
+
+4. Identical ranks and an unbounded separation
+Theorem 2. For integers a sufficiently large put d = 2a and n = ⌊a2 /16⌋. There are sets
+E, S of n profiles in d bits with
+                                                       
+                                                       1            j = 0,
+                                                       
+                                                       
+                                hE (j) = hS (j) =          d+1       j = 1,
+                                                       
+                                                                     j ≥ 2,
+                                                       
+                                                       n
+
+yet their optimal prices obey
+
+                                  C1 (E) = 2n − d − 2,
+                                  C1 (S) ≥ (1 − o(1))n log log n,                               (4)
+                                  C2 (E) = C2 (S) = n − 1.
+
+Proof. For E take the zero word, all unit vectors and any n − d − 1 words of weight two.
+This is the subset-closed case of §1. Full degree-two rank means any function on the table is
+
+28 December 2026   /   Working proofs                                                             5
+
+[[page 6]]
+DISTINCTIONS       /   50D                                                  The cost of an audit
+
+represented by a quadratic. Test for membership in the expected singleton at all but the
+last site. This attains the t = 0 term of (2).
+For S draw n independent uniform words in 2a bits. With probability tending to one every
+nonconstant parity has empirical bias at most n−1/6 . Indeed the average of n independent
+fair signs has two-sided tail at this threshold at most 2 exp(−n2/3 /2), by the exponential
+moment bound cosh u ≤ exp(u2 /2). There are fewer than 22a masks. This bias property
+forces full affine rank since a vanishing nontrivial affine form would give absolute bias one.
+It remains to show simultaneous full quadratic rank. In fact just the a2 products pairing a
+coordinate in the first half of the word with one in the second suffice. Write each sample as
+(ui , vi ). Any dependence among these sample rows would give some nonempty index set I
+with
+
+                                              ui vi⊤ = 0.
+                                        X
+
+                                        i∈I
+
+Fix I of size m. Form two independent uniform a × m matrices U, V whose columns are
+these words’ halves. Conditional on U having rank r, the probability of U V ⊤ = 0 is 2−ar
+since each row of V must lie in an (m − r)-dimensional space. The probability that U has
+rank r is at most
+                                         !
+                                        a −(a−r)(m−r)
+                                          2           .
+                                        r
+
+Choose r rows spanning the row space. The remaining rows have to lie in their span. For
+large a the binomial factor is at most ar ≤ 2ar/2 . Also
+
+                             (a − r)(m − r) + ar ≥ a min(a, m)/4
+
+by splitting at r = min(a, m)/2. Thus after summing over r the probability for this I is at
+most (a + 1)2−a min(a,m)/8 . For m ≤ a sum over at most nm index sets of each size. The
+                                                                                  2
+resulting geometric sum tends to zero. For m > a the sum is at most (a + 1)2n−a /8 , also
+vanishing.
+Full row rank ensures distinct samples. The simultaneous event therefore yields a set S as
+desired. Apply Theorem 1 to the parity audit. The lower estimate holds for each fixed ϵ > 0
+with coefficient approaching 1 − ϵ, hence in the form (4). □
+A universal upper bound is C1 (S) ≤ nm=2 ⌈log m⌉. At m remaining sites, ⌈log m⌉ inde-
+                                        P
+
+pendent uniform masks, each sampled from the whole ambient space, leave an expected
+(m − 1)2−⌈log m⌉ < 1 competitors at a chosen site. Some list isolates it. This leaves an open
+interval between log log n and log n for the cost per site of the hard family.
+
+28 December 2026   /   Working proofs                                                         6
+
+[[page 7]]
+DISTINCTIONS       /   50D                                                   The cost of an audit
+
+Certainty versus a fixed detection probability
+For any old table, choose a single uniform parity mask and test only the sites where the
+predicted answer is the less frequent bit. This costs at most ⌊n/2⌋ readings. For any
+fixed nonidentity permutation, choose one moved point. The parity separates it from its
+image with probability one half. On that event a discrepancy occurs in both bit classes by
+preservation of the number of ones. The audit therefore detects the change with probability
+at least one half. Independent repetitions reduce the miss probability to at most 2−q in q
+rounds.
+For fixed tolerated error, this is linear in n and optimal in order. On the unchanged path each
+query at one site can distinguish at most n − 1 transpositions. Averaging over a uniformly
+selected transposition forces at least pn/2 queries for worst-case detection probability p with
+no false alarms. The large separation in (4) concerns the endpoint of certainty.
+
+5. What would it cost to build the new test?
+Suppose we want the minimum possible n − 1 physical readings. In an elimination order
+this forces one test per site except the last. There are two distinct ways a learner could
+implement those tests. We count installed binary products. Affine combinations and routing
+are free in these comparisons. Each product operates on two affine forms of the original
+profile, and a test can sum such products and an affine form. Installation takes place before
+observation. The resulting circuit returns one bit from a single profile. Its internal inputs
+do not have to cross the measurement interface.
+Theorem 3. In (4) one can choose the hard tables so that the following hold simultaneously.
+
+• If each site builds a private test, achieving the n − 1 reading minimum costs Θ(nd)
+  installed products on S. It costs exactly n − d − 1 on E.
+• If a common set of products can be reused as functions at every site, both tables require
+  exactly n − d − 1 installed products.
+
+Proof of the shared bound. With b shared products, the space of possible answer
+functions on the table has rank at most 1 + d + b. A successful n − 1 reading audit needs n
+independent consistency indicators by §1. With at most one test per site, these indicators
+are affine combinations of the available functions. Thus b ≥ n − d − 1. Conversely extend
+the d + 1 affine generators to a basis of all functions on the table using quadratic monomials.
+This is possible by (4). Test singleton indicators using that basis.
+Private products could always be shared at no increase in their count. For E test the unique
+active pair by a product at each weight-two site, then test the corresponding coordinate at
+each weight-one site. This meets the lower bound. On any table of full quadratic rank the
+private count is at most d(n − 1), since every quadratic can be written as an affine function
+plus a sum of at most d products, grouping the terms by first coordinate.
+Proof of the private lower bound. Use the same random construction as in §4. Let
+
+                                               n
+
+                                        b0 =       .
+                                             1024d
+
+28 December 2026   /   Working proofs                                                          7
+
+[[page 8]]
+DISTINCTIONS       /   50D                                                     The cost of an audit
+
+There are at most 2(2b0 +1)(d+1) functions realizable by at most b0 products, by specifying
+their affine inputs and the final affine part. Any nonconstant quadratic takes each bit value
+on at least one quarter of the cube. Indeed if the quadratic has an actual degree-two term,
+fixing all other coordinates leaves its two variables with that term intact. The resulting
+four-entry table has odd weight. A nonconstant affine function is balanced.
+For one such function the probability that one of its two values occurs on fewer than n/8 of
+the samples is at most 2 exp(−n/32) by the bounded-average inequality. The union bound
+over the displayed count tends to zero since d = o(n). Thus we may choose S with this
+property as well as both rank and bias properties of §4.
+For the first ⌊n/16⌋ sites of an elimination order, fewer than n/16 profiles have been removed
+at the time of their test. A single function of the cheap kind leaves at least n/8 − n/16
+matches, counting the tested point. For large n this exceeds one. Each such site therefore
+needs more than b0 products in its individual test. The required count is Ω(n2 /d) = Ω(nd)
+for our choice of dimensions. □
+The cost difference depends on what can be shared. A reusable product here is a rule for
+taking a measurement, evaluated afresh on each new profile. No old answer is reused. If
+the only hardware exposes individual coordinates, evaluating a quadratic after purchasing
+its inputs does not implement the tariff of §5.
+
+A decision before the next change
+Suppose old profiles are restored between audits and a design can be reused for H audits.
+Price an installed product at λ > 0 in units of one reading. Compare two committed designs
+on the hard table. One uses parity alone and the other installs the complete shared basis.
+The latter is cheaper exactly when
+
+                              H C1 (S) − (n − 1) > λ(n − d − 1).
+
+For the 37-site witness this says 29H > 28λ. The easy table instead gives H > λ. At
+growing sizes the easy threshold stays at λ, while the hard table’s threshold divided by
+λ tends to zero. The comparison is between these two designs. It leaves open whether a
+smaller set of new functions could achieve a better intermediate price.
+
+6. How an observer can decide what to construct
+There is an explicit procedure under the assumptions above. Search the graph of compatible
+substitutions for a cycle. A site whose profile differs from its successor supplies an immediately
+useful experiment, by measuring a coordinate where they differ. The passing outcome deletes
+that edge. No deleted edge needs to be reconsidered. If repeated observation is costly,
+instead extend the current space of functions by products whose evaluations increase rank.
+When the quadratic rank is full, ordinary elimination supplies the n − d − 1 reusable products
+and the coefficients of every desired singleton test. This synthesis requires the old response
+table and the ability to implement the operations. It needs no forecast of which permutation
+is coming.
+
+28 December 2026   /   Working proofs                                                            8
+
+[[page 9]]
+DISTINCTIONS       /   50D                                               The cost of an audit
+
+The larger conceptual distinction is between describing alternatives and assembling an
+experiment that can eliminate them. A linear combination of several candidate tests may
+identify exactly the right question on paper. Whether it can be asked cheaply depends on
+the operations available before the observation crosses into the learner.
+
+Verification and open ends
+The companion script independently minimizes (1) for every nonempty subset of the three-
+bit cube. All 255 meet the rank lower bound. It checks the larger witness by complete
+affine-flat enumeration and an explicit upper certificate, synthesizes both bases and all
+72 singleton tests, and checks the rank exponent inequality on finite parameters. The
+asymptotic separation and construction costs follow from the proofs. Among the open cases
+are the sharp growth on random tables, the best intermediate number of installed products,
+and learning where to install them when even the reference table has to be acquired.
+
+28 December 2026   /   Working proofs                                                      9

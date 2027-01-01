@@ -1,0 +1,24 @@
+N=4 direct complex sparse check max norm discrepancy 5.4e-14
+N=8 direct complex sparse check max norm discrepancy 2e-13
+N=16 direct complex sparse check max norm discrepancy 7.8e-13
+Independent port checks 74912
+Both cut vs complete cycle checks passed
+verified traffic 48 48
+verified traffic 96 48
+verified traffic 144 48
+verified traffic 192 48
+verified scale 48 8
+verified scale 96 8
+verified scale 144 8
+verified growth 64 5
+verified growth 100 5
+verified growth 144 5
+verified phase 48 8
+verified phase 96 8
+verified distances 48 4
+verified distances 96 4
+verified distances 144 4
+verified strip 48 3
+verified strip 96 3
+verified strip 144 3
+Numerical replay matched 268 rows with absolute tolerance 1e-7 and relative 1e-10

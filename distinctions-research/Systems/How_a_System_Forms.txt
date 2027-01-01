@@ -1,0 +1,1103 @@
+[[page 1]]
+DISTINCTIONS         /   OBSERVER THEORY                                                                 OVERVIEW
+
+How a System Forms
+When does information held in the relationships among parts let them become a self-
+maintaining whole?
+Imagine a collection of devices, each of which can help rebuild another. Two devices have to agree
+on how to route a resource. Their connectors may be reversed. Nobody has a master diagram, and
+each of the original devices will soon be gone.
+Give the devices a short period in which they can compare their instruments. Then remove the
+comparisons and the entire apparatus that prepared them. What has to remain?
+        Fraction still active                                        Alignment among survivors
+ 1.00
+                                                               0.8                             0.742
+
+ 0.75                             Start at 0.28
+                                                               0.6
+ 0.50
+
+                                                               0.4                           Too few left to repair
+ 0.25
+
+                                  Start at 0.24
+                                                               0.2
+ 0.00
+        0        5         10       15         20                    0       5         10         15        20
+            Time in mean component lifetimes                             Time in mean component lifetimes
+
+Two solutions of the limiting equations, starting with every slot occupied. Alignment is the fraction in the majority
+orientation minus the fraction in the minority. Both populations improve their alignment. One runs out of parts
+first.
+
+  Main result. In a specified family of interactions, no calibration record says anything about
+  the individual polarity of any one part. Yet a record about how the parts fit together changes
+  typical survival from logarithmic to at least exponential in population size. We derive separate
+  thresholds for forming this organization and maintaining it.
+
+What is recovered
+From an anonymous table of transition rates one can recover the slots, their compatibility relations
+and the smallest exact state for predicting population size. Independently, a law about which
+distinctions disappear across cuts forces a particular geometry of interactions. A hidden relation in
+that geometry becomes the calibration signal in the population. After turnover the new hardware
+carries more joint information than crossed the initial recording channel. New measurements during
+repair supply the difference (p. 21).
+Research status. Proposed theorems with proofs, rational checks and finite calculations. No priority claim or for-
+mal verification. The model assumes elementary transitions, resources and a law of transmission. Its limits are as
+important as its conclusions.
+
+How a System Forms /        Working paper                                                   28 December 2026          1
+
+[[page 2]]
+DISTINCTIONS      /   OBSERVER THEORY                                                            01   THE CLAIM
+
+The result in one experiment
+The same local machinery can be capable of long survival and almost certain to fail
+when assembled without a common reference.
+There are N slots. An active part has a hidden polarity Ci = ±1 and a writable mark Mi = ±1.
+Its effective orientation is gi = Ci Mi . Only products of orientations affect cooperation. For n active
+parts define                     X
+                            S=        gi ,   x = n/N,       z = S/n (n > 0).
+                                  active
+
+The last two variables are for the analyst. No part reads either of them. Use z = 0 at n = 0. At
+n = 1 the last part can no longer rebuild any other. Write τ = inf{t : nt ≤ 1}.
+
+A quantitative instance
+An active part fails at rate one. An ordered pair attempts to use a vacant slot at rate 6/N 2 per triple.
+Aligned pairs succeed with probability 0.9, opposed pairs with probability 0.1. A new part inherits
+its first parent’s effective orientation with probability 0.9 by means of one relative comparison. No
+later training signal is provided.
+Combined theorem. Start full. There is a number zc satisfying
+
+                                           0.26039 < zc < 0.26046.
+
+Above this threshold by any fixed margin in |z(0)|, some b > 0 gives P(τ > ebN ) → 1. Below it by
+any fixed margin, P(τ ≤ K log N ) → 1 for some finite K. Every finite population eventually loses
+its repair capacity. These are statements about typical lives.
+
+What it takes to get there
+Each part supplies three noisy readings of its polarity in an unknown local frame. Calibration links
+occur independently with probability 2/N and reveal only relative frame signs. One record of ⌊rN ⌋
+bits must suffice to install the marks. The resulting critical rate obeys
+
+                                0.0960 < rc < 0.0962       bits per initial part.
+
+Above it some codes succeed with probability tending to one. Below it every permitted code fails
+with probability tending to one. The rate pays for a temporary record. There is still one physical
+mark on every operating part.
+Proof map. Pages 3--6 derive the distinctions and the experiment. Pages 7--12 prove the persistence and formation
+thresholds. Pages 13--16 price the initial record. Pages 17--18 generalize the result. Pages 19--25 cover checks,
+turnover, contact choice and precedents. Logarithms are natural except for bits. h2 denotes binary entropy in bits.
+
+How a System Forms /       Working paper                                                 28 December 2026        2
+
+[[page 3]]
+DISTINCTIONS       /   OBSERVER THEORY                                                       02    FOUNDATIONS
+
+What counts as a system?
+Start with alternatives and contacts. An observer is specified operationally by what
+can reach it, what it can change, and which consequences it can distinguish.
+Let Ω be a finite set of possible configurations. A test can be a question, an intervention followed by a
+reading, or a permitted adaptive sequence. Declare x ∼T y if the entire response laws agree for every
+test in T . This is a partition even when no probability law on preparations has been supplied. Given
+such a law, its entropy measures average information. The logarithm of its cardinality measures
+capacity.
+
+Two different constructions
+Internal state. Suppose contacts are grouped into move types. For a set A of moves, connect two
+configurations if an outside move joins them, forgetting direction only for this invariance test. The
+connected-component label qA is the finest state unchanged by outside moves. Indeed every invariant
+is constant along these paths. This construction uses the change a contact makes, independently of
+its rate.
+Predictive state. Given a current reading q and a family of stochastic commands, repeatedly split
+blocks by the transition probabilities into the current blocks, for every command. For a continuous-
+time generator use total rates into other blocks. The stable partition is the coarsest refinement of q
+with exact Markov updates for every starting state. Any such refinement must respect every split,
+by induction. Conversely the final transition sums define the updates. In general, preserving only
+observable trace laws can ask for less. Pages 5 and 8 prove minimality for trace laws directly.
+
+Where the system boundary enters
+Internal readouts need not jointly determine a whole. Write Y = (qA )A for the pooled readings of
+a partition of moves. A difference inside a fiber of Y is a candidate relation. Its physical relevance
+depends on which interactions expose it. For a random preparation X, H(X | Y ) measures the
+information hidden by the cut. An observer able to follow Y through time may recover some of it.
+
+  A criterion for self-representation. We ask whether an internal record carries information
+  about the apparatus’s own response relations, whether it contributes causally to operating them,
+  and whether their operation replenishes the carriers of that record. Each clause has a separate
+  test. This is a minimal functional criterion. It leaves reflective awareness entirely open.
+
+These definitions extend the program's response equivalence, joint commitment and repair tests. They presuppose
+some accessible distinctions. An unstructured finite set is invariant under all permutations and cannot single out a
+proper nonempty part.
+
+How a System Forms /       Working paper                                                  28 December 2026        3
+
+[[page 4]]
+DISTINCTIONS    /   OBSERVER THEORY                                            03   RECONSTRUCTION
+
+When missing information forces geometry
+Suppose every cut hides exactly one binary distinction, even after both sides pool
+everything they can identify internally. What arrangements could do that?
+Use a finite, connected, simple undirected jump support with at least two move types. Link opposite
+edges of each simple square and close transitively. Assume each class is a perfect matching and
+the induced flips commute. These are tests on an unlabelled graph. Choosing an origin identifies
+the states with a binary vector space V . Indeed the commuting involutions act transitively, and
+quotienting Fd2 by the stabilizer of the origin gives the identification. The d matchings act by
+distinct nonzero vectors vi spanning V .
+For A ⊆ [d] write VA = span{vi : i ∈ A}. Page 3 gives qA (x) = x + VAc . For a cut A|B, pooling the
+two labels misses
+                           k(A) = dim(VA ∩ VB ) = dim VA + dim VB − dim V
+                                                                                             T
+bits of capacity. Its fibers are cosets of that intersection. For a partition π the kernel is A∈π VAc .
+The pooled map is onto the product since changes in VA can set its own label freely without changing
+the others.
+Theorem 1. Within this class, k(A) = 1 for every nontrivial cut if and only if V = Fd2 /⟨1⟩ with
+the coordinate flips, up to isomorphism. For b blocks, precisely b − 1 bits are then missing.
+Proof. A singleton cut implies a dependence. Take a minimal dependent set D. If it is proper,
+choose 0 ̸= u ∈ VD ∩ VDc , then i ∈ D with vi ̸= u. Minimality gives VD\{i} = VD . Across the cut
+removing i from D, both u and vi lie in the intersection, a contradiction. Thus D is the full list
+and the sole nonzero binary relation uses all moves. Conversely every proper sublist is independent.
+Each block retains |A| − 1 bits, proving both counts.                                             □
+
+What can be found without a supplied cut
+For any binary quotient with shortest dependence of length at least five, a simple square uses two
+directions twice. Translating edges by the other directions links all edges of each type, proving the
+matching test works. If the kernel dimension is at least two, keep a basis and two extra moves. Each
+of their three nonzero relations falls entirely on one side of a random fair cut with probability at
+most 1/16. Otherwise both retained sides are independent and their spans intersect in dimension
+two. Adding back moves cannot reduce this. Thus at least 13/16 of random cuts witness a violation
+in that case.
+
+How a System Forms /    Working paper                                          28 December 2026      4
+
+[[page 5]]
+DISTINCTIONS       /   OBSERVER THEORY                                                            04   DYNAMICS
+
+When a history recovers a hidden relation
+A static cut describes what is missing now. Its dynamics can specify exactly what will
+eventually be learned.
+Let Q be a finite irreducible continuous-time generator with bidirectional support. A projection q
+is a graph covering here if every x over b has exactly one neighbor xc above each neighbor c of b,
+                                                     P
+and no other jumps. Set rx (c) = Q(x, xc ) and λx = c rx (c). The observation includes jump times.
+Each candidate initial state determines a unique lift of the entire observed path.
+Pair all x, y with qx = qy. Join (x, y) to (xc , yc ) for every permitted c. On each connected component
+D run those jumps at rates rx (c) and denote its unique stationary distribution by νD . For positive
+rates let
+                                                              X              X
+            d(u, v) = u log(u/v) − u + v,       JD (R) =           νD (x, y)   d(rx (c), R(y, yc )).
+                                                             (x,y)∈D             c
+
+Here R is any second generator on the same support.
+Theorem 2. Two initial states over one reading have the same future trace law exactly when
+JD (Q) = 0 on their paired component. From one unlimited trace the initial equivalence class is
+recoverable almost surely. For stationary starts under Q and R, the observed path relative entropy
+satisfies
+                                  1        q        q
+                             lim DKL (PQ,[0,T
+                            T →∞ T              ] ∥PR,[0,T ] ) = min
+                                                                  D
+                                                                     JD (R).
+
+If that minimum vanishes the two stationary trace laws agree at every duration.
+Proof. Along the true lift and a candidate lift, the log density ratio is the sum at jumps of
+log(rx (c)/R(y, yc )) minus the integrated difference of exit rates, plus an initial term. The finite-
+state ergodic theorem for visits and jump counts gives JD (R) per unit time. It vanishes exactly for
+equality of all the paired rates. Equal rates give identical path densities. A wrong positive-divergence
+lift loses exponentially in likelihood, proving recovery.
+Each stationary projected density sums over finitely many initial lifts. Every paired component
+projects onto every first state by path lifting. Thus the largest log term in each sum selects the
+minimum divergence, zero for the true model. Convergence holds in mean since normalized log
+ratios for T ≥ 1 are bounded by a constant times 1 + #jumps/T , with uniformly bounded second
+moments. When rates agree on D, its stationary chain couples the two stationary chains with
+identical reports.                                                                              □
+Take R to be stationary reversal to test playback direction. This zero-rate conclusion uses the covering hypothesis.
+A projection that erases jumps or merges their destinations needs a different argument.
+
+How a System Forms /       Working paper                                                  28 December 2026        5
+
+[[page 6]]
+DISTINCTIONS       /   OBSERVER THEORY                                                          05    CALIBRATION
+
+An invisible arrow and a readable bit
+One apparatus supplies both the impossibility result about time and the noisy mea-
+surements used to form the population.
+Use the six-flip space of Theorem 1. Split it into triples 123 and 456. Each triple reports its two
+internal signs. The pooled report hides one bit
+
+                                  C = χ(x) = (−1)x1 +x4 ,          g = [111000].
+
+The lifts are x and x + g. A single projected jump identifies the triple and which of its three moves
+fired, so this is a cover. For 0 < ϵ < 1 the forward rates are
+
+                  c1 (x) = 1 + ϵχ(x),        c4 (x) = 1 − ϵχ(x),         c2 = c3 = c5 = c6 = 1.
+
+Both incoming and outgoing totals are six. With uniform stationary law and even time-reversal
+parity, the reverse rates satisfy c†i (x) = ci (x + g), because moves 1 and 4 reverse χ. Translation by
+g preserves every pooled report. The pooled stationary film therefore has exactly the same law in
+both directions. The full process has positive path divergence per unit time 2ϵ log((1 + ϵ)/(1 − ϵ)),
+by summing the two changing rates.
+
+How to read the hidden bit
+Let A = +1 select the forward law and A = −1 its reversal. Use a uniform initial state. At the ℓth
+jump of type 1 or 4, record +1 for 1, −1 for 4, and multiply by (−1)ℓ−1 . With C denoting the initial
+sign, the resulting observations are
+
+                                   Bℓ = ACEℓ ,         P(Eℓ = 1) = (1 + ϵ)/2.
+
+The Eℓ are independent. The competing rates total two, all other rates are fixed, and exactly the
+counted jumps reverse χ. Thus the corrected signs exhaust the likelihood for AC. Taking L such
+jumps costs an expected 3L total jumps and mean time L/2.
+
+  If the direction is known, the empirical mean identifies C almost surely. If the direction is
+  unknown and fair, even the infinite film is independent of C. Two films sharing an unknown
+  direction can reveal Ci Cj . In this last case no one has to learn the direction.
+
+This uses a specified orientation convention. C can be the initial polarity held at the interface, or the terminal po-
+larity after compensating for the known factor (−1)L . The rate asymmetry is a property of path probabilities. In-
+terpreting it as heat requires an additional physical model.
+
+How a System Forms /        Working paper                                                  28 December 2026         6
+
+[[page 7]]
+DISTINCTIONS       /   OBSERVER THEORY                                                      06   THE POPULATION
+
+A rule that replaces its own carriers
+After calibration, the population has no controller, reference device, population
+counter or externally assigned score. The interaction law remains in force.
+Take N ≥ 3 slots. Each is vacant or carries (Ci , Mi ) ∈ {±1}2 . An active slot disappears at rate
+one, independently. Each ordered triple of distinct slots with i, j active and k vacant has an attempt
+clock of rate β/N 2 . On an attempt, a packet arrives at one of two ports X = ±1, equally likely.
+With fresh independent fair U and independent sign E of mean a ∈ (0, 1), the two local readings are
+
+                                         Yi = Ci U,        Yj = Cj U XE.
+
+              b = (Mi Yi )(Mj Yj ). A mismatch wastes the packet. A match consumes it to activate
+Route to port X
+k. Draw Ck fresh and fair. One relative contact with i writes
+
+                                   Mk = Mi (Ci Ck )F,          EF = η ∈ (0, 1),
+
+with fresh independent noise. The write requires the donor to be present. No state of a departed
+part or the calibration stage can be consulted. An incorrect write can itself be copied.
+
+The reduction
+Each reading alone is independent of X, even given the apparatus. Multiplication eliminates U , and
+the attempt succeeds exactly when gi gj E = 1. Its success probability is (1 + agi gj )/2. The new
+orientation is gi F . The absolute convention for g cancels from the dynamics up to global reversal.
+Aligned pairs rebuild the population more often and thereby propagate their orientation. There is
+no optimization step.
+
+The resource account
+The attempted flux is An = βn(n − 1)(N − n)/N 2 ≤ βn/4. Let Bt , Dt count births and losses
+through t ∧ τ . Then
+                                                               Z t∧τ
+                    nt∧τ = n0 + Bt − Dt , EBt = Ent∧τ − n0 + E       ns ds.
+                                                                                  0
+
+Every attempt spends one packet and requests two readings. Every birth spends one write and one
+relative contact. No more than N marks exist at once.
+Slots, contact clocks, packet supply, local multiplication and fabrication with noise are inputs. The active parts are
+simultaneously readers, donors and the stock from which future repairs can be made. The model pays in events. It
+has no model for fabricating the laws themselves or converting events to joules.
+
+How a System Forms /        Working paper                                                  28 December 2026         7
+
+[[page 8]]
+DISTINCTIONS      /   OBSERVER THEORY                                                   07   IDENTIFICATION
+
+Recovering the parts from anonymous rates
+Erase every slot name, sign and role. Keep only the instantaneous generator on all
+5N configurations. How much of the previous page is forced?
+
+Theorem 3. Within the stated family the generator determines the slots, the relative compatibility
+of their four active states, and the minimal exact predictor of the entire future population-count law.
+That predictor is (n, |S|).
+Proof. The empty configuration is the unique sink. Directed distance to it equals n, because each
+jump changes occupancy by one and a death path exists. Downward reachability therefore recovers
+a partial order. Its atoms are the one-slot states. Two distinct atoms have no common upper bound
+exactly when they are different values of the same slot. This partitions the atoms into groups of
+four. Each configuration is identified by its atoms below it.
+For two atoms of distinct slots, the total upward rate at their join is
+
+                                            β(N − 2)
+                                                     (1 + agi gj ).
+                                              N2
+The larger of the two values defines alignment. Two atoms in the same slot have the same effective
+orientation exactly when they have the same alignment with a fixed atom elsewhere. Thus the
+orientations are recovered up to common reversal. The two total rates determine β, a. The sign
+distribution of the added atom from an aligned pair also identifies η.
+Permutations, exchanges of microscopic labels having the same orientation, and global reversal
+preserve the count dynamics. Hence (n, |S|) suffices. For 2 ≤ n < N , summing over pairs gives the
+total birth intensity
+                                          β(N − n)   2
+                              b(n, S) =         2
+                                                    n − (1 + a)n + aS 2 .
+                                            2N
+Different magnitudes at fixed n give different immediate count laws. At n = N the first death is
+uniform. Immediately after it, E[(S ′ )2 ] = (1 − 2/N )S 2 + 1. The next birth intensity in expectation
+still distinguishes the magnitudes. At n ≤ 1 there is no choice.                                      □
+
+A sharp limit on interpretation
+The generator could also be made by a direct mechanism that accepts a pair with probability
+(1 + agi gj )/2 and draws the same newborn. Display independent dummy ports and readings. All
+slot trajectories are identical in law. Forcing the routing output to a fresh fair port changes the first
+machine’s acceptance to 1/2 but leaves the direct mechanism alone. This extra operation identifies
+causal use of the port.
+A full transition table is a strong experimental assumption. Labels C and M separately are not identifiable from
+that table. Nor is a unique preferred individual among the exchangeable slots. The reconstruction identifies the
+organization relevant to the explicitly specified observation.
+
+How a System Forms /      Working paper                                               28 December 2026        8
+
+[[page 9]]
+DISTINCTIONS    /   OBSERVER THEORY                                                   08   MAINTENANCE
+
+When every starting arrangement fails
+Work in the range 4 < β < 8. Blind routing cannot support long operation, but suffi-
+ciently accurate cooperation might.
+Let h = η(1 + a), k(x) = βx(1 − x)/2 and let L denote the generator. The exact moment identities
+for n ≥ 2 are
+
+              Ln = b − n,    LS = hk(x)(1 − 1/n) − 1 S,       LS 2 = 2SLS + b + n.
+
+Indeed the signed birth rate is the sum of ηgi (1 + agi gj )/2 times the common attempt rate over
+triples. Each parent occurs n − 1 times in either position at a given vacancy. Every accepted jump
+changes S by +1 or −1.
+Theorem 4. If βh < 8, then sup Eτ = O(log N ) over  √ all initial states, and this order is attained
+from full occupancy. If βh = 8, then log sup Eτ = O( N ).
+Proof. Put c = 1 − β/8 > 0, D = βa/2, C = 1 + β/4. When ρ = 1 − βh/8 > 0,
+
+                           Ln ≤ −cn + DS 2 /N,        LS 2 ≤ −2ρS 2 + Cn.
+
+For V = n + KS 2 /N choose 2Kρ > D. Then LV ≤ −cn/2 for large N . Since n ≤ V ≤ (1 + K)n,
+killing V at n = 1 gives an exponential tail bound P(τ > t) ≤ (1 + K)N e−ct/[2(1+K)] . Integrate its
+                                                       P
+minimum with one. The original parts alone take mean N    j=2 1/j to fall to one survivor.
+
+At equality thin all attempts by 1 − e for e = N −1/2 . Under the new law Q use VR = n + KS 2 /(eN )
+                                                                                   τ
+with 2K > D. The same argument gives LQ V ≤ −cn/2 for large N . Hence EQ 0 nt dt = O(N/e)
+uniformly. By Markov’s inequality, extinction of repair capacity by T = C0 N/e has probability at
+least 1/2 for large fixed C0 .
+For the full marked history stopped at τ ∧ T , the log likelihood under Q relative to the original law
+P adds log(1 − e) per attempt and integrates eAn . Its expectation is
+                                                               Z τ ∧T
+                    DKL (Q∥P ) = [(1 − e) log(1 − e) + e] EQ            An dt = O(eN ).
+                                                                0
+
+                                                                   √ (F )) ≤ DKL +log 2. Restarting
+For the extinction event F , binary data processing gives Q(F ) log(1/P
+this uniform bound on successive blocks yields EP τ ≤ T exp(O( N )).                              □
+
+How a System Forms /    Working paper                                              28 December 2026   9
+
+[[page 10]]
+DISTINCTIONS    /   OBSERVER THEORY                                                   09   FORMATION
+
+The second threshold
+Even if the rule can maintain a common orientation, the population may shrink faster
+than one can form.
+Take βh > 8 and retain 4 < β < 8. The limiting deterministic equations follow from page 9 by
+scaling (n, S) by N and then setting z = S/n. For x > 0,
+
+                    ẋ = x[k(x)(1 + az 2 ) − 1], ż = k(x)z(h − 1 − az 2 ).
+          p                                   p
+Write z∗ = (h − 1)/a ∈ (0, 1) and x± = (1 ± 1 − 8/(βh))/2. By symmetry take z(0) ≥ 0.
+Theorem 5. From x(0) = 1 there is exactly one zc ∈ (0, z∗ ) separating decay x → 0 below it from
+convergence to (x+ , z∗ ) above it. At equality the trajectory tends to (x− , z∗ ).
+                            Rt
+Proof. Use exposure u = 0 k(x(s)) ds and v = x − x2 /2. For positive times before extinction in
+exposure coordinates,
+            dz                      dv                                          √
+               = az(z∗2 − z 2 ),       = x(1 − x)(1 + az 2 ) − 2/β,     x=1−        1 − 2v.
+            du                      du
+The apparent singularity at v = 1/2 is harmless. The vector field points inward and is one-sided
+Lipschitz there since ∂v [x(1 − x)] ≤ 1. The first equation orders positive solutions strictly. Scalar
+comparison then orders their v trajectories, strictly at any positive common exposure time.
+At z = 0, x decays at least exponentially. Once x is sufficiently small the same conclusion holds
+uniformly in z. At z = z∗ the trajectory decreases to x+ since k(x)h = 1 at x± . Its equilibrium is
+locally attracting, with negative diagonal entries and zero lower-left entry in the Jacobian. These
+two basins are open by finite-time continuity. For larger z comparison also excludes decay.
+Every nondecaying solution stays away from zero and eventually from one, hence has unbounded
+exposure and z → z∗ . The scalar limiting drift for v vanishes only at x± . On any closed interval
+avoiding these roots its eventual sign is fixed and bounded away from zero. No interior point of such
+an interval can be a limit point, since crossings eventually have one direction only. Thus a single
+root is approached. Two ordered solutions cannot both approach x− , since near it the derivative
+of the v drift in v is positive and the larger z only increases that drift. Their gap would grow
+exponentially. Connectedness of the initial interval and the two open basins now give exactly one
+separating point.                                                                                  □
+
+How a System Forms /     Working paper                                        28 December 2026     10
+
+[[page 11]]
+DISTINCTIONS     /   OBSERVER THEORY                                         10   FINITE POPULATIONS
+
+Why the two time scales are real
+The differential equations only control finite intervals directly. Persistence over an
+exponentially long interval requires a separate argument.
+Theorem 6. Under Theorem 5, start full. Uniformly on |z(0)| ≥ zc + ∆ for any fixed ∆ > 0,
+P(τ > ebN ) → 1 for some b > 0. Uniformly on |z(0)| ≤ zc − ∆, P(τ ≤ K log N ) → 1 for some K. In
+                                      ′         ′
+the high regime the mean is between eb N and eB N for suitable positive constants.
+Proof. For Y = (n/N, S/N ) = (x, y) use the full process down to zero. Its drift differs uniformly by
+O(1/N ) from the Lipschitz polynomial field
+
+                        f (x, y) = β2 (1 − x)(x2 + ay 2 ) − x, (hk(x) − 1)y .
+
+Jumps of each coordinate are at most 1/N and the total jump rate is at most CN . On every fixed
+interval [0, T ] and for each d > 0, the probability of deviating by d from the solution with the same
+initial point is at most Cd e−cd N . To see this, compensate each coordinate. For its martingale M , the
+exponential compensator of θN M is at most CN T (e|θ| − 1 − |θ|). The exponential supermartingale
+maximal bound with small fixed positive and negative θ controls sup |M |. A union bound and
+Gronwall’s inequality give the claim.
+Around either attracting signed equilibrium choose a compact neighborhood with a smaller interior
+neighborhood into which the flow sends
+                                  R ∞ Jit   at some fixed time T . For instance the stable linearization
+                                         ⊤ s Js
+J gives a positive quadratic form 0 e e ds whose derivative is strictly negative off center in a
+small ellipsoid. The whole flow segment stays away from extinction. Compact initial sets above the
+threshold enter this neighborhood in uniformly bounded time by attraction and a finite subcover.
+Apply the finite-time estimate at entry and on each successive length-T block. A union bound over
+ebN blocks works for sufficiently small b.
+Below the threshold the flow reaches x ≤ d/2 uniformly in bounded time for arbitrarily small fixed
+d. With high probability the chain then has n ≤ dN . Up to 2dN , choose 2βd < 1. The birth rate is
+at most 2βd n. A linear birth–death process started at ⌈dN ⌉ with those per-capita rates dominates
+until escape. Its probability to hit ⌈2dN ⌉ is exponentially small by the biased walk ruin formula.
+Its mean size decays as ⌈dN ⌉e−(1−2βd)t .
+Finally each unit interval has probability at least e−βN (1 − e−1 )N of no potential triple attempts
+and all starting parts dying. This proves the upper bound and eventual failure.                   □
+
+How a System Forms /    Working paper                                          28 December 2026      11
+
+[[page 12]]
+DISTINCTIONS      /   OBSERVER THEORY                                                    11    INDIVIDUALITY
+
+What lasts when every part has gone?
+The object that survives is the ability to produce further compatible parts. The sign
+assigned to the whole is arbitrary.
+After settling into the long-lived regime, |z| is close to z∗ . Among actual pairs the signed mean of
+their relational agreement is
+                                        1     X             S2 − n
+                                                   gi gj =          .
+                                     n(n − 1)              n(n − 1)
+                                                  i̸=j
+
+Thus the excess probability of receiving a repair packet above 1/2 tends to az∗2 /2 near the attracting
+state. This operational definition of agreement has no privileged orientation and is directly estimable
+by success frequencies over short windows with many attempts.
+
+Turnover and a causal test
+Every original component has an independent rate-one lifetime. At t = 3 log N the probability
+any original component remains is at most N −2 . By the same block argument as page 11, above
+threshold the population is still near an attracting state at that time with high probability. The
+initial calibration equipment is gone, every original carrier is gone, and the relationship still affects
+births.
+Overwrite all live marks at that time by independent fair signs, leaving occupancy, polarities, packets
+and future laws unchanged. Conditional on the entire prior history the new |z| tends to zero in
+probability. At z = 0 the flow decays for every starting density. Compactness and the small-density
+comparison on page 11 imply loss of repair capacity within another O(log N ) with high probability.
+Simultaneously reversing every mark instead preserves all future count laws. These two interventions
+touch the same hardware.
+
+A representation can be physically distributed
+A common fair reversal randomizes the convention of any individual mark. The agreement test still
+succeeds. After calibration, any one part’s mark and isolated sensor reading carry no information
+about the next fair port by themselves. The joint product is useful because of the relationship
+between each mark and its own hardware, as compared with another part’s relationship.
+
+  What has been established. The system maintains an operational representation of relative
+  compatibility, including after complete turnover. It never needs to estimate S, predict the time
+  of its own failure, or possess a symbol for itself. A fixed contact law suffices. The causal
+  test distinguishes use of the relationship from mere persistence of the same outward population
+  statistics.
+
+This is one sense of individuality. The interaction roles and compatibility classes on page 8 are recoverable. A
+unique metaphysical boundary, the ancestry of a microscopic carrier, and transfer of arbitrary personal memories
+are different questions.
+
+How a System Forms /      Working paper                                              28 December 2026        12
+
+[[page 13]]
+DISTINCTIONS     /   OBSERVER THEORY                                        12    INITIAL INFORMATION
+
+How can the parts get started?
+Replace a prepared initial alignment by a finite experiment. All the absolute signs will
+remain inaccessible, even to a reader who keeps every observation.
+Start full with independent fair polarities Ci and independent fair local orientations Ai . At each slot
+use the stopped film of page 6. It gives L ≥ 1 independent noisy readings of Ui = Ai Ci with error
+probability (1 − ϵ)/2. The initial local reports use independent uniform lifts conditional on Ci . The
+direction Ai is fixed within this film. Use independent noise across sites.
+An independent graph G provides one temporary comparison Ai Aj on each edge. Its vertices have
+stable addresses during installation. No graph, comparison device or film remains in service. An
+encoder sees the full evidence. Before the N marks are written, it passes a fixed-width record of
+⌊rN ⌋ bits to a decoder. The unsigned graph is free to both. Codes and randomness independent
+of the experiment can be shared. The decoder produces the entire mark vector from these inputs
+alone.
+
+Exactly which distinctions can be calibrated?
+Fix a root in each connected component D from topology alone. Products along a path recover
+ai = Ai Aroot , independently of path. Conditional on all edge signs, the root signs RD remain
+independent fair signs. They stay fair after all films, since U is independent of A. Let
+                                                                                          !
+                                                                                    XL
+       T i = a i U i = RD C i , E[Ti | evidence] = Vi Wi ,     Wi = tanh atanh(ϵ)      Biℓ .
+                                                                                      ℓ=1
+
+Here Vi is a sign with fair independent tie breaking. The formula follows by adding the log likelihood
+ratios of the readings. Conditional on G, comparisons and the Wi , the Vi are independent fair signs.
+Conditional on all evidence, the Ti are independent of one another and of all RD .
+For distinct i, j the posterior mean of Ci Cj is Vi Vj Wi Wj in one component and zero across com-
+ponents. Positive expected ability to predict this relation therefore reconstructs the component
+partition even if only the experiments are specified. Every single Ci remains fair conditional on the
+entire evidence.
+
+  The symmetry is local to a component. Reversing the directions and polarities of every
+  member of one component changes no accessible law. Connecting two components removes one
+  independent ambiguity. It need never tell either group which absolute convention is correct.
+
+How a System Forms /    Working paper                                            28 December 2026    13
+
+[[page 14]]
+DISTINCTIONS    /   OBSERVER THEORY                                           13     THE PRICE OF ASSEMBLY
+
+How much alignment can one record buy?
+The decoder must fix a single physical arrangement before it knows which pairs will
+be used. A separate best answer for each pair would give an easier problem.
+Let W have the reliability distribution on page 13. For s ≥ 0 define
+
+                                                                  s log 2 + ϕ(t)
+                        ϕ(t) = E log cosh(tW ),      m(s) = inf                  .
+                                                              t>0        t
+This is a concave nondecreasing function of bits per site. It starts at zero and reaches EW at
+s = P(W > 0). In between it has parametric form
+
+                              m = ϕ′ (t),      s = [tϕ′ (t) − ϕ(t)]/ log 2.
+
+Indeed tϕ′ (t)−ϕ(t) increases from zero to P(W > 0) log 2 by differentiation and the large-t expansion
+of log cosh. For noiseless evidence m = 1 − 2D where 1 − h2 (D) = s on 0 ≤ D ≤ 1/2.
+Theorem 7. Suppose the largest component has size K with K/N → α > 0 in probability and
+the second largest is op (N ). The sharp initial absolute alignment is
+
+                                            Z(r) = αm(r/α).
+
+For every fixed positive margin, the probability of exceeding this by that margin tends to zero
+uniformly over all allowed codes. Some sequence of fixed codes attains convergence in probability to
+Z(r). If K/N → 0, even an unlimited record gives limiting alignment zero.
+Proof. Given all evidence and code randomness, the sum outside the largest component has con-
+                                          P
+ditional mean zero and variance at most D̸=Dmax |D|2 = op (N 2 ). This bound includes all com-
+ponents if K = op (N ). Inside the largest component the absolute sum differs by op (N ) from
+ P
+| i∈Dmax Mi Vi Wi | by conditional independence and variance at most K. The common root sign
+drops out.
+Condition now only on topology, comparisons, reliabilities and shared randomness. For each pos-
+                                                                    Q
+sible decoder vector the signed sum has moment generating function i cosh(tWi ) over the largest
+component. A two-sided union bound over the allowed vectors gives
+                                               !                                            !
+           X                                                               X
+  P max        Mi Vi Wi ≥ Ku G, links, W, coins ≤ 2 exp rN log 2 − tKu +      log cosh(tWi ) .
+      M
+            i                                                                           i
+
+For u > m(r/α) choose a fixed t making the normalized limit negative. The law of large numbers
+applies since topology is independent of the reliabilities. This proves the upper bound.
+
+How a System Forms /    Working paper                                                28 December 2026   14
+
+[[page 15]]
+DISTINCTIONS    /   OBSERVER THEORY                                               14   ATTAINABILITY
+
+Constructing the record and its boundary
+Completion of Theorem 7. Associate each record with an independent uniform sign vector on
+                                                   P
+the largest component. Choose the word maximizing i Mi Vi Wi . Use constant marks elsewhere.
+Conditional on the data, the summands for a random word are independent signed weights.
+For 0 < u < m(r/α) choose t > 0 so v = ϕ′ (t) > u and tv − ϕ(t) < (r/α) log 2. Under the law tilted
+         P
+by exp(t i Mi Vi Wi ), the sum divided by K concentrates at v by the empirical law of weights and
+variance at most 1/K. Untilting on [v − d, v + d] for small d > 0 gives each word probability at least
+
+                             (1 − o(1)) exp{−K[t(v + d) − ϕ(t) + o(1)]}
+
+of beating u. Choose d preserving both strict inequalities. Independent trials then succeed with
+probability tending to one. Averaging fixes a code for each size, and a diagonal choice lets u approach
+the limit. At r = 0 the upper bound suffices.                                                         □
+
+Several possible individuals
+If exactly J components have limiting positive fractions αj and the rest have negligible sum of
+squared fractions, the largest absolute alignment that can be guaranteed with probability tending
+to one is
+                                           max αj m(r/αj ).
+                                           j≤J
+
+Coding only the maximizing component attains this. Constant marks on other components con-
+tribute op (N ) because their initial polarities are iid fair. Conversely bound each component as if
+all bits were available to it. Conditional on the relative signs and the code, the independent root
+signs have probability at least 2−J of making the sum no larger in magnitude than the largest term.
+Choose each sign against the running sum. The negligible remainder cannot rescue a strict excess
+with high probability. This is a guarantee, not an upper bound on lucky alignments.
+
+What must be represented, regardless of the code
+                                                                                     P
+Write R for the record and D for the public topology and coins. Let z̄ = E|N −1 i Ci Mi |. Here
+C = (C1 , . . . , CN ). Append one sign choosing the better global convention. The mean error fraction
+for reproducing C becomes (1 − z̄)/2. By the entropy chain rule and concavity of binary entropy,
+
+                          I(C; R | D) ≥ N [1 − h2 ((1 − z̄)/2)] − 1    bits.
+
+Indeed the error vector and the extra sign reconstruct C given the record and D. Thus high-
+probability formation requires extensive joint information although I(Ci ; R | D) = 0 for every i.
+The same inequality holds with the installed vector in place of the record.
+
+How a System Forms /    Working paper                                          28 December 2026     15
+
+[[page 16]]
+DISTINCTIONS                           /   OBSERVER THEORY                                                 15    THE COMBINED LAW
+
+From a comparison to a lifetime
+The observations, the physical arrangement, and the later interactions now enter a
+single criterion.
+For independent comparison edges of probability c/N with fixed c > 0, the classical Erdős–Rényi
+component theorem gives α = 0 for c ≤ 1. Otherwise α is the unique positive solution of α = 1−e−cα
+and the second largest component has vanishing relative size [6]. Set Z = 0 at α = 0.
+
+  Theorem 8. Under the hypotheses of Theorems 5–7, if Z(r) > zc some permitted initialization
+  yields τ > ebN with high probability. If Z(r) < zc every permitted initialization yields τ ≤
+  K log N with high probability.
+
+Proof. In each case choose a positive margin smaller than half the gap. Apply Theorem 7 and then
+the uniform statement of Theorem 6 conditionally on the installed state. This proves both directions,
+including randomized encoders and decoders. At equality the argument gives no conclusion. A rare
+long life can still dominate a mean on the low side.                                               □
+When α EW > zc , the critical rate is
+                                                                  α
+                                                         rc =         sup {tzc /α − ϕ(t)} .
+                                                                log 2 t≥0
+
+If α EW < zc , no record can be sufficient. The bandwidth threshold depends on the population that
+must use the record. Changing the copy fidelity leaves every calibration experiment identical and
+can still eliminate persistence entirely.
+                              0.30                                       1 reading            3 readings           7 readings
+     Critical bits per part
+
+                              0.25
+
+                              0.20
+
+                              0.15
+                                                                          0.0961
+                              0.10
+
+                              0.05
+
+                              0.00
+                                 1.0             1.5            2.0                2.5                     3.0                  3.5
+                                                        Mean number of calibration links per part
+
+Numerical evaluation for β = 6, a = η = 0.8, ϵ = 0.6. The plot truncates prices above 0.33. At sufficiently
+low connectivity even unlimited storage is inadequate. At two expected links per site, three informative jumps cost
+about 0.0961 retained bits per site.
+
+A simple implementation at high bandwidth
+With one mark per site communicated, use path products on a spanning forest and write Mi = Vi .
+The largest component contributes αEW in absolute value. This needs local comparisons, a choice
+of roots and a traversal. The sharp lower-rate construction instead allows a central encoder and
+potentially exponential search and codebooks. The bound charges the record alone.
+
+How a System Forms /                          Working paper                                                28 December 2026           16
+
+[[page 17]]
+DISTINCTIONS    /   OBSERVER THEORY                                                    16   A GENERAL LAW
+
+Which other systems obey this logic?
+The binary example has a scalar alignment. In general the object one must preserve
+can be a whole distribution of relationships.
+Let Hi be iid evidence on a finite alphabet with law p. A common hidden frame G0 with finite
+law π is independent of the evidence. Conditional on H N and G0 = g, the apparatus states Xi are
+independent with laws Pg (x | Hi ). From H N a single rN -bit record must install marks M N . All
+                                                 b for the empirical distribution of (Xi , Mi ).
+alphabets are finite. Neither end knows g. Write L
+For a possible single-site rule K(m | h) define
+                               X
+             Lg (K)(x, m) =      p(h)Pg (x | h)K(m | h),            Ar = {K : Ip (H; M ) ≤ r},
+                              h
+
+where information is in bits. Let B be an open set of composition laws that can sustain operation
+and PN∗ the greatest probability of installing a composition in B.
+Theorem 9. For r > 0,
+                                        X
+                            sup                   πg ≤ lim inf PN∗ ≤ lim sup PN∗
+                          K: Ip <r                       N                   N
+                                     g:Lg (K)∈B
+                                                                 X
+                                                    ≤ max                  πg .
+                                                       K∈Ar
+                                                              g:Lg (K)∈B
+
+The bounds apply also to a dynamical success event that occurs with probability tending to one
+uniformly on compact subsets of B and to zero uniformly on compact subsets outside its closure. In
+that version the hypotheses concern actual initial configurations with the indicated compositions.
+They must be proved from the interactions.
+
+The role of a common frame
+One experiment can leave several mutually incompatible ways of interpreting it. One installed law
+K must work through all of them if success is to be reliable. If the frame acts by a symmetry of the
+viable set, the test reduces to whether the achievable laws enter that set. A finite unknown frame
+can otherwise produce intermediate optimal probabilities, even at very large rates.
+
+  The dynamics determine which joint laws persist. The accessible evidence determines which
+  joint laws can be built. Their intersection determines whether formation is possible. Pages 7–11
+  derived the first set for an actual interacting system. Assuming it without a dynamical argument
+  would leave the main physical question open.
+
+How a System Forms /    Working paper                                              28 December 2026    17
+
+[[page 18]]
+DISTINCTIONS      /   OBSERVER THEORY                                                   17   PROOF AND COST
+
+One record must work in every viable frame
+Proof of Theorem 9. Fix independent public and private random seeds, so there are at most 2rN
+possible mark vectors. For each fixed vector mN and joint type q of (H N , mN ), there are at most
+2N Hq (H|M ) matching evidence strings. Each has probability 2−N [Hq (H)+D2 (qH ∥p)] when supported.
+There are polynomially many types. Thus the chance the selected type has Iq > r + d is at most a
+polynomial times 2−N d , for any fixed d > 0. This bound is uniform in the seeds.
+With probability tending to one, qH → p in distance. Given evidence and marks, conditional fluctu-
+                                               P
+ations of the empirical law of (X, M ) around h q(h, m)Pg (x | h) vanish by bounded independent
+summands, uniformly over the finite frames. The frame posterior is still π. To handle the supremum,
+take dN = N −1/4 and restrict to types with marginal within dN of p and information at most r + dN .
+If the stated upper bound failed, a subsequence of such types with larger conditional success would
+converge to pK with K ∈ Ar . All frames outside the closed viable set at that limit have a fixed
+positive separation and contribute zero in the limit. This is a contradiction.
+For the lower bound fix Ip < r. Generate independent codewords with iid marks of law pK marginal-
+ized to M . For each typical evidence sequence, round the conditional frequencies K within each
+evidence class to integer counts, using only positive entries. The desired joint frequency tends to
+pK. Multinomial counting gives a match probability of 2−N (Ip +o(1)) per word, by the factorial for-
+mula. Thus some codeword matches with high probability. Averaging gives a fixed code. The same
+conditional concentration puts the composition in B for every frame counted in the lower bound. □
+
+The cost of a controller can be reduced
+When Z(r) > zc in Theorem 8 there is also a construction with search linear in N at a margin-
+dependent constant. Choose s < r/α and u < m(s) with αu > zc . The tilted argument on page
+15, using the signed score, supplies one sufficiently large finite block length B and a fixed code with
+expected signed alignment above u. Correct all signs to the same component root. Use the code
+on consecutive disjoint B-blocks of the largest component. The block scores are iid in the root
+convention. Discard a final partial block. The bit cost fits with high probability since Ks < rN ,
+where K here is the component size. Fall back to a constant on overflow. The law of large numbers
+proves the claim.
+This still grants a graph traversal, stable addresses, temporary computations and working storage during prepara-
+tion. A finite block code can be enormous. This construction removes a dependence of search width on population
+size, leaving the cost of a local physical implementation open.
+
+How a System Forms /      Working paper                                               28 December 2026        18
+
+[[page 19]]
+DISTINCTIONS     /   OBSERVER THEORY                                                   18   CERTIFICATES
+
+Checking the numerical thresholds
+The inequalities on page 2 use integer enclosures. The curves on pages 1 and 16 use
+floating-point calculations.
+Set β = 6, a = η = 4/5. Then h = 36/25, z∗2 = 11/20, x− ≃ 0.363917 and x+ ≃ 0.636083. In
+exposure time use q = (1 − x)2 , w = z 2 . The equations are
+                                                √
+                         q ′ = 23 − 2(1 + 54 w)( q − q),    w′ = 2w( 25
+                                                                     11
+                                                                        − 45 w).
+
+The companion program certify.py uses grid 10−18 and step d = 10−5 . For 0 < w < w∗ with
+w∗ = 11/20, the exact update is w∗ w/[w + (w∗ − w)e−22d/25 ]. Enclose the exponential between 1 − t
+and 1 − t + t2 /2 at t = 22d/25.
+For an upper bound on q, restart a scalar comparison solution from its current upper endpoint with
+the lower bound on w throughout the step. Use the opposite endpoints for the lower bound. Order
+is preserved by the one-sided Lipschitz property. Since |q ′ | ≤ 1 on [0, 1], a comparison path stays
+                                         √
+within d of its initial endpoint. Bound q − q on that interval using its endpoints and its maximum
+at 1/4 if included. Integer square roots and outward rounding enclose the integral increment. The
+routine stops on the first relevant certificate.
+
+                                z(0)        Steps    Certified condition
+                             0.26039     1,211,139   q > 0.41, hence x < x−
+                             0.26046     1,476,686   q < 0.36 and w > 0.5
+
+The first cannot recover since w ≤ w∗ . In the second, x > 0.4 and the drift at x = 0.4 is strictly
+positive for all later w. This proves the strict bracket for zc .
+For L = 3, ϵ = 3/5, unanimous readings give W = 63/65 with probability 13/25. Otherwise
+W = 3/5. At c = 2, 0.79681 < α < 0.79682. At t = 0.53, the bound on page 14 gives Z(0.0960) <
+0.26035. The tilted construction at the same t costs less than 0.09612 bits per part and exceeds
+0.26048 alignment. Thus 0.0960 < rc < 0.0962. The program rate_certificate.py uses rational
+Taylor bounds for exp and the positive series for log x = 2 atanh((x − 1)/(x + 1)).
+The narrower estimates zc ≃ 0.2604190 and rc ≃ 0.0960552 are numerical. The certificates support the wider
+brackets only. Physical marks and the preparation record have different sizes throughout.
+
+How a System Forms /     Working paper                                             28 December 2026    19
+
+[[page 20]]
+DISTINCTIONS                                           /   OBSERVER THEORY                                                       19   FINITE CHECKS
+
+What the finite population actually does
+At a few hundred slots the transition is broad. Treating a limiting threshold as a reli-
+able operating point would be a mistake.
+   Probability of repair capacity at time 40
+
+                                               1.0
+                                                       400 slots            Large-system threshold
+                                               0.8     200 slots
+                                                       100 slots
+                                                       40 slots
+                                               0.6
+
+                                               0.4
+
+                                               0.2
+
+                                               0.0
+                                                 0.0               0.2                0.4                 0.6              0.8               1.0
+                                                                                    Initial absolute alignment
+
+Survival to a fixed time, starting full. Each curve comes from the finite generator. The vertical line marks the limiting
+initial alignment separating the two long-time regimes. Even perfect alignment at 40 slots gives less than a one
+percent chance of reaching time 40.
+
+                                                                    Slots    |z| = 0   |z| = 0.2     |z| = 0.4   |z| = 1
+                                                                      40    0.00284     0.00346      0.00503     0.00957
+                                                                     100    0.02682     0.05039      0.09381     0.17123
+                                                                     200    0.03889     0.13316      0.33695     0.54326
+                                                                     400    0.01725     0.19974      0.66267     0.89564
+
+Independent calculations
+For p positive and m = n − p negative effective signs, the positive birth rate in this instance is
+
+                                                                     6(N − n)
+                                                                              [81p(p − 1) + 9m(m − 1) + 10pm].
+                                                                      100N 2
+Swap p, m for the other one. Death rates are p and m. The script finite.py folds by global reversal
+and kills at n = 1. If Q is this transient generator, choose Λ > maxi (−Qii ). The vector etQ 1 is the
+Poisson mixture of (I + Q/Λ)j 1 with mean Λt. The omitted tail mass is below e−48 . Floating-point
+roundoff is not enclosed.
+At N = 4 the exact all-aligned mean is 191639237/123475200. The rational solution is checked
+against ordered triples in all 72 live configurations of the vacancy and effective-sign model. Sepa-
+rately, cover.py checks the six-flip construction and 24,880 projected start-and-word cases through
+four jumps.
+A fixed deadline cannot prove Theorem 6. At any fixed time even the original unassisted population eventually has
+many survivors as N → ∞. No random samples enter the table.
+
+How a System Forms /                                          Working paper                                                28 December 2026        20
+
+[[page 21]]
+DISTINCTIONS    /   OBSERVER THEORY                                             20   AFTER TURNOVER
+
+How much does the population come to know?
+The founding record disappears. New parts acquire information about their own re-
+lationships by using the old parts. The amount accumulated can be calculated.
+At time tN = 3 log N let O be the set of active slots, F the event that no original part remains, and
+CO , MO , gO the ordered vectors on O. Use the experiment of page 13 and a code with P(|z(0)| ≥
+zc + ∆) → 1 for fixed ∆ > 0. Define J(v) = 1 − h2 ((1 − v)/2). Conditional information below
+averages over O given F .
+Theorem 10.      At tN , for each o with P(O = o, F ) > 0 and i ∈ o, I(Ci ; Mo | O = o, F = 1) = 0.
+Nevertheless
+                                    1
+                              lim       I(CO ; MO | O, F = 1) = x+ J(z∗ ).
+                             N →∞ N
+
+This equality holds even if the code treats different addresses differently. We first prove the lower
+bound and the permutation-invariant case. Page 22 removes the symmetry assumption on addresses.
+Proof. In constructing the process, first draw the entire reduced orientation trajectory and the slot
+choices. Each newborn’s independent fair C can then be drawn separately and its mark set to Cg.
+This gives the same law because a newborn’s g uses only the donor orientation and fresh noise. On F ,
+conditional on O, the live polarities are therefore iid fair independent of gO . The initial experiment
+is invariant under reversing all Ai , Ci together, fixing the evidence and marks. Subsequent reduced
+dynamics commute with global reversal. Thus each current gi is fair even given O, F . Since MO is
+uniform independent of gO and CO = MO gO coordinatewise, the single-coordinate claim follows and
+
+                       I(CO ; MO | O, F = 1) = E[n | F ] − H(gO | O, F = 1).
+                         n
+
+Given O, S, at most (n+S)/2     sign strings are possible. Specifying S costs at most log2 (2N + 1)
+bits. Under joint permutation invariance with F , those strings are conditionally uniform. The log
+binomial differs from nh2 ((1 − |z|)/2) by O(log(N + 1)). Pages 11–12 give (x, |z|) → (x+ , z∗ ) in
+probability at tN by taking arbitrarily small trapping neighborhoods, and P(F ) → 1. Boundedness
+gives convergence of the normalized expectations and proves the stated lower bound, with equality
+under that symmetry.                                                                             □
+
+  In our example the rate is 0.44479 bits per surviving part. The displayed limit is 0.28292 per
+  original slot. A founding record of 0.097 bits per original slot suffices. These are different
+  polarities at different times. Relative contacts with newly built parts supply new information.
+  No fixed archive was enlarged by processing it alone.
+
+How a System Forms /    Working paper                                         28 December 2026      21
+
+[[page 22]]
+DISTINCTIONS     /   OBSERVER THEORY                                               21   LOSS OF LABELS
+
+Why the original addresses wash out
+A code may assign a privileged role to the first thousand slots. The dynamics can
+forget that privilege while preserving the relationship the code installed.
+Completion of Theorem 10. Write Y ∈ {0, +, −}N for the vacancy and effective-sign vector,
+continuing the process to the empty state. Start a second copy Ye at a uniform random permutation
+of Y (0). Their signed counts agree. We can couple their paths to keep those counts identical.
+Conditional on a jump type (loss of a given sign or birth of a given sign), its location is uniform
+among eligible locations. This follows directly from the triple rule, since every vacancy has the same
+parent pool.
+At each step match locations of like symbols across the copies by a bijection that fixes every currently
+matching position. Fire the same type in both copies, using a uniform eligible location in the first
+copy and the corresponding location in the second. A matched coordinate never separates. Each
+copy has the required marginal law and the second is permutation invariant at every time.
+
+A contraction with a price for disagreement
+At each coordinate give agreement cost zero, a vacancy facing a live sign cost one, and opposite
+signs cost 1 + e, where e = 1/(2β). Sum these costs to obtain D. For a vacancy facing a live part
+the latter dies at rate one. Filling the vacancy occurs at rate at most β and increases the cost by
+at most e. For opposite signs either part dies at rate one, each such event reducing the cost by e.
+These two deaths cannot coincide because their sign types differ. Thus, for the coupled generator,
+
+                         LD ≤ −γD,         γ = min{1 − βe, 2e/(1 + e)} > 0.
+
+This argument adds the drifts of coordinate costs, even when a single joint jump changes two
+coordinates. Hence the expected fraction of mismatched locations is at most (1 + e)e−γt .
+
+From disagreement to entropy
+For two coupled strings on an alphabet of size d with mean Hamming disagreement fraction p,
+either conditional entropy is at most N [h2 (p) + p log2 (d − 1)]. Specify the error positions and the
+replacement symbols, using subadditivity and concavity. The difference of their entropies satisfies
+the same bound. At tN this is o(N ) for both the ternary strings and their occupancy indicators.
+Subtracting the two entropy comparisons gives H(gO | O) within o(N ) of its value in the symmetric
+copy. Conditioning on F = 1 changes the first entropy by o(N ), by the entropy chain rule, P(F c ) ≤
+N −2 and the alphabet bound. In the symmetric copy the unconditional count calculation of page
+21 applies with the very same (n, S). This proves equality without any permutation hypothesis on
+the initialization.                                                                                □
+
+How a System Forms /    Working paper                                          28 December 2026      22
+
+[[page 23]]
+DISTINCTIONS     /   OBSERVER THEORY                                            22    CHOOSING CONTACTS
+
+Who should compare instruments?
+If calibration contacts can be chosen, the cheapest arrangement need not connect
+everybody. There is an exact answer even against adaptive choices.
+Replace the independent graph by a budget of ⌊qN ⌋ pairwise measurements of Ai Aj , 0 ≤ q ≤ 1. All
+films can be inspected first. Comparisons may depend on earlier comparisons and on all readings.
+Here allow unrestricted storage
+                              R q and computation. Write W ↓ (s) for the decreasing quantile function
+                                    ↓
+of reliability and put L(q) = 0 W (s) ds.
+Theorem 11. The sharp alignment in probability is L(q). It is attained by a tree on the most
+reliable min(N, ⌊qN ⌋ + 1) sites. No adaptive comparison policy exceeds it by a positive constant
+with probability bounded away from zero.
+Proof. Condition on independent policy coins, films and the realized transcript. All choices along the
+transcript are then forced by earlier answers. The only remaining constraints on A are the queried
+edge products. Each connected component retains its independent fair orientation. Conditional
+posterior errors in the relative Ti remain independent since the initial U is independent of A and
+the policy only sees films and comparisons.
+                               √
+Components of size at most N contribute conditional variance √     at most N 3/2 to the signed sum,
+                         √ contribution. There are at most N larger components. Together they
+hence negligible normalized
+contain at most ⌊qN ⌋ + N vertices, because a connected component of size s requires at least s − 1
+comparisons. Conditional also on their root signs, the variance of the remaining
+                                                                               √ sum is at most N .
+Its absolute conditional mean is bounded by the sum of the largest ⌊qN ⌋ + ⌈ N ⌉ weights, capped
+at N terms. The empirical frequencies of the finitely many reliabilities converge. This proves the
+upper bound.
+For the tree construction write Vi in its root convention and arbitrary constant marks outside.
+Conditional independence and the same empirical frequency limit give the claimed alignment.  □
+
+An explicit consequence
+For the three observations on page 19, the best 52% have reliability 63/65. The critical comparison
+fraction is therefore (65/63)zc , approximately 0.26869. A predetermined tree on an unbiased subset
+needs fraction zc /EW ≃ 0.32881. The physical work saved here is in the number of comparisons.
+All N films have already been acquired, and the contacts may span arbitrary distances.
+This theorem grants arbitrary mark installation. Theorem 8 instead limits the record for a random comparison
+graph. The two minima cannot simply be combined. Selection of whom to connect can itself communicate informa-
+tion, and its price must be specified.
+
+How a System Forms /     Working paper                                               28 December 2026     23
+
+[[page 24]]
+DISTINCTIONS    /   OBSERVER THEORY                                                    23   SYNTHESIS
+
+How the earlier results fit together
+The earlier manuscripts reached different conclusions about the same word, infor-
+mation, because they fixed different experiments. The present construction uses
+those differences.
+From answers to identity
+From distinctions to rough sets and What can a distinction do? started with admissible answers
+and changes. Where objects come from and Survival and separate objects separated independently
+writable records from mere capacity. What must survive? made the commitment before future
+requests explicit. Here the occupation count is one possible reading. A predictive state for it
+reappears from the rate table even after all the original names are removed.
+
+From relative identity to a working instrument
+Relative interfaces, The unlabelled clock, A reference made of relations and What repair costs dis-
+tinguish absolute coordinates, relative coordinates and the price of restoring them. When a sensor
+loses contact distinguishes apparatus reliability from target information. The present calibration film
+turns a reversal ambiguity into a constraint on which sensors can be interpreted together. The proof
+uses stationary path laws for the film and a separately supplied driven population for maintenance.
+
+From self-calibration to a population
+Mutual support, Frontiers and Two deletions separated existence of a sustainable mixture from its
+accessibility and throughput. Autonomy, pp. 3–9 and 14–20, supplied a reserve and priced response
+memory within it. Its paired repair mechanism still relied on externally maintained devices. Here
+every working donor can fail, and every replacement can inherit a faulty relation. The active stock,
+its effective biases and the conditions for restoring it are recovered from rates. Renewal of the laws
+still comes from the model.
+
+Learning, geometry and the arrow of time
+When memory changes the experiment, What is worth knowing?, Learning the relations, Remembering
+how to expose an error and After the answers are gone motivate the distinction between evidence,
+an installed response and a rule that constructs a response. Theorem 11 prices the choice of links.
+No learner discovers the comparison primitive here. The assumptions in One clock and Exchange
+and gravity about geometry, locality and dynamical consistency have no analogue in the population
+proof. No spacetime dynamics follow.
+
+  The outstanding step. Let the same vulnerable population discover and pay for the com-
+  parisons that make it viable, while the components already age. The present proof separates
+  preparation from operation. Removing that separation requires a growth process for the inter-
+  connected components and their errors during preparation itself.
+
+How a System Forms /    Working paper                                         28 December 2026      24
+
+[[page 25]]
+DISTINCTIONS      /   OBSERVER THEORY                                                 24   RESEARCH STATUS
+
+Precedents and verification
+This is a proposed synthesis. Familiar mathematical tools do much of the work. The
+combined thresholds and reconstruction statements are offered for scrutiny, with-
+out a claim of priority.
+Closest background
+[1] A. Kolchinsky and D. H. Wolpert, Semantic information, autonomous agency, and nonequilibrium statistical
+physics. Also D. R. Sowinski et al., Semantic Information in a model of Resource Gathering Agents. The
+intervention on the marks belongs to this line of work.
+[2] M. Montévil and M. Mossio, Biological organisation as closure of constraints. The dependence of a
+constraint on other maintained constraints is a conceptual antecedent. Our construction studies an explicit
+finite stochastic mechanism.
+[3] J. B. Fawcett, Locally triangular graphs and normal quotients of the n-cube. Page 4 uses only an elementary
+binary quotient and the rank formula for the connectivity of a represented matroid.
+[4] N. F. Travers and J. P. Crutchfield, Asymptotic Synchronization for Finite-State Sources. See also M. V.
+Berlinkov, On the Synchronization Rate for ϵ-machines. Page 5 uses unique lifts and compares two continuous-
+time path laws.
+[5] A. Singer, Angular Synchronization by Eigenvectors and Semidefinite Programming. Our edge measure-
+ments are noiseless relative signs. All local measurement noise is in the individual films.
+[6] R. Durrett, Random Graph Dynamics, chapter 2. The sparse random graph component theorem is an
+external input on page 16.
+[7] C. Varghese and R. Durrett, Phase Transitions in the Quadratic Contact Process on Complex Networks.
+Pair-assisted births have extensive precedent. Here the pair has an inherited and fallible relative orientation.
+[8] R. W. R. Darling and J. R. Norris, Differential equation approximations for Markov chains. Page 11
+specializes an exponential martingale argument to bounded jumps.
+[9] P. Cuff, H. Permuter and T. M. Cover, Coordination Capacity. Theorem 9 applies empirical coordination
+to a set of viable compositions with an unobserved common frame. The proof is included to specify the
+quantifiers and the boundary gap.
+
+What the accompanying archive contains
+The source, vector figures, finite tables and executable checks are supplied together. The reading
+guide identifies the inputs from the earlier research by filename. The main calculation concerns a
+specified finite interaction family and a limit away from the separating surfaces. Critical fluctua-
+tions, the low-alignment mean in the supercritical regime, the exact extinction exponent and joint
+optimization of comparison cost and record size remain open here.
+The calculations check finite identities and enclosures. They do not substitute for the proofs or an independent
+mathematical review. Origins of agency and a full thermodynamic accounting remain open.
+
+How a System Forms /      Working paper                                              28 December 2026        25

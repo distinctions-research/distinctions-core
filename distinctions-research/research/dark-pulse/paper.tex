@@ -1,0 +1,783 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[letterpaper,left=.96in,right=.96in,top=1.05in,bottom=.97in,headheight=16pt,headsep=21pt,footskip=33pt]{geometry}
+\usepackage{amsmath,amssymb,xcolor,booktabs,graphicx,hyperref}
+\setcounter{MaxMatrixCols}{14}
+\definecolor{ink}{HTML}{152E47}
+\definecolor{sea}{HTML}{006B68}
+\definecolor{rust}{HTML}{B04C28}
+\definecolor{gray}{HTML}{496173}
+\definecolor{mist}{HTML}{ECF5F3}
+\hypersetup{pdftitle={From a Dark Pulse to Gravity},pdfsubject={Closed collisions, gravitational radiation and static forces},colorlinks=true,urlcolor=sea,linkcolor=sea}
+\font\heading="Lato Bold" at 21pt
+\font\headsmall="Lato Bold" at 12.3pt
+\font\kicker="Lato Bold:letterspace=8" at 8.6pt
+\font\leadfont="Lato" at 13.2pt
+\font\smallface="Lato" at 9.7pt
+\font\tinyface="Lato Bold" at 9pt
+\font\titlefont="Lato Bold" at 29pt
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.7pt}
+\renewcommand{\baselinestretch}{1.035}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{1.6em}
+\raggedbottom
+\def\stage{OVERVIEW}
+\makeatletter
+\def\ps@research{
+\def\@oddhead{\vbox{\hbox to\textwidth{\color{sea}\kicker DISTINCTIONS\hspace{11pt}\color{gray}/\hspace{10pt}GRAVITY\hfill\color{ink}\stage}\vskip7pt\color{sea}\hrule height .62pt}}
+\def\@oddfoot{\hbox to\textwidth{\color{gray}\smallface From a Dark Pulse to Gravity\quad / \quad Working paper\hfill 29 December 2026\qquad\color{sea}\tinyface\thepage}}
+\let\@evenhead\@oddhead\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{research}
+\newcommand{\pg}[3]{\clearpage\gdef\stage{#1}\phantomsection\pdfbookmark[1]{#3}{#2}{\color{ink}\heading #3\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\color{sea}\headsmall #1\par}\nopagebreak[4]}
+\newcommand{\lead}[1]{{\color{gray}\leadfont\baselineskip=17pt #1\par}\vspace{3pt}}
+\newcommand{\capn}[1]{\par{\smallface\color{gray}\baselineskip=12pt #1\par}}
+\newcommand{\boxit}[1]{\par\begingroup\setlength\fboxsep{10pt}\colorbox{mist}{\parbox{\dimexpr\linewidth-20pt\relax}{\setlength{\parskip}{3pt}#1}}\par\endgroup}
+\newcommand{\thm}[1]{\par\textbf{\color{sea}#1.}\enspace}
+\newcommand{\pf}{\par\textit{Proof.}\enspace}
+\newcommand{\done}{\unskip\nobreak\hfill\(\square\)\par}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prb}{\mathbb P}
+\newcommand{\F}{\mathbb F}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\fig}[2]{\par\centerline{\includegraphics[width=#1\linewidth]{#2.pdf}}\par}
+\newcommand{\refa}[2]{#2}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\bits}{\mathbb F_2}
+\newcommand{\Dom}{\operatorname{dom}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\bra}[1]{\langle #1\rvert}
+\newcommand{\proj}[1]{\ket{#1}\!\bra{#1}}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\C}{\mathbb C}
+\newcommand{\D}{\mathcal D}
+\newcommand{\A}{\mathcal A}
+\newcommand{\K}{\mathcal K}
+\newcommand{\B}{\mathcal B}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Hh}{\mathcal H}
+\newcommand{\sg}{\operatorname{sgn}}
+\newcommand{\inv}{^{-1}}
+\newcommand{\Q}{Q}
+\newcommand{\br}[1]{\langle #1\rangle}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\spanr}{\operatorname{span}}
+\newcommand{\sym}{\operatorname{sym}}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\pp}{\mathsf p}
+\newcommand{\so}{\mathrm{SO}}
+\newcommand{\su}{\mathrm{SU}}
+\newcommand{\aff}{\operatorname{aff}}
+\newcommand{\inter}{\operatorname{ri}}
+\begin{document}
+\color{ink}
+\gdef\stage{SYNTHESIS}
+\fontsize{12}{17.8}\selectfont
+\newcommand{\g}{\mathfrak g}
+\newcommand{\h}{\mathfrak h}
+\newcommand{\f}{\mathfrak f}
+\newcommand{\kalg}{\mathfrak k}
+\newcommand{\T}{\mathcal T}
+\newcommand{\rot}{\mathcal R}
+\newcommand{\om}{\omega}
+\newcommand{\bz}{\boldsymbol{0}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\ad}{\operatorname{ad}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\sk}{\operatorname{skew}}
+\newcommand{\vv}{\mathcal V}
+\newcommand{\ddt}{\mathsf D}
+\newcommand{\QQ}{\mathsf Q}
+\newcommand{\tc}{T_{\mathrm c}}
+\newcommand{\af}{a_{\mathrm{live}}}
+\newcommand{\conn}{\mathsf C}
+
+\newcommand{\Env}{\mathsf{E}}
+\newcommand{\Maj}{\mathsf M}
+\newcommand{\hist}{\mathsf{H}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\Trn}[1]{\lVert #1\rVert_1}
+\newcommand{\Id}{\mathbb I}
+\newcommand{\ud}{\mathrm{d}}
+
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\vol}{\sqrt{|\det g|}}
+\newcommand{\Sc}{\mathcal R}
+\newcommand{\Ein}{\mathsf G}
+\newcommand{\lag}{\mathcal L}
+\newcommand{\res}{\mathcal E}
+\newcommand{\dens}{\mathsf M}
+\newcommand{\Kfr}{K^{\rm f}}
+\newcommand{\M}{\mathcal M}
+\newcommand{\ee}{\varepsilon}
+\newcommand{\Ge}{\mathcal G}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\Act}{\mathcal S}
+\newcommand{\Crit}{\mathcal C}
+\newcommand{\atanh}{\operatorname{atanh}}
+\newcommand{\diam}{\operatorname{diam}}
+\newcommand{\kl}{D_{\mathrm{KL}}}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\qs}{Q_{\mathrm s}}
+
+\newcommand{\tf}{\operatorname{tf}}
+\newcommand{\Riem}{\operatorname{Riem}}
+\newcommand{\Div}{\operatorname{div}}
+\newcommand{\grad}{\nabla}
+\newcommand{\vct}{\mathbf v}
+\newcommand{\var}{\operatorname{Var}}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\cost}{\mathcal C}
+\newcommand{\HHH}{\mathsf H}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\kk}{\mathsf k}
+\newcommand{\Span}{\operatorname{span}}
+\pdfbookmark[1]{From a Dark Pulse to Gravity}{home}
+{\color{sea}\kicker DISTINCTIONS \quad / \quad TWO READERS AND A DYNAMICAL SPACE}\par
+\vspace{9pt}
+{\font\coverface="Lato Bold" at 25pt\coverface From a Dark Pulse to Gravity\par}
+\vspace{5pt}
+\lead{Two readers can each forget everything about a message while their joint record remembers where it went. Can that hidden space support the very matter by which the readers find their way?}
+\fig{.99}{fig/cover}
+\capn{Lengthening one axis of a homogeneous three-space gives opposite pressure predictions. The vertical coordinate is the pressure along that axis less the pressure across it, divided by \(\alpha\). The other lengths are one. The radiation inventory is matched at the round solution.}
+\sub{The conflict selects a shape}
+In the two-reader model, stretching one direction lowers the momentum carried that way. Gravity requires the opposite change. We derive the round solution without imposing equal speeds, then find an exact obstruction to staying there once the shape changes.
+\sub{Two independent ways to test gravity}
+A closed particle experiment can be arranged to cancel both ordinary gravitational wave polarizations. Its remaining energy bill tests for hidden forces. Separately, local collisions test the nonlinear equation even in a world with only radiation.
+\boxit{These are conditional theorems. The most consequential missing measurement is whether the positive energy inferred from a joint record is the energy that actually gravitates.}
+\capn{Research note \(\,\cdot\,\) 29 December 2026 \(\,\cdot\,\) Conditional results on conserved comparisons.}
+\pg{01 \quad MAP}{map}{Three claims with different inputs}
+\lead{A front tells a receiver when something can arrive. A charge tells it how much arrived. A curvature reading asks whether the exchange changed the space through which it traveled.}
+\sub{A \quad The force between separated histories \quad §§4--14}
+Suppose the entire mixed four-impulse is a continuous bilinear response of conserved stress, translation invariant and retarded with a finite speed. Require its total quadratic charge to be Lorentz covariant and future positive. With these premises a single designed zero and a positive calibration suffice to identify the separated linear response. We derive the spectral alignment that was previously an input. Neither a field equation nor a particular propagation speed for the directed response is used.
+\sub{B \quad Which nonlinear equation survives \quad §§15--20}
+Take a physical metric and a local law \(T=F(g,\Riem)\). Subject it to weak exchanges at nearby attainable backgrounds. Six independent stress changes at each of ten cuts force the Einstein form. A new argument handles \emph{five} changes, enough for purely massless matter, when one regular scalar constraint holds. Both tests concern entire families of backgrounds.
+\sub{C \quad Whether the world balances \quad §§21--33}
+Identify the metric found by the two readers with the physical metric of B. Count the occupied positive energies as matter. In the homogeneous model the two pressure differences on the cover must agree. We solve the resulting dynamics in the round radiation sector and bound arbitrary diagonal shape perturbations.
+\boxit{A and B can be tested independently. A fixes the coupling in B only when both measure the same normalized field in a common limiting regime. C can use B with an independent positive calibration.}
+\capn{We use \(c=1\), signature \(+---\) and the curvature convention with \(G_{00}=3K\) on a static round product of sectional curvature \(K\). The sign of the metric term follows from this convention.}
+
+\pg{02 \quad THE BRANCH}{address}{A place neither reader can locate}
+\lead{Give two readers one part each of a pure state. Move to another pure state with precisely the same two local density matrices. How many different joint records remain?}
+In the common Schmidt bases the amplitude matrix has fixed left and right Gram matrices. On each positive eigenspace its remaining freedom is a unitary, up to an overall phase. The set of possibilities is
+\[
+  \left(\prod_j U(m_j)\right)/U(1),\qquad
+  \dim=\sum_jm_j^2-1 .
+\]
+Here \(m_j\) are the multiplicities of distinct positive weights. With two binary readers, distinct weights leave a circle. A three-direction current requires the doublet. It gives \(PU(2)=S^3/\{\pm1\}=\mathbb{RP}^3\). A general alphabet also permits four distinct weights at dimension three. A noncommuting return separates these cases.
+\sub{A distance available before choosing any current}
+For the doublet write a unit quaternion \(r\) as a special unitary \(U_r\). Acting on one half of a fixed maximally entangled pair gives a letter \(|r\rangle\). With compatible ray representatives,
+\[
+ \langle r|s\rangle^L=(r\cdot s)^L,\qquad
+ d(r,s)=\arccos |r\cdot s| .
+\]
+A joint comparison recovers the round angular distance. All local records are unchanged. The contact strengths can nevertheless convey different signals along the three group directions. Equality of these two geometries up to scale is a prediction to test.
+\boxit{Consider a particular two-reader quantum realization. Its input includes Hilbert composition, repeated records and access to suitable joint tests. Inferring a register from older memory results alone would skip these inputs.}
+\capn{The two-reader construction and its readout use coherent copies with identical single-reader density matrices.}
+
+\pg{03 \quad TRANSPORT}{front}{The first flight and the last relay}
+\sub{An actual destination record}
+For the isotropic example take \(L\) blank Bell pairs and a pilot with Bloch vector \(s\). Couple only the first wings, with generator
+\(\sum_a\sigma_a\otimes\sum_j\sigma^a_{A_j}/L\) for duration \(Lt\). In the collective calculation, for \(0<t<\pi/2\) each fixed number \(k\) of paired records tends to
+\[
+ \int_{S^2}(1+s\cdot n)
+ (|r(t,n)\rangle\langle r(t,n)|)^{\otimes k}\dd n,
+ \qquad r(t,n)=(\cos t,\sin t\,n)
+\]
+with normalized sphere area. Even a single pair has off-diagonal entries \(\cos t\sin t\,s_i/3\). This is statistical information across preparations. No observer receives a perfect copy of the pilot. The second wing stays exactly blind, and the whole first wing becomes blind in trace norm.
+\sub{Why the front matters here}
+A target letter defines its fraction \(Y\) of matches. One exchange changes that tally by at most \(1/L\). The branch bounds the squared commutator velocity by \(4Y(1-Y)+O(1/L)\). Regularizing the derivative of \(\arccos\sqrt{Y}\) then gives a speed bound. Exponentially weighting that distance gives exponentially small transfer outside the bound at fixed margin, even with repeated paid relays of bounded total exposure and tally-preserving controls.
+\sub{The required handoff}
+Take a local limit in which curvature is negligible and many records resolve each distance. Every receiver channel, including bypasses and feedback, must obey some finite front in that limit. A different larger speed suffices below. Absolute smallness has to survive the normalization of the measured response.
+\boxit{The branch proves a flight and a bound for its exchange model. The full work account might have additional carriers. Nor does a finite front alone imply Lorentz covariance of the total bill.}
+\capn{The time parameter counts exposure to the collective contact. Identifying it with proper time is a separate calibration.}
+\pg{04 \quad THE BILL}{charges}{Measure what each apparatus pays}
+Write \(T_a(x)=T(x-a)\) for a translated smooth, compactly supported, real symmetric stress with \(\partial_\mu T^{\mu\nu}=0\) on Minkowski space. Let \(I_\mu(T_a,S)\) be the mixed debit at the first device due to the second. It has a lower index. In particular its spatial components are the physical impulse gained by matter when the debit is the negative of the change of covariant matter momentum. Form
+\[
+ C_\mu(T_a,S)=I_\mu(T_a,S)+I_\mu(S,T_a),\quad
+ Q_\mu(T)=\tfrac12 C_\mu(T,T).
+\]
+\thm{Hypotheses A}The law on these tests is real, continuous, bilinear and invariant under common translations. Equal stresses have equal response, including all preparations, clocks, supports and rejected routes in the history. No independent charge labels remain. The directed kernel has support in
+\[
+ a\in \supp S-\supp T+\{(t,x):t\ge0,\ |x|\le v t\}
+\]
+for some finite \(v\). Only \(C\) must be Lorentz covariant. Every \(Q(T)\) lies in the closed future cone. This last test includes all polarized differences.
+\sub{Why a visible detector is insufficient}
+For an initially independent collection of meters and Gibbs baths, energy-conserving evolution gives a useful accounting identity. Debit each meter by the drop in its nonequilibrium free energy. If the measured radiation changes coherent amplitude from \(x\) to \(y\), then
+\[
+ \beta_{\rm th}[\textstyle\sum W_i+E(x)-E(y)]
+   =D(\widetilde\rho'\,\Vert\,\bigotimes_i\rho_i'\otimes\gamma_{\rm baths}) .
+\]
+Displace the final radiation by \(-y\) in \(\widetilde\rho'\). The identity follows by expanding relative entropy. Hidden correlations cost something even if every meter separately looks restored.
+\boxit{This supplies an energy inequality. The covariant four-vector bill and causal attribution are further physical requirements.}
+
+\pg{05 \quad SPECTRUM}{positive}{From a positive account to waves}
+\thm{Theorem A1}Under A, only a massless transverse tensor, a massive trace-free tensor and scalar trace channels can carry the bill. Each has a positive measure on mass, with equal weights for the two null helicities. The vector charge is parallel to the frequency four-vector on each positive-frequency shell.
+\sub{Starting with genuine conserved tests}
+Use the 21 symmetric pairs of two-form slots as compact potentials \(R\), with \(T^{ab}=\partial_c\partial_d R^{ca,db}\). Every compact stress here is of this form. One proof takes successive compact primitives using vanishing divergence. The intermediate three-form correction has zero integral since all first moments of \(T\) vanish.
+For covector \(p\), the symbol \(L_p\), up to sign, sends each two-form to \(p\) contracted in its first slot, then takes symmetric products. On \(p_i\ne0\), putting \(e_i\wedge v\) in place of each vector defines \(K_i\) with
+\[
+ L_pK_iT=p_i^2T\quad(p\cdot T=0),\qquad
+ L_p(p_i^2-K_iL_p)=0 .
+\]
+Thus exact compact differential identities force any spectral measure to act on the six-dimensional conserved fiber away from zero.
+\sub{Where positivity bites}
+Contract \(C\) with any future timelike vector. The translation kernel on potentials is of positive type. Bochner--Schwartz and polarization give tempered Hermitian matrix measures dominated by the trace of the time component. Disintegrate under the proper orthochronous group into equivariant densities on momentum orbits. Averaging an equivalent finite measure over the group with positive integrable weight justifies this also for singular mass distributions.
+\boxit{At a spacelike momentum or the origin a boost fixes the point. Potential eigenvectors scale by \(e^{js}\) with integer \(j\). Their quadratic charges scale by \(e^{2js}\). A vector has weights \(0,\pm1\) and its weight-zero plane is spacelike. Positivity forces zero on every eigenvector and hence on the entire orbit.}
+
+\pg{06 \quad CAUSALITY}{parity}{Why the two helicities cost the same}
+\lead{An instrument could in principle price circular polarizations differently. Reality alone relates opposite frequencies. A gap between the two causal fronts gives the extra information.}
+On potentials write the kernel as \(C(x)=W(x)+W(-x)^{\mathsf T}\) with transpose on the two instrument slots. For the future part
+\[
+ W(z)=\int e^{-ip\cdot z}\dd M_+(p),\qquad
+ \Im z\text{ past timelike}.
+\]
+It is holomorphic by exponential damping. For \(x=r e_3\) the complex boosts \(B_{\pm i\theta}\) take \(-ir e_0\) to \(\pm x\) as \(\theta\to\pi/2\). Covariance continues along these paths. To see regularity through \(x\), use
+\(\rho(B_{i\pi/4})W(B_{-i\pi/4}z)\) nearby, where \(\rho\) is the tensor representation. The inverse boost goes strictly inside the tube and agrees by continuation from the tube side.
+\sub{The inversion sign}
+A complex boost of angle \(i\pi\) flips the longitudinal space and time coordinates. A transverse half turn fixes \(x\). Together they act by \(-I\). The two sets of potential indices and one charge index have odd total rank. Consequently \(W(-x)=-W(x)\) at spacelike \(x\). In the open region outside both fronts,
+\[
+ 0=C(x)=W(x)-W(x)^{\mathsf T}.
+\]
+Holomorphic uniqueness extends this equality of the two instrument orders throughout the tube. The future Hermitian weights are therefore real symmetric.
+\sub{Direction of the charge}
+In a massive rest frame diagonalize a real spatial stress. Its axial half turns kill every spatial charge. Polarization now covers complex tests. At null \(p\), each real \(v\otimes v\) with \(v\perp p\) is fixed by a nontrivial null rotation. Its invariant future charge must lie along \(p\). These tensors span. The positive contraction \(p\cdot Q\) vanishes on them and therefore everywhere on that fiber. This proves alignment.
+
+\pg{07 \quad NORMALIZATION}{measure}{The complete list of prices}
+In the massive rest frame \(SO(3)\) separates the trace and the five trace-free components. At null momentum the translations of the little group act unipotently. On a positive quotient their action is also orthogonal, hence trivial. Their differences span the components with a leg along \(p\). Two screen directions remain. The trace and the two real shear components are the only rotation sectors. Real symmetry forces a single coefficient on the shear plane.
+\sub{A convention used throughout}
+Use \(\widehat T(p)=\int e^{ip\cdot x}T(x)\dd^4x\), \(\omega_m=\sqrt{|\mathbf k|^2+m^2}\). On the conserved fiber put
+\[
+ B_c(T)=\overline T:T-c|\tr T|^2,\qquad B_s(T)=|\tr T|^2 ,
+\]
+with Minkowski contractions. At null \(p\), \(B_{1/2}\) is the squared transverse trace-free norm. For \(m>0\), \(B_{1/3}\) is its three-dimensional rest-frame analogue. Define \(E_m[B]=\frac12\int B(\widehat T(\omega_m,\mathbf k))\dd^3k/(2\pi)^3\). The result of §§5--6 is
+\[
+ Q_0(T)=\chi E_0[B_{1/2}]
+    +\int_{(0,\infty)} E_m[B_{1/3}]\dd\rho_2(m)
+    +\int_{[0,\infty)} E_m[B_s]\dd\rho_0(m).
+\]
+The vector version inserts \(p_\mu/\omega_m\) in each integral. All three prices are nonnegative. This proves A1. To control both measures near zero and at infinity use a potential giving the rank-one stress \((p_0e_1-p_1e_0)^{\otimes 2}\). Its scalar weight is \((m^2+k_2^2+k_3^2)^2\), bounded below on a fixed spatial patch off the axis. Its massive tensor weight is two thirds of this. Temperedness gives local finiteness and polynomial growth.
+\boxit{These are responses to a common conserved source. Extra fields completely decoupled from this source, or distinct preparation charges, escape this classification.}
+\pg{08 \quad SOURCE}{square}{A machine that comes back}
+Use four unit-mass ports \(P_i=(E,p d_i)\), \(E=5/4\), \(p=3/4\), with \(d_i=+x,-x,+y,-y\) along orthogonal unit axes. A collision exchanges an opposite pair along \(x\) for the pair along \(y\) or vice versa. At the center a bit \(b\) instead sends the incident pair label \(j\) to \(b\) and the memory to \(j\oplus b\). This map is reversible. Leave other occupancy patterns unchanged.
+\sub{Initial data for the replay}
+Measure displacements in one spatial flight length. Put the \(x\) pair at the center, one ray of each type at \(-2d_i\), and both \(x\) directions at their positions \(-3d_i\pm e_y\). These are ten particles. Scatter at cuts zero through four, streaming in between. The two initial bit values give identical final mobile data and each bit returns. The differing collisions have signed vertex sum
+\[
+ \prod_{i=1}^4 (1-S_{\ell P_i})\delta_0 ,
+\]
+where \(S\) translates a point and the flight displacement is \(\ell P_i\). There are 15 distinct vertices and 16 exchanges counted with absolute multiplicity. The exact replay checks this identity including signs.
+\sub{Stress of the difference}
+Put \(t_i=k\cdot P_i\), \(\sigma=(-1,-1,1,1)\). Each oriented segment contributes \(P_i^{\otimes2}\int_0^\ell e^{iu t_i}\dd u\) times its starting phase. Summing segment endpoints gives, up to an overall sign,
+\[
+ \widehat J(k)=i C(k)\prod_i\int_0^\ell e^{iu t_i}\dd u,\quad
+ C(k)=\sum_j \sigma_j P_j^{\otimes2}\prod_{i\ne j}t_i .
+\]
+Thus \(k\cdot C=0\) by momentum balance, even at window zeros. Also \(J^{00}=E^2\tr J\) in this unboosted apparatus. A bit-dependent support or control stress has to be included or independently shown negligible.
+\capn{The square is the returned source of \emph{What a Returning Observer Can Measure}. The vertex coordinates index a finite schedule of straight flights. They impose no ambient spatial lattice.}
+
+\pg{09 \quad CANCELLATION}{filter}{Three settings make a dark pulse}
+\lead{Ordinary gravitational waves detect a difference of two transverse stretches and a transverse shear. Arrange a motion that cancels both readouts in every direction. Check what is left.}
+Use a common duration. Set the port axes for the three trials to
+\[
+ (e_x,e_y),\qquad
+ ((e_x+e_y)/\sqrt2,(e_y-e_x)/\sqrt2),\qquad (e_x,e_z).
+\]
+Write \(J_j\) for the three Fourier stresses. For spatial frequency \(\mathbf k\) let \(u=\mathbf k\times e_x,\ v=\mathbf k\times u\), and, using spatial blocks, set
+\[
+ A_j=|\mathbf k|^2 u^\top J_j u-v^\top J_jv,\quad
+ B_j=i u^\top J_j v,\quad
+ \widehat D=\widehat h\,\sum_j (A\times B)_j J_j .
+\]
+The final cross product lives in the three-dimensional space of settings. Its dot product with either row is zero. Where \(u\ne0\), the rows read the shear components in an orthogonal screen basis, with denominators cleared. Continuity supplies the remaining directions away from zero.
+\sub{Which controls this requires}
+\(A\) and \(B\) have real inverse transforms. The factor \(i\) compensates the odd degree of the second spatial multiplier. Each weight comes from convolutions of compact distributions and derivatives. Take \(h\) a product of four smooth compact real one-dimensional bumps of nonzero integral. The actual weights are then smooth, compact and real. One common time shift can place them all after preparation.
+\boxit{There are three orientations and a continuum of weighted translations. This uses coherent signed shaping, or the equivalent full polarized translation data. Adding three independently measured energies loses the interference and does not perform the test.}
+\capn{The same construction cancels the two screen shears even at non-null momenta. A massive tensor has three additional components. The next calculation shows precisely why they matter.}
+
+\pg{10 \quad WITNESS}{axis}{An exact zero would be informative}
+On \(\mathbf k=r e_z\), write \(b=r/\omega,\ U=1-9b^2/25,\ Z=1-b^2\). Remove the common scalar from the pulse. Its matrix and prices are
+\[
+ D_*= \begin{pmatrix} b^2&0&0&b\\0&-U/2&0&0\\0&0&-U/2&0\\b&0&0&1\end{pmatrix},
+ \quad B_s=(U-Z)^2,\quad B_{1/3}=(U+2Z)^2/6 .
+\]
+\fig{.97}{fig/shear}
+\capn{Weights after common normalization. The open point is a massive limit. At exactly null momentum only the two screen shears count in the tensor channel and both vanish.}
+\pf In the cubic numerators the first two settings give independent screen shears and zero trace. In units \(2p^2(E\omega)^3\), the third has spatial diagonal \((-U,0,1)\). Subtract \(U/2\) times the first. All three flight windows occur as a common product in the cross product construction. On each future mass shell with \(r>0\), their zeros are isolated along this ray, as are the zeros of the separable smoothing. The two displayed prices therefore detect an open patch of every respective shell.\done
+\thm{Theorem A2}Under A, \(Q_0(D)=0\) if and only if \(\rho_0=\rho_2=0\). Indeed a strictly positive integrated weight at every mass cannot integrate to zero against a nonzero positive measure. A bright test with \(E_0[B_{1/2}]>0\) then fixes \(\chi=Q_0/E_0[B_{1/2}]\). The first square after generic smoothing is such a test. The laboratory uses \(-2D_*\) as its reduced axial matrix. Its displayed reduced powers are four times the ones here.
+\boxit{The designed shear cancellation is proved. Zero \emph{total} expenditure is an experimental condition. The calculation supplies no measurement of it in nature.}
+
+\pg{11 \quad THE SPLIT}{retarded}{How a wave determines a static response}
+Let \(G_{m,R}\) solve \((\Box+m^2)G=\delta\) with retarded support. For \(c=1/2,1/3\) put \(P_c S=S-c\eta\,\tr S\), and put \(P_sS=\eta\,\tr S\). Form the directed comparison
+\[
+ I_{\mu,m,c}^*(T_a,S)=\partial_{a^\mu}
+ \int T(x-a):[G_{m,R}*P_cS](x)\dd^4x .
+\]
+Weight the three versions exactly as in §7. This is a candidate with the right experimental bill. Its use in this proof assumes no microscopic field equation.
+\sub{Normalization and sign}
+The Fourier multiplier of \(G_{m,R}\) is \((|\mathbf k|^2+m^2-(\omega+i0)^2)^{-1}\). Taking the real diagonal part of \(-i\omega\widehat G\) gives
+\(\pi|\omega|\delta(\omega^2-|\mathbf k|^2-m^2)\). Both frequency signs together give precisely \(E_m\). Spatial derivatives give \(p_i/\omega_m\) on the future shell. Polarizing real translated tests proves equality of all \(C\)'s.
+\sub{Unbounded masses}
+For \(m\ge1\) use instead \(m^{-2N}(-\Box)^N G_{m,R}\) with \(N\) large. This changes only reciprocal local terms in the primitive, since \(G=m^{-2}(\delta-\Box G)\). Their derivatives cancel in the total. Uniform bounds on the remaining distributions follow in spatial Fourier variables from \(|\sin(\omega_m t)/\omega_m|\le |t|\). Polynomial growth of the measures now suffices for convergence.
+\sub{The remainder has nowhere to go}
+The difference \(I-I^*\) is antisymmetric under interchanging the two histories. On point potential slots it is retarded and, by antisymmetry, advanced in the larger of the two cones. They meet only at the vertex. Thus the difference on potentials is a point-supported distribution, hence a polynomial in Fourier variables.
+\boxit{A subtlety remains. Two disjoint stresses might have overlapping potentials. Locality on their potentials alone is insufficient.}
+
+\pg{12 \quad LOCALITY}{lift}{Contact means contact of the sources}
+\thm{Theorem A3}The difference in §11 is a local differential pairing of the stresses themselves. Thus for disjoint supports \(I=I^*\). The claim concerns the measured impulse, with no need for a gauge choice for the microscopic field.
+\sub{Lifting the contact polynomial}
+Fix an output index and work over the polynomial ring in the four components of \(p\). Write \(U=V^*,\ S=\mathrm{Sym}^2 U,\ i(\xi)=p\odot\xi\). On a patch \(p_j\ne0\) the right inverse in §5 gives a representative \(L_j\in S\otimes S\) of the contact pairing, with only powers of \(p_j\) in denominators. It agrees on conserved fibers on overlaps by the exact differential relations. Real polynomial identities after clearing denominators hold algebraically.
+The annihilator of conserved pairs is the image of
+\[
+ d_1=(i\otimes1,1\otimes i):
+ (U\otimes S)\oplus(S\otimes U)\longrightarrow S\otimes S .
+\]
+Its kernel is the image of the injection \(d_2=(1\otimes i,-i\otimes1)\) on \(U\otimes U\). Both facts follow by locally splitting the injection \(i\) using any invertible \(p_j\).
+\sub{Eliminating denominators}
+Write \(\delta\) for alternating differences on intersections. Lift \(\delta L=d_1 B\), then \(\delta B=d_2 A\), so \(\delta A=0\). Free-module cocycles of degrees one and two here are coboundaries. Indeed, take one Laurent monomial at a time. It may occur only on intersections containing its negative-index set. Insertion of a vertex outside that set contracts the complex in positive degrees. If all four exponents are negative, only degree three occurs.
+Thus \(A=\delta A'\), \(B-d_2 A'=\delta B'\), and \(L-d_1 B'\) agrees everywhere. The intersection of the four localizations is the polynomial ring. Pull back this global polynomial to potential slots. It agrees off zero, hence identically. Compact potential exactness in §5 concludes the proof.\done
+\capn{Without a causal gap, an instantaneous reciprocal interaction of finite spatial extent would pass the total-bill test. This is where the propagation front carries physical weight.}
+\pg{13 \quad STATIC LIMIT}{force}{What a finite apparatus can weigh}
+Conservation gives \(\int T^{0\mu} \dd^3x=0\) on every slice of a compact history. Switching on an isolated point mass for a minute would violate the model. Instead, for a symmetric compact spatial array \(M\) and a smooth compact time window \(g\), use
+\[
+ T^{00}=g\,\partial_i\partial_jM^{ij},\quad
+ T^{0j}=-g'\partial_i M^{ij},\quad T^{ij}=g''M^{ij}.
+\]
+This signed contrast is exactly conserved. Choose the same kind of second apparatus in a disjoint spatial tube.
+\sub{After the dark and bright tests}
+Under the outcome of A2, only \(G_{0,R}=\delta(t-r)/(4\pi r)\) remains. Choose identical unit-integral radial spatial bumps with \(M^{zz}\) the sole component. Separate their centers by \(r\) along \(z\), outside the sum of radii. During aligned plateaus, after light travel across the apparatus, the spatial pairing is the fourth axial derivative of \(1/r\), by the harmonic mean-value property applied twice. The radial impulse per unit plateau time tends to
+\[
+ \frac{\chi}{8\pi}\frac{\ud^5}{\ud r^5}\frac1r
+       =-\frac{120\chi}{8\pi r^6}.
+\]
+With fixed ramps the coefficient can be extracted exactly by differencing two plateau durations longer than the largest delay. The two end contributions then agree separately.
+\sub{Permanent masses}
+Suppose a stationary translation-invariant dust response agrees on these plateau tests for all \(M\), with the force kernel decaying at infinity. All fourth derivatives of its difference from the predicted force vanish on punctured space. There the difference is a polynomial of degree at most three, killed by decay. With a potential vanishing at infinity,
+\[
+ V(r)=-\frac{G_N M_1M_2}{r},\qquad G_N=\frac{\chi}{8\pi}.
+\]
+\boxit{The \(r^{-6}\) reading is for two compensated sources. The inverse-square force is the unique decaying extension under the stationary premise. Eternal boundary charges require their own test.}
+
+\pg{14 \quad PRECISION}{bound}{What if the meter only reads nearly zero?}
+A small dark bill is not the same as exact silence. Some masses are very weakly excited by a chosen window. For stationary exchange by the decaying shell Green functions put
+\[
+ \dd\nu=\tfrac{\chi}{2}\delta_0+\tfrac23\dd\rho_2+\dd\rho_0,\qquad
+ f(x)=(1+x)e^{-x},\qquad {\cal F}(r)=\int f(rm)\dd\nu(m).
+\]
+Unit masses have inward force magnitude \({\cal F}/(4\pi r^2)\). A purely spatial stress with components
+\((a\times\nabla)_i(a\times\nabla)_j(b\cdot\nabla)^3 h(x)g(t)\)
+is conserved and rank one in Fourier space. Its three channel weights have exactly the dust ratios. Normalize the bill by the known spatial factor, leaving an average over spatial frequency with probability \(\pi\) proportional to
+\(|a\times k|^4 |b\cdot k|^6|\widehat h(k)|^2\dd^3k\).
+\sub{Two compact measurements}
+Put \(\kappa=\int f(r|k|)\dd\pi\). Since \(f(x)f(y)\le f(\sqrt{x^2+y^2})\le f(x)\), an ideal temporal power \(f(r|\omega|)\) gives a bill between \(\kappa{\cal F}\) and \({\cal F}\). The finite-force argument uses two compact smooth replacements \(H,G_T\) of duration at most \(2r(T+1/64)\). Write \(E_H,E_T\) for their normalized bills. With \(\delta=20/(\pi_{\rm circ}T^3)\), \(e=\delta(2+\delta)E_H\), where \(\pi_{\rm circ}\) denotes the circle constant, one has
+\[
+ \max(0,E_T-e)\ \le\ {\cal F}(r)\
+       \le\ \min(E_H,E_T+e)/\kappa .
+\]
+A spatial enlargement sends \(\kappa\) to one. This admits a continuum down to zero mass. No finite adaptive list determines the force for every spectrum. Compact energy kernels of positive mass are \(C^2\) up to \(m^2=0\), whereas \(f(rm)\) has a singular second derivative there. Orthogonal projection gives two positive densities with identical answers.
+\capn{Exact identification on the boundary of a positive cone by a zero reading is compatible with this impossibility for general interior spectra. See Appendix I for synthesis.}
+
+\pg{15 \quad FIELD EQUATION}{jets}{A different experiment for nonlinear gravity}
+\lead{A force measurement around a flat state cannot settle which nonlinear equation holds. We can change the matter at a common surface while keeping its intrinsic geometry and first normal derivative fixed.}
+\thm{Hypotheses B}Assume a physical four-dimensional Lorentzian metric with Levi-Civita connection and a local equation in orthonormal components
+\[
+ T^{ij}=F^{ij}(R),\qquad R\in{\cal R},\qquad \dim{\cal R}=20 .
+\]
+Here \({\cal R}\) is the algebraic curvature space. The map is \(C^2\) on a neighborhood of the tested values and equivariant under connected local Lorentz transformations. Output indices are symmetric. We allow arbitrary nonlinear dependence on the Weyl and Ricci parts. This is a second-order law of the metric alone. Higher derivatives and independent fields are excluded.
+\sub{A weak exchange}
+For a timelike covector \(k\) let
+\[
+ {\cal R}_k=\mathrm{Sym}^2(k\wedge V^*),\qquad
+ {\cal B}_k=\{A^{ij}=A^{ji}:k_i A^{ij}=0\}.
+\]
+Both have dimension six. Matching the induced metric and second fundamental form across a regular spacelike surface fixes the tangential and single-normal curvature components by Gauss and Codazzi. Only \({\cal R}_k\) can jump. Include every gate contribution in \(T\).
+\sub{Repeatability, stated precisely}
+At each \(R\) of a tested set \(S\) and each listed normal, take pairs \(R_\pm\) in \(S\) tending to \(R\). For each requested contrast \(A\) require sequences with \(\tau\downarrow0\),
+\[
+ \Delta R=O(\tau),\quad
+ \operatorname{dist}(\Delta R,{\cal R}_k)=o(\tau),\quad
+ \Delta T=\tau A+o(\tau).
+\]
+A subsequence gives \(X=\lim\Delta R/\tau\) with \(DF_R X=A\). Differencing \emph{any} smooth identity that holds throughout \(S\) gives its derivative along \(X\). Endpoints must be retestable. One isolated matching surface would not suffice.
+
+\pg{16 \quad FULL ACCESS}{six}{Six stress changes in ten frames}
+\thm{Theorem B1}At each tested reading ask for six independent \(A\)'s in \({\cal B}_k\) for each of the ten normals below. On each piecewise smoothly path-connected component of \(S\),
+\[
+ T=\alpha G+\beta g,\qquad \alpha\ne0 .
+\]
+No divergence identity for the candidate \(F\), variational principle or affine curvature dependence is assumed.
+\sub{The same collision, boosted}
+Boost the §8 square along the first axis with speed \(3/5\). In the surface frame the two incident momenta are \((17/8,15/8,0,0)\) and \((1,0,0,0)\). The outgoing momenta are \((25/16,15/16,\pm3/4,0)\). Per unit number flux the stress is \(P\otimes P/P^0\). Its change has zero temporal components and spatial diagonal
+\[
+ (-9/17,18/25,0),\qquad \text{sum}=81/425 .
+\]
+Three cyclic permutations and their versions after a \(45^\circ\) turn in the active plane span all spatial symmetric matrices. Without the boost the sum would vanish. Coordinating an entire weak surface is a stronger requirement than operating one collision gate.
+\sub{A finite linear certificate}
+Use \(k=(2,a,b,c)\) with triples
+\[
+\begin{matrix}
+(-1,0,-1)&(0,1,1)&(-1,-1,1)&(0,-1,1)&(1,1,-1)\\
+(-1,1,0)&(0,-1,-1)&(-1,0,1)&(0,1,-1)&(1,1,1).
+\end{matrix}
+\]
+The six attained directions form a basis in each input space. Thus \(k_i(DF_R X)^{ij}=0\) there. In 200 unknown entries these constraints have rank 190. Reduction modulo 1009 certifies the lower bound. The ten independent solutions in §17 give the upper bound. The ten spaces span all 20 curvature directions. Nine normals cannot force this unrestricted linear identity, by a shared-row count.
+
+\pg{17 \quad THE DERIVATIVE}{dual}{Why the coefficient has to stop varying}
+Let \(C\) be a symmetric covariant matrix and define, using the volume tensor,
+\[
+ L_C(R)^{ij}=\epsilon^{iacm}\epsilon^{jbdn}C_{mn} R_{acbd}.
+\]
+Each map passes the balance test at \emph{every} \(k\) because the left contraction sees a repeated \(k\). On a decomposable two-form square \(P\), \(L_C(P)\) is \(DCD^\top\) up to a common nonzero factor, with \(D\) the volume-dual simple bivector. Testing coordinate planes detects every component of \(C\). Thus these are the ten independent maps needed in §16, and \(DF_R=L_{C(R)}\) there.
+\sub{Two useful ranks}
+Regard \(L_Z\) as a linear map from curvature to symmetric matrices. For \(Z\) of ranks \(1,2,3,4\) its ranks are \(6,8,10,10\), respectively. Complex congruence reduces the calculation to diagonal zeros and ones. A finite rational certificate in the replay spans curvature by simple squares and checks all four images. The rank over the reals is unchanged by complexification.
+\sub{A shorter proof of rigidity}
+Recover \(C\) by a fixed linear left inverse on maps \(L_C\). Differencing the identity for \(DF\) on retested pairs, whose limits span curvature, gives
+\[
+ L_{DC[X]}(Y)=D^2F[X,Y]=L_{DC[Y]}(X).
+\]
+For \(X\) a simple square the right side ranges over matrices supported on one plane, a space of dimension three. The left side has rank at least six unless \(DC[X]=0\). Such squares span, so \(DC=0\) there.
+By frame equivariance and uniqueness, \(C\) is invariant under all infinitesimal Lorentz transformations and hence proportional to \(g\). The Einstein map is a nonzero invariant balanced map, so \(DF=\alpha DG\). Equivariance of \(F\) makes \(F-\alpha G\) invariant as well. Integration along the tested paths gives constant \(\alpha,\beta\). The six-dimensional response forbids \(\alpha=0\).\done
+\capn{The next theorem uses the plane argument more heavily.}
+\pg{18 \quad RADIATION ONLY}{five}{The missing sixth direction}
+\lead{Radiation changes shape without supplying an independent trace. Insisting on all six changes would rule out the very material carried by the two-reader front.}
+\thm{Theorem B2}Keep the local law and repeatability of §15. Let \(\tr_g F=0\) throughout \(S\). Suppose some \(C^2\) Lorentz-invariant scalar \(N\) is constant on \(S\) with \(n=dN_R\ne0\) at every tested point. One may take \(N=\tr_g F\) if its derivative is nonzero. No shape for this scalar or its level set is prescribed.
+At every tested point require five independent transverse trace-free contrasts for each of the following 56 timelike normals,
+\[
+ k=(6,a,b,c),\quad a,b,c\text{ nonnegative integers},\quad a+b+c\le5 .
+\]
+Then on each piecewise smooth path component
+\[
+ T=\alpha G+\beta g,\quad \alpha\ne0,\quad
+ {\rm Scal}=4\beta/\alpha,\quad dN_R\ \parallel\ d{\rm Scal}_R .
+\]
+Only the value and derivatives along the accessible hypersurface are identified. A normal derivative of the constitutive law is free.
+\sub{Physical content of the five changes}
+Two opposite massless beams can exchange their axis at a fixed energy. In the surface frame their spatial change is proportional to \(u u^\top-v v^\top\) for orthogonal unit axes. Two coordinate differences and three diagonal turns provide exactly five independent changes. They conserve four-momentum with no particle rest mass. Analytic two-sided solutions realizing the ideal changes exist for Einstein gravity at positive definite radiation stress.
+\boxit{A regular scalar restriction is substantive. Traceless material alone does not grant it if the operator is identically traceless in its entire domain. The proof will determine which regular restriction can be compatible with these observations.}
+
+\pg{19 \quad FACTORIZATION}{normal}{Identifying an unknown hypersurface}
+Fix \(R\) and write \(L=DF_R,\ H=\ker n\). Let \(P_k h\) be the principal curvature variation of a symmetric metric perturbation \(h\) with second derivative pair \(k\otimes k\). It has image \({\cal R}_k\), is quadratic in \(k\), and annihilates \(k\odot v\). For each output component \(j\) define rows on \(h\),
+\[
+ q(k)=nP_k,\qquad w^j(k)=k_i L^{ij}P_k.
+\]
+At a sampled \(k\) with \(q\ne0\) the five attained directions span \(H\cap{\cal R}_k\), so \(w^j\wedge q=0\). This also holds where \(q=0\). These minors are homogeneous quintics. The 56 samples determine each by restriction to \(k_0=6\) and polynomial interpolation. The products of binomial polynomials in \(a,b,c\) through total degree five give a triangular evaluation matrix with unit diagonal.
+\sub{No hidden denominator}
+The entries of \(q\) have no nonconstant common factor. Otherwise division leaves a constant or linear symmetric matrix polynomial transverse to \(k\), which must be zero. In the linear case the coefficients would be symmetric in two slots and antisymmetric in an overlapping pair, impossible by the adjacent-transposition braid relation. The row is not identically zero since the curvature symbols span. Unique factorization now gives
+\[
+ w^j(k)=k_i B^{ij} q(k)
+\]
+with \(B\) constant in \(k\). Indeed the rational quotient has denominator dividing every entry of \(q\), and degrees leave a linear numerator.
+For \(X=(k\wedge l)^{\otimes2}\), symmetry of \(L(X)\) gives
+\((k_i B^{ij} l_j-l_i B^{ij}k_j)n(X)=0\).
+Simple squares span, so the second polynomial is nonzero and \(B\) is symmetric. Thus \(L-Bn\) passes the full balance test. By §17,
+\[
+       L=L_C+B n .
+\]
+This is a pointwise conclusion. Both \(B,C\) vary \(C^1\) locally on the tested set by solving full-rank linear systems on a fixed nonvanishing minor.
+
+\pg{20 \quad RIGIDITY}{hypersurface}{The five changes really are enough}
+Any covector \(m\) vanishing on all attained limiting directions satisfies
+\((mP_k)\wedge(nP_k)=0\) on the samples. The same interpolation, now of degree four, gives \(m\propto n\). Thus the directions span \(H\). Differencing the identity of §19 there, restricting its argument to \(Y\in H\) and using symmetry of both Hessians gives
+\[
+ L_{DC[X]}(Y)=L_{DC[Y]}(X),\qquad X,Y\in H.
+\]
+The terms \(B D^2N\) cancel. The terms \(DB\,n\) vanish on tangent arguments.
+\sub{A rank obstruction on a hyperplane}
+Choose a basis \(P_1,\ldots,P_{20}\) of simple squares rescaled to \(n(P_i)=1\). Such a basis exists since a polynomial vanishing on all simple squares with nonzero evaluation vanishes on all of them. For \(X=P_i-P_j\) the right side has image in the sum of two plane-supported symmetric spaces, of dimension at most six. On the left, restricting to \(H\) loses at most one rank. Section 17 implies \(\rank DC[X]\le1\).
+The 19 matrices \(DC[P_i-P_1]\) have rank at most one and so do all pairwise differences. Two rank-one symmetric matrices with distinct image lines have difference of rank two. Thus the range of \(DC|_H\) has dimension at most one. If nonzero write \(DC[X]=\ell(X)Z\) there. The same Hessian equality would force \(\rank L_Z|_H\le1\), whereas its rank is at least five. Hence \(DC|_H=0\).
+\sub{Closing the inference}
+The coefficients are unique by the ranks, and their extraction is equivariant along Lorentz orbits of the identities. Those directions lie in \(H\), so \(C\) is invariant. Thus \(L|_H=\alpha DG|_H\) with \(\alpha\ne0\). Tracelessness on retests forces \(H=\ker d{\rm Scal}\). Equivariance and integration along paths now give B2 as in §17.\done
+\capn{The two local tests are alternatives. B2 requires more orientations but permits entirely massless exchanges. It makes no claim of minimality for 56 orientations.}
+
+\pg{21 \quad COMPATIBILITY}{calibration}{Which metric are the readers using?}
+\lead{Two correct equations can refer to different physical objects. A coupling inferred by measuring work can be used in the curvature equation only after checking a common normalization.}
+Linearize \(G+\Lambda g=T/\alpha\) about flat vacuum with \(\Lambda=0\), or in a justified common short-distance limit. In harmonic gauge and the sign convention of §1, the trace-reversed perturbation satisfies
+\[
+ -\tfrac12\Box\bar h=T/\alpha,\qquad
+ h=-\tfrac2\alpha G_{0,R}*(T-\eta\,\tr T/2)
+\]
+for the retarded part. If freely carried matter uses this metric and the gate transfers are included, the geodesic equation gives the debit
+\[
+ I_\mu(T_a,S)=-\tfrac12\partial_{a^\mu}
+      \int T(x-a):h[S](x)\dd^4x .
+\]
+Compare with §11 on disjoint histories. A nonzero common tensor calibration, with no additional field carrying that signal, fixes
+\[
+ \chi=\alpha^{-1}=8\pi G_N,\qquad \Lambda=\beta/\alpha.
+\]
+A change of units or how stress couples would change this statement. On the trace-free branch the tensor coefficient can be compared on trace-free sources. Testing the dust extension of §13 requires additional source access.
+\sub{Two distinct failures of inference}
+A term quadratic in the Einstein tensor can leave flat first-order measurements unchanged and change the local response in matter. A metric action containing \(R+\gamma R^3\), with \(R\) now scalar curvature, also agrees at flat linear order but brings in higher derivatives. B tests the first possibility and excludes the second by its choice of constitutive class.
+\boxit{The local law remains a physical hypothesis. No step turns a finite memory directly into a spacetime metric, forces a universal equivalence principle, or supplies the incoming homogeneous field.}
+\capn{The remaining sections use \(\alpha>0\) and assume the same metric governs the contact front and the curvature readings. They can be read without the flat identification if a separate signed calibration is available.}
+\pg{22 \quad THE MATERIAL}{finite}{What a joint record actually costs}
+At one Bell address the first wing is exactly tracial. With a tracial pilot write
+\[
+ Z_j=L^{-1/2}\sum_{a=1}^L\sigma_{A_a,j},\qquad
+ H_B=\sum B_{ij}\sigma_i\otimes Z_j,\qquad
+ F_L(B)=\langle|H_B|\rangle_{\rm tr}.
+\]
+Here the trace is normalized. \(B\) is an invertible three-current matrix. Its principal speeds are \(s_i>0\) in fixed group coordinates. A common rescaling between the local energy unit and the front unit must be kept in a dynamical test.
+\sub{A measurable price}
+A plain trace of the exchange is zero. A separate control coherently records its sign while the coupling is off. Quench on \(\tau_z\otimes H_B\) with that sign as control. All occupied energies are \(|h|\) and the work of this switch is \(F_L\). Both signs are kept. At fixed state the first strain gives the trace against \(\operatorname{sign} H_B\), with a permitted subgradient on the kernel. Preparation of the flag and what happens to its energy later are real parts of the account.
+\sub{An exact inequality at every size}
+\(F_L\) is a norm since the map \(B\mapsto H_B\) is linear and injective. Independent pilot and collective spin rotations give \(SO(3)\) invariance on each side. Evenness extends this to orthogonal invariance. On the diagonal it is a symmetric convex norm of the speeds. For any subgradient \(v\), coordinate flips and swaps give \(v_i\ge0\) and \((s_i-s_j)(v_i-v_j)\ge0\), with \(\sum s_i v_i=F_L\). Choose extreme axes, resolving ties by extreme \(v\). The pressure per common density factor is \(\Pi_i=s_i v_i\). Hence
+\[
+ \Pi_{\rm fast}-\Pi_{\rm slow}\ \ge\
+ (1-s_{\min}/s_{\max})F_L/3 .
+\]
+\boxit{Pauli moments give \(\norm B_F/\sqrt3\le F_L\le\norm B_F\), uniformly in \(L\). A fixed relative directional mismatch survives growth of the archive at fixed overall speed.}
+
+\pg{23 \quad ROUNDNESS}{round}{When the same space has to carry the load}
+Choose invariant group axes with \([X_i,X_j]=2X_k\) cyclically, dual forms \(\sigma_i\), and static metric
+\[
+ \ud t^2-\sum_i A_i\sigma_i^2,\qquad
+ A_i=s_i^{-2},\quad D=A_1A_2A_3,\quad n_i=2 A_i/\sqrt D .
+\]
+In the orthonormal frame \([e_j,e_k]=n_i e_i\). Koszul's formula gives the spatial Ricci eigenvalues and the Einstein stress relations
+\[
+ r_i=\tfrac12(n_i^2-(n_j-n_k)^2),\qquad
+ \rho+p_i=\alpha r_i,\qquad \rho+\sum_i p_i=-2\beta .
+\]
+\thm{Theorem C1}If the physical pressure differences are a positive common multiple of those of §22 and any remaining pressure is isotropic, the static front is round. No assumption of positive directional enthalpy is needed.
+\pf Let \(i\) be a longest axis, \(j\) a shortest and \(k\) the remaining one. Unless equal,
+\[
+ r_i-r_j=(n_i-n_j)(n_i+n_j-n_k)>0 .
+\]
+Positive \(\alpha\) requires \(p_i>p_j\), while the finite inequality requires \(p_i<p_j\). This is impossible.\done
+\sub{Recovering the lengths from other sources}
+For arbitrary positive \(r_i=(\rho+p_i)/\alpha\) the unique squared lengths are
+\[
+ u_i=\sqrt{r_j r_k/(2r_i)},\qquad
+ A_i=\frac4{(u_i+u_j)(u_i+u_k)} .
+\]
+Indeed \(u_i=(A_j+A_k-A_i)/\sqrt D\) gives \(r_i=2u_j u_k\), and the pair sums are positive. At \((r,0,0)\) there is a genuine loss of uniqueness. Only \(A_1=A_2+A_3=8/r\) is fixed.
+\capn{The longest-versus-shortest comparison reverses the pressure order required by curvature. The finite norm bound strengthens the large-archive argument.}
+
+\pg{24 \quad SUPPORT}{occupation}{Which radius can the records support?}
+\sub{A continuation into moving geometries}
+In the tracial wing the joint moments of \(Z\) tend to those of a standard three-dimensional Gaussian. Products with an unpaired site have zero trace and at leading order only pairings survive. This suggests a homogeneous collisionless occupation radial in canonical body momentum \(q\) before the speeds are chosen. The choice that this occupation persists as matter, with kinetic stress, is extra physics. Allow masses \(m\) and fixed invariant inventory \(\dd\mu(m,q)\) of finite energy. Put
+\[
+ \epsilon=\sqrt{m^2+\sum q_i^2/A_i},\quad
+ \rho=\int\epsilon\,\frac{\dd\mu}{\sqrt D},\quad
+ p_i=\int\frac{q_i^2}{A_i\epsilon}\,\frac{\dd\mu}{\sqrt D}.
+\]
+The body equation \(\dot q=\pm 2q\times\nabla_q\epsilon\) preserves \(|q|^2\) and phase volume even for changing axes of fixed orientation. Thus this radial distribution solves collisionless transport. Convexity of \(\int\epsilon\dd\mu\) in log speeds implies the same pressure order as in §22.
+\sub{The two static readings}
+If all lengths are \(a_0\), put \(K=a_0^{-2}\). The independent equations are
+\[
+ a_0^2(\rho_0+p_0)=2\alpha,\qquad
+ \beta=-(\rho_0+3p_0)/2 .
+\]
+The left side of the first decreases strictly from infinity to zero with radius for any nonzero positive-energy inventory. Thus the radius is unique, and the second equation is a separate condition on the background. For massless particles \(\rho=C/a^4\), \(p=\rho/3\), giving
+\[
+ a_0^2=2C/(3\alpha),\qquad \beta=-\rho_0 .
+\]
+\boxit{Vacuum or pure cosmological stress cannot hold this static geometry. A fixed material inventory selects a possible radius. The integration constant still has to agree. No mechanism here promises that agreement.}
+
+\pg{25 \quad DEPARTURE}{drift}{A round equilibrium is fragile}
+Write \(\sqrt{A_i}=a_0e^{x+y_i}\), \(\sum y_i=0\), \(H=\dot x\), and keep the matched inventory of §24. For diagonal homogeneous evolution the exact constraint reads
+\[
+\begin{aligned}
+ H^2&=V(x)+E/3,\qquad V=(\rho(x,0)-\beta)/(3\alpha)-K e^{-2x},\\
+ E&=\tfrac12|\dot y|^2+K e^{-2x}U(y)+[\rho(x,y)-\rho(x,0)]/\alpha ,\\
+ U&=3+\textstyle\sum e^{4y_i}-2\sum e^{-2y_i}.
+\end{aligned}
+\]
+Here \(V\ge0\) by the monotonicity in §24 and \(V(0)=V'(0)=0\). The shape potential \(U\) has a unique zero minimum at the origin, and the last term is nonnegative by convexity. For radiation \(V=K(1-e^{-2x})^2/2\).
+\fig{.94}{fig/drift}
+\capn{The line gives the round radiation constraint. The bands bound nonzero shape energy initialized at \(x=0\) with \(E/(3K)=0.035,0.12\). Neither band can touch zero at finite \(x\).}
+\thm{Theorem C2}With the stated collisionless occupation, \(E>0\) forces a definite sign of \(H\) and escape from every bounded interval of log radius in finite proper time in either direction, while the same equations apply.
+\pf The shape equation yields \(-6E\le\ud E/\ud x\le-2E\). For radiation the three terms of \(E\) contribute factors \(-6,-2,-4\) respectively. Thus \(E\) stays bounded below by a positive number on bounded ranges of \(x\), and \(|H|\ge\sqrt{E/3}\). Bounded \(x\) also bounds \(E,H,\dot y\) on finite intervals, giving continuation.\done
+
+\pg{26 \quad EXACT SOLUTIONS}{exact}{The inventory changes the outcome}
+In the round massless sector keep \(\beta,\alpha\) fixed and multiply the matched inventory by \(\nu>0\). Write \(s=(a/a_0)^2\), \(u=\sqrt{2K}(t-t_0)\). The Friedmann constraint and acceleration equation reduce to
+\[
+ \dot s^2=2K[(s-1)^2+\nu-1],\qquad
+ \ddot s=2K(s-1).
+\]
+The acceleration equation matters at a turning point. The positive portions of the following solutions exhaust the possibilities.
+\[
+\begin{array}{cll}
+ \nu<1 & 1\pm\sqrt{1-\nu}\cosh u & \text{bounce or recollapse}\\
+ \nu=1 & 1+C e^{\pm u} & \text{equilibrium or departure}\\
+ \nu>1 & 1+\sqrt{\nu-1}\sinh(\pm u) & \text{monotone crossing}
+\end{array}
+\]
+\sub{A test insensitive to the mass mixture}
+At matched inventory write \(\ddot x=\lambda^2x\), \(\ddot y_i=-\omega^2y_i\) for the linear equations. Put \(z=|q|^2/(a_0^2\epsilon_0^2)\) and \(J=\alpha^{-1}\int z(5-z)\dd\rho_0\), with \(\dd\rho_0\) the equilibrium energy measure. Differentiating §24 and using the angular second and fourth moments gives
+\[
+ \lambda^2=K+J/6,\quad \omega^2=8K+2J/15,\quad
+ \boxed{5\omega^2-4\lambda^2=36K}.
+\]
+For radiation \(\lambda^2=2K,\ \omega^2=44K/5\). A periodic shape at strictly fixed volume would violate the second-order constraint
+\[
+ 3(\dot x^2-\lambda^2x^2)=
+ \tfrac12(|\dot y|^2+\omega^2|y|^2).
+\]
+\boxit{This is a consistency relation for the chosen occupation law. It need not survive a different microscopic evolution. We can test it directly against the finite quantum records.}
+\pg{27 \quad FINITE QUANTUM MATTER}{finitebands}{Frozen, adjusted or evolving?}
+\lead{The pressure at one instant is insufficient to predict an oscillation. The response of the occupied levels during the movement enters at the same order as the restoring force.}
+Use \(\hbar=1\). In this extension keep the round matched radiation density \(\rho_0/\alpha=3K/2\). Resolve the \(L\) first wings into spins \(j=L/2-i\) with multiplicities
+\[
+ m_j=\binom Li-\binom L{i-1},
+ \qquad i=0,\ldots,\lfloor L/2\rfloor.
+\]
+This follows by differencing adjacent magnetic weight counts. Ignore the zero spin, annihilated by every current. Put \(q=2j+1,\ c=j(j+1)\). For a unit trace-free direction \(v\) in log lengths write
+\[
+ D(y)=\sum_i e^{-y v_i}\sigma_i J_i,\quad D=D(0),\quad X=D'(0).
+\]
+Pilot and wing factors commute. With the group bracket of §23 the front generator at the reference volume is \(2\sqrt K D(y)\). Indeed \(\sum \sigma_{A}=2J\), and unit angular speed is \(\sqrt K\) in proper time. This time calibration is crucial. Merely measuring the normalized price of §22 would leave the transition rate free.
+\sub{Two signs and two energy scales}
+Since \(D^2=cI-D\), the eigenvalues are \(j,-j-1\), with projectors \(P_+=(D+(j+1)I)/q,\ P_-=I-P_+\). In a tracial preparation with the sign recorded, the two unnormalized diagonal density blocks are these projectors. They feel the Hamiltonians \(\pm2\sqrt K D(y)\). Flag coherences do not enter block-diagonal force readings. Since \(\Tr|D|=4c\), relative energy weights are
+\[
+ w_j=\frac{m_j(q^2-1)}{\sum_h m_h((2h+1)^2-1)}.
+\]
+\boxit{This is a homogeneous expectation-value coupling to a classical shape coordinate, with fixed inventory and no independent controller shear. It is an additional material model. The finite Hilbert space alone does not define its own Einstein equation.}
+
+\pg{28 \quad RESPONSE}{matrix}{Deriving the susceptibility}
+The pressure contribution to the shape equation is the negative average derivative of the Hamiltonian divided by volume. Normalize the associated stiffness by the initial matter energy. A frozen state gives \(\Tr[(P_+-P_-)D''(0)]/(4c)=1/3\) by rotational symmetry.
+\sub{The matrix element}
+Put \(B_j=\Tr(P_+ X P_- X)\) on pilot times one spin block. Then
+\[
+ B_j=\frac{c(4c-3)}{5q}.
+\]
+To reproduce the reduction, expand the projectors. The numerator before dividing by \(q^2\) is \(c\Tr X^2-\Tr DX^2-\Tr DXDX\). The three traces, in order, are \(2qc/3,\ qc/3,\ 2qc(2-c)/15\). These follow by Pauli multiplication, \(\sum_a J_aJ_bJ_a=(c-1)J_b\) and
+\(\Tr_J(\sum v_i J_i^2)^2=qc(4c-3)/30\). The last identity is obtained from \(\sum_{m=-j}^j m^4=qc(3c-1)/15\) and \(\sum J_i^2=cI\).
+\sub{Unitary motion of the flag blocks}
+Let \(d=2\sqrt K,\ \Delta_j=dq\). The perturbation \(R_\pm\) to the unnormalized density satisfies
+\[
+ i\dot R_\pm=\pm d\,[D,R_\pm]\ \pm d\,y(t)[X,P_\pm].
+\]
+Only opposite bands mix. For \(y(t)=y_0e^{-i\omega t}\) take the particular solution off resonance. In the plus flag its \(+-\) and \(-+\) blocks have coefficients \(d/(\Delta_j-\omega)\) and \(d/(\Delta_j+\omega)\) times the corresponding \(yX\) blocks. In the minus flag the coefficients exchange and change sign. Hence \(\Tr[(R_+-R_-)X]/(4cy)\) adds
+\[
+ \frac{B_j}{cq}\frac1{1-\omega^2/\Delta_j^2}
+ =\frac{1-4/q^2}{5(1-\omega^2/\Delta_j^2)}
+\]
+to the frozen value. The zero-frequency limit gives the adiabatic Hessian. A sudden step instead gives the extra factor \(1-\cos(\Delta_j t)\) multiplying the zero-frequency correction.
+
+\pg{29 \quad DETUNING}{detune}{The same front fixes the gap}
+\thm{Theorem C3}For a coupled linear shear mode with \(z=\omega^2/K\), the geometric term \(8K\) and the stiffness of §28 give
+\[
+ z=\frac{17}{2}+\frac3{10}\sum_{j>0} w_j
+          \frac{q_j^2-4}{q_j^2-z/4}.
+\]
+Omit zero numerators. For \(L>1\) the lowest root \(z_L\) satisfies \(8.5<z_L<8.8\). All coupled squared frequencies are real and positive. For \(L=1\) only \(8.5\) remains in the shear equation.
+\pf Only \(q\ge3\) can supply a pole, so the first is at least 36. The left minus right side is negative at \(8.5\), positive at \(8.8\), tends to minus infinity from the left at each pole and plus infinity from the right. We have one root in the low interval, another between that interval and the first pole, and one between each consecutive pair. Clearing \(n\) distinct active poles gives degree \(n+1\). This exhausts it, with simple roots. Unforced internal modes invisible to shear are outside this count.\done
+\sub{What the front prevents}
+If a different clock set the internal gaps, one active pole of normalized squared gap \(d_*\) and weight \(g_*>0\) would give
+\[
+ (z-8.5)(d_*-z)=g_*d_* .
+\]
+Its discriminant \((d_*-8.5)^2-4g_*d_*\) can become negative at resonance. In the common-clock model the spin with the smallest nonzero gap, \(j=1/2\), has \emph{zero} off-diagonal shear matrix element, and the others are too high for that collision.
+\boxit{This is a statement about the linear response coupled to shear. A perturbation of volume is still unstable. The nonlinear escape bound of §25 uses a fixed collisionless distribution and has not been extended to arbitrary coherent flag dynamics.}
+\capn{Degenerate eigenspaces within a band are harmless here because their initial densities are scalar. Arbitrary initial block coherences would change the response experiment.}
+
+\pg{30 \quad FINITE CORRECTION}{corr}{A prediction that counts the records}
+\fig{.99}{fig/bands}
+\capn{The first few sizes resolve the spin sectors. The frozen instantaneous value is \(8.5\). The slowly adjusted and dynamically evolving predictions approach one another for large archives.}
+Write \(M=\binom{L}{\lfloor L/2\rfloor}\). Include the singlet in sums with zero numerator, omitting it in any ratio where it has zero weight. Telescoping the multiplicities gives
+\[
+ \sum_j m_j=M,\qquad
+ \sum_j m_j(q_j^2-1)=(2L+\one_{\{L\ {\rm odd}\}})M .
+\]
+Indeed for \(k=L-2i\), successive differences of \(k(k+2)\) are \(4k\), with an endpoint correction \(-1\) at \(k=1\). Use \(k\binom Li=L[\binom{L-1}i-\binom{L-1}{i-1}]\).
+For any fixed \(q\), \(m_j/M=O(q/L)\) by the binomial ratio. Thus the distribution \(m_j/M\) escapes to large \(q\). On \(q\ge2\), \((q^2-1)/(q^2-z_L/4)\) is bounded and tends to one uniformly at large \(q\). Consequently
+\[
+ 8.8-z_L=\tfrac3{10}(4-z_L/4)\sum_{j>0}
+              \frac{w_j}{q_j^2-z_L/4},\qquad
+ \boxed{\lim_{L\to\infty} L(8.8-z_L)=27/100}.
+\]
+\capn{Computed roots for \(L=2,8,32,128\) are \(8.719941,8.769913,8.791646,8.797883\). The check uses direct spin matrices, independent signed unitary quenches, and coupled spectra as well as the scalar equation. The formula compares equilibrium families at their own matched curvature.}
+\pg{31 \quad PHYSICAL CHECK}{port}{What can the receiver actually read?}
+\sub{A receiver made of its own old records}
+The receiver model distinguishes between a state having a formal front and a receiver actually learning a bit there. A receiver carries \(M\) copies of its own letter. For a pair of letters the smallest effect certain to accept every equal pair is the symmetric projection, since \(r\otimes r\) spans the symmetric space. A mismatched product pair is rejected with probability \((1-|\langle r|v\rangle|^2)/2\).
+The branch now uses the mean \(Q\) of the antisymmetric projections over \emph{all} \(LM\) signal and receiver pairs. Every contact has the same strength. A passive flag feels
+\[
+ H_{\rm rec}=gX_{\rm flag}+|1\rangle\langle1|\otimes Q .
+\]
+A perfect match flips it in time \(\pi/(2g)\). For mismatch eigenvalue \(q\ge c>0\) the amplitude of an unwanted flip is at most \(2g/q\). Even the slow phase accumulated through the pulse is \(O(g/q)\). Append the \(M\) reference letters by an isometry \(V\). Then \(V^\dagger QV=(1-Y)/2\) and the residual into orthogonal reference states has norm at most \(M^{-1/2}\). Spectral separation controls the small-\(q\) tail by \(2/(c\sqrt M)\) in amplitude for inputs with compressed mismatch at least \(2c\).
+\sub{A directed bit, with costs}
+A pilot half turn about \(n\) reverses the two transverse exchange terms. Symmetric alternating evolutions select the single longitudinal generator \(\sigma_n\otimes\sum\sigma_{A,n}\). On a tracial wing, spin moments give vector error \(O_t(L^{3/2}/m^2)\) with \(m\) cycles. Choosing \(L^{3/4}\ll m\ll L\) makes steering subleading on the flight scale if the exchange can be paused. The two pilot eigenstates reach different product addresses. An appropriate passive receiver can read one launch.
+\boxit{The branch now has a candidate for a real addressed signal under specified controls. The signed pressure experiment of §22 and this steered signal use different preparations. Proving a common front and a common stress for their full joint implementation is a separate target.}
+\capn{The simultaneous array needs no table of distances. The port commutators have norm at most \(2/L\). A finite reference still admits false matches.}
+
+\pg{32 \quad DECISIVE TEST}{support}{What could undo the pressure argument?}
+\lead{The switch has a positive price. A box that supports the switch can carry a compensating pressure. We should try to make that cancellation happen before drawing a conclusion about gravity.}
+\sub{An exact warning}
+For a stationary compact apparatus in flat space with conserved total stress,
+\[
+ \int T^{ij}\dd^3x=\int \partial_k(x^iT^{kj})\dd^3x=0 .
+\]
+Thus a measurement on a subcomponent can have exactly the pressure used in §23 while the whole static device has zero integrated stress. Even for a moving compact history the omitted term is a time derivative of its first momentum moment. A spatially homogeneous compact group has no global linear coordinate \(x^i\) of this kind, so the same cancellation argument need not apply to its uniform medium.
+\sub{A quantitative threshold for hidden support}
+Use the longest axis \(i\), shortest \(j\), and let \(\zeta>0\) convert spectral work to energy density. Write \(p_i=\zeta\Pi_i+p_i^{\rm aux}\), including switches, reference supply and all other sectors in the second term. Static anisotropy requires
+\[
+ p_i^{\rm aux}-p_j^{\rm aux}\ \ge\
+ \alpha(n_i-n_j)(n_i+n_j-n_k)
+    +\frac{\zeta F_L}{3}(1-s_i/s_j).
+\]
+This gives a falsifiable bound even when additional stresses cannot be set to zero. Establish an upper bound smaller than this on a proposed stationary deformation and the geometry is inconsistent.
+\sub{A joint experiment}
+At fixed inventory, compare the complete work under opposite small shear strains with the signed block contribution. Include the return stroke and the changing energy of its support. Separately drive a small sinusoidal strain and read both the mechanical response and the pilot's transition frequencies using the same exchange clock. The predicted poles, their absent lowest matrix element and the pressure order can fail independently.
+\boxit{A fit to one effective speed or one energy is insufficient. The response under changing shape is where the two descriptions risk disagreeing.}
+
+\pg{33 \quad THE JOINT LIMIT}{joint}{Can the same world afford a sharper front?}
+\lead{The comparator puts a price on resolving nearby addresses. The energy of the very same collective generator puts a second constraint on that limit.}
+\sub{A conditional incompatibility}
+For the simultaneous pair comparator, let the angular separation \(\delta\) shrink. The mismatch fraction has mean \(\sin^2\delta/2\). Uniformly suppressing false response requires \(M\delta^2\to\infty\), \(L\delta^2\to\infty\) and \(g/\delta^2\to0\). A reading time \(o(L\delta)\) requires \(gL\delta\to\infty\). Eliminating \(g\) gives the stronger \(L\delta^3\to\infty\) for this receiver.
+Now suppose the complete signed ensembles of §27 are actual homogeneous loads in this same static space, with \(N\) registers per unit group volume. At radius \(a\) the collective pilot operator is \(2D/a\). By the exact multiplicity sum of §30 the energy of one occupied register is \(c_L/a\), where
+\[
+ c_L=\frac{(2L+\one_{\{L\ {\rm odd}\}})\binom L{\lfloor L/2\rfloor}}{2^L}
+      \sim \sqrt{8L/\pi}.
+\]
+Physical density is \(Nc_L/a^4\), with mean pressure one third of it. For any additional sector of nonnegative mean enthalpy, the round static equation requires
+\[
+ \frac{4Nc_L}{3a^4}\le\frac{2\alpha}{a^2},
+ \qquad
+ \boxed{L\le \left(\frac{3\alpha a^2}{2N}\right)^2}.
+\]
+The finite inequality uses \(c_L\ge\sqrt L\) from §22. At fixed \(a,\alpha\) and \(N\) bounded below, arbitrary refinement is impossible. With only this radiation and fixed \(N,\alpha\), varying \(\beta\) between matched worlds gives \(a\propto L^{1/4}\) asymptotically. Then the comparison requires \(a\delta\gg L^{-1/12}\) in fixed units.
+\boxit{This is a resource constraint for a specified preparation. It assumes that the signed working registers gravitate at the propagation energy scale. Independent probes, dilution, nonstatic geometry or compensating stresses change the question. It supplies no universal minimum length.}
+
+\pg{I \quad APPARATUS}{synthesis}{How much source access is needed?}
+\sub{Exact compact synthesis}
+The scalar windows in §8 are not freely invertible one at a time. Take four durations \(b\ell\) with \(b=1,2^{1/4},2^{1/2},2^{3/4}\). One product window always has magnitude at least \(c(1+\norm z)^{-16}\) at complex frequency \(z\). If every product were smaller, each duration would have a ray with a phase within \(O((1+\norm z)^{-3})\) of a nonzero integer in cycles, with arbitrarily small prefactor. A repeated ray or four-momentum balance gives an impossibly small nonzero algebraic integer after clearing denominators. The norm controls the other three conjugates.
+The joint convolution inverse consists of compact distributions supported in the forward cone. Applied to smooth compact weights it realizes the cubic stress polynomials without their windows. A rational list of 23 frame copies, multiplied by quadratic monomials, spans the 224 homogeneous conserved quintics. The replay certifies rank modulo 65521. Thus 92 settings suffice with coherent signed translation filters. An alternative construction reduces the existence count to 27 with different durations, without a conditioning guarantee.
+\sub{Why quintics suffice}
+Use potentials with three extra derivative slots. Their symbol is \(p^{\otimes3}\) contracted into those slots times \(L_p\). The local right inverse of §5 now divides by \(p_i^5\). The proofs of §§5--12 work on these generators, including the polynomial lift, since each input has the same derivative parity. The dark pulse is in this class since its compact weights already contain more than two spatial derivatives multiplying each cubic. The total spectral bill extends uniquely to all compact conserved stresses under the stated symmetry and positivity.
+\boxit{The directed response is determined on the tested sources at separation. Extension of the actual apparatus to new sources is additional physics. One can use fifth spatial derivatives on each compensated mass in §13, reading an eleventh derivative of the static kernel instead.}
+\capn{A causal polynomial inverse may strongly amplify errors. A continuous filter is a resource. These counts concern distinct choices of frame and duration.}
+
+\pg{II \quad RANK}{ten}{Ten settings for a different question}
+\lead{How many copies at one fixed duration could span all six stress components at each real nonzero frequency? This pointwise question admits a sharper answer than compact synthesis.}
+\thm{Claim}Ten generic frame choices suffice, and nine cannot do this simultaneously at every frequency.
+\pf At any nonzero real \(k\), the cubic symbols over all frames span \(\mathrm{Sym}^2(\ker k)\). Indeed the degree-five certificate spans every polynomial from three derivatives on the potentials, whose evaluation surjects by the \(k_i^5\) identity. Thus any nonzero linear functional on that fiber detects at least one frame. Zero window factors occupy proper analytic sets.
+Use a rational six-parameter chart for the connected Lorentz group, for example its local Cayley chart. Choose 60 real parameters algebraically independent over the rationals in its domain. If the rank were to fail, rescale \(k\) by \(\ell/(2\pi)\) and choose one nonzero annihilating projective functional in a rational fiber chart. Frequency and functional together provide at most \(4+5=9\) independent real parameters. For each frame either the cubic is annihilated or one of its four rescaled phases is a nonzero integer. Either gives a nontrivial polynomial relation in its six chart parameters over the same field, by the preceding span or nonconstancy of the ray phase. Thus total transcendence degree is at most \(9+10\cdot5=59\), impossible.
+Conversely, each frame's four rays span a three-plane. If all planes agree, rank fails at generic \(k\). Otherwise four distinct frames can supply four independent rays. Choose a ray from one plane outside a different plane reserved for the last frame. Any two other frames can extend the first ray to three independent rays successively. Their span differs from the reserved plane. Pick a fourth ray there outside this span. Prescribe integral nonzero phases on these four independent rays, killing all four frames at a common \(k\). Nine frames leave at most five. Fewer than six fail immediately.\done
+\capn{Genericity here means outside a measure-zero exceptional set. No uniform quantitative lower bound follows. The three-setting dark test asks a narrower question.}
+
+\pg{III \quad RESEARCH RECORD}{sources}{What is established and what is new here}
+\sub{Prior mathematics}
+The massless and massive tensor trace factors are familiar from linear gravity. See \refa{1105.3735}{K. Hinterbichler, Theoretical Aspects of Massive Gravity}. The cone inverse uses \refa{1004.0927}{S. Maad Sasane and A. Sasane, Generators for rings of compactly supported distributions}, Theorem 1.1. The complex-boost argument uses the standard tube continuation idea from relativistic field theory.
+The usual uniqueness result for symmetric divergence-free second-order natural tensors is reviewed by \refa{1005.2386}{A. Navarro and J. Navarro, Lovelock's theorem revisited}. Our starting premise in B replaces the divergence identity with realizable stress changes. For prescribed Ricci geometry see \refa{1607.03233}{T. Buttsworth on three-dimensional unimodular Lie groups}.
+Homogeneous instability of Einstein static space is known. Compare \refa{1108.3962}{J. D. Barrow and K. Yamamoto on Bianchi IX}, \refa{gr-qc/0302094}{Barrow, Ellis, Maartens and Tsagas on static stability}, and \refa{2003.14108}{Noh, Hwang and Barrow on linearization stability}. The specific occupation, pressure comparison and finite spin response are the questions here. No priority claim is made.
+\sub{What to scrutinize}
+The three-setting cancellation and retarded comparison, the regular five-change theorem, and the finite signed spin spectrum are proposed research arguments. They have not had external peer review.
+\sub{Reproduction}
+The symbolic and finite checks apply to specific steps. The spectral classification, analytic limits, causal arguments, curvature classification and operational premises still require mathematical and physical review.
+\boxit{The most informative next result would be a complete conserved source for a working receiver whose stress under a change of shape can be measured independently of its signal speed.}
+\end{document}

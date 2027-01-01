@@ -1,0 +1,823 @@
+[[page 1]]
+DISTINCTIONS           /   49G                                                         28 DEC 2026
+
+When to test relevance
+Which of several identical-looking signals matters now? The answer can
+move as the learner tries to locate it. A probe can also wear out the
+instrument.
+
+  One deadline and eight possible addresses
+  Best probability of naming the right address after seven tests, for three redraw rates.
+
+  Redraw rate 1                                 25.0%
+
+  Redraw rate 0.25                                            55.83%
+
+  Redraw rate 0                                                                  100.0%
+
+       A redraw chooses uniformly among all eight addresses, including the current address.
+
+The value of changing the testing policy
+For a single deadline a fixed schedule matches advance knowledge of change times.
+With continuous service an outcome-dependent strategy can nearly double the price
+worth paying.
+
+What transfers to a successor
+One bit can carry a choice between two search procedures. We bound both the
+number of tests and the elapsed time needed to learn that bit when the procedures
+are almost tied.
+
+MATHEMATICS / WORKING PROOFS                                                      Changing relevance
+
+[[page 2]]
+DISTINCTIONS       /   49G                                                  Changing relevance
+
+When is it worth testing relevance?
+A learner can recognize patterns that last without knowing which of them will matter.
+Imagine K patterns with indistinguishable histories. At a given instant only one would help
+the learner answer a question it has yet to receive. The learner can spend work to check a
+pattern’s current relevance. That relevance can change in secret. The act of checking may
+also wear out the instrument.
+We solve two problems. For a single deadline, a fixed cyclic schedule can perform exactly as
+well as a learner that receives every change announcement. For a stream of decisions, the
+ability to schedule further investigation in response to its own results can almost double
+the price worth paying for each test. The two claims refer to different resource constraints.
+The optimal test for whether any investigation is worth its cost reduces to a choice between
+two simple procedures in the absence of wear. Their order of preference switches at a redraw
+probability asymptotic to 24/K 3 . When the drift is one of two known rates straddling this
+switch at the cubic scale, the learner can discover the preferred procedure using order K
+probes but needs order K 3 elapsed ticks. The distinction between evidence and elapsed
+time matters even to a learner trying to improve its own testing policy.
+
+1. A relevance experiment
+There are K ≥ 2 candidate views. A hidden address Jt is uniform initially. Between
+ticks an independent coin redraws it uniformly with probability δ, possibly to the same
+address. Otherwise it persists. Write r = 1 − δ. The learner sees neither the coin nor the
+address. Passive observations offer no clue about relevance. Formally their joint process is
+independent of the address path and redraw coins.
+At each tick the learner can probe at most one address i, receiving 1{Jt = i}, or can do
+nothing. It then nominates one view. Its service value is one if correct and zero otherwise.
+No service feedback is supplied. A probe is a paid intervention that reveals a consequence
+with certainty. Additional implicit feedback would be an additional channel. Service value
+is evaluated by the experimenter.
+For instance, at the useful address a measurement could answer the next request for a fresh
+fair bit perfectly. Elsewhere the measurement gives an unrelated fair bit. If the learner
+simply submits that measured bit, its accuracy is one half plus half its address success.
+Practice carries no information about the future bit itself. The common relevance of the
+same address to different requests is a substantive assumption. This is the unaligned pool
+left open in When memory changes the experiment, with a specified consequential test.
+We use two objectives.
+
+• One deadline. With a hard probe budget, maximize success at a given last tick.
+• Service over time. At each tick count success minus the cost of any probe. Determine
+  the largest base price compatible with a strictly positive expected cumulative improvement
+  over never probing, for some finite horizon. The horizon can be as long as desired. An
+  initial investment may repay itself over later unprobed jobs.
+
+28 December 2026   /   Working proofs                                                       2
+
+[[page 3]]
+DISTINCTIONS       /   49G                                                   Changing relevance
+
+All schedules can use independent private randomization. Computing the bounds requires
+the model parameters. Section 8 removes knowledge of the rate in a decision about the
+policy itself.
+
+2. At one deadline even perfect change announcements can be
+useless
+Suppose tick T is the only scored tick. A schedule chosen before any answers fixes the times
+and names of the tests. Let A be the number of ticks since the most recent redraw including
+the current tick, or T if none occurred. Write d(a) for the number of different names probed
+in the last a ticks.
+Theorem 1. The best decoder of any such schedule has success exactly
+                                        1
+                                          E min{K, 1 + d(A)}.                              (1)
+                                        K
+With at most m tests in T ticks, even an adaptive policy that learns all redraw times in
+advance can do no better than
+                                                               
+                                             min(m,T,K−1)−1
+                                   1 
+                                      1+                                                   (2)
+                                                  X
+                                                              ri  .
+                                   K              i=0
+
+A learner without announcements attains (2) by probing distinct addresses as late as possible.
+Empty sums are zero. These claims include the static and complete-redraw limits.
+Proof. Reveal the start of the last run to a hypothetical genie. The current address is then
+uniform independently of all observations before that run. A deterministic decision tree with
+membership probes can test only one new address at a time along its all-negative branch.
+Each of the tested addresses allows a success. At most one more address can be named on a
+complete miss. This proves the upper bounds, using Pr(A > i) = ri for 0 ≤ i < T .
+For a fixed schedule, if the last positive test of the whole record has no later probe of that
+same address, guess its address. Otherwise guess an address with the oldest last probe time,
+counting an untested address as older than every tested one. If the last run contained a
+positive, this procedure is correct. If it did not, the procedure always picks outside that
+run’s tested set. Conditional on no hit in the run, each remaining address is equally likely
+even given the earlier answers. Thus the decoder attains (1). Distinct late probes prove (2).
+□
+For any calendar of probe dates, cycling the names through 1, . . . , K simultaneously attains
+the optimum at every deadline for that fixed calendar. Early slots do no harm. The proof
+of (1) uses only independent uniform replacement at each renewal and a renewal schedule
+independent of the draws. Its decoder needs no knowledge of the renewal law.
+
+28 December 2026   /   Working proofs                                                        3
+
+[[page 4]]
+DISTINCTIONS       /   49G                                                          Changing relevance
+
+The value of a fixed calendar
+Now score every tick and take 0 < δ ≤ 1. On a calendar chosen independently of the
+answers, a probe i ticks ago contributes at most ri /K to current advantage over 1/K by
+(1). Summing over all future jobs, no test is worth more than 1/(Kδ). One isolated test
+approaches this bound as the remaining horizon grows. Hence the critical fixed price is
+                                                     1
+                                          cfixed =      .                                         (3)
+                                                     Kδ
+Even adapting the names to the answers cannot improve that calendar upper bound. Apply
+the all-negative branch argument with the calendar given for each deadline. A learner must
+be able to change when or whether it probes to improve (3).
+
+3. Turning future service into the value of a test
+Let p = (p1 , . . . , pK ) denote the current posterior before any probe, sorted in decreasing
+order. On a probe of rank j, a hit permits perfect service. On a miss the largest remaining
+entry is used. Thus the gain in expected optimal service at this tick is
+
+                                        gj (p) = pmax(2,j) .                                      (4)
+
+The second most likely address sets the instantaneous value of probing the favorite. A
+learner almost certain of one view gains little from another confirmation.
+Let zt be the expected largest posterior mass after the test decision at tick t minus 1/K. Put
+z0 = 0. The unobserved transition multiplies deviations from uniform by r. Consequently
+with gt = 0 on skipped ticks,
+                                                T                T
+                         zt = rzt−1 + Egt ,            Egt = δ         zt + rzT .                 (5)
+                                                X                X
+
+                                                 t=1             t=1
+
+To test for a profitable policy, we can therefore replace every service stream by the sum of
+its immediate gains (4) and multiply each paid cost by δ. Indeed a profitable service policy
+has positive transformed surplus. Conversely a positive transformed surplus at finite time
+yields a profitable service policy by appending sufficiently many unprobed ticks. During
+those ticks the unpaid terminal benefit is collected through the geometric tail. This is a
+break-even argument. It does not replace finite-horizon utility by the same expression at a
+specified hard deadline.
+
+4. The exact price with wear
+Probe number ℓ of a given address costs c + wℓ , with common nondecreasing wear charges
+0 = w1 ≤ w2 ≤ · · ·. Wear is counted separately for each address, persists through idle time
+and is unaffected by a redraw. The base price c is nonnegative. A permanent cap on uses
+is allowed by forbidding subsequent probes. The change in future price is an effect of the
+learner’s own behavior.
+
+28 December 2026   /   Working proofs                                                               4
+
+[[page 5]]
+DISTINCTIONS       /   49G                                                     Changing relevance
+
+Consider an uninterrupted cyclic scan starting at the uniform prior, stopping at its first
+positive test or after N probes. Along its all-negative branch let qt be the decreasing vector
+of unnormalized probabilities of the address together with no earlier hit, just before probe t.
+Define St = i qt,i and Ut = qt,2 . The scan always probes a largest entry by choosing the
+              P
+
+least recently tested address. With u the uniform distribution,
+
+                                 q1 = u,
+                               St+1 = St − qt,1 ,                                            (6)
+                               qt+1 = r(qt,2 , . . . , qt,K , 0) + δSt+1 u.
+
+St is the probability of reaching the probe. Its expected gain including that probability is
+Ut . Write vt = δw⌈t/K⌉ .
+Theorem 2. The adaptive critical base price is
+
+                                      1             t=1 (Ut − vt St )
+                                                 PN
+                                  c∗ = sup            PN              .                      (7)
+                                      δ N ≥1             t=1 St
+
+For a cap of L uses per address restrict to N ≤ LK. For c < c∗ some single scan with a
+finite cap followed by ordinary service suffices to beat passive performance. For c ≥ c∗ no
+policy can do so, even with arbitrary waiting, revisiting and further campaigns after a hit.
+A general adaptive search has been reduced to an integer specifying how many consecutive
+negative answers the observer tolerates. This reduction is specific to deciding whether
+positive value is possible. It makes no claim about the best net return away from the
+boundary.
+
+Proof, step 1. A lower cost for every test order
+A scan achieves the ratio in (7), so it suffices to prove the converse. Put a = δc at or above
+the supremum in (7) after removing its prefactor. Along every history, any n probes pay
+wear at least nt=1 vt in transformed units. The n cheapest increments from K identical
+              P
+
+nondecreasing lists are obtained by taking one of each before taking any second increment,
+and so forth. A previously worn instrument can only be more expensive.
+Split a policy at positive answers and give each new part fresh wear counters for the upper
+bound. Within a part the learner sees only negative answers until the possible terminating
+hit. Fix the random tape and the independent passive stream. The choices on that branch
+determine a list of probe dates and names. Replace actual charges at its tth probe by a + vt .
+The cumulative comparison holds at every possible stopping prefix.
+
+Step 2. Among uninterrupted lists, largest first suffices
+For s consecutive probes scheduled on the negative branch with initial charge index h, count
+transformed gain minus charge until the first hit or the end of the list. We claim that the
+best value at a sorted initial law p equals a linear form b · p, attained by probing the largest
+entry first and continuing likewise after misses. Its coefficients satisfy b1 ≤ 0, bi ≤ 1 and
+b̄ = K −1 i bi ≤ 0. This holds also with unnormalized masses by homogeneity.
+          P
+
+28 December 2026   /   Working proofs                                                          5
+
+[[page 6]]
+DISTINCTIONS       /      49G                                                                         Changing relevance
+
+Use induction on s simultaneously for all starting charge indices. The zero list has zero
+coefficients. Write b for the continuation coefficients at h + 1, and p(−j) for p with entry j
+removed and a zero appended. The value of rank j followed by this continuation is
+                                                                                                !
+                       pmax(2,j) − (a + vh )            pi + rb · p          + δ b̄
+                                                   X                                  X
+                                                                      (−j)
+                                                                                          pi − pj .
+                                                    i                                 i
+
+For j > 1 the extra continuation from using j instead of 1 is
+                                    j−1
+                                          bi (pi − pi+1 ) + δ b̄(p1 − pj ) ≤ p2 − pj .
+                                    X
+                                r
+                                    i=1
+
+Here b1 ≤ 0 drops the first gap and bi ≤ 1 bounds the others. This increase cannot exceed
+the immediate loss. Thus rank 1 is optimal. The new first coefficient is −(a + vh ). For i ≥ 2
+the new coefficient is
+                             1{i = 2} − (a + vh ) + rbi−1 + δ b̄,
+which is at most one. Its vector’s mean is the value of the greedy list from uniform. That
+value is nonpositive by the choice of a in (7), since the charge sequence starting later is
+weakly larger. This completes the induction.
+
+Step 3. Waiting and restarting
+Between probes separated by d ≥ 1 ticks, a miss of a specified address is followed by the
+unnormalized update
+                         v 7−→ rd v miss + (1 − rd )∥v miss ∥1 u,
+where v miss sets the tested entry to zero in the original labeling. For a fixed list of names
+the expected transformed surplus through the first hit is convex in each gap parameter rd
+separately. To see this directly, a negative test places its address last in the ranking, with
+all other ranks preserved. Every transition toward uniform preserves this weak ordering.
+Resolve ties by keeping the same order. Each unnormalized gain in (4) then reads a fixed
+entry, and the total expression is affine separately in every gap parameter.
+The maximum over the larger interval [0, r] for each gap thus occurs at endpoints. A zero
+parameter starts an independent uniform segment on the surviving branch. Every segment
+from uniform is unprofitable by step 2, including a segment with a later starting charge
+index. The endpoint r simply continues a segment.
+After a previous hit the first prior of a part is a mixture of a known point and uniform.
+Allow the mixing parameter to range over [0, 1]. The same ranking argument reduces this
+to uniform or the known point. In the latter case the first test has a deterministic answer
+and zero gain. A hit ends the part. A miss leaves the same known point and a shorter
+list, to which the same initial argument applies by induction. Starting with a known point
+therefore cannot give positive surplus either.
+Summing over all parts conditional on their starting histories and using (5) proves the
+theorem. □
+
+28 December 2026   /      Working proofs                                                                              6
+
+[[page 7]]
+DISTINCTIONS       /   49G                                                                Changing relevance
+
+5. Why only two scans matter on a reusable instrument
+Write
+                                     K−1                                 K−2
+                              DK =             (K − i)ri ,       LK =
+                                     X                                   X
+                                                                                 ri .
+                                         i=0                               i=0
+For 0 < δ ≤ 1 define                       PK−1
+                                                     Ut                    LK
+                               Cshort = Pt=1
+                                         K−1
+                                                        ,        Clong =      .                         (8)
+                                                 t=1 St
+                                                                           DK
+
+Theorem 3. With zero wear,
+
+                                     δc∗ = max(Cshort , Clong ).                                        (9)
+
+The short procedure stops after K − 1 misses. The long procedure cycles until the first
+hit. Its ratio is a limit of finite procedures. With disposable contacts usable just once
+each, compare the short procedure with a cap of K instead. For a general wear tariff that
+has reached a constant after m complete passes, m ≥ 1, only caps from K − 1 through
+(m + 1)K − 2 and the infinite limit need be compared.
+Proof. Take 0 < r < 1. The case r = 0 follows directly since every probe sees a uniform
+prior. Until the (K − 1)st probe inclusive, at least two untouched candidates tie for first.
+Thus Ut = qt,1 . Their conditional probabilities pt = qt,1 /St start at 1/K and satisfy
+                                                         δ     rpt
+                                           pt+1 =          +
+                                                         K   1 − pt
+as long as the next probe still has an untouched candidate. This recursion is increasing in
+pt and p2 > p1 . Hence the gain per expected probe increases up to the short cap. There is
+no wear in these initial probes. This handles the disposable case.
+For the other cases, put f1 = 1, ft = δSt for t > 1, and take all sequences to be zero at
+nonpositive indices. In the cyclic scan,
+                                                     K−1
+                                                         K −i i
+                                          St =
+                                                     X
+                                                             r ft−i ,
+                                                     i=0
+                                                          K
+                                                                                                       (10)
+                                                     K−2
+                                                   1 i
+                                          Ut =
+                                                     X
+                                                     r ft−i .
+                                               i=0
+                                                   K
+
+Decompose the surviving mass by the last redraw. After i misses without a further redraw,
+K − i entries of that component remain, forming a prefix of the sorted vector. The second
+entry survives until i = K − 2. The components have a common ranking. Summing both
+expressions over time gives the ratio LK /DK , since St decays at least geometrically after
+the first tick by the chance δ/K of an immediate hit on redraw.
+The first expression yields the renewal equation
+                                           K−1
+                                                                        δ
+                       ft = 1{t = 1} +                           di =     (K − i)ri−1 .                (11)
+                                           X
+                                                     di ft−i ,
+                                               i=1
+                                                                        K
+
+28 December 2026   /    Working proofs                                                                    7
+
+[[page 8]]
+DISTINCTIONS       /   49G                                                            Changing relevance
+
+For t > 1 move the i = 0 term to the left and divide by r. The coefficients are nonnegative
+with di < 1, since the geometric series without factors (K − i)/K sums to one.
+     P
+
+Put BN = N     t=1 (Ut − aSt ) for a candidate transformed price a. Convolving (11) with the
+           P
+
+coefficients of (10) and summing gives, for N ≥ K,
+                                        K−1
+                                                            LK − aDK
+                                BN =           di BN −i +                                          (12)
+                                        X
+                                                                     .
+                                         i=1
+                                                               K
+
+If a passes both comparisons in (8), all initial B1 , . . . , BK−1 are nonpositive and so is the
+constant. Induction proves (9). Conversely the short cap and the limit are both available in
+the supremum.
+For wear constant after m complete passes, put v∞ equal to the final transformed surcharge.
+The adjusted sequence is BN at price a + v∞ , plus the correction
+                                        min(N,mK)
+                                                     (v∞ − vt )St .
+                                           X
+
+                                           t=1
+
+This correction is constant from N = mK onward. Therefore from N = mK + K − 1 the
+adjusted sequence also satisfies (12) with a constant forcing term. That constant equals its
+limit times 1 − di . Nonpositivity of the limit and of the indicated finite prefixes suffices.
+               P
+
+□
+The same method handles an unbounded increasing wear tariff by stopping the list once its
+transformed charge exceeds 1/2. Equation (4) never exceeds 1/2 at any prior. No larger
+cap can improve the positive supremum in (7).
+
+What can feedback buy?
+For zero wear, (9) and (3) give the ratio K max(Cshort , Clong ). It is at least one. It is at
+most 2K/(K + 2).
+For the latter bound, set b = 2/(K + 2). Take the linear form on sorted probability vectors
+                                                  K
+                                        H(p) =          (1 − ib)pi .
+                                                  X
+
+                                                  i=2
+
+It vanishes on uniform and point masses. It is nonnegative since its coefficients on the
+tail sum to zero and decrease with rank. More explicitly the partial sum through j is
+(j − 1)[1 − (j + 2)b/2] ≥ 0, and summation by parts applies. For any probe of rank j, before
+allowing the next redraw,
+                                                                  
+
+           gj (p) + EH(ppost ) − H(p) = b ℓpℓ +                             ℓ = max(2, j).
+                                                           X
+                                                                 pi  ≤ b,
+                                                           i>ℓ
+
+Substitute the point mass on a hit and the deleted, renormalized vector on a miss. The
+following transition multiplies H by r, so it can only decrease the left side if included there.
+
+28 December 2026   /   Working proofs                                                                 8
+
+[[page 9]]
+DISTINCTIONS       /   49G                                                        Changing relevance
+
+An idle tick also decreases H. Sum, starting at uniform, to obtain the claimed cap on
+average gain per test.
+As δ decreases to zero at fixed K, the short procedure attains the upper ratio in the limit.
+Its expected number of probes tends to (K − 1)(K + 2)/(2K) and its expected transformed
+gain to (K − 1)/K. As δ increases to one the ratio tends to one. With K = 2 there is no
+advantage at any rate. With K ≥ 3 and r > 0 there is always a strict advantage by the
+two-probe prefix.
+For example K = 4 and δ = 1/2 give the following critical prices per test, measured in units
+of a correct service decision.
+                             Decision rule                      Critical price
+                             Fixed calendar                                 1/2
+                             Adaptive, one use per contact              509/900
+                             Adaptive, reusable                             4/7
+
+For example, a base price of 0.57 separates these two adaptive instruments. Starting from a
+uniform prior, repeated testing has positive value and any policy restricted to single uses
+cannot pay for itself. The disposable procedure at its own break-even comparison uses its
+last available contact after three misses. It would be redundant in a static world, where
+three misses already identify the useful view.
+The critical price concerns starting from scratch. In a single finite bank of disposable probes,
+long-run average improvement is zero at every price because the last evidence eventually
+decays. With no wear, however, every price below the adaptive threshold also permits
+strictly positive long-run mean surplus. Repeat a profitable finite campaign on a fixed period,
+discarding old evidence at its start. The stationary address has the same unconditional
+distribution at each restart and probes do not affect its motion. Independence between
+periods is unnecessary.
+
+6. A change of strategy at a cubic time scale
+The switch in (9) occurs while the chance of a redraw during a single pass can still be very
+small.
+Theorem 4. For every K ≥ 3 there is a unique δK ∈ (0, 1) at which the two quantities in
+(8) agree. For 0 < δ < δK the short scan has the larger ratio. For δK < δ < 1 the long scan
+has the larger ratio. As K grows,
+                                               24
+                                        δK ∼ 3 .                                        (13)
+                                              K
+Proof. Fix 0 < r < 1 and put a = Clong . For 0 ≤ j ≤ K − 2 define
+                                             j
+                                     Aj =          ri [1 − a(K − i)].
+                                             X
+
+                                             i=0
+
+28 December 2026   /   Working proofs                                                             9
+
+[[page 10]]
+DISTINCTIONS       /    49G                                                              Changing relevance
+
+Then AK−2 = arK−1 . By (10),
+                                                                  K−1
+                                  KBK−1 = AK−2 + δ
+                                                                  X
+                                                                         St AK−1−t .
+                                                                   t=2
+                                  Pj                       −1 Pj
+For j ≤ K − 3 write Pj =           i=0 r
+                                           i and ī
+                                                      j = Pj   i=0 ir . Define
+                                                                     i
+
+                                                                                  
+                                   Pj  K−2
+                              Wj =          (h − īj )rh−K+1 − 1 .                                   (14)
+                                        X
+                                   LK h=j+1
+
+Substituting a = LK /DK and pairing indices on opposite sides of j gives Wj = −Aj /(arK−1 ).
+Indeed the numerator before division by LK rK−1 is
+                                       j K−2
+                                                  (h − i)rh+i − Pj rK−1 .
+                                       X X
+
+                                       i=0 h=j+1
+
+It follows that the short scan wins precisely when
+                                                       K−1
+                                       FK (δ) = δ            St WK−1−t < 1.                           (15)
+                                                       X
+
+                                                       t=2
+
+Each Wj is strictly positive and decreases in r. In (14) the term h = K − 2 alone exceeds one
+since K − 2 − īj ≥ 1. The mean īj is nondecreasing in r by differentiating with respect to
+log r to obtain a variance. Every exponent h − K + 1 is negative, and Pj /LK decreases in r
+because the added terms have larger indices. Also St through the short cap is nonincreasing
+in r. Indeed the recursion for pt in §5 is increasing in its argument and, for pt ≥ 1/K,
+increasing in r as well. Survival is the product of the corresponding miss probabilities. Thus
+(15) goes continuously and strictly increasingly from zero to infinity as δ increases from zero
+to one. The divergent limit already follows from W0 .
+For the asymptotic take any fixed x > 0, δ = x/K 3 . Uniformly over indices through K,
+r±i = 1 + Ox (K −2 ) and St = 1 − (t − 1)/K + Ox (K −2 ), the latter by coupling to no redraw.
+In (14) replacing powers by one changes the whole expression by at most Ox (1) since the
+mean index changes by Ox (1/K). At r = 1 the expression is
+
+                       j + 1 (K − 2 − j)(K − 1)      j(K − j)
+
+                                                −1 =          + O(K).
+                       K −1          2                  2
+With j = K − 1 − t, the Riemann sum gives
+                                                           Z 1
+                                                       x                          x
+                              FK (x/K 3 ) −→                     v(1 − v)2 dv =      .
+                                                       2     0                    24
+Monotonicity then proves (13). □
+
+28 December 2026   /     Working proofs                                                                 10
+
+[[page 11]]
+DISTINCTIONS       /    49G                                                               Changing relevance
+
+                       Candidates K       Redraw probability at the switch       K 3 δK
+                                     3                             0.725083      19.577
+                                     5                             0.227807      28.476
+                                    10                             0.028377      28.377
+                                    30                          0.000948386      25.606
+                                   100                          0.000024482      24.482
+                                 1,000                       2.40480 × 10−8      24.048
+
+7. Why the cubic scale is easy to miss
+At δ = x/K 3 , the probability of a redraw in the first pass is at most x/K 2 . Even so, a last
+unexplained miss is evidence that one may need to repeat the scan.
+We can put an exact scale on the difference in the two prices. From §6,
+                                                    Clong rK−1
+                               Cshort − Clong =                [1 − FK (δ)].                           (16)
+                                                    K K−1
+                                                      P
+                                                        t=1 St
+
+Here Clong ∼ 2/K and                   St ∼ K/2. Thus
+                           PK−1
+                               t=1
+
+                                         Cshort − Clong   4 1
+                                                        −→ − .                                         (17)
+                                                δ         x 6
+The two corresponding base prices both grow as 2K 2 /x. The policy switch changes the
+critical price by an additive constant on this scale. A relative-error comparison would
+obscure it.
+For the broader regime Kδ → z ∈ (0, ∞), the long scan is eventually preferred, and
+                                                R 1 −zv
+                               c∗                0 e    dv           z(1 − e−z )
+                                       −→ R 1                    =               .
+                              cfixed       0 (1 − v)e
+                                                        −zv dv       z − 1 + e−z
+
+This follows by taking Riemann sums in KLK /DK . The quotient decreases from two to
+one, since exponential tilting toward smaller v increases the normalized mean of 1 − v. A
+comparison between rigid and outcome-dependent spending therefore changes at a different
+scale from the choice of how long to persist after misses.
+
+8. Learning which policy is worth keeping
+Even knowing what to probe is different from knowing how long to keep probing it. Suppose
+the learner is told that δ is either x− /K 3 or x+ /K 3 for fixed 0 < x− < 24 < x+ . It has to
+choose which of the two scan procedures has the higher critical price. There is no wear in
+this section. We count both elapsed ticks and probe calls before that decision.
+Theorem 5. With error at most 1/4 on each of the two rates, the necessary and sufficient
+orders for this choice, as K grows, are
+
+                           Θ(K) paid probes,              Θ(K 3 ) elapsed ticks.                       (18)
+
+28 December 2026   /    Working proofs                                                                   11
+
+[[page 12]]
+DISTINCTIONS       /   49G                                                      Changing relevance
+
+A single learner achieves both bounds simultaneously. An exact initial address can remove
+the probe barrier for widely separated rates. For close rates the barrier persists, as quantified
+below.
+Proof. By Theorem 4 the choice distinguishes the rates for all sufficiently large K. Couple the
+redraw coins across the two models by common uniform variables and reuse the independent
+replacement draws. In T ticks the probability of any difference is at most T (x+ − x− )/K 3 .
+An event separating the models with the indicated error requires at least 1/2 difference in
+probability. This proves the elapsed-time bound even with the initial address given.
+For the probe bound with uniform start, run a fictitious learner that always hears a negative.
+Fix its independent tape and passive data. The resulting schedule, including its stopping
+point, is independent of the address path. With at most m tests the probability of any
+hit is at most m/K by stationarity and a union bound. Until the first hit the true learner
+follows that schedule. Both rate experiments are thus within m/K total variation of the
+same negative transcript. This gives m ≥ K/4.
+Conversely, use K − 1 consecutive probes to locate the address, arbitrarily resolving the
+output if there has been a redraw. No flag is required. The probability of any redraw during
+this stage is O(K −2 ). Wait K 3 transitions, then test just the learned address. If the initial
+address was correct, the chance of a hit is
+                                    3             3
+                                 rK + (1 − rK )/K −→ e−x± .
+The two limits differ by a positive constant. To avoid poor constants for large x± , one can
+instead wait ⌊K 3 /x+ ⌋ transitions.
+Repeat the location and delayed test in a constant number of disjoint intervals. The ideal
+comparisons using the true initial address of each interval have the same Bernoulli probability
+even conditional on all past outcomes. They are independent by the Markov property and
+the equality of that probability over all starting addresses. Their sample mean separates
+the rates with error below 1/8 for sufficiently many intervals by the variance bound. The
+chance of a bad location stage anywhere in this fixed number of intervals is O(K −2 ). This
+proves (18). □
+
+What a known address teaches about its own future value
+One inherited correct address lets a learner design a much cheaper test of the rate. It also
+creates an exact limit on how much such an experiment can teach.
+Proposition 6. Give the learner the true address at time zero and equal prior odds on
+the two rates in §8. Let Vm be the supremum total variation distance between the two
+transcript laws using at most m ≥ 1 probes at arbitrary times. Put
+                                D = max (1 − δ− )t − (1 − δ+ )t .
+
+                                        t≥1
+
+Then
+                                (1 − 1/K)D ≤ Vm ≤ D + 2m/K.                                  (19)
+In particular, when m = o(K) a single well-timed probe attains the limiting information for
+binary discrimination, measured by best classification success.
+
+28 December 2026   /   Working proofs                                                          12
+
+[[page 13]]
+DISTINCTIONS       /   49G                                                   Changing relevance
+
+Proof. Probe the supplied address at the maximizing time. The difference in the two hit
+probabilities equals the left side of (19). For the upper bound, consider a hypothetical
+experiment that follows the initially known address exactly until the first redraw, then
+answers negative forever. Its only unknown is the time of the first redraw. The two geometric
+waiting-time laws have a monotone likelihood ratio, so their total variation is the largest
+difference between survival probabilities, namely D. Conditional on that first redraw time
+and on the decision tape, the fictitious test dates and choices are fixed. Each time after
+replacement the true address is uniform. A union bound gives at most m/K probability of
+divergence from the fictitious transcript under either law. The triangle inequality proves
+(19). □
+With the rates in §8 the limit of D is
+                                        max e−x− v − e−x+ v
+
+                                        v≥0
+
+by the geometric limit on compact intervals and an exponentially small tail. The maximizer
+is v = log(x+ /x− )/(x+ − x− ). For example x− = 20, x+ = 30 give 4/27. Even an inherited
+address and unlimited elapsed time then require order K probes for error at most 1/4 under
+each rate. For x− = 1, x+ = 64 a single test after ⌊K 3 /10⌋ transitions gives error below 1/4
+on each model for large K. In both cases the elapsed time lower bound stands.
+A learned answer can therefore become the instrument for deciding how long to search next
+time. Its own disappearance is evidence. Once it disappears, gaining another independent
+sample of that kind may require finding a fresh answer from scratch.
+
+9. Learning the policy to arbitrary precision
+The two-rate promise can be removed. Close to the switch, one can also price the observations
+needed to resolve increasingly small differences in drift. The learner knows K and can
+calculate the switch, but does not know the redraw rate or a list of possible rates.
+Theorem 7. For sufficiently large K, let 0 < η ≤ 1 and 0 < ϵ ≤ 1/4. Require a correct
+choice of the short or long procedure with probability at least 1 − ϵ whenever
+                                |δ − δK | ≥ η/K 3 ,    0 < δ < 1.
+Starting with a uniform address, the minimax orders of paid probes and elapsed ticks are
+respectively
+                                     1                   1
+                                                           !
+                               K                 K3
+
+                          Θ 2 log        ,   Θ       log     .                      (20)
+                               η     ϵ           η2      ϵ
+The constants are absolute. Both upper bounds hold simultaneously with deterministic
+budgets. The lower bound on paid probes allows arbitrary waiting, even if time itself is free.
+Proof of the upper bounds. The key is to turn an answer to an earlier search into
+a calibrated experiment on the rate. Start a cyclic scan in fresh random order, stopping
+at the first positive response or after K tests. A failed scan gives no sample. On a hit,
+wait d = ⌊K 3 /24⌋ transitions, then probe the very same address. Conditional on the entire
+history up to the hit, the probability of a second hit is exactly
+                                b(δ) = 1/K + (1 − 1/K)(1 − δ)d .
+
+28 December 2026   /   Working proofs                                                       13
+
+[[page 14]]
+DISTINCTIONS       /   49G                                                    Changing relevance
+
+This equality holds at the random time of the first hit because the subsequent redraws are
+independent. The learner never has to decide which unseen changes took place.
+Each fresh random scan succeeds with probability at least 1 − (1 − 1/K)K > 1/2 conditional
+on all previous trials. Indeed in the newly permuted labels the initial address is uniform
+even if the observer knew its physical name. Until a hit, the next untouched name is among
+the most probable after earlier misses. This uses only the randomized scan order, with no
+address filtering required in implementation.
+Obtain n delayed comparisons by attempting at most 4n scans. The shortage probability
+is at most e−n/2 by coupling to independent fair coins and applying the bounded-average
+inequality. In an indefinitely continued experiment the first n delayed comparisons are
+independent Bernoulli variables with mean b(δ) by their conditional law. Thus we can bound
+the error on these first n samples and add the shortage probability, without conditioning
+the estimates on the completion time.
+Compare their average to b(δK ). By (13), throughout |δ − δK | ≤ 1/K 3 , the derivative
+magnitude (1 − 1/K)d(1 − δ)d−1 is bounded below by an absolute constant times K 3 .
+Monotonicity outside this interval gives separation at least a constant times η for every
+promised rate. Taking n = ⌈Cη −2 log(1/ϵ)⌉ for a large enough absolute C proves the upper
+bounds.
+
+How to charge evidence when the learner can wait for free
+For the lower bounds use the pair δ± = δK ± η/K 3 . The relative entropy in nats between
+their transcript laws must be at least
+                              (1 − 2ϵ) log((1 − ϵ)/ϵ) = Ω(log(1/ϵ)).
+This follows by reducing to the final decision. Even a complete record of the redraw coins
+contributes at most Cη 2 /K 3 nats per tick, by the binary inequality D(p∥q) ≤ (p − q)2 /[q(1 −
+q)] and (13). Here and below C denotes an absolute constant which may change. This
+proves the time lower bound.
+To obtain the stronger charge per probe, split the redraw mechanism. Each transition first
+has a common redraw with probability a = 1/K 3 . If that coin fails there is a private redraw
+with probability
+                                 b± = (δ± − a)/(1 − a).
+Every redraw draws a new uniform address. The probability of some redraw is exactly δ± .
+The common redraws alone are announced when they occur. They divide time into intervals.
+Grant a further advantage. Within each interval maintain a set A of addresses already
+examined there. At every tick, including idle ticks, disclose whether the current address is
+in A and if so which member it is. Clear the set at each common redraw. For accounting,
+enlarge the set automatically to all addresses the moment its size reaches ⌈K/2⌉. Denote its
+size after a tick by mt and the indicator of the actual address being inside by Ht . This is
+strictly more access than the original learner needs.
+Conditional on the disclosed history, when outside A the address is uniform on its complement,
+under either parameter. This follows by induction from uniform starts, independent redraws
+
+28 December 2026   /   Working proofs                                                        14
+
+[[page 15]]
+DISTINCTIONS       /   49G                                                     Changing relevance
+
+and symmetry under permutations of unseen names. Adding a newly probed name reveals
+membership with a parameter-independent conditional law. Even the automatic enlargement
+has this property. The only contribution to the relative entropy of the augmented transcript
+comes from the transitions of the disclosed status.
+
+• After a common redraw the status restarts, with no divergence.
+• Given no common redraw, if the address was inside, revealing the entire private redraw
+  coin would cost at most Cη 2 /K 3 nats of divergence.
+• If it was outside, the next transition enters A with probability b± mt /K, uniformly within
+  it. Its divergence is at most (Cη 2 /K 3 )mt /K by the same binary inequality. When
+  mt = 0 it is zero.
+
+By the chain rule for conditional probabilities, total divergence is at most
+
+                                        Cη 2
+                                                  (Ht + mt /K).                             (21)
+                                                X
+                                             E−
+                                        K3      t
+
+The size of the set and the probability of reaching it must now be priced under adaptive
+stopping. Suppose the learner buys at most M probes. Each contributes to mt at most
+twice its own unit until the next common redraw, including automatic enlargement. More
+precisely, at every tick the set size is at most twice the number of probes since the last
+common redraw. Conditional on a purchase the expected remaining interval length including
+that tick is 1/a. Hence E t mt ≤ 2M/a.
+                          P
+
+For the occupancy term, charge each occurrence of Ht = 1 to an entry event in that interval.
+There are three possible sources.
+
+1. A newly tested address hits while the previous status was outside the set. Before
+   enlargement, each such probe has conditional probability at most 2/K of hitting. The
+   expected count is at most 2M/K.
+2. Automatic enlargement can occur at most 2M/K times, since each occurrence consumes
+   at least ⌈K/2⌉ distinct tests.
+3. A private redraw lands in the existing set.             Its expected count is bounded by
+   b− E t mt /K ≤ CM/K, since b− = O(a).
+       P
+
+Each such event contributes at most the remaining duration of its interval, of conditional
+expectation 1/a, regardless of subsequent stopping choices. This overcounts episodes with
+multiple entries, in the safe direction. Therefore E− t Ht ≤ CM/(Ka). Inserting both
+                                                      P
+
+bounds in (21) gives at most Cη 2 M/K nats. The argument holds at every finite cutoff
+and extends to an almost surely finite decision by truncation. Comparing to the required
+decision divergence proves (20). □
+The result gives a concrete limit on learning a better question. Even if monitoring every
+previously examined address becomes free for a long random time, a precise estimate of
+the relevant time scale still costs order K new probes per independent unit of statistical
+precision. The bottleneck is recovering contact with the moving object of the investigation.
+
+28 December 2026   /   Working proofs                                                         15
+
+[[page 16]]
+DISTINCTIONS       /   49G                                                    Changing relevance
+
+10. What remains to be learned
+The cubic switch concerns which procedure has higher break-even price. If prices are far
+below both thresholds, that can be a poor proxy for the best deployed strategy. The result
+about an initial reference quantifies one step of feedback from learning an address to learning
+a search policy. It does not imply an unbounded hierarchy of profitable self-improvements.
+One should also distinguish the price of learning the policy from the price of the probes the
+policy controls. To see the difference, suppose a later recipient faces the same unknown rate
+with independent addresses. One bit suffices to send the preferred scan type in the two-rate
+problem. That message has zero information about the new useful address, which is uniform
+under either rate, while saving the recipient the decision experiment of (18) at the donor’s
+confidence. The saving presumes the recipient actually needs to resolve the two procedures.
+It disappears for a recipient prepared to accept the relative approximation measured in §7.
+The learner is given a family of interventions that exactly test one address. An observer
+seeing only unlabelled activity has identical transcript laws for every rate by assumption.
+Even with the interventions, a test of today cannot anticipate an independent redraw. An
+external source of alignment between interventions and later service is essential here.
+Three extensions could change the policy itself. False positives prevent a hit from restoring
+a known starting state. Nonuniform redraws couple relevance to the cost of which addresses
+to retest. Allowing interventions to stabilize the tested address makes the lifetime of the
+evidence depend on the learner. Each extension removes a specific equality used above.
+The executable checks compare the unannounced terminal decoder with complete hidden
+paths, the critical-price formula with exact finite adaptive decisions, the scan reductions
+with enumerated probe words and the renewal calculation with the direct filter. Thresholds
+use deterministic numerical evaluation. The infinite-family statements rest on the proofs.
+
+28 December 2026   /   Working proofs                                                        16

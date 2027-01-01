@@ -1,0 +1,351 @@
+[[page 1]]
+DISTINCTIONS           /   49A                                                          28 DEC 2026
+
+What is worth knowing?
+A learner has to prepare before anyone announces the next task. Which
+part of a clue reduces the cost of keeping future choices open?
+
+  Three cases, three overlapping plans
+  Each plan covers two cases. Any two cases can share a plan. All three cannot.
+
+           Plan                  Case 1                  Case 2                   Case 3
+
+             A                     Yes                    Yes                       —
+
+             B                     Yes                     —                       Yes
+
+             C                      —                     Yes                      Yes
+
+                       Preparation price ≈ 0.585 bits per case
+
+     Uniform cases. The price counts mutual information between a case and a successful plan.
+
+The price of preparedness
+A clue can change what the observer knows while leaving its best preparation
+unchanged. The useful fraction depends on which later demands can be met together.
+
+The effect of a longer horizon
+In this example every informative clue helps on a single case. Across long batches,
+almost one bit per case can be revealed while the total benefit of that information
+tends to zero.
+
+MATHEMATICS / WORKING PROOFS                                                  Preparation and value
+
+[[page 2]]
+DISTINCTIONS       /   49A                                                   Preparation and value
+
+What is worth knowing before the task arrives?
+A learner is allowed to see a clue before it commits to a representation. It does not know
+which request will follow. How much of the information in the clue is relevant?
+The answer depends on which continuations can share a successful response. It is enough
+to specify what the learner must be prepared to do. We require no probabilities for the
+requests themselves. In a finite model we split the mutual information of every clue
+into two nonnegative parts, identify directions in which a weak clue is entirely useful or
+entirely redundant, and show that the distinction changes when a learner can organize its
+observations across many cases.
+One example is especially revealing. Every informative clue about a single case helps. No
+nonconstant clue is completely worthless on any finite number of independent cases. Yet on
+long batches a learner can receive almost one bit per case with exponentially small total
+benefit for preparation. The same one-bit budget can instead remove the entire cost of
+preparation.
+
+1. What must be specified
+In the history-of-information synthesis What Must Survive?, a learner can give two cases the
+same record if a common plan works under all the later requests. The common-plan criterion
+applies even when exact response tables differ. We take that criterion as our starting point.
+Let X be a finite case drawn from a strictly positive law p. A plan a is a complete prescription
+for responding to each allowed later request. It can include bounded diagnostic work and
+contingencies. Let Ca be the cases on which it succeeds for every allowed request. Assume
+finitely many plans and that their sets cover all cases. No new shared resource may be
+introduced silently when implementing a plan.
+Measure the price of preparation in bits by
+
+                                   F (p) =      min         I(X; A).                          (1)
+                                             A: X∈CA a.s.
+
+A randomized choice of plan is permitted given the case. Any record that can be converted
+into a valid plan without additional case information costs at least this much mutual
+information by data processing. Carrying the plan itself attains the bound. This is an
+information price. A single fixed-length zero-error register can cost more. Probe costs are
+treated separately elsewhere in this round.
+A public clue Y is seen by both encoder and reader. It can affect the code, with a different
+choice for each posterior py . Its relevance for preparation is
+
+                                    Vp (Y ) = F (p) − EF (pY ).                               (2)
+
+Values on boundary distributions ignore zero-probability cases. Interpretations of an expected
+bit should always identify the resource it buys. A signal of cost c in these same units has
+positive net value precisely when (2) exceeds c.
+
+28 December 2026   /   Working proofs                                                           2
+
+[[page 3]]
+DISTINCTIONS       /   49A                                                          Preparation and value
+
+No goal distribution, and no goal constraints
+These are different assumptions. With no constraints on what can matter, take two
+independent fair bits and two possible worlds with identical practice data. In one only the
+first bit must be retained, in the other only the second. A single retained bit Z obeys
+
+                              I(X1 ; Z) + I(X2 ; Z) ≤ I(X1 , X2 ; Z) ≤ 1.
+
+Thus neither a perfect survey nor a larger optimizer can guarantee the full bit of relevance
+in both worlds. Declaring both requests possible instead imposes a well-defined preparation
+requirement. The other route is to obtain feedback distinguishing the worlds. This is
+the difference between preparing under uncertainty and inventing an external standard of
+usefulness.
+
+2. Two geometries divide the information exactly
+Form the downward-closed polytope
+                                          X
+                   K = {x ≥ 0 : x ≤            wa 1Ca ,      w a probability vector}.
+                                           a
+
+A point gives simultaneous lower guarantees on the success probabilities of a random plan
+selected independently of the case. Define the antiblocker
+
+                              K ∗ = {u ≥ 0 : ⟨u, x⟩ ≤ 1 for all x ∈ K}.
+
+Equivalently i∈Ca ui ≤ 1 for every plan. Each set contains the probability simplex and
+              P
+
+lies in the unit cube. For either set D put
+                                                     X
+                                   HD (p) = min            pi log2 (1/xi ).
+                                               x∈D
+                                                       i
+
+Theorem 1. One has
+
+                         F (p) = HK (p),          H(p) = HK (p) + HK ∗ (p).                          (3)
+
+For the minimizing points x, u respectively, pi = xi ui and x · u = 1. Consequently
+                                                   h                          i
+                             I(X; Y ) = Vp (Y ) + HK ∗ (p) − EHK ∗ (pY ) ,                           (4)
+
+with both terms nonnegative. The second term measures the part of the information that
+does not reduce this particular preparation bill.
+Proof. For a channel P (A | X) the average divergence to a common reference w is
+I(X; A) + D(PA ∥w). Minimize jointly over channels and references. At fixed w, conditioning
+w on plans covering case i minimizes that row’s divergence, giving the negative logarithm of
+their total weight. This proves the first identity.
+The minimizing x is positive and unique by strict convexity on positive support. First-order
+optimality gives ⟨p/x, v − x⟩ ≤ 0 for every v ∈ K, using coordinatewise division. Thus
+
+28 December 2026   /   Working proofs                                                                  3
+
+[[page 4]]
+DISTINCTIONS       /     49A                                                     Preparation and value
+
+u = p/x is feasible in K ∗ with x · u = 1. For any feasible pair v, w, the entries vi wi sum to
+at most one. Their cross entropy with p is at least H(p), with equality at x, u. This proves
+the split. The argument also works on the support of any posterior by taking zero dual
+weights outside that support. Both functions are concave as minima of linear functions.
+Subtract posterior means to prove (4). □
+This is the classical entropy splitting of convex corners, specialized to the preparation loss.
+The geometry is due to Csiszár, Körner, Lovász, Marton and Simonyi (1990). We use it
+as a tool. The subsequent questions concern which parts a learner can actually extract by
+choosing a clue.
+
+3. The exact value of a single distinction
+If xy is optimal at py , then
+                                                   X                  xY (i)
+                                     Vp (Y ) = E        pY (i) log2          .                    (5)
+                                                    i
+                                                                       xi
+Every posterior contribution is nonnegative by optimality. It vanishes just when x is still
+optimal there. By the same first-order calculation, zero value is equivalent to
+                       X py (i)
+                                    ≤1     for every plan a and every occurring y.                (6)
+                       i∈Ca
+                               xi
+This turns a statement about an unobserved future choice into a test against simultaneous
+opportunities. In particular evidence can radically alter the posterior over cases without
+changing the best preparation.
+All the way to full value. Among signals of mutual information at most b, the largest
+possible value is min{b, F (p)}. Indeed take an optimal plan in (1) as a public clue. Every
+posterior now admits a common plan, so the entire price disappears. Reveal that clue
+with independent probability min(1, b/F (p)) and otherwise send an erasure. Both value
+and information scale by the revealing probability. The zero-price case is immediate. This
+construction assumes an encoder capable of generating the optimal clue. It does not solve
+the physical search for one.
+Value after history. With existing history H, average (2) over pH . The same split holds
+with I(X; Y | H). For a fixed case and plan family, values of successive clues telescope,
+even when earlier clues select the later experiment. The sum cannot exceed the initial
+price. Across new machines or changed plan families, a learner must recompute the price. A
+representation that changes which actions can be taken changes K itself.
+
+4. Local geometry of a weak signal
+Assume x is in the relative interior of a face of K with direction space L. Assume u is
+in the relative interior of its dual face, with direction space L⊥ ∩ x⊥ . These regular-face
+assumptions exclude transitions between active constraints. Use the weighted inner product
+⟨f, g⟩p = i pi fi gi . On the space of mean-zero functions put
+          P
+
+                   U = {v/x : v ∈ L},              W = {w/u : w ∈ L⊥ , w · x = 0}.
+
+28 December 2026   /      Working proofs                                                            4
+
+[[page 5]]
+DISTINCTIONS       /       49A                                                            Preparation and value
+
+Each vector has mean zero. The spaces are orthogonal because pi = xi ui . Their dimensions
+add to the dimension of the mean-zero space.
+Theorem 2. Consider two equiprobable posteriors p±        i = pi (1 ± ϵfi ) with Ep f = 0. For
+small ϵ,
+                                      ϵ2
+                          Vp (Y ) =        ∥ projU f ∥2p + O(ϵ3 ).                          (7)
+                                    2 ln 2
+The complementary term in (4) has the same expansion on W . In fact any sufficiently small
+movement precisely along W has zero value, and any movement precisely along U is fully
+valuable.
+Proof. The map (x′ , u′ ) 7→ x′ ◦ u′ from the two relative interiors takes values in the simplex,
+because vectors in the two faces pair to one. Its derivative, after division by p, takes (v, w)
+to v/x + w/u, a linear isomorphism onto the mean-zero space. Thus nearby probabilities
+have a smooth local inverse by the inverse function theorem. These factors are optimal by
+(3).
+Write g = projU f . Along p(t) = p(1 + tf ) we have x(t) = x(1 + tg + t2 k + O(t3 )). Both g
+and k have zero mean by face orthogonality. In natural logarithms the change in (5) at t is
+                   X
+                           pi (1 + tfi ) log(xi (t)/xi ) = t2 ⟨f, g⟩p − ∥g∥2p /2 + O(t3 ).
+
+                       i
+
+Project and divide by ln 2. For a pure direction in W keep x fixed and vary u linearly in its
+face. For a direction in U do the reverse. This proves the exact claims. □
+For example, if every plan serves exactly one class of a partition, U consists of mean-zero
+functions constant on the classes. The projection is the conditional expectation of f given
+the class. With overlapping plans there need not be a class label at all. The geometry
+depends on the operating distribution, so a shift can change which directions matter.
+
+5. How much can a perfectly useless clue reveal?
+For the optimum x at p let
+
+                       Dx = {v ∈ K ∗ : v · x = 1},             Z(p) =     sup I(X; Y ).
+                                                                        Vp (Y )=0
+
+If vj range over the vertices of Dx , then
+                                                           X
+                                    Z(p) = H(p) − min           λj H(x ◦ vj ),                             (8)
+                                                       λ
+                                                            j
+                                             P
+where λ is a probability vector and             j λj vj = u.
+
+Proof. Equation (6) says every allowed posterior is x ◦ v for v ∈ Dx . Decompose each
+into vertices. This preserves the average and only decreases average entropy by concavity.
+Conversely every such decomposition gives a signal by taking the mixture component as its
+value and reversing the conditional probabilities. □
+The complementary term HK ∗ (p) in (3) upper bounds (8). Equality holds exactly when
+u is a mixture of zero-one vectors on Dx . Indeed the gap at a vertex is HK ∗ (x ◦ vj ) =
+
+28 December 2026   /        Working proofs                                                                   5
+
+[[page 6]]
+DISTINCTIONS       /   49A                                                   Preparation and value
+
+P
+  i xi vji log2 (1/vji ). Every term is nonnegative and x is positive. Thus a fractional obstruc-
+tion can prevent a learner from separating the two parts perfectly in a single trial.
+
+6. A sharp failure of single-case intuition
+Three cases are equiprobable. Plans are the three pairs of cases. Each pair can be handled
+together and the triple cannot. The optimum is x = (2/3, 2/3, 2/3), u = (1/2, 1/2, 1/2).
+Thus F = log2 (3/2) and HK ∗ = 1 bit. Yet Dx is a singleton. At equality all three pair
+constraints must bind. Therefore every informative clue has strictly positive value.
+This remains true in every finite batch. For n independent cases allow all lists of n plans,
+each required to work coordinate by coordinate. The optimal factors are the tensor products
+x⊗n , u⊗n . The first is given by independent plan selection and the second obeys every
+product-set constraint. Their product gives the true law, proving optimality by (3). The
+same argument gives additivity for arbitrary case laws under independent repetitions.
+In the triangle the first factor uses every list with positive weight. For any zero-value
+posterior, (6) must hold with equality on every list, since their weighted average is one.
+The incidence matrix of the three pairs is invertible over the reals (its determinant has
+magnitude two). Its tensor powers are invertible. Thus the posterior dual vector must equal
+u⊗n and the posterior is unchanged. In particular Z(p⊗n ) = 0 for every finite n.
+The conclusion changes dramatically once one allows an arbitrarily small loss.
+
+7. The exact asymptotic price of almost useless information
+Theorem 3. For any finite case and plan system above, with independent cases and coordi-
+natewise plans, the largest asymptotic information rate of clues whose total preparation
+value tends to zero is
+                                H(p) − F (p) = HK ∗ (p).                              (9)
+Every strictly smaller positive rate is attainable by deterministic functions of the case
+sequence with exponentially small total preparation value.
+Proof. The upper bound follows by applying (4) to the batch, using the product factors of
+§6. To prove achievability write xw , uw , pw for their products at word w of length n. Take a
+rate 0 < R < HK ∗ (p) and choose c > 0 with R + 4c < HK ∗ (p). Put L = ⌊2nR ⌋. Call a word
+ordinary if
+                                       uw ≤ 2−n(R+3c) .
+The probability of the exceptional set is exponentially small by the bounded-average
+inequality for the independent values − log2 uXi , whose mean is HK ∗ (p). The ui are strictly
+positive.
+Assign each ordinary word independently to a uniform bin among L. For a product plan
+with covered set C, the weights uw on ordinary words in C sum to at most one and are
+
+28 December 2026   /   Working proofs                                                           6
+
+[[page 7]]
+DISTINCTIONS       /   49A                                                        Preparation and value
+
+individually at most b = 2−n(R+3c) . The same is true of weights pw over all ordinary words
+since pw ≤ uw . With η = 2−nc there is a simultaneous assignment for which, for every bin j,
+                       X
+                            uw ≤ (1 + η)/L for every C,            p(j) ≤ (1 + η)/L.              (10)
+                   w∈C∩j
+
+                                                                       P
+Indeed for a fixed bin and family of weights aw as above let S = aw 1{w∈j} . The exponential
+moment of S/b is bounded at t > 0 by exp((et − 1)/(Lb)) using independence and convexity
+of the exponential on [0, 1]. Choose t = ln(1 + η). The probability of exceeding (1 + η)/L
+is at most exp(−η 2 /(3Lb)). Its negative exponent grows at least as 2nc /3, enough for the
+union over exponentially many plans and bins.
+Use the bin as the signal Y , with a single extra symbol for all exceptional words. Its entropy
+is at least the ordinary mass times log2 (L/(1 + η)), hence its rate tends to R. For any bin
+with positive mass, vw = Luw 1{w∈j} /(1 + η) is feasible in the product antiblocker by (10).
+Thus for any feasible primal vector x′ ,
+
+                                                        x′   1+η
+                                                p(w | j) w ≤
+                                            X
+                                                                   .
+                                            w∈j
+                                                        x w  Lp(j)
+
+Using its posterior optimizer and Jensen in (5), the bin contribution is at most log2 [(1 +
+η)/(Lp(j))]. Averaged over ordinary bins this is at most s log2 [(1 + η)/s] by concavity, where
+s is ordinary mass. The exceptional contribution is at most (1 − s)n maxi log2 (1/xi ). Both
+bounds vanish exponentially. □
+For the triangle we can release nearly one bit per case while the entire batch saves essentially
+nothing. This coexists with the exact finite obstruction of §6. In contrast a clue with a
+budget of only log2 (3/2) bits per case can remove the entire bill by §3. The construction is
+existential and may be costly to compute. It demonstrates why ranking a representation
+solely by retained mutual information can fail.
+
+8. Implications for a learner
+The useful directions in (7) are local to the current opportunities. An improved observer
+may change the menu of experiments, and thereby the value of information it already holds.
+Conversely, learning many more distinctions can leave the useful plan entirely unchanged.
+A physical learner needs a way to detect changes in consequences. The papers on hidden
+relevance and machine families price some of those interventions.
+The checks enumerate finite triangle signals, assess the posterior geometry, test the weak-
+signal projection and exhibit a sequence of strictly informative but increasingly inexpensive
+clues. The asymptotic binning statement follows from the argument above. It does not
+presume access to a supply of labelled future jobs.
+
+28 December 2026   /       Working proofs                                                            7
+
+[[page 8]]
+DISTINCTIONS       /   49A                                               Preparation and value
+
+A small explicit example
+Label the triangle cases 0, 1, 2 and announce the sum of n labels modulo three. The signal
+has entropy log2 3 for every n. On each product of pairs, the residue counts differ by at
+most one. Indeed adding one further pair replaces each count by the previous total minus
+one of the old counts, up to permutation. Begin with counts (1, 0, 0). Thus the greatest
+conditional mass of a residue on a product set is at most (1 + 21−n )/3. Apply the argument
+of (10) with no exceptional set to bound its total value by log2 (1 + 21−n ). This explicit
+construction has a constant number of signal bits. The random construction in §7 gives a
+linear number.
+
+28 December 2026   /   Working proofs                                                       8

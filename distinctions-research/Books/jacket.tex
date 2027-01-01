@@ -1,0 +1,46 @@
+\thispagestyle{empty}\noindent\mbox{}
+\begin{tikzpicture}[remember picture,overlay,shift={(current page.south west)},x=1in,y=1in]
+\ifdefined\journey
+\fill[cream] (0,0) rectangle (7.15,9.55);
+\colorlet{fg}{ink}\colorlet{hi}{burnt}\colorlet{lo}{wave}
+\else
+\fill[night] (0,0) rectangle (7.15,9.55);
+\colorlet{fg}{cream}\colorlet{hi}{orange}\colorlet{lo}{jade}
+\fi
+\draw[fg,opacity=.65,line width=.45pt] (.67,8.57)--(6.48,8.57);
+\node[anchor=west,text=fg,inner sep=0pt] at (.67,8.88) {\smallcap{DISTINCTIONS}};
+\node[anchor=east,text=hi,inner sep=0pt] at (6.48,8.88) {\smallcap{\series}};
+\ifdefined\journey
+\node[inner sep=0pt,anchor=north west,align=left,text=fg,font=\displayfamily\bfseries\fontsize{47}{52}\selectfont] at (.64,8.07) {How the\\Question\\Changed};
+\node[inner sep=0pt,anchor=west,text=hi,font=\sffamily\fontsize{14}{17}\selectfont] at (.69,5.5) {The experiments that redirected Distinctions};
+\begin{scope}[shift={(.8,2.83)},x=.92in,y=.54in]
+\foreach \x in {0,...,6}{
+  \draw[wave!23!cream] (\x,-3.2)--(\x,3.2);
+  \foreach \y in {-3,...,3}{\fill[wave!55!cream] (\x,\y) circle (1.2pt);}
+}
+\draw[ink,line width=2.1pt,rounded corners=7pt] (0,0)--(1,0)--(2,0)--(3,-1)--(4,-1)--(5,-2);
+\draw[hi,line width=2.1pt,rounded corners=7pt] (2,0)--(3,1)--(4,2)--(5,2)--(6,1);
+\foreach \x/\y in {0/0,1/0,2/0,3/-1,4/-1,5/-2}{\fill[ink] (\x,\y) circle (3.6pt);}
+\foreach \x/\y in {3/1,4/2,5/2,6/1}{\fill[hi] (\x,\y) circle (3.6pt);}
+\filldraw[fill=cream,draw=hi,line width=2pt] (2,0) circle (7pt);
+\fill[hi] (2,0) circle (2.6pt);
+\end{scope}
+\else
+\node[inner sep=0pt,anchor=north west,align=left,text=fg,font=\displayfamily\bfseries\fontsize{43}{48}\selectfont] at (.64,8.01) {What a World\\Must Remember};
+\node[inner sep=0pt,anchor=west,text=lo,font=\sffamily\fontsize{14}{17}\selectfont] at (.69,6.12) {An inquiry into information, measurement and gravity};
+\begin{scope}[shift={(3.575,3.55)},x=1in,y=1in]
+\clip (-3.58,-2.13) rectangle (3.58,2.13);
+\foreach \i in {-11,...,11}{
+  \pgfmathsetmacro{\pos}{\i*.172}
+  \pgfmathsetmacro{\tilt}{\i*2.45}
+  \draw[lo,opacity=.8,line width=.52pt,rotate=\tilt] (0,0) ellipse ({2.63-abs(\pos)*.21} and {.35+abs(\pos)*.79});
+}
+\draw[hi,line width=1.6pt] (-3.6,-1.64) .. controls (-1.66,-1.64) and (-1.64,.92)..(0,.92) ..controls (1.64,.92) and (1.66,-1.64)..(3.6,-1.64);
+\filldraw[fill=hi,draw=night,line width=1.8pt] (0,.92) circle (5.6pt);
+\end{scope}
+\fi
+\draw[fg,opacity=.65,line width=.45pt] (.67,.97)--(6.48,.97);
+\node[anchor=west,text=fg,inner sep=0pt] at (.67,.63) {\smallcap{REVISED RESEARCH EDITION}};
+\node[anchor=east,text=fg,inner sep=0pt] at (6.48,.63) {\smallcap{DECEMBER 2026}};
+\end{tikzpicture}
+\clearpage

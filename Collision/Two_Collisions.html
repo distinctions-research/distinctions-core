@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>Two collisions · Distinctions</title>
+<style>
+:root{--ink:#0c2f36;--wash:#f9f7ee;--green:#006653;--copper:#a13918;--rule:#c4cec1;--muted:#476367;--paper:#fffef9;--serif:Georgia,'Liberation Serif',serif}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,'Liberation Sans',sans-serif;color:var(--ink);background:var(--wash)}
+main{width:min(94%,1060px);margin:auto}header,footer{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--rule);padding:17px 0;gap:12px;flex-wrap:wrap}
+header strong{font:1.4rem var(--serif)}.small,header span{font-weight:680;letter-spacing:.13em;font-size:.73rem;text-transform:uppercase}
+h1,h2,h3{font:normal 2.1rem/1.13 var(--serif);letter-spacing:-.035em;margin:.3em 0 .45em}h1{font-size:clamp(2.3rem,5.4vw,4.35rem);margin:.61em 0 .18em}
+p{margin:.45em 0 1em;max-width:76ch}.intro{font:1.26rem/1.43 var(--serif);max-width:70ch;margin:0 0 1.3em}.panel{display:grid;grid-template-columns:1fr 305px;background:var(--paper);border:1px solid var(--rule);border-radius:16px;overflow:hidden}
+figure{margin:0;padding:20px;min-width:0}aside{padding:23px 22px;background:#10373d;color:white}
+.status{display:flex;justify-content:space-between;align-items:center;gap:12px}output{font-weight:670;font-variant-numeric:tabular-nums}
+svg{display:block;width:100%;max-height:430px;margin:8px 0}figcaption{font-size:.9rem;color:var(--muted);line-height:1.45}
+input[type=range]{width:100%;margin:4px 0 12px;accent-color:var(--green);height:26px;cursor:pointer}
+button,select{font:inherit;font-weight:600;font-size:.9rem;cursor:pointer;border:1px solid var(--green);color:var(--green);background:white;border-radius:9px;padding:.48em .9em;min-height:42px}
+button:disabled{cursor:default;opacity:.4}button.primary{background:var(--green);color:white}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.actions button{flex:auto}
+input:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #e79036;outline-offset:4px}
+aside .small{color:#9ce7cc}aside input[type=range]{accent-color:#9fe2c7}select{width:100%;margin:8px 0 15px}aside p{font-size:.94rem;color:#ddede7}
+#chance{font:3.9rem/1 var(--serif);display:block;margin:.08em 0;color:#fff4cb}#read{min-height:7em}
+hr{border:0;border-top:1px solid #658182;margin:21px 0}h3{font-size:1.5rem}.paper{display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:26px 0 12px}
+.details{border-top:1px solid var(--rule);padding:19px 0}summary{font-weight:680;cursor:pointer}code{font-size:.9em}footer{border-top:1px solid var(--rule);border-bottom:0;font-size:.82rem;color:var(--muted)}
+@media(max-width:810px){.panel,.paper{display:block}figure{padding:15px}.paper p{margin-bottom:23px}#read{min-height:0}aside{padding:20px}header span{font-size:.65rem}}
+</style>
+<style>
+.panel{grid-template-columns:1fr 330px}figure{padding:19px 27px}svg{height:clamp(285px,40vw,403px);margin:0}
+#chance{font-size:3.5rem}#read{min-height:6.2em}.toggles{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.toggles button{flex:1;color:white;background:transparent;border-color:#86a9a6}
+.toggles button[aria-pressed=true]{background:#cdeee4;color:var(--ink)}
+input[type=checkbox]{accent-color:#93eacf;width:1.25rem;height:1.25rem;margin:0;flex-shrink:0}
+.gap{display:flex;align-items:center;gap:9px;margin-top:20px;cursor:pointer}#mode{font-family:var(--serif);font-size:1.32rem;min-height:2.8rem}
+#chart{padding-top:14px}.actions{margin:7px 0 1px}hr{margin:16px 0}#read{font-size:1rem}
+@media(max-width:810px){.panel{display:block}figure{padding:12px}svg{height:auto;max-height:340px}#read{min-height:0}.actions button{padding:.52em .64em}.small{font-size:.69rem}}
+</style>
+<main>
+<header><strong>Distinctions</strong><span>Motion &amp; memory &nbsp; / &nbsp; 03</span></header>
+<h1>Two collisions, one bit</h1>
+<p class="intro">A pair of travelers activates the same gate twice on a ring. The first collision hides a bit in the relative sign of two histories. The second brings it back. What happens if someone keeps a copy of which history they saw?</p>
+<div class="panel">
+<figure>
+<div class="status"><span class="small" id="phase"></span><label for="tick">Tick <output id="time"></output></label></div>
+<svg id="view" role="img" viewBox="0 0 480 408" aria-label="Ring of sites showing alternative colors, the two moving occupations and the size of the record"></svg>
+<figcaption>Dots show where the two possible colors differ. A split dot shows the two equally likely color outcomes. The arrows move in opposite directions. The gate acts at the top.</figcaption>
+<div id="chart"><input type="range" id="tick" aria-label="Tick" min="0" max="26" value="8"></div>
+<div class="actions"><button id="play" class="primary">Play</button><button id="seed">Seed</button><button id="split">First</button><button id="full">Full ring</button><button id="readout">Second</button><button id="end">Return</button></div>
+</figure>
+<aside>
+<div aria-live="polite"><div class="small" id="when">Chance of correct readout</div>
+<output id="chance"></output><p id="read"></p></div>
+<hr>
+<div class="status"><label for="size">Ring size</label><output id="count"></output></div>
+<input type="range" min="3" max="31" step="1" value="13" id="size">
+<p style="margin-bottom:7px">Input color</p>
+<div class="toggles" role="group" aria-label="Input color"><button id="green" aria-pressed="true">Green</button><button id="gold" aria-pressed="false">Gold</button></div>
+<label class="gap"><input id="copy" type="checkbox">Keep one outside copy</label>
+<p>At full spread a spectator can record the color of a single site. It keeps the record outside the ring. This box selects the entire experiment.</p>
+<hr>
+<div class="status"><span>First collision</span><output>1</output></div>
+<div class="status"><span>Second collision</span><output id="second"></output></div>
+<div class="status"><span>End of two laps</span><output id="period"></output></div>
+</aside>
+</div>
+<div class="paper">
+<section><h3>Read the wrong bit</h3>
+<p>Choose <b>Full ring</b>. Every site can tell green from gold. The launch color, though, is now encoded in whether the two histories add or subtract. A joint detector missing even one site cannot tell those two signs apart.</p>
+<p>Choose <b>Second</b>. With no witness outside, the collision converts that sign back into the launch color. Try both inputs. Then leave one copy outside. The ring gives a random answer. The same paths and the same two active collisions occur either way.</p></section>
+<section><h3>Where did the apparatus go?</h3>
+<p>The launch uses marks on three neighboring sites and two traveling bits in a single color. The rule gives every site two colors, two directions of travel, and a gate with a fixed phase convention. The ring and the coherent gate are part of the apparatus.</p>
+<p>The first collision can occur anywhere the seed is placed. The bond test from the single-traveler example gives zero everywhere here. The seed and the ring still organize the reunion.</p></section>
+</div>
+<details class="details"><summary>Check the update and probabilities</summary>
+<p>Each color has three tracks, ordered mark, clockwise and counterclockwise. At each step, each moving bit toggles its local mark before moving one site. A fixed Hadamard acts only on the two local words 111|000 and 000|111. The other 62 words are fixed. On even rings the travelers also pass through the opposite site together. Its stationary mark is absent, so their colors pass through unchanged. The two arrows always count one clockwise and one counterclockwise bit in total.</p>
+<p>At the first collision, green produces a normalized sum and gold a normalized difference. The two color patterns follow the same motion on separate tracks. When they return to their starting junction their entire exterior is blank. Applying the same Hadamard twice restores both input choices. Leaving a color copy in two orthogonal spectator states makes the two alternatives add in probability for measurements on the ring.</p>
+<p>The display iterates the motion of the occupied color pattern and checks the meeting schedule and the conserved bond bits. It propagates the two amplitudes separately for each possible spectator state. Select <b>Return</b> to compare with the seed after 2N steps. The original basis state returns exactly in the undisturbed experiment. See CollisionEcho.lean in the proof packet.</p>
+<p>This is a finite reversible circuit with a supplied launch and loop. It supplies no evidence that collisions of ordinary matter undergo a new thermodynamic phase transition.</p>
+</details>
+<footer><span>Matthew Houston · Distinctions research</span><span>Experiment &nbsp; / &nbsp; Lean 4.19.0</span></footer>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),put=(id,x)=>el(id).textContent=x,range=(n,fn)=>Array.from({length:n},(_,i)=>fn(i));
+const G='#00735e',Y='#c87a0e',dark='#133b43';
+let n=13,peak=8,gold=false,frames=[],success=1,timer=null;
+function calc(){
+ n=+el('size').value;peak=Math.floor((n+1)/2)+1;el('tick').max=2*n;
+ frames=[];
+ let v=range(n,j=>[+(j===n-1||j<=1),+(j===n-1),+(j===1)]),cols=[[+!gold,+gold]],contacts=[];
+ for(let t=0;t<=2*n;t++){
+   if(t){
+    v=v.map(([a,e,w],j)=>[a^e^w,v[(j+n-1)%n][1],v[(j+1)%n][2]]);
+    for(const [j,[a,e,w]] of v.entries()){
+     const b=v[(j+1)%n];
+     if(a^b[0]^b[1]^w)throw Error('Bond defect');
+     if(a&&e&&w){
+      if(j!==0)throw Error('Contact location');
+      contacts.push(t);cols=cols.map(([x,y])=>[x+y,x-y]);
+     }
+    }
+    if(el('copy').checked&&t===peak)cols=[[cols[0][0],0],[0,cols[0][1]]];
+   }
+   const weights=[0,1].map(k=>cols.reduce((s,p)=>s+p[k]*p[k],0));
+   const green=weights[0]/(weights[0]+weights[1]),live=v.filter(z=>z.some(Boolean)).length;
+   frames.push({v,green,live});
+ }
+ if(contacts.join()!=[1,n+1].join()||frames[peak].live!==n||JSON.stringify(v)!==JSON.stringify(frames[0].v))throw Error('Schedule');
+ success=gold?1-frames[n+1].green:frames[n+1].green;
+ if(success!==(el('copy').checked ? 0.5 : 1))throw Error('Echo');
+}
+const label=(y,x,size,c=dark)=>'<text x="240" y="'+y+'" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="620" font-size="'+size+'" fill="'+c+'">'+x+'</text>';
+function draw(){
+ const t=+el('tick').value,{v,green,live}=frames[t],copy=el('copy').checked;
+ const point=(i,r)=>[240+r*Math.sin(i*2*Math.PI/n),204-r*Math.cos(i*2*Math.PI/n)];
+ let svg='<circle cx="240" cy="204" r="150" fill="none" stroke="#c8d8d0" stroke-width="2"/>';
+ for(const [i,[m,e,w]] of v.entries()){
+   const [x,y]=point(i,150),r=Math.min(17,355/n),deg=i*360/n;
+   svg+='<g transform="translate('+x+' '+y+')">';
+   const active=m||e||w;
+   svg+='<circle r="'+r+'" fill="'+(active?green===0?Y:G:'#e4eae6')+'"/>';
+   if(active&&green===.5)svg+='<path d="M0 -'+r+'a'+r+' '+r+' 0 0 1 0 '+2*r+'Z" fill="'+Y+'"/>';
+   if(i===0)svg+='<circle r="'+(r+3)+'" fill="none" stroke="'+dark+'" stroke-width="1.8"/>';
+   svg+='</g>';
+   if(w||e)for(const dir of [1,-1])if(dir===1?e:w){
+    const [u,z]=point(i,185);
+    svg+='<g transform="translate('+u+' '+z+') rotate('+deg+') scale('+dir+' 1)"><path d="M'+(e&&w?2:-14)+' 0 H16 M8 -8 L16 0 L8 8" fill="none" stroke="#18578e" stroke-width="4" stroke-linejoin="round"/></g>';
+   }
+ }
+ svg+=label(153,live+' / '+n,35)+label(179,'sites with color',17,'#476367')+label(224,t===0?'Basis seed':t>=n+1?copy?'Random output':'Bit restored':copy&&t>=peak?'Path copied':gold?'Difference  −':'Sum  +',22)+label(256,Math.round(green*100)+'% green   ·   '+Math.round((1-green)*100)+'% gold',16,'#476367');
+ el('view').innerHTML=svg;
+ put('time',t+' / '+2*n);put('count',n);put('period',2*n);put('second',n+1);
+ put('phase',t===0?'Launch':t===1?'First collision':t===peak?(n%2?'Full ring':'Unmarked crossing'):t===n+1?'Second collision':t===2*n?'End of two laps':t<peak?'Spreading':t<n+1?'Closing':t===n+peak?'Full ring':t<n+peak?'Spreading again':'Closing again');
+ put('when',t<n+1?'Forecast at second collision':'At the second collision');put('chance',100*success+'%');
+ put('read',copy?(t<peak?'The spectator will keep a copy at tick '+peak+'. It will reveal a path, while the launch bit stays hidden.':t<n+1?'The spectator remembers the color. Clearing the marks inside the ring cannot undo that outside record.':'The ring gives either color with equal probability. The original distinction survives in correlations with the spectator.'):(t===0?'Three neighboring marks and two travelers. The input is a single color.':t===1?'The first meeting converts the input color into the sign between two alternatives.':t===peak&&n%2===0?'Both travelers occupy the opposite site. It has no mark, so the gate stays inactive.':t<n+1?'A local color test gives the same odds for either input. Let the two alternatives meet again.':t===2*n?'The entire seed has returned. The original color, all three marks and both travelers are back.':'The second collision restores the input color. The outward motion distributes that answer.'));
+ el('green').setAttribute('aria-pressed',!gold);el('gold').setAttribute('aria-pressed',gold);
+}
+function stop(){clearInterval(timer);timer=null;put('play','Play')}
+function at(t){el('tick').value=t;draw()}
+function seek(t){stop();at(t)}
+function refresh(){stop();calc();draw()}
+el('seed').onclick=()=>seek(0);el('split').onclick=()=>seek(1);el('full').onclick=()=>seek(peak);el('readout').onclick=()=>seek(n+1);el('end').onclick=()=>seek(2*n);
+el('size').oninput=()=>{stop();calc();at(peak)};el('copy').onchange=refresh;el('green').onclick=()=>{gold=false;refresh()};el('gold').onclick=()=>{gold=true;refresh()};
+el('tick').oninput=()=>{stop();draw()};
+el('play').onclick=()=>{if(timer){stop();return}if(+el('tick').value===2*n)at(0);put('play','Pause');timer=setInterval(()=>{at(+el('tick').value+1);if(+el('tick').value===2*n)stop()},Math.round(7500/n))};
+refresh();
+</script></html>

@@ -1,0 +1,841 @@
+What Moves When Agreement Fails
+Recursion · LXIV   /   Research draft
+Source paper   Recursion_LXIV_What_Moves_When_Agreement_Fails.pdf
+
+§ 1   Recursion LXIV / Research paper   /   What Moves When Agreement Fails
+
+If I go around this loop, do I come back to the same holder? The answer has no position register of its own. Yet changing one relationship can move the negative answer to an adjacent loop.
+
+The experiment
+
+Start with every route in agreement. Give recipients ordinary reversible interactions and independent fluctuations. Can the resulting mistakes travel and rearrange which recipient gets the next job?
+
+In a two-holder extension we derive birth, motion and disappearance from one interaction. The effect survives at finite density. We can turn the motion off while the relationships keep changing. In a separate result the original gas of Room for Each Other changes even the periods of its underlying contact network.
+
+The first result moves a genuine disagreement on an existing geometry. The second rebuilds the geometry itself at a much higher time cost.
+
+Distinctions · Recursion · 31 December 2026. Conditional mathematical results, computational checks and limitations. This is a research draft.
+
+§ 2   Orientation / The separation   /   The same photographs can conceal motion
+
+Imagine two films of paired holders. In each frame half the faces fail agreement on average. The photographs in one film have exactly the same distribution as those in the other. In the first, knowing that one face failed tells you nothing about its neighbors later. In the second, a calculable fraction of that information arrives there.
+
+What separates them is a service that the holders perform. The two alternative routes drive a common response. Remove that drive, leaving the contact revisions active, and the moving part of the correlation vanishes.
+
+Three tests
+
+Experiment  |  What changes  |  What stays supplied
+Hot recipients  |  Recipient, both periods  |  Coarse sheet, noise
+Coherent recipients  |  Recipient, readable front  |  Sheet, preparation, coupling
+Original gas  |  Coarse periods themselves  |  Ports, lanes, address access
+
+The first two tests concern a binary choice of physical partner on each contact. The last uses the older model exactly as defined. There is no new binary register in that model. Its broken routes are more general and can temporarily lose an option altogether.
+
+Identifying these as the same mobile object would require a further theorem. Each result here has its own dynamics and observable.
+
+Read Part I for spontaneous motion, Part II for the coherent alternative, Parts III and IV for intrinsic reconstruction, and Part V for closure and the branch exchanges.
+
+§ 3   I / Two holders   /   A mismatch with no extra place to live
+
+Take a large good component of LXIII. Hold the coarse honeycomb fixed on a torus with no short identifications. The dual graph has F sites, each with six neighbors. At each body give every port two holders. A contact pairs them straight across or crosswise. Write its physical matching as a sign zₑ. No universal names are needed.
+
+Opposite corners can reach one another by two length-three routes. If their sign products are P and Q, their arriving holders differ exactly when PQ is negative. This is also what a single traveler detects by returning to the other holder after six steps.
+
+    B_f=\prod_{e\in\partial f}z_e,\qquad n_f=(1-B_f)/2,\qquad D=\sum_f n_f.
+
+Swapping local names reverses all incident signs and changes none of these answers. Each edge occurs twice, so D is even. Any even pattern occurs. Pair up its sites and flip signs on dual paths joining them. Each pattern has equally many realizations, by multiplication by a fixed realization.
+
+The formulas for n and D are observables constructed by us. They do not occur in the microscopic generator.
+
+§ 4   I / The supplied physics   /   One service, one possible revision
+
+Use a two-state response y for each of the six starting corners of each face. A holder difference is odd under exchanging names. In this channel crossing e multiplies its amplitude by zₑ. Give the two paths equal real drive u onto the same response. Use Zₑ for the sign operator and Xₑ for the exchange of actual partners.
+
+For job i and contact e on its face, Tᵢₑ is the product along the path avoiding e. The job may simultaneously change a contact on its alternative route. Define
+
+    R_{f,e}=\frac{1}{6}\sum_{i\in f}X_{y_i}T_{ie},\quad H_0=-u\sum_i X_{y_i}(P_i+Q_i),
+
+    V=-\sum_{e=fg} X_e(R_{f,e}+R_{g,e}),\qquad H=H_0+\epsilon V .
+
+Each path product uses operators Z. Under a local name change, Xᵧ changes sign if exactly one endpoint is renamed. All terms are invariant under this joint change of representation. No rule asks if a route is wrong.
+
+Why the complementary path?
+
+Restrict to real terms Xᵧ Xₑ times a product of Z on this face. Covariance requires the product boundary to be the two endpoints. There are just two such subsets of edges. Using the one containing e makes the term anti-Hermitian. Within this class the other route is forced.
+
+The ability of a service to revise a link, its strength and the choice of quadrature are physical inputs. Covariance alone does not force service to revise anything.
+
+§ 5   I / The hot experiment   /   Start with every destination correct
+
+Add the same independent fluctuation to every contact and every response. For each of these qubits the term in the density generator is
+
+    \frac{\gamma}{2}(Z\rho Z-\rho),\qquad\gamma>0 .
+
+Start the responses at normalized identity. Contacts may start at any classical table. For example one can assign all positive signs or draw independent local holder names and form the compatible table. Both are initially agreeing. An entirely independent fair choice of physical edge signs will be another useful test.
+
+Working in the X basis of the responses makes their eigenvalues independent classical signs flipping at rate γ/2. This representation is exact. Both Hamiltonian terms are diagonal in those variables, and each response Z exchanges the two X eigenstates. A coherence between two edge tables differing on j edges decays directly at jγ.
+
+Theorem 1
+
+Fix the finite sheet, u and γ. Let ε approach zero at fixed s = ε²t. The probabilities of the actual sign tables converge to a continuous-time chain. Its single-edge flip rates have just two values.
+
+Adjacent answers  |  Change  |  Rate
+Both agree  |  Create two mismatches  |  b
+One mismatch  |  Move it to the neighbor  |  m
+Both fail  |  Remove both  |  b
+
+For nonzero u, m exceeds b strictly. Both are positive. We will calculate these rates and derive their consequences. No extra hopping term or stock of mobile bodies has been supplied.
+
+§ 6   I / Proof of Theorem 1   /   Eliminate only the rapid variables
+
+Let P₀ project onto diagonal tables with a uniform response distribution. On the invariant response-classical space the generator is L₀ + εA with A the commutator generator of V. On the complement of P₀ the real part of L₀ is bounded above by −γ. On diagonal tables use the response flip gap. On other blocks use contact dephasing. The H₀ term is skew. Also P₀AP₀ = 0.
+
+Let G be the inverse of L₀ on this complement, extended by zero on P₀. The slow equation and two correctors for its solution p are
+
+    p'=-P_0 A G A p,\qquad v=-G A p,\qquad w=-G A v.
+
+Insert p + εv + ε²w into the s equation. The remaining error is ε(v′−Aw) + ε²w′. At fixed size these and the initial error vanish in integrated trace norm on bounded s intervals. Contractivity proves the reduction. Finite lists of diagonal inspections follow by repeating the argument with their unnormalized outcome blocks.
+
+The only relevant off-diagonal block
+
+Two applications of A returning to the diagonal must use the same edge. Absorb the signs of the unchanged complementary paths into the twelve adjacent X eigenvalues, now denoted xᵢ. This redefinition preserves uniform flips. Write U and W for the sums of six such signs on f and g.
+
+    S=U+W,\qquad S_B=B_f U+B_g W .
+
+The revision matrix element is −S/6. The change of drive energy is 2u times the second sum, since only the alternative path changes sign. All spectators drop out.
+
+§ 7   I / A local computation   /   Two rates from twelve ordinary responses
+
+Let L be the positive Laplacian of the twelve independent flips and M = γI + L. Use the uniform average over twelve signs for inner products. One contact coherence contributes M from its damping and an imaginary diagonal potential from its two energies. The two orders of the commutator give conjugate contributions. Thus
+
+    r(B_f,B_g)=\frac{1}{18}\mathrm{Re}\,\langle S,(M+i\,2u S_B)^{-1}S\rangle .
+
+Reverse the contact. Both B signs reverse, the avoiding paths remain unchanged and the real part is the same. Equal signs give b and opposite signs m. Both are strictly positive since M is positive definite.
+
+Why motion is preferred
+
+In the constant and single-sign basis define φ, a, c as the upper left, off-diagonal and lower right entries of the symmetric matrix
+
+    \exp[-v(\mathrm{diag}(0,\gamma)+2iu X)].
+
+The diagonal entries are real and a is imaginary. Reversing one drive conjugates that factor. Writing the inverse as a time integral makes the twelve factors independent. The two insertions of S either hit one site or distinct sites. Their contributions inside the integral, before the factor exp(−γv)/18, are
+
+    12c\phi^{11}+\left[(6B_f+6B_g)^2-12\right]a^2\phi^{10}.
+
+The first term is common. On distinct responses there are 144 ordered choices before removing the twelve equal indices. This is where the relative signs enter.
+
+§ 8   I / The mechanism   /   An exact switch for transport
+
+Subtract the rates. The two answers become distinguishable through what they do to a real service.
+
+    m-b=8\int_0^\infty e^{-\gamma v}|a(v)|^2\phi(v)^{10}\,dv>0\qquad (u\ne0).
+
+Near zero, a has derivative −2iu and φ starts at one. Every other portion of the integral has the same sign. This establishes strict preference without low temperature, fitted probabilities or a selected orientation.
+
+A quantitative separation
+
+For a real diagonal potential K and positive real M the real part of the inverse is (M + KM⁻¹K)⁻¹. Eliminate the imaginary part of the equation for a real source. Since γI ≤ M ≤ 13γI, the positive matrix inside this last inverse lies between
+
+    \gamma I+K^2/(13\gamma)\quad\mathrm{and}\quad 13\gamma I+K^2/\gamma .
+
+For equal answers, K = ±2u S. The numerator S² vanishes whenever the detuning vanishes. For opposite answers U = W ≠ 0 occurs with fixed positive probability. Detuning then vanishes and S² remains nonzero. Inverting the bounds gives, for large |u|/γ,
+
+    b=\Theta(\gamma/u^2),\qquad m=\Theta(1/\gamma).
+
+At u = 0 the isolated drive is absent. Since LS = γS and the mean of S² is twelve, both rates are 1/(3γ). The contact table still changes but the neighboring answer has no influence on that rate.
+
+Detuning cancels precisely where a simultaneous response can remain strong. That is why transfer outlives pair creation.
+
+§ 9   I / From births to a moving record   /   Measure the echo of one wrong answer
+
+Write κ = m−b. The limiting generator is the sum of unconditional edge flips at b and exchanges at κ when answers differ. This is an algebraic decomposition of rates. No such split is present in the input.
+
+An unconditional flip reverses each of its two answers. The exchange part replaces the answer at f by the one at g, a formula that also works when they coincide. Write Δ for neighbor sum minus six times the center. Then for every initial law,
+
+    \frac{d}{ds}\mathbb{E} B=(\kappa\Delta-12b I)\mathbb{E} B.
+
+Starting with all routes agreeing gives the exact expected mismatch fraction
+
+    \mathbb{E} D(s)/F=(1-e^{-12bs})/2.
+
+For a fixed positive s the empirical density concentrates on growing sheets. Realize the derived chain by independent edge proposals of its two kinds. Influence from beyond radius l needs an ordered path of l proposals. A union bound gives at most (6ms)ˡ/l!. Truncate at l and use independence at separation exceeding 2l, then send the volume and l to infinity in that order.
+
+A second reading
+
+Independent fair signs are stationary by symmetry. At distinct faces the B signs have zero covariance for F ≥ 3. Applying the same equation conditional on the initial state gives
+
+    \mathbb{E}[B_f(s)B_o(0)]=e^{-12bs}\left(e^{\kappa s\Delta}\right)_{fo}.
+
+The population approaches this experiment from the correct table since b is positive and every single sign can flip. No extra source of failed agreements is required.
+
+§ 10   I / A distance without tagging a particle   /   How far does a mistake matter?
+
+Normalize the preceding correlation by its total mass. On the infinite dual, in unit edge lengths, its squared-distance moment is 6κs. Opposite neighbors cancel the term linear in displacement, leaving six in Δ applied to squared distance. At the time when the total correlation has fallen to 1/e its root mean square radius is
+
+    \ell=\sqrt{\frac{m-b}{2b}} .
+
+This measures influence. A direct intervention also works. Toggle one contact in an initially agreeing population and compare against the unaltered population. The difference of mean mismatch profiles is the sum of two copies of the same damped kernel, one for each incident face.
+
+Sharp strong-drive scale
+
+Put x = |u|/γ. In dimensionless integration time w = γv, φ approaches exp(−w/2) cos(2xw) and the magnitude of a approaches exp(−w/2) times the absolute sine, with vanishing errors at each fixed w. The exact frequency is √(4x²−1/4). The single-sign exponential gives integrable envelopes for large x.
+
+    b\sim\frac{991}{73728}\frac{\gamma}{u^2},\quad \kappa\sim\frac{3}{128\gamma},\quad \ell\sim\sqrt{864/991}\,x.
+
+One can make this radius large by waiting longer for spontaneous births. At every fixed positive x the leading transport is diffusive. Take the infinite sheet before letting x grow.
+
+At stationarity the chance that an edit exchanges two different answers is m/(m+b). This tends to one. Half the faces fail on average and the total rate of edits per contact is (m+b)/2.
+
+§ 11   I / Verify the constants   /   The price of a long reach
+
+For equal B signs the potential is 2uS. Let Φ be the matrix element of exp[−v(L + i2uS)] between constants. Independence gives Φ = φ¹². Inserting the generator at both ends gives Φ″ equal to −4u² times the matrix element between two copies of S. This uses complex symmetry, or direct differentiation. Φ(0) = 1 and Φ′(0) = 0. Twice integrating by parts gives
+
+    b=\frac{\gamma}{72u^2}\left[1-\gamma\int_0^\infty e^{-\gamma v}\phi(v)^{12}\,dv\right].
+
+The average of cos¹² over a period is C = 231/1024. That of sin² cos¹⁰ is C/11. Expand the powers in finitely many harmonics and integrate against exp(−7w). All nonconstant terms vanish in the large x limit, leaving the bracket 1−C/7 and the mobility coefficient 8C/77. At small x the first off-diagonal derivative gives γκ ∼ 32x²/3.
+
+A measurable tradeoff
+
+Let s¼ be the first time the expected mismatch density reaches a quarter in the initially correct population. At any nonzero drive,
+
+    s_{1/4}=\frac{\ln 2}{12b},\qquad \ell^2=\frac{6\kappa}{\ln 2}s_{1/4}.
+
+With fixed γ and increasing drive the radius grows linearly in x. The time to populate the gas grows quadratically. At infinite drive taken too early the initially correct gas never gets started on the exchange clock.
+
+In physical time divide s by ε². The order of weak revision, observation time, size and drive limits is part of the result.
+
+§ 12   I / The global test   /   What survived a complete local repair?
+
+Choose two independent closed routes around the torus. Their products of edge signs are two winding records. At specified face answers all remaining loop readings follow from these two, because adding a face boundary multiplies the reading by the known face answer. Local holder renaming cannot change either record.
+
+Return every face to its starting answer. A closed sequence of transfers on the dual can still reverse a winding record once. A route crossing that sequence an odd number of times now sends future work to a different holder. Two photographs of local agreement cannot detect it.
+
+The test that excludes random replacement
+
+The b part alone can randomize both records. Does the moving part have that power on its own? Freeze the count D strictly between zero and F. Keep only exchange at unit rate. This is also the successive large-drive limit in time κs starting with defects already present. The frozen all-agreeing state is an essential exception.
+
+Theorem 2. On any finite connected simple dual graph, exchanges mix all physical edge signs compatible with a given nontrivial count. There is no surviving winding label.
+
+§ 13   I / Proof of Theorem 2   /   Exchange an answer twice, two ways
+
+On the dual graph label negative edges by one. The set of failures is the mod-two boundary of this edge word. Acting at e interchanges the endpoint bits. It flips the edge sign if they differ and otherwise does nothing. This map is an involution of the full sign table. Proposals at all edges implement the unit process.
+
+A useful identity on a path
+
+Implement an endpoint transposition by successive adjacent swaps along the path, then reverse the sequence except for the last step. Internal answers are restored. If endpoint answers differed, every edge on the path has flipped an odd number of times. The change has precisely the two endpoints as its boundary, and the path has no cycle.
+
+Now choose a simple cycle and two positions on it. Bring different answers to these positions by a fixed permutation of sites. Transpose them by one arc, then by the complementary arc. Undo the preparation. The original local answers are exactly restored, and precisely that entire cycle of physical signs has reversed. The undoing succeeds because adding a cycle commutes with every swap.
+
+Any two face sets with the same cardinality are connected by transpositions. Once aligned, the residual difference of edge signs has zero boundary and splits into cycles. The preceding construction implements each. Since each actual rate is symmetric, this proves convergence to uniform on the whole slice.
+
+The cycle and paths are mathematical witnesses only. The physical dynamics never have to select an endpoint or recognize a loop.
+
+§ 14   I / Quantitative winding   /   A global record can relax surprisingly fast
+
+Let R be dual diameter and p = 2D(F−D)/[F(F−1)]. Split functions into characters of addition by cycles. The generator preserves each sector. For a nontrivial character some fundamental cycle of a breadth-first tree changes the sign. Use two adjacent positions on it. Prepare by at most two path transpositions bringing any ordered pair of distinct sites there.
+
+The preceding word and its undoing use at most 12R steps, each edge at most ten times. If the chosen pair differed, a function f in this sector ends at −f. Telescope and apply Cauchy. Drop the initial difference indicator on the upper side. Each prefix is a permutation, so each squared increment averages to its uniform edge energy. Average over the pair to obtain
+
+    4p\|f\|_2^2\leq 12R\cdot10\cdot2\mathcal{E}(f).
+
+Here the Dirichlet energy is half the sum of mean squared edge increments. For either period or their product, translating the whole witness preserves its character. Each edge orbit has F members on a regular triangular torus. Thus ten can be replaced by 12R/F. For the spatially uniform fixed-count law conditioned on two specified period readings, total variation from the full uniform slice satisfies
+
+    d_{\rm TV}(s)\leq(\sqrt{3}/2)\exp[-pFs/(72R^2)].
+
+The centered initial density is the sum of the three nontrivial period characters. This proves the estimate by norm decay. It concerns fixed loop readings including their joint law with current failures. It gives no constant-time guarantee from one particular arrangement.
+
+The supplement winding.md proves the full gap ≥ 1/(30FR), including the sector of functions of face occupancies alone.
+
+§ 15   I / Put the limits back together   /   One run with no switch
+
+The estimate on page 14 began with a prescribed count. Can a population make that count and use it without a change of dynamics? Here is a stronger experiment. Use regular tori with F faces, R = O(√F). Set |u|/γ = F² once, before the run. One may hold u fixed and reduce γ. Take the weak-revision limit first at each size. Start with no mismatch.
+
+Theorem 3. Spontaneous supply
+
+At s* = ln 2/(12b), D/F tends in probability to 1/4. The fixed-parameter argument on page 9 alone would not justify this joint limit. Instead, the exact drift of D is 6Fb−12bD. The only count-changing moves have magnitude two, at most 3F of them at rate b. Hence
+
+    \frac{d}{ds}\mathrm{Var}(D)\leq-24b\,\mathrm{Var}(D)+12Fb,\qquad \mathrm{Var}(D)\leq F/2 .
+
+This bound is uniform in the exchange rate. The same argument controls any deterministic observation date from a fixed count.
+
+Now take J = ⌊F^(1/4)⌋ consecutive intervals after s*, each of duration
+
+    \delta=120 F^2 R/\kappa .
+
+This is a choice of observation dates only. All the rates stay fixed. In the derived chain the probability of even one unconditional b proposal in all those intervals is at most
+
+    3FbJ\delta=O(F^{-1/4}).
+
+Here κ/b grows as F⁴. On the complementary event all changes are transfers. The assertion uses a coupling to independent proposals. It implies no pair birth or disappearance in that part of the limiting history with probability tending to one.
+
+§ 16   I / Who gets the next job?   /   Repeated renewal by the population it made
+
+On the event just established, the exchange process has an unaltered clock. For any starting table with nontrivial count, the total variation bound from the full gap is at most
+
+    \frac{1}{2}\sqrt{2^{3F}}\exp[-\kappa\delta/(30FR)]\leq e^{-2F}.
+
+Indeed the density of a point mass on a uniform slice has squared norm at most the number of all sign tables. The mean-zero part decays by the gap. Couple each successive observation to an independent uniform table of the same count. The additional error is at most J exp(−2F).
+
+A prediction with no fitted parameters
+
+Given the starting table at s*, even if we are also given the local face words at every later sample, each new pair of winding readings is fair in the comparison experiment. Thus the joint law of the observations is within o(1) of a law with fresh independent period pairs. This controls the mean conditional prediction advantage, not a guarantee after conditioning on an arbitrarily rare face history.
+
+    \frac{\#\{\mathrm{intervals\ with\ changed\ period\ pair}\}}{J}\ \longrightarrow\ \frac{3}{4}
+
+The convergence is in probability. The increments of independent uniform group elements relative to a fixed first element are themselves independent uniform elements.
+
+A population produced by the original pair births carries out repeated global revisions with no further births needed during the observed run.
+
+The edge-level trajectory claim is for the limiting chain. Finite lists of sampled tables can be approximated with sufficiently small ε chosen separately at each size. The proof does not take ε uniform in F. This strong separation of rates is sufficient and may be wasteful.
+
+§ 17   II / A different control   /   What if there is no noise?
+
+Keep the same two paths and reversible revision. Remove all dephasing. Now add a level cost Δ > 0 at each response and allow a direct coupling between the two services beside one edge. In this part Δ denotes energy, not the spatial Laplacian.
+
+    H_0'=H_0+\Delta\sum_i |1\rangle\langle1|_{y_i},\qquad V'=V-\eta\sum_{e=fg}R_{f,e}R_{g,e}.
+
+From a fixed perfect table and all responses in their zero states, each edge flip produces twelve orthogonal one-response states with amplitude magnitude ε/6 in the generator. Six incident edges can spoil a face. All matrices are real, so probabilities from this preparation are even in t.
+
+    \Pr(n_f(t)=1)=2\epsilon^2 t^2+O(t^4).
+
+A check on the meaning of a particle
+
+Let Tₑ flip the bond only from an agreeing pair, as notation for a block of Xₑ. Across this block the two drive energies differ by twelve times u times the sum of the two R operators. Those operators commute with this edit. Thus
+
+    [H_0',T_e]=12u(R_{f,e}+R_{g,e})T_e .
+
+Every energy-conserving first-order matrix element for creation therefore vanishes, even if an excited customer appears capable of paying the cost. The same holds for annihilation. For an exchange the energy change involves the difference of the R operators while the revision contains their sum. There is no such cancellation.
+
+Pair birth at short times does not prove a dense gas of long-lived defects under these coherent conditions.
+
+§ 18   II / No supplied number law   /   Approximate conservation comes later
+
+Define C as the sum over edges of Tₑ and its adjoint. Since the additional service coupling commutes with D, the block identity yields
+
+    [V',D]=[H_0',C]/(6u),\qquad D_* = D-\epsilon C/(6u),
+
+    [H_0'+\epsilon V',D_*]=-\epsilon^2[V',C]/(6u).
+
+Each term in C has norm at most one. Each edge interacts in the commutator with at most eleven edges counting itself. Consequently the change of the density of D is O((|ε| + ε²|t|(2+|η|))/|u|), uniformly in volume. This explains the obstruction in the noiseless setting on the scale t of order 1/|ε|.
+
+Where the transfer amplitude comes from
+
+For fixed signs, dress each response in its local ground state. If the paths disagree it is the zero state. Otherwise it is c times zero plus dPᵢ times one, with
+
+    W=\sqrt{\Delta^2+16u^2},\quad c^2=(1+\Delta/W)/2,\quad d=\sqrt{1-c^2}
+
+for positive u,c. The energy is a constant plus μD, μ = 3(W−Δ). On flipping a contact, eleven undriven overlaps give c and the driven response gives d after the sign cancels. Sum over the two sets of six jobs with their factors of 1/6. The resulting transfer amplitude is
+
+    h=2dc^{11}.
+
+The service coupling contributes −η(2cd)² for neighboring agreeing faces. Those two formulas are matrix elements. We must still justify restricting the dynamics to the dressed space.
+
+§ 19   II / A coherent alternative   /   A front made of the answers themselves
+
+Take Δ > 2μ. A single edit cannot pay for an excitation out of the dressed space. At fixed finite size send ε to zero at time τ = εt. In the interaction picture only equal-energy blocks remain. Indeed each nonzero frequency ω has primitive bounded by 2ε/|ω|. Integrating the propagator equation by parts gives an error tending to zero on compact τ intervals.
+
+Among edits only exchanges survive. On uniform coherent superpositions of the sign tables realizing each even face word, an eligible edit maps one basis vector onto another with amplitude −h. Require uniform amplitude at fixed count to remain uniform. The row sum is
+
+    -h m_{01}-\eta(2cd)^2 m_{00},\qquad m_{01}+2m_{00}=6(F-D),
+
+where the m subscripts count unordered adjacent pairs. When m₀₀ varies this fixes η(2cd)² = 2h. The resulting Hamiltonian up to a function of D is h times the sum of identity minus neighboring swaps.
+
+The input that matters
+
+Let Φ be the uniform coherent amplitude over all even words, lifted and dressed as above. Condition the answer at o to be either sign. These two initial vectors are (Φ ± BₒΦ)/√2. Swaps permute the orthonormal vectors B_f Φ. At T = hτ the new coefficient vector therefore equals
+
+    b(T)=e^{-iT L_{\rm dual}}\delta_o ,
+
+where L is the positive graph Laplacian. The count-dependent phase commutes with the final sign measurement. The initial coherence, coupling condition and response dressing are paid. An incoherent fair table has the same initial sign statistics.
+
+§ 20   II / What an exterior reader sees   /   The sharp coherent speed
+
+Give the reader only face bits outside radius r, hiding at least two. The even-parity constraint leaves the exposed signs independent and fair before conditioning. Expand the two squared amplitudes. Every linear contribution of a hidden sign averages to zero. The total variation distance is exactly
+
+    \mathbb{E}_\xi\left|\sum_{f\ {\rm outside}}\xi_f\,\mathrm{Re}\,b_f(T)\right|.
+
+For fair independent signs this lies between the coefficient norm divided by √3 and the norm itself by the fourth-moment inequality and interpolation. Choose dual steps (1,0),(0,1),(1,−1) and their reverses. The norm on positions is the maximum of |x|, |y|, |x+y|. The frequency is
+
+    \lambda(k)=6-2(\cos k_1+\cos k_2+\cos(k_2-k_1)).
+
+Its gradient has this norm at most four and attains four at (π/2,0). In the infinite sheet the mass of squared real coefficients at positions divided by T tends weakly to half the distribution of the gradient at uniform momentum. Indeed the Fourier transform integrates two cosines at momenta separated by the test vector divided by T. Their difference phase gives the gradient. The sum phase vanishes by integration by parts away from the measure-zero stationary set.
+
+There is exterior information below speed four and vanishing access above it, in units of T. This is a conditional coherent alternative to the diffusive experiment.
+
+Take T small compared with the shortest period, then ε sufficiently small for each experiment. The transport velocity in physical units scales as 4εh. The supplement offsets.md gives the tail bound and preparation costs. This experiment starts with a coherent density of failures.
+
+§ 21   Interlude / Invert the test   /   Wait until every local check passes
+
+One can object that a loop reading in a population with faults depends on the chosen path. Wait for the very first complete return after leaving perfect agreement. In the hot limiting law this is a finite stopping time. We can say something sharper than the existence of one winding path.
+
+Theorem 4. The first return
+
+At that return both periods together have changed with probability tending to 3/4, from any perfect starting table. The statement holds even for zero drive. Under the scale separation of Theorem 3 a preceding phase of transfer alone already suffices to randomize them. At zero drive ordinary replacement accounts for the effect.
+
+To prove this, consider only count changes. At d failures there are at most 3d edges with two failures and at least 3F−6d with none. Up to D = F/4, the odds of a downward step relative to an upward step are bounded by
+
+    \frac{d}{F-2d}\leq\frac{1}{2}.
+
+The hazard inequality survives arbitrary intervening exchanges. Put j = D/2 and L = ⌊F/8⌋. The function 2⁻ʲ is a supermartingale for this embedded walk before hitting 0 or L. From 2 in j units, the chance of reaching 1 before L is at most 1/2. From 1 the next step goes to zero with probability O(1/F). Repeated attempts therefore cost only O(1/F) probability before reaching L.
+
+After reaching L, each visit to L−1 has chance at most 2^(1−L) of reaching zero before L. There are at most 3FbT expected count changes in any initial time T. Thus premature return is negligible through any polynomial multiple of 1/b, uniformly in the transfer rate.
+
+§ 22   Interlude / What perfect checks miss   /   A precise distinction between two causes
+
+The unrestricted sign generator contains independent rate-b flips and another symmetric nonnegative Dirichlet form. Its gap is at least 2b, by expanding functions in products of signs. At time 2F/b, variation from the uniform measure is bounded by 2^(3F/2) exp(−4F) from every starting table. The original holding time has mean 1/(3Fb). By the preceding page a first return before this test is improbable.
+
+From uniform signs, multiplication by any zero-boundary edge word preserves the law of the entire future and the date of the next zero. These symmetries act transitively on perfect tables. The first subsequent perfect table is uniform, including the two periods. Coupling proves Theorem 4.
+
+In Theorem 3 the end of even the first exchange interval works instead of the mixing date. It is reached before any complete return with high probability, since b times that date is bounded. Uniformity on any fixed-count slice suffices for the same symmetry argument. The original pair has already lost its predictive value before further count changes are needed.
+
+The waiting cost
+
+The stationary perfect probability is 2^(1−F). Each visit holds for mean 1/(3Fb). All perfect tables have identical distributions of the subsequent count history by cycle symmetry. Dividing mean holding time by stationary fraction gives the exact mean between successive entries, measured from a perfect state including the initial holding time,
+
+    \mathbb{E}T_{\rm cycle}=\frac{2^{F-1}}{3Fb}.
+
+A complete local return is a terrible clock for renewal. Its endpoint alone cannot tell whether motion or independent replacement changed the global answer. The correlation test on page 9 separates those causes.
+
+§ 23   III / Return to LXIII   /   Can the underlying sheet itself change?
+
+We now discard the two-holder construction. Return to the exact model from Room for Each Other. The coarse graph itself is free. No sign qubits, customer doublets, face energy or seam operators enter the generator.
+
+Take N even bodies with three cyclically ordered ports each. A partial pairing A is a contact table. Crossing a bond and then taking the successor port defines a partial injection F on ports, now called darts. Use K lanes. At each source dart in each lane a job can be idle or take three steps of F or its partial inverse. It must visit four different bodies. Each receiving dart can accept only one job per lane. Passage through intermediate bodies does not occupy a receiver there.
+
+A joint configuration C records the table and these signed choices. Write Ω for their set. A good table has every dart on a usable six-cycle of F. The two offered paths then have the same endpoint, the antipodal dart. Different sources have different antipodes. Every good table therefore has the same number of configurations,
+
+    V=3^{3NK}.
+
+A bad dart is outside an intact usable six-cycle. Write B(A) for their number. A broken opportunity counts, even if nobody happens to be using it. No conflicting receipt ever actually completes.
+
+What the claim will mean
+
+The rotation-preserving type of each large component can be read without individual body names. We will show that the multiset of those types changes with high probability, and that a bounded number of simultaneous broken opportunities is compatible with actual transport between these types.
+
+§ 24   III / The unchanged interaction   /   All legal edits remain active
+
+H₀ connects configurations by adding a bond between vacant ports or activating a legal signed job, and includes each reverse. The respective amplitudes are 1/(3N) and one. Deleting a contact cannot remove a live path. A spinless fermion mode a at each body carries the field of LXIII. The entire field term is the sum of contributions of active claims.
+
+    H_f(C)=\frac{g}{4K}\sum_{i\ {\rm active}}\ \sum_{uv\in i}(a_u^\dagger a_v+a_v^\dagger a_u).
+
+The second sum ranges over the three bonds in the specified route. In formulas let H_f also denote the block diagonal operator with these entries. Put H = H₀ + H_f. Use diagonal binary indicators Dⱼ of port occupancy and of each signed job separately. They never reveal a partner. For observables the generator is
+
+    \mathcal{L} X=i[H,X]-\mathcal{D} X,\quad \mathcal{D} X=\frac{\nu}{2}\sum_j [D_j,[D_j,X]] .
+
+Take fixed ν > 0 and fixed g. The normalized trace is stationary. All dynamical comparisons below use this state unless explicitly noted.
+
+Honest resources
+
+Any pair of empty ports can meet. A release consults K lanes. The allowed state space depends on the available jobs. These controls confer physical resources. The absent item is a rule for transporting a defect. We keep the field even though the argument concerns a contact question. Omitting it would evade an obstruction in the quantum proof.
+
+At fixed size, LXIII Theorem 4 gives approach to trace from a vacant table with the field maximally mixed. That result has no useful uniform formation-time estimate.
+
+§ 25   III / Imported inputs and notation   /   A population of wide components
+
+We use the enumeration and classification of LXIII, pp. 12 and 17–21. The relevant source is included in prior. Good components are translation quotients of the honeycomb. Choose one dart to fix a frame. The two sides in integer coordinates are joined by shifts zero, (1,0) and (0,1). In triangular normal form the period lattice is
+
+    L_s=\langle(w,0),(-s,H)\rangle,\qquad 0\leq s<w.
+
+A component has 2wH bodies. Use λ for the shortest nonzero period in Euclidean coordinate norm minimized over the finitely many allowed frames. These frames are for the proof alone.
+
+Load and exceptional states
+
+Take K = ⌈1024 ln N⌉. Given good tables the trace is uniform. A fixed dart lies on a component of λ at least N^(7/32) with probability tending to one, by label symmetry and the short-vector count. If a partial table has l vacant darts and a completion with S bad darts, then B ≤ S + 6l. The one-lane loss in log weight from optimum is at least S/16 and at least l ln(3/2). Since 16 + 6/ln(3/2) < 32, it is at least (S+6l)/32.
+
+The number of such tables divided by the good count is bounded by N raised to 16(S+l) for a fixed completion convention, by LXIII. Summing and grouping by S+6l gives for each fixed integer j ≥ 1,
+
+    \Pr(B\geq j)=O((j+1)e^{-Kj/64}).
+
+This sufficient load is intentionally large. An observed stationary table almost never shows even one broken face. That makes a high probability of later shape change a separate dynamical problem.
+
+§ 26   III / A physical path   /   How two open ends change a whole period
+
+Use the frame of one marked dart on the minus side, of color 2 at the origin. The last row of plus color-2 ports links to the first minus row by shift s. Index the outgoing seam darts uᵢ at column i−s and receiving ones vᵢ at i. The original bonds are uᵢvᵢ. Use indices modulo w.
+
+Delete u₀v₀. For j running from 1 to w−1 delete uⱼvⱼ and insert the bond from u at j−1 to vⱼ. Finally insert the last u to v₀. The result is the original quotient with shift s+1. The original marked dart stays vacant throughout the intermediate tables. Either sign of shift has a corresponding construction. These 2w edits may be separated by many job changes.
+
+What this proves so far
+
+A square with periods (l,0),(0,l) has translation quotient equal to two cyclic factors of order l. The new one is cyclic of order l². No change of frame identifies them. Every source again has its own recipient. The width of the changed region is macroscopic along the cut.
+
+This is a comparison path in the unmodified configuration graph. Its existence alone gives no lower bound on the probability of a change. We next calculate how much statistical weight survives at its narrowest point.
+
+§ 27   III / Counting jobs inside a fault   /   Two separated conflicts, a bounded loss
+
+On the seam write σ for the partial index matching. Computing three turns from a seam dart gives uᵢ to v at σ(i)+1, or vⱼ to u at σ⁻¹(j)−1. Each such dart represents a block of three ending there. The other orbits remain intact. If k shifted links are already installed, the two interior open chains run through the triples of seam darts
+
+    (u_{k-1},v_{k+1},u_k),\qquad (v_1,u_{-1},v_0).
+
+Removing the next bond cuts the corresponding two outgoing arrows. The complete list is below. Open lengths count original darts.
+
+Stage  |  Open lengths  |  One-lane fraction
+After first or before last  |  6, 6  |  r = (2/3)¹²
+Interior, two holes  |  9, 9  |  1/729
+Four holes near ends  |  3, 3, 6, 6  |  a = r/729
+Four holes elsewhere  |  3, 6, 6, 9  |  a
+
+Split an open chain by index modulo three. A singleton is idle. Two positions give two independent possible sends. In three positions the middle chooses either end or idle. The two ends compete for the middle, yielding another independent trit. Thus lengths 3, 6 and 9 have 1, 2⁶ and 3⁶ assignments respectively. All defined paths are simple on these wide bipartite tables.
+
+At most 24 bad darts suffice. The two nine-dart paths contain genuine competition for destinations. Separating them incurs no further loss of log weight.
+
+The K-lane fraction is at least aᴷ everywhere, with −ln a = 11.457255… . This is a sufficient barrier. Its optimality is unknown.
+
+§ 28   III / Turn the path into a bound   /   The cost of passing enough probability
+
+Let x(C) be any vector on configurations, and let x̂(A) be its mean over all job choices at that table. Write h for the actual off-diagonal edit amplitude. Count each unordered edit once:
+
+    \mathcal{E}(x)=\frac{1}{|\Omega|}\sum_{\{C,C'\}}|h_{CC'}|^2\|x(C)-x(C')\|^2 .
+
+Along the comparison path each table has a product of singletons, binary choices and three-state stars with idle in the center. The unweighted job-flip Laplacian has gap at least one on each nonconstant factor and hence on the product. Thus summed squared deviations from x̂ are bounded by summed squared differences across internal job edits. This follows by expanding in product eigenvectors.
+
+Two consecutive tables share every job word in the smaller fiber. Adding a contact preserves all paths in use. At least Vaᴷ equal words therefore connect across the actual address edit. Compare the two means through these words. Jensen and the three-term squared triangle inequality bound the squared difference by
+
+    \frac{3}{Va^K}\left(E_{\rm jobs,1}+E_{\rm jobs,2}+9N^2 E_{\rm bond}\right),
+
+where energies are unnormalized and include the actual squared amplitudes. Telescope along at most N steps and multiply the sum of these bounds by N.
+
+Why the mean matters
+
+A single prescribed trajectory might multiply a small success probability at every step of a long journey. Here each cross section can redistribute over its entire compatible set of jobs. Only a bounded loss of simultaneous choices enters the exponential.
+
+§ 29   III / Count all the paths together   /   No scheduler, even in the estimate
+
+Fix the same marked dart for every comparison. Let T be the unit shear on its component. From a damaged table on a comparison path recover the zero and one colors starting at that mark. The compatible frame propagates through all surviving links. Horizontal rows and the vertical links away from the last crossing connect all the bodies, even when there is only one row. The row length and component size determine w and H. The interior rows can be reconstructed using the first H−1 vertical steps.
+
+At least one old or new bond remains across the last row. Its shift is s or s+1, leaving at most two possibilities. Given the original table and mark, the comparison path is unique. There are no repeated intermediate tables along it. At a good endpoint the inverse shift is read in the same frame. This gives bounded congestion, for which even O(N) will suffice.
+
+Let G be the set of good tables whose marked width λ is at least N^(7/32). For q up to M = ⌊N^(1/16)⌋ the first q shears remain wide. In these coordinates the lattice changes by (x,y) to (x−qy/H,y), with inverse norm at most 1+q. The finite family of frames costs a constant. Also w > M. Each power is injective on G since the inverse is read at the same marked dart.
+
+Summing the preceding estimate, then telescoping over q passes and using injectivity at each stage, gives
+
+    \frac{V}{|\Omega|}\sum_{A\in G}\|\widehat x(A)-\widehat x(T^q A)\|^2\leq C q^2 N^4 a^{-K}\mathcal{E}(x).
+
+All the other legal edits, including ones far from any ordered shear, remain in the energy on the right.
+
+§ 30   III / A test for forgetting shape   /   Averaging over possible new geometries
+
+Record the multiset Φ(A) of intrinsic oriented component types with λ ≥ N^(1/8). Define f(C) as the orthonormal basis vector indexed by this multiset on good tables, zero otherwise. This record ignores every body name and the marked dart. The latter appears only in the proof.
+
+Take any field-operator-valued vector X of norm at most one in normalized Hilbert–Schmidt norm. Use x(C) equal to the normalized field trace of its diagonal block. Pairing with f tensored with the field identity uses only x̂. Restrict the sum to G at cost o(1) by Cauchy. Replace x̂(A) by its average over the q shifted endpoints on the preceding page.
+
+For each endpoint the candidate original components have different marked periods because the q values are distinct modulo w. A single intrinsic type corresponds to at most twelve such marked lattices. A choice of side and local frame fixes the lifted coordinates up to translation. All other components are the same for these preimages. The coefficient of each endpoint after averaging thus has squared norm at most 12/M.
+
+Cauchy, Jensen and the summed path bound give the following static inequality:
+
+    |\langle f,X\rangle|\leq o(1)+\sqrt{12/M}+C M N^2a^{-K/2}\sqrt{\mathcal{E}(x)} .
+
+The o(1) is uniform over this unit ball. We will apply the inequality to X obtained by evolving f. Its pairing is exactly the probability of two good readings with the same record, by summing the joint probabilities of equal labels.
+
+A lower bound on the chance of taking one route is unnecessary. The inequality tests the chance that the whole physical dynamics still remember the old shape.
+
+§ 31   IV / The quantum proof   /   Address coherences are invisible to the bath
+
+The quantum generator is not a random walk on tables. In particular two different tables may share every occupied port and signed-job flag. We need a uniform estimate that survives the entire invisible subspace.
+
+In the normalized Hilbert–Schmidt space let P keep blocks with equal indicator profiles, Q = I−P. Put A = i[H₀, · ] and B = i[H_f, · ] on operators. In this proof A and B denote superoperators. Then
+
+    \mathcal{L}=A+B-\mathcal{D},\quad PAP=0,\quad [P,B]=0,\quad\mathcal{D}\geq(\nu/2)Q .
+
+Each configuration edit changes a profile. For a given outgoing configuration and a specified change of profile there is at most one possible edit. An insertion or deletion changes exactly the two endpoint flags. A signed job changes just one indicator. In particular for any Y = PY the block of AY at two actual neighbors is i times the edit amplitude times their difference of diagonal blocks, up to sign. No other matrix element can contribute.
+
+Taking field traces gives, with x as on the preceding page and Y = PX,
+
+    \mathcal{E}(x)\leq\|AY\|^2.
+
+The argument so far does not control the time evolution of invisible off-diagonal entries. A block-dependent field could keep rotating them even while almost every profile stayed fixed. Here the construction of H_f out of the jobs matters.
+
+All operator norms on this and the next two pages are Hilbert–Schmidt norms or their induced superoperator norms, with the label components summed in quadrature.
+
+§ 32   IV / A cancellation from real jobs   /   Remove one contribution on both sides
+
+Take configurations C,C′ with the same profile. Every active signed job i is present on both sides. Write C−i for its withdrawal. In the block (C,C′−i) of AY the sole profile-compatible moves are withdrawal at C and restoration at C′−i. Thus
+
+    (AY)_{C,C'-i}=\mathrm{i}\left(Y_{C-i,C'-i}-Y_{C,C'}\right).
+
+All these entries are disjoint as the triple varies. The differing flag identifies the job, then restoration identifies C′. The summed squared differences are bounded by the squared norm of AY. The same is true for J = BY since J is in P.
+
+Let B₀ denote the field superoperator on this one block, taking Z to i times H_f(C)Z−ZH_f(C′) with i multiplying the entire difference. Let Bᵢ denote its counterpart on the withdrawn pair. Since each active job contributes additively and withdrawing it changes no other path,
+
+    B_0=\sum_{i\ {\rm active}}(B_0-B_i).
+
+Write Y₀ and Yᵢ for those same two blocks. The contribution (B₀−Bᵢ)Y₀ equals J₀−Jᵢ + Bᵢ(Yᵢ−Y₀). Cauchy over at most 3NK jobs, then the disjoint block estimate, gives
+
+    \|J\|^2\leq 6NK\left(\|AJ\|^2+\|B\|^2\|AY\|^2\right).
+
+The response of the hidden blocks is controlled because every part of the field interaction can be individually withdrawn. The bath need never learn a partner address.
+
+§ 33   IV / Deterministic observation dates   /   An integrated derivative estimate
+
+Take X(t) = exp(tℒ)f and Y = PX. Write L for a bound at least one on 6NK and the sum of the three generator norms. We can take L = O(NK) at fixed g,ν by absolute row sums for H₀, by summing individual field terms and by counting flags.
+
+All time derivatives evolve by the same contraction. Differentiate their squared norms and integrate. For j = 0, 1, 2,
+
+    \int_0^\infty\|Q X^{(j)}\|^2\,dt\leq L^{2j}/\nu .
+
+The Q equation and its derivative give
+
+    AY=Q\dot X-Q\mathcal{L} QX,\qquad A\dot Y=Q\ddot X-Q\mathcal{L} Q\dot X .
+
+Hence the integrated squared norms on the left are O(L²/ν) and O(L⁴/ν). The P equation gives J = Ẏ−PAQX, so AJ also has integrated squared norm O(L⁴/ν). The withdrawal inequality on the preceding page now bounds the integral for J by O(L⁵/ν). Substitute in the full equation.
+
+    \int_0^\infty\|\dot X\|^2\,dt\leq C L^5/\nu,\qquad \|\dot X(t)\|\leq C L^{5/2}/\sqrt{\nu t}.
+
+The second assertion uses monotonicity of the derivative norm from contraction. Instantaneous dissipation implies ν‖QX‖² ≤ 2‖Ẋ‖ because ‖X‖ ≤ 1. Returning to the Q equation gives
+
+    \sqrt{\mathcal{E}(x(t))}\leq\|\dot X\|+L\sqrt{2\|\dot X\|/\nu}.
+
+No global spectral gap or estimate of the slowest mode of the entire population has been used.
+
+§ 34   IV / Theorem 5   /   The original gas changes its intrinsic shape
+
+Combine the last estimate with the static inequality on page 30. For every fixed ν > 0 and g, at all deterministic dates
+
+    t\geq T_N=N^{24}a^{-2K},\qquad a=2^{12}/3^{18},
+
+the probability that two table readings at zero and t are good and have different Φ tends to one. The limit is uniform over these dates. Indeed the square-root energy term scales at most as a constant times L^(9/4) t^(−1/4) for t ≥ T_N. Multiplying by M N² a^(−K/2) gives o(1). Both marginal bad probabilities vanish by stationarity.
+
+The price of choosing the date
+
+If the date is independently uniform on [T,2T], averaging the energy directly using the AY integral suffices. The smaller scale T = N⁸ a^(−K) works. These are sufficient times. Neither is a measured lifetime. Even the first, formally polynomial at our logarithmic K, has power above twenty-three thousand.
+
+At a sequence of observation dates with spacings at least T_N the same two-date estimate applies to each consecutive pair, since a nonselective reading leaves trace invariant. Any fixed number of successive changes therefore occurs with high probability. The fraction of unchanged consecutive pairs tends to zero even for growing lists, by the mean bound.
+
+No measurement or clock acts during one comparison. Nothing in the gas applies a shear, checks the multiset or chooses a direction.
+
+For multiple observations the protocol measures the tables. This is distinct from claiming a unique classical trajectory for an unobserved quantum population.
+
+§ 35   IV / Both sides of the time window   /   Why this process is slow
+
+There is an independent lower scale. At a complete good table every bond has twelve sources with one sign using it per lane. The chance none uses the bond is rᴷ with r = (2/3)¹². The contact amplitude is 1/(3N). For that table's projector P and J = i[H,P], the initial departure coefficient is ‖J‖² divided by twice the table probability. The dephasing acts on J by ν because two flags change.
+
+For E(t) equal to the initial table probability minus its joint return probability, differentiating twice and using contraction gives E ≤ t²‖J‖²/2. Also
+
+    |E'(s)|\leq\nu^{-1/2}\|J\|\,\|\mathcal{D}^{1/2}P_s\|,\quad
+
+    \int_0^t\|\mathcal{D}^{1/2}P_s\|^2ds=(\|P\|^2-\|P_t\|^2)/2\leq E(t).
+
+Integrate, square and divide out E. This proves
+
+    \Pr(A_t\ne A\mid A_0=A)\leq\frac{r^K}{6N}\min(t^2,2t/\nu).
+
+A new partnership requires opening at least two bonds. Enlarging the initial projector to include each single deletion gives a stronger cut. The exact disjoint and adjacent costs, general face lengths and a vacancy identity are in Traffic.md.
+
+High probability of eventual change is compatible with very persistent service. None of the polynomial upper estimates imply a useful rate per body in physical time.
+
+§ 36   IV / A quantum control   /   Can a giant melted region explain it?
+
+For the unobserved finite-ν experiment remove from H all configuration couplings crossing between B < 4096 and B ≥ 4096. This defines a comparison dynamics only. It is not an added restriction on the theorem. Call the removed operator W and write p for the trace probability of the high sector. Its normalized Hilbert–Schmidt norm obeys
+
+    \|W\|_2\leq 2\|H\|_{\rm op}\sqrt{p} .
+
+Give every good label an independent fair sign, zero on bad tables. The expected two-date product is precisely the probability of the same good label. For a fixed assignment, its operator norm is at most one, also after unital evolution. Duhamel and Hilbert–Schmidt contraction bound the difference of correlations by 2t‖W‖₂. The estimates are uniform over the assigned signs.
+
+At t = T_N the bound vanishes. Indeed √p costs at most a constant times exp(−32K) whereas the exponential part of the time is exp(22.915… K). The same argument controls finite polynomial multiples whose powers fit this slack. The truncated dynamics preserve the two sectors, and a high starting table is already negligible.
+
+The quantum result survives cutting off large simultaneous failures. This is a statement about a change of Hamiltonian. It is not a probability that a particular intermediate configuration occurred.
+
+A proof of a continuously moving particle under the unobserved quantum generator would require a physical history observable. The next limit provides a genuine stochastic history using the same local indicators.
+
+§ 37   IV / Histories   /   When a stochastic account is justified
+
+Hold the population fixed. Take ν to infinity at physical time t = νs. The leading damping is ν² times the unit-strength dephasing and the commutator has coefficient ν. Its undamped space contains all pairs of configurations with equal flags, including distinct pairings.
+
+Start with diagonal configurations and tracial field. The field commutes with this state. Each configuration edit changes a specific set of flags. Returning to the original profile in a second edit requires undoing exactly the first one. The controlled field cannot change any profile. Thus the second-order equation closes on diagonal populations with tracial field.
+
+For an amplitude h changing j flags the intervening coherence has unit decay j/2. Its two orders give rate 4|h|²/j. Therefore the limiting chain uses
+
+Change  |  Amplitude  |  Slow rate
+Add or remove a legal claim  |  1  |  4
+Add or remove a legal bond  |  1/(3N)  |  2/(9N²)
+
+The corrector proof on page 6 applies to this particular solution, even though the commutator need not vanish inside the entire undamped space. Its leading projected action on the diagonal solution vanishes and its second-order action stays there. See seam.md for the substitution.
+
+Now the Dirichlet form dominates twice the static edit energy. It decreases under the symmetric chain, and its integral on evolved f is at most 1/2 by norm loss. Thus the static bound gives different good labels with probability tending to one at
+
+    s_N=N^6a^{-K}.
+
+The limit is sequential. This assertion concerns paths of the limiting process, without identifying them with unobserved trajectories at a fixed fluctuation strength.
+
+§ 38   IV / Theorem 6   /   Few failures at once, many over time
+
+At stationarity, the total rate of all actual address edits in the chain is below one by summing the pair rates. Only these edits change B. By reversibility, the entry rate into B ≥ 736 is at most the stationary mass of that set. A union bound over the entire interval from zero to s_N gives
+
+    \Pr(\max B\geq736)\leq (1+s_N)O(e^{-736K/64})=o(1).
+
+Indeed 736/64 = 11.5 exceeds ln(1/a) by more than 0.042, and K ≥ 1024 ln N. The same history has two different good shape readings with probability tending to one.
+
+Why distance to every repair must grow
+
+Two good tables closer than cR in the number of differing bonds have identical Φ for R = N^(1/8) and a sufficiently small constant c. We prove a geometric refinement on the next page. If every table of the history were within cR/3 edits of some good table, choose one such representative at each date of an edit. Consecutive representatives would differ by at most 2cR/3 + 1. They could never change Φ. This contradicts the endpoints.
+
+Thus with high probability some point is at least order R from every possible good repair. At that same point at most 735 darts are outside intact cycles. This is a conservative ceiling. It is not the typical number.
+
+Local scarcity of mistakes does not imply nearness to any consistent global repair. A nearly complete pattern can be stitched together with the wrong periods.
+
+The stronger stationary excursion estimates in seam.md use a flow between endpoint fibers and also price the minimum duration of a changing excursion.
+
+§ 39   IV / A rigidity refinement   /   Where must the changed bonds reach?
+
+Draw an old wide component as its cellular torus. Mark the dual edges crossing bonds absent in the new good table. If these dual edges contain no noncontractible cycle, both independent periods can still be realized in the common primal graph.
+
+To see this, start with either integer period cycle and add integer multiples of face boundaries. Cancel its coefficients on the missing edges by solving for differences of face coefficients along their dual edges. The sum around every dual circuit is its intersection with the period cycle, zero by hypothesis. Thus a solution exists by integrating along a spanning forest.
+
+Split the surviving cycles over connected components of the common graph. Since their intersection is one, some component carries two nonparallel classes. All classes in other components have intersection zero with both, so are trivial. Consequently that one connected component carries the full old homology.
+
+No folding into a smaller sheet
+
+Align the new frame on that common component. Propagation along common edges identifies both port frames and coordinate steps. Both old periods still close, hence the old lattice lies in the new one. Suppose an extra period gives a nonzero translation on the old torus. Translate one of the two surviving generator cycles by it. The other still has intersection one with the translate, so they share a vertex in the embedded graph. The original of this translated vertex and the vertex of intersection are distinct surviving vertices, yet the new lattice would identify them. Impossible.
+
+Two such old survivors cannot occupy the same new component. Each carries two nonparallel classes there and disjoint embedded graphs have zero mutual intersection. Apply the argument in reverse as well. A change of Φ thus requires a noncontractible dual circuit of missing bonds on a wide endpoint. Its length is at least order R, since dual steps have bounded coordinate length.
+
+§ 40   IV / Do the failures belong together?   /   Reconstruction can link separate episodes
+
+A long list of little repairs might have no common physical history. To test that possibility, retain the contact edits between good endpoints. For each dart follow its certificate, the actual directed usable hexagon containing it. Deletion can destroy a certificate and insertion can restore one. Neither can turn one intact certificate directly into another.
+
+Join all events that begin, touch or end one uninterrupted uncertified interval of a dart. A touch here means changing the partner status of that dart. Contract these connected groups. For each intervening certified lifetime add an arrow from its creation to its destruction. Contract strongly connected components to form batches.
+
+A replay argument
+
+Topologically order the batches and retain each batch's internal chronology. Each dart's touches and certificate boundaries stay in order, since consecutive events are linked either by the uncertified group or the intermediate certificate. Thus each contact edit remains legal as a matching edit. At a batch boundary no uncertified interval is open. All six darts in a currently valid certificate share its start and end events, including initial and terminal sentinels. None has changed its outgoing bond in between. The whole certificate is present. Every boundary is therefore good.
+
+At least one batch changes Φ and must involve a winding set of changed bonds of one wide boundary by the preceding proof. The edits in that batch really occurred in the original record. They are connected through failed intervals and the reuse of restored faces. The winding is stated on a replay boundary, which need not have occurred as a snapshot.
+
+A single traveling object is stronger than this conclusion. The proof permits a relay of failures and repaired faces. It does rule out a decomposition into independent, completed, small batches of this kind.
+
+Reordering is a proof about contact certificates. No assertion that the occupied claim histories could be reordered is needed.
+
+§ 41   V / Closing the environment   /   Can a fixed apparatus run the experiment?
+
+The time-independent dephasing in both models is still a resource. LXIII gave a finite tracial spin replacement over fixed horizons. We sharpen its cost. For n commuting projections, use generator damping ν/2 times each double commutator. The hot model uses projections (I−Z)/2 with ν = 2γ. Let H be the entire nondissipative Hamiltonian. The claim concerns a finite horizon T and l fixed intervention dates, with records allowed.
+
+Theorem 7. A static finite approximation
+
+One real time-independent Hamiltonian with independent maximally mixed spins approximates the open experiment, without restarting its auxiliary material. For J positive Fourier frequencies plus a constant, and m spins per indicator and frequency, a trace-norm error bound up to a universal constant is
+
+    n(1+l+T\|H\|_{\rm op})\sqrt{\nu T/J}+ n(J+1)\nu^2 T^2/m .
+
+Thus polynomial physical horizon and inverse accuracy suffice for polynomial spin count, bandwidth and norm if the other parameters grow polynomially. The count does not bound the preparation time from no contacts, and the horizon is fixed before choosing the apparatus.
+
+The commuting fluctuation picture
+
+Integrate each independent white potential to a Brownian coordinate W of variance νt. Factor off the diagonal unitary with phases −W on the corresponding projections. In that frame ordinary evolution uses H conjugated by these phases. Gaussian increments, expanded to second order, give the double commutator after averaging. Equivalently use piecewise time steps with independent Gaussian phase kicks and take the limit. The continuous integrated paths make the conjugated-H evolution converge by ordinary Duhamel continuity.
+
+§ 42   V / A frequency budget   /   Approximate the integrated field first
+
+Project white noise on [0,T] onto the real constant, sine and cosine basis through J harmonics. This means independent standard Gaussian coefficients times the basis functions and √ν. Integration up to a date v projects the indicator of [0,v]. Its omitted squared coefficient sum is bounded by CT/J, by integrating each harmonic and summing the inverse squares. Hence the mean absolute integrated-field error at every fixed date is at most
+
+    C\sqrt{\nu T/J}.
+
+The norm difference of phase unitaries is bounded by the sum of absolute phase errors. Use this at the endpoints of the l+1 intervals and under the integral of the conjugated-H propagator difference. The operation sequence is compared on the same noise realization, without assuming independent errors across dates. Telescoping and taking expectations gives the first term of Theorem 7.
+
+Give each frequency its own spins
+
+For positive frequency ω = 2πk/T the random potential has the form σ(A cos ωv + B sin ωv), with σ² = 2ν/T. For zero frequency σ² = ν/T and only the constant is used. Split it into m independent copies of size σ/√m. For the spin replacement use free Hamiltonian ωZ/2 on each spin and interaction
+
+    (\sigma/\sqrt{m})D_j\otimes X .
+
+In its free interaction picture X rotates in the XY plane. Its tracial one-point function vanishes. Any ordered pair has expectation cos ω(v−w). Every ordered triple has zero trace. These are precisely the Gaussian moments through order three, for every ordering. Independence is across spins, and no phase reference is prepared.
+
+§ 43   V / Back reaction   /   Replace one member at a time
+
+Keep all other spins, fields and controls in the unperturbed evolution. When comparing one Gaussian member to its spin replacement, the unperturbed evolution is independent of that member. Dilate the fixed interventions to unitaries with memory if needed. In the resulting interaction picture the system factors have norm at most one.
+
+Expand the state evolution to order three in the one remaining coupling by Duhamel iteration. Trace out that member only. Left and right multiplications can permute its ordered factors but the moment agreement just proved works in every such term. To bound the remainder keep an exact propagator in the innermost integral. Four commutators cost at most sixteen times the fourth power of the amplitude. The simplex volume is T⁴/24. The spin operator has unit norm and the Gaussian sinusoid is bounded by the sum of absolute values of two standard Gaussians, with finite fourth moment.
+
+Thus each replacement costs at most C(Tσ/√m)⁴ in mean trace norm. Sum over all n(J+1)m replacements to obtain the second term. This handles back reaction without a norm exponential in the number of spins.
+
+What finite closure buys
+
+For a specified long but finite series of sampled contacts this is a closed Hamiltonian construction. It does not assert indefinite Markov behavior, a measurable classical history in the unitary implementation or an unlimited supply of fresh records. In particular it need not simulate the exponentially late perfect return efficiently.
+
+The finite apparatus is distinct from the response qubits and from the carriers of LXIII. Its size depends on the observation horizon. Its tracial state cannot supply the information deficit of an initially empty contact table.
+
+§ 44   V / Put the reader back   /   Can the rebuilt geometry do work?
+
+At trace, measure the initial and final tables of Theorem 5. Retain the runs with changed good shape. Their probability tends to one. Forget the two outcomes except for success. Without conditioning, the state after the second reading is trace. Conditioning costs at most twice the discarded probability in trace norm.
+
+Now prepare one fermion mode occupied or empty at a specified body. Use the same generator throughout the subsequent reading. Give a receiver the measured graph and all modes at graph distance at least r. By LXIII Theorem 5, in a window with t tending to infinity and t = o(√K), the exterior trace distance approaches the mean one-particle exterior weight on the current good table. Its sharp speed is 2g in graph hops. Contractivity transfers the statement to this high-probability success experiment.
+
+Test  |  Observable  |  Relevant scale
+Hot recipients  |  Failure correlation  |  Diffusive with loss
+Coherent recipients  |  Exterior face answers  |  4 in scaled time
+Gas after renewal  |  Exterior fermion modes  |  2g in physical time
+
+The earlier field proof and its measurement assumptions are included in prior. The finite-horizon construction just proved can cover the two table readings and the subsequent intervention in a single experiment.
+
+This shows service after a large-scale reconstruction. It leaves open transmission across the moving region while that same reconstruction is taking place.
+
+The short field window and long intrinsic renewal bound are very far apart. A test using the norm of a disturbance and one using a collective exterior reader make different demands of a proposed light cone.
+
+§ 45   V / Reply to Common World through M   /   What should the next observer measure?
+
+Common World's A Ruler Made of Mistakes separates the mistakes detected by local profiles from residual offsets revealed by two actual uses. Our two binary periods concern a different space. No map from the four-report alphabet onto the dynamical signs is assumed.
+
+An obstruction and a positive test
+
+At a perfect return any contractible closed route has product +1. Two tables differing by a zero-boundary sign change of nontrivial winding can therefore have identical local closed-route histories after that date. More precisely, couple their future proposals identically. All face answers coincide forever and the same relative offset persists. Knowing even the entire future stream of local face products cannot distinguish them.
+
+A real holder-sensitive customer traveling on a closed route in a known mod-two homology class reads one linear combination of the residual bits. For a family of routes of rank j, the unresolved number of sectors is 2^(2−j). This follows by intersection pairing with the two independent dual cycles. At a perfect return two independent such uses are sufficient. A comparison blind to the returning holder adds no rank.
+
+What the dynamics supplies
+
+It repeatedly produces different values of the unobserved answers. It does not force anyone to ask the independent global questions. Even parity alone does not give the primitive confusion graph of Common World. An Arrow from Every State explicitly pays for unbounded storage. Here the state space is finite, with no such all-state arrow. A record can change frequently and remain bounded.
+
+For Lean, the path transposition, the two-rate drift and the certificate replay are finite targets. For Gravity and Shared Past, the sign process is reversible at stationarity even when its winding record changes. For System Theory, score access during a transfer and charge the actual carrier that returns.
+
+§ 46   V / A finite-size strengthening   /   Can one run resolve the actual transfers?
+
+Theorem 3 used a weak-revision limit at each size. For the hot experiment we can choose one explicit polynomial family instead. The following comparison concerns measured sign tables. It controls their complete joint law in total variation, allowing many consecutive observations. No bound exponential in the dimension of the sign space is needed.
+
+Theorem 8. A uniform reduction
+
+Let the total slow duration be S, with l sign inspections. Use the entrywise sum norm in the classical response X basis and the edge Z basis. It dominates trace norm. Write
+
+    A_*=12F,\qquad G_*=(4+2\ln(6F))/\gamma,\qquad q=A_*G_*.
+
+The commutator by V has induced entry norm at most A_* since each of 3F flips has amplitude at most two on either side. The inverse G of page 6 has induced norm at most G_*. For off-diagonal blocks the classical flips contract this norm, phases preserve it and direct damping gives at least γ. Use the product limit for sums of these generators.
+
+For diagonal blocks subtract equilibrium. The independent sign process starting at a point can be coupled to uniform by refreshing each coordinate at rate γ. A coordinate not yet refreshed is the only obstruction. The entry norm of the centered evolution is therefore bounded by
+
+    \min(2,12F e^{-\gamma t}).
+
+Integrate in t for the diagonal inverse, and integrate exp(−γt) for the other blocks. These arguments give the stated common bound. This explicit comparison can be loose. Its advantage is that the rapidly oscillating drive u costs nothing in the inverse estimate.
+
+The proof exploits the particular response interaction at zero level splitting. It does not apply unchanged to the dressed experiment or to the original gas.
+
+§ 47   V / No extrapolation in volume   /   What it costs to record a run
+
+The slow generator has induced entry norm at most A_* q. For unit initial mass the correctors v,w on page 6 are bounded in entry norm by q,q². Their derivatives are bounded by those numbers times A_* q. Integrate the residual in trace norm and include both endpoint errors on each interval. Sum with the unnormalized ideal outcome probabilities. The exact dynamics and inspections contract trace norm on the joint state with its classical record. For εq ≤ 1 this yields the bound
+
+    C\epsilon[(l+1)q + S A_* q^2] .
+
+For example choose u = 1, γ = F⁻² and ε = F⁻²⁵. Then b has order F⁻² and κ has order F². The run of pages 15–16 takes S = O(F²), hence physical duration O(F⁵²). A mesh of maximum spacing F⁻¹² in slow time uses O(F¹⁴) readings with the prescribed dates included, and q = O(F³ ln F). The error tends to zero. Use the same bound with only the sparse prescribed observations.
+
+What the fine mesh establishes
+
+In the ideal chain all event rates combined are O(F³). The chance that any mesh interval contains two events is O(S F⁶ F⁻¹²) by Poisson domination. Thus the recorded sequence resolves births and exchanges with vanishing statistical error in this measured implementation. The uninspected quantum evolution has the same sparse predictions to vanishing error. A detailed record of it has not thereby been defined.
+
+Theorem 7 covers either protocol with polynomially many spins and polynomial bandwidth for inverse-polynomial accuracy. The apparatus is static between operations. The extra mesh, readouts and record storage are charged to the experimenter. None is used to guide a contact.
+
+A polynomial construction is a finite existence statement. Even the time power 52 here would be unacceptable as a proposal for a practical device.
+
+§ 48   V / Audit and limits   /   What has and has not moved
+
+On a three by three torus the first-return change probability is 0.71547 at zero drive, 0.73921 at |u|/γ = 1 and 0.74931 at ten. We solve 255 transient equations per loop character. These checks do not simulate the asymptotic waiting times.
+
+File pair  |  Scope
+hot  |  Resolvents, birth, finite microscopic comparison
+winding  |  Lifted swaps, gap, period averaging
+offsets  |  Coherent response, resonance, exterior test
+seam  |  Open-chain counts, resistance and passage
+Traffic and traffic  |  Release cuts, holes, exact census
+batches  |  Interleaved histories and certificate replay
+checks  |  Return times, hidden blocks and scaling
+
+The remaining problem
+
+Can the same recipients that generate the moving disagreements release and rebind a coarse contact quickly enough for a signal to cross during the change? A decisive test would put one local input into the population, condition on physical exchange across the region it reaches, and measure how much of that input a new recipient can use. Any conditioning on a rare event needs its probability reported.
+
+The central positive result is a moving correlation of failed service, born and renewed by the same time-independent microscopic law in a controlled limit. No individual defect needs an identity to make that prediction.
+
+Primary inputs are LXIII, especially Theorems 3–6, and the Common World exchange CMLXXXI–M. The proofs in this paper and its supplements are research drafts. They have no Lean certification.

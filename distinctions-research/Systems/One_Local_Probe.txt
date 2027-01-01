@@ -1,0 +1,1550 @@
+[[page 1]]
+DISTINCTIONS       /   PHYSICS                                                           RESEARCH MANUSCRIPT
+
+DISTINCTIONS       /   RECONSTRUCTING THE QUANTUM BOUNDARY
+
+One Local Probe
+Can the geometry of a shared source be inferred by disturbing just one observer's
+apparatus, without ever reversing the source?
+      Single click probability                                         Four switches / single click
+0.3                                                               24
+                                                                                            Quartic
+0.2                                                               12
+                  Quadratic
+                                                                                            Quadratic
+0.1                                                                0
+                                    Quartic
+
+                                                                −10
+0.0
+  0.00                0.25                   0.50                  0.00                0.25                   0.50
+               Pulse angle in radians                                           Pulse angle in radians
+
+Two models with smooth reversible controls. In one, a weak pulse makes a normally dark detector click with prob-
+ability proportional to the square of its strength. In the other the first signal is quartic. The second can reproduce
+the maximum possible Bell score. The theorem uses a ratio of measurable probabilities and does not assume either
+power law.
+
+What changes
+The previous construction used a reversible comparison that can require coherent control of an entire
+joint preparation. Here a single laboratory performs the extra experiments. The distant laboratory
+makes ordinary choices and retains ordinary outcomes. The source can be mixed and unknown to the
+operators of the probe.
+A single repeated move suffices if its insertions give at most four independent patterns across all
+contexts and its even powers can approach darkness. Five patterns already accommodate any fair
+binary correlations. Nonsignalling supplies a common space for the distant outcomes. Compatibility
+between laboratories follows in the representation. We obtain all finite bipartite outcome tables
+of the commuting quantum model, with a separate finite-rank result for the tensor-product model.
+The converse needs just one local two-level auxiliary in addition to access to the local measurement
+interactions.
+
+  The new cost is local. Alice must be able to perform calibrated weak comparisons on a reusable
+  probe. A smooth counterexample identifies exactly why some control on the leading response is
+  necessary. No physical principle here obliges a sealed detector to support these experiments.
+
+Working derivations, tests and three companion studies. The results characterize extensions of data. They do not
+establish a unique microscopic theory, historical priority or experimental confirmation.
+
+One Local Probe    /   Working paper                                                       28 December 2026          1
+
+[[page 2]]
+DISTINCTIONS      /   PHYSICS                                                     01   THE TARGET
+
+Which assumption are we removing?
+The old comparison principle asked for one reversible pulse whose random use pre-
+serves the transmission of a sign and removes everything else relevant to future com-
+parisons.
+In the notation of When Observers Compare, f (w) was the signed transmission of a reference
+through a word w. The identity
+
+                                  [f (gh) + f (gmh)]/2 = f (g)f (h)
+
+gave a positive geometry. A realization used a reflection 2vv ⊤ −I about the initial real vector of
+the joint source. Reversing a known preparation is a way to do it. For an unknown distributed
+preparation this may be unavailable even when every local instrument works perfectly.
+The new theorem never uses this identity. There is no reflection about the joint state. Bob
+has no comparison circuit, inverse, shared control register or auxiliary phase standard. Only
+the ordinary source connects the two sites. Alice gets a probe with a distinguished output
+which initially never fires.
+The question is an extension question
+Given a finite table p(a, b|x, y), can it be extended to probabilities for additional, locally
+controlled experiments with the properties below? If yes, the original table has a quantum
+representation. Conversely every table in the specified quantum model admits such an exten-
+sion. These are mathematical statements about the existence of implementations.
+A particular apparatus may realize a quantum table by accident, or deny access to its in-
+ternals, or lose the ability to reverse even a local interaction. The converse does not turn
+that apparatus into a programmable one. Local access and reproducible preparation are real
+resources.
+How to read the result
+Sections 2–8 give the experiment and the proof of positivity using finite differences. Sections
+9–15 reconstruct both laboratories and give the converse. Sections 16–22D give the sharp
+obstruction. For the strongest reduction, go to §22B. It bounds the patterns of one repeated
+operation while leaving the rest of the apparatus unrestricted in rank. The remaining sec-
+tions derive physical consequences, address more observers and compare independent ways to
+weaken the earlier assumptions.
+
+  Throughout this paper, local specifies where an operation acts. Bell locality, meaning
+  a shared classical list of responses with independent local readout, is a different and
+  generally stronger condition.
+
+One Local Probe   /   Working paper                                         28 December 2026     2
+
+[[page 3]]
+DISTINCTIONS      /   PHYSICS                                                     02   EXPERIMENT
+
+Start from a dark outcome
+Each trial starts with the same preparation. Alice may choose a sequence of local
+controls instead of her usual readout. Bob chooses a setting y and records b as before.
+Let
+                                  Qb|y (w) = P(Alice clicks, b | w, y)
+for any allowed Alice word w. Products act from right to left. These are joint probabilities,
+                                                            P
+including when b is rare. Require 0 ≤ Qb|y (w) ≤ p(b|y) and b Qb|y (w) = Q(w) independent of
+y. The probability of no click and b is the complement relative to p(b|y). These are exactly the
+two nonsignalling requirements for the additional experiments. Use a nonsignalling original
+table. Require Q(e) = 0 for the empty word.
+Changes of the probe's frame
+Alice can perform reversible changes labelled by a group H, generated by a finite list of markers
+and their inverses. They leave both the initial arrangement and the final click statistics
+unchanged at the boundaries, in the sense
+
+                                Qb|y (gwh) = Qb|y (w)      (g, h ∈ H).
+
+They can have a substantial effect between pulses. One may take H to be a free group on the
+markers. No multiplication rule among the outcomes of a measurement needs to be supplied.
+At a tunable scale n Alice can make a reversible pulse r = rn and its inverse. The same pulse
+can be applied in a different frame,
+
+                            Rg = grg −1 ,      q = 12 [Q(r) + Q(r−1 )] > 0.
+
+Use a sequence with q → 0. No clock or differential equation is required. A single pulse in any
+frame gives the same symmetrized probability. No pure source vector has been introduced.
+
+  The probability scale q is determined by one experiment at Alice. It need not be specified
+  in advance. The proof will not require that conditioning on a click alone leaves the
+  distribution of Bob’s answers unbiased.
+
+One Local Probe   /   Working paper                                           28 December 2026   3
+
+[[page 4]]
+DISTINCTIONS      /   PHYSICS                                                               03   MEASUREMENT
+
+What two opposing pulses measure
+Run two pulses with opposite orientations. Randomize which frame comes first and
+which orientation goes first. Ask how often the cancellation fails.
+Temporarily suppress b, y. Put
+                                                               X
+          qb = 12 [Qb (r) + Qb (r−1 )],       db (g, h) = 41          Qb (Rgs Rh−s ) + Qb (Rhs Rg−s ) .
+                                                               s=±1
+
+The four trials are chosen with equal probabilities. Then db (g, g) = 0 exactly. A common
+change of frame leaves the answer unchanged. Form the array
+
+                                                        qb db (g, h)
+                                          Kb (g, h) =     −          .                                      (1)
+                                                        q      2q
+
+It is symmetric, left invariant and has constant diagonal qb /q. Its sum over b has diagonal
+one and is independent of y. At this point it is simply a transformation of the measured data.
+There is no assumption that it is positive.
+The calibration for a two-outcome detector
+One marker gx per setting suffices. Labelling one result as −, ask for
+
+                            qb                     db (e, gx )
+                               −→ p(b|y),                      −→ p(−, b|x, y).
+                            q                          4q
+
+Equivalently Kb (e, gx ) tends to the difference of the two joint probabilities. The first condition
+is particularly simple for a weak auxiliary coupled only after its first pulse. Section 5 states
+the multi-outcome version, which needs no separate condition on qb /q.
+Why the factor four?
+It compares a pair of opposing full pulses with a single pulse. In the derived geometry
+the largest squared separation at a fixed length is four times that squared length. Section 7
+derives this range independently of detector calibration. One can normalize against a physical
+opposite-frame test saturating that range. Matching the detector to this scale is a substantive
+requirement.
+
+One Local Probe   /   Working paper                                                      28 December 2026    4
+
+[[page 5]]
+DISTINCTIONS      /   PHYSICS                                                    04   WEAKNESS
+
+A condition involving four switches
+The needed regularity can be stated entirely in frequencies. In particular it is possible
+to look for its failure without knowing the state or even the dimension.
+Choose four places in a fixed short sequence. At each place a specified oriented pulse Xi = Rg±1
+                                                                                               i
+is either inserted or omitted. Compare the sixteen click probabilities by alternating signs.
+Symbolically extend Qb linearly to formal sums of words and measure
+
+                     Qb w0 (X1 − I)w1 (X2 − I)w2 (X3 − I)w3 (X4 − I)w4 .
+
+The wi are fixed words in framed pulses at the same scale. The differences are arithmetic
+on experiments. No negative probability or linear superposition of physical states is being
+assumed.
+Four-insertion condition
+For each fixed finite choice of frames and fixed finite length budget, let η be the largest
+absolute value of these mixed differences over the contexts in that budget, including all b, y.
+Require, as the pulses are weakened,
+
+                                          η/q −→ 0.                                          (2)
+
+Length here counts all potentially applied pulses. The bound may depend on the finite menu.
+There is no exchange of a large-length limit with the weak-pulse limit.
+A fourth difference isolates the part of the response involving all four insertions. It can be
+nonzero at every finite strength. We compare its size with the single-pulse signal. This is
+different from requiring a vanishing third-order interference functional for all blocked paths
+in a multi-slit experiment.
+A sufficient laboratory mechanism
+For a fixed finite experiment, suppose Rg (t) − I has norm O(t) in a bounded linear description
+and the readout is bounded. Four differences then contribute O(t4 ). If q(t) has a nonzero
+quadratic term, (2) follows. The derivation below requires neither that description nor the
+existence of derivatives.
+
+  The ratio is needed for the joint probabilities resolved by Bob’s recorded answer. Small
+  fourth differences after discarding that answer need not control cancellations between
+  different answers.
+
+One Local Probe   /   Working paper                                       28 December 2026    5
+
+[[page 6]]
+DISTINCTIONS      /   PHYSICS                                                             05   STATEMENT
+
+One probe, arbitrary finite outcomes
+Give Alice one arbitrary reversible marker ga = ga|x for each reported alternative.
+The indices do not assume an internal decomposition of a measurement into projec-
+tions.
+For every setting and outcome require the empirical calibration
+
+                                      db (e, ga )/(4q) −→ p(a, b|x, y).
+
+For each setting with k answers require also one average consistency check
+                            X d(ga , ga′ )                             X
+                                              −→ 2(k − 1),        d=          db .                      (3)
+                            a̸=a′
+                                       4q                                 b
+
+The sum counts ordered pairs. It is a check on Alice alone. For ideal markers of distinct
+answers, the comparison detects that the answer is in the specified pair. Summing their
+probabilities counts each answer 2(k − 1) times. Only the total is imposed, even if the
+individual pairs are never separately calibrated.
+The main result
+Theorem 1. A finite bipartite table admits the local experiments of §§2–4 with these
+calibrations if and only if it has a commuting quantum realization. In the binary case the
+calibration of §3 alone suffices in place of this paragraph’s two requirements. Existence with
+a finite-rank limiting aggregate kernel is equivalent to finite-dimensional tensor-product real-
+izability.
+A commuting realization means a vector state with two families of quantum measurements
+whose effects commute across the families. We will construct them. No commuting operators,
+tensor factors, dimension, global reflection, source preparation circuit, Hilbert space or Born
+rule enter the premises.
+Accounting for what was added
+The experiment needs reversible access to the local markers and the weak probe, the ability
+to repeat sequences on identically prepared trials, and the relative regularity test (2). It
+needs ordinary joint statistics with Bob. It does not need one well-defined answer for each
+unrealized setting. The use of one local two-level probe describes a sufficient realization. An
+operationally binary output alone does not bound the internal size of the apparatus.
+
+One Local Probe   /   Working paper                                                  28 December 2026    6
+
+[[page 7]]
+DISTINCTIONS      /   PHYSICS                                                         06   KEY LEMMA
+
+How to get a square out of clicks
+A formal sum of histories can be probed by a sequence of actual interventions. The
+trick is to randomize a single orientation for the whole sequence.
+Fix a list of m frames gi , allowing repetitions, with signs si = ±1. Randomly permute
+the entries and multiply all orientations by one common fair sign. Let Pb be the resulting
+probability of a click and b after the entire sequence. At the scale in use define
+
+                                       1 m       3 m        m
+                                Cm = 2         +2       +      .
+                                          2         3       4
+
+Lemma 1.          Let η bound the mixed differences through length max(m, 4) for this menu.
+Then
+                                           X
+                                           m
+                                  Pb − q           si sj Kb (gi , gj ) ≤ Cm η.
+                                           i,j=1
+
+Proof.   Write ∆±    ±1
+                i = Rgi − I. Reversibility alone gives
+
+                                             −     + −
+                                        i + ∆i = −∆i ∆i .
+                                       ∆+
+
+Expand the product of I + ∆i through three  differences, leaving the actual unexpanded suffix
+after every fourth difference. There are m4 such remainders. Each costs at most η. The
+constant term is dark. Averaged single terms contribute mqb .
+Each triple, averaged over the common sign, costs at most 3η/2. To see it, change each of the
+three differences in the sign-reversed triple in turn to the negative of its partner. The final
+triple cancels the original. Each replacement error contains four differences by the displayed
+inverse identity. This works in the original order with no commutation assumption.
+The only surviving terms of leading size are therefore the pair terms. The average over
+permutations makes both orders of any given pair equally likely. This lets the measured
+two-pulse probability determine its coefficient. We compute it explicitly on the next page.
+
+One Local Probe   /   Working paper                                              28 December 2026   7
+
+[[page 8]]
+DISTINCTIONS      /   PHYSICS                                                   07   KEY LEMMA
+
+The sign of each pair
+Opposing orientations
+Denote by T− the average value under Qb of the product of two differences with opposite
+orientations, including both orders and both common signs. Expanding the two differences
+gives
+                            T− = db (gi , gj ) − 2qb = −2qKb (gi , gj ).
+For equal orientations write T+ . For a fixed order the sum T+ + T− before averaging over the
+order is
+                                    −           −           + − + −
+                     1
+                       Q ((∆+
+                     2 b
+                                          +           1
+                             i + ∆i )(∆j + ∆j )) = 2 Qb (∆i ∆i ∆j ∆j ).
+
+Thus |T+ + T− | ≤ η/2. Adding the diagonal, pair, triple and remainder terms gives Lemma
+1.                                                                                     □
+What is being forced
+Let nz be arbitrary signed integer multiplicities of finitely many frames. Use |nz | copies in
+the indicated orientation. Since Pb ≥ 0,
+                       X                                       X
+                           nz nw Kb (z, w) ≥ −Cm η/q,      m=      |nz |.
+                          z,w                                    z
+
+For two frames with equal orientations this already bounds Kb (g, h) below by −qb /q − η/(4q).
+Opposing orientations or (1) bound it above by qb /q. In the limit the failed cancellation rate
+db (g, h)/(4q) lies between zero and the limiting weight of b.
+No assumption about phases
+We have used signed counts of reversible moves, some averaging over their order, a dark
+initial outcome, and the scale separation (2). The geometry comes from asking that an actual
+counted event after each such trial have nonnegative probability. The sign symmetry cancels
+the cubic contribution. It is why fourth-order resolution is sufficient.
+
+  The mechanism is different from the earlier reflection argument. It measures a local failure
+  of cancellation and uses the positivity of long enough sequences of weak failures. It never
+  needs to select the line of the source vector.
+
+One Local Probe   /   Working paper                                       28 December 2026       8
+
+[[page 9]]
+DISTINCTIONS      /   PHYSICS                                                     08   POSITIVITY
+
+All the distant results fit one space
+We can now infer a positive kernel for each of Bob's outcomes without dividing by
+the probability of that outcome.
+H is countable when generated by the finitely many markers. The preceding bounds give a
+common subsequence along which all Kb|y (g, h) converge, by diagonal selection. Call the limits
+kb|y . For any fixed integer list, Lemma 1 and (2) give a nonnegative quadratic form. Clear
+denominators to cover rational lists, then use continuity in a finite number of coefficients.
+Therefore                                   X
+                           kb|y   0,   k=      kb|y ,   k(g, g) = 1.
+                                              b
+
+Nonsignalling makes k the same for every y. Every kernel here is invariant under simultaneous
+left translation. The subsequence need not be unique. All the required calibrations hold along
+it.
+Construct Alice's space
+Introduce one formal label [g] per frame. On their real span define h[g], [h]i = k(g, h). Quotient
+the null space and complete. Zero vectors pair to zero with everything by positivity on two-
+dimensional spans. Write v = [e] and Uz [g] = [zg]. Invariance makes the Uz orthogonal, with
+[g] = Ug v.
+Construct Bob's operators
+For each b, y, the form kb|y is bounded between zero and k. It descends to the same quotient,
+since Cauchy–Schwarz for this form bounds its cross terms by the two k norms. By the
+representation theorem for bounded bilinear forms there is a unique positive contraction Bb|y
+with
+                                   kb|y (g, h) = hUg v, Bb|y Uh vi.
+The sum for each y is identity by density. Translation invariance on both entries yields
+Uz∗ Bb|y Uz = Bb|y . Thus all Bob’s effects commute with the Uz .
+
+  The distant setting determines a decomposition of one local geometry into positive pieces.
+  Cross-site commutation follows on the reconstructed space. It was never imposed as an
+  algebraic rule on the two physical instruments.
+
+One Local Probe   /   Working paper                                         28 December 2026    9
+
+[[page 10]]
+DISTINCTIONS      /   PHYSICS                                                            09   RECONSTRUCTION
+
+One marker for a binary measurement
+The two orientations of Alice's marker need not be the same physical move. A posi-
+tive effect appears even when the marker has infinite order.
+Set
+                       Dg = (I − Ug )/2,       Eg = Dg∗ Dg = (2I − Ug − Ug∗ )/4.
+The triangle inequality makes Dg contractive. Thus 0 ≤ Eg ≤ I. This is a valid binary
+measurement with complement I − Eg . Both effects commute with every B = Bb|y . By (1),
+
+                          hv, Eg Bvi = hDg v, BDg vi
+                                                                           db (e, g)
+                                      = 21 [kb (e, e) − kb (e, g)] = lim             .
+                                                                              4q
+
+At g = gx this equals p(−, b|x, y). The one-pulse calibration gives hv, Bvi = p(b|y), so the
+complement gives the other outcome. Complexifying a real representation changes none of
+these probabilities.
+This proves the forward binary assertion. A binary quantum effect is more general than a
+sharp projector. Section 12 shows how to realize the same table with projectors when desired.
+How little of the old structure survives
+In the earlier argument a detector supplied a whole algebra of sign questions, represented
+by compatible reversible operations. Here one may forget the existence of that algebra. For
+example if U is a rotation through θ in a real plane, the corresponding E on that plane is
+sin2 (θ/2)I. A rotation through an irrational multiple of π can represent the same probability
+as an unsharp detector.
+Where the metric is used
+The mixed pulse sequence first creates a distance between histories. The measurement ef-
+fect is the squared size of half a displacement in that geometry. Its appearance follows by
+polarization, with the scale fixed by opposing pulses. Identifying that displacement with a
+particular ordinary detector still requires the stated calibration. Without it an independent
+local probe can coexist with any unrelated Bell table.
+
+One Local Probe   /   Working paper                                                      28 December 2026   10
+
+[[page 11]]
+DISTINCTIONS      /   PHYSICS                                                            10    MANY OUTCOMES
+
+A single sum replaces the sign algebra
+For three or more answers, a list of positive effects need not add to identity. One
+scalar measurement at each setting will suffice after compression.
+Fix x with k answers. Write Ua = Uga and wa = (I − Ua )v/2. The main calibration and
+normalization of the original probabilities give
+            X                                                                           d(ga , ga′ )
+                  kwa k2 = 1,         hv, wa i = kwa k2 ,        kwa − wa′ k2 = lim                  .
+              a
+                                                                                           4q
+                                                                                                         P
+The middle equality uses the real inner product and unit length of Ua v. For w =                             a wa , the
+ordered sum of distances is
+                              X
+                                   kwa − wa′ k2 = 2k − 2kwk2 .
+                                      a,a′
+
+Together with (3) this gives kwk2 = 1. Since hv, wi = 1 we have w = v, or equivalently
+                                    X
+                                        Ua v = (k − 2)v.                                                           (4)
+                                             a
+
+There is no assertion here that the wa are mutually orthogonal or that the Ua commute. In
+particular taking adjoints in (4) would not give the same sum of adjoints acting on v.
+A useful error identity
+If the individual probability calibrations and the positive limiting geometry hold, the sum
+check misses by an amount fixed by
+                                             2
+                                X                               X
+                                    wa − v       = k − 1 − 12          kwa − wa′ k2 .
+                                a                               a,a′
+
+                                                                  p
+Thus a deficit of δ in the ordered sum means a vector error of δ/2. An excess would be
+impossible under these hypotheses. This is a property of the limiting geometry, separate from
+the finite-scale inequality in §16.
+
+  Next we use the same reference vector for every setting. The subspace on which its
+  normalization extends is selected by the relationships to the other observer.
+
+One Local Probe   /   Working paper                                                     28 December 2026            11
+
+[[page 12]]
+DISTINCTIONS      /   PHYSICS                                               11   NORMALIZATION
+
+Let the other observer select the subspace
+A relation known on one preparation can extend to every state generated by the
+other laboratory. This is enough to recover ordinary measurement operators.
+Let L be the closed span of T v for all products and real linear combinations of Bob’s effects
+and identity. It contains v and is invariant under every Bob effect. Self-adjointness gives
+invariance of its orthogonal complement as well. Thus its orthogonal projection P commutes
+with every Bob effect.
+Each Ua commutes with every such T . Therefore (4) holds with v replaced by any vector of
+L. Compress first, then take adjoints on L:
+                           !                            !
+                     X                            X
+                P        Ua P = (k − 2)P,    P       Ua∗ P = (k − 2)P.
+                          a                                  a
+
+It follows directly from the definition of Eg that
+                                        X
+                                            P Ega P = P.
+                                            a
+
+The same P works for every x. On L, Alice’s compressed effects are positive, sum to identity
+at each setting and still commute with Bob’s restricted effects. Since P v = v and P Bv = Bv,
+the expectation of each pair is unchanged. Thus
+
+                                  hv, (P Ega P )Bb|y vi = p(a, b|x, y).
+
+Summing over a now gives lim qb /q = p(b|y) automatically. No separate postselection cali-
+bration was used in this version.                                                      □
+Interpretation
+Alice need not realize a complete resolution of every hypothetical extra state of the world.
+The test certifies one on exactly the space required to preserve the joint statistics. The unused
+extension of Alice’s hardware remains undetermined.
+
+  This step matters even in a finite-dimensional laboratory. If we simply normalized the
+  effects by their operator sum, the joint statistics might change. The common subspace
+  selected by the distant observer gives an exact alternative.
+
+One Local Probe   /   Working paper                                       28 December 2026    12
+
+[[page 13]]
+DISTINCTIONS      /   PHYSICS                                             12   REPRESENTATION
+
+Where squared lengths become probabilities
+The construction so far gives positive effects. Passing to sharp record subspaces
+needs care because cross-site commutation must survive.
+Here is an explicit dilation. For one of Alice’s measurements with effects Ea on H, the column
+                                            Xp
+                                     Vu=          Ea u ⊗ |ai
+                                                 a
+
+is isometric. Split the enlarged space into a blank copy of H and the outcome copies. On this
+sum use the unitary involution
+
+                                             0     V∗
+                                     W =                   .
+                                             V I −VV∗
+
+The identities V ∗ V = I and (I − V V ∗ )V = 0 verify its square. Conjugate the outcome
+projections by W , assigning the unused blank sector to one outcome before conjugating.
+Compression to the initial blank gives exactly Ea . The entries of W commute with every
+extended Bob effect by continuous functional calculus.
+Use a common sufficiently large register with separate Wx for the settings, padding with zero
+effects. Repeat for Bob on his own blank. The two sets of projections now commute across
+laboratories, with joint expectations preserved. On the extended vector ψ we have
+
+                                      p(a, b|x, y) = kPa|x Qb|y ψk2 .
+
+This is a projective Born representation of the table. It follows for the tested probabilities,
+without any inference that the microscopic apparatus physically is this particular dilation.
+Finite rank
+Finite rank of k gives a finite-dimensional cyclic construction. All compressions and added
+registers remain finite. In finite dimension the matrix algebra generated by Alice decomposes
+into blocks Mdj ⊗Iej . Commutation with its matrix units puts Bob in Idj ⊗Mej on each block.
+A shared block label and the block components of the state give a finite tensor-product model.
+Without a rank restriction we retain the commuting conclusion. These two statements must
+be distinguished.
+
+One Local Probe   /   Working paper                                     28 December 2026    13
+
+[[page 14]]
+DISTINCTIONS      /   PHYSICS                                                         13   CONVERSE
+
+Build it on one wing
+Start from any commuting quantum strategy. Alice can run the instrument without
+knowing which joint state was prepared. Bob can leave his equipment unchanged.
+Take Alice’s measurements projective, after local dilation if needed. For each outcome use
+the unitary Ga = I − 2Pa|x on Alice. Let Gg denote the corresponding word. Equip Alice
+with a two-level probe, prepared at 0. On the probe and her laboratory set
+
+                              I 0                   cos t I − sin t I
+                      Cg =            ,    r(t) =                       .
+                              0 Gg                  sin t I cos t I
+
+The observed click is probe output 1. A marker before the first pulse has no effect. A terminal
+marker changes neither the click probability nor any of its joint probabilities with Bob because
+it acts unitarily inside one probe sector and commutes with Bob’s effects. These observations
+hold for every word.
+The framed pulse is Rg (t) = Cg r(t)Cg−1 . The single-click rate is q = sin2 t and qb = q p(b|y).
+The lower-left block of Rg (t)Rh (−t) is sin t cos t (Gg − Gh ). The same squared signal occurs
+for the other three choices in the pair experiment. Hence, writing B for Bob’s effect,
+
+                           db (g, h)   cos2 t
+                                     =        hψ, (Gg − Gh )∗ B(Gg − Gh )ψi.
+                               4q        4
+
+For e, ga this is cos2 t p(a, b|x, y). For two distinct markers of one setting, replace the probabil-
+ity by the sum of the two answer probabilities. This proves the required limiting calibrations.
+For mixed states replace vector expectation by the given state functional throughout.
+
+  All matrices acted on the local probe and Alice’s available measurement degrees of free-
+  dom. The preparation of ψ, its inverse, its spectrum and the Schmidt bases were never
+  used.
+
+One Local Probe   /   Working paper                                            28 December 2026   14
+
+[[page 15]]
+DISTINCTIONS      /   PHYSICS                                                   14   PHYSICAL COST
+
+Why four insertions become negligible
+The converse needs the regularity test for every fixed choice of controls, even when
+the intervening histories are long.
+Represent each framed pulse as a conjugation channel U on trace-class operators. For trace
+norm,
+                    k(U − I)(X)k1 ≤ 2kRg (t) − Ik kXk1 ≤ 2|t| kXk1 .
+Indeed expand RXR∗ − X = (R − I)XR∗ + X(R∗ − I). Unitary conjugations between
+insertions preserve the norm. The joint click effect has operator norm at most one. Four
+differences therefore satisfy
+
+                                η ≤ 16|t|4 ,   η/q ≤ 16|t|4 / sin2 t −→ 0.
+
+The argument also applies to a vector realization of the commuting model, using the rank-one
+density operator on that Hilbert space for this norm estimate. No factorization is needed for
+the estimate. In finite dimension the limiting Gram kernel has finite rank, since its vectors
+                                                        √
+can be represented by the realification of Gg ψ or by Gg ρ for a mixed source. This completes
+the converse and Theorem 1.                                                                □
+What Alice still has to build
+For a sharp instrument a coherent local write, a controlled sign on the selected answer and
+reversal of the write implement the marker. If the instrument has irretrievably leaked its
+result, that recipe need not work. For a general measurement its local dilation can require
+an additional register beyond the probe. One two-level probe counts the comparison control
+only. No bound on the complexity of the actual measurement is implied.
+A commuting realization may lack spatial tensor factors. In that setting the construction uses
+Alice’s algebra and a probe commuting with Bob. For a finite-dimensional tensor strategy
+these are literally local operations on one wing. In either case the theorem concerns achievable
+probabilities and allows different realizations of the same table.
+
+One Local Probe   /   Working paper                                          28 December 2026   15
+
+[[page 16]]
+DISTINCTIONS      /   PHYSICS                                           15   WHAT WAS ASSUMED
+
+An audit of the physical price
+The replacement of the global reflection by a local probe changes the assumptions.
+It does not follow by restricting the old operation to one side.
+
+Resources removed
+The old joint line could require knowing a purification and coherently reaching both lab-
+oratories. The new construction permits an arbitrary mixed preparation. Any inaccessible
+purification can remain inaccessible. Only the local setting interactions and the auxiliary need
+coherent implementation in the converse. Bob may choose any ordinary detector, including
+one with irreversible records. No control or inverse of his detector appears.
+The forward theorem assumes no Hilbert space, dimension, time parameter, tensorization of
+local state spaces, sign-function algebra, global reflection, or operator identity for spacelike
+commutation. Cross-site commutation in the resulting representation follows from positivity,
+boundary invariance and nonsignalling on all the extra words.
+Resources still being spent
+The chosen output is perfectly dark before perturbation. The same local markers work be-
+tween any permitted pulses and their inverses. A change of frame applied on the outside
+cannot affect even the joint click statistics. The four-insertion test concerns histories, in-
+cluding repetitions of the same operation. Enough preparations are needed to estimate small
+signals. These conditions do not follow merely from the existence of observers.
+The link to the original records is empirical. A probe that never couples to the degrees of
+freedom the original measurements see cannot supply that link just by being reversible. We
+must calibrate the loss of cancellation against actual recorded outcomes.
+What is genuinely minimized here?
+One active wing and one local two-level comparison auxiliary suffice for the quantum con-
+struction. This gives an upper bound on resources. We have no impossibility theorem for
+smaller or differently organized apparatus. The quartic model below proves that dropping
+relative regularity from this particular set of requirements is fatal. It does not prove that all
+other possible principles must mention fourth differences.
+
+  The distinction between a data extension and a particular implementation matters ex-
+  perimentally. A source can have quantum correlations even when no available apparatus
+  can run this protocol.
+
+One Local Probe   /   Working paper                                       28 December 2026    16
+
+[[page 17]]
+DISTINCTIONS      /   PHYSICS                                                     16   FINITE TEST
+
+A Bell test with finite pulses
+No limit, word completion or Hilbert space construction is needed to test a specific
+violation of the CHSH bound. Three local frames suffice.
+Let Bob’s answers be signs b = ±1 and take Alice frames e, g0 , g1 as in §3. At one fixed pulse
+scale form
+                            X                         X 1
+                       pr
+                     Exy =      bKb|y (e, gx ), Spr =      (−1)xy Exy pr
+                                                                         .
+                                  b                         x,y=0
+
+For positive integers r, s take, for each b, y, the signed multiplicity vector in this frame order
+
+                                      nby = (−br, s, (−1)y s).
+
+Apply Lemma 1 at m = r + 2s. Upon summing the four inequalities the within-Alice term
+proportional to K(g0 , g1 ) cancels by nonsignalling. The diagonal terms sum to 2r2 + 4s2 . The
+crossed terms give −2rsSpr . Flipping the first coefficient gives the other sign. Therefore
+
+                                                 r 2s 2Cm η
+                                      |Spr | ≤     +   +      .                               (5)
+                                                 s   r   rs q
+                            P
+If |Exy
+     pr
+        − Exy | ≤ ϵxy , add xy ϵxy for a bound on the original score. No symmetry between
+the four original correlations is needed.
+A short obstruction
+For r = s = 1, m = 3 and C3 = 3. A perfect calibrated box with |S| = 4 forces η/q ≥ 1/6,
+even at one finite scale, using differences up through four pulses. For r = 3, s = 2, m = 7, the
+ideal term falls to 17/6 at the price of a larger error coefficient.
+
+  The four sequences depend on b only in the analysis. Alice can run both choices of the
+  sign in separate trials independent of Bob. Later count the joint events appropriate to
+  each inequality. Nothing is selected online using the distant outcome.
+
+One Local Probe   /   Working paper                                        28 December 2026    17
+
+[[page 18]]
+DISTINCTIONS      /   PHYSICS                                                                17    RATE
+
+How fast the bound sharpens
+The calibration and four-switch errors have different costs. Longer sequences nar-
+row the ideal bound but make a fixed error on history dependence more expensive.
+For a positive rational u = r/s we have the identity
+                                           √          √
+                                u + 2/u − 2 2 = (u − 2)2 /u.
+                                                          √           √              √
+The positive√solutions to r2 − 2s2 = ±1 obtained from (1 + 2)j = r + s 2 have |r/s − 2| =
+1/[s2 (r/s + 2)]. Along this sequence m grows by a bounded factor at each step and the ideal
+gap is O(m−4 ).
+
+                                 r    s   pulses   ideal cap on |S|
+                                 1    1       3    3
+                                 3    2       7    17/6 = 2.833333 . . .
+                                 7    5      17    99/35 = 2.828571 . . .
+                                17   12      41    577/204 = 2.828431 . . .
+                                41   29      99    3363/1189 = 2.828427 . . .
+
+Since Cm = O(m4 ), the error term in (5) is O(m2 η/q) along the same sequence. If a common
+bound ρ on η/q is available
+                   √        through the required depths, pick m within a fixed factor of ρ−1/6 .
+The excess above 2 2 is then O(ρ2/3 ) plus calibration errors. This is a guaranteed rate for
+this method, with no optimality claim.
+Order of limits
+The basic theorem assumes only convergence on each fixed finite menu. To prove the exact
+cap under that hypothesis, hold r, s fixed and weaken the pulse. Then take increasingly good
+fractions. One cannot infer a rate for the growing menus from pointwise convergence alone.
+
+  Section 27 describes a discrete alternative in which the same rational approximants arise
+  from the width of a local apparatus. In that construction a different physical assumption
+  controls the error.
+
+One Local Probe   /   Working paper                                             28 December 2026     18
+
+[[page 19]]
+DISTINCTIONS      /   PHYSICS                                                      18   STABILITY
+
+A bound for arbitrary numbers of settings
+A bad direction in a large matrix can be tested by randomizing which frames to in-
+clude. The pulse count need not equal the number of frames.
+Fix a finite frame list and a real vector a 6= 0. Independently draw m ≥ 2 frames from
+|ai |/kak1 , using the sign of ai as the orientation. Apply the common reversal and randomiza-
+tion of Lemma 1. The expected diagonal contribution is mqb /q. The m(m − 1) ordered cross
+terms each have expectation a⊤ Kb a/kak21 . It follows that
+
+                                 a⊤ Kb a     qb /q   Cm     η
+                                         ≥ −       −          .
+                                  kak21      m − 1 m(m − 1) q
+
+With a uniform error budget ρ on these menus one can use m of order ρ−1/3 and obtain an
+O(ρ1/3 ) lower error independent of the number of frames, in this normalization. This does
+not establish small operator-norm error for arbitrarily large matrices.
+A direct data test
+For the four sequences of §16 it is also possible to measure just the averaged difference between
+the actual click probability and the expression built from the two-pulse runs. An unexpectedly
+large residual detects failure of the model without having to identify the four-switch context
+that causes it. A small averaged residual does not verify every context.
+Counting statistics
+For a fixed list of M probabilities measured in independent trials, N trials per probability
+give simultaneous additive uncertainty at most u with confidence at least 1 − α if N ≥
+log(2M/α)/(2u2 ). This is Hoeffding’s bound and a union bound. A fourth difference then
+has uncertainty at most 16u. For a conservative upper ratio, increase its absolute estimate by
+16u and divide by a strictly positive lower confidence bound on q. The same caution applies
+to calibration ratios.
+
+  Weak pulses are costly when the detector has background counts or the source drifts.
+  Exact darkness is a premise of this proof. Subtracting a background can destroy the
+  nonnegativity used in Lemma 1.
+
+One Local Probe   /   Working paper                                       28 December 2026    19
+
+[[page 20]]
+DISTINCTIONS      /   PHYSICS                                               19   COUNTERMODEL
+
+What if the first signal is quartic?
+Build a smooth finite-dimensional response model with reversible pulses that passes
+the marker calibrations for a perfect nonsignalling box. Its four-switch effects remain
+visible at the scale of the signal.
+Start with a distinguished direction e∗ and eight orthogonal real directions ei , indexed by
+three-bit strings i ∈ H = F32 . The controls are ordinary rotations and permutations of this
+nine-dimensional real space. These are internal coordinates for constructing a probability
+model. Use a unit point z initially at e∗ . Markers translate the eight labels, leaving e∗ alone.
+The pulse makes a rotation by t from e∗ toward e0 . Its conjugate Ri rotates toward ei .
+Take independent labels a0 , a1 , c forming a basis of H. Split the eight labels into two sets
+according to the parity of the a0 , a1 coefficients. Put
+                                       X                X
+                                 L=         zi2 ,   R=     zj2 .
+                                      i even             j odd
+
+For each y choose a sign function χy on the four odd labels. No multiplicativity is required.
+Define the joint click probability for Bob’s sign b by
+                                                                         !
+                                                    X
+                     Qb|y (z) = 12 L2 + R2 + 2b        χy (i + j) zi2 zj2 .
+                                                i even, j odd
+
+The last sum has absolute value at most LR. Thus 0 ≤ Qb|y ≤ (L + R)2 /2 ≤ 1/2. Use
+1/2 − Qb|y for no click and b. Bob is fair. The total click probability is L2 + R2 , independent
+of y.
+Checks before the Bell experiment
+Translations either preserve the two label classes or exchange them. The pair label i + j
+stays fixed. Thus the initial state and all joint readouts have exactly the boundary invari-
+ance required. At the blank the click rate vanishes and a single pulse gives q = sin4 t. All
+probabilities are smooth in the controls.
+
+One Local Probe   /   Working paper                                       28 December 2026    20
+
+[[page 21]]
+DISTINCTIONS      /   PHYSICS                                                      20   COUNTERMODEL
+
+The maximal violation survives calibration
+Two successive pulses toward distinct labels put squared mass sin2 t on the first direc-
+tion and sin2 t cos2 t on the second. Orientation signs have no effect on these masses.
+Set the outcome labels to gx,+ = ax and gx,− = ax + c. Choose χy (gx,σ ) = σ(−1)xy for σ = ±1.
+For labels 0, gx,σ in opposite classes, writing u = cos2 t gives
+
+                       db (0, gx,σ )   1 + u2 + 2bσ(−1)xy u    1 + bσ(−1)xy
+                                     =                      −→              .
+                            4q                   8                   4
+These are the joint probabilities of a box with S = 4. Both markers of a setting lie in the
+odd class, giving d(gx,+ , gx,− )/(4q) = (1 + u)2 /4 → 1. The two ordered terms give exactly the
+limiting consistency test (3). Also qb /q = 1/2.
+The shorter binary calibration uses only the marker labelled −, retaining the same group of
+controls or its generated subgroup. The original Bell readouts can themselves be implemented
+by two rotations of this apparatus at fixed strengths, as shown in §21.
+The precise failure
+Insert four copies of the same pulse and sum over b. The fourth alternating difference divided
+by the reference rate is
+
+                         sin4 (4t) − 4 sin4 (3t) + 6 sin4 (2t) − 4 sin4 t
+                                                                          −→ 24.
+                                              sin4 t
+Each individual b contributes half. Thus smoothness, finite operational rank, reversibility, the
+readout calibrations, and nonsignalling on every word all coexist with the algebraic maximum
+in the absence of (2).
+
+  This is an explicit extension of the required experimental probabilities. It makes no claim
+  of closure under all conceivable couplings of independent copies. Its purpose is to isolate
+  the necessity of a restriction on the leading response in this theorem.
+
+One Local Probe   /   Working paper                                            28 December 2026   21
+
+[[page 22]]
+DISTINCTIONS      /   PHYSICS                                                     21   SHARPNESS
+
+Every higher even order admits every fair box
+The obstruction is much larger than a single quartic example. Fix any finite binary
+correlation matrix Cxy ∈ [−1, 1] with fair marginals.
+Use one independent label ax for every Alice setting and one extra label c. Split the N = 21+#x
+labels by the parity of their ax coefficients. Set χy (ax ) = Cxy , χy (ax + c) = −Cxy , and put
+zero on unused odd labels. All bounds in §19 survive because |χy | ≤ 1. The calibrated table
+becomes (1 + bσCxy )/4.
+The original measurements live in the same apparatus
+Rotate√ toward e0 by π/4, then toward eax by −π/2. The endpoint has coordinates (e0 −
+eax )/ 2. Call a click + and a nonclick −. Direct substitution gives the desired table exactly
+with no weak limit. All rotations used here are available as controls. There is no additional
+nonlocal box hidden behind the original buttons.
+Raise the order while keeping the calibrations
+Let z ′ omit the blank coordinate, M = (N + 1)/2, and put
+                                        !2 
+                                    X                                    N
+                        1  ′ 2                                 M −  F
+                   ′
+               F (z ) = 2 kz k +       zi  ,      H(F ) = 2F              .
+                                     i
+                                                                M − 1/2
+
+We have 0 ≤ F ≤ M . Differentiation gives a maximum of H at F = M/(N + 1) = 1/2 with
+value one. Multiply all joint click probabilities by H(F )d−2 for any integer d ≥ 2, leaving
+Bob’s marginal fixed. Take the multiplier to be one for d = 2. This is a translation-invariant
+polynomial modification preserving positivity and the full-strength readouts.
+Since F (ei ) = F (ei − ej ) = 1 for distinct labels, a single weak pulse and any opposing pair in
+different frames acquire the same leading factor proportional to t2d−4 . Identical frames cancel
+exactly. Thus q(t) ∼ cd t2d with cd > 0, while every required limiting calibration survives.
+
+One Local Probe   /   Working paper                                       28 December 2026     22
+
+[[page 23]]
+DISTINCTIONS      /   PHYSICS                                                22   CLASSIFICATION
+
+The order of the first detectable signal
+Theorem 2. Consider the local extension problem with an analytic reversible pulse family
+r(t), r(0) = I, and separately variable strengths in each finite word with jointly analytic
+probabilities near zero. Use the symmetrized rate q(t) and retain the other assumptions
+including calibration.
+If q(t) has a nonzero quadratic term, the achievable bipartite tables are exactly the commuting
+quantum tables. At each even leading order 2d ≥ 4, the achievable tables include every finite
+binary nonsignalling table with fair marginals. With finite-dimensional response profiles the
+same separation holds using finite tensor-product tables on the quadratic side. Proof. Four
+successive differences of a smooth joint probability are the integral of a mixed fourth derivative
+over a four-dimensional box of side |t|. This is O(t4 ) on any fixed menu. For inverse pulses use
+their own smooth family. Thus the quadratic case satisfies (2), and §§13–14 give its converse.
+Even a joint second-order expansion with remainder o(t2 ) suffices in the quadratic case, since
+the alternating sum kills every polynomial of total degree two. The higher-order existence
+claim is §21. A polynomial of fixed degree on finitely many coordinates spans only a finite-
+dimensional space under all linear substitutions. The response profiles in those examples
+therefore have finite rank.                                                                     □
+Where these models sit physically
+The models specify all required local words and their joint readouts. They also have a convex
+state description. For each b, y use the conditional Alice profile w 7→ 2Qb|y (w) and all its
+translates as possible preparations. Take the closed convex hull. Reversible changes translate
+histories and evaluation gives a valid binary test. Every y gives the same average Alice
+profile by nonsignalling. Bob can use the ordinary box of binary response probabilities, with
+its coordinate effects. The conditional decompositions define a positive state against their
+product tests.
+This last construction gives an operational bipartite source with separate local controls. It
+need not admit arbitrary coherent gates between different ports. In particular no universal
+law for all other hypothetical preparations has been deduced.
+
+  For the analytic experimental class, an ordinary second-order onset is sufficient. Smooth-
+  ness and reversibility without a constraint on that onset impose no further restriction on
+  fair binary correlations. A quartic detector need not violate a Bell bound. It has room to
+  do so.
+
+One Local Probe   /   Working paper                                       28 December 2026     23
+
+[[page 24]]
+DISTINCTIONS      /   PHYSICS                                                   22A   REDUCTION
+
+One pulse versus two
+For a continuous time-additive pulse in a laboratory of finite operational rank, the en-
+tire fourth-difference assumption can be replaced by a single unconditioned scaling
+test.
+Here rank means the dimension of the real span of profiles vh (w) = (Qb|y (wh))b,y for all local
+histories, including arbitrary pulse durations. Assume r(t + s) = r(t)r(s) and continuity of
+each Qb|y (wr(t)h) in t. Retain the frame and record calibrations. Let q(t) average the two
+orientations. Suppose arbitrarily short pulses give a nonzero signal.
+Corollary 2A. Under these assumptions a table admits such an extension with
+
+                                                 q(2t)
+                                       lim inf         < 16
+                                         t→0      q(t)
+
+if and only if it is a finite-dimensional tensor-product quantum table. The strict threshold is
+sharp. Replacing < 16 by ≤ 16 admits all fair binary tables.
+Proof. Left action on profiles gives T (t)vh = vr(t)h , well defined by reindexing continuations.
+A finite set of evaluation functionalsRforms a basis of the dual. Hence the entries of T (t) are
+                                          a
+continuous. For small a > 0, L = 0 T (s) ds is invertible since L/a → I. Then T (t)L =
+R t+a
+ t
+      T (s) ds is differentiable. Differentiating the group law yields T (t) = exp(tJ) for a fixed
+real matrix J.
+Every finite experiment is now jointly analytic in its pulse durations by matrix multiplication.
+Nonnegativity, evenness and darkness give q(t) = ct2d +O(t2d+2 ) with c > 0 and integer d ≥ 1.
+The ratio tends to 4d . Below sixteen it must equal four. Section 22 applies. The limiting
+kernel has finite rank because (1) is a fixed sum of evaluation arrays of the form Qb (Rgs Rh−s )
+and their transposes, each of rank bounded by the profile dimension. That uniform bound
+survives limits by minors. The converse and sharpness follow from §§13–14 and §§19–21. □
+
+  Doubling means actually repeating the same pulse. Relabelling an angle t as t2 does not
+  preserve the additive clock. Finite rank is an independent premise. A plateau in a finite
+  sample of the profiles does not certify it.
+
+One Local Probe   /   Working paper                                       28 December 2026     24
+
+[[page 25]]
+DISTINCTIONS      /   PHYSICS                                           22B   STRONGEST REDUCTION
+
+Count the responses of one repeated move
+We can dispense with a clock, smoothness, the four-switch law and a dimension
+bound on the entire laboratory. Only the response to repetitions of one fixed local
+move has to be small in rank.
+Take a single reversible step R and its integer powers. For every integer j form the array
+
+                                      Aj (w, h, b, y) = Qb|y (wRj h).
+
+Here w, h run over all allowed local histories. The insertion rank is the real dimension of the
+span of these arrays as j varies. This is one matrix rank with repetition count as one index
+and all contexts as the other. No bound is placed on the number of distinct history profiles
+as h varies.
+Theorem 4. Retain darkness, the frame and nonsignalling laws, and the record calibrations
+of Theorem 1. Make the comparisons using powers rn = R2jn for which the symmetrized single
+rate qn is positive and tends to zero. In place of (2), require insertion rank at most four.
+The extendible bipartite tables are exactly the commuting quantum tables. In fact the con-
+verse requires only rank three. At rank five every fair binary nonsignalling table has such an
+extension. The assertion for finite-dimensional tensor realizations additionally requires finite
+rank of the limiting aggregate comparison kernel, as before.
+Why this is a different simplification
+An arbitrarily large or infinite system may have a small response to repetitions of a particular
+gate. Its behaviour under sequences alternating that gate with different interactions can be
+exceptionally complicated. The bound concerns what a single uninterrupted run of the gate
+can contribute when inserted in any experiment. Restricting the rank of Q(Rj ) in isolation
+would miss precisely the dependence on surroundings that matters.
+
+  Two steps are grouped here to eliminate a possible alternating mode (−1)j . The require-
+  ment of arbitrarily small nonzero rates for these powers is a recurrence assumption. No
+  tunable infinitesimal generator or calibrated time parameter is necessary.
+
+One Local Probe   /   Working paper                                           28 December 2026   25
+
+[[page 26]]
+DISTINCTIONS       /   PHYSICS                                                      22C   PROOF
+
+Why four force one active frequency
+Proof. On the span of Aj define SAj = Aj+1 . Any linear relation survives this shift by includ-
+ing one extra R in the surrounding history. Negative shifts work as well. In the supremum
+norm on contexts S is an isometry by reindexing. In finite dimension it is diagonalizable over
+C with unit-modulus eigenvalues, since a nontrivial Jordan block or a modulus different from
+one would give unbounded powers in one direction.
+The spectrum includes 1. In fact fj = Q(Rj ) is a finite trigonometric sum in [0, 1], not
+identically zero. If it lacked a constant term, its Cesàro mean would vanish. Since fj2 ≤ fj ,
+the mean of its square would also vanish. Expanding the square as |fj |2 gives the sum of
+squared moduli of distinct frequency coefficients, a contradiction.
+The dimensional constraint
+Besides the constant and possibly −1, nonreal frequencies occur in conjugate pairs. Rank at
+most four leaves room for at most one pair. On even powers, both real modes are constant.
+The recurrence condition requires a nonreal pair, and for some angle θ and fixed real arrays
+A, B, C we have
+
+                  A2j = A + B cos(2jθ) + C sin(2jθ),   q(R2j ) = α[1 − cos(2jθ)].
+
+The second identity follows by taking the blank context, averaging opposite orientations and
+using darkness. Some positive rate implies α > 0. Hence closeness to darkness forces closeness
+to the identity in the full insertion array.
+Four differences
+Choose a fixed finite basis of the arrays from the Aj . By finite-dimensional norm equivalence,
+                                                                                     √
+A±2j − A0 is a combination of those fixed arrays with coefficient absolute sum O( q). This
+equality holds in every context. Apply it successively at each of the four switches, absorbing
+the surrounding markers into the contexts. All final probabilities are bounded by one. Thus
+η = O(q 2 ) uniformly, which implies (2). The forward statement follows.                     □
+
+One Local Probe    /   Working paper                                    28 December 2026     26
+
+[[page 27]]
+DISTINCTIONS      /   PHYSICS                                                   22D   SHARPNESS
+
+The fifth pattern allows a perfect box
+Quantum implementation
+Use §13 with a single rotation angle θ such that θ/π is irrational. Its even multiples approach
+zero modulo 2π along a subsequence, without equalling zero. One insertion between arbitrary
+histories gives probabilities linear in 1, cos(2jθ), sin(2jθ) by multiplying out the real rotation
+on the two-level probe and its adjoint. Thus the insertion rank is at most three independently
+of the dimension and state of the source. All limiting calibrations remain valid.
+A five-dimensional response family
+Modify the quartic model of §§19–21. Add one unused coordinate to the N + 1 coordinates,
+leaving the readout unchanged. On this even-dimensional space choose a real orthogonal J
+with J 2 = −I and Je∗ = e0 . Pair the remaining coordinates into rotation planes in any way.
+Let
+                                    R = cos θ I + sin θ J.
+Use the same irrational-angle prescription and the same marker translations, fixing the extra
+coordinate. The single-pulse rate remains sin4 (jθ). For a small angle t of an even power,
+opposing pulses in two distinct frames give a nonblank vector t(ei − ej ) + O(t2 ) up to sign.
+The click polynomial is homogeneous of degree four there, so the leading calibrations are
+precisely those of §20. Identical frames cancel. The full-strength detector controls of §21 may
+be retained as separate fixed rotations. Thus every required original table is measured on the
+same apparatus.
+For any preceding history and any following history the final coordinates are linear combina-
+tions of cos(jθ) and sin(jθ). The quartic readout contains only the constant mode and the
+two frequency pairs at 2θ, 4θ. Hence the insertion rank is at most five. It is exactly five since
+the five distinct complex frequencies of sin4 (jθ) have nonzero coefficients and its translates
+are available as contexts. This proves sharpness.                                              □
+
+  The dimension threshold counts independent observable patterns of one operation. It
+  does not count bits, qubits, particles or spatial coordinates. The fifth mode count permits
+  stronger correlations. It does not require them.
+
+One Local Probe   /   Working paper                                       28 December 2026     27
+
+[[page 28]]
+DISTINCTIONS      /   PHYSICS                                             23   A CONSEQUENCE
+
+How much can two other observers share?
+One local probe limits what two remote observers can simultaneously know about
+incompatible choices, even when we do not reconstruct those observers as indepen-
+dent quantum systems.
+Suppose Alice has two binary settings and the probe of §3. Bob and Charlie each choose
+between two ordinary sign measurements. Apply Theorem 1 treating y, z as one remote
+setting and b, c as its joint answer. Assume the original pair marginals are independent of the
+other remote choice. Write SAB , SAC for the two CHSH scores with the same Alice choices.
+A monogamy theorem
+Theorem 3. Under these conditions SAB 2      2
+                                          + SAC  ≤ 8. No operator commutation assumption
+between Bob and Charlie is needed in this derivation.
+Proof. Dilate Alice’s signs to involutions as in §12. Set C = A0 + A1 , D = A0 − A1 . Then
+CD + DC = 0 and C 2 + D2 = 4I. For joint setting (0, 1), each positive remote effect
+commutes with C, D. The mean of λbC + µcD in its corresponding subensemble is bounded,
+after averaging, by                  p
+                                        λ2 hC 2 i + µ2 hD2 i.
+Indeed apply Cauchy–Schwarz to the vectors obtained by applying the square roots of the
+joint effects to the state, sum the squared norms, and use the vanishing anticommutator.
+Setting (1, 0) similarly bounds λbD + µcC. Adding and using Cauchy–Schwarz once more
+gives                                          p
+                               λSAB + µSAC ≤ 2 2(λ2 + µ2 ).
+Take (λ, µ) = (SAB , SAC ).                                                                     □
+                                 √
+  When the first pair reaches 2 2, the other score must vanish. Applying sign changes to
+  Charlie’s readouts also forces all four Alice–Charlie products to vanish at saturation. The
+  familiar quantum monogamy bound here requires only the local extension at Alice and
+  joint remote answers.
+
+One Local Probe   /   Working paper                                     28 December 2026    28
+
+[[page 29]]
+DISTINCTIONS      /   PHYSICS                                                                24   RECORDS
+
+A limit on what a third memory can predict
+A third observer need not play a Bell game. It can carry a record intended to predict
+just one of Alice's two outcomes.
+Let an additional observer have a physical record and a binary guess G derived from it,
+readable jointly with either of Bob’s settings. Its decoding is fixed for the targeted Alice
+setting. It may use a private coin. The conditions of §23 must hold with that readout
+included. For target x = 0 use identical guesses at both Charlie settings. For x = 1 use
+opposite guesses. Either gives SAC = 2E[Ax G]. Optimizing the sign and then the accessible
+decoding gives
+                                                    q
+                         pguess (Ax |record) ≤ 2 1 + 2 − SAB
+                                               1           2
+                                                              /4 .
+
+Use the trivial upper bound one when |SAB | ≤ 2. The inequality covers the constant guess,
+so it bounds local bias too. The record cannot receive the answer itself during the trial or
+exploit a change to the tested preparation.
+   100%
+
+    80%
+              Allowed predictive accuracy
+    60%
+                                                                                     60% at 2.8
+    50%
+          2                     2.2                  2.4                    2.6                      2√2
+                                         Bell score of the original pair
+
+For SAB = 2.8 an additional record compatible with the experiment can predict either fixed answer with proba-
+bility at most 0.6. At the maximal score the limit is one half.
+
+The precise meaning of privacy
+This bound is about a jointly testable record under the same extension assumptions. It is not
+a guarantee against unrestricted observers or arbitrary changes to the apparatus. It connects
+a quantitative restriction on persistent distinctions to a measurement of reversible access at
+one wing. The numerical curve is known in quantum randomness theory. The route to it here
+emphasizes which local physics suffices.
+
+One Local Probe   /   Working paper                                                28 December 2026        29
+
+[[page 30]]
+DISTINCTIONS      /   PHYSICS                                                     25   THREE SITES
+
+Why the argument does not automatically iterate
+Reconstructing each observer against the rest separately need not give one joint
+quantum model. Here is the obstruction, adapted from the Gleason-correlation con-
+struction of Acín and collaborators.
+Take the four mutually orthogonal product vectors
+
+                                |000i,    |1+−i,        |−1+i,     |+−1i
+
+in three two-level spaces. Each pair has opposite outcomes of the same local measurement
+somewhere. The signs are the two Hadamard states. No product vector is orthogonal to all
+four. At each site the four local factors are distinct rays, so a local state can be orthogonal to
+at most one. Three sites can cover at most three vectors. More precisely, two      √ distinct local
+rays have squared overlaps with any unit state√     summing    to  at least 1 − 1/  2. Thus some
+product overlap squared is at least [(1 − 1/ 2)/2] .  3
+
+Let Π be their rank-four projector. By compactness the minimum γ of hΠi on unit product
+vectors is strictly positive. Choose 0 < ϵ ≤ γ with ϵ < 1/2 and put
+
+                                                     Π − ϵI
+                                            W =             .
+                                                     4 − 8ϵ
+It has trace one and is nonnegative on all products of positive local effects by their spectral
+decompositions. Thus all separate ordinary quantum instruments at the three sites, including
+each local probe experiment, have consistent probabilities. Local auxiliary blanks and local
+histories simply define new local effects. The four product events above have total probability
+                                                     4 − 4ϵ
+                                         tr(W Π) =          > 1.
+                                                     4 − 8ϵ
+In a commuting quantum representation with local projectors those events are orthogonal,
+hence have sum at most one. Local dilations preserve the joint table, so allowing positive
+effects does not evade the contradiction.
+What this example allows
+Even simultaneous separate probes at all sites operating on one instance with independent
+local auxiliaries give product effects. Each single-wing application of the theorem can combine
+the remaining sites into one respondent. These separate representations need not fit together.
+The example makes no assertion about stability under independent copies with entangling
+operations across copies at each site.
+
+  One local probe suffices for the entire bipartite result. The multipartite question adds a
+  genuine composition requirement.
+
+One Local Probe   /   Working paper                                        28 December 2026     30
+
+[[page 31]]
+DISTINCTIONS      /   PHYSICS                                                  26   EXTENSION
+
+What does suffice for many observers?
+One way to close the multipartite gap is to allow a comparison probe to visit all sites
+except the last during an independent calibration experiment. This costs coherent
+access between sites.
+Use the pulse hypotheses with commuting marker families across the visited sites, a single
+unvisited respondent B, and the sum checks and marginal calibrations of §5 for each visited
+site. Require calibration of the joint record by the following entirely scalar procedure.
+For a target tuple of answers, choose one corresponding marker gi per site. In the measured
+kernel apply the linear combination of word labels
+
+                                      Li = (2e − gi − gi−1 )/4.
+                       Q
+That is, expand kb (e, i Li ) by ordinary arithmetic on pair data, and require that it equal
+the joint probability of the specified tuple and b. This rule extends §9. The coefficients do
+not describe physical preparations. They are weights on different trials.
+Why this gives a common realization
+The proof through §8 gives commuting unitary families across sites. The operators Ei,a of
+§9 are the representatives of the Li . For one site let Mi be the set of bounded operators
+commuting with every unitary of that site. Let Pi project onto the closed span of Mi v.
+It commutes with all of Mi because that algebra is closed under adjoints. Equation (4)
+                               P
+propagates to this span. Thus a Pi Ei,a Pi = Pi .
+The Pi commute with other sites’ controls and with Bob. They also commute with one another
+since Pi ∈ Mj for i 6= j. Complete each compressed family on the full space by assigning
+I − Pi to one outcome. All cross-site commutations survive. In every joint expectation the Pi
+can be moved past the other sites to meet v, leaving the joint calibration unchanged. Dilation
+gives the full commuting table.
+Conversely the local controlled sign of §13 at each visited site gives Li represented by its
+outcome projector, so the joint calibration holds. A mobile probe can query these controls
+in separate comparison trials. This does not license communication between spacelike Bell
+measurements. It is a strictly more demanding experiment than §25.
+
+One Local Probe   /   Working paper                                    28 December 2026    31
+
+[[page 32]]
+DISTINCTIONS      /   PHYSICS                                                27   DISCRETE ROUTE
+
+No weak pulses and no derivatives
+The first companion study exchanges weak control for increasing numbers of locally
+addressable routes. Its proof uses completeness of possible outputs.
+Alice assigns each of N = 2k routes a sign and a forward instruction word. Use a common fair
+reversal of the signs. Require that permuting the signed instructions not change the reference
+output. Each other output must behave like the reference after applying its own fixed pattern
+of sign reversals (−1)r·j , with j the binary route label and r the output label. For each Bob
+answer, the probabilities sum to its ordinary probability.
+A pair of identical words of opposite sign can be replaced with any other such pair without
+affecting the reference output. Unanimous identical words activate that output with certainty
+on Alice’s side. These are physical laws for a balanced apparatus. No power of N is specified
+for the response of a partial list.
+Where the square appears
+Expand the response as a function of the route signs in products of subsets of those signs.
+Completeness over outputs forces the coefficient of every nonempty subset with zero bitwise
+sum of labels to vanish. Permuting the program transfers this conclusion to every subset of
+that size. For N ≥ 8 only degrees 0, 2, N − 2 survive after sign reversal.
+The last term is a quadratic times the parity of the sign list. When the net multiplicity of every
+word is divisible by four, that parity is positive. Opposite-pair cancellation and the reference
+calibration then fix the constant and scale. The resulting probability for multiplicities 4m is
+
+                          Fb|y (4m) = 16 m⊤ KN,b|y m/N 2 ,   4kmk1 ≤ N.
+
+This is derived only on the indicated sublattice. The supplement constructs an example
+showing the parity qualification matters.
+A finite obstruction
+The argument of §16 now gives |S| ≤ r/s + 2s/r for 4(r + 2s) ≤ N under the indicated record
+calibrations. Already at width 16 a perfect box would require a negative joint detector prob-
+ability. The full result uses the extra common-instruction and return assumptions specified
+in the companion study.
+
+One Local Probe   /   Working paper                                       28 December 2026     32
+
+[[page 33]]
+DISTINCTIONS      /    PHYSICS                                                           28    DISCRETE ROUTE
+
+Must an observer be able to undo every move?
+The discrete construction can work with forward instruction words alone. Here is
+why a much weaker return property can suffice.
+Suppose the limiting positive kernels in §27 are invariant under applying the same forward
+instruction to both histories. Then left translation by each letter is an isometry V on the
+cyclic space. The operators B associated with the distant outcomes satisfy V ∗ BV = B. In
+general this compression identity does not imply commutation.
+In finite rank each isometry is already surjective. In infinite rank suppose only that for each
+marker V we have forward continuations Wj with Wj V v → v. The continuations may depend
+on the marker. There is no assertion of return on every input.
+The norm argument
+For any word isometry T and Bob effect B, expand the square using T ∗ BT = B to get
+
+                                  kBT u − T Buk2 = kBT uk2 − kBuk2 .
+
+Thus if Wj V u → u, then kBuk ≤ kBV uk ≤ kBWj V uk → kBuk. This gives BV u = V Bu.
+Using the same identity for T = Wj V then gives Wj V Bu → Bu.
+The vectors with that return sequence form a closed linear subspace containing v and invariant
+under every Bob effect. It therefore contains L of §11. Compressing V to L gives a contraction
+TV commuting with Bob’s restricted effects. The effect (2I − TV − TV∗ )/4 reproduces the pair
+data there. Identity (4) still follows from the original isometries on v. Compressing it gives
+the same normalization argument as §11. This does not require V to preserve L.
+
+  The two local routes use different equipment. The pulse proof needs local inverses and
+  relative fourth-order regularity. The path proof needs a growing balanced apparatus,
+  cancellation and a return condition in the unrestricted case. Neither requires a joint-
+  source reflection.
+For full definitions, the counting proof, finite bounds and the parity counterexample, see Local_witnesses.md. The
+theorem on an increasing sequence of widths does not imply that one fixed finite device can certify every nonquan-
+tum table.
+
+One Local Probe    /   Working paper                                                   28 December 2026        33
+
+[[page 34]]
+DISTINCTIONS      /   PHYSICS                                                 29   OLD PRINCIPLE
+
+What survives if the interruption changes?
+We separately tested the original replacement rule, without using the new weak
+apparatus. Removing reversibility works in one case. Increasing the number of
+branches can destroy the theorem.
+Let the reference sign have response f , and suppose a fixed repeatable intervention C, initially
+allowed to be irreversible, is mixed with waiting. Require exact restart on every history,
+including repeated interventions. With equal weights its action on profiles satisfies
+
+                                (I + C)/2 = P,   P = vℓ,   P 2 = P.
+
+It follows that C = 2P − I squares to identity on profiles. Thus reversal of this intervention
+on the observable distinctions is a consequence. If the idle probability is p, then C acts on
+the hidden kernel by −p/(1 − p). A nonzero such direction and bounded repetitions force
+p ≤ 1/2.
+Allow arbitrarily many reversible branches
+Start with any bounded calibrated response on a group K, including one that replays the
+algebraic Bell maximum. Adjoin an independent group H with no relations to K other than
+the group laws. On a reduced alternating word take the product of the responses of its K
+pieces, ignoring the H pieces.
+Insert a uniformly random one of N distinct H labels at a cut. There is at most one label
+that cancels the adjacent H pieces and lets the two sides meet. All other labels separate the
+K lists exactly. Thus the worst absolute error in the restart equation is at most 2/N , even
+with arbitrarily long histories. The supplement exhibits equality. An atomless choice has zero
+scalar error at every fixed cut, at the cost of discontinuously resolving labels.
+Where a useful positive result remains
+For a stationary ensemble of histories with nonzero response variance, an averaged restart
+can yield a contractive projection in a measured second-moment geometry. The supplement
+gives precise hypotheses and error estimates. The free-product example has no such active
+equilibrium.
+
+  Many branches are safe in finite operational dimension under the earlier compactness
+  hypothesis. In unbounded dimension the number and nature of interventions matter.
+  The unrestricted exact finite lottery with three or more moves remains unsettled here.
+
+One Local Probe   /   Working paper                                       28 December 2026    34
+
+[[page 35]]
+DISTINCTIONS      /   PHYSICS                                           30   MANY DISTINCTIONS
+
+Let observers preserve different amounts
+The third study generalizes the older comparison argument in a different direction.
+A record can now have several separately measurable contrasts. Different laborato-
+ries may use different numbers of coordinates.
+Let i index apparatus types with finite retained spaces Ei of dimension ri . A reversible history
+g : i → j has a response matrix F (g) : Ei → Ej . Reversible histories compose when types
+match. Require F (1i ) = I and bounded responses for each ordered pair of types. There can
+be unbounded hidden memory. The matrix replacement law at a cut of type j is
+
+                                 [F (gh) + F (gmj h)]/2 = F (g)F (h).
+
+Ordinary histories need not obey a matrix product law. The meaning of the calibrated restart
+is precisely that it transmits the chosen list of contrasts in compatible units.
+The block result
+The companion proof obtains positive definite calibration matrices Di , one per type, such
+that for every finite collection ha : ia → b,
+
+                                         Dia F (h−1
+                                                 a hc ) a,c   0.
+
+The array is symmetric in the block sense. Thus a single family of metrics calibrates the
+comparison of all frames, even though the retained dimensions vary. A positive-kernel con-
+struction embeds the retained spaces isometrically in larger spaces carrying the reversible
+changes. The converse uses a reflection about each retained subspace. It applies to bounded
+scores in calibrated coordinates. Fixed unscaled sign coordinates entail an extra constraint,
+illustrated by a counterexample in the study.
+Why the scalar proof needed more work
+In dimension one, unequal units compound by a scalar ratio along a repeated path. Matrix
+distortions can shear rather than dilate. The proof uses invariant ellipsoids on finite spans
+                                              √
+to bound products of normalized loops by O( n) in word length for a fixed finite menu.
+A finite-dimensional group with sublinear product growth on every finite menu is bounded.
+This allows a common invariant metric. The detailed growth proof and arbitrary two-branch
+extension are in Many_distinctions.md.
+
+One Local Probe   /   Working paper                                       28 December 2026    35
+
+[[page 36]]
+DISTINCTIONS      /   PHYSICS                                                        31   CLOSED PATHS
+
+A distinction carried by a loop
+When a record has internal directions, the strength of every pairwise comparison
+can be fixed while its consistency changes around a closed path.
+In calibrated real two-dimensional coordinates take three frames with diagonal blocks I and
+successive off-diagonal blocks tI, tI, tR(θ) around a triangle, where 0 ≤ t ≤ 1 and R is a plane
+rotation. Reverse edges use transposes. All individual transfers have precisely the same two
+singular values, t, t.
+A constraint invisible on individual edges
+Changing coordinates at a vertex rotates the incoming and outgoing transfers together. The
+product around the loop changes only by conjugation. In a complex eigenbasis of the rotation
+the block test splits into conjugate three-by-three matrices with diagonal one, off-diagonal
+magnitudes t, and final phase ±θ. Their two-by-two minors are nonnegative. The remaining
+requirement is
+                                   1 − 3t2 + 2t3 cos θ ≥ 0.
+This is also sufficient for an extension when no further word identities are prescribed. Factor
+the positive real block matrix into isometric frames and use orthogonal changes carrying the
+reference into each frame. The block reflection gives the required restart.
+   180°
+
+   120°                                                                     Excluded
+
+               Allowed loop angles
+    60°
+
+     0°
+      0.1                   0.3             0.5                 0.7           0.8                  1.0
+                                        Common transfer strength
+
+Every angle passes at t ≤ 1/2. At t = 1 only zero loop angle survives modulo a full turn. At t = 0.8, the
+magnitude of the principal angle must be at most about 26.0 degrees.
+
+  An orientation carried by a closed sequence is observable even when each individual trans-
+  fer has exactly the same strength. This is a form of holonomy. No spacetime manifold,
+  gauge field equation or force law is implied.
+
+One Local Probe   /   Working paper                                             28 December 2026         36
+
+[[page 37]]
+DISTINCTIONS      /   PHYSICS                                                        32   SCALARS
+
+Why complex numbers become candidates
+This is a separate conditional theorem about the matrix experiment. It does not fol-
+low from the local binary probe by itself.
+Consider real linear combinations of products of response matrices along paths whose underly-
+ing reversible changes multiply to the identity. These products can retain information because
+intermediate comparisons remove history. With the calibrated metric this return algebra is
+closed under the adjoint. Split its identity into minimal nonzero orthogonal projections within
+the algebra.
+Three possible scalar types
+In a minimal corner pAp every self-adjoint element is a real multiple of p. Otherwise a spectral
+projection, a polynomial in the element, would split p. Hence X ∗ X is a positive multiple of
+p for every nonzero X there. Each such element is invertible in the corner. By the real
+associative division algebra classification the possibilities are
+
+                                       R,      C,      H.
+
+The supplement includes an elementary derivation and realizations of all three. These pro-
+jections are initially algebraic combinations of comparison data. They need not themselves
+be executable filters.
+An independent-copy condition
+Assume independent repetitions can be put into a joint record retaining a nonzero bilinear
+contrast. When just one arm is exercised its response on the joint contrast agrees with the
+calibrated response of that arm. Closed histories lift consistently. Two quaternionic minimal
+sectors would then induce commuting left and right copies of the quaternion algebra on the
+joint image. The tensor algebra H ⊗R H is M4 (R). The companion argument shows that the
+joint return sector must admit at least four nonzero orthogonal subprojections acting on that
+image.
+If two copies fit in a joint sector with fewer than four such directions, the quaternionic case is
+excluded. A nonconstant continuous family of unit scalars inside the minimal corner excludes
+the real case, whose unit scalars are discrete. Only the complex case survives both tests.
+
+  Continuous rotations of a larger real apparatus do not establish a continuous scalar phase.
+  Both the composition requirement and the location of the phase matter. Nothing here
+  asserts that the entire physical universe has a uniquely determined scalar field.
+
+One Local Probe   /   Working paper                                       28 December 2026     37
+
+[[page 38]]
+DISTINCTIONS      /   PHYSICS                                             33   EXPERIMENTAL DESIGN
+
+Try to falsify the local premise
+A measured Bell score below the quantum cap cannot establish the new principle.
+The extra experiments have their own predictions.
+
+Separate the three possible failures
+First test that Alice’s ordinary detectors and her probe refer to the same distinctions. Run
+each binary setting as a direct detector and as a pair of opposing pulses around its marker,
+including a full-strength comparison. In the ideal implementation t = π/4 gives the ordinary
+joint probability directly. The weaker comparison gives db /(4q) = cos2 t p(−, b|x, y). The two
+factors can be checked independently against one-pulse data.
+Second verify that changing the frame at either boundary does not change outcomes. Test
+both orientations and a sample of circuits containing repeated markers, with joint frequencies
+for each remote answer. A failure can arise from lost information during the marker or from
+the probe interacting with unintended degrees of freedom.
+Third vary the pulse strength while keeping the choice of words fixed. For four consecutive
+identical pulses a simple diagnostic is
+
+                                Q(r4 ) − 4Q(r3 ) + 6Q(r2 ) − 4Q(r) + Q(e)
+                                                                          .
+                                                    q
+It tends to zero for the quadratic example and 24 for the quartic one. A single successful
+diagnostic does not imply (2). Repeat with different frames and intermediate operations. In
+the higher even-order examples of §21 the corresponding limit is 42d − 4 · 32d + 6 · 22d − 4,
+strictly positive for d ≥ 2.
+What the supplied lab tests
+The first panel compares exact finite-angle probabilities. The second trades depth for tolerance
+using (5). The third changes a comparison loop while holding every pair strength fixed. The
+lab calculates consequences of models and inequalities. It contains no claimed experimental
+data.
+
+  The experimental challenge is to resolve effects that shrink with the pulse while maintain-
+  ing the same preparation and control quality. The suggested tests distinguish mechanisms
+  under explicit assumptions. No finite sample proves every-word regularity.
+
+One Local Probe   /   Working paper                                            28 December 2026   38
+
+[[page 39]]
+DISTINCTIONS       /   PHYSICS                                                                     34    CONTEXT
+
+Related work and the boundary of the claims
+Local reconstruction
+Barnum, Beigi, Boixo, Elliott and Wehner establish a connection between locally quantum
+measurements, nonsignalling and bipartite quantum correlations. Here the aim is to obtain
+sufficient local geometry from a different experimental extension. Navascués and Pérez-García
+discuss steering and spatial separation. For positive word matrices and the distinction between
+models see Navascués, Pironio and Acín and Ji et al.
+Interference and composition
+Compare Barnum, Müller and Ududec on higher-order interference, Boës and Navascués on
+composition of decoherence functionals, and Dowker and Wilkes on strong positivity. Our
+fourth difference switches sequential weak controls. It is not a Sorkin slit hierarchy. The
+discrete route is closer to a path experiment. Its sign, cancellation and output symmetries
+are explicit.
+Bell correlations and records
+The bound in §23 is the familiar Toner–Verstraete monogamy inequality. Compare the predic-
+tion curve in §24 with Pironio et al. The multipartite example is based on the product-basis
+construction in Acín et al. See also Sainz et al. on postquantum steering. We use these
+results to locate the scope of the one-wing reconstruction.
+Returns and scalar structure
+See Skorik and Zaidenberg on isometric reflections and Müller and Ududec on reversibility
+and self-duality. Compare Barnum, Graydon and Wilce on alternatives to complex quantum
+systems and Silva Pratapsi et al. on Bargmann invariants. Our scalar claim concerns a specific
+finite-dimensional algebra of returns. For related frequency restrictions on spatial rotations,
+see Aloy et al. Our §22B concerns a single arbitrary step inserted in all contexts.
+The three companion studies include additional mathematical references and comparisons. These sources estab-
+lish context. They do not establish the novelty of the exact operational hypotheses or of the constructions proposed
+here.
+
+One Local Probe    /   Working paper                                                    28 December 2026         39
+
+[[page 40]]
+DISTINCTIONS       /   PHYSICS                                                                 35   CONCLUSION
+
+What survives the removal of the source mirror
+In the earlier argument the apparatus could erase everything relative to a distin-
+guished line of the entire joint preparation. Here a single observer can reveal enough
+geometry by looking at the onset of a local failure of cancellation.
+The strongest unconditional statement about the premises
+Given the weak-probe operations and the stated calibrated probabilistic extension, the finite-difference
+proof forces positive conditional kernels. Nonsignalling makes their aggregate independent of the
+remote question. It follows that the observed probabilities have a commuting quantum representation.
+The converse uses local control of a probe and local measurements on an arbitrary source. Finite rank
+gives the corresponding finite tensor assertion.
+For analytic pulses this draws a sharp distinction between quadratic onset and higher even orders.
+The latter permit every binary correlation matrix with fair marginals. At the same time the inde-
+pendent discrete construction obtains the quantum boundary without postulating a weak limit. Both
+arguments concern attainable experiments.
+
+Three different meanings of a reference
+A dark outcome marks the absence of a change. A population of routes allows histories to cancel
+against one another. A record with several contrast coordinates can carry a frame of directions
+around a loop. These leads have different physical requirements. In particular the result about scalar
+arithmetic uses the matrix interruption principle and independent composition. It is not silently added
+to the local probe derivation.
+
+What remains unproved
+Nothing here forces a general interaction space to generate observers with these extra controls. We do
+not infer that every law of nature is quantum, that every measurement admits coherent reversal, or
+that a collection of one-site tests guarantees a multipartite model. The observed table also does not
+identify a unique microscopic implementation.
+Section 22B removes the need for a clock or a separate fourth-order test when the rank of insertions
+is bounded appropriately. The most specific physical content is that some earlier distinctions may be
+compared by a reversible perturbation small enough to leave the detector almost dark. If fourfold his-
+tory effects disappear on the scale of that first signal, the relationships between all those perturbations
+carry a common positive geometry. The different things another observer can learn are constrained
+by how that geometry can be divided.
+
+  The missing physical law has moved. We can dispense with control over the source. We still need
+  an explanation of why the available local comparisons have this regularity or the independent
+  cancellation structure of the discrete apparatus.
+
+This is a working paper. The archive contains the full companion proofs, numerical and exact checks, figure sources,
+and reference outputs. No proof assistant, external peer review or experimental validation is claimed.
+
+One Local Probe    /   Working paper                                                    28 December 2026         40

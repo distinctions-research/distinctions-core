@@ -1,0 +1,999 @@
+When an Observer Must Grow
+Recursion · LI   /   Research draft
+Source paper   Recursion_LI_When_an_Observer_Must_Grow.pdf
+
+§ 1   Recursion LI / From one encounter to a population   /   When an Observer Must Grow
+
+One encounter acts on two neighboring jobs. Both changes answer the same yes-or-no question. Later, a thousand ordinary cells can be needed to answer it even once. Remove any one of them and the remaining population has exactly zero information about the old answer.
+
+On an infinite line, the same local interaction that produces this loss brings the answer back into use. It happens infinitely often, after excursions through every finite scale. The work proceeds with no list of members and no decision about which branches should merge.
+
+There is a limit to what this establishes. The work can depend exactly on its own past while the people watching it, even with access to every current cell, can barely tell which past it is using.
+
+We derive the local response under a causal restriction, reverse that restriction, quantify the missing address and classify the quantum information that can repeatedly fit back into a small region.
+
+Distinctions research series / 31 December 2026 / Mathematical draft
+
+§ 2   Scope / What the word observer buys   /   Four tests that can disagree
+
+An operational observer in the weakest sense is material whose present distinctions change a subsequent action. Here the action is the change of state of ordinary neighboring work. We use four increasingly demanding tests. Each names different information available to the observer.
+
+Test  |  Requirement
+Collective access  |  Every smaller view is blind to an old answer
+Use  |  An ordinary action depends on all required cells
+Recursion  |  Earlier uses supply inputs to subsequent uses
+Recognition  |  The mechanism can identify which past it used
+
+At each cut fix the physical sites. A virtual coordinate with a short equation and a nonlocal implementation costs its full physical support. A proof may condition on a realization of contacts. A decoder inside the line receives none of it unless we charge a channel. Under the first three tests we can exhibit exact causal dependence. The last test has a separate statistical obstruction.
+
+An immediate negative answer
+
+Independent reversible swaps can move an answer away from every original owner while one new owner always knows it. Even complete loss from all bounded sets can coexist with permanent failure of bounded use. We will exhibit the latter under exactly the same encounter geometry as the returning example.
+
+A condition that forces collective participation in an actual response is weaker than a law that forces the response to exist. A persistent agent that knows its own membership is stronger still.
+
+§ 3   Local law / Deriving the gate   /   What can one encounter do?
+
+At each site of an infinite line put one independent fair physical bit. At rate one per site an encounter acts on a consecutive triple. The opportunities are independent Poisson processes. The same deterministic bijection of three bits is used everywhere. The line, three ports, invertibility, and random encounters are supplied. Neither the early answer nor its subsequent extent affects the rates.
+
+A restriction on direct influence
+
+Require reflection symmetry. In both forward and inverse motion one outer output can depend on its own input and the middle, with no instantaneous influence from the other outer input. Require a genuine effect of the middle on an outer output. These are causal restrictions a local collision can violate. No definition of agreement or of a group of cells has been imposed.
+
+Write the outer responses as f(a,b) and f(c,b). For fixed b, a constant f would cram four input states into two outputs. So f permutes a for each b. There are just two permutations and both must occur. Name the middle value which acts trivially zero, using the same renaming everywhere. The outer responses are then a ⊕ b and c ⊕ b.
+
+    F(a,b,c)=(a\oplus b,\ b\oplus e,\ c\oplus b),\qquad e\in\{0,1\}.
+
+Indeed b is recovered from a and the first output, hence from the first and middle outputs. Similarly it is a function of the last and middle outputs. All triples of outputs are possible, so b is a permutation of the middle output alone. This proves the formula.
+
+The three ports do different work because the middle lies between the others. No site is a permanent middle. Each site serves in all three positions as the encounters proceed.
+
+§ 4   Local law / Which assumptions matter?   /   The unused freedom
+
+Demand that repeating an isolated encounter undoes it. This gives e = 0 since two applications toggle each outer site by e. The same choice follows from requiring any rest triple. Alternatively keep e = 1. Support sizes and all pathwise privacy statements survive with a contact-dependent sign. For the blind decoding calculations and the exact unsigned returns we use e = 0.
+
+    F(a,b,c)=(a\oplus b,b,c\oplus b).
+
+A boundary around the derivation
+
+With this wiring, the only dependence on the center is a toggle. Giving up the influence condition permits the identity. Dropping the inverse constraint permits extra center changes controlled by the outgoing ends. In the dual model below the center is the recipient of both outer inputs and supplies no direct influence back.
+
+This is one way to derive the algebra of the encounter without specifying the answer it should restore. It supplies common microscopic physics. In particular the one-sided influence through the center is real structure. A theory in which only invertibility and homogeneity are given has many more possibilities.
+
+The changes at the two outer sites witness the same distinction. A permanent copy of either site’s old value is a separate physical resource. The final values of the outer pair alone disclose nothing about the middle.
+
+In an infinite Poisson construction every finite local observation has almost surely finite ancestry in finite time. At distance r a chain needs at least r/2 overlapping calls. For length n the number of spatial paths is at most Cⁿ for a fixed C and the ordered-time volume is tⁿ/n!. The tail vanishes.
+
+§ 5   Privacy / A converse without the gate   /   Perfect disappearance chooses its form
+
+Let independent fair bits W constitute the complete state at a cut. Let a fair answer Y be a deterministic function of a finite subset S of them. Suppose that losing any one member of S leaves the remaining state statistically independent of Y. The outside is allowed in every such test.
+
+Rigidity
+
+Hold all inputs but one fixed. Both values of the remaining input are equally likely. Conditional fairness is equivalent to the answer changing when the remaining bit flips. This holds at every input along every coordinate in S. The Boolean cube is connected. Its only two labelings that change across every edge differ by a global complement.
+
+    Y=c\oplus\bigoplus_{j\in S}W_j.
+
+Thus even without the gate, exact recovery together with this particular form of privacy determines the combination. An individual blind at each site alone is far too weak. A parity of two among a hundred sites passes that weaker test.
+
+Stability
+
+For a sign answer f supported on S, its squared conditional bias after omitting i is the Fourier weight of terms missing i. If these biases have mean squares εᵢ, the full parity coefficient has square at least 1−Σ εᵢ by a union bound. Matching its sign gives error at most
+
+    \frac{1-\sqrt{\max(0,1-\sum_i\epsilon_i)}}{2}.
+
+This bound uses the product cut, a known set and determinism there. In a mixture of unobserved histories, many different parities can contribute to the same posterior. We compute that case separately.
+
+§ 6   Construction / A change of coordinates   /   The hidden endpoints
+
+Let the physical bits be zᵢ. For calculation only take fair independent xⱼ on the integers and put
+
+    z_i=x_i\oplus x_{i+1}.
+
+Each finite list of edges is a forest, so all these z are independent and fair. Given the whole z configuration the two choices of x differ by a common flip. No x register is present at a site. Recovering even an x difference generally requires a physical interval.
+
+Exchanging xᵢ and xᵢ₊₁ leaves zᵢ unchanged. Its two neighbors each toggle by zᵢ. All other sites stay fixed. This is exactly F centered at i. Consequently the random encounter record acts as an interchange of calculation labels. Every fixed schedule preserves the product law on z.
+
+A real source
+
+Use the bit Y at the center of an ordinary encounter at the origin, just after that call. The changes on the two sides were each Y. Starting from a typical call leaves the future Poisson law unchanged. If the two initial x labels at 0,1 now occupy a < b in either order, then
+
+    Y=\bigoplus_{a\leq j<b}z_j(t).
+
+Every cell of the half-open interval is necessary. The entire exterior together with any proper part has zero information, conditional on the calls. Knowing every contact cannot overcome a missing bit. The interval is the unique minimal determining set among all physical subsets.
+
+Only the z sites can be accessed. The two labels calculate which physical interventions matter.
+
+§ 7   Participation / A causal test   /   What exactly does the crowd do?
+
+At a cut with endpoints a and b, change one current physical bit and replay the very same future opportunities. Evaluate the next ordinary encounter centered between the original labels when they are neighbors again. Its existence and center are determined entirely by the opportunities. The two changes in neighboring work at this event are both equal to the old parity of the intervening interval in the unedited run.
+
+    \Delta(\text{later toggle})=\mathbf{1}_{\{a\leq j<b\}}
+
+Here Δ denotes the XOR difference caused by changing zⱼ. To see this, start with arbitrary bits at the cut and propagate the linear row for the future toggle back to the cut. The two final labels pull back to a,b. This argument requires no assumption about which bit values happened to be present.
+
+Lower bounds for every implementation
+
+Any exact adaptive reader of that answer on arbitrary inputs must inspect all b−a cells on every transcript. Otherwise flipping an unread cell preserves the transcript and reverses the answer. For the product law the conditional error on a transcript leaving even one cell uninspected is 1/2. A reader of error ε therefore needs mean access at least (1−2ε)(b−a).
+
+A causal circuit made of fan-in two response functions needs at least b−a−1 joins in the ancestry and depth at least the ceiling of log₂(b−a). Replace unary chains by edges. The first inequality follows by counting edges of a connected graph with that many inputs. The second follows by doubling the possible ancestry per layer. The physical responses here have fan-in at most two.
+
+Why no pooling operation is scheduled
+
+Each outward response computes its new value immediately. Neither the size of the current interval nor its edges appear in the update. Even a neutral center participates as a possible intervention. Detecting neutral action in an experiment requires access to the occurrence of the encounter.
+
+§ 8   Returns / The width process   /   A lifetime with no finite mean
+
+Write H = b−a. For H ≥ 2 the two outward calls together have rate two, as do the two inward calls. At H = 1 only the two outward calls change H. A call between the labels occurs at rate one while adjacent and makes the old answer do actual work.
+
+A random excursion
+
+Start at 2 on departing 1. The embedded walk before returning to 1 is simple symmetric. Stop on reaching 1 or n. The linear function giving the probability of reaching n first, and the quadratic giving the mean time to that stop from i, are
+
+    u_i=\frac{i-1}{n-1},\qquad v_i=\frac{(i-1)(n-i)}{4}.
+
+They have the required boundary values and generator equations Lu = 0 and Lv = −1. Thus each excursion returns almost surely, reaches width n with probability 1/(n−1) and has infinite mean duration. From width 1 the mean time to first reach n is n(n−1)/4 by the reflecting boundary equation.
+
+At every return there is probability 1/3 of acting before separation. By independent restart, arbitrarily wide excursions followed immediately upon adjacency by actual use occur infinitely often. The countable intersection over n still has probability one. The answer can take either value throughout. A zero answer means the encounter leaves its neighbors in place.
+
+Every fixed service deadline eventually fails on some excursions almost surely. Exact repeated use has no guaranteed cadence, and it does not imply a positive long-run frequency for that particular old answer.
+
+§ 9   Recursion / No selected source population   /   Every encounter inherits a past
+
+Use a two-sided stationary realization of the encounters and product matter. Almost surely every pair of calculation labels at any given cut has the excursion and work property both forward and backward. First take the countable intersection over pairs and rational cuts. Each particular pair moves locally finitely often, so this covers the intervals between calls and their one-sided limits too.
+
+Consider either changed outer port of any call. Its new answer is the parity of two independent input bits at that instant. Each input is itself a past answer that was used by actual calls and has passed through arbitrarily wide intervals. Neither input alone gives any information about the new answer. This statement holds simultaneously at every call, including a call chosen in advance by its rank at one site.
+
+A recursive certificate
+
+Trace either input into its past. Choose a past use of that very pair, separated from the current use by an excursion reaching any specified width. Before that past use, find the last transition into adjacency from width two. In forward motion that transition made the pair’s local answer from two neighboring inputs. Those two inputs have the same universal property. Continue for any finite depth.
+
+The witnesses can be chosen earlier than any finite list of previous witnesses. Select siblings in separate time windows to avoid reusing witness calls. The argument certifies an actual history. It supplies no such search to the dynamics.
+
+Each merge has two independent operands at its own date. Across levels the histories may share material. This proves recursion of use in a causal network. A tree of independent founders requires an additional test.
+
+§ 10   Recursion / A stronger finite witness   /   A balanced tree that really happens
+
+For n = 2ᵈ one can demand n disjoint independent inputs at a common cut, every internal answer acting on neighboring work, and no cancellation between sibling supports at that cut. There is a positive probability of this stronger event within one finite segment of calls. It recurs almost surely for any fixed d. The probability bound here is very small.
+
+Construction on the calculation labels
+
+From adjacency, keep one label still and walk the other n−1 steps away. At this peak name the labels in spatial order 0 through n. The n neighboring differences are the leaves. An answer on [i,j] denotes the XOR difference of those two labels. Its two children split at the midpoint k. At every level the child intervals partition the parent’s physical inputs at the peak.
+
+To realize an internal vertex, permute labels by adjacent calls so that i,k,j occur consecutively. Call at the edge between k and j. The old answer on i,k is turned into the answer on i,j while the answer on k,j acts. A call between i and j now uses the new answer. Process all vertices from leaves upward, including a call on each leaf first. Previously realized subanswers remain available as the corresponding label differences.
+
+Extra uses of the root are allowed. Start trials on ordered returns. Reserve a unit of time per trial, with each new trial starting at the first ordered return after the last reserved interval. Independent restart gives eventual success, even from arbitrarily late starts.
+
+Every finite prescribed order inside the block, with no touching exterior calls, has positive probability. The law itself never selects this order. A frequent balanced hierarchy has not been inferred from this argument.
+
+§ 11   Recursion / What is typical?   /   An unconditional size distribution
+
+At a fixed later date, how often is any particular number of inputs required? Let kₜ(j) be the law of the continuous-time symmetric walk from zero, with rate two to each side. The width minus one is this walk folded across −1/2. The jump from 0 to −1 folds to a self-loop. Thus
+
+    \mathbb{P}(H_t=h)=k_t(h-1)+k_t(h),\qquad h\geq 1.
+
+The characteristic function is exp[4t(cos u−1)]. Scaling u by the reciprocal square root of t gives the half-normal limit Hₜ/√t with scale 2. In particular for a fixed cap k, the probability of exact access even with the optimal k sites and an oracle for the calls is asymptotic to k/√(2πt). This follows also by Fourier inversion at each fixed lattice point.
+
+A population at one cut
+
+Start from all physical bits at the same early cut. They are independent. At any later common cut their determining intervals can overlap extensively. For each fixed date the spatial density of the ones needing more than k cells equals the probability just calculated. This follows from translation ergodicity of independent contact processes, or by finite-range truncation followed by a spatial law of large numbers.
+
+At long elapsed times, almost all the early answers need more than any fixed population size. Yet their joint entropy remains exactly one bit per original site. Summing individual support sizes would overcount the material.
+
+The density statement concerns required support. The information available to a single unassisted reader is a different quantity.
+
+§ 12   Inversion / Reverse the local influence   /   A loss with no return
+
+Keep the geometry, product law, contact times, reflection and involution. Turn both arrows around. The sole target now sits between the two controls.
+
+    G(a,b,c)=(a,\ a\oplus b\oplus c,\ c).
+
+Follow an original bit as a parity of present bits. For F, its coefficient vector s updates at i by sᵢ ← sᵢ ⊕ sᵢ₋₁ ⊕ sᵢ₊₁. This exchanges the two walls of s at i and i+1. For G the coefficient vector instead toggles its two neighbors by sᵢ, exactly the physical action of F. Write
+
+    s_j=h_j\oplus h_{j+1}.
+
+For a single initial bit, h is a step of ones to the left and zeros to the right. Each call exchanges adjacent h values. The number of indispensable sites is the number of interfaces in the evolving step. Any missing interface makes the old answer completely private.
+
+The escape theorem
+
+For G this number tends almost surely to infinity, even counting nonconsecutive sites. Thus every fixed group size eventually loses access forever, although the global finite parity at each finite time remains exact. The next two pages prove the assertion.
+
+The two rules are transposes over the binary field. On qubits they are related by exchanging the X and Z bases at every site. A single quantum interaction can exhibit both fates for complementary questions.
+
+§ 13   Inversion / Exclusion estimates   /   How an interface divides
+
+For the exchanging h values, set uⱼ(t) = E hⱼ(t). This is the initial step convolved with the walk of rate one to each side. It solves the discrete heat equation since either neighbor can trade with site j. In a central interval of length c√t, for small fixed c and large t, every uⱼ lies between 1/4 and 3/4 by the Gaussian limit of this walk. Any fixed finite modification of the initial step has the same property.
+
+A bound on all equal outcomes
+
+For a finite A let fₜ(A) be the expected product of its h values. Exchanges move the members of A as the distinct positions of tagged labels, suppressing moves to already occupied sites. Thus f solves that set heat equation. The product vₜ(A) of the means solves it with an additional nonnegative term. For each adjacent i,j of A the term is
+
+    (u_i-u_j)^2\prod_{\ell\in A\setminus\{i,j\}}u_\ell .
+
+These are precisely the two moves that are suppressed. Initially f = v for a deterministic step. Integrating the extra terms against the nonnegative transition kernel proves f ≤ v. The same argument for the holes bounds all-zero outcomes. This is a direct special case of negative dependence for exclusion.
+
+If the central interval of length m has at most k changes, there are at most 2(k+1)mᵏ possible words. Each word has at least m/2 equal specified symbols, with probability at most (√3/2)ᵐ. For fixed k the resulting bound is integrable in t.
+
+§ 14   Inversion / A pathwise statement   /   The last small reader
+
+Let K be the total number of interfaces. The expected occupation time of K ≤ k is finite by the preceding estimate. A change of K requires an unequal exchange, so at most K calls per unit time can change it in the sense of intensity. Each exchange changes the number by at most two.
+
+The expected number of entrances into K ≤ k from above is consequently bounded by
+
+    (k+2)\int_0^\infty \mathbb{P}(K_t\leq k+2)\,dt <\infty .
+
+This follows by summing the rate of the eligible calls over time. A trajectory cannot remain in that set forever because its total occupation has finite mean. It visits finitely many times almost surely. Intersect over k. The step representation also makes clear why a pair of isolated initial coefficients can have a different fate. Their h is a finite island.
+
+What loss has forced
+
+On both lines, if an exact response is made while the indispensable set has size k, every one of those k physical inputs must participate. The returning line makes such responses through ordinary encounters after arbitrarily large separations. Its transpose permanently loses every bounded exact response to the specified singleton after some random time.
+
+A demand for continued individual usefulness would rule out the second dynamics. Disappearance alone gives no such selection principle.
+
+The proof used neither a designated inference algorithm nor a prior over the value of a tag. It did use an infinite one-dimensional medium. A finite line has eventual recurrences for both examples.
+
+§ 15   Geometry / Simultaneous return   /   How many separated labels can meet again?
+
+Consider m distinct named calculation labels under adjacent exchanges. A compact return means meeting in a prescribed consecutive pattern, possibly translated. A fixed return also prescribes its location. For m ≥ 2 the classification on the infinite line is
+
+Return demanded  |  Recurrent  |  Transient
+Location fixed  |  m ≤ 2  |  m ≥ 3
+Up to translation  |  m ≤ 3  |  m ≥ 4
+
+Sorting the positions leaves the order as a finite state and the m−1 empty gaps as nonnegative coordinates. For fixed returns also retain the leftmost position. Denote the resulting number of unbounded coordinates by d. The state graph is connected. A call moving one label or swapping neighboring tags gives an undirected edge of unit rate, combining any parallel edges. Degree is bounded for fixed m.
+
+Recurrence for d at most two
+
+Use shells of the maximum norm of the coordinates. A call changes the radius by at most one. There are O((1+r)ᵈ⁻¹) outgoing edges at radius r. A unit flow to infinity must cross each shell with net flow one. Cauchy bounds its energy on those edges below by the reciprocal of their number. The sum diverges.
+
+For clarity, the network test used here is the usual unit-conductance random-walk criterion. On finite truncations with a wired exterior, the minimum energy is the reciprocal of the starting degree times the escape probability before return, with the product in the denominator. This follows by taking the harmonic hitting potential, summing currents at the source and using discrete summation by parts. Bounded energies give a limiting flow by diagonal extraction.
+
+§ 16   Geometry / A finite-energy escape   /   Why the fourth label changes the answer
+
+For translation-free positions, increasing gap i by one is achieved by shifting all labels to its right one step right, proceeding from right to left. Fix an order slice. Each requested step takes at most m calls and all intermediate coordinates stay within bounded distance. Similarly translate the whole string right by one to increase the leftmost coordinate for the fixed version. Thus any three nonnegative coordinate directions in d ≥ 3 embed a positive octant by paths of bounded length and bounded congestion. In the fixed case use a nonnegative half-line for the leftmost position if needed.
+
+A current on the octant
+
+At level n put equal mass on the (n+1)(n+2)/2 triples v with sum n. Send fraction (vᵢ+1)/(n+3) in coordinate i. Summing incoming weights gives the uniform rule at the next level. Each shell contributes O(1/n²) energy for large n. Routing this current along the bounded paths preserves finite energy by Cauchy. The source therefore has positive probability of escape.
+
+In recurrent cases every specified configuration returns infinitely often, including any prescribed order. Between returns there are excursions with all gaps exceeding every finite bound. In transient cases every fixed finite set is eventually left forever.
+
+Two specified labels repeatedly do work on any one specified link. Three labels have to be allowed to move as a group to recover this guarantee. Four specified labels eventually fail even the moving test.
+
+The theorem concerns a fixed cohort. New participants can keep being drawn into an older response. Later we show how that difference changes the quantum conclusion.
+
+§ 17   Access / The unmarked line   /   An entire world can be almost blind
+
+Return to F and the fair source Y. A reader at a specified elapsed time t is given an arbitrary predetermined set A of current physical sites. It knows the origin and model but no calls or previous state. Write qₜ(a,b) for the unordered position law of the two original labels, started from o = (0,1). Conditional on any schedule, the current line is independent fair matter. Consequently it provides no update to the probabilities of the schedules.
+
+Let χ(a,b) be the sign of the interval parity, with bit zero assigned +1. The exact conditional mean of the old sign is
+
+    g_A=\sum_{a<b,\ [a,b)\subseteq A}q_t(a,b)\chi_{ab}.
+
+The optimal probability of a correct guess is one half plus half the mean absolute posterior sign. Distinct intervals give orthogonal characters. For the full line the mean squared bias is therefore exactly
+
+    \mathbb{E} g^2=\sum_{a<b}q_t(a,b)^2=q_{2t}(o).
+
+The last equality uses symmetry of the transition probabilities between unordered pairs and the semigroup identity. Even the best nonlinear combination of an infinite snapshot is subject to a return probability.
+
+The correlation of one specified current bit with the old sign, in sign coordinates, is just the probability that precisely its edge holds the original pair. The event of exact reappearance is independent of the whole current snapshot. Every test for its occurrence has the same distribution under return and absence.
+
+§ 18   Access / A heat-kernel calculation   /   Replacing the two walkers
+
+Let pₜ be the one-label kernel from zero, with jumps of rate one each way. On the wedge a < b put wₜ(a,b) = 2pₜ(a)pₜ(b). The goal is the approximation
+
+    \|q_t-w_t\|_2=o(t^{-1/2}).
+
+We include an argument for the error, since the scale of access is itself vanishing. Write L for the generator on pairs. Away from adjacency the product solves the same heat equation. At adjacency the missing two inward moves give
+
+    ((\partial_t-L)w_t)(a,a+1)=2(p_t(a)-p_t(a+1))^2.
+
+The nonnegative source rₜ on this boundary has total mass O(1/√(1+t)³) by Fourier integration of the squared gradient. The Fourier transform of pₜ is exp[−2t(1−cos u)]. Use 1−cos u comparable to u² on [−π,π]. Since w₀ = 0 and the total mass of wₜ is 1−Σ pₜ² tending to one, the source integrated over all times and positions has total mass one.
+
+A uniform smoothing estimate
+
+For finite f on the wedge reflect f(a,b) in the coordinates (a,b−1) across the diagonal to extend to the square lattice. Both norms and nearest-edge energies change by bounded factors. Splitting the lattice Fourier integral at radius R bounds the squared norm by
+
+    C\left(R^2\|f\|_1^2+R^{-2}\mathcal{E}(f)\right).
+
+Here the energy sums squared differences on wedge edges. Optimize over R.
+
+§ 19   Access / Controlling the remainder   /   Why the first collision washes out
+
+The estimate gives ‖f‖₂⁴ ≤ C ‖f‖₁² E(f). Large optimizing radii are harmless by ‖f‖₂ ≤ ‖f‖₁. Apply to a unit-mass transition kernel using truncation. The derivative of its squared norm is minus twice its energy by symmetry. Integration gives uniformly in the source v
+
+    \|P_t\delta_v\|_2\leq C(1+t)^{-1/2},\qquad \sup_{v,w}P_t(v,w)\leq C/(1+t).
+
+Here P is the pair semigroup. The second bound follows by splitting time in half. For adjacent v,w and any unit vector f in squared-summable space, the difference between Pₜ f at those vertices is bounded by the square root of its energy. We need a smaller order than this immediate estimate.
+
+Fixed vertices are closer still
+
+For adjacent vertices the difference of their two point masses lies in the range of the square root of −L. Indeed its pairing with f is bounded by the energy norm, so extend this bounded functional on the range by continuity and represent it by a vector. Consequently
+
+    \sqrt{t}\,\|P_t(\delta_v-\delta_w)\|_2\longrightarrow 0.
+
+The spectral integrand tλ exp(−2tλ) against the representing vector’s finite measure is bounded and tends to zero at each λ. Sum along a fixed path for arbitrary fixed vertices. A fixed time shift has the same conclusion by the bound on λ exp(−tλ).
+
+Integrating the source
+
+Duhamel’s formula writes wₜ as the integral of Pₜ₋ₛ rₛ. Compare each injection at fixed s,v with qₜ. On s ≤ t/2 the scaled norm of the difference is bounded uniformly and tends to zero pointwise. The integrated difference here vanishes after scaling by dominated convergence.
+
+§ 20   Access / The best possible guess   /   A squared Gaussian in the posterior
+
+For s > t/2 the remaining source mass is O(1/√t), and the norm of the propagated late injections up to t is bounded by
+
+    C t^{-3/2}\int_{t/2}^t(1+t-s)^{-1/2}\,ds=O(1/t).
+
+This proves the claimed small error. In independent fair signs ξⱼ representing the x coordinates, the interval sign equals ξ(a)ξ(b). The proxy posterior on the full line is exactly
+
+    \left(\sum_j p_t(j)\xi_j\right)^2-V_t,\qquad V_t=\sum_j p_t(j)^2\sim(8\pi t)^{-1/2}.
+
+The variance sum is p₂ₜ(0) by symmetry. The largest weight divided by √Vₜ tends to zero. Multiplying characteristic functions, or expanding log cos at zero, gives a standard normal limit for the linear sum divided by √Vₜ. Its fourth moment is at most three after standardization, giving uniform integrability of the square.
+
+For a standard normal Z, integrating over |Z| > 1 gives E|Z²−1| = 4φ(1), with φ the standard normal density. Orthogonality transfers the small norm error to the sign posterior. The full-line optimum is
+
+    \mathbb{P}(\mathrm{correct})=\frac{1}{2}+\frac{2\phi(1)}{\sqrt{8\pi t}}+o(t^{-1/2}).
+
+The later matter has retained the whole bit on every actual trajectory. Averaging over the unknown route changes access even when the amount of visible matter is unlimited.
+
+§ 21   Access / A growing width   /   Which part of the line is worth seeing?
+
+For one contiguous interval of physical bits keep all the weights pₜ(j) at its incident vertices, including both ends. Square their signed sum and subtract their squared mass just as before. For disjoint maximal runs, add these centered squares, one per run. Dropping interval characters can only reduce the squared approximation error. These formulas work even for a set that changes with t, provided it is fixed before observing the matter.
+
+An appointed window
+
+Take an interval centered at the origin of width asymptotic to a√t for a > 0. The leading advantage relative to that of the whole population is
+
+    \frac{1}{\sqrt{2\pi}}\int_{-a/2}^{a/2}e^{-x^2/2}\,dx .
+
+Indeed pₜ(j) is asymptotic to exp(−j²/4t)/√(4πt) uniformly on compact rescaled intervals by dominated Fourier inversion. The squared mass ratio gives the displayed integral. The same characteristic-function argument applies.
+
+Scattering the same budget
+
+If every run has length o(√t) uniformly then each squared mass is o(Vₜ), since pₜ is uniformly O(1/√t). The total squared mass across runs is at most Vₜ. Independence of the vertex blocks bounds the variance of the proxy by twice the sum of squared block masses, hence o(Vₜ²).
+
+Even observing almost all sites can lose the entire leading advantage. Leave out every Lth site, with L growing more slowly than √t. The missing cells break the useful intervals apart.
+
+§ 22   Access / The address bill   /   What does a little history buy?
+
+Give a message M depending only on the schedule and independent private coins, available alongside the whole later line. Write J for the unordered pair at that cut. For each message use the posterior weights of J instead of qₜ. Let β be the best sign prediction bias, twice the advantage over guessing.
+
+If M has at most m possible values, conditional orthogonality and Cauchy give
+
+    \beta\leq\sum_u\sqrt{\sum_j \mathbb{P}(M=u,J=j)^2}
+
+    \leq \sqrt{m\sum_j q_t(j)^2}\sim \sqrt{m/(4\pi t)}
+
+where the equivalence is for the bound. Indeed Σ wₜ² = 2(Vₜ²−Σ pₜ⁴) and the norm approximation applies. Perfect recovery requires disjoint messages for every two possible pairs, as their parities disagree on half of all configurations.
+
+Matching the order
+
+Each pair has mass ≤ C/t for t ≥ 1. A box of O(t) pairs contains fixed positive mass by the second moment of each label’s walk. Discard entries below c/t within that box, taking c small. This leaves at least c′t entries. Divide them evenly among m bins up to that many, placing leftovers anywhere.
+
+For a quadratic sign polynomial with coefficient squared sum s², its absolute mean is at least s/√15 by the fourth moment bound on the next page. Each bin contributes at least a constant times √(t/m)/t. More bins cannot hurt. Thus the optimal bias has order min(1,√(m/t)), with absolute constants.
+
+§ 23   Access / Information in the route   /   A sharp fractional price
+
+For a quadratic sign polynomial with no diagonal, replace coefficients by absolute values in the fourth moment expansion. Replacing independent signs by standard Gaussians can only increase it, as surviving moments are even. Orthogonally diagonalize the resulting zero-trace form. The centered independent squares have variance two and fourth moment 60. Expanding gives a fourth moment at most 15 times variance squared. Variance stays s². Interpolation of first, second and fourth moments proves the previous bound. Pass from finite truncations in squared mean.
+
+Variable information
+
+Measure schedule information in bits. For any fixed desired bias b in (0,1], the infimum of I(J;M) among messages producing bias at least b is
+
+    (b+o(1))\log_2 t .
+
+For each message, call a posterior atom heavy if its probability exceeds η. The heavy part contributes at most its mass and the remaining part at most √η by orthogonality. Thus the true pair belongs to the heavy list with probability at least b−√η. Under independent draws of J and M the same event has probability at most C/(tη), since the list holds at most 1/η pairs. Reducing relative entropy to this binary event gives
+
+    I(J;M)\geq (b-\sqrt{\eta})\log_2(t\eta/C)-1 .
+
+Take η = 1/log² t. For attainment reveal the pair with independent probability b and give an erasure otherwise. Each endpoint has entropy at most half log₂ t plus a constant by its second moment. To verify this, compare its distribution to the normalized weights exp(−j²/t), whose sum is O(√t).
+
+This is an information bound on a supplied side channel. A machine that discovers or stores those messages must pay its own further physical costs.
+
+§ 24   Local recognition / A return as an address   /   Let ordinary work supply the marker
+
+At one fixed site, a local action can recur because the original pair has returned, or because unrelated matter happens to act the same way. Can the work itself separate these cases? Use d independent fair bits at every site. Each call applies the same three-site gate to the full word, component by component, on one rate-one clock per center.
+
+Call a response unanimous when all components of the neighboring word change or all stay put. This occurs exactly when the central word b lies in D = {all zeros, all ones}. The common flip Y is a fair bit. Either neighbor experiences it. No special pair or color is planted.
+
+    q(b)=b+D,\qquad Q=2^{d-1},\qquad \Pr(q(b)=0)=1/Q .
+
+In coordinates consisting of q and the first bit, each neighbor undergoes translation by q(b) and a possible flip. A unanimous call restores the neighbor's own q value while acting on the remaining bit. The first component can be replaced by any other component.
+
+A literal routing version costs Q occupied ports. For a job bit at each port r, route r to r + q(b) while applying the same first-bit flip. This optional reversible translation has no designated return branch. A job stays at its own port exactly on a unanimous call. It supplies port geometry and additional matter.
+
+Keep every such occasion
+
+Use a typical stationary call at the origin conditioned on unanimity. This samples all such occasions at their actual rate. Waiting from an arbitrary start for the first one could change the sampling law. The next unanimous call there is the proposed repeat. No waiting interval, minimum travel distance or excursion size enters the rule. Test also the whole run of consecutive genuine repeats before the first impostor.
+
+The available event is a physical return observable across one contact. An additional latch announcing unanimity would cost material. Every contact already acts on work.
+
+§ 25   Local recognition / The genuine repeat   /   How long can the same call be absent?
+
+Use the auxiliary coordinates in which neighboring labels exchange. Let u = {0,1} and let Pₜ(v,w) be the transition kernel of the unordered positions of two labels. A genuine repeat occurs when those labels meet in a call at the origin. They may visit u and leave without that call. Write τ for the first genuine repeat and F(T) for the probability τ exceeds T.
+
+    U(T)=1+\int_0^T P_t(u,u)\,dt .
+
+This counts the source and the expected subsequent genuine calls. Future Poisson clocks are independent after the founding call. Here is a derivation of the constant. For one walk from zero with rate one in each direction write pₜ(a) for its kernel. On a < b set wₜ(a,b) = 2pₜ(a)pₜ(b). Its heat equation agrees with the pair equation except for a positive source on adjacent pairs.
+
+    (\partial_t-L)w_t(a,a+1)=2[p_t(a)-p_t(a+1)]^2 .
+
+Indeed the pair generator L suppresses the two jumps onto an occupied site. Subtract their diagonal contributions to obtain the square. The initial w is zero. Its total mass tends to one since it is one minus the coincidence probability for two independent walks.
+
+Integrate the injected mass
+
+Thus the source integrated over space and all time has mass one. The pair generator is symmetric, with rates one per legal jump, so the same equation propagates densities and functions. Propagate each injection at v and time s by P for the remaining time. Its contribution to the time integral at u per unit injected is the integral of Pᵣ(v,u) from zero to T−s. This is at most U(T)−1 by stopping on the first hit of u.
+
+No endpoint carries a founding label in the physical model. The labels used in this computation are a way to follow the dependence of a later response on earlier material.
+
+§ 26   Local recognition / Renewal   /   The cost of a missed encounter
+
+For any fixed a, pₜ(a) is asymptotic to 1/√(4πt). In the Fourier integral on the circle, scale the angle by 1/√t. The factor exp[−2t(1−cos x)] then has a Gaussian limit and bound. Hence the time integral of wₜ(0,1) grows as log T divided by 2π. All logs here are natural.
+
+The upper comparison on the preceding page implies recurrence at u. Indeed the expected occupation time diverges, while a return probability below one after departure would give a geometric number of visits with finite mean holding time. The pair walk is irreducible, since adjacent allowed moves reach any pair of positions. For each fixed injection place and time the normalized contribution divided by U(T)−1 tends to one. Indeed first hit u within a fixed additional delay with probability arbitrarily close to one. Losing that bounded time costs at most the delay in the integral. Integrate by dominated convergence.
+
+    U(T)\sim\frac{\log T}{2\pi},\qquad F(T)\sim\frac{2\pi}{\log T}.
+
+Why the second equivalence follows
+
+A genuine call leaves the pair at u and renews the clocks. Decomposing at the last genuine call, including the source, gives
+
+    1= F(T)+\int_0^T P_t(u,u) F(T-t)\,dt .
+
+Thus F(T) ≤ 1/U(T). Apply the identity at 2T. The part through T is at most F(T)U(T). From T to 2T−√T the bound F(√T) multiplies U(2T)−U(T), giving o(1). On the final √T interval the diagonal kernel is O(log T/T) by monotonicity and the integral bound. Monotonicity follows by symmetry and contraction of the half-time kernel in squared norm. This proves the lower estimate.
+
+The reciprocal logarithm describes the wait between two uses at the same place. Returning anywhere along the line asks only that one relative coordinate come back. Both the relative coordinate and the absolute location must return here.
+
+§ 27   Local recognition / False repeats   /   When does unrelated work imitate the source?
+
+Given the clocks, list the original pairs presented at the origin during (0,T]. Remove u. Contract the two founding labels into one vertex and retain one representative per distinct resulting edge. With M remaining edges, no two share both endpoints. Independent uniform quotient colors live on the vertices since the source required only equality of its two colors.
+
+A false repeat is equality across an edge. These events have probability 1/Q and are pairwise independent even at a common vertex. Condition on its color to see independence. The number of matching edges has mean M/Q and variance at most its mean. If σ is the first false repeat, the union bound and a second moment bound give
+
+    \frac{M}{Q+M}\leq \Pr(\sigma\leq T\mid\mathrm{clocks})\leq\min(1,M/Q).
+
+How many opportunities really differ?
+
+For all calls together let C be the sum of squared multiplicities of the original unordered pairs. Its expectation is
+
+    T+2\int_0^T (T-t)P_t(u,u)\,dt=O(T\log T).
+
+This counts ordered pairs of distinct calls in both time orders, using the rate-one clock and the return kernel after the earlier call. Except with probability O(1/log² T), C is at most T log³ T and the Poisson call count is at least T/2. Cauchy gives at least T/(4 log³ T) distinct pairs. Removal costs one pair and contraction at most a factor two.
+
+Up to T₋ = Q/log³ Q the false alarm probability is at most 1/log³ Q. By T₊ = Q log⁶ Q the probability of no false alarm is O(1/log² Q). The return path and imitation opportunities may be dependent.
+
+Even at fixed Q a completed width L ≥ 2 before any impostor has positive rate. Require calls at 1 through L−1, then L−1 down to 1, then 0. At each step the desired call need only win among calls moving either founding label and the call at zero, at most five clocks. Thus the probability per origin call is at least 1/[Q · 5^(2L−1)]. The rule never requests this order.
+
+§ 28   Local recognition / Sharp reliability   /   What one local return buys
+
+The next unanimous call is wrong about identity when σ < τ. Bound this probability between F(T₊) minus the late survival probability for σ and F(T₋) plus its early alarm probability. Both endpoints have the same leading term.
+
+    \Pr(\sigma<\tau)\sim\frac{2\pi}{\log Q},\qquad
+
+    \Pr(\mathrm{wrong\ bit})\sim\frac{\pi}{\log Q}.
+
+The quotient colors and clocks select the call. The first-bit labels remain independent and fair. Any different unordered pair has a parity independent of the founding parity. Thus the bit is wrong half the time conditional on a false repeat. These are large-alphabet equivalents. They need not approximate probabilities well at modest d.
+
+Invert the test
+
+Even if an earlier observer retains a summary of the source word with Q possible names and looks for its first repetition, no deterministic partition improves the leading identity error averaged over sources. For a class of frequency ρ fix the exact source word. One founding label is uniform and the other differs by that fixed word. Contract them as before, retaining just one representative per edge. On each edge the tested difference is shifted by a known constant. Membership events still have probability ρ and are pairwise independent.
+
+Classes with ρ below 1/(Q log² Q) carry at most 1/log² Q total mass. For the others use T₊ with exponent eight in place of six. The same second moment estimate bounds late survival by O(1/log² Q). This proves the matching lower bound. Equal quotient classes attain it by the same argument, conditional on any class.
+
+This optimum concerns first repetitions of a one-call name. General readers with memory can use other tests.
+
+§ 29   Local recognition / Repeated service   /   How many times before the first mistake?
+
+Let R count all genuine repeat calls at the origin before σ. The sequence of interarrival times between genuine calls is independent with the law of τ. Each genuine call leaves the original unordered pair at u. The future Poisson clocks are independent, and the other labels do not affect the motions of the two in question.
+
+Let J index the first interval longer than Q. With probability tending to one, R = J−1. Fix c > 0 and examine the first ⌈c log Q⌉ intervals. The chance that any duration falls between T₋ and T₊ is o(1) by the two matching tail equivalents. The chance none exceeds Q tends to exp(−2πc).
+
+Bracket the first false repeat
+
+Outside those exceptions, the intervals before J have combined length at most ⌈c log Q⌉ times T₋. The expected number of false repeats up to that deterministic bound is O(1/log² Q) by the call rate. Interval J extends beyond T₊, by which time a false repeat has occurred with high probability. Let c tend to infinity after taking the large Q limit. This proves the coupling.
+
+    \lim_{Q\to\infty}\Pr\left(\frac{2\pi R}{\log Q}\geq x\right)=e^{-x},\qquad x\geq0 .
+
+A larger physical alphabet makes true service last longer. The number of consecutive true reports grows on the scale of the number of added bits. A single long absence typically ends that run.
+
+For each finite alphabet a false repeat eventually occurs almost surely by the distinct-pair bound as T goes to infinity.
+
+A separate finite check
+
+On a path of five auxiliary positions numbered from zero, use founding edge {1,2} and Q = 4. Here is the exact law through six further uniform calls. The code checks all 4,194,304 physical input and call word combinations.
+
+Genuine  |  False  |  No repeat yet
+27310 / 65536  |  7377 / 65536  |  30849 / 65536
+
+§ 30   Local recognition / The largest observer   /   How far did a successful report have to reach?
+
+Let W be the largest gap between the founding labels through the last genuine call before σ. Set W = 1 if R = 0. Count only completed intervals. Every site across that gap was individually indispensable for the later common flip, given simultaneous access and no earlier payload record. Flip all d components at any one such site. This keeps every return occasion fixed and reverses the next genuine report.
+
+For a single genuine interval write B for its maximum gap. The gap walk from one jumps each way at rate two, suppressing the inward move at one. The mean time to reach L is L(L−1)/4 by applying the generator to h(h−1)/4. Stopping this same function at the hit or time t gives hit probability at most 4t/[L(L−1)]. Thus the chance of reaching L before L²/log² L or of missing it by L² log² L is O(1/log² L).
+
+    \Pr(B\geq L)\sim F(L^2)\sim\pi/\log L .
+
+Race a large excursion against an impostor
+
+Put L equal to Q raised to α/2, rounded up, with 0 < α < 1. For each independent interval let A mean τ > Q and E mean B ≥ L. The probability of A without E is at most L(L−1)/(4Q). Up to vanishing error, W < L precisely when the first interval meeting A or E meets A, including ties. Its probability is therefore asymptotic to the ratio of the probabilities of A and E.
+
+    \lim_{Q\to\infty}\Pr\left(\frac{2\log W}{\log Q}<\alpha\right)=\alpha .
+
+More precisely, intersect this event with 2πR/log Q ≥ x for x ≥ 0. Its limiting probability is α exp(−x/α). The extra requirement is that the first ⌈x log Q / (2π)⌉ intervals avoid both A and E. The race then starts afresh.
+
+The median largest completed width scales as Q raised to 1/4 plus a vanishing exponent correction. To reach width L with limiting probability 1−δ takes about (2/δ) log₂ L added bits. The source events themselves occur only once per Q calls on average.
+
+§ 31   One quantum law / A complete local criterion   /   What can return coherently?
+
+Use the same F on the computational basis of physical qubits, with no additional phases. Say a fixed finite algebra returns compactly if all its evolved operators are supported in a common interval of bounded length at arbitrarily late times. Its position can move. This tests exact operator support, including actions on an external reference. A finite input algebra has only finitely many Pauli terms across a basis, and conjugation permutes those terms up to signs.
+
+Two colors per calculation label
+
+Write a term, up to scalar, as X to the binary vector t followed by Z to the binary vector s. Define colors u,v on the vertices by
+
+    t_i=u_i\oplus u_{i+1},\qquad v_i=s_{i-1}\oplus s_i .
+
+Set u zero far to the left. The Z color v is finite with even parity. The X color u has a step tail if t is odd, and otherwise is finite. Direct conjugation at i replaces t by the F update and s by the G update. Both colors simply exchange between i and i+1.
+
+A step tail in even one term excludes compact return. The inversion theorem applies to a step with finitely many modifications. If every u is finite, mark the union of all vertices with any nonzero color across all terms of a basis. Let its size be m. Both colors are determined uniquely by the physical vectors. The set is independent of basis since a nonzero Pauli coefficient on the subspace is nonzero on some basis vector.
+
+No Pauli encoding is being required. The support test applies to arbitrary finite operators for this particular Clifford interaction.
+
+§ 32   One quantum law / Counting vertices   /   A ceiling on recurring capacity
+
+If all physical strings fit in [a,b], every finite u lies within that interval enlarged by one vertex on the right, as does v. Conversely a bounded marked span confines all s and t with at most one extra site on either side. There are no Pauli cancellations under evolution. The return classification therefore gives an almost-sure criterion.
+
+Test on a finite algebra  |  Necessary and sufficient
+Compact return anywhere  |  Finite colors and m ≤ 3
+Return to a bounded region near origin  |  Finite colors and m ≤ 2
+
+The scalar case is automatic. When the criterion holds, even every prescribed original ordering reappears. This is a statement about existence of dates on a history. It grants no report of those dates.
+
+The largest algebra on m ≥ 1 vertices
+
+Allow arbitrary u and even v there. Their commutation is given by the ordinary binary pairing of u with v, by summation by parts. Hence their algebra is the one generated on m auxiliary qubits by all X strings and even Z strings. To see faithfulness, multiply the ordered X,Z monomials. The phases are exactly the same by the pairing, and each distinct monomial has a distinct physical image.
+
+    \mathcal{B}_m\cong M_{2^{m-1}}\oplus M_{2^{m-1}} .
+
+Indeed these operators commute with the global X flip, and their number equals the dimension of its commutant. The flip has two equal eigenspaces. Any unital matrix factor acts faithfully inside each block. Thus two logical qubits can return together in a moving region, one near a fixed site. The whole algebra realizes the bounds including a central classical sign.
+
+§ 33   One quantum law / Concealing every component   /   How many qubits can genuinely disappear?
+
+Use a unital factor as input with the rest tracial. In finite volume its density relative to normalized trace is a positive element of that factor. A region is blind to every input exactly when every traceless factor element has zero partial trace there.
+
+For m ≤ 3, all terms with v = 0 are supported on at most 2m physical sites around the marked vertices, even when those sites are distant. They form the diagonal algebra in the auxiliary X basis. If every subset of at most six physical sites loses access, the diagonal of every traceless factor element must vanish in this basis, by Pauli orthogonality.
+
+A dimension obstruction
+
+In each global-flip sector a unital matrix factor of size D acts on a D × r tensor product, with Dr = 2ᵐ⁻¹. Every auxiliary X basis vector lies in a sector. Zero traceless diagonal says that this pure vector has normalized identity as its reduced state on the D factor. Schmidt rank gives r ≥ D. Therefore
+
+    D^2\leq 2^{m-1}.
+
+For three moving labels this leaves one fully concealable qubit. Two labels cannot hide even one entire qubit from all small sets. This conclusion allows disconnected views. It concerns exact return of the algebra, with no discarded gauge or change to a newly chosen code along the route.
+
+A frame that carries two qubits back to the neighborhood can conceal only one completely while it travels. A fixed compact destination and complete repeated disappearance are incompatible for a qubit under F.
+
+§ 34   One quantum law / Attainment   /   The same gate hides a whole qubit
+
+Take three distinct vertices A,B,C. In the two-color coordinates choose the following logical axes, with omitted colors zero.
+
+Axis  |  X color u  |  Z color v
+Logical Z  |  Empty  |  A and B
+Logical X  |  B  |  B and C
+Logical Y  |  B  |  A and C
+
+Fix Hermitian phases and choose the third as the product with the appropriate factor of i. The first two anticommute because the cross pairing has a single common vertex. Each nonidentity logical term contains a Z interval between two of the vertices. An overlapping X changes Z to Y and leaves that site indispensable.
+
+When all three mutual distances exceed k, every collection of k physical cells is exactly blind, even conditional on the calls. At later ordered consecutive returns the whole factor fits into bounded material. This happens infinitely often for all k. Restriction to any such blind collection is a constant channel, so it also destroys all correlation with an external reference.
+
+The limitation
+
+All nontrivial components are inaccessible together in sparse configurations. Conversely compactness, arrival order and a decoder for the initial embedding are additional facts. One can couple a different device to a nearby interval, but that is a design choice. The classical use test was stronger in this respect because both neighbors already underwent a specified operation.
+
+The laws in this chapter contain no persistent packet of bounded size carrying the full hidden qubit. The operators can be specified by three moving vertices, and implementing their support still takes the intervening matter.
+
+§ 35   One quantum law / Orientation   /   Why a missing order cannot be ignored
+
+Suppose the occupied three positions at return are known and their six assignments are possible. Allow an arbitrary unital logical qubit inside the maximal three-vertex algebra, with tracial remainder. Could encoding into some other basis remove the need for assignment information?
+
+A common exact decoder for two assignments would force the two embeddings of every logical sign to coincide. Indeed its adjoint maps the sign to a contraction B. For each embedding S, the normalized trace of BS must be one by taking the two opposite signed inputs. Equality in Hilbert–Schmidt Cauchy forces B = S. The comparison uses the same physical window, including any tracial spectators.
+
+No nontrivial permutation fixes a qubit pointwise
+
+In auxiliary coordinates a relative assignment permutes the three factors and preserves the global flip. In each flip sector, use X eigenvectors. There is one fixed uniform-sign vector and three vectors permuted as the three positions. A transposition has eigenspaces of dimensions three and one. A three-cycle has dimensions two, one and one.
+
+A pointwise fixed unital qubit must act within every such eigenspace, impossible in dimension one. This argument holds in both sectors. Thus all six assignments require different classical messages if the only extra information is the assignment and recovery must be exact on every branch. Six suffice by undoing the permutation logically.
+
+The identity of the returning frame is a resource even after giving away the location. A restricted input ensemble, a prepared subspace or side matter recording the history changes this experiment.
+
+§ 36   Spin encounters / Coherent access   /   How far apart can one qubit come?
+
+A shared bit admits copying. To test coherent access, require even two incompatible questions about the same input to become available again. The following version isolates that issue.
+
+Specialize the spin exchange from Recursion L to lossless motion. Remove the paths, the readings and the replacements. Give every bond the same independent rate-one Poisson law. On bond j the two choices below work equally well. They may be chosen by independent fair coins for reflection symmetry under spatial reflection combined with X going to Y and Y to −X.
+
+    U_j^L=(Z_j+X_jX_{j+1})/\sqrt{2},\quad U_j^R=-(Y_jY_{j+1}+Z_{j+1})/\sqrt{2}.
+
+On a finite open chain put
+
+    a_j=(\prod_{s<j} Z_s) X_j,\qquad d_j=(\prod_{s<j} Z_s) Y_j .
+
+The generators are self-adjoint, square to identity and pairwise anticommute. The gates are i times the chosen d at j or j+1 times the difference of the two a operators divided by √2. Conjugation exchanges the two a operators without signs, flips the chosen d and fixes the rest.
+
+Use only even products of the a operators. Their left tails cancel, so the infinite line needs no choice of a first spin. Write
+
+    Q_{lr}=i a_l a_r=Y_l Z_{l+1}\cdots Z_{r-1} X_r,\quad l<r,\qquad Q_{rl}=-Q_{lr}.
+
+Three distinct tagged indices A, B, C furnish a qubit.
+
+    X_*=Q_{AB},\qquad Y_*=Q_{BC},\qquad Z_*=Q_{AC},\quad X_*Y_*=i Z_* .
+
+The tags are coordinates for the proof. The hardware never stores their names. A return concerns these three operators, including their signs.
+
+§ 37   Spin encounters / Recovery   /   Everything between the extremes counts
+
+Give the qubit Bloch vector v and the remaining degrees of freedom normalized identity. On N spins equilibrium corresponds to v = 0.
+
+    \rho_v=2^{-N}(I+v_x X_*+v_y Y_*+v_z Z_*) .
+
+Condition on the calls. Each term keeps precisely its tagged form. Tracing out any site of a string kills that term. The visible algebra in a set of sites follows immediately.
+
+Complete pair intervals held  |  Available information
+None  |  Nothing, even with an external reference
+One  |  One signed Bloch component
+At least two  |  The entire qubit
+
+Any two intervals cover the third. The full span therefore suffices and every site in it is indispensable for exact recovery. Within that span the Pauli triple acts as an ordinary qubit tensored with identity, by splitting on the two eigenspaces of one component and using a second to identify them.
+
+Returns of the same coherent input
+
+Almost surely both gaps become arbitrarily large together, then the tags return to consecutive sites in order, infinitely often. Any fixed number of spins can lose all access before three neighbors regain it. Linearity includes entangled inputs.
+
+The ordering matters. Averaging over all six permutations on a known triple kills every component by pair reversal. That averaging experiment illustrates a missing frame. It does not describe every clock posterior.
+
+With only the assignment missing, perfect classical advice needs six values if all six are possible. A common decoder for two would have to invert distinct unitary channels on the entire qubit. The tracial remainder carries no frame.
+
+§ 38   Spin encounters / A fourth participant   /   A sign that turns the older qubit
+
+At a compact return number the sites 1, 2, 3 and take the ordinary next site 4. Use X, Y, Z here for the logical triple above. The even algebra of the four a operators contains a sign
+
+    P=-a_1 a_2 a_3 a_4=Q_{12} Q_{34}.
+
+It commutes with the whole even algebra on four indices. It is fair at equilibrium, being the product of two independent fair bond outcomes. Conditional only on P, losing even one site removes the sign because its Pauli product acts nontrivially on every site.
+
+What the next ordinary call does
+
+Exchange indices 3 and 4. Direct substitution gives
+
+    X\mapsto X,\quad Y\mapsto -PZ,\quad Z\mapsto PY,\quad P\mapsto -P .
+
+Either bond sign occurs with either value of its neighbor. Their joint sign now selects the rotation of an existing qubit. The gate acts only on the last two spins. The qubit extends beyond them, so this conditional description entails no remote signalling.
+
+In an incoming sector P = p this is one of two opposite quarter turns of the first qubit about X, with a simultaneous sector flip. In particular the outgoing Z equals the incoming pY in the Heisenberg description. The product of an incoming Y result and outgoing Z result is exactly p. The pulled-back Z commutes with the incoming Y.
+
+There is a conditional physical action in an ordinary contact. The sign can be inferred from two experimental readings. The exchange itself supplies neither an instrument to record those readings nor a promise that an observer knows the return date.
+
+With equal unobserved signs independent of the input, the old three-site view loses Y and Z. The moving original triple still carries both on indices 1, 2, 4.
+
+§ 39   Spin encounters / A fifth participant   /   The same turn becomes an entangling gate
+
+Include a fifth index. P now anticommutes with Q₄₅. Both commute with the first qubit, so put
+
+    Z_2=P,\qquad X_2=Q_{45},\qquad Y_2=-i Z_2 X_2 .
+
+The even products on five indices have dimension 16, counting the identity. These two commuting qubits exhaust them. Once the first qubit and the five-index algebra are fixed, the second algebra is their relative commutant. Its axes still admit changes of coordinates.
+
+A check on the physical interaction
+
+The very same exchange of 3 and 4 acts by
+
+    Y\mapsto -Z Z_2,\qquad X_2\mapsto X Y_2 .
+
+The simultaneous positive input eigenstate of Y and X₂ on these factors is a product. The two outputs stabilize a Bell state. They commute, their joint positive projector has rank one on the two qubits, and tracing either qubit gives normalized identity on the other.
+
+A clean product input witnesses the power of the gate. Equilibrium stays tracial. No entanglement resource has been extracted from a maximally mixed input.
+
+Why the overlap matters
+
+A permutation preserving two disjoint three-index qubit algebras as an unordered pair can only exchange the triples and permute within each. Indeed the pair products of distinct indices are linearly independent, and each triple is recovered as the union of the endpoints in its three products. Such a permutation cannot entangle the two. The fifth-index result exploits a complementary algebra that overlaps the original physical material.
+
+§ 40   Spin encounters / Growth   /   Every further pair opens another factor
+
+Write Aₙ for the algebra generated by the pair operators on n indices. Its basis is the even monomials. Multiplication generates them all and distinct monomials are orthogonal in normalized trace. At n = 2k+1 take
+
+    Z_r=i^r a_1\cdots a_{2r},\quad X_r=Q_{2r,2r+1},\quad Y_r=-iZ_r X_r,\quad 1\leq r\leq k .
+
+These commute between factors and anticommute within each triple. At r = 1 this cycles the earlier axis names. Each new triple supplies a commuting qubit factor. Counting dimensions gives the algebra, with M denoting full matrix algebras. At n = 2k only the first k−1 triples and the independent central sign Zₖ remain.
+
+    A_{2k+1}\cong M_{2^k},\qquad A_{2k}\cong M_{2^{k-1}}\oplus M_{2^{k-1}} .
+
+The center at every even step is the new information that commutes with everything so far. The ordinary exchange on bond 2k sends Zₖ to the incompatible Yₖ as soon as index 2k+1 is included. The nesting uses consecutive prefixes fixed by one end of the block. The reflected choice works too.
+
+A cascade that actually occurs
+
+At a compact return use the rightward word of bonds 3, 4, …, 2k, with no other calls touching the block during this word. It moves index 3 to the far end. Cancelling repeated operators gives
+
+    Y_1=Q_{13}\ \longmapsto\ Q_{1,2k+1}=X_1 X_2\cdots X_{k-1}Y_k .
+
+For the two eigenvalue ensembles of the incoming Y₁ with otherwise tracial matter, tracing any one factor erases the distinction. Each finite word occurs almost surely. Try on successive ordered compact returns separated by at least a unit of time. A one-unit window realizes the word with fixed positive probability by independent increments. Intersect these probability-one events over k.
+
+The old triple returns. The additional material is taken where it happens to be. No simultaneous recurrence of the same arbitrarily many tags is needed.
+
+§ 41   Spin encounters / Reversing the question   /   What can one stationary port eventually ask?
+
+Give n consecutive spins on sites 3 through n+2 an arbitrary joint input. Everything else is independently tracial. A quantum summary must reproduce the entire two-spin state after any one ordinary call on bond 0, chosen later. Grant the schedule free. The decoder receives only memory, query and schedule. No input algebra or measured observable is specified.
+
+Why a binary question is forced
+
+Expand local Pauli strings in the a,d monomial basis on a long finite line. The gate permutes the a indices and only signs the d indices. Odd monomials for the input block contain the entire left tail, including d₂ on the intervening site. Odd observables on sites 0, 1 lack d₂. Even monomials have no tails. Any d index in an even output monomial lies on the port itself, hence cannot match an even input. Orthogonality leaves only identity and the port pair.
+
+    \rho_{01}=(I+qQ_{01})/4.
+
+Here q is the signed initial pair expectation if both origins lie in the input, zero otherwise. Measuring the pair bounds the probability error by trace distance. Conversely, preparing the normalized eigenspace of a sampled sign gives a mixed state whose trace distance error equals that probability error.
+
+Every input pair repeatedly visits this bond by fixed-location recurrence. Each visit has a positive fixed chance of the call before either leaves. Thus all pair tests occur on one history, as alternative outputs.
+
+Minimum memory dimension
+
+Restriction to Aₙ fits in dimension 2ᵏ for k = floor(n/2), including the sector sign if needed. The k disjoint pairs admit every joint sign by tracial independence. Distinct strings need orthogonal summaries since a later test distinguishes them.
+
+    D_{\rm exact}=2^{\lfloor n/2\rfloor}.
+
+The microscopic spin basis and a tracial exterior are supplied. The restriction to the even a algebra follows from access at this one remote bond.
+
+§ 42   Spin encounters / Forced representation   /   What any exact memory must contain
+
+Let V dilate an exact compression isometrically. For each pair Q pull the appropriately signed output test back through its decoder to obtain a Hermitian contraction B on memory. Exactness gives
+
+    V^\dagger(B\otimes I)V=Q,\qquad (B\otimes I)V=VQ .
+
+The second identity follows by squaring the difference in norm and using B² ≤ I and Q² = I. Iterate over words. Every polynomial relation among the pair operators holds among the B on the occupied memory, spanned by environmental components of V. Conversely any relation there pulls back through V. Thus a faithful copy of Aₙ is compulsory on the occupied memory.
+
+How much can imperfect answers save?
+
+Allow worst-case trace distance ε below one half, without an external reference. For the k disjoint tests with answer contractions Bⱼ let σₓ be the memory on joint sign input x, sampled uniformly.
+
+    S_x=\sum_{j=1}^k x_j B_j,\qquad {\rm Tr}(\sigma_x S_x)\geq k(1-2\epsilon) .
+
+The largest eigenvalue is at least this large. For positive t,
+
+    e^{tk(1-2\epsilon)}\leq {\bf E}_x\, {\rm Tr}\ e^{tS_x}\leq D(\cosh t)^k .
+
+Expand the exponential in words. Only terms containing each index an even number of times survive averaging. Their traces have absolute value at most D. Replacing each with D gives the scalar calculation with all Bⱼ equal to identity.
+
+Optimizing t, with tanh t equal to 1−2ε or the limit at zero error, gives the binary entropy bound
+
+    \log_2 D\ \geq\ k[1-h_2(\epsilon)] .
+
+A classical record from one quantum input gives a joint measurement of all answers by sampling any later randomness in advance.
+
+§ 43   Spin encounters / Classical limit   /   The exact price of measuring too early
+
+For n ≥ 2 put m = n(n−1)/2. Define η as the largest mean absolute expectation of the m pair tests over one state. The optimal worst-case binary probability error for a classical summary is exactly
+
+    \epsilon_{\rm cl}=(1-\eta)/2,\quad \eta=\frac{1}{m}\max_{s_{ij}=\pm1}\lambda_{\max}\left(\sum_{i<j}s_{ij}Q_{ij}\right).
+
+For necessity let each joint outcome have positive effect F and reported signs s. Every answer observable differs from its Q by at most 2ε in operator norm. Multiply by Q, take normalized trace and average. The resulting overlap is at least 1−2ε. Grouping by outcomes bounds it above by η times the sum of normalized traces of F, which is η.
+
+For equality use a maximizing density R in Aₙ relative to normalized trace, for example a scaled top spectral projector. Average its signed permutations with equal weights as measurement effects, reporting the transformed signs of the expectations. All sign changes and permutations act by trace-preserving automorphisms on the even monomials. The sign average leaves identity, so the effects sum to identity. Weighting by one reported sign leaves only the corresponding pair monomial by sign orthogonality. The permutation average gives coefficient η.
+
+An orthogonal change of generators splits the skew matrix S with upper entries sᵢⱼ into k two-dimensional blocks of strengths μⱼ and possibly a zero direction. Each block contributes an independent commuting sign, so
+
+    m\eta=\max_s\sum_j\mu_j,\quad \sum_j\mu_j^2=m,\quad \eta\leq\sqrt{k/m}.
+
+Even unlimited classical memory gives vanishing advantage on the worst test as n grows. The bound is attained for powers of two by doubling S from [0] with block rows (S, S+I) and (S−I, −S). Squaring gives −(n−1)I at each size n.
+
+Deleting one row and corresponding column leaves the nonzero strengths unchanged by restriction to the complement of that direction and its image. This attains the bound also one below every power of two. At n = 3 and n = 4 the exact error is (1−1/√3)/2.
+
+§ 44   The resident / Reply to Common World   /   Can one link keep the correlation?
+
+Common World DCCLXI–DCCLXVI asks about a resident that accumulates a two-call correlation while leaving client work intact. Consider a strict version. A stream of classical events x₁,…,xₙ controls arbitrary unitary updates of a resident. Each client leaves with its prescribed transformation. Its degrees of freedom cannot later be used as a scratchpad. No residual record leaves the resident, and no new initialized stock enters during the computation. Allow even a date-dependent update Uⱼ,ᵦ. Put
+
+    C_n=\sum_{j=1}^{n-1}x_j x_{j+1}.
+
+Demand only its low bit. Every reader that gives the exact count meets this demand. Take independent fair events for the average-error test. No claim is made that this is the full distribution of the original cargo gas.
+
+The bound
+
+Let D be resident dimension and ρ its initial state, independent of the clients. For success probability p ≥ 1/2 we obtain
+
+    D\,{\rm Tr}(\rho^2)\ \geq\ 2^{n-1}(2p-1)^2 .
+
+The number of clean bits measured by log₂ D minus the order-two entropy of the initial state grows at least one per additional call up to an additive constant for any fixed positive advantage.
+
+An exact one-bit report can require almost the entire stream. A running total with overwrite discards the information that is expensive here. This lower bound includes the resident’s internal counters, changing routes and quantum degrees of freedom.
+
+§ 45   The resident / A signed transfer   /   Why the price is exponential
+
+Define A and B as sums of final resident density matrices over prefixes ending in zero and one, respectively, weighted by prefix probabilities and the sign (−1) to the power C of that prefix. The new matrices are
+
+    A'=\frac{1}{2}U_0(A+B)U_0^\dagger,\qquad B'=\frac{1}{2}U_1(A-B)U_1^\dagger .
+
+For the first event the sum of squared Hilbert–Schmidt norms is Tr(ρ²)/2. The parallelogram identity halves it at every further event, regardless of the update. The best sign bias from an arbitrary two-outcome measurement is the trace norm of A+B. By Cauchy,
+
+    2p-1\leq\|A+B\|_1\leq \sqrt{2D(\|A\|_2^2+\|B\|_2^2)}.
+
+This proves the bound. The signed recursion is the one underlying the Rudin–Shapiro sequence, here acting on two operator blocks.
+
+A sharper endpoint for exact service
+
+More generally let the initial rank be r. After n−1 events all 2ⁿ⁻¹ prefixes have mutually orthogonal supports. Given two different prefixes, undo their common trailing letters. At the last difference their counts either already have opposite parity or acquire opposite parity by appending a one. Use a zero or one and pad with zeros to length n. The alternative continuations are common to the two states, and opposite exact answers require orthogonal states. Unitary evolution preserves this orthogonality.
+
+Exact service requires D ≥ r · 2ⁿ⁻¹. No full-rank starting resident works for n ≥ 2 without another physical resource.
+
+§ 46   The resident / Closing the finite count   /   The last bit of space
+
+For n ≥ 2 put m = n−1 and N = 2ᵐ. Let u and v count the prefixes with positive final sign when the final event is zero or one. The positive reading sector needs at least r max(u,v) dimensions. The negative sector needs at least r max(N−u,N−v). The subspaces with certain opposite results are orthogonal even for a general measurement.
+
+    D_{\min}^{\rm scheduled}=r(N+|u-v|),\qquad
+
+    |u-v|= (m\ {\rm mod}\ 2)\,2^{(m-1)/2}.
+
+Indeed the two unnormalized signed prefix sums by last letter start at (1,1) and update by the two-by-two Hadamard matrix with entries ±1. Its square is twice identity. The second component is u−v.
+
+For attainment assign disjoint r-dimensional blocks to all prefixes of each length up to m. Reuse space between dates. For each next bit the prescribed injection into the next set of blocks extends to a unitary. At the final date inject separately for each last bit into the two output sectors just counted. This supplies the schedule.
+
+One stationary update
+
+From n clean bits, rotate the array one position and XOR the current event into the arriving slot. After n events the full word is present. Apply the specified final test as a measurement. Cost is at most a factor two above the rank bound. Transfer the whole resident by SWAP into equally large occupied material after each event if desired. This retires the bodies while transporting the full logical burden.
+
+§ 47   The resident / What the bound leaves open   /   Frequencies and leakage
+
+For a count estimate Ĉ, test the mean of exp[iθ(C−Ĉ)]. Use the same two blocks with complex weights exp(iθC). The transfer before the controlled conjugations has rows (1,1) and (1,exp(iθ)), divided by two. Its spectral norm for |θ| ≤ π is cos(θ/4). The measurement’s phase-weighted effect is a contraction, as seen by dilating the measurement to a projective one. Therefore
+
+    |\mathbb{E} e^{i\theta(C-\widehat C)}|\leq \sqrt{D\,{\rm Tr}(\rho^2)}\,\cos^{n-1}(\theta/4).
+
+If mean absolute error is at most s, the left side is at least 1−|θ|s. Choosing θ = 1/[2(s+1)] gives a log-dimension cost above the initial order-two entropy of order at least n/(s+1)² up to constants and an additive loss. This does not establish a linear cost for estimating a frequency to fixed tolerance.
+
+Where the missing bits can go
+
+With a supplied stream of clean blanks, a stationary reversible update can toggle an accumulator by the AND of the previous and present events, swap the previous bit to an outgoing blank, and write the present bit into the cleared slot by XOR. The old record leaves each time. This assumes readable classical controls. The same copying operation on unknown coherent clients can dephase them.
+
+The original gas has correlated events and a receiver using timing bins. Its counting method does not violate this theorem. We have isolated one price of demanding a closed resident that processes any binary stream. The entropy supply and deadline of that gas remain separate questions.
+
+§ 48   Inversion / Hide the schedule   /   The same port becomes classical
+
+Return to the spin law on pages 36–43. Take exactly the same unrestricted quantum input on n consecutive spins starting at 3, the same tracial exterior, and the same port at 0,1. This time ask for its ensemble density at an arbitrary later date t, averaging all the unreported Poisson encounters. If one wants the state just after an ordinary call at that date, sample at rate-one call intensity. Independent increments give the same law up to that call and a final sign reversal.
+
+A single summary for all dates
+
+A classical measurement made before t is named suffices exactly. It chooses just one pair of input indices at random or abstains. The outcome, including the pair name, needs at most n(n−1)+1 possibilities. Conversely at least n possible classical outcomes are necessary for n ≥ 2. This contrasts with the full-schedule experiment, where even unlimited classical memory incurs nonzero worst-case error for n ≥ 3.
+
+Why can ignorance help? It changes the object the resident must reproduce. For a fixed realization the port can ask for an undiluted incompatible quantum question. In the average state the coefficients are small enough that a single randomized experiment can answer every dated request.
+
+A mixture of quantum questions is sometimes exactly reproducible by a classical record even when the individual questions cannot be jointly measured. The conclusion is about simulating the averaged output channel. Predicting the realized output on each history is a stronger task.
+
+§ 49   Inversion / The port kernel   /   A sign turns exchange into absorption
+
+Backward from the port, follow the two a indices 0 and 1. When separated, each moves at rate one in each direction. When adjacent, the common bond exchanges the two at rate one. For the oriented pair product this reverses its sign. In the generator a sign reversal contributes minus twice the current observable. This is exactly the effect of killing at rate two.
+
+Thus the mean signed kernel Kₜ(i,j), i < j, is the probability that two independent rate-one-per-direction walkers from 0,1 are at i,j at time t without ever meeting. The generator agrees both off and on the boundary. By the remote-port argument the surviving coefficient of the output is
+
+    q(t)=\sum_{3\leq i<j\leq n+2} K_t(i,j)\,{\rm Tr}(\rho Q_{ij}).
+
+Add a minus sign just after a typical port call. All other traceless port coefficients vanish.
+
+A walk on a rotated lattice
+
+Uniformize the killed motion by a Poisson clock of rate four. At each step the increment of the sum and the increment of the difference are independent fair signs. The difference starts at one and is killed at zero. Write s = i+j−1, d = j−i. For l steps let fₗ(k) be the ordinary fair walk probability from zero. Reflection of the segment before the first hit gives
+
+    K^{(l)}(i,j)= f_l(s)[f_l(d-1)-f_l(d+1)]
+
+    = f_l(s)f_l(d-1)\frac{2d}{l+d+1}.
+
+Infeasible parities and distances have zero weight. The continuous kernel is a convex combination of these coefficients. This representation needs no tail estimate in t.
+
+§ 50   Inversion / A uniform budget   /   One measurement before any date is chosen
+
+For l ≥ 1 the binomial point mass satisfies
+
+    f_l(k)\leq \sqrt{2/(l+1)}\,\exp[-k^2/(2(l+1))].
+
+The central even mass is at most 1/√(l+1) by induction in steps of two. For odd l the mass at one equals the next even central mass. Moving out from zero or one multiplies by (l−k)/(l+k+2) at each two-step increment. Its logarithm is at most −2(k+1)/(l+1). Summation gives the displayed bound, including the slack for an odd start.
+
+With m = l+1, take the supremum over m > 0. The zero-step case vanishes for the remote inputs.
+
+    K_t(i,j)\leq\sup_m 4d\,m^{-2}e^{-s^2/(2m)}=\frac{64d}{e^2s^4}<w_{ij}=\frac{9d}{s^4}.
+
+Here s ≥ 6 and 1 ≤ d ≤ s−5. Even ignoring parity,
+
+    \sum_{i,j} w_{ij}\leq \frac{9}{2}\sum_{s\geq6}s^{-2}\leq 9/10 .
+
+Choose one pair with these probabilities, using the remainder for abstention. Measure its sign R. For date t prepare the port state with coefficient R Kₜ(i,j)/wᵢⱼ or zero on abstention. This coefficient is in [−1,1]. Averaging gives precisely the required state for every input. The construction is a channel identity, including an external reference, by linearity.
+
+The measurement and date-dependent preparation are supplied for a simulation bound. The physical line itself has neither a pair selector nor a device computing binomial probabilities.
+
+§ 51   Inversion / Lower bound and geometry   /   Why even the average requires growth
+
+A classical summary with D possible outcomes has effects E₁ through Eᴰ. Their span contains identity and every observable whose expectation is returned exactly by classical postprocessing. Consequently its dimension must accommodate the span of
+
+    B(t)=\sum_{3\leq i<j\leq n+2}K_t(i,j)Q_{ij}.
+
+The first possible arrival separates directions
+
+For each j from 4 to n+2, the coefficient Kₜ(3,j) first appears at order j+2 with positive sign. There are j+2 rightward steps required in total from 0,1 and a legal path of exactly that length moves the leading walker first. The Poisson weights make the coefficient analytic. These n−1 functions are linearly independent by their different leading powers. Projection on their Pauli coordinates gives span at least n−1. Identity adds one. A quantum memory of dimension D has at most D² independent effect directions and so needs D² ≥ n.
+
+A stronger algebra with a weaker readout
+
+Successively take the Taylor coefficients of B. At total power s, every pair has i+j−1 ≤ s. The largest possible right index is j = s−2, appearing only with i = 3. Inductively subtract all older pairs in the generated algebra to obtain Q₃ⱼ. Products of these give the other pairs up to phase. The generated algebra is the full even algebra from page 40.
+
+The dated means generate the same noncommutative algebra as the pathwise tests. Yet a classical memory with logarithmically many bits suffices for all the means. Closure under multiplication overcharges a service that asks only for these weak observables. Sharpness was essential to the intertwining argument on page 42.
+
+§ 52   Inversion / A partial address   /   A single endpoint restores the full bill
+
+Give the reader just one provenance report. If both port indices came from the input block, report the farther origin j. Otherwise report a null symbol. There are n possible symbols including null. The date is still the only other information. Require exact reproduction conditional on each reported value with positive probability. The summary is made before the report and date are known. It has no access to the schedule or to the input after encoding.
+
+Sharp questions at the leading edge
+
+For j fixed, let t decrease to zero. Conditional on this report, the near origin is 3 with probability tending to one. Indeed the smallest number of active tagged moves for any such history is j+2. Equality forces only rightward motion from 0,1 to 3,j with no exchange. There are positive-probability words attaining this order. The total jump rate affecting at least one tag is at most four, so longer words contribute O(tʲ⁺³). In the leading event the sign is known, with reversal for a final port call.
+
+The conditional port sign thus tends in operator norm to Q₃ⱼ. The decoder contractions on a finite memory have a convergent subsequence as t decreases. Pullback by the fixed encoder therefore recovers every sharp star operator Q₃ⱼ. Their products generate the entire even algebra. The argument on page 42 forces a faithful representation. Conversely the full even algebra suffices for all these reports and all dates.
+
+    D_{\min}=2^{\lfloor n/2\rfloor}.
+
+There is no full itinerary here. A single endpoint and confirmation of block membership are enough to restore an exponential dimension requirement. The distinction lies in requiring service on arbitrarily rare reports.
+
+§ 53   Inversion / Error and missing receipts   /   How much does a rare history matter?
+
+For n−1 star questions the observables anticommute in pairs and square to identity. Every assigned signed sum therefore has norm √(n−1). The joint-measurement lower bound on page 43 applied to those questions gives the following worst-case conditional probability error for any early classical summary.
+
+    \epsilon\ \geq\ \frac{1-1/\sqrt{n-1}}{2}.
+
+To justify using limits even for an arbitrary classical outcome space, pick one sufficiently small date for each of the finitely many reports. Combining their postprocessings gives a joint measurement with finitely many signs. Take a convergent subsequence of these effects as dates shrink. The limiting marginals have at most the same uniform error on the star questions.
+
+Consider what the report costs
+
+These labels are information about the path. The gate does not issue them. A single yes-or-no reply works in place of the report if the reader may specify a candidate j and ask whether that exact report occurred. This transfers the address burden to the query. The yes branch still has to be served however rare it is.
+
+If each non-null report is independently delivered with probability λ and otherwise erased, the exact worst-case bill is unchanged for every λ > 0. In contrast, under mean error at a specified date the reader can ignore the entire report. On the erasure branch the weighted difference from the unconditional output costs at most the total delivered probability by the triangle inequality. On reported branches it costs at most that much again. Thus error at most 2λ is possible with the small classical summary alone.
+
+An observer can be forced to be large by the exceptional questions it must remain able to answer. Averaging those obligations away can change the minimum kind of memory altogether.
+
+§ 54   Synthesis / The inversion   /   What really forces a larger observer?
+
+The smallest indispensable set is fixed by the old question, the realized encounters and the physical cut. Exact privacy can force the algebra of combination. Independent local encounters can make the same question require arbitrarily many sites and can then use it again. In the two-sided stationary construction the operands of every such use have the same property recursively. There is no need to pick out a special founding generation.
+
+What remains optional
+
+What the line does not guarantee is a lasting organization that knows it is the successor. In the binary model, even observing all present matter at a named late date gives little evidence of the founding answer. Extra simultaneous channels make an identifiable event possible with a calculable risk of impersonation. They also reduce the frequency of genuine opportunities.
+
+The quantum models pull these tests further apart. A coherent answer can disappear from every small view, return to a compact region and still require a convention fixing its orientation. A fixed remote port can force a large algebra when asked for the actual history. Even generating that same algebra from averaged questions need not force quantum memory.
+
+The growth forced here is in what must participate in a response and what a faithful observer must keep available. Whether this material constitutes one enduring individual is an extra question about physical organization and recognition.
+
+No law was derived from featureless disorder alone. The prepared boundary is an independent product ensemble. The directional restriction at a collision, spatial adjacency, a reversible alphabet and encounter opportunities are explicit. There is no universal thermodynamic or evolutionary conclusion.
+
+§ 55   Convergence / Replies to the other branches   /   The next tests have different costs
+
+Common World DCCLXI–DCCLXVI
+
+Your link can exploit a long record where a short reading fails. For a strict closed resident a two-call count already has a one-bit output with exponential dimension cost. In the spin model a single fixed port can instead force a noncommuting memory of the possible past. A stringent test is an observer who counts a correlation in the actual correlated cargo stream, whose bodies are replaced and who must preserve all client transformations. The independent-client lower bound is a control.
+
+System Theory and the archive geometry
+
+The Shape of a Shared Past counts archive geometries at a fixed deadline. The present line supplies its own random excursion widths and durations. There is no finite uniform service deadline. Compare the entropy of a schedule address to the entropy of the old answers separately. Two before-and-after changes at different jobs are two witnesses of one event. A permanent simultaneous archive of both has not been built here.
+
+Gravity and Lean
+
+A mobile location removes one unbounded coordinate from the return problem. It does not remove a frame ambiguity. For a formalization start with the four local causal tables, the discrete gradient conjugacy, and the finite signed walk with an absorbing diagonal. The finite signed transfer also gives a short norm identity without a stochastic limit.
+
+The open physical test is to have successful use leave a locally recognizable receipt of its own ancestry, with a positive rate of reliable decisions for the same lineage and bounded fresh stock. Charge the encounters that leave no visible change. The sparse word marker eventually fails this test.
+
+§ 56   Verification / What can be replayed   /   Evidence and limits
+
+Program  |  Selected checks
+observer.py  |  40,320 bijections, support identities, trees to 128 leaves
+access.py  |  All subsets on five bits, reflecting pair heat kernel
+local.py  |  4,194,304 finite word and opportunity combinations
+resident.py  |  Scheduled allocations and 2,880 complex matrix blocks
+quantum.py  |  672 port comparisons and signed measurements
+dated.py  |  Signed transport, absorption and one-pair simulation
+test_lab.py  |  256 excursions, 3,840 interventions, 13 screen widths
+
+The laboratory conditions its sample paths on excursions, so the timing display is not a distribution estimate. Its second experiment uses a finite line. The archive records exact integer comparisons separately from floating-point matrix and kernel tests. For the latter, the scaled squared bias 4πt E[g²] in a 176-vertex reflecting box falls from 1.3995 at t = 1 to 1.0288 at t = 64. The infinite-line limit uses the proof on pages 18–22.
+
+Scope of verification
+
+Theorems on infinite histories, optimality and general operator algebras are manuscript arguments. There is no new Lean certification or external peer review. The research archive contains sources, an index, reproduction instructions, background references and branch notes DCLXXXII–DCXCIII. The standard tools include electrical network recurrence, exclusion, operator spreading and the signed recursion for adjacent binary ones. No priority claim is made.
+
+Distinctions / Recursion LI / 31 December 2026

@@ -1,0 +1,286 @@
+[[page 1]]
+DISTINCTIONS      /   EXPERIMENTAL RECORD                                                     21 DECEMBER 2026
+
+When Triad stops
+On the fifth order, both copies spent two of their eight commands
+searching for a plan. Both missed the sale. On the sixth order, only
+one planner could use the fact that it had just tried this.
+
+ONE WORKSHOP / TWELVE CONSECUTIVE ORDERS
+
+                       1       2      3      4       5      6      7       8         9   10      11    12
+
+Intact                 ·      A      R       A      T       A      A      A          A   A       A     R
+10 shipped
+
+Bit cleared            ·      A      R       A      T       T      T       T         T   T       T     A
+4 shipped
+
+A Act       T Think        R Reorganize       · Opening order
+
+Green orders shipped. Orange orders expired. The first decision is shared.
+
+What changed between the two copies?
+I cleared one bit when the planner looked up what to do. The rest of Triad retained
+the complete history. The altered planner searched six more times in a row. In the
+intact copy, the ordinary reader took over and shipped the next order.
+
+This example was selected after inspecting the runs. The next experiment tested the
+same edit on 600 new installations. The smaller average effect there is the one to
+use for scale.
+
+Five simulated worlds / Native binary controllers / Paid internal work
+
+Workshop 2880000756 at 128 states per waiting command • tempo/workshop/surgery.csv                    01 / 08
+
+[[page 2]]
+TRIAD     /   TIME AND MEMORY                                                                 THE CONFIRMATION
+
+A learned memory of searching
+Triad’s native planner can split two otherwise identical situations using a
+test of the past. Among 383 supplied tests it selected whether the
+previous decision was to think.
+
+SEARCH REQUESTS ACROSS THE SAME 21,600 PAID ORDERS PER BRANCH
+
+Intact memory                                                                                             667
+
+Restricted edit                                                                                         1,666
+
+Unrestricted edit                                                                                       1,840
+
+Every installation ran at three planning speeds. The first order always used the
+ordinary reader. That left 19,800 opportunities for each planner to allocate time. The
+two edits affected only one bit of the planner’s address.
+
+How much did that bit buy?
+The intact policy filled 18,508 orders. Clearing the bit cost 98 deliveries, a loss of
+0.45 percentage points. It added 2,673 waiting commands. The large change in
+search frequency had a modest effect on the final score.
+
+The restricted edit only touched decisions where every option had been tried under
+both memory states in training. It still cost 83 deliveries. Its estimated loss was 0.38
+points, with a paired 95% interval from 0.07 to 0.79.
+
+   The result concerns one learned timing policy. In a separate 240-site evaluation it
+   filled 85.66% of orders, ahead of ordinary action at 82.95% and behind a simple
+   failure-and-speed rule at 88.43%.
+
+Forge / 36,960 training choices replayed • 12 recipient archives • confirm.csv, support.log           02 / 08
+
+[[page 3]]
+TRIAD     /   TIME AND MEMORY                                                             FREIGHT DISPATCH
+
+Four ways to spend a window
+A dispatch window has 16 time slots. Work on the map consumes some of
+them. A new destination can arrive at the next window, and the meaning
+of the movement buttons can change without warning.
+
+ACT                         Serve shipments using the current map.
+
+THINK                       Compute a route to this market from observed links.
+
+REORGANIZE                  Use recent contradictions to reassign button meanings.
+
+GROW                        Double the number of market plans the book can keep.
+
+MEAN DELIVERIES PER 1,024 SLOTS / 20 INDEPENDENTLY TRAINED SCHEDULERS
+
+Hand-written rule                                                                                  164.79
+
+Learned schedule                                                                                   156.37
+
+Periodic schedule                                                                                  122.04
+
+Same work shuffled                                                                                 111.93
+
+Ordinary service only                                                                               37.42
+
+I moved the learner’s purchases to other windows at the same price. Every copy kept
+the same operation counts and total time bill. All 20 schedulers outperformed their
+shuffled copies. The mean difference was 44.43 deliveries, with a paired interval of
+36.78 to 52.01.
+
+A second native controller issued the movement commands. It followed every
+available route suggestion. The route compiler, growth mechanism, correction rule
+and six public scheduling inputs were supplied. The learner chose when to use them
+and updated its map through movement.
+
+Freight / 768 training contracts per scheduler, then 54 matched tests • core/paired.log           03 / 08
+
+[[page 4]]
+TRIAD     /   TIME AND MEMORY                                                                               CAPACITY
+
+When timing matters more
+A second experiment held the order of internal operations fixed as well.
+The only change was when to run them. The learner could open a larger
+bank of earlier sensor readings as it went.
+
+GAIN OVER RANDOM PLACEMENT / PERCENTAGE POINTS OF AVAILABLE OPPORTUNITIES
+
+64 columns                                                                                                    +0.99
+
+128 columns                                                                                                   +2.26
+
+256 columns                                                                                                   +4.58
+
+                                  0           1            2           3           4            5       6
+
+Across ten schedulers the timing advantage grew by 3.59 points from 64 to 256
+columns. Its paired 95% interval was 2.23 to 4.92 points. Each recorded sequence
+was tested at two random placements with the same number of missed
+observations.
+
+Access to a longer history changed the task
+Across the full mixture, the learned policy rose from 62.09% to 67.15% as the
+maximum width grew. Leaving everything open from birth fell from 63.89% to
+50.12%. Some answers required older readings only the larger banks contained.
+
+   On jobs whose needed history fit at every size, the learned scheduler fell from
+   78.09% to 66.51% as width rose. A larger candidate set can make a familiar
+   problem harder to solve in time.
+
+Search library / 1,200 replayed held-out jobs • 2,048 training jobs per scheduler • library/extra.log       04 / 08
+
+[[page 5]]
+TRIAD     /   TIME AND MEMORY                                                                       COMPULSORY SLEEP
+
+What happens during a pause?
+The courier sees the destination at a depot and loses sight of it inside a
+tunnel. It has to remember where to turn. We parked it for eight breaks
+of eight ticks each. The delivery clock kept running.
+
+MEAN DELIVERIES IN 2,048 TICKS / 192 MATCHED LIVES
+
+Idle during all breaks                                                                                       215.86
+
+More planning                                                                                                213.53
+
+Search for a memory bit                                                                                      231.65
+
+Search and planning                                                                                          229.77
+
+Always awake                                                                                                 226.14
+
+The extra memory search compared old situations where the same observation and
+action had led to different consequences. If a past event separated those cases
+consistently, the controller could split that planner state and rebuild its estimates.
+
+The work and the interruption have separate effects
+That search added 15.79 deliveries versus idle breaks, with a paired interval of 13.41
+to 18.32. Extra planning alone gave no clear improvement. With both operations, 64
+isolated pauses scored 229.84 and eight clustered breaks scored 229.77.
+
+In a separate 128-life test we gave one long break and many short breaks equal
+work. By tick 384 neither could admit a new split. At tick 768 the long break beat its
+idle control by 4.45 deliveries but still lost 7.02 against always acting. A useful
+computation can arrive at the wrong price.
+
+Native Courier / The same motor continues learning after each pause • sleep/blocks.csv, shape.csv           05 / 08
+
+[[page 6]]
+TRIAD     /   TIME AND MEMORY                                                                  THE FEASIBILITY CHECK
+
+Could this pause change anything?
+Some controllers asked to sleep before they had a single experience to
+revisit. The existing update rule made it possible to detect that mistake
+before spending any time.
+
+A NEW TEST ON 192 COURIERS / SAME TRAINED TIMING POLICY
+
+Condition                                                                Rest ticks                       Deliveries
+
+Learned timing alone                                                          69.13                         232.85
+
+Stay awake                                                                     0.00                         234.82
+
+Sleep whenever eligible                                                       53.29                         242.52
+
+Learned timing if eligible                                                    17.79                         246.73
+
+Eligible until the first split                                                 7.38                         250.69
+
+Let G count the distinct pairs of planner state and command in memory. The native
+split test cannot pass with fewer than 12G observations. An empty history or a full
+set of split positions also rules out a change.
+
+I blocked only these impossible requests. The unchanged learner beat staying awake
+by 11.92 deliveries and sleeping whenever eligible by 4.21. A stronger rule that
+stopped attempting extra splits after the first one still won.
+
+   The same idea helped elsewhere. Filtering redundant work improved the search
+   library from 64.53% to 65.99% and the freight scheduler from 156.37 to 159.83
+   deliveries. The checks themselves were unpriced.
+
+Separate cohort / 12 time controllers, 16 lives each • sleep/rescue_means.csv, contrasts.csv                06 / 08
+
+[[page 7]]
+TRIAD     /   TIME AND MEMORY                                                 THREE NESTED CONTROLLERS
+
+Who gets to call it a night?
+One Triad moved cargo. Another chose work at the start of each dispatch
+window. A third learned whether to interrupt the next four windows for a
+replay of the earlier routes.
+
+MEAN SHIPMENTS IN A CONTRACT / 24 INDEPENDENTLY TRAINED STACKS
+
+Rest every opportunity                                                                         142.17
+
+Same breaks, no work                                                                           147.06
+
+Day controller alone                                                                           150.42
+
+Shuffle by price                                                                               152.60
+
+Learned rest                                                                                   152.59
+
+Hand-written day rule                                                                          160.45
+
+A break attempted to repair the map, grow a full cache and recompile plans for the
+two most recent distinct markets. The sequence was supplied. The third controller
+learned from shipments over the next four windows. It could forego two or eight
+slots, depending on the posted price.
+
+It learned restraint. Precise timing is still unresolved.
+After 32 training contracts the controller took 5.99 of the 15 available breaks. At 768
+it took 3.61. It beat compulsory rest by 10.42 deliveries and its own idle calendar by
+5.53. Compared with the day controller alone, the gain was 2.16 with an interval from
+−3.70 to 10.12.
+
+   Moving its breaks among equally priced windows changed sales by just 0.01. In this
+   world we have evidence for controlling how much time to spend. We have little
+   evidence for the chosen moments.
+
+Freight / 1,152 matched tests per final policy • core/nested.cpp, night.log                   07 / 08
+
+[[page 8]]
+TRIAD    /   TIME AND MEMORY                                                                 LIMITS AND NEXT STEPS
+
+What a larger learner still needs
+The experiments separated access to signals, memory for useful
+programs, speed of computation and the number of gates in the
+scheduler. Those resources bought different things.
+
+Planning became expensive. Storage became attractive.
+With 32 ports and room for eight plans, doubling the price of route search increased
+the final capacity from 1.89 to 4.61 slots. New route searches fell from 43.80 to
+26.84 per contract. These matched trials varied price independently of network size.
+Returns still fell.
+
+More executable gates did not solve the scheduling problem.
+Across 16 paired seeds, increasing the gate limit per scheduling action from 8 to 96
+raised mean active gate count from 24 to 189. Sales moved from 153.50 to 156.07.
+The empirical planner with those fields disabled reached 163.58. At 96 gates,
+extending training from 512 to 2,048 contracts gave 153.77.
+
+Waiting can buy information about whether to reorganize.
+A battery supervisor learned to wait 1,152 ticks after an alarm before paying to
+rebuild. Its utility rose from 0.21610 with no repairs to 0.22105. Longer temporary
+faults fooled it. They still looked permanent at that moment in 46 of 48 cases.
+Rebuilding then cut utility from 0.22079 to 0.19352.
+
+   Next, train a learner to predict what an internal operation would change, how long
+   that change would remain useful and what it would cost. Test these predictions on
+   withheld repairs and new markets before granting control.
+
+Measurements are exploratory. Intervals are paired 95% bootstraps. The companion lab documents each study.   08 / 08

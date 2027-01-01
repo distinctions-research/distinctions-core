@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 402" role="img" aria-labelledby="title desc">
+<title id="title">Two faults leave the same evidence</title>
+<desc id="desc">With the assignment zero to 00 and one to 11, overwriting the first one by zero or the last zero by one gives 01. Both runs admit a common answer. If it is zero the first run is wrong, and if it is one the second run is wrong.</desc>
+<rect width="1080" height="402" fill="#faf7ee"/>
+<g font-family="Liberation Sans, sans-serif" fill="#102834">
+<g font-size="17" letter-spacing="2.1" font-weight="bold">
+<text x="40" y="46">MESSAGE</text>
+<text x="214" y="46">WRITE</text>
+<text x="416" y="46">FAULT</text>
+<text x="628" y="46">SEEN</text>
+<text x="805" y="46">COMMON ANSWER</text>
+</g>
+<path d="M40 66H1040M40 324H1040" stroke="#acb7b5"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3">
+<path d="M114 135H196m121 0H562Q582 135 600 157L621 184" stroke="#137064"/>
+<path d="M114 257H196m121 0H562Q582 257 600 235L621 208" stroke="#9e431d"/>
+<path d="M186 126l10 9-10 9M608 182l13 2-1-13" stroke="#137064"/>
+<path d="M186 248l10 9-10 9M608 210l13-2-1 13" stroke="#9e431d"/>
+<path d="M724 196H749Q760 196 760 185V146Q760 135 771 135H791m-10-9 10 9-10 9M749 196Q760 196 760 207V246Q760 257 771 257H791m-10-9 10 9-10 9" stroke="#536973"/>
+</g>
+<circle cx="75" cy="135" r="32" fill="#137064"/>
+<circle cx="75" cy="257" r="32" fill="#9e431d"/>
+<g font-weight="bold" font-size="33" text-anchor="middle" fill="#fff">
+<text x="75" y="146">1</text><text x="75" y="268">0</text>
+</g>
+<g stroke-width="2" fill="#fffdf6" stroke="#67808a">
+<rect x="210" y="105" width="43" height="60" rx="6" fill="#d8ebe5" stroke="#137064"/>
+<rect x="262" y="105" width="43" height="60" rx="6"/>
+<rect x="210" y="227" width="43" height="60" rx="6"/>
+<rect x="262" y="227" width="43" height="60" rx="6" fill="#f6e0ca" stroke="#9e431d"/>
+</g>
+<rect x="628" y="157" width="88" height="78" rx="9" fill="#102834"/>
+<g font-size="36" text-anchor="middle" font-weight="bold">
+<text x="232" y="147">1</text><text x="284" y="147">1</text>
+<text x="232" y="269">0</text><text x="284" y="269">0</text>
+<text x="672" y="208" fill="white" letter-spacing="4">01</text>
+</g>
+<g font-size="22" text-anchor="middle">
+<text x="439" y="121" fill="#115c52">Reset the first bit to 0</text>
+<text x="439" y="243" fill="#8d3a18">Reset the last bit to 1</text>
+</g>
+<g font-size="23">
+<text x="812" y="143"><tspan font-weight="bold">0</tspan><tspan dx="15" fill="#115c52">First run is wrong</tspan></text>
+<text x="812" y="265"><tspan font-weight="bold">1</tspan><tspan dx="15" fill="#8d3a18">Second run is wrong</tspan></text>
+</g>
+<text x="540" y="369" font-size="24" text-anchor="middle" font-family="Liberation Serif, serif">After any common answer, the two runs have the same possible private states.</text>
+</g></svg>

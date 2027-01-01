@@ -1,0 +1,577 @@
+When a Record Becomes a Successor
+System Theory   /   Research draft
+Source paper   When_a_Record_Becomes_a_Successor.pdf
+
+A repair leaves evidence in surrounding matter. Can that evidence start another repair, and can the process continue after the original observer is gone?
+
+One actual output, $100$. Every record stores a bit twice. Three recipients each read two separate halves. Two recipients can establish that an upstream mismatch occurred. All six readings use disjoint physical cells.
+
+The result
+
+Keep the damage, raw matter and record format fixed. Three recipients reading one record each cannot sustain the process. Give them the other halves of neighboring records and the probability of continuing indefinitely on a tree rises to $13.84%$ from a single active site.
+
+Then let different families compete for the same sites. In a narrow row even the best cyclic rule dies. A periodic arrangement of short links restores a provable chance of survival above $5.15%$ with only polynomial growth in the available material.
+
+Some of the material can be used again
+
+Three encounters leave nine records. A reversible code can free one for a new write while two separate readers retain every successful handoff and together retain the complete output. This works even in the worst case. Pages 24–28 give the exact capacity and its limits.
+
+What survives is a succession of corrective acts. Each site operates once on the forward passage. An operation preserves inherited labels, restores a disturbed value, and leaves evidence. Prepared cells, independent inputs, geometry and a seed are supplied. Everything can run backwards.
+
+§ 1   MECHANISM   /   What would count as a successor?
+
+A printed account of a repair could lie in an archive forever. We give the account a physical way to change what happens next.
+
+Call a site active if it performs its local service, including encounters in which the incoming disturbance cancels. A successor must satisfy four conditions on the specified input sector.
+
+1 A reason to begin
+
+On the first passage a nonroot site may operate only when its accessible records rule out a quiet parent. No external start bit, vacancy detector on the parent's rails or upstream correction receipt is available to the decision. A silent site and a quiet parent look identical at this interface.
+
+2 An inherited obligation
+
+The site must protect an unknown value in the material it receives. When that value is toggled by the site's own collision, it must repair it and preserve every old record at the completed handover. A zero disturbance must also be handled correctly.
+
+3 Evidence available to other systems
+
+The actual correction must be readable at two separate output ports. A second record going to the next sites must sometimes certify the upstream event even without either port. The two kinds of evidence have different powers.
+
+4 Closure
+
+Every reached site has the same service and output alphabet. On a merging graph, several offers may reach a single site. It acts once, retaining all offers. No successor inherits a free copy of a separate activation flag.
+
+This is an operational definition. It does not require a conscious, adaptive or indefinitely persistent individual. The maximal sound rule gives a possibility result. The rule that always sleeps is sound too.
+
+§ 2   MECHANISM   /   An old fact acquires a second use
+
+Four cells carry two old answers and a new bit of evidence. Either half can recover the evidence without touching the other.
+
+Use XOR, denoted $⊕$. A record is
+
+    T_z(a,b)=(a,a⊕ z,b⊕ z,b).
+
+Start with $T_0(a,b)$. The endpoints give $a,b$ directly. Either endpoint can also be obtained by XOR of the other three cells. The left pair gives $z$ by parity, as does the right pair. These readings are physically separate and statistically dependent.
+
+A reversible write
+
+For a port $w$ and arbitrary cells $(a,l,r,b)$ define $\delta=w⊕ a⊕ l$. Toggle $w,l,r$ by $\delta$. Recomputing $\delta$ leaves it unchanged, so the map is an involution. In particular
+
+    (w,T_0(a,b))\longleftrightarrow(0,T_w(a,b)).
+
+This spends accessible redundancy. For independent uniform $a,b,w$, the record entropy increases from two to three bits, and the port loses one bit. The total stays at three.
+
+Borrowing the inherited value
+
+Use the incoming record as the primary client by taking
+
+    p=a,\qquad q=l⊕ r⊕ b.
+
+Compute $q$ in place of $l$ and undo this basis change afterwards. On a valid record $p=q$. We can disturb $p$ and use $q$ to restore it. For instance, when a neighbor already provides a positive witness, the site's own $z$ can be either value. If $a$ is unavailable, $l$ alone cannot specify $a$. The right parity supplies exactly the missing bit.
+
+The last statement concerns recovery from the remaining cells. A port carrying the unaltered original would change this task.
+
+§ 3   MECHANISM   /   The same contact at every site
+
+Each active site has four lanes. A mismatch in lane zero opens the other three. The choice is made by the collision itself.
+
+Each lane has a client pair $(p,q)$, a pair $(x,y)$ of independent fair incident bits, and an output record initially $T_0$. All incident pairs are prepared before motion begins. At a used lane run the following reversible operations.
+
+    \begin{aligned} h&=p⊕ x⊕ y, u=x⊕ y⊕ h⊕ q,\\ (v,T')&=\operatorname{write}(y,T),\\ A&=u⊕ h,\qquad B=v⊕ h,\\ p'&=h⊕ A⊕ q,\qquad (x',y')=(A⊕ p',B⊕ p'). \end{aligned}
+
+The first line updates $p$ and then $x$. Each operation is an XOR controlled by other registers. Keep $q$ fixed. The last two lines tap the client before and after correction. In fact $u=p⊕ q$ and $p'=p$ on all inputs. Hence the borrowed record is unchanged at the end even off the valid sector.
+
+Lemma 1. On valid inputs, the wrong value is $h=p⊕ D$ where $D=x⊕ y$. The client returns intact, the two taps both read $D$, and the outgoing record is $T_y$. Adding a test flip $e$ immediately before the last taps changes both readings to $D⊕ e$.
+
+Proof. Substitute $u=v=0$ and use the write identity. □
+
+Use $h⊕ q$ from the primary lane to enable the three secondary lanes. In reverse, first undo the primary until this same value is available. The other lanes have private clients. Unused lanes pass through intact. Keep the primary record locally. Offer the three secondary records to the outside.
+
+§ 4   MECHANISM   /   Removing the operator
+
+We need a microscopic rule for a collision, for a collision that never happens and for an incoming packet that is actually a returning one.
+
+Place sites on a depth-layered graph of bounded degree. Give every offer its own permanent output record. Where several offers qualify, select the first qualified port in a fixed local order and borrow that port's designated record. If the neighbor supplied the witness, still borrow the designated record. The tested bits are unchanged by the full transaction, so the inverse makes the same choice. A root has a local seed record. All deeper records initially have zero parity.
+
+Each site has one waiting packet of eight bits and an empty rail with slots $0,1,\ldots$. Vacancies differ from zero. For $s=0,1$ define a layer $S_s$.
+
+At sites of depth parity $s$ with qualifying evidence, exchange an occupied waiting slot and vacant slot 0 using the transaction. On opposite occupancy use the inverse. Otherwise do neither. Along these rails swap $(1,2),(3,4),\ldots$. On the other rails swap $(0,1),(2,3),\ldots$.
+
+Proposition 2. Each $S_s$ is an involution, and the fixed map $U=S_1 S_0$ obeys $S_0 U S_0=U^{-1}$.
+
+Proof. Transactions in one layer have separate outputs and leave shared inputs unchanged. They can be executed in bounded local sublayers. The two occupancy cases exchange and invert. Other swaps are disjoint. Cancel involutions. □
+
+On the prepared branch, a packet leaves once and moves away one slot each substep. By induction a reached site at depth $t$ acts at substep $t$. Depth labels are spatial. No external choice initiates an encounter. Rails of length $n+3$ suffice through depth $n$. Conserved occupancy gives a degenerate energy assignment. This construction is discrete time.
+
+§ 5   EVIDENCE   /   What can an outsider actually know?
+
+Each primary correction opens or closes three other interactions. The exterior learns almost three quarters of a bit about that decision.
+
+Let $D$ now denote the primary mismatch. Conditional on an active parent, the exterior parities are $Z_i=D y_i$, $i=1,2,3$. Independent fair incident pairs imply
+
+    \mathbb{P}(Z=000)=9/16, \mathbb{P}(Z=z)=1/16 (z\ne000).
+
+The first eight of the sixteen equally weighted possibilities have $D=0$. One more has $D=1$ with all three secondary residuals zero. Consequently
+
+    \mathbb{P}(D=1\mid 000)=1/9,\qquad \mathbb{P}(D=1\mid z\ne000)=1.
+
+The optimum full-record decision reports only on a nonzero letter. It misses $1/16$ of all active encounters, or $1/8$ of the actual primary mismatches.
+
+Counting the information
+
+With base-two logarithms,
+
+    \begin{aligned} H(Z\mid D)&=3/2,\\ H(Z)&=4-\tfrac9{16}\log_2 9=2.216917\ldots,\\ I(Z;D)&=0.716917\ldots . \end{aligned}
+
+A large part of the exported information distinguishes alternative residuals even after the correction is known. The rest constrains what happened upstream. No cloning of statistical independence is involved.
+
+The inference requires a calibrated initial sector. An adversary can plant the very same $T_z$. If the observer also sees the two protected taps, the occurrence of $D$ is directly accessible. For a dormant site, the output is certainly zero.
+
+§ 6   EVIDENCE   /   The best use of six separate readings
+
+Does the answer rely on an arbitrary choice of who can read what? Consider every allocation of the twelve cells to three recipients.
+
+Allow a fixed partition into disjoint sets, with unused cells permitted. Each recipient makes one decision from its cells alone. Old labels are arbitrary and independent, with full support. A report must be impossible on all quiet outputs. No preprocessing, communication, or upstream side information is available in this test.
+
+Theorem 3. The maximum expected number of qualifying recipients is $9/8$. Equality requires the three pairs of different records $\{1,2\},\{2,3\},\{3,1\}$, up to permutation. If each logical parity can benefit only one recipient the maximum is $3/4$.
+
+Proof. A lone cell in either half can take either value in a quiet output. With no complete unequal pair, every observed pattern extends to a quiet output by choosing the old labels. A complete unequal pair rules out quiet. Thus OR of the visible parities is pointwise maximal.
+
+Let $r_j$ count distinct complete parities seen by recipient $j$. Its probability of qualifying is at most $g(r_j)=(1-2^{-r_j})/2$. The increments of $g$ are strictly decreasing. There are six whole halves, so $\sum_j r_j\le6$. Balancing gives $3g(2)=9/8$. Equality requires each parity twice in separate hands. The three two-element subsets must then all occur. With no reuse the sum is at most three and $3g(1)=3/4$ is sharp. □
+
+How to realize equality
+
+Give recipient $i$ the right pair of $i$ and left pair of $i+1$ cyclically. Use the designated record for service after the decision. A single nonzero bit now reaches two separate readers. The disjointness condition applies to recruitment. Service can subsequently access an entire borrowed record.
+
+§ 7   REPRODUCTION   /   A sharp threshold for shared access
+
+First give every recipient its own unused descendants. This ideal tree isolates the effect of access from competition for space.
+
+Each potential child always has its designated reading. The second reading is available with probability $p$, independently at each port. These links are sampled once in the initial geometry. Let $K$ be the number of qualified children and use the maximal sound rule.
+
+If $Z$ has weight one or two, exactly one cyclic position is a zero followed by a one. That site gains an extra chance $p$ to start. The other cases have no marginal gain. Thus
+
+    f_p(s)=\E s^K=\frac{9+3(1-p)s+3s^2+(1+3p)s^3}{16}, m=\E K=\frac34+\frac{3p}8.
+
+Theorem 4. Starting from one active site, indefinite continuation has positive probability precisely for $p>2/3$. With every link present the probability equals $(15-\sqrt{193})/8$.
+
+Proof. Independent future supplies give extinction-by-depth probabilities $q_0=0$, $q_{n+1}=f_p(q_n)$. The limit is the least fixed point. Strict convexity, $f_p(0)>0$ and $f_p(1)=1$ give a root below one exactly for $m>1$. At $p=1$ the other factor of $16(f_1(s)-s)$ after dividing by $s-1$ is $4s^2+7s-9$. Take its positive root and subtract from one. □
+
+How much physical duplication is enough?
+
+With $k$ satellite records and $k$ recipients, the same bound with two copies per fact gives $k g(2)=3k/8$ for $k\ge2$. Thus three is the first size permitting growth with two disjoint readings. At one per recipient the mean is $k/4$ and five are needed. These statements use independent supplies and the same quiet probability.
+
+§ 8   REPRODUCTION   /   A long run can be misleading
+
+Exact tree recursion. The dotted vertical line is $p=2/3$. Near that point many lineages remain active after a finite number of contacts even though indefinite survival has probability zero.
+
+A useful check on the threshold
+
+Set $r_n=1-q_n$. Right at criticality $m=1$ and $f”(1)=3/2$. Expansion gives
+
+    r_{n+1}=r_n-\tfrac34r_n^2+O(r_n^3).
+
+Since $r_n\downarrow0$, the increment of $1/r_n$ tends to $3/4$, giving $r_n\sim4/(3n)$. Just above threshold the nonzero fixed point satisfies $r_\infty\sim(p-2/3)/2$ by the same expansion.
+
+A population and a single line behave differently
+
+Along any predetermined route every edge must qualify. At full access this has probability $(3/8)^n$ through $n$ edges. Yet the population can reach every depth. For a locally finite graph, following a child with arbitrarily deep descendants at each step gives an infinite path whenever all depths are reached.
+
+The witness is selected by the realized encounters. No selected individual's survival is guaranteed. The lab's opening seed illustrates growth and was chosen for visibility. The curve averages over all possible outcomes.
+
+§ 9   GEOMETRY   /   Where the tree prediction fails
+
+A family can have enough qualified descendants to grow and still lose them because two descendants reach the same piece of matter.
+
+Conditional example with every proposal active. An overlapping pair of claims activates the target once. Each claimant keeps its own record. The second arrangement uses different coordinates in successive layers.
+
+In the narrow layout an active site at $x$ offers to $x-1,x,x+1$ at the next depth. At full access the proposal masks $000,011,101,110,111$ have respective probabilities $(9,1,1,1,4)/16$. Each target takes the OR of its incoming decisions. No packet or offer is overwritten by this logical union.
+
+Theorem 5. From one active site this layout dies out almost surely for every $p$. At $p=1$ the expected numbers $a_n$ of distinct sites are
+
+    a_1=9/8,\qquad a_2=2169/2048,\qquad a_3=8058249/8388608<1.
+
+Proof. For a finite set $S$ let $B_x$ be the independent sets of offsets given by these masks. Start $g_0(S)=|S|$ and iterate
+
+    g_{t+1}(S)=\E g_t\Big(\bigcup_{x\in S}(x+B_x)\Big).
+
+The finite evaluations $g_t(\{0\})$ above are checked by rational enumeration and Lean. For any starting set the union is bounded in size by the sum over its roots. Future layers are fresh. Hence $a_{3k}\le a_3^k$ and the probability of any survivor vanishes. Removing links can only remove paths. □
+
+§ 10   GEOMETRY   /   A fixed layout with room to survive
+
+We can remove the exponential tree and still prove a positive probability of survival. No random routing, widening fan or external control is needed.
+
+Use sites $(t,x)$ with $x\in\mathbb Z^3$ and layer $t\ge0$. The three target offsets are $-v_t,0,+v_t$. Repeat the following six fixed vectors, where $e_j$ are unit coordinate vectors.
+
+    e_1, e_2, e_3, 3e_1, 3e_2, 3e_3.
+
+Positive proposals to the same target merge. Hardware implements the direction by position. Each interior site has three possible predecessors and three successors. As in the narrow graph, receivers can read adjacent offers within a source bundle.
+
+Theorem 6. At full access, from one active site the probability of reaching every depth satisfies
+
+    \boxed{ \frac{163}{3160}\ \le\ \mathbb{P}(\mathrm{survival})\ \le\ \frac{15-\sqrt{193}}8. }
+
+The upper bound follows by unfolding the process into a tree, pruning duplicate destinations before revealing their future. The lower bound is proved on the next two pages. The layout with three additional vectors $9e_1,9e_2,9e_3$ per period gives a lower bound $2147/29120$.
+
+Cost of this geometry
+
+The depth coordinate is also physical. This is a layered graph with three transverse directions. The radius through depth $n$ is $O(n)$ in each coordinate, giving $O(n^4)$ potential sites. Separate output rails increase the finite-horizon bound to $O(n^5)$ slots. The offsets are fixed finite range. This is not a three-dimensional nearest-neighbor Hamiltonian construction.
+
+§ 11   PROOF   /   Counting paths through a shared site
+
+Count every open path, including those ending at the same place. Two such paths are dependent exactly where they use the same site's proposal mask.
+
+Let $N_n$ count paths of length $n$. Since each path uses a fresh layer at every step, $\E N_n=m^n$, $m=9/8$. Let $M_n$ be the maximum over starting phases of $\E N_n^2/m^{2n}$ for two paths from one point. Expand the square as a sum over ordered pairs.
+
+Weights for the next pair of steps
+
+At distinct sites the normalized pair weights sum to one. They give independent, uniform choices of directions, since each edge is available with probability $m/3$. At a shared site the weights of identical and different next steps sum respectively to
+
+    \frac{\E K}{m^2}=\frac1m,\qquad f=\frac{\E K(K-1)}{m^2}=\frac{40}{27}.
+
+Here $K=2$ with probability $3/16$ and $K=3$ with probability $4/16$. These weights include sibling dependence.
+
+After a split let $R$ bound the chance of ever meeting again under independent directions, uniformly over phase and split. Suppose $M_i\le B$ for $i<n$, $B\ge1$. Condition on the first return. Until return the two walks have total ordinary probability weight. No return by the horizon contributes a continuation factor one. Therefore
+
+    M_n\le B/m+f[1+R(B-1)].
+
+For $R<3/40$ induction from $M_0=1$ gives
+
+    B=\frac{f(1-R)}{1-1/m-fR},\qquad \mathbb{P}(N_n>0)\ge\frac1B=\frac{3/40-R}{1-R}.
+
+The probability inequality is Cauchy--Schwarz. Take decreasing events as $n$ grows. It remains to bound the return probability.
+
+§ 12   PROOF   /   Why the short links suffice
+
+Use $r=2$ or $3$ groups of three axes at scales $1,3,\ldots,3^{r-1}$, period $d=3r$ and $L=3^r$. For any cyclic starting phase the first $d$ choices have unique endpoints by balanced ternary. Hence no split pair can meet in its first $d$ steps. A full period of uniform choices is uniform on a cube of side $L$.
+
+Let $C_j$ be the probability that two sums of $j$ independent uniforms on $\{0,\ldots,L-1\}$ agree. At time $jd+1$ through $(j+1)d$ after the common origin, the part following the split step contains at least $j$ full periods. Its collision probability is at most $C_j^3$. Extra independent steps contract the squared $\ell^2$ norm by averaging translates. The fixed difference of the split steps also cannot increase it, by Cauchy--Schwarz.
+
+An elementary bound on collisions
+
+For $\phi(u)=\sin(Lu/2)/(L\sin(u/2))$, orthogonality gives
+
+    C_j=\frac1{2\pi}\int_{-\pi}^{\pi}|\phi(u)|^{2j} \dd u.
+
+For $|u|\le2\pi/L$, integrate $\cot x-1/x\le-x/3$ from $|u|/2$ to $L|u|/2$. The inequality follows by differentiating $(1-x^2/3)\sin x-x\cos x$, whose derivative is $x(\sin x-x\cos x)/3\ge0$ for $0\le x\le\pi$. Thus $|\phi|^{2j}\le e^{-j(L^2-1)u^2/12}$. Outside, $|\phi|\le1/3$ since $L\sin(\pi/L)\ge3$. The integral of $|\phi|^2$ divided by $2\pi$ is $1/L$.
+
+For $j\ge4$ this gives $L\sqrt j C_j\le\sqrt{3/\pi} L/\sqrt{L^2-1}+\sqrt j/3^{2j-2}<1$. For $j=1,2,3$ convolution gives $\le1$ directly. Hence
+
+    R\le d\sum_{j\ge1}C_j^3\le3d/L^3.
+
+For $L=9,27$ this is $2/81,1/729$ respectively. Substitution proves Theorem 6. □
+
+§ 13   GEOMETRY   /   How close can matter come to the tree?
+
+A different finite range can be chosen for each desired accuracy. The chosen range then remains fixed for the entire history.
+
+Theorem 7. For each fixed access probability $p$, survival in the periodic layouts converges to tree survival as $r\to\infty$. No unbounded range within a given layout is required.
+
+Proof. At $m\le1$ the tree upper bound suffices. Otherwise use $f=\E[K(K-1)]/m^2$ for this $p$. Marginal edge probabilities are equal. The Fourier estimate gives $C_j\le 2/(L\sqrt j)$ for all $j$ and $L\ge9$, even without checking the small cases. Thus $R=O(d/L^3)$ and the second moment bound is uniformly at most some finite $B_p$ for large $r$.
+
+Fix a depth $k<d$. Its entire history has the tree law, with $A$ active sites. For two different sites at that level, no paths can meet through level $d$. The chance that two independent continuations ever meet is at most
+
+    \eta_{k,r}=d 3^{-(d-k)}+24d/L^3 .
+
+Indeed the first $d-k$ steps have $3^{d-k}$ distinct endpoints. Use this bound until one whole period of continuation is available, then sum the full-period bounds. For fixed $k$ this tends to zero.
+
+Condition on that history, $A>0$. Sum the open path counts from all $A$ sites and divide by their total conditional mean. Diagonal terms contribute at most $B_p/A$ to its second moment. Different starts contribute at most $1+\eta_{k,r}(B_p-1)$ in total by the first-meeting argument. The reciprocal bounds survival from below.
+
+Let $r$ tend to infinity first. Then take $k$ large. On tree survival $A\to\infty$ almost surely, since every visit to $1\le A\le h$ risks extinction next step with probability at least $(9/16)^h$. On extinction $A$ eventually vanishes. Bounded convergence gives the tree lower bound. □
+
+§ 14   GEOMETRY   /   One transverse direction is enough
+
+The preceding construction uses three transverse directions. Here we pay for a wide local register instead. This also locates the exact access threshold across widths.
+
+At every integer position $x$ in each layer put $W$ lanes. Each site offers toward the three adjacent bins $x-1,x,x+1$. For each depth and ordered bin pair, prewire an independent uniform permutation of the $W$ lanes. Targets combine qualified offers. The permutations are independent of all incident bits and link permissions.
+
+Theorem 8. For every $p>2/3$ there is a finite $W$ giving positive survival probability, and hence at least one fixed wiring that works. At any fixed finite $W$ there is an interval just above $2/3$ on which extinction is certain.
+
+Why there is a gap at each width
+
+At criticality the expected tree size at depth $j$ is one. Choose $j$ with $3^j>W(2j+1)$. With probability at least $(1/16)^{(3^j-1)/2}$ every vertex before that depth in the independent tree makes all three proposals. This event forces a loss of at least one relative to the tree. The bound is uniform in the wiring.
+
+In fact at nearby $p$, the expected number reached at depth $j$ is bounded by
+
+    m^j-(1/16)^{(3^j-1)/2}.
+
+When this is below one, the same block contraction as in Theorem 5 proves extinction. This argument averages over the independent permissions, even if the permutations are held fixed.
+
+Achievability
+
+The next two pages prove survival in the joint ensemble of prepared permutations, permissions and inputs. Positive joint probability implies positive conditional probability for some fixed hardware. It does not imply survival for every wiring.
+
+§ 15   PROOF   /   How a sufficiently full bin spreads
+
+Write $u_x$ for the fraction active in bin $x$ and $q=m/3$. Conditional on the current active set and revealed past, the expected next fractions are exactly
+
+    F_x(u)=1-\prod_{h=-1}^1(1-q u_{x+h}).
+
+Each origin sends qualified offers to a uniformly sampled subset of the target lanes. For two distinct target lanes and an origin with $a$ active sites, the probability of two hits from that origin is $q^2 a(a-1)/(W(W-1))\le(q a/W)^2$ for $W>1$. The same nonpositive covariance holds for two misses. Multiply miss probabilities across origins to get nonpositive covariance for occupancy in one bin. The conditional variance of a fraction is at most $1/(4W)$.
+
+Amplifying a small group
+
+For some odd $J=2h+1$ the derivative of $F^J_{\pm1}(\alpha\delta_0)$ at zero exceeds one. It is $q^J$ times the number of $J$-step paths to $1$ using offsets $-1,0,1$. At least $3^{2h}/(4h+1)$ paths return to zero in $2h$ steps, since the central coefficient is maximal by symmetric unimodality under convolution. Append $+1$. Exponential growth of $m^J$ wins.
+
+Choose small fixed $\alpha>0$ giving $F^J_{\pm1}(\alpha\delta_0)>\alpha$ and then $\epsilon>0$ so that $\epsilon\sum_{i=0}^{J-1} m^i$ fits inside this margin. The map is monotone and $m$-Lipschitz in sup norm. From one bin at least $\alpha$ full, using just its descendants, both neighboring bins are at least $\alpha$ full $J$ steps later except with conditional probability at most
+
+    \delta=\frac{J(2J+1)}{4W\epsilon^2}.
+
+This is Chebyshev's inequality and a union bound over the cone. No independence between neighboring bins was used.
+
+§ 16   PROOF   /   From one good bin to an infinite line
+
+Call bins of fraction at least $\alpha$ good. Use quadrant coordinates $(u,v)$ for block time $u+v$ and position $u-v$ relative to a good seed. A reached bin passes if its test sends enough descendants to make both forward neighbors good. In that case reach both. Otherwise stop that branch. All tests use the actual reached bin's current active set, restricted to its descendants over the next block.
+
+For a specified set of $l$ vertices, the probability they are all reached failures is at most $\delta^{l/(2J+1)}$. At each block time select at least a fraction $1/(2J+1)$ separated by more than $2J$ positions by taking the leftmost surviving position repeatedly. Their cones are disjoint, so conditional on earlier layers the selected tests are independent. Multiply the bounds by conditioning successively, starting at the latest time.
+
+A finite cluster pays for its boundary
+
+If the reached cluster is finite, trace the exterior edges of its union of unit squares from the seed's southwest corner. Fill bounded holes. The exterior edge graph is connected and even, so a closed boundary walk uses each edge once, with occupied side on the left. A corner touch can be traversed by joining circuits at the shared vertex.
+
+Half of the $s$ edges face a positive coordinate direction by closure. Each abuts an actual reached square that failed, or its forward neighbor would also have been reached. A single square accounts for at most two of them. At most $4^s$ rooted walks are possible. Hence extinction probability from a good seed is at most
+
+    \sum_{s\ge4}\Big(4\delta^{1/[4(2J+1)]}\Big)^s<1
+
+for sufficiently large finite $W$. A single founder can reach a good bin with positive probability. Require all proposals and permutations maximizing unions for finitely many layers. Counts then add up to the cap $W$. The central bin eventually fills. This completes Theorem 8. □
+
+§ 17   EXPERIMENT   /   What a finite experiment can decide
+
+Full access, 2,048 samples per width. Error bars show approximate 95 percent Wilson intervals for individual proportions. A trajectory contributes to every horizon it reaches. Lines connect measured widths only.
+
+What was sampled
+
+For each reached bin, count the qualified offers in each direction using a common mask per active site. Conditional on these counts the arrival positions for each ordered bin pair are a uniform subset without replacement. This samples the same single-seed law as assigning all permutations in advance. The calculation averages over different wirings. It does not estimate survival on one named graph.
+
+Of 2,048 founders, the numbers reaching depth 64 at widths $1,2,4,8,16,32$ were respectively $1,4,47,162,230,246$. Even the first width can give an impressive finite run. Theorem 5 rules out infinite survival there.
+
+How conservative is the proof?
+
+At $p=1$, take $J=24$, $\alpha=0.01$, $\epsilon=1/25000$. Rounding the deterministic recursion down at $10^{-12}$ resolution gives a neighboring fraction above $0.01544739$. After accumulated error the margin above target exceeds $0.00036$. The union bound gives $\delta\le 183750000000/W$. Taking $W=10^{190}$ suffices for the contour sum. This is only an existence certificate. The critical finite width at full access remains unresolved here.
+
+§ 18   ACCOUNTING   /   Following the entropy through the population
+
+The exported information can cause the next repair without being spent as a fuel. There is still a physical bill for every new record.
+
+Fix the wiring and permissions $G$. Write $A_t$ for the number of active sites at depth $t$, $V_n=\sum_{t<n} A_t$ and $Z_{<n}$ for all exterior parity triples through depth $n-1$, padding dormant sites with zeros. Let $D_{<n}$ be the latent primary mismatch bits for all potential sites, including idle ones.
+
+Proposition 9. For this unbuffered construction, averaging also over $G$ if random,
+
+    \begin{aligned} H(Z_{<n}\mid G)&=H(Z) \E V_n,\\ H(Z_{<n}\mid G,D_{<n})&=\tfrac32 \E V_n,\\ I(Z_{<n};D_{<n}\mid G)&=(H(Z)-\tfrac32) \E V_n . \end{aligned}
+
+Proof. Earlier triples and the wiring determine the next active set. At its sites the conditional law is a product of the single-encounter law. With all mismatch bits given, each active burst contributes three independent residual bits. The selection of a site is independent of its own mismatch. Sum by the chain rule. □
+
+A macroscopic difference
+
+Under private access $\E V_\infty\le\sum_t(3/4)^t=4$. In the narrow layout the three-step contraction also makes this expectation finite. On any surviving branch $A_t\to\infty$ almost surely, by the same bounded-population extinction argument as on page 14. Thus positive survival implies $\liminf_t\E A_t=\infty$ by Fatou's lemma. On these graphs the expected amount of new exterior information per layer grows without bound.
+
+These are ensemble entropies in bits on the forward preparation. A heat calculation would need extra physics. Earlier records persist and the new records draw on unused material.
+
+§ 19   EVIDENCE   /   Two readers can reconstruct the same past
+
+After the departing packets have gone out of reach, can the remaining material distinguish an actual chain of repairs from a list of possible ones?
+
+Proposition 10. Given the wiring, seed convention and the horizon of the first passage, two readers with disjoint record cells can independently reconstruct the entire directed graph of successful offers and the service set. They can certify a primary mismatch at the source of every successful edge. They generally cannot recover the full mismatch history.
+
+Proof. Reader L takes only left pairs. Reader R takes only right pairs. Each obtains exactly $Z_{<n}$, evaluates the same sound tests and follows their union from the root. With the local tie rule they can also recover which incoming record was borrowed at a merger. A positive test implies a nonzero triple and therefore a primary correction. No output packet is needed. □
+
+The uncertainty that remains
+
+For every active site with an all-zero triple, an actual quiet encounter and a burst with zero residuals lead to the same exterior configuration. All later choices depend on the earlier site through the retained records. Conditional on the entire exterior and $G$, the ambiguous active sites have independent burst probabilities $1/9$.
+
+To see this, the likelihood of the fixed triples factors over the active sites that the triples themselves determine. At a silent triple the two weights are $8/16$ and $1/16$. No descendant can break that tie. A complete exterior audit therefore leaves $h_2(1/9)$ bits of uncertainty at each such site.
+
+The two readers agree on a graph of events that actually had consequences. Agreement does not certify the initial ensemble, nor does it supply the wiring or a time direction. Recovering the graph can require a distributed scan over the entire region.
+
+§ 20   MEMORY   /   Could a more clever station avoid silence?
+
+A single active site has no buffer. We now return to a station serving a long sequence of independent packets and allow it to reorganize its output.
+
+Keep the two correction taps, inactive input pairs and old facts protected. For each known protected answer there are $1+3D$ fresh residual bits. Only one interior bit, an exterior octal letter and a controller with $b$ bits of memory can also carry them. Conditional on that answer the transition from state and residuals must be injective. The decoder sees only exterior letters.
+
+Supplement A. The minimum asymptotic mean Hamming error $e_b$ in reading $D$ is positive at every finite $b$. Its exponent, even with no false positive reports at any time, is
+
+    \lim_{b\to\infty}\frac{-\log_2 e_b}{b} =\frac{\log_2\phi}{1-\log_2\phi}=2.270559\ldots,\qquad \phi=(1+\sqrt5)/2.
+
+The finite obstruction
+
+Even reveal the entering and leaving states of a length-$n$ window. These screen off the remaining record. A particular mismatch word with $s$ bursts needs at least $8^s$ distinguishable exterior-word and leaving-state pairs for perfect decoding. Each pair can hide only $2^n$ interior strings out of $2^n8^s$ equiprobable residual strings. The demand summed over mismatch words is $9^n$ against a supply of $2^b8^n$. A block-count bound gives
+
+    e_b\ \ge\ \frac{(9^n-2^b8^n)_+}{n16^n}.
+
+At $b=0,n=1$ this recovers $1/16$. Optimizing a fixed-weight layer gives the exponent converse. A reversible block table that can only turn a burst report into silence attains the exponent with finite delay. The full derivation is in Prediction.md. This is a different controller model from the one-use sites.
+
+§ 21   MEMORY   /   Why one miss in sixteen is special
+
+Require every positive report to be true and allow an unconditional missed-burst rate at most $e$, where $0<e<1/2$. Define $J_b^+(e)$ as the infimum exterior entropy rate for the preceding repeated station.
+
+Supplement B. With $h_2$ the binary entropy in bits, define
+
+    R_+(e)=\tfrac32+h_2(1/2-e)-\tfrac12 h_2(2e).
+
+At fixed $e$ the written bounds in Prediction.md give
+
+    J_b^+(e)= \begin{cases} R_+(e)&e=1/16,\ \text{every } b,\\ R_+(e)+\Theta_e((b+1)^{-2})&e\ne 1/16,\ b\to\infty. \end{cases}
+
+With both error types permitted the analogous answer is $5/2-h_2(e)+\Theta_e((b+1)^{-2})$ for all fixed interior tolerances.
+
+The direct explanation of equality
+
+The residuals require at least $3/2$ exterior bits per encounter given the mismatch word, up to $b$ boundary bits per run. Add the information the reported word must carry about the mismatch word. By independence of the true bits and conditioning, this is at least the sum of the single-letter mutual informations. With missed fraction $e$, the positive fraction is $1/2-e$ and the report is uncertain only on true bursts. Its mutual information is $h_2(1/2-e)-h_2(2e)/2$. Convexity and monotonicity give the stated lower bound at mean error at most $e$.
+
+At $1/16$ the direct record hits both bounds. Given silence, a missed burst is eight times less likely than quiet. Its extra surprise is exactly three bits, the residual cost of opening the three lanes. At other tolerances the two numbers differ. The supplement proves that this mismatch creates the positive finite-memory excess.
+
+§ 22   SECOND CONTACT   /   When the record itself needs repair
+
+A trigger could simply unlock a pre-existing mechanism. A separate construction makes the record determine the very value its recipient must reconstruct.
+
+Use four $k$-bit words per record. A parent $T_z(a,b)=(a,i,j,b)$ marked by $z\ne0$ meets a dormant record $(c,l,r,d)=T_0(c,d)$ and an independent uniform word $x$. Swap $i$ with the incident word, so the departing register contains the old $i_0=a⊕ z$. Then apply
+
+    \begin{aligned} (l,r)&\gets(l⊕ i,r⊕ i),\\ i&\gets i⊕ l⊕ c⊕ a⊕ j⊕ b,\\ (l,r)&\gets(l⊕ i,r⊕ i). \end{aligned}
+
+Now $i=i_0$ and the child carries $T_{x⊕ i_0}(c,d)$. Its evidence records the actual movement of the parent cell. Each XOR layer is an involution. A site fires two such arms from independent inputs, restoring itself after each.
+
+The new need for cooperation
+
+Exclude the departing register. Given $a,x$ and activity, $i_0$ is uniform over $2^k-1$ possibilities. Any $m$ communicated bits, including cached information, give success at most $\min(1,2^m/(2^k-1))$. For $k=3$ exact recovery needs three bits. A dormant $i_0=a$ would need none. The right parity supplies all three.
+
+Different contact, different probability
+
+Bundle the original triple as a single three-bit mark. It starts this second mechanism with probability $7/16$. Each of two children now starts with probability $7/8$ independently. The smaller root of $s=(1/8+7s/8)^2$ is $1/49$. Unconditional survival is $3/7$. This result uses a different gate and includes initial silence. See Agency.md for the entropy balance.
+
+§ 23   REUSE   /   How many records can be used again?
+
+Wait until the handoffs of a block have completed. Keep two independent reconstructions of every successful offer. Can any of the spent four-cell records be returned to their ready states?
+
+Take $n$ active source bundles at full access, with their order, positions and wiring known. Change coordinates independently in each record from $(a,l,r,b)$ to $(a,a⊕ l,r⊕ b,b)$. Hold all endpoint labels fixed. The two parity arrays are initially identical strings of $3n$ bits. A zero on both sides of a position returns the physical record to $T_0(a,b)$ on reversing the coordinate change.
+
+Let $M$ be the three-bit proposal mask for one source. Each reader must recover the entire sequence of masks from its own side even after the released positions are reused. Together they must reconstruct every bit of the original $Z$ sequence. No other register can carry any of that information. The observers may need to read the entire block.
+
+Theorem 11. The largest guaranteed number of ready records in specified tail positions is
+
+    \boxed{\qquad r_n=3n-\lceil n\log_2 6\rceil.\qquad}
+
+Active sources | 1 | 2 | 3 | 5 | 8 | 13
+
+Spent records | 3 | 6 | 9 | 15 | 24 | 39
+
+Guaranteed ready again | 0 | 0 | 1 | 2 | 3 | 5
+
+Thus eight sources can furnish all three exterior records for another site. They need the additional inputs, internal record and waiting path to run it. A recycled record retains its endpoints. The claim measures available parity positions. Producing the rest of an observer remains open.
+
+This is a block recoding result after use. The preceding autonomous array does not gather blocks, move the freed records or implement this new circuit.
+
+§ 24   REUSE   /   Why six symbols suffice and are necessary
+
+With full access, $000$ and the three one-hot letters each produce a different mask. The four letters of weight two or three all yield mask $111$.
+
+A converse with two readers
+
+For a mask sequence $s$ let $d_s$ be the number of possible original sequences. Let $a_s,b_s$ count the different retained left and right strings used for $s$. Separate decoding makes the sets on each side disjoint across masks. Joint reversibility requires $a_s b_s\ge d_s$. If $k$ bits per side remain, Cauchy--Schwarz gives
+
+    6^n=(1+1+1+1+\sqrt4)^n=\sum_s\sqrt{d_s} \le\sqrt{\sum_s a_s\sum_s b_s}\le2^k .
+
+A matching code
+
+For each singleton letter give both readers one of the symbols $0,1,2,3$. For the four letters with mask $111$, give them the pairs
+
+    (4,4), (4,5), (5,4), (5,5)
+
+in a fixed order. Either symbol identifies the mask and the pair identifies the letter. Pack each side as a base-six integer using $k=\lceil n\log_2 6\rceil$ bits and zero the remaining positions. This is an injection on the prepared sector. Pair unused inputs with unused outputs to complete a permutation. Undo the coordinate change. The tail records can now take new, arbitrary evidence without affecting either decoder. □
+
+For three encounters, $6^3=216$ fits in eight bits per side. There were nine. The replay constructs the entire permutation on $2^{18}$ states, checks all 512 source words, and changes the two released bits in all four ways before decoding the past.
+
+§ 25   REUSE   /   What has to change for this to work?
+
+In the six-symbol code, one fact can be independently readable by two observers while the details remain available only to the pair. This distinction has a measurable price.
+
+Preserving inherited answers
+
+The endpoints $a,b$ stay in place directly readable. On retained positions the two parities may differ. Thus the old rule for recovering an endpoint from the other three cells of that same record can fail. A legacy reader expecting an unchanged record at a fixed address cannot simply use the new code.
+
+If a second reading of every old endpoint is required, with access to the block, reserve one more record. Put the XOR of all retained parity bits on its left side, zero on the right. The XOR of all cells is now zero. It stays zero when a released pair receives any valid new record. Each endpoint can therefore also be recovered from all other cells. The global parity relation also gives the dual reading after a valid new write. The price is one record per block and a longer read. Thirteen sources then return four usable records, enough for the primary and three exterior writes.
+
+Demanding the original local recovery rule
+
+If the XOR of the other three cells must still recover each endpoint of each individual record, the left and right parities must agree everywhere. The retained string must then distinguish $8^n$ possible originals alone. No predetermined tail can be released in the worst case.
+
+Likewise, require both readers separately to recover the entire raw sequence with arbitrary later use of the free positions. A single side has exactly $8^n$ strings and must distinguish that many histories. Every string is assigned. Even one history allowing a free bit would need at least two strings, an impossibility without some extra resource.
+
+If the original evidence must stay readable at its exact old address too, even changing its encoding is disallowed. Specifying the inherited obligation changes what can be recycled.
+
+§ 26   REUSE   /   A sharp average return
+
+When the source law is known, uniform protection of every history can coexist with variable amounts of recovered material.
+
+For this page take $n$ independent active-source outputs without selection by later survival. Allow a fixed auxiliary ready record for framing, counted against the return. Use a retained prefix and a common reusable tail. All histories must decode exactly.
+
+Theorem 12. The optimum limiting mean numbers of recovered four-cell records per source are
+
+    \begin{array}{ll} 3-\tfrac12[H(Z)+H(M)] = 1.033083\ldots & \text{separate masks, joint detail},\\ 3-H(Z)=0.783083\ldots & \text{separate full detail}. \end{array}
+
+The second construction preserves local equality of the parities.
+
+Proof. Let $L,R$ be the retained strings, lengths included. They jointly determine $Z^n$. Each determines $M^n$. Thus
+
+    H(L)+H(R)=H(L,R)+I(L;R)\ge n[H(Z)+H(M)].
+
+Each entropy is bounded by mean retained length plus $O(\log n)$ for lengths. Separate full recovery costs at least $nH(Z)$ on each side. The bounds follow.
+
+In the six-symbol code each side has probabilities $(9,1,1,1,2,2)/16$. Its entropy is $H(M)+1/4$ since the last two symbols are equally likely given mask $111$. This equals $[H(Z)+H(M)]/2$. The two sequences have the same surprise, term by term. For full recovery use $Z$ itself on both sides.
+
+Use one shared framing record to indicate whether surprise exceeds $n(H+\epsilon)$. Above threshold keep the uncompressed side strings, using the original $Z$ on both if necessary. Otherwise index the at most $2^{n(H+\epsilon)}$ typical strings on each side and release the tail. The law of large numbers makes fallback probability vanish. Let $\epsilon$ decrease after $n$ grows. One framing record and a possible parity check cost $o(n)$. □
+
+§ 27   ACCOUNTING   /   What a shared history still costs
+
+The actual population size is random and depends on the history. Multiplying a fixed sample result by that size without justification could bias the accounting.
+
+Consider the unbuffered process at full cyclic access through a fixed depth $n$. Include every successful proposal, even when a second proposal reaches the same target. Let $M_{<n}$ denote all these masks with zero padding. The hardware $G$ and seed are known. No conditioning on survival is made.
+
+Corollary 13. Suppose disjoint physical systems $L,R$ can each reconstruct this directed offer graph, and together they retain the original exterior history. Include storage locations, framing and any private side information in the two systems. Then
+
+    \boxed{ H(L\mid G)+H(R\mid G)\ \ge\ [H(Z)+H(M)] \E V_n. }
+
+Proof. At full access the mask is a function of the triple. Its past values determine which sites are active. As on page 19, the chain rule gives $H(M_{<n}\mid G)=H(M)\E V_n$. The corresponding joint history term is $H(Z)\E V_n$. Apply the common-information bound on page 27 conditionally on $G$. □
+
+A quantitative alternative
+
+For two archives of fixed total capacity $C$ bits, the same inequality after conditioning on independent old endpoint labels gives
+
+    C\ \ge\ 3.933834\ldots \E V_n .
+
+Reorganization can reduce the six raw parity positions per encounter, even allowing some old material to support a new user. It cannot make the retained information fit a bounded pair of archives indefinitely in a surviving population. The options include expanding the archive, relaxing the two recovery requirements, or transferring information across the chosen boundary.
+
+The bound counts the two disjoint representations. It is not a lower bound of 3.934 independent random bits per event. The overlap recoverable by both readers contributes twice to occupied space.
+
+§ 28   INTERPRETATION   /   How far the argument reaches
+
+A successful correction can leave a distinction that another system must use to restore itself. Several systems can read this evidence separately, and their descendants can keep the evidence intact.
+
+Where the result comes from
+
+The entropy of each active parent's three-bit record is identical in the private and shared layouts. Duplication gives separate physical access. The arrangement of access determines how many recipients can respond. The geometry of the available matter determines how often those responses encounter the same target. These are distinct constraints.
+
+Where the orientation comes from
+
+On the prepared branch a directed chain of repairs is independently reconstructible. The full dynamics also admits the time reverse. Return all outgoing packets in the required joint state and reverse the layers. The evidence is taken apart, the disturbed values are revisited and the waiting packets reappear. Uniform weight on every state of a finite permutation is invariant. Equally weighted reversed trajectories cannot prefer a sign for an observable odd under that reversal.
+
+What the model spends
+
+Every new site brings correlated old records, unused capacity, independent incoming data, and an initially empty path for the response. Neither a read nor a decision consumes the earlier evidence on this branch. Repair uses new material. At finite volume the supply runs out or returns. We have no general result producing these boundary conditions, no autonomous assembly of the apparatus, no proof of heat dissipation and no cosmological arrow.
+
+A sharper next test. Can fixed local encounters gather an irregular set of completed records, repack them and deliver the returned cells to the advancing population at its actual speed? The code solves the storage problem for a collected block. Local transport, timing and the source of the remaining material are open.
+
+§ 29   REPLAY   /   Proof status and reproducibility
+
+What is checked
+
+The research archive includes the manuscript source, two technical supplements, vector figures, the standalone lab, and replay instructions. The mathematical arguments are research drafts. No claim of priority or external peer review is made.
+
+Successor_Relay.lean checks the six-symbol code, the elementary hit, write and tap identities, borrowed controls, mask counts, threshold arithmetic and three narrow-row evaluations. The latter include native computation. The formal file also verifies the final rational arithmetic of the survival certificate. The probability arguments, the Fourier bound, the optimization proofs and the physical interpretation are written mathematics.
+
+relay.py implements the layered reversible arrays with mergers. growth.py enumerates all 4,096 ways to allocate six whole pairs to three recipients or leave them unused. It verifies all 48 optimum assignments, the finite row and the numerical certificates. trials.py samples finite widths. The block permutation is in reclaim.py. The remaining programs check the source station, the alternative contact, finite controller tables and browser behavior.
+
+Mathematical context
+
+The generating-function method is standard. See S. Lalley, Branching Processes, Proposition 3. For the difference between survival and open-path counts, see The Number of Open Paths in Oriented Percolation. For normalized path counts and spread-out models, see Existence of an intermediate phase for oriented percolation.
+
+Those models motivate the tools. The correlated sibling law here comes from the repair collision. The pair calculation includes the resulting joint probabilities, and the finite-width proof uses sampling without replacement. The starting record and client maps build on the earlier project note When Repair Falls Behind. All definitions needed for this investigation are restated here.

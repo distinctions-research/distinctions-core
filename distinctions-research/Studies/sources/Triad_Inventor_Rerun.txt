@@ -1,0 +1,221 @@
+[[page 1]]
+DISTINCTIONS / TRIAD                                                                         01 • TRANSFER RESULTS
+
+Better proposals, similar performance
+A shared inventor learned which proposed gates would reduce prediction error on unfamiliar
+tasks. Its advantage largely disappeared by the time the learner acted.
+
+  8,192                                  3.15 million                               576
+  growing donors                         four-way comparisons                       paired test lives
+
+What happened in the six new worlds?
+Both advisors saw the same 96 features and chose one of four proposals per slot. Each local learner
+had 32 full fits per update. It kept its graph through six worlds and never sent test outcomes back to
+the advisor.
+
+World                             Growing          Linear                Difference in percentage points
+
+Mooring                          85.09%         85.19%
+
+Microgrid                        78.00%         78.18%
+
+Rail routing                     58.92%         59.78%
+
+Canal lock                       88.09%         88.06%
+
+Foraging                         89.80%         89.77%
+
+Radio                            34.96%         35.16%
+
+Overall                          72.47%         72.69%
+
+                                                                  -2          -1         0          +1         +2
+
+  Growing minus linear was -0.22 pp. The paired 95% interval ran from -0.45 to +0.02 pp.
+
+Each scorer won exactly 288 lives. By the final check in each world, success averaged 74.84% for
+the growing model and 75.08% for linear. Mean reward also slightly favored linear, 0.254 versus
+0.251.
+
+Success is the share of four-command outcomes above zero, averaged across four checkpoints per world. Dots
+show paired differences. Intervals resample whole recipients, conditional on this trained graph and fixed suite.
+
+SHARED INVENTOR     /   DECEMBER 2026                                                                        01 / 05
+
+[[page 2]]
+DISTINCTIONS / TRIAD                                                                          02 • LEARNING RULE
+
+Credit at the point of choice
+The advisor now learns from the four raw wirings it will have to choose among. A new gate
+can use evidence collected before that gate existed.
+
+Two changes to the update
+01 Compare raw proposals                                    02 Retain past comparisons
+Describe each proposal before fitting. Measure its          Store the correlations between features and
+reduction in squared prediction error on 2,048              outcomes. Whenever a gate appears, evaluate it on
+separate rows. Subtract the four-way mean so the            archived records, add the missing correlations and
+score predicts which option is worth fitting in this        solve jointly for all weights. Both learners get the
+particular choice.                                          same regularization.
+
+The growing scorer found more high-gain proposals
+Selected proposals above the fixed threshold on 589,824 identical four-way choices. Each point uses a frozen
+advisor, with the same ordinary learner supplying the candidate sets.
+
+  4.1%                                                                                             4.05%
+                                                                     4.03%
+                                        4.01%
+  4.0%
+
+  3.9% 3.87%
+
+                                        3.86%                        3.86%                         3.86%
+  3.8% 3.84%
+           64                           1,024                        4,096                         8,192
+
+                                           Donors seen by the advisor
+
+                                    Growing                      Linear
+
+The final gap was +0.194 points (95% interval +0.168 to +0.221), or 5.0% more high-gain
+proposals. It led in all six worlds. A model restricted to one layer of learned gates scored 4.06%,
+essentially matching the deeper graph at 4.05%.
+
+A strong proposal reduces held-out squared error by more than 0.00075. The initial target counted only positive
+gains and compressed their size. The curve measures screening at fixed learner states. Live behavior is a separate
+test. The final advisor grew 231 Boolean gates to depth eight. This is a simulated benchmark.
+
+SHARED INVENTOR     /   DECEMBER 2026                                                                       02 / 05
+
+[[page 3]]
+DISTINCTIONS / TRIAD                                                                   03 • WHERE THE GAIN WENT
+
+The price of more upside
+On a new set of 96 ordinary learners, we traced each recommendation through local
+competition and the final veto. Most extra upside came with extra downside.
+
+Average contribution to prediction gain
+Units are millionths of squared prediction error per screened choice. Positive values improve prediction. Both halves
+of the chart use the same scale.
+
+                             Losses                                          Gains                               Net
+
+Growing                 -184.1                                                           +159.8               -24.3
+
+Linear                   -177.0                                                        +151.7                 -25.3
+
+  An extra +8.08 units of upside came with -7.12 units of additional losses per choice.
+
+What survived local selection?
+ Measurement                                                          Growing                               Linear
+
+ Gain of group leader, millionths                                       -6.49                               -4.30
+
+ Confirmation gain of finalist, millionths                            310.25                              314.63
+
+ Updates that admitted an edit                                        48.49%                             48.63%
+
+ Immediate change in live success                                  +0.773 pp                          +0.780 pp
+
+The advisors picked different candidates in 33.2% of slots. After ranking and confirmation, they
+installed the same recipe or both declined to edit in 70.5% of updates. The immediate success
+difference was -0.006 points, with a 95% interval of -0.033 to +0.022.
+
+The first two rows use different selections and evaluation splits. For each accepted edit we evaluated its exact
+change to the action score on fresh episodes. Rejections contribute zero to the immediate effect. These are marginal
+effects at shared states. The full-life comparison on page 1 includes the accumulation of earlier decisions.
+
+SHARED INVENTOR     /   DECEMBER 2026                                                                       03 / 05
+
+[[page 4]]
+DISTINCTIONS / TRIAD                                                                            04 • SIGNED CREDIT
+
+Learning to avoid costly mistakes
+We retrained both advisors from scratch with a signed target. The growing model learned to
+choose edits with better average predictive value across two suites.
+
+Prediction gain on identical four-way choices
+Each suite uses 96 independent recipient lives. Values are millionths of a unit of squared prediction error removed
+per choice. Higher is better.
+
+ Frozen advisor                                  Growing          Linear          Gap                   95% interval
+
+ Six worlds, upside only                          -26.33         -26.44         +0.11                 [-1.15, +1.44]
+
+ Six worlds, signed                              +17.77           -0.21       +17.97              [+16.48, +19.52]
+
+ Four more, upside only                          +23.34         +21.92          +1.41                [+0.57, +2.27]
+
+ Four more, signed                               +38.74         +34.07          +4.67                [+3.80, +5.56]
+
+With signed credit, the growing model led on mean prediction gain in 96 of 96 lives in the first suite
+and 85 of 96 in the second. In the first suite, 17.65 of the 17.97 extra units came from smaller
+losses. All selected options had valid fits.
+
+Success while learning on the same 192 seeds per suite
+
+ Test                                          Growing           Linear         Gap, pp             95% interval, pp
+
+ Six worlds, upside only                       72.22%          72.59%             -0.37               [-0.76, +0.02]
+
+ Six worlds, signed                            72.86%          73.09%            -0.22                [-0.61, +0.17]
+
+ Four more, upside only                        79.84%          79.88%             -0.04               [-0.17, +0.08]
+
+ Four more, signed                             79.76%          79.85%            -0.09                [-0.24, +0.05]
+
+On the first suite, signed credit improved the growing advisor by 0.64 points and linear by 0.50. The
+improvement did not repeat on the four additional worlds. Neither suite produced a reliable live
+advantage over the matched linear scorer.
+
+The second suite adds gait control, traffic signals, radar and a fuel-limited glider. The lower table uses a subset of
+primary lives for the six-world comparison. Both credit rules use identical seeds in each suite. These follow-ups are
+exploratory.
+
+SHARED INVENTOR      /   DECEMBER 2026                                                                        04 / 05
+
+[[page 5]]
+DISTINCTIONS / TRIAD                                                       05 • CONTROLS AND INTERPRETATION
+
+What should the inventor learn next?
+A useful score should tell us whether choosing a wiring changes the edit that gets installed,
+and whether that change helps the agent. Local prediction gain answers only part of that
+question.
+
+Changing which cases receive credit reversed the ranking
+ Readout evidence                                            High-gain picks                       Live success
+
+ One early pair per update                                          4.038%                            72.17%
+
+ Two late finalists per update                                     3.529%                             74.00%
+
+ Last 64 donors, all raw sets                                       3.985%                            72.27%
+
+ All donors, all raw sets                                           4.051%                            72.13%
+
+ Prior lab advisor                                                  2.903%                            73.10%
+
+ Fit all 128 choices locally                                        5.075%                            74.61%
+
+The early-pair readout picked more high-gain proposals, yet the finalist readout won by 1.83 points
+in live success. The finalist model’s linear control scored 73.61%. The 0.39-point gap was
+inconclusive. These tests use 96 lives per panel.
+
+Other checks
+Fit budget                  With eight fits, growing and linear reached 69.34% and 69.37%. With only one fit
+                            they reached 61.39% and 61.99%. Removing competition did not rescue the growing
+                            scorer.
+
+A recurring rule            A learned XOR fired when exactly one operand had strong marginal association.
+                            Adding it alone to linear changed the high-gain rate by -0.001 points. Removing it
+                            and refitting changed the full model by -0.002 points.
+
+Search seed                 A second graph on 384 unused lives scored 72.71% versus 72.73% for linear. The
+                            gap was -0.02 points, with a 95% interval of [-0.30, +0.26]. On the four additional
+                            worlds it trailed by 0.16 points.
+
+Next test
+Hold the other 31 slot choices fixed. For each possible replacement, recompute the local winner and
+veto. Give the proposal credit for the change in the winning policy on fresh episodes, including zero
+when the installed edit is unchanged.
+
+SHARED INVENTOR      /   DECEMBER 2026                                                                    05 / 05

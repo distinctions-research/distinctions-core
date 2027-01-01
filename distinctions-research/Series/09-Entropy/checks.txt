@@ -1,0 +1,17 @@
+== composition5.py ==
+d=4, T=3, vertices=102, arcs=870, positive=864, basis bits=2285, feedback=89, broadcast=2196
+d=4, T=3, vertices=102, arcs=870, positive=848, basis bits=2355, feedback=99, broadcast=2256
+Four atoms: I(A;B|C)=I(A;B|D)=I(C;D)=0, Ingleton difference=-0.122556248918 bits.
+Directed cycles: 360 capacity lists, every assignment checked.
+All composition checks passed.
+== path5.py ==
+Counting: 16384 diagonals and 16384 inputs, N=7, 128 equal-sized message classes
+Mixing: d=40, N=22, 80 basis inputs, all row and column weights at most 3
+== algebra5.py ==
+12 free operators, 25 intermediate operators, 8 zero checks, 254 signals, 906 dependencies.
+Dimensions 1–10: 9060 functional dependencies verified at rank 3n−1 with the first bit of Y fixed.
+Unrestricted rank-one failures by dimension: [1, 1, 2, 1, 2, 1, 2, 1, 2, 1]
+1829 input occurrences, 9111 rows, N=5467. Unit triangular, row and column weights at most three.
+== row_checks.py ==
+All 9111 row decoders factor on the intended subspace at lengths 1 through 10.
+Mixed task rows=13175, core=7502, 27 count vectors. All row decoders factor.

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>The clock nobody asked for · Distinctions</title>
+<style>
+:root{--ink:#122f36;--teal:#006858;--clay:#a1401c;--quiet:#486369;--line:#c9d6d2;--paper:#f7f6ef}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.52 system-ui,sans-serif}
+main,nav,footer{max-width:1104px;width:92%;margin:auto}
+a{color:var(--teal);text-underline-offset:4px}
+nav,footer,.row,header,.legend{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav,footer{border-bottom:1px solid var(--line);padding:18px 0;font-size:14px}
+nav strong,small,.kicker{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+nav strong{margin-right:auto}.kicker{color:var(--clay)}
+header{justify-content:space-between;padding:30px 0 24px}header p{max-width:max(24rem,48ch);margin:0;color:var(--quiet)}
+h1,h2,h3,.number,output{font-family:Georgia,serif;font-weight:400;line-height:1.13;margin:0}
+h1{font-size:clamp(38px,4.8vw,58px);letter-spacing:-.035em;max-width:16ch;margin-top:6px}
+h2{font-size:30px}h3{font-size:24px}p{margin:10px 0 0}button,input{font:inherit;cursor:pointer}
+button{color:var(--teal);background:transparent;border:1px solid var(--line);border-radius:6px;padding:5px 12px;font-size:14px}
+button:hover{background:#e8f6ef}:focus-visible{outline:3px solid #ce6e29;outline-offset:4px}
+.experiment{display:grid;grid-template-columns:minmax(245px,31%) minmax(0,1fr);border:1px solid var(--line);border-radius:14px;background:white;overflow:hidden}
+.controls,.result{padding:clamp(18px,2.3vw,32px);min-width:0}
+.controls{background:#e8f0eb;display:flex;flex-direction:column;gap:22px}
+.row{justify-content:space-between;gap:8px}label{font-weight:650;font-size:15px}
+output{font-size:26px;color:var(--teal)}
+input{display:block;width:100%;accent-color:var(--teal);margin:10px 0 6px}
+.hint,.legend,.caption,footer{font-size:14px;color:var(--quiet)}
+.numbers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;border-bottom:1px solid var(--line);padding:0 0 22px}
+.number{display:block;font-size:clamp(29px,3.7vw,46px);margin:3px 0;letter-spacing:-.03em;font-variant-numeric:lining-nums tabular-nums}
+.clay{color:var(--clay)}.teal{color:var(--teal)}.result h3{margin-top:23px}
+#chart{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));align-items:end;height:146px;gap:clamp(2px,.6vw,7px);border-bottom:1px solid var(--ink);margin-top:16px;background:linear-gradient(to bottom,#dde7e2 1px,transparent 1px) 0 0 / 100% 50%}
+.bar{background:#679a92;border-radius:3px 3px 0 0;width:100%}.bar.hit{background:var(--clay)}
+#ticks{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:clamp(2px,.6vw,7px);font-size:12px;text-align:center;margin:4px 0 12px}
+.legend{gap:12px}.legend span:before{content:'';display:inline-block;background:#679a92;width:10px;height:10px;margin-right:6px}
+.legend .hit:before{background:var(--clay)}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:30px 0}
+.notes p{max-width:60ch}.notes small{display:block;color:var(--clay);margin-bottom:6px}
+footer{border-top:1px solid var(--line);border-bottom:none;padding-bottom:36px}
+@media(max-width:810px){header p{max-width:max(32rem,65ch)}.experiment,.notes{grid-template-columns:1fr}
+.controls{gap:14px}nav strong{width:100%}header{padding:20px 0;gap:10px}h1{max-width:20ch}
+nav{gap:10px}small{font-size:11px}.notes{gap:22px}#chart{height:125px}.hint{font-size:13px}}
+</style>
+</head>
+<body>
+<nav><strong>Distinctions &nbsp; / &nbsp; Experiment</strong>
+<a href="../Explore.html">Theorem finder</a><a href="CLOCKS.md">Derivation</a><a href="../distinctions-lean/Distinctions/Observer/ForcedClock.lean">Lean proof</a></nav>
+<main>
+<header><div><div class="kicker">Time &amp; memory</div><h1>The clock nobody asked for</h1></div>
+<p>Repeat one job. The device must give the right answer when it stops. Nobody asks how long it ran. Can the device hide a failure by moving it to an unlikely age?</p></header>
+<section class="experiment" aria-label="Geometric stopping experiment">
+<div class="controls">
+<div class="row"><h2>The job</h2><button id="reset">Reset</button></div>
+<div><div class="row"><label for="p">Possible labels</label><output id="labels" for="p">4</output></div>
+<input id="p" type="range" min="3" max="16" value="4">
+<div class="hint">One label stays fixed during the run. The target shares half its weight with the old position.</div></div>
+<div><div class="row"><label for="d">Available phases</label><output id="phases" for="d">4</output></div>
+<input id="d" type="range" min="1" max="12" value="4">
+<div class="hint">At most this many rotating terms in each failure amplitude.</div></div>
+<div><div class="row"><label for="q">Chance to continue</label><output id="survival" for="q">75%</output></div>
+<input id="q" type="range" min="0" max="99" value="75">
+<div class="hint" id="waiting"></div></div>
+</div>
+<div class="result">
+<div class="numbers" aria-live="polite">
+<div><small>At age zero</small><b class="number teal" id="base"></b><span class="hint">Lower bound on virtual mean error</span></div>
+<div><small>At retirement</small><b class="number clay" id="loss"></b><span class="hint">Lower bound on actual mean error</span></div>
+</div>
+<h3>When the error comes back</h3>
+<p class="caption" id="explain"></p>
+<div id="chart" role="img" aria-label="Relative stopping weights at ages one to twenty-four"></div>
+<div id="ticks" aria-hidden="true"></div>
+<div class="legend"><span>Stopping weight</span><span class="hit">Weight at a cycle return</span></div>
+<p class="caption" id="tail"></p>
+</div></section>
+<section class="notes">
+<div><small>01 &nbsp; Exact service</small><h3 id="exactTitle">Every possible age counts</h3>
+<p id="exact"></p></div>
+<div><small>02 &nbsp; Unread retirement</small><h3>Probabilities add across ages</h3>
+<p>The first hit stops the run. Even without reading its time, the equipment distinguishes different stopping ages. A coherent sum over times changes the experiment. The phase count measures occupied frequencies. It can be smaller than the number of apparatus dimensions.</p></div>
+</section>
+<noscript>Enable JavaScript for the controls or read the worked example in the derivation.</noscript>
+</main>
+<footer>Illustration of conditional bounds · <a href="../distinctions-lean/Distinctions/Observer/Retirement.lean">Cycle construction</a><a href="../distinctions-lean/Distinctions/Observer/VirtualTest.lean">Virtual error</a><a href="CLOCKS.md">Hypotheses and limits</a></footer>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+function experiment(p,d,q){
+  const base=(p-1-Math.sqrt(p+1))**2/(2*p*p);
+  const factor=(1-q)*q**(d-1)/(1-q**d);
+  return {base,factor,loss:base*factor,tail:q**24};
+}
+function pct(x){
+  if(x===0) return '0%';
+  if(x<0.00001) return (x*100).toExponential(2)+'%';
+  return (x*100).toLocaleString('en-US',{maximumSignificantDigits:4})+'%';
+}
+function render(){
+  const p=+el('p').value,d=+el('d').value,q=el('q').value/100;
+  const r=experiment(p,d,q);
+  function show(id,text){el(id).textContent=text}
+  show('labels',p);show('phases',d);show('survival',pct(q));
+  show('waiting','Mean stopping age '+(1/(1-q)).toFixed(2)+'. The first possible stop is age 1.');
+  show('base',pct(r.base));show('loss',pct(r.loss));
+  show('explain',(d===1?'One phase keeps the same error weight at every age.':
+    'A sum of '+d+' equally spaced phases repeats the initial amplitude at ages '+d+', '+2*d+', '+3*d+' and so on. At other ages the terms cancel.')+
+    ' Those returns carry '+pct(r.factor)+' of the stopping probability.');
+  const chart=el('chart'),ticks=el('ticks');
+  chart.replaceChildren();ticks.replaceChildren();
+  for(let n=1;n<=24;n++){
+    const bar=document.createElement('div'), tick=document.createElement('div');
+    const hit=n%d===0;
+    bar.className='bar'+(hit?' hit':'');
+    bar.style.height=q**(n-1)*100+'%';
+    bar.title='Age '+n+' · '+pct((1-q)*q**(n-1))+(hit?' · cycle return':'');
+    tick.textContent=(n===1||n%4===0)?n:'';
+    chart.append(bar);ticks.append(tick);
+  }
+  show('tail','Ages 1–24, scaled to the first bar. After age 24, '+pct(r.tail)+' of the probability remains. The bound includes the entire tail.');
+  show('exact',p===3?'At three labels the virtual bound is zero. This argument alone forces no age record.':
+    'Require perfect service at ages 1 through 24 instead. At least 25 dimensions are necessary. For some fixed label a single measurement guesses each age correctly with probability at least '+pct(r.base)+'. That bound holds separately at every age, even one that rarely occurs.');
+}
+for(const id of ['p','d','q']) el(id).oninput=render;
+el('reset').onclick=()=>{el('p').value=4;el('d').value=4;el('q').value=75;render()};
+el('reset').onclick();
+</script>
+</body>
+</html>

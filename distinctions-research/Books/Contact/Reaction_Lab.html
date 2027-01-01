@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>What One Bit Forces · Interactive lab</title>
+<style>
+:root{--ink:#152e47;--mute:#466276;--sea:#00665d;--mist:#e1f3ec;--rule:#cfdfdd;--paper:#f8f9f5;--rust:#aa4421;--sand:#fbecdf;--blue:#3f5291;--white:#fff;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.56 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}main,header>div{width:min(1160px,94%);margin:auto}
+header{background:var(--ink);color:#fff}header>div{min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;padding-block:12px}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}header a{text-decoration:none;color:#deefec;font-size:.85rem}header nav{display:flex;gap:20px;flex-wrap:wrap}
+.kicker,.sectionno,.mini,.tag{font-weight:750;font-size:.73rem;letter-spacing:.135em;text-transform:uppercase}
+.kicker{color:#c4e8de}.kicker span{color:white;padding-right:10px}
+.hero{padding:36px 0 24px;display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:center}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.04;letter-spacing:-.032em}h1{font-size:clamp(2.3rem,5vw,3.95rem);max-width:700px}
+h2{font-size:clamp(1.8rem,3.4vw,2.7rem)}h3{font-size:1.09rem;line-height:1.27}p+p{margin-top:.65em}.sub,.caption,.small{color:var(--mute)}.sub{font-size:1.03rem;line-height:1.57}.caption{font-size:.84rem;line-height:1.5}.small{font-size:.91rem}.mini,.sectionno{color:var(--sea)}.sectionno{margin:0 0 10px}
+.panel,.metrics{border:1px solid var(--rule);background:#fff;border-radius:13px;overflow:hidden;min-width:0}
+button,input,select{font:inherit;accent-color:var(--sea);cursor:pointer}button,select{line-height:1.2;border:1px solid #abc5c5;border-radius:6px;background:white;color:var(--ink);padding:9px 13px;font-size:.85rem;font-weight:650}
+button:hover,button[aria-pressed=true]{background:var(--mist);border-color:var(--sea);color:var(--sea)}
+:focus-visible{outline:3px solid #dc8d2c;outline-offset:4px}input[type=range]{display:block;width:100%;margin:10px 0 0;height:23px}input[type=checkbox]{width:19px;height:19px;flex-shrink:0;margin:2px 0}
+fieldset{border:0;margin:0;padding:0}
+.world{display:grid;grid-template-columns:34% 66%;align-items:stretch}
+.settings{padding:22px 23px 20px;background:#f0f6f3;border-right:1px solid var(--rule)}
+.line,.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.row{align-items:center}.row button{font-size:.8rem;padding:7px 10px}.controls{margin-top:19px}.line label{font-weight:650;font-size:.93rem}.line output{color:var(--sea);font-weight:750;font-size:1.1rem}
+.extrema{color:var(--mute);display:flex;justify-content:space-between;font-size:.74rem}
+.choices{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}.choices button{flex:1;padding:8px 6px}
+.check{display:flex;gap:10px;align-items:flex-start;border-top:1px solid #cbdcd6;margin-top:18px;padding-top:17px;font-size:.92rem;line-height:1.3;cursor:pointer}
+.check strong{display:block;margin-bottom:6px}.check .caption{display:block}.mainchart{padding:22px 24px}
+.tag{color:var(--rust);background:var(--sand);border-radius:20px;letter-spacing:.05em;font-size:.69rem;padding:6px 11px}.tag.in{background:var(--mist);color:var(--sea)}
+svg{width:100%;height:auto;display:block;overflow:visible;font-family:inherit}svg text{font-family:inherit;font-size:12px}svg .tiny{font-size:11px}svg .bold{font-weight:700}
+#sky{margin:12px auto 6px}#sky,#curve,#relay{touch-action:pan-y}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:16px}
+.meas{padding:16px 20px;border-right:1px solid var(--rule);min-width:0}.meas:last-child{border-right:0}
+.meas small,.meas span{display:block;color:var(--mute);font-size:.8rem;font-weight:550}.meas output,.bignum{display:block;letter-spacing:-.025em;line-height:1.25;font-weight:700;font-size:clamp(1.35rem,2.8vw,2rem);white-space:nowrap;overflow-wrap:normal}
+.meas strong,.teal{color:var(--sea)}.rust{color:var(--rust)}.meas span{font-weight:400}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:4px 0 17px}.tiles div{padding:12px 10px;border-top:2px solid var(--rule);font-size:.81rem;color:var(--mute)}.tiles b{display:block;color:var(--ink);font-size:1.12rem}
+.note{padding:15px 17px;background:var(--mist);font-size:.93rem;line-height:1.5;border-radius:8px}.note.warn{background:var(--sand)}.note strong{color:var(--sea)}.note.warn strong{color:var(--rust)}
+.grid{display:grid;grid-template-columns:1.53fr 1fr;gap:23px;align-items:center;padding:23px}.grid>*{min-width:0}
+.gap{margin-top:16px}.pad{padding:21px 23px}.block{margin-top:42px;scroll-margin-top:15px}.block>.sub{max-width:820px;margin-top:13px;margin-bottom:20px}.sep{border-top:1px solid var(--rule);padding-top:16px;margin-top:17px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.81rem;color:var(--mute);margin:11px 0 3px}.legend i{width:19px;display:inline-block;border-top:3px solid var(--sea);vertical-align:middle;margin-right:6px}.legend .dash{border-color:var(--blue);border-top-style:dashed}.legend .red{border-color:var(--rust)}
+.details{border-bottom:1px solid var(--rule);margin-top:10px;padding:0 0 8px}.details p,.details li{font-size:.91rem;max-width:900px}.details>div{padding:4px 0 13px}summary{cursor:pointer;padding:10px 0;font-size:.93rem;font-weight:650;color:var(--sea)}
+.math{font-family:var(--mono);font-size:.85rem;padding:13px 16px;color:#17374e;background:#eff4f2;overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.75;border-radius:5px;margin:10px 0}
+kbd{font:inherit;color:var(--sea);font-weight:700}.foot{font-size:.83rem;margin:30px 0;padding:20px 0;color:var(--mute);border-top:1px solid var(--rule)}
+.echo{display:grid;grid-template-columns:1.1fr 1fr;gap:25px}.echo .line{font-size:.88rem;border-bottom:1px solid var(--rule);padding:8px 0}.echo .line span{color:var(--mute)}.echo .line b{font-family:var(--mono);font-size:.9rem}
+#echoNum{font-size:2.3rem}.relayrow{display:flex;gap:20px;align-items:baseline;flex-wrap:wrap}.relayrow .bignum{font-size:1.56rem}.relayrow small{font-size:.8rem}
+@media(max-width:850px){.world{grid-template-columns:1fr}.settings{border-right:0;border-bottom:1px solid var(--rule)}.inputs{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 25px}.hero,.grid{grid-template-columns:1fr;gap:15px}.hero{padding-top:25px}.meas{padding:14px}.meas span{font-size:.73rem}}
+@media(max-width:620px){.metrics{grid-template-columns:1fr 1fr}.meas:nth-child(even){border-right:0}.meas:nth-child(-n+2){border-bottom:1px solid var(--rule)}.inputs,.echo{grid-template-columns:1fr;gap:7px}.controls{margin-top:12px}.mainchart,.pad,.grid,.settings{padding:16px}.hero{padding-bottom:18px}header>div{gap:7px}.tiles{gap:6px}.tiles div{padding:7px 0;font-size:.74rem}.tiles b{font-size:.94rem}.check{margin-top:11px}.sub{font-size:.96rem}.grid{gap:12px}.block{margin-top:32px}.meas output{font-size:1.58rem}.mainchart .row{gap:6px}}
+@media print{body,header{background:white;color:var(--ink)}nav,.choices,button,input,.extrema{display:none!important}.kicker,.kicker span{color:var(--ink)}.panel,.metrics{break-inside:avoid}.hero{padding-top:12px}}
+</style>
+<style>svg text{font-size:14px;fill:#466276}svg{margin-top:10px}.mini{color:var(--sea)}.block h2{margin-top:9px}.caption{font-size:.89rem}.sectionno{color:var(--sea);margin-bottom:12px}.meas output{margin:.22em 0}.controls p{font-size:.89rem}.settings h3{color:#152E47}#status{margin-top:13px}.mainchart,.settings{min-width:0} @media(max-width:480px){.meas output{font-size:1.35rem}svg text{font-size:17px}.mainchart{padding:12px}} </style>
+
+<style>
+:root{--sage:#d9eee7;--rule:#c8d9d8}
+h1{max-width:680px}h2{max-width:950px}.block>.sub{max-width:890px}
+summary{padding:13px 0}.kicker{letter-spacing:.115em}
+button{line-height:1.3}input,button{touch-action:manipulation}
+section{scroll-margin-top:12px}.mainchart svg,.settings svg{margin-bottom:4px}
+.indicators{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:17px 0 0}
+.indicators article{border:1px solid var(--rule);border-radius:9px;padding:13px 15px;background:white}
+.indicators h3{font-size:.95rem}.indicators output{font-size:1.13rem;font-weight:700;color:var(--sea)}
+.indicators svg{height:72px;margin:3px 0 8px}.indicators .caption{font-size:.8rem}
+svg .node{fill:var(--sea);stroke:#fff;stroke-width:2}
+svg .edge{fill:none;stroke:var(--ink);stroke-width:2.3;stroke-linecap:round}
+svg .alt{stroke:var(--rust);stroke-dasharray:4 4}
+.note{margin-top:15px}.caption+.note{margin-top:13px}.mainchart .note+.caption{margin-top:12px}
+table{border-collapse:collapse;text-align:right;width:100%;margin:12px 0;font-size:.92rem}
+th,td{padding:9px;border-bottom:1px solid var(--rule);vertical-align:middle}th:first-child{text-align:left;padding-left:0}thead{color:var(--mute)}tbody td:last-child{color:var(--sea);font-weight:750}
+.controls+.line{margin-top:14px}.settings .caption{margin-top:13px}.row+.small{margin-top:12px}
+.fine{font-family:var(--mono);font-size:.86rem}
+.formula{font-family:Georgia,serif;font-size:1.19rem;text-align:center;padding:8px 0;line-height:1.4}
+svg text{font-size:14px;fill:#405965}svg .focus{font-weight:750;fill:var(--ink)}
+#slopeRange{letter-spacing:-.015em;font-size:clamp(1.18rem,2.17vw,1.73rem)}.metrics{align-items:stretch}
+#priceHint,#splitHint{line-height:1.48}.block .legend{margin-top:0}
+.note p{margin-top:8px}.wide{max-width:850px}
+@media(max-width:690px){.indicators{grid-template-columns:1fr 1fr;gap:8px}.indicators article{padding:10px}th,td{font-size:.81rem;padding:7px 4px}.tag{font-size:.64rem}}
+@media(max-width:480px){svg text{font-size:17px}.meas output{font-size:1.3rem}#slopeRange{font-size:1.03rem}.meas{padding:12px}.meas small{font-size:.76rem}.indicators h3{font-size:.87em}.indicators .caption{font-size:.75rem}.indicators svg{height:63px}.choices{flex-wrap:wrap}.meas span{white-space:normal}.settings{padding:16px}.formula{font-size:1.04rem}th,td{font-size:.75rem}table{line-height:1.25}}
+@media print{.world{display:block}.settings{background:#f5f9f7}.block{break-before:page}.panel{break-inside:auto}.mainchart,.indicators,.metrics{break-inside:avoid}}
+</style>
+<style>
+.title{margin:39px auto 25px}.title h1{max-width:none}.title p{margin-top:17px;max-width:870px}.subtitle{font-size:1.08rem}
+#reset{background:transparent;color:#e7f5ef;border-color:#94b4b0}
+#reset:hover{color:white;border-color:white}.row .tag{max-width:100%}.mids{font-variant-numeric:tabular-nums}
+nav{align-items:center}section{scroll-margin-top:14px}.sectionno{letter-spacing:.15em}
+.svgAxis{font-size:15px}.legend .dash{border-color:var(--rust)}.key{width:12px;height:12px;display:inline-block;border-radius:50%;margin-right:5px;background:var(--sea)}.key.r{background:var(--rust)}
+.chartTitle{line-height:1.26}.meas output{font-size:clamp(1.19rem,2.3vw,1.82rem)}
+.controls label em{font-weight:400}.note{overflow-wrap:anywhere}.legend{line-height:1.34}
+@media(max-width:620px){header nav{gap:10px}.title{margin-top:22px}header a{font-size:.82rem}.wide{font-size:.96rem}.meas output{font-size:1.17rem}h1{font-size:2.16rem}}
+@media(max-width:360px){.meas output{font-size:1.03rem}.meas{padding:9px}.tiles b{font-size:.9rem}}
+</style>
+<style>
+.profile{display:grid;grid-template-columns:1.12fr 1fr;gap:30px;align-items:center}
+.range{height:8px;display:inline-block;width:106px;background:linear-gradient(90deg,#aa4421,#d8e3db,#00665d);border-radius:5px}.ruler{display:flex;gap:9px;align-items:center;flex-wrap:wrap;justify-content:center;color:var(--mute);font-size:.8rem;margin-bottom:12px}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.counter{padding:12px 5px;border-bottom:1px solid var(--rule);text-align:center}.counter b{font-size:1.18rem}.counter small{display:block;color:var(--mute)}
+.world svg text{font-weight:500;font-size:15px}.world svg .focus{font-weight:750;fill:var(--ink)}
+table td:last-child{font-variant-numeric:tabular-nums}.equations{word-break:normal}.small-tag{color:var(--rust);font-size:.84rem}
+.figurebox{background:#f8faf9;border:1px solid #e2eae7;border-radius:8px;margin:15px 0 10px;padding:0 4px}
+.figurebox svg{margin:0}.meas output{font-size:clamp(1.1rem,2.4vw,1.8rem)}
+@media(max-width:730px){.profile{grid-template-columns:1fr;gap:12px}.world svg text{font-size:17px}td,th{font-size:.8rem}.counter b{font-size:.96rem}.counter small{font-size:.76rem}}
+</style>
+</head>
+<body>
+<header><div><div class="kicker"><span>Distinctions</span> / Physics lab</div><nav aria-label="Experiments"><a href="#path">Network</a><a href="#recorder">Recorder</a><a href="#test">Local test</a><a href="#access">Access</a><button id="reset">Reset all</button></nav></div></header>
+<main>
+<noscript>Enable JavaScript for the calculations. The lab runs entirely offline.</noscript>
+<div class="title"><div class="sectionno">Four experiments &nbsp; / &nbsp; 29 December 2026</div><h1>What One Bit Forces</h1>
+<p class="sub subtitle">A physical contact might follow the motion of one part of a system and leave another part alone. How much disagreement can it hide? Change the routes between two ends, then build a working recorder that misses an interaction in its own spins.</p></div>
+<section id="path" class="block">
+<div class="sectionno">01 &nbsp;/&nbsp; Connected qubits</div><h2>What does it cost to hide a difference?</h2>
+<p class="sub">Every bond carries an interaction. Its gain says how strongly the contact picks it up. Fix the left bond at full gain and the right bond at zero. The other gains can adapt. The score below measures how far the contact is from commuting with the live Hamiltonian. A smaller score makes their disagreement harder to detect by this test.</p>
+<div class="metrics" aria-live="polite">
+<div class="meas"><small>Current cost</small><output id="cost"></output><span>Squared commutator</span></div>
+<div class="meas"><small>Minimum cost</small><output id="opt" class="teal"></output><span>All free gains optimized</span></div>
+<div class="meas"><small>Effective resistance</small><output id="resistance"></output><span>Inverse minimum cost</span></div>
+<div class="meas"><small>Largest gain jump</small><output id="jump" class="rust"></output><span>Between adjacent bonds</span></div>
+</div>
+<div class="panel world"><div class="settings"><h3>Choose the physical network</h3>
+<div class="choices"><button id="chain" aria-pressed="true">Chain</button><button id="ring" aria-pressed="false">Ring</button><button id="ladder" aria-pressed="false">Ladder</button></div>
+<div class="controls"><div class="line"><label for="length">End separation</label><output id="lengthVal" for="length"></output></div>
+<input id="length" type="range" min="3" max="15" step="1" value="7"><div class="extrema"><span>3 bonds apart</span><span>15 bonds apart</span></div></div>
+<div class="controls"><div class="line"><label for="weak">Central strength J</label><output id="weakVal" for="weak"></output></div>
+<input id="weak" type="range" min=".05" max="1" step=".05" value=".25"><div class="extrema"><span>Weak cut</span><span>Uniform</span></div>
+<div class="choices"><button id="weaken">Set to 0.1</button><button id="uniform">Equal strength</button></div></div>
+<div class="controls"><div class="line"><label for="mix">Concentrate the jump</label><output id="mixVal" for="mix"></output></div>
+<input id="mix" type="range" min="0" max="100" step="1" value="0"><div class="extrema"><span>Optimum</span><span>Single step</span></div>
+<div class="choices"><button id="relax">Minimize</button><button id="step">Abrupt change</button></div></div>
+<p class="caption">Separation counts steps between bonds sharing a site. All bonds at the middle step from the left use strength J. Every other bond has strength 1. All three Pauli components on a bond have the same strength and gain.</p></div>
+<div class="mainchart"><div class="row"><h3 id="networkTitle">Gain on each bond</h3><span class="tag" id="networkStatus"></span></div>
+<div class="figurebox"><svg id="networkPlot" viewBox="0 0 600 230" role="img" aria-label="Physical network with gains encoded by line colors and weak bonds marked by diamonds"></svg></div>
+<div class="ruler"><span>0</span><span aria-hidden="true" class="range"></span><span>1</span><span>◆ &nbsp;Weak bond</span></div>
+<div class="row sep"><h3>Gain across the network</h3><span id="networkSize" class="small"></span></div>
+<svg id="gainPlot" viewBox="0 0 600 265" role="img" aria-label="Current and optimal bond gains by number of steps from the left bond"></svg>
+<div class="legend"><span><i></i>Current gain</span><span><i class="dash"></i>Optimum</span></div>
+<p class="caption">The line follows one shortest route. Dots include all bonds, including side routes. Horizontal position is the number of steps from the left bond.</p>
+<p id="networkText" class="note"></p></div></div>
+<div class="panel gap pad profile"><div>
+<h3>Same separation, different paths</h3>
+<table><thead><tr><th>Network</th><th>Bonds</th><th>Minimum</th><th>Resistance</th></tr></thead>
+<tbody id="comparison"></tbody></table>
+<p class="caption">Each row uses the current strength and end separation. All three costs are independently minimized.</p></div>
+<div><h3>Where does the score come from?</h3>
+<p class="small gap">Give each pair of incident bonds e and f weight 24 Jₑ² J<sub>f</sub>². Multiply by their squared gain difference and add over pairs. The optimum is the voltage profile of an electrical network whose nodes are the original bonds.</p>
+<p class="small" id="chainCheck"></p></div></div>
+<details class="details"><summary>Inspect the exact identity and its limits</summary><div>
+<p>The live Hamiltonian G is a sum of Pauli interactions Jₑₐ σᵢᵃ σⱼᵃ. The contact C multiplies each term by its own gain gₑₐ. On a triangle-free simple graph, contributions to the commutator come from two distinct incident bonds and unequal axes. Distinct three-site Pauli strings are orthogonal.</p>
+<div class="math">cost = Tr([G,C]†[G,C]) / 2ⁿ
+     = Σ 4 Jₑₐ² J<sub>fb</sub>² (gₑₐ − g<sub>fb</sub>)²
+     = Σ 24 Jₑ² J<sub>f</sub>² (gₑ − g<sub>f</sub>)²  for equal axes</div>
+<p>The first sum counts unordered adjacent bond pairs and six assignments of unequal axes. The second uses one gain per bond. Each free optimum gain is the weighted mean of its neighbors. The code solves the resulting linear equations with both end gains fixed, then measures the score directly.</p>
+<p>This score is a squared normalized Hilbert–Schmidt norm in chosen units. No heat, probability of detection, or universal time scale follows from it without an additional physical model. The plotted networks have no triangles. Other contacts or interactions can have additional cancellations.</p></div></details>
+</section>
+<section id="recorder" class="block">
+<div class="sectionno">02 &nbsp;/&nbsp; A connected recorder</div><h2>What if the cost vanishes exactly?</h2>
+<p class="sub">This machine uses a different interaction. A source spin influences a record through a middle spin. A physical latch engages both bonds. The contact includes the latch and every bond, yet it misses a magnetic field acting on all three spins. The field changes the apparatus’s own energy and bias.</p>
+<div class="metrics" aria-live="polite">
+<div class="meas"><small>Latch engaged</small><output id="ready"></output><span>Fraction of reads</span></div>
+<div class="meas"><small>Correct when ready</small><output id="accuracy" class="teal"></output><span>Record matches source</span></div>
+<div class="meas"><small>Shared information</small><output id="information"></output><span>Bits per ready read</span></div>
+<div class="meas"><small>Fuel power</small><output id="power" class="rust"></output><span>Energy per time unit</span></div></div>
+<div class="panel world"><div class="settings">
+<h3>Run the recorder</h3>
+<div class="controls"><div class="line"><label for="cool">Repair target β</label><output id="coolVal" for="cool"></output></div>
+<input id="cool" type="range" min=".5" max="4" step=".05" value="4"><div class="extrema"><span>Passive level</span><span>Strong repair</span></div>
+<div class="choices"><button id="cold">Passive only</button><button id="repair">Power repair</button></div></div>
+<div class="controls"><div class="line"><label for="field">Field B</label><output id="fieldVal" for="field"></output></div>
+<input id="field" type="range" min="-.125" max=".125" step=".00390625" value=".03125"><div class="extrema"><span>−1/8</span><span>+1/8</span></div>
+<div class="choices"><button id="flip">Reverse field</button><button id="reference">Set 1/32</button></div></div>
+<p class="caption">Flip the field. The repair cost, quality and shared information stay fixed. The preferred orientation of the record reverses.</p>
+<div class="math">N = Zₛ + Z₁ + Z₂
+G = L − B N
+[G,L] = 0</div><p class="caption">L is the contact, G is the full live generator, and N counts the net spin orientation. The exchange bonds preserve N. The thermal transitions can change it.</p></div>
+<div class="mainchart"><div class="row"><h3>Energy of the two aligned records</h3><span id="blindStatus" class="tag"></span></div>
+<svg id="energyPlot" viewBox="0 0 600 210" role="img" aria-label="Energy of fully aligned positive and negative records under the full generator and the contact"></svg>
+<p class="caption">Each dot shows the lower latch energy on a fully aligned spin state. The contact assigns the two orientations exactly the same value.</p>
+<div class="tiles gap"><div>Actual gap<b id="actualGap"></b></div><div>Contact gap<b id="hiddenGap">0</b></div><div>Mean record sign<b id="meanSign"></b></div></div>
+<h3>Among all ready reads</h3>
+<table><thead><tr><th>Source</th><th>Record +</th><th>Record −</th></tr></thead>
+<tbody><tr><th>+</th><td id="pp"></td><td id="pm"></td></tr><tr><th>−</th><td id="mp"></td><td id="mm"></td></tr></tbody></table>
+<p id="recorderText" class="note"></p></div></div>
+<details class="details"><summary>How the 16 states and the repair bill are calculated</summary><div>
+<p>Each bond contributes −ZZ − (XX + YY)/4 to the binding operator C. For latch projector A, the contact is L = Xₐ/20 + A (1/4 + C). The live energy is G = L − B N. The latch and the two bonds are part of the recorded system. The form of the contact is a property of this specific apparatus.</p>
+<p>The Markov model in the machine appendix uses passive damage and a powered reverse bias on energy transitions. Their combined stationary probabilities are proportional to exp(−β E). Each forward and reverse pair obeys local detailed balance at bath inverse temperature β₀ = 1/2. At β = β₀ the passive channels alone give the displayed distribution and no fuel is used.</p>
+<div class="math">ΔE = Eⱼ − Eᵢ
+aᵢⱼ = Σ |⟨j|P|i⟩|² / [2 cosh(4 ΔE)]
+passive rate = aᵢⱼ exp(−β₀ ΔE/2)
+active rate = aᵢⱼ exp[−(2β − β₀) ΔE/2]
+work per active event = −2(β − β₀) ΔE / β₀</div>
+<p>The sum uses each single-spin Pauli, including the latch. Fuel power sums stationary active events times their work. Both orientations contribute to the information measure. A strongly biased bit can be accurate and carry relatively little information. The table reports joint shares of all ready reads. The numerical model assumes energy-resolving reservoirs and a maintained supply. Detailed formation costs and finite reserves are in the appendix. That discussion also explores a protected original bit if spin flips occur only in neighboring pairs. The apparatus shown here tracks the current source and eventually forgets its initial state.</p></div></details>
+</section>
+<section id="test" class="block">
+<div class="sectionno">03 &nbsp;/&nbsp; A private disturbance</div><h2>Can one local change reveal the gap?</h2>
+<p class="sub">Add a small field V on the source alone. Try the same addition to both the contact and the live law. A perturbation along Z preserves the blind spot. Turning it toward X breaks the symmetry without adding an edge to the rest of the machine.</p>
+<div class="panel world"><div class="settings"><div class="row"><h3>Turn the test field</h3><a href="#recorder" class="small">Adjust B</a></div>
+<div class="controls"><div class="line"><label for="angle">Angle from Z</label><output id="angleVal" for="angle"></output></div><input id="angle" type="range" min="0" max="90" step="1" value="90"><div class="extrema"><span>Along Z</span><span>Along X</span></div><div class="choices"><button id="aligned">Along Z</button><button id="transverse">Along X</button></div></div>
+<div class="controls"><div class="line"><label for="strength">Magnitude v</label><output id="strengthVal" for="strength"></output></div><input id="strength" type="range" min="0" max=".5" step=".01" value=".25"><div class="extrema"><span>0</span><span>0.5</span></div></div>
+<p class="caption">Only the field B from experiment 2 enters the operator score. The repair setting affects the populations available to measure it.</p></div>
+<div class="mainchart"><div class="row"><h3>Squared commutator after the change</h3><span id="testStatus" class="tag"></span></div>
+<svg id="testPlot" viewBox="0 0 600 265" role="img" aria-label="Squared normalized commutator of the perturbed contact and live Hamiltonian as a function of angle in degrees"></svg>
+<p class="caption">Horizontal axis in degrees. Vertical axis in units of 10⁻³. This is the same norm as in experiment 1.</p>
+<div class="tiles gap"><div>Cost at this angle<b id="probeCost"></b></div><div>Maximum for this v<b id="maxCost"></b></div><div>Unloaded cost<b>0</b></div></div>
+<p class="note" id="testText"></p></div></div>
+<details class="details"><summary>What if the local contact response is unknown?</summary><div>
+<div class="math">V = v (cos θ Zₛ + sin θ Xₛ)
+[G + V, L + V] = −2 i B v sin θ Yₛ
+cost = 4 B² v² sin² θ</div>
+<p>The curve evaluates one particular response. There is a stronger identification test. At the reference B = 1/32 with a nonzero perturbation along X, no change confined to the source qubit can make this original contact commute at the new setting. The live and perturbed Hamiltonians have only scalar operators commuting with both. The two other Pauli components of the live coupling to the source are independently visible in the rest of the system.</p>
+<p>Under these two conditions, an arbitrary contact passing both exact no-work tests must already have been a multiple of the full Hamiltonian plus a constant. That inference depends on the physical confinement of the response to the loaded port. The machine appendix gives the proof and an example where letting the change reach just one extra edge breaks the inference.</p></div></details>
+</section>
+<div class="note gap"><strong>Three distinct lessons</strong><p class="wide">A long path or a weak link makes a disagreement inexpensive. An exact symmetry can hide it completely. A suitable local disturbance can rule it out, provided the hardware constrains how the contact itself changes.</p></div>
+<section id="access" class="block">
+<div class="sectionno">04 &nbsp;/&nbsp; A reader without a clock</div><h2>How much of the box can go missing?</h2>
+<p class="sub">Choose a fixed set of qubits the reader can never see. Give it the best encoding and a fixed binary measurement on all the rest. The result below guarantees some bit for every time-independent Hamiltonian, at any future read time. The two alternatives are equally likely.</p>
+<div class="panel world">
+<div class="settings"><h3>One fixed cut</h3>
+<div class="controls"><div class="line"><label for="nBits">Total qubits</label><output id="nView"></output></div><input type="range" id="nBits" min="4" max="160" step="1" value="100"></div>
+<div class="controls"><div class="line"><label for="lost">Missing share</label><output id="lostView"></output></div><input type="range" id="lost" min="0" max="100" step="0.1" value="40"><div class="extrema"><span>All visible</span><span>All hidden</span></div></div>
+<div class="choices"><button id="missOne">One missing</button><button id="missHalf">Half missing</button></div>
+<div class="gap caption">Error at most</div><output class="bignum" id="maxRisk"></output>
+<p class="caption">The curve is a guaranteed upper bound on error. Smaller is better. The reader may need a complex measurement built for the particular network.</p></div>
+<div class="mainchart"><h3>Equal-prior error bound</h3>
+<svg id="cutPlot" viewBox="0 0 600 265" role="img" aria-label="Upper bound on the error as the number of hidden qubits rises"></svg>
+<div class="caption" style="text-align:center">Number of qubits out of reach</div>
+<p id="cutText" class="note"></p></div></div>
+<details class="details"><summary>Why does the guarantee stop at half?</summary>
+<div><p>With k of n qubits hidden, the visible part of one energy eigenstate has support dimension at most 2ᵏ. A measurement of this support accepts that state with certainty. Averaging over all other energy states shows that at least one has low false acceptance when the support is small.</p>
+<div class="math">error ≤ min(1/2, (4ᵏ − 1) / (2 (2ⁿ − 1)))</div>
+<p>Once every visible qubit can have a hidden partner, choose a Hamiltonian whose energy basis consists of maximally entangled pairs across the cut. All energy labels then look alike to the reader. With no timing information the infinite time average rules out an advantage even from moving states. This is a worst-case construction. Some other Hamiltonians remain easy to read. See §§40–41.</p></div></details>
+</section>
+<footer class="foot">What One Bit Forces · Distinctions · 29 December 2026 · All equations and charts run locally. The network calculation and the powered device use separate Hamiltonians.</footer>
+</main>
+<script>
+'use strict';
+const {abs,tanh,exp,sqrt,sin,cos,cosh,min,max,PI}=Math;
+function solve(A,b){
+ const n=A.length,M=A.map((r,i)=>r.concat([b[i]]));
+ for(let i=0;i<n;i++){
+  let p=i;
+  for(let j=i+1;j<n;j++)if(abs(M[j][i])>abs(M[p][i]))p=j;
+  if(abs(M[p][i])<1e-12)throw Error('Disconnected gain graph');
+  [M[i],M[p]]=[M[p],M[i]];
+  for(let j=i+1;j<n;j++){
+   const r=M[j][i]/M[i][i];
+   for(let k=i;k<=n;k++)M[j][k]-=r*M[i][k];
+  }
+ }
+ const y=Array(n).fill(0);
+ for(let i=n-1;i>=0;i--){
+  let z=M[i][n];
+  for(let j=i+1;j<n;j++)z-=M[i][j]*y[j];
+  y[i]=z/M[i][i];
+ }
+ return y;
+}
+function geometry(type,d){
+ const points=[],edges=[];
+ const pt=(x,y)=>points.push([x,y]),edge=(i,j)=>edges.push([i,j]);
+ if(type==='chain'){
+  for(let i=0;i<=d+1;i++)pt(41+518*i/(d+1),115);
+  for(let i=0;i<=d;i++)edge(i,i+1);
+ }else if(type==='ring'){
+  for(let i=0;i<2*d;i++){
+   const t=PI*(i-.5)/d;
+   pt(300-244*cos(t),115-76*sin(t));
+   edge(i,(i+1)%(2*d));
+  }
+ }else if(type==='ladder'){
+  for(let i=0;i<d;i++){
+   const x=65+470*i/(d-1);
+   pt(x,60);pt(x,170);
+  }
+  edge(0,1);
+  for(let i=0;i<d-1;i++)edge(2*i,2*i+2);
+  edge(2*d-2,2*d-1);
+  for(let i=0;i<d-1;i++)edge(2*i+1,2*i+3);
+  for(let i=1;i<d-1;i++)edge(2*i,2*i+1);
+ }else throw Error('Unknown routing');
+ const pairs=[];
+ for(let i=0;i<edges.length;i++)for(let j=i+1;j<edges.length;j++){
+  if(edges[i].some(x=>edges[j].includes(x)))pairs.push([i,j]);
+ }
+ const depth=Array(edges.length).fill(-1);
+ depth[0]=0;
+ for(let k=1;k<=d;k++)for(const [i,j] of pairs){
+  if(depth[i]===k-1&&depth[j]===-1)depth[j]=k;
+  if(depth[j]===k-1&&depth[i]===-1)depth[i]=k;
+ }
+ if(depth[d]!==d||depth.includes(-1))throw Error('Separation mismatch');
+ return {points,edges,pairs,depth,d};
+}
+function network(type,d,J,mix){
+ const g=geometry(type,d),n=g.edges.length,mid=Math.floor(d/2);
+ const strong=g.depth.map(x=>x===mid?J:1);
+ const A=Array.from({length:n},()=>Array(n).fill(0));
+ const terms=g.pairs.map(([i,j])=>{
+  const w=24*(strong[i]*strong[j])**2;
+  A[i][i]+=w;A[j][j]+=w;A[i][j]-=w;A[j][i]-=w;
+  return [i,j,w];
+ });
+ const b=A.map(()=>0);b[0]=1;
+ for(const i of [0,d]){A[i].fill(0);A[i][i]=1}
+ const best=solve(A,b),gain=best.map((v,i)=>v*(1-mix)+(g.depth[i]<=mid?mix:0));
+ const sum=u=>terms.reduce((s,[i,j,w])=>s+w*(u[i]-u[j])**2,0);
+ const optimum=sum(best),cost=sum(gain);
+ const jump=max(...terms.map(([i,j])=>abs(gain[i]-gain[j])));
+ return {...g,mid,strong,terms,best,gain,optimum,cost,jump,resistance:1/optimum};
+}
+function spectrum(){
+ const states=[],h=.25;
+ for(const sign of [1,-1])for(const C of [-2,0,1+sqrt(1+8*h*h),1-sqrt(1+8*h*h)]){
+  const a=Array(8).fill(0);
+  if(C===-2)a[0]=1;
+  else if(C===0){a[4]=1/sqrt(2);a[1]=-1/sqrt(2)}
+  else{
+   const norm=sqrt(C*C+8*h*h);
+   a[4]=a[1]=-2*h/norm;a[2]=C/norm;
+  }
+  const w=(C+.25)/2;
+  for(const branch of [-1,1]){
+   const ell=w+branch*sqrt(w*w+.05*.05),scale=sqrt(.05*.05+ell*ell);
+   const u=[];
+   for(let k=0;k<8;k++){
+    const alpha=a[sign===1?k:7-k];
+    u.push(alpha*.05/scale,alpha*ell/scale);
+   }
+   states.push({u,ell,n:sign*(C===-2?3:1)});
+  }
+ }
+ const edges=states.map(({u},i)=>states.map(({u:t},j)=>{
+  if(i===j)return 0;
+  let M=0;
+  for(const mask of [1,2,4,8]){
+   let X=0,Y=0,Z=0;
+   for(let l=0;l<16;l++){
+    const s=(l&mask)?-1:1;
+    X+=u[l]*t[l^mask];Y+=s*u[l]*t[l^mask];Z+=s*u[l]*t[l];
+   }
+   M+=X*X+Y*Y+Z*Z;
+  }
+  return M;
+ }));
+ return {states,edges};
+}
+const levels=spectrum();
+function machine(B,beta){
+ const {states,edges}=levels,E=states.map(s=>s.ell-B*s.n),Z=E.reduce((a,e)=>a+exp(-beta*e),0);
+ const pi=E.map(e=>exp(-beta*e)/Z),joint=[0,0,0,0];
+ let power=0,mean=0;
+ for(let i=0;i<16;i++){
+  for(let k=0;k<16;k++){
+   const p=pi[i]*states[i].u[k]**2;
+   if(k&1)joint[(k&8?2:0)+(k&2?1:0)]+=p;
+   mean+=p*(k&2?-1:1);
+   if(i!==k&&beta>.5){
+    const gap=E[k]-E[i],rate=edges[i][k]*exp(-(2*beta-.5)*gap/2)/(2*cosh(4*gap));
+    power+=pi[i]*rate*(-4*(beta-.5)*gap);
+   }
+  }
+ }
+ const ready=joint.reduce((s,p)=>s+p,0),p=joint.map(z=>z/ready);
+ let info=0;
+ for(let k=0;k<4;k++){
+  const col=p[k%2]+p[2+k%2],r=k-k%2,row=p[r]+p[r+1];
+  info+=p[k]*Math.log2(p[k]/(row*col));
+ }
+ const ell=states[0].ell;
+ return {ready,p,accuracy:p[0]+p[3],info,power,mean,ell,left:ell-3*B,right:ell+3*B};
+}
+const testCost=(B,v,theta)=>4*(B*v*sin(PI*theta/180))**2;
+</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),v=id=>Number($(id).value),show=(id,s)=>$(id).textContent=s;
+const teal='#00665D',rust='#AA4421',muted='#607B8F',ink='#152E47',blue='#3f5291';
+const fixed=(x,n=3)=>(abs(x)<.5*10**(-n)?0:x).toFixed(n).replace('-','−');
+const smart=x=>x===0?'0':abs(x)<.001?x.toExponential(2).replace('-','−'):fixed(x,abs(x)<.1?5:3);
+function flag(id,s,ok){show(id,s);$(id).className='tag'+(ok?' in':'')}
+function say(id,s,ok){show(id,s);$(id).className=ok?'note':'note warn'}
+function line(x,y,a,b,col,dash=''){return '<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+col+'" stroke-width="1.3" stroke-dasharray="'+dash+'"/>'}
+function label(x,y,t,anchor='middle',cl=''){return '<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" class="'+cl+'">'+t+'</text>'}
+function dot(x,y,c,r=5.5){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="white" stroke-width="1.8"/>'}
+function color(x){
+ const cold=[170,68,33],half=[216,227,219],hot=[0,102,93];
+ const [l,r,t]=x<=.5?[cold,half,2*x]:[half,hot,2*x-1];
+ return 'rgb('+l.map((a,i)=>Math.round((1-t)*a+t*r[i])).join(',')+')';
+}
+function axes(top,xticks){
+ const X=t=>79+475*t,Y=t=>220-195*t;
+ let s='';
+ for(let i=0;i<=4;i++){
+  const y=Y(i/4),l=top*i/4;
+  s+=line(79,y,554,y,i?'#d0dfdf':muted)+label(70,y+5,top<.01?l.toPrecision(2):fixed(l,top>10?2:top>=1?2:4),'end');
+ }
+ xticks.forEach(([x,t])=>{s+=label(X(x),249,t)});
+ return {X,Y,s};
+}
+function path(points,c,dashed=false){
+ return '<path d="M'+points.map(p=>p.join(',')).join(' L')+'" stroke="'+c+'" stroke-dasharray="'+(dashed?'8 5':'')+'" fill="none" stroke-width="'+(dashed?2.3:3.6)+'" stroke-linejoin="round"/>';
+}
+function drawNetwork(g){
+ let s='';
+ g.edges.forEach(([i,j],k)=>{
+  const [x,y]=g.points[i],[a,b]=g.points[j],u=(x+a)/2,v=(y+b)/2;
+  s+='<g><title>Bond '+(k+1)+' · gain '+fixed(g.gain[k],4)+' · strength '+fixed(g.strong[k],2)+'</title>';
+  s+='<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+color(g.gain[k])+'" stroke-width="12" stroke-linecap="round"/>';
+  if(g.strong[k]<1)s+='<rect x="'+(u-4.4)+'" y="'+(v-4.4)+'" width="8.8" height="8.8" fill="'+ink+'" stroke="white" stroke-width="1.3" transform="rotate(45 '+u+' '+v+')"/>';
+  s+='</g>';
+ });
+ for(const [x,y] of g.points)s+=dot(x,y,ink,6.4);
+ if(type==='chain'){
+  g.edges.forEach(([i,j],k)=>{
+   const x=(g.points[i][0]+g.points[j][0])/2;
+   if(g.d<=10||k===0||k===g.d||k===g.mid)s+=label(x,151,fixed(g.gain[k],2),'middle','focus');
+  });
+  s+=label(300,190,'Gain by bond, left to right');
+ }
+ for(const k of [0,g.d]){
+  const [a,b]=g.edges[k],x=(g.points[a][0]+g.points[b][0])/2,y=min(g.points[a][1],g.points[b][1]);
+  s+=label(x,24,k===0?'Gain 1':'Gain 0','middle','focus')+line(x,32,x,y-12,muted,'3 4');
+ }
+ $('networkPlot').innerHTML=s;
+ const ticks=g.d<=8?Array.from({length:g.d+1},(_,i)=>[i/g.d,i]):Array.from({length:6},(_,i)=>[Math.round(i*g.d/5)/g.d,Math.round(i*g.d/5)]);
+ let {X,Y,s:t}=axes(1,ticks);
+ const depth=k=>X(g.depth[k]/g.d);
+ if(g.strong[g.mid]<1)t+=line(depth(g.mid),25,depth(g.mid),220,blue,'3 5');
+ for(const [u,c,dash] of [[g.gain,teal,false],[g.best,rust,true]]){
+  t+=path(u.slice(0,g.d+1).map((val,i)=>[depth(i),Y(val)]),c,dash);
+ }
+ g.gain.forEach((w,i)=>t+=dot(depth(i),Y(w),teal,4.8));
+ $('gainPlot').innerHTML=t;
+}
+let type='chain';
+const names={chain:'Chain',ring:'Ring',ladder:'Ladder'};
+function renderNetwork(){
+ const d=v('length'),J=v('weak'),mix=v('mix')/100,g=network(type,d,J,mix);
+ const exact=Math.abs(g.cost-g.optimum)<1e-11;
+ show('lengthVal',d+' steps');show('weakVal',fixed(J,2));show('mixVal',v('mix')+'%');
+ show('cost',smart(g.cost));show('opt',smart(g.optimum));show('jump',fixed(g.jump,4));show('resistance',smart(g.resistance));
+ show('networkTitle',names[type]+' · gain on each bond');
+ show('networkSize',g.points.length+' sites · '+g.edges.length+' bonds');
+ flag('networkStatus',exact?'At minimum':fixed(g.cost/g.optimum,2)+'× minimum',exact);
+ for(const t of Object.keys(names))$(t).setAttribute('aria-pressed',String(type===t));
+ drawNetwork(g);
+ const uniform=network(type,d,1,0);
+ const message=J<1?'The weak cut reduces the best achievable score by '+fixed(100*(1-g.optimum/uniform.optimum),1)+'% compared with a uniform '+names[type].toLowerCase()+'.':'All bonds now have equal strength. Compare the chain with the two available routes on the ring.';
+ say('networkText',exact?message:'Redistributing the gains would reduce this cost by '+fixed(100*(1-g.optimum/g.cost),1)+'%. '+message,exact);
+ $('comparison').innerHTML=Object.entries(names).map(([key,name])=>{
+  const f=network(key,d,J,0);
+  return '<tr'+(key===type?' style="background:#e1f3ec"':'')+'><th>'+name+'</th><td>'+f.edges.length+'</td><td>'+smart(f.optimum)+'</td><td>'+smart(f.resistance)+'</td></tr>';
+ }).join('');
+ show('chainCheck','For a chain at this setting, the resistance is ('+(d-2)+' + 2/J²) / 24 = '+smart((d-2+2/(J*J))/24)+'. The ring offers two such routes in parallel.');
+}
+function energyLevels(m){
+ const scale=x=>153+395*(x+2.2)/.9;
+ let t='';
+ for(const y of [52,136])t+=line(153,y,548,y,'#cadae0');
+ for(const v of [-2.2,-2,-1.8,-1.6,-1.4]){
+  t+=line(scale(v),21,scale(v),167,'#dce6e9','3 5')+label(scale(v),190,fixed(v,1));
+ }
+ t+=label(135,57,'Live energy','end','focus')+label(135,141,'Contact','end','focus');
+ t+=dot(scale(m.left),43,teal,6.5)+dot(scale(m.right),62,rust,6.5);
+ t+=label(scale(m.left),26,'+++','middle','focus')+label(scale(m.right),86,'−−−','middle','focus');
+ t+=dot(scale(m.ell),136,ink,7)+label(scale(m.ell),117,'Both signs','middle','focus');
+ $('energyPlot').innerHTML=t;
+}
+function fraction(B){
+ if(B===0)return '0';
+ let n=Math.round(abs(B)*256),d=256;
+ while(n%2===0){n/=2;d/=2}
+ return (B<0?'−':'')+n+'/'+d;
+}
+function renderMachine(){
+ const B=v('field'),b=v('cool'),m=machine(B,b);
+ const pct=(p,n=2)=>fixed(100*p,n)+'%';
+ show('coolVal',fixed(b,2));show('fieldVal',fraction(B));
+ show('ready',pct(m.ready));show('accuracy',pct(m.accuracy));show('information',fixed(m.info,4));show('power',smart(m.power));
+ show('actualGap',smart(abs(m.left-m.right)));show('meanSign',fixed(m.mean,4));
+ flag('blindStatus',B===0?'Field absent':'Hidden gap',B===0);
+ ['pp','pm','mp','mm'].forEach((id,j)=>show(id,pct(m.p[j],3)));
+ energyLevels(m);
+ say('recorderText',b===.5?'The passive bath alone rarely keeps the apparatus ready and correct. Restore powered repair to compare the useful information.':B===0?'The omitted field is zero. Both signs occur equally often. Add a field to split their energies.':'The contact cannot tell these opposite aligned records apart. The live energy difference is 6 |B|. Changing the sign of B reverses which record is favored.',b>.5);
+ renderProbe();
+}
+function renderProbe(){
+ const B=v('field'),angle=v('angle'),r=v('strength'),cost=testCost(B,r,angle),high=4*(B*r)**2;
+ show('angleVal',angle+'°');show('strengthVal',fixed(r,2));show('probeCost',smart(cost));show('maxCost',smart(high));
+ flag('testStatus',cost===0?'No response':'Symmetry broken',cost===0);
+ const top=high===0?1:1000*high*1.04;
+ let {X,Y,s}=axes(top,[0,15,30,45,60,75,90].map(a=>[a/90,a+'°']));
+ const points=Array.from({length:181},(_,i)=>[X(i/180),Y(testCost(B,r,i/2)*1000/top)]);
+ s+=line(X(angle/90),25,X(angle/90),220,muted,'3 4')+path(points,teal)+dot(X(angle/90),Y(1000*cost/top),rust,6);
+ $('testPlot').innerHTML=s;
+ say('testText',B===0?'There is no hidden field to expose. Set B to 1/32 in experiment 2.':r===0?'Raise the magnitude to disturb the source.':angle===0?'A change along Z preserves total orientation. This direction cannot reveal the missing field.':'The perturbation has a transverse component. A strictly passive test can now detect the difference through positive work curvature.',cost>0);
+}
+for(const t of Object.keys(names))$(t).onclick=()=>{type=t;renderNetwork()};
+for(const id of ['length','weak','mix'])$(id).oninput=renderNetwork;
+for(const id of ['cool','field'])$(id).oninput=renderMachine;
+for(const id of ['angle','strength'])$(id).oninput=renderProbe;
+function renderCut(){
+ const n=v('nBits'),k=Math.round(n*v('lost')/100);
+ const bound=j=>min(.5,(4**j-1)/(2*(2**n-1)));
+ show('nView',n);show('lostView',k+' of '+n);show('maxRisk',smart(bound(k)));
+ let {X,Y,s}=axes(.5,Array.from({length:5},(_,j)=>[Math.round(n*j/4)/n,Math.round(n*j/4)]));
+ s+=line(X(.5),25,X(.5),220,muted,'3 4')+path(Array.from({length:n+1},(_,j)=>[X(j/n),Y(2*bound(j))]),teal)+dot(X(k/n),Y(2*bound(k)),rust,6);
+ $('cutPlot').innerHTML=s;
+ say('cutText', k===0?'All sites are available. Two distinct energy lines can be separated perfectly.':2*k<n?'The visible space is larger than the hidden space. Some stationary bit must be readable above chance, for this fixed choice of missing sites.':'The guarantee has reached chance. A Hamiltonian built from pairs across the cut can hide every label from a reader without timing information.',2*k<n);
+}
+$('nBits').oninput=$('lost').oninput=renderCut;
+$('missOne').onclick=()=>{update('lost',Math.round(1000/v('nBits'))/10)};
+$('missHalf').onclick=()=>update('lost',50);
+renderCut();
+function update(id,x){$(id).value=String(x);$(id).oninput()}
+for(const [id,name,x] of [['weaken','weak',.1],['uniform','weak',1],['relax','mix',0],['step','mix',100],['cold','cool',.5],['repair','cool',4],['reference','field',1/32],['aligned','angle',0],['transverse','angle',90]])$(id).onclick=()=>update(name,x);
+$('flip').onclick=()=>update('field',-v('field'));
+$('reset').onclick=()=>{
+ type='chain';$('nBits').value='100';$('lost').value='40';renderCut();
+ for(const [id,x] of Object.entries({length:7,weak:.25,mix:0,cool:4,field:1/32,angle:90,strength:.25}))$(id).value=String(x);
+ renderNetwork();renderMachine();
+};
+renderNetwork();renderMachine();
+</script></body></html>

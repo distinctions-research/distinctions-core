@@ -1,0 +1,40 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,graphicx,xcolor,mathpazo,microtype}
+\usepackage[margin=1.04in,headheight=15pt,headsep=18pt,footskip=27pt]{geometry}
+\usepackage{fancyhdr,tikz,array}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={Geometry, Phase, and Operational Time from Local Reversible Service},
+pdfauthor={Matthew Houston}]{hyperref}
+\definecolor{ink}{HTML}{132B45}
+\definecolor{sea}{HTML}{006763}
+\definecolor{warm}{HTML}{A54826}
+\definecolor{hair}{HTML}{ABBFC4}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{sea} DISTINCTIONS}
+\fancyhead[R]{\sffamily\footnotesize\color{ink} Geometry, phase, and operational time}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink} Matthew Houston}
+\fancyfoot[R]{\sffamily\footnotesize\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\pagestyle{fancy}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newcommand{\mhead}[1]{{\small\bfseries\sffamily\color{sea}#1}}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{2em}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{1.6pt plus .35pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\raggedbottom
+\begin{document}
+\input{opening}
+\input{continuation}
+\input{formation}
+\input{fields}
+\input{witness}
+\input{service}
+\input{controls}
+\input{verification}
+\input{references}
+\end{document}

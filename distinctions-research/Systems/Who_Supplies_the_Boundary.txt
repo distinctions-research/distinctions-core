@@ -1,0 +1,1523 @@
+[[page 1]]
+DISTINCTIONS                         /   FOUNDATIONS                                                                           SYNTHESIS
+
+DISTINCTIONS                         /   GRAVITY, THERMODYNAMICS AND MEMORY
+
+Who Supplies the Boundary?
+A boundary can be made by other parts of the same world. What must those parts
+know to supply it?
+                      26                                            Even increment
+Accumulated charge
+
+                               Capacity limit
+                      13
+
+                       0
+
+                                                                                                         Odd increment
+                     −13
+                           0             1             2            3          4           5               6               7         8
+                                                                    Laps of the internal head
+
+Two possible tape motions feed a reservoir that reads one bit. The even increment eventually exceeds capacity.
+The odd increment cancels the charge every two laps. In this mechanism the surviving motions must visit every
+tape word, including a usable blank.
+
+The central finding
+A balance law reading one tape bit can force a closed mechanism to visit a usable blank on
+every viable orbit (§24). The input can remain free (§27B). In another example, an exterior
+with vanishing predictive value can still select a finite interior bias. We determine the leading
+cost, including at the threshold where the scaling changes.
+In the gravity model, stability can require the initial state to distinguish an entire sequence of
+later inputs. The information can grow with spacetime volume. We change one recovery rule,
+preserve the conditional stationary existence argument and prove a stable scalar evolution on
+prescribed backgrounds.
+
+          Which histories and interventions does a world actually implement? The calculations
+          give ways to exclude proposed answers. They do not select a cosmological beginning or
+          establish causal evolution for the coupled metric equations.
+
+Research manuscript                          /   29 December 2026     /   Proofs and finite checks. Priority unverified.
+
+Who Supplies the Boundary?                         /   Working paper                                           29 December 2026          1
+
+[[page 2]]
+DISTINCTIONS    /   FOUNDATIONS                                             01   THE QUESTION
+
+What would count as an explanation?
+Imagine that the boundary of the laboratory is a wall, a memory is its own laboratory,
+and a putative initial instant is a cut through a larger history. The same calculation
+asks what crosses each cut.
+
+Four tests of a proposed supplier
+Compatibility. Which fillings of the region can coexist with a completion? If a record has
+several possible continuations, its existence alone need not choose one.
+Typicality. Which fillings carry weight under a specified law? An event can occur on every
+orbit while occupying one instant out of an exponentially long cycle.
+Preparation. Can the exterior deliver the required state in a specified place, without knowing
+the challenge the state will face? Searching for a successful history after the challenge is a
+different operation.
+Stability. Can the same preparation accommodate independently variable later interactions?
+A family of exact stationary histories need not describe a machine that can answer a new
+question.
+
+Results and how to audit them
+Sections 2–4 give the cut, selection and continuation tests. Sections 5–7 apply them to
+the thermodynamic arrow, including a closed mechanism and a sharp law for finding rare
+boundaries. Sections 8–9 and Appendix A give the large-deviation proof and the memory
+consequence. Sections 10–23 test and repair the finite scalar law. Sections 24–29 show how
+a single balance condition can require every orbit to visit a working memory, drive a metric
+response and be detected by a weak probe.
+Three new companion notes in the archive develop the independent arguments for reversible
+records, quantum channels and retarded response. The last includes a smooth variable-
+coefficient obstruction and a source-filter theorem. The calculations with real and complex
+intervals concern the finite example alone.
+
+  Throughout, a probability or entropy requires a law for histories. A space of possible
+  interactions supplies compatibility. Repeating a compatible hidden alternative can change
+  all the odds without changing a single possibility.
+
+Who Supplies the Boundary?   /   Working paper                          29 December 2026      2
+
+[[page 3]]
+DISTINCTIONS    /   FOUNDATIONS                                                     02   THE CUT
+
+What can the exterior actually supply?
+Take a finite network of nonnegative factors, with zeros for forbidden combinations. Cut
+across a separator s. Group all interior variables into u and all exterior variables into v,
+assigning shared factors once. Thus
+                                            ∑                        ∑
+                                                                          L(u, s)h(s)
+      W (u, s, v) = L(u, s)R(s, v), h(s) =      R(s, v),    P (u) = ∑ s                .
+                                              v                        u,s L(u, s)h(s)
+
+The exterior can itself be a closed network. The cut is a choice of question. For compatibility
+alone use existential quantification and conjunction in place of sum and product. Nothing in
+these operations requires a clock, a reader or an apparatus.
+Cut criterion. Let ℓi be the available interior alternatives as nonnegative rows acting on
+h. Two exterior messages have the same effect on the posterior of every labeled mixture of
+alternatives exactly when (ℓi h)i and (ℓi k)i are proportional, excluding impossible experiments.
+Proof. A mixture assigning positive weight to every label reads off all ratios after dividing out
+its known weights. Binary mixtures suffice by comparing each label to a common nonzero one.
+Conversely a common scalar cancels in every ratio. If measuring the frequency of acceptance
+or adding alternative completions one must retain the scale.                                   □
+The minimal datum is therefore the ray after restriction to the accessible rows. In particular,
+fixing the entire exterior can radically overspecify a boundary. When the row set is enlarged
+by a reference system, the quotient must be recomputed.
+
+How much can earlier odds change?
+For strictly positive likelihoods let D = osci log[(ℓi h)/(ℓi k)], where oscillation is maximum
+minus minimum. The largest total variation change over mixtures is tanh(D/4). To see this,
+group the labels with increased probability against their complement. The odds multiplier is
+at most eD . Optimizing peD /(1 − p + peD ) − p gives p = 1/(1 + eD/2 ). A mixture of the two
+extreme rows attains the bound.
+
+Who Supplies the Boundary?   /   Working paper                             29 December 2026    3
+
+[[page 4]]
+DISTINCTIONS    /   FOUNDATIONS                                 03   THE OUTSIDE OF THE OUTSIDE
+
+When the regress really ends
+Fix finite alphabet, locally finite interactions of finite range, strictly positive weights and an
+increasing exhaustion of a countable network. For a fixed finite probe region let Kn be the
+convex hull of its laws obtained by fixing the layer just outside volume n. Once the probe is
+inside, Kn+1 ⊆ Kn by conditioning on the intervening separator.
+Completion criterion. The intersection of the Kn consists exactly of the probe laws
+realized by infinite-volume laws with the given local conditionals. Hence dependence on
+arbitrary distant data vanishes precisely when diam Kn → 0 in total variation.
+Proof. Every consistent law gives a mixture in each hull. For a point in every hull choose
+realizing mixtures of finite-volume laws and extend them arbitrarily past their fixed layers.
+Extract a diagonal subsequence on the countably many cylinders. Each local conditional
+identity, tested against any fixed exterior cylinder, eventually holds because all factors in the
+identity lie in the volume. It passes to the limit. Cylinder tests determine the conditional
+laws. Compactness of nested finite-dimensional hulls proves the last assertion.                □
+
+What ordinary records reveal
+In a single consistent law, let X be a bounded centered interior observable and Fn the de-
+creasing exterior sigma fields. Set Mn = E[X | Fn ]. Then
+
+             EMn2 − EMn+1
+                      2
+                          = E(Mn − Mn+1 )2 ,           Mn −→ E[X | ∩n Fn ]     in L2
+
+with the usual completions. Orthogonal projection gives the identity and makes the sequence
+Cauchy. The limit belongs to every closed subspace and has the required testing property.
+Vanishing tail signal in one law does not imply collapse of the hull. This is the distinction
+between extremality and uniqueness in Gibbs theory [3].
+
+  Even a unique law need not select an individual history. Independent fair spins have a
+  unique law and every prescribed infinite sequence has probability zero. A unique com-
+  patible history would be a much stronger statement.
+
+Who Supplies the Boundary?   /   Working paper                              29 December 2026    4
+
+[[page 5]]
+DISTINCTIONS    /   FOUNDATIONS                                               04   CONTINUATION
+
+When can the future be left unspecified?
+Suppose a network admits a repeated interface. A setting a and result y have nonnegative
+                        ∑
+matrices Ma,y and Ma = y Ma,y . Test a proposed direction of composition. The bare open
+port has terminal message h > 0. Assume earlier alternatives can distinguish the coordinates
+via known labeled mixtures and every tested continuation is possible.
+Completion without postselection. Appending any open-loop word of settings with
+outcomes unreported leaves all earlier odds unchanged iff
+
+                                 Ma h = ca h,      ca > 0,   for every a.
+
+Proof. Single-letter words and the cut criterion give necessity. Products prove sufficiency. In
+this case Pa,y = c−1          −1
+                    a diag(h) Ma,y diag(h) have total row sums one after summing over y.
+Internal factors telescope in every trajectory. Thus there is an ordinary causal realization for
+the resulting open-loop probabilities. This is the familiar positive eigenvector normalization
+[4].                                                                                          □
+
+A distinction made by feedback
+If the next operation is selected according to an earlier result, weights ca no longer cancel
+across branches. At a common depth all one-step scales must agree if arbitrary feedback is
+available, as seen by assigning different settings to two earlier labels. For optional stopping
+the empty continuation fixes the scale at one. A mechanism that normalizes each actual
+choice can instead realize the P instrument directly.
+For example take M with rows (.8, .2) and (.3, .7), h = 1 and N = diag(3, 1)M . Both matrices
+are positive. M alone has a unique positive eigenray. Appending N changes earlier odds by
+                                                           √
+a factor of three, enough to move a probability by 2 − 3. A normalized memory can be
+tensored onto either construction without removing this defect.
+
+  If the preparation repertoire is restricted, use the projected rays in §2. For both temporal
+  directions to work, test the reverse matrices too. The interface order is proposed by the
+  wiring. No duration or preferred arrow follows from passing this test.
+
+Who Supplies the Boundary?   /     Working paper                            29 December 2026     5
+
+[[page 6]]
+DISTINCTIONS    /   FOUNDATIONS                                         05   A CLOSED MECHANISM
+
+A beginning on every orbit
+Consider a k-bit source x, r tapes of k bits each, a head position c on a circle of L = 4k + 1
+sites and a sign σ = ±1. Call the tape word w and set N = 2kr . Write Ej (x) for r copies of
+the first j source bits padded with zeros. Change coordinates to
+
+                             j(c) = min(k, c, L − c),   u = w ⊕ Ej(c) (x).
+
+Keep x, σ fixed. Move to c′ = c+σ modulo L. Increment u modulo N on crossing 2k → 2k +1
+and decrement on the reverse crossing. Else keep u fixed. Decode w′ at c′ . This permutation
+reverses under σ 7→ −σ. One may specify complete cycles of compatible neighbors without
+choosing a first update.
+
+Where the blank came from
+Each lap changes u by one unit in the direction of motion. Thus every orbit visits c = 0, w = 0
+exactly once per LN contacts. From that section, either direction writes any substituted
+source correctly and holds it for another k contacts. The stationary fraction of blanks is
+1/(LN ). Remove the central increment and its reverse. Now u is conserved. Only 1/N of
+stationary mass lies on orbits ever reaching the blank, although its frequency and the local
+write experiment at a blank are unchanged.
+
+Where the arrow came from
+Sample uniformly at a blank and move k steps forward or backward. Both ensembles have
+identical visible (x, c, w) with c = k or L − k and w = Ek (x). Replace x by a fresh word k
+steps before the observed state. In the first ensemble the interval writes it. In the second, it
+holds the old word and passes only with probability 2−k . Head motion resolves the difference.
+
+  This generates a local preparation from orbit structure. It assumes the program, legal
+  head sector and tape operations. The companion proof in arrow/Origin.md implements
+  the large permutation with bounded-range gates and a borrowed bit.
+
+Who Supplies the Boundary?    /   Working paper                              29 December 2026   6
+
+[[page 7]]
+DISTINCTIONS    /   FOUNDATIONS                                         06   THERMODYNAMICS
+
+How much can searching buy?
+Let Z be a world with reference law π and prepared law P . An internal mechanism picks an
+address A from m candidates using Z. A fresh independent challenge arrives after selection.
+Suppose the reference pass probability is q for each fixed address, and actual success is s.
+Natural logarithms give
+
+                     d(skq) ≤ DKL (P kπ) + IP (A; Z) ≤ DKL (P kπ) + log m,                  (1)
+
+where d is binary relative entropy. Indeed compare the joint law with the product of π, the
+actual address marginal and the same challenge law. The chain rule gives the middle quantity.
+Mapping to the pass bit proves the bound. The gap is exactly the expected divergence of the
+remaining conditional laws given that bit.
+For exact copying onto r independent uniformly random k-bit tapes by XOR, q = 2−kr .
+Success one with no preparation therefore needs at least 2kr addresses. On the section c = 0
+of §5, N successive visits exhaust the possibilities and selecting the blank achieves equality.
+Selecting the address requires information and delivering that record to a fixed port can
+require a separate resource. Counting visits does not assign them a duration.
+
+From a local arrow to agreement
+If l independent unbiased directions must agree, the reference event has probability 21−l . Its
+minimum preparation divergence is (l−1) log 2, attained by conditioning. A shared mechanism
+writing all the records can make agreement automatic. The difference is an explicit correlation
+in the interactions. Agreement alone still leaves the overall sign free.
+
+A symmetry obstruction
+For any reversal-invariant law with an observation Y unchanged under reversal, a sign S
+that flips under reversal is conditionally fair given Y whenever |S| = 1. Pair each event
+with its image. The same proof applies to conditioning on any reversal-invariant survival or
+persistence test. An observer who can read an oriented current is outside this hypothesis. A
+reversal-invariant world can contain observers reading opposite, individually definite arrows.
+
+Who Supplies the Boundary?   /   Working paper                           29 December 2026    7
+
+[[page 8]]
+DISTINCTIONS    /   FOUNDATIONS                                              07   COST OF SUPPLY
+
+A single variational problem
+Let p be the natural boundary distribution and M the conditional expectation of a bounded
+centered interior observable given the boundary. A supplier changes only the law of the
+boundary. The conditional law inside is held fixed. For finite support set
+
+                        C(x) = inf DKL (qkp) = sup{tx − log Ep etM }.                          (2)
+                                    Eq M ≥x           t≥0
+
+The tilted law qt ∝ petM proves this by expanding DKL (qkqt ) ≥ 0. Its mean rises continuously
+from zero to the maximum, with endpoint obtained by a limit. Thus C ′′ (0+) = 1/Ep M 2 when
+the variance is positive. This is a statistical cost relative to a specified reference. Turning it
+into heat or work requires a physical implementation.
+
+Three distinct levels of control
+For the decreasing exteriors of §3, Jensen makes log EetMn nonincreasing and Cn nondecreas-
+ing. If Mn → 0 in L2 , then for each fixed x > 0, Cn (x) → ∞ by boundedness and (2), first
+fixing t and then increasing it. Conversely if M∞ is nonconstant, its positive tail exceeds some
+2x > 0 with positive probability. Conditioning on Mn ≥ x keeps costs bounded for large n.
+In contrast, a shift can be impossible even at unbounded cost when the extreme boundary
+influence disappears.
+
+Combining search and preparation
+Suppose the world contains m candidate boundaries with identical marginal law p. The
+selected boundary has law q. Apply the same chain rule as in (1), mapping (Z, A) to that
+boundary. Provided the interior response still has conditional mean M ,
+
+                                 C(x) ≤ DKL (qkp) ≤ DKL (P kπ) + log m
+
+for any achieved mean at least x. An address chosen by inspecting the hidden interior can
+violate the response proviso. Who knows what, and when, is part of the experiment.
+
+Who Supplies the Boundary?   /    Working paper                             29 December 2026    8
+
+[[page 9]]
+DISTINCTIONS       /   FOUNDATIONS                                                      08    A SOLVABLE WORLD
+
+One amplitude fixes two different costs
+Use the symmetric two-sign tree of Appendix A. Each of b branches has edge correlation θ. For
+              √
+1/b < θ ≤ 1/ b, a fixed positive root bias x below the maximum limiting bias is attainable.
+Yet rn , the mean square prediction from all depth-n leaves, tends to zero. Put sn = (bθ2 )n
+below the upper threshold and sn = 1/n at equality. Write rn ∼ χsn and A(x) = B(atanh x)
+with B defined in Appendix A. Then
+
+                       Minimum number of fixed leaves Kn (x) ∼ θ−n A(x),
+                       Minimum preparation divergence Cn (x) ∼ A(x)2 /(2rn ).
+
+The same second expression gives the leading negative log frequency of successful selection. It
+applies even to arbitrary randomized acceptance. The first counts individually pinned spins
+with the others free. The second optimizes over all joint distributions. The same function A
+fixes both leading constants.
+      Possible and typical bias                                       Scaled cost of selection
+1.0
+                                                                0.8
+
+0.8                      All positive
+                                                                0.6                          Target 0.50
+0.6
+                                                                0.4
+0.4
+                        Root mean square
+                                                                0.2                          Target 0.25
+0.2
+
+0.0                                                             0.0
+       1       5        10     15           20                        1       5        10     15           20
+                         Depth                                                          Depth
+Binary tree, θ = .60. The left shows the peak and RMS bias. The right shows −sn log P(Mn ≥ x). The dis-
+tribution calculation rounds posterior means to an adjacent grid of 1,537 points. Curves illustrate finite behavior.
+Appendix A proves the limits independently of discretization.
+                                             √
+For b = 2, θ = .60, the limiting maximum is .2/.6 ≈ .745. At x = .50, A(x) ≈ .65570937.
+The optimal pin count grows like .65570937(5/3)n , while the logarithm of the number of
+independent trials grows on the scale (1/.72)n . At the critical point the latter scale drops to
+n.
+
+Who Supplies the Boundary?     /   Working paper                                          29 December 2026        9
+
+[[page 10]]
+DISTINCTIONS    /    FOUNDATIONS                                                        09   SYNTHESIS
+
+Which rare records will actually be found?
+Search and preparation law. In the tree regime of §8 let I(x) = A(x)2 /(2χ). Take mn
+independent copies under the reference with sn log mn → γ ≥ 0. A supplier may reweight
+their joint leaves with divergence at most dn , where sn dn → δ ≥ 0, and choose a copy by
+inspecting only leaves. The limiting supremal mean root bias is
+
+                                               I −1 (γ + δ).                                       (3)
+
+Proof. The cut inequality in §7 proves the upper bound, even with dependent candidates
+of the same marginal. Let pn = P(Mn ≥ x). The event that some copy reaches x has
+probability 1 − (1 − pn )mn . Its negative log times sn tends to (I(x) − γ)+ by Appendix A and
+1 − e−mn pn ≤ 1 − (1 − pn )mn ≤ min(1, mn pn ). Condition on this event and select a successful
+copy if I(x) < γ + δ and δ > 0. For δ = 0 and I(x) < γ the event already has probability
+tending to one. Select a maximizer. Zero always follows by ignoring the data. Take limits
+from below.                                                                                  □
+
+A quantum price on the same scale
+Let a coherent store release just the leaf statistics conditional on its two basis states. When
+intermediate records may be erased, the minimum entanglement infidelity is
+                                    √
+                    Ln = 12 E[1 −    1 − Mn2 ] ∼ rn /4,        Ln Cn (x) −→ A(x)2 /8.
+
+For each outcome the trace formula for entanglement fidelity is maximized by one diagonal
+Kraus operator with entries the square roots of the two probabilities. Cauchy–Schwarz on
+the diagonal amplitudes proves optimality even with recovery. Taylor’s remainder is bounded
+by CMn4 , whose mean is O(s2n ) by Appendix A. This gives a precise sense in which a memory
+may preserve coherence yet remain sensitive to a specially selected exterior. The quantum
+supplement treats coherent bypasses, shared references and branching channels [5].
+
+Who Supplies the Boundary?   /   Working paper                                  29 December 2026    10
+
+[[page 11]]
+DISTINCTIONS      /   FOUNDATIONS                                                           10   FINITE GRAVITY
+
+How much of the outside gets through?
+The earlier 23-site calculation prescribed twenty exterior scalar values along one fixed profile.
+Here vary them independently, holding exterior geometry fixed. The three interior sites have
+thirty real contact strengths w and three scalar values ϕI . On each certified local branch put
+b = ϕE ∈ R20 , Y (b) = (w, ϕI ). These are stationary solutions. No probability distribution on
+such solutions has been assumed.
+Theorem 1. With either recovery strength λ = 0 or 1, the following ranks are certified at
+the two specified solutions. The nonzero exterior profile is b∗x = (((7x + 3) mod 13) − 6)/500
+for x = 3, . . . , 22.
+
+                              Interior quantity differentiated in b          0   b∗
+                              Three scalar readings                          3 3
+                              Thirty contact strengths                       0 19
+                              All readings                                   3 20
+
+At zero, the mixed derivative v 7→ w′′ (0)[b∗ , v] already has rank 19. Appending the scalar
+derivative gives rank 20.
+        Thirty interior responses                           Nonzero singular values
+                                                                                                 Without charge
+ Site 0                                                                                          With charge
+                                                                10−1
+
+                                                                10−2
+ Site 1
+
+                                                                10−3
+
+ Site 2                                                         10−4
+
+          3       7       12         17         22                      1        5        10         15      19
+                       Exterior site                                                   Direction
+
+Left, variation of strengths at b∗ for λ = 1 with positive responses teal and negative rust. Each row uses its own
+scale. Right, the 19 nonzero singular values in unscaled coordinates. The plots use midpoints. Invertibility of se-
+lected minors is checked with interval arithmetic. The large dynamic range matters for finite-precision readout.
+
+Who Supplies the Boundary?     /   Working paper                                       29 December 2026           11
+
+[[page 12]]
+DISTINCTIONS     /   FOUNDATIONS                                                      11    FINITE GRAVITY
+
+Why the twentieth direction disappears
+Use cyclic offsets dj = (1, 2, 4, 8, 3, 5, 9, 6, 10, 12) and exterior weights (−3/2, 1, 1, 1, 0, . . . , 0).
+The stiffness matrix is specified by
+                                 ∑ cj (x) + cj (x + dj )
+                 u⊤ D(c)u =                                (ux+dj − ux )2 ,    cj = µwj .
+                                 x,j
+                                              2
+
+For M = diag µ, take U = (M + iD/2)−1 (M − iD/2), K = (4U 4 + 5U 5 )/6. Freeze each
+wx across the entire ring with unit capacity and call its diagonal return Kxf . Set µ2x =
+(|Kxf |2 + e−3 )/(|K ref |2 + e−3 ), taking positive roots and unit primitive reference with zero
+pairs. With ℓj = 1 for primitives and 2 for pairs, the finite action is
+                                              ∑
+                                ∑               x,j ℓj cj (x)
+                 3 Re(Tr K −          Kxf ) −                 − 21 ϕ⊤ Dϕ − λ2 kQ4 (w, ϕ)k2 .
+                                   x
+                                                 2  · 3 7
+
+Here Q is the sum of the four primitive second differences 2 − S − S −1 divided by 16. At all
+four zeros the interior Hessian H is invertible. With F the interior gradient, Y ′ = −H −1 Fb .
+Put P = D + λQ8 and Di = ∂wi D. The rows of Fb are −(Di ϕ)⊤    E and −PIE .
+
+Scalar translation leaves the equations unchanged, so w′ 1 = 0 and ϕ′I 1 = 1. At zero the scalar
+field vanishes by symmetry and local uniqueness in the symmetric scalar box. The Hessian is
+block diagonal. Define L by Lv = (ϕ′I v, v). Twice differentiating gives
+                                                        (             )
+                                   Hww w′′ (0)[b∗ , v] = (Lb∗ )⊤ Di Lv i .
+
+Thus a single known perturbation can expose variations invisible to the first derivative.
+
+Who Supplies the Boundary?   /    Working paper                                   29 December 2026       12
+
+[[page 13]]
+DISTINCTIONS    /   FOUNDATIONS                                              12   FINITE GRAVITY
+
+What the rank certificate establishes
+Verification of Theorem 1
+The companion code recomputes the four contraction boxes from The Price of a Lost Record,
+then encloses each zero in a smaller box of radius 10−44 . It checks the Newton displacement
+at the center is below one quarter of this radius and the fixed-preconditioner derivative norm
+throughout is below 1/4. The scalar centers vanish at zero data. The new boxes are nested
+in the original certified boxes.
+Form the indicated derivative matrices by solving with the entire interval Hessian. Floating-
+point pivoting suggests square minors T and interval arithmetic checks
+
+                                         kI − ZT k∞ < 1/100
+
+for a fixed rounded inverse Z of each midpoint. Thus every indicated minor is nonsingular
+at the actual zero. The reported ranks follow from the row and column counts, translation
+symmetry and the zero block. The same test verifies the two mixed derivative claims. See
+core/trace_rank.py.                                                                     □
+
+A lower bound on the size of the interface
+By the inverse function theorem a selection of twenty joint readings is a coordinate system
+for exterior scalar data locally at b∗ . Any continuous encoding of these data sufficient to
+reproduce the readings must be locally injective. By invariance of domain it needs at least
+twenty real coordinates. For geometry alone fix one scalar as origin and use the same argument
+in nineteen dimensions. For the zero-data branch a nonzero mixed minor implies a rank-19
+derivative all along tb∗ for sufficiently small t 6= 0, by w′ (tb∗ ) = tw′′ (0)[b∗ , ·] + O(t2 ).
+
+  These are local statements about exact variables. They give no global inverse, no bit count
+  at a chosen noise level and no reason to suppose that an embedded observer actually reads
+  every strength. The ring is densely connected. It has no demonstrated initial slice. Its
+  rank does not imply backwards signalling.
+
+Why we need a second experiment
+The physically sharper question is whether the same preparation can support several different
+subsequent interventions. It requires a candidate ordering of contacts and a stability criterion.
+We now test both in the large-graph model.
+
+Who Supplies the Boundary?   /   Working paper                            29 December 2026    13
+
+[[page 14]]
+DISTINCTIONS    /   FOUNDATIONS                                                 13   THE FUTURE INPUT TEST
+
+The original rule has a hidden cost
+On a word chart with one time and three space directions consider the earlier scalar row on
+a zero massless background. The linearized metric cross term vanishes there. This is also
+a valid test after adjoining a zero spectator to a coupled solution. Put p = 2m ≥ 2 for m
+recovery passes and a for the word spacing. The linearized, forced equation up to sign is
+
+                                                           ∑
+                                                           3
+          P u = a2 f,   P = D(c) + λQp ,               1
+                                                  Q = 16         (2 − Sj − Sj−1 ),     1 ≤ λ ≤ 2.
+                                                           j=0
+
+At primitive strengths (−β, 1, 1, 1), zero pairs, µ = β −1/2 , let z be the time multiplier, T =
+                     ∑
+2 − z − z −1 and X = 3j=1 (2 − 2 cos kj ). Then
+
+                              P (z, X) = µ(X − βT ) + λ((T + X)/16)p .
+
+At X = 0 there is a root z = −ρ with
+
+                             T = 16(16βµ/λ)1/(p−1) ,         ρ + ρ−1 = T − 2.
+                           √
+For β = 3/2 or 6, ρ > 7 + 4 3. A term introduced to control small-scale errors creates a very
+fast growing solution.
+
+A clean test across all spatial frequencies
+For β = 6 the uncharged time step is stable. As a polynomial in T , P is convex on [0, 4],
+nonnegative at zero and strictly negative at four for every 0 ≤ X ≤ 12. There is exactly one
+simple crossing in this interval, counting zero. It gives a unit pair including multiplicity. The
+remaining p − 1 reciprocal pairs each have one root outside the unit circle. Compactness gives
+a uniform gap at fixed p. For β = 3/2 we make no such all-frequency assertion.
+
+  Growth refers to the exact finite equation with this price. Its smoothly sampled contribu-
+  tion vanishes in the continuum limit. Dropping it because its formal order is high would
+  miss the instability.
+
+Who Supplies the Boundary?    /   Working paper                                      29 December 2026   14
+
+[[page 15]]
+DISTINCTIONS       /    FOUNDATIONS                                       14   INFORMATION IN A PREPARATION
+
+How many answers must be supplied early?
+For one real spatial mode at β = 6 the recurrence advances st = (ut−p , . . . , ut+p−1 ) by st+1 =
+Cst + dgt with gt = a2 ft . Let Π project onto the growing subspace and Cu be its restriction.
+Iterating backwards, any subexponential response to bounded forcing requires
+                                            ∑
+                                   Πs0 = −      Cu−1−j Πd gj .                                  (4)
+                                                       j≥0
+
+The whole right side has dimension p−1 as a family. The first 2p inputs already span it by the
+companion shift structure. For independent possible inputs in [−1, 1] in g units, the minimal
+worst-case number of bits to choose an initial component with terminal growing norm at most
+ϵ ≤ 1 after N rows is        ∑
+                          N      log2 |ζ| + (p − 1) log2 (1/ϵ) + O(1).
+                                    |ζ|>1
+
+Indeed, the truncated right sides in (4) contain and are contained in fixed balls for N ≥ 2p.
+Apply CuN and cover by ϵ-balls. Volume bounds in both directions follow by packing, since
+Cu−N is bounded. See the past supplement for details and [6] for the related feedback data-rate
+principle.
+      Outer root magnitudes                           Bits per real mode per step
+
+  25                                                         33.30
+
+  20
+                                                             33.25
+  15
+
+  10                                                         33.20
+
+    5
+            Stable wave pair                                 33.15
+    0
+        0          3           6        9         12                  0         3           6        9         12
+                       Spatial symbol X                                             Spatial symbol X
+
+Four passes, β = 6, λ = 1. Seven outer modes include complex conjugate pairs whose magnitudes overlap. The
+rate is about 33 bits per step per real spatial component for the specified continuous-input test. It is an approxima-
+tion budget, with no intrinsic conversion to thermodynamic entropy.
+
+When the future source is already predictable the conditional price can be zero. For a finite
+alphabet a sharper statement is possible, even when the background varies across the patch.
+
+Who Supplies the Boundary?      /   Working paper                                         29 December 2026          15
+
+[[page 16]]
+DISTINCTIONS    /   FOUNDATIONS                                      15   A LOCAL LOWER BOUND
+
+A whole future word can be required
+Theorem 2. Fix p, λ as in §13. In a fixed open spacetime box take common coefficients
+uniformly sufficiently close to the β = 6 values. There are smaller boxes, an integer block
+width L independent of a and Ka = Θ(a−4 ) binary choices of f in the following sense. At
+each time row, assign an independent sign to each disjoint spatial cube of side L sites fully
+inside a smaller box. Set f = 0 elsewhere. For any fixed C, D > 0, if solutions obey
+
+                                           max |u| ≤ Ca−D
+
+throughout the test box, then distinct sign words cannot share the same initial strip of 2p
+scalar layers for sufficiently small a. The strip precedes all inputs, including a buffer. Lateral
+data outside the box need not agree.
+
+Why the first disagreement matters
+Write the strip as the initial state of the recurrence. Its newest coefficient λ/16p is scalar and
+nonzero. One step uses spatial offsets at most p from preceding layers. Choose the duration
+short enough and lateral margins wide enough that the backward cones of a fixed enlargement
+of the source region fit in the box. Thus two solutions with the same strip agree locally until
+the first differing input. Subtract and divide by two, putting that row at t = 0. The difference
+solves P u = a2 g with |g| ≤ 1 and g0 = 1 throughout a selected block after changing overall
+sign. Earlier values of u vanish in the required region.
+
+A decaying adjoint test
+We construct a test h on the infinite lattice such that P h = 0 on t ≥ 0 and whose pairing
+with g there stays above 1/2. Extend coefficients by their flat values outside the box. Write
+P0 for the flat operator. Choose 1 < r < ρ strictly below the uniform outer root gap, meaning
+r < min |ζouter |. Recenter space at the selected block. Work with
+                                            ∑
+                                   khk∗ =       rt e|x|1 /L |ht (x)|.
+                                                 t,x
+
+Who Supplies the Boundary?   /   Working paper                            29 December 2026    16
+
+[[page 17]]
+DISTINCTIONS    /   FOUNDATIONS                                           16    PROOF OF THEOREM 2
+
+Why the rest of the word cannot cancel it
+Conjugation by rt gives P0 the Fourier symbol P0 (r−1 eiω , X). It has no zero on the real torus
+by reciprocity and the gap. The reciprocal is analytic in a product of annuli about that torus.
+Shifting each Fourier contour a fixed distance proves exponential decay of the inverse kernel.
+Convolution is therefore bounded in the displayed norm uniformly for large L. A finite stencil
+perturbation of coefficient size ϵ costs O(ϵ) in the same operator norm. A Neumann series
+gives a uniformly bounded bilateral inverse for P .
+Let χ be the normalized indicator of the selected cube and put
+
+                    h0t (x) = 1{t≥−p} (−ρ)−t χ(x),   h = h0 − P −1 (1{t≥0} P h0 ).
+
+On t ≥ 0 the purely temporal part of the flat equation annihilates the seed by §13. Each fixed
+spatial displacement changes χ by O(1/L) in the weighted spatial norm since only a surface
+layer changes. The time sum converges because r < ρ. Therefore kh − h0 k∗ ≤ Cp (1/L + ϵ),
+uniformly over blocks. Take L large and then ϵ small so this is below 1/8.
+Discard values before −p, which no nonnegative row uses. The pairing on t ≥ 0 is at least
+1 − 1/(ρ − 1) − 1/8 > 1/2 because all later digits together have bounded influence. Truncate
+the test to a fixed smaller physical margin in positive time and in space about the chosen
+block. The discarded mass on t ≥ −p is O(e−c/a ) by the weighted estimate. So is the ordinary
+ℓ1 norm of P hcut on nonnegative rows. Negative rows of this last expression pair to zero with
+the solution difference by the cone choice.
+Symmetry now gives a2 (1/2 − o(1)) ≤ |hhcut , P ui| = |hP hcut , ui| ≤ O(a−D e−c/a ), impossible.
+The number of bits is the number of blocks times the number of rows.                           □
+
+Who Supplies the Boundary?   /   Working paper                                 29 December 2026   17
+
+[[page 18]]
+DISTINCTIONS    /   FOUNDATIONS                                              17   CONSEQUENCES
+
+What a supplier would have to know
+Let W be the sign word and S the preparation strip in Theorem 2. For a family succeeding
+on every allowed word at the prescribed bound, W is determined by S. Consequently
+
+                                      I(W ; S | Z) = H(W | Z)
+
+for any side information Z, with coefficients fixed or included in Z. If choices are conditionally
+independent fair bits, the right side is Ka log 2. An independent strip succeeds with probability
+at most 2−Ka . With a message taking M values from a supplier informed of the word, at most
+M 2−Ka of uniform words can succeed, even with shared randomness independent of the word.
+Fix the randomness and count possible strips.
+A strip of fixed thickness has O(a−3 ) scalar entries. Uniformly bounded bits per entry are
+inadequate as a → 0. Exact reals can encode a word by extremely fine tuning. The bound
+counts distinguishable alternatives, not robustly retrievable digits. It does not assume a law
+of uniform words except where stated. There need not exist stable solutions even with full
+information.
+
+Can the supplier filter the inputs?
+At a fixed spatial frequency of §13 a causal finite source filter preserving polynomial growth
+must cancel all outer roots. A minimum lag p − 1 suffices, with real coefficients in
+                                         ∏
+                              F (z, X) =     (1 − ζz −1 )/(1 − ζ).
+                                             |ζ|>1
+
+These coefficients decay exponentially in space after inverse Fourier transformation. A single
+finite spacetime convolution on the infinite lattice cannot do this while keeping the wave pole.
+The algebraic proof and an obstruction for the original β = 3/2 chart, including a smooth
+forcing, are in past/past.md, §§3–5.
+
+  Fresh grid-scale inputs are an intervention class, not a deduction about matter. On a zero
+  spectator the test is exact at linear order. For a nonzero coupled history the metric can
+  respond at first order and the argument cannot simply be reused.
+
+Who Supplies the Boundary?   /   Working paper                            29 December 2026    18
+
+[[page 19]]
+DISTINCTIONS    /   FOUNDATIONS                                           18    A STRUCTURAL REPAIR
+
+Which distinctions may safely be forgotten?
+Temporal obstruction. Suppose a symmetric finite scalar stencil at spatial frequency zero
+has symbol P (T ) = −BT + O(T 3 ), B > 0, polynomial in T = 2 − z − z −1 . If all impulse
+responses from zero past grow at most polynomially then P (T ) = −BT exactly.
+Proof. Retarded impulse response has rational transfer 1/P . Any zero outside the unit circle
+gives exponential growth since the numerator cannot cancel it. Reciprocal symmetry therefore
+puts all nonzero multiplier roots on the unit circle. Every remaining T root lies in (0, 4]. If
+                                       ∏                                           ∑
+there is at least one, factor P = −BT i (1 − T /Ti ). Its quadratic coefficient is B i Ti−1 ≥
+B/4, a contradiction.                                                                        □
+This excludes a broad class of high-order penalties at zero spatial frequency. It does not
+exclude multiple fields, temporal memory or a different numerator. A spatial penalty is a
+particularly simple escape.
+
+A rule using the primitive interactions
+Suppose the primitive directions are distinguishable as a set and the paired words are known.
+         ∑
+Let A = v wv vv ⊤ . In the open sector where exactly one diagonal Ajj is negative and the
+others are positive, omit that axis from the scalar average. Thus, relabeling it 0,
+
+                         ∑
+                         3
+                                                                 (                  )
+                     1
+               Qs = 16         (2 − Sj − Sj−1 ),   Snew = SC − λ2 kQm wk2 + kQm   2
+                                                                              s ϕk .              (5)
+                         j=1
+
+The stay probability increases. Comparisons and their count are otherwise unchanged. The
+index choice is locally constant so produces no new derivatives in this sector. The law can use
+the selected index at each site for the entire local stencil. We prove results on aligned patches
+with an aligned extension.
+
+  The rule uses the sign of measured couplings and a primitive frame. It chooses an axis
+  without a future sign, preferred origin or external rate. The existence of those primitives
+  and a consistent sector is still a hypothesis.
+
+Who Supplies the Boundary?     /   Working paper                               29 December 2026   19
+
+[[page 20]]
+DISTINCTIONS    /   FOUNDATIONS                                                             19   PAST DATA
+
+Stable scalar response on varying geometry
+Fix a prescribed background close to β = 6, possibly with small nonzero paired weights.
+Work on periodic spatial slices or the infinite spatial lattice in ℓ2 . Require edge coefficients
+to change by O(a) per time step in sup norm. The massless scalar equation for (5) has a
+unique forward step from two preceding slices, for either choice of orientation. Over bounded
+physical intervals its energy is uniformly controlled.
+
+Proof by an exact discrete identity
+Write vt = ut+1 − ut . The quadratic form of the scalar operator splits into layer terms
+
+                                 −hvt , Gt vt i + 2hvt , Ct ut i + hut , At ut i.
+
+Indeed each paired time edge has difference Sj vt + (Sj − I)ut . Expand its square with its
+edge-averaged coefficient. Gt is multiplication close to 6µI, Ct is a small linear combination
+of shifted first spatial differences, and At contains spatial and paired spatial contributions and
+λQps . The equation with drive a2 ft is
+
+                    Gt vt − Gt−1 vt−1 + Ct−1 ut−1 − Ct ut + Ct⊤ vt + At ut = a2 ft .
+
+The new velocity coefficient Gt + Ct⊤ is invertible by smallness. Put Dt = Gt + Ct and
+
+                                     Et = hvt , Dt vt i + hut+1 , At ut i.
+
+Testing the equation on vt + vt−1 gives, with ∆Bt = Bt − Bt−1 ,
+
+                          Et − Et−1 = hvt + vt−1 , a2 ft + ∆Ct ut i
+                                            + hut , ∆At ut−1 i − hvt , ∆Dt vt−1 i.
+
+The last term accounts for changes in the time weights as well as the mixed edges. The
+identity is checked numerically in core/response.py.
+
+Who Supplies the Boundary?   /   Working paper                                       29 December 2026   20
+
+[[page 21]]
+DISTINCTIONS    /   FOUNDATIONS                                                           20   PAST DATA
+
+The stability margin and its limits
+Let ∇s denote the vector of unscaled forward spatial differences. Rewrite the energy using
+the midpoint ūt = (ut + ut+1 )/2,
+
+                         Et = hvt , (Gt + sym Ct − At /4)vt i + hūt , At ūt i.
+
+At the central coefficients At has symbol µX + λ(X/16)p and Gt = 6µI. There is a strictly
+positive lower margin
+                                    (              )
+                               6µ − 12µ + 2(12/16)p /4 > 0.
+This persists in operator norm. The spatial form is uniformly comparable to k∇s uk2 by
+the edge representation and the small paired contributions. Hence Et controls kvt k2 and
+k∇s ut k2 + k∇s ut+1 k2 by the bounded norm of ∇s .
+The three coefficient increments in the identity cost at most Ca(Et + Et−1 ) in total, since ∆Ct
+costs Ca times a spatial gradient and ∆At costs Ca times the product of gradients. Treat the
+                                           √       √
+source by Cauchy–Schwarz and divide by Et + Et−1 when positive. Absorbing the O(a)
+term and iterating gives
+                    √           (√                   )
+                                    E−1 ∑
+                                            t
+                       Et
+                          ≤ CT           +     akfj k ,      (t + 1)a ≤ T.
+                      a             a      j=0
+
+Summing the velocities controls u given its initial value. This proves the claim.                     □
+
+The exact scope of causality
+With no time-space pairs the forward solve is pointwise in the new velocity and has finite
+spatial range per step. Small mixed terms generally introduce spatial tails through an inverse
+at each slice. The proof establishes temporal causality and stability on a given geometry.
+It does not establish a strict common propagation cone or a stable metric response. The
+choice β = 6 gives a stability margin. It is a choice of chart for the continuum target and a
+substantive implementation choice at finite spacing.
+
+Who Supplies the Boundary?   /   Working paper                                     29 December 2026   21
+
+[[page 22]]
+DISTINCTIONS    /   FOUNDATIONS                                         21   THE COUPLED PROBLEM
+
+Does the earlier existence proof survive?
+Theorem 3, conditional transfer. Under the regular expansion and smooth solver hy-
+potheses of The Price of a Lost Record, §§11–15, the same local stationary existence result
+holds for (5) in a regular aligned chart. In particular one may center the harmonic chart
+at A = diag(−6, 1, 1, 1). The earlier proof used −3/2. Neither value gives a zero stationary
+corner of the frozen symbol other than the origin since no nonempty subset sums to zero.
+This fixes a chart, not an invariant speed.
+
+Statement with the dependencies exposed
+Use word tori of size n = R12 , a = R−3 , integer R → ∞, noncollapsing rescaled periods and
+the baseline action SC of that paper. It comprises a spectral return minus frozen replay, scalar
+stiffness and potential, and a weak harmonic coordinate term. Fix a regular local Einstein–
+scalar target of its leading action. For each sufficiently large fixed m, for almost every single
+λ ∈ [1, 2], all sufficiently fine graphs admit exact interior stationary solutions approaching the
+target on a smaller patch with free exterior. The size of the patch and the required orders
+are conditional on the inherited inputs.
+Use the inherited high-order approximate arrays with residual ON (R−N −1 ) in the normalized
+equations. Their price derivative is ON (R1−b0 ) with b0 = 12m − 6. Both charges start at
+order R−b0 on smooth data after normalization by a−2 . The formal recursion and the bound
+on its price derivative are unchanged. The low-frequency smooth test estimate for the full
+normalized Hessian H is
+
+                       kyk ≤ CRkf kC K ,         k(Hy − f )I k ≤ CR−1 kf kC K                   (6)
+
+for some y per smooth f , with fixed K independent of m, N . Indeed Qs too has absolute row
+norm at most one and two powers cost O(a4 ) on smooth tests. Norms use normalized counting
+measure. The Hessian has a local Lipschitz bound ON (RP ) with exponent independent of
+m, N . These same three estimates can be taken as explicit hypotheses.
+
+Who Supplies the Boundary?   /   Working paper                               29 December 2026   22
+
+[[page 23]]
+DISTINCTIONS    /   FOUNDATIONS                                         22    PROOF OF THEOREM 3
+
+The scalar equation controls its missing axis
+The proof needs a new estimate because the scalar price now vanishes on an entire line of non-
+constant modes. Choose 0 < η < 1 with η(K + 2) < 1/2, L = Rη . On the approximation and
+its stencil collar assume uniformly bounded fields, first physical differences, coefficients and
+their first field derivatives. The sum of the edge-averaged coefficients on all time-containing
+words at a site is at most −c < 0. These conditions hold in a sufficiently small smooth sector
+around the stated chart with regular capacity expansion.
+Detection bound. For a unit interior-supported u = (h, v) with kHuk ≤ R−3 , where h
+varies the strengths and v the scalars, put B = diag(Q2m , Q2m
+                                                            s ). Then
+
+                                         hu, Bui ≥ cm (aL)4m .
+
+Proof. Project onto the frequencies with physical norm at most L. Their number is O(L4 ),
+so the trigonometric extension f of this projection has kf kC K ≤ CLK+2 . By symmetry and
+(6), kΠL uk2 ≤ C(RkHuk + R−1 )LK+2 = o(1).
+If the assertion fails along a sequence, Jensen for the spectral measure of diag(Q, Qs ) implies
+k∇hk + k∇s vk = o(L), now in physical difference units. Write s = k∇s vk, t = k∇0 vk. Pair
+the scalar row of Hu with v. A mixed difference is exactly ∇0 v + S0 ∇j v. The signed time
+coefficient controls t2 . All remaining stiffness terms cost C(ts + s2 ). The normalized scalar
+price costs at most Cs2 since Q2m  s  ≤ Qs . The mixed metric row paired in divergence form
+costs Ckhk(t + s) using bounded background gradients. The potential costs O(1). Thus
+
+                                 ct2 ≤ C(ts + s2 + t + s + 1) + R−3 .
+
+Hence t = o(L). This contradicts the full physical difference energy lower bound c′ L2 off the
+low-frequency projector, since 2| sin(k/2)| ≥ 2|k|/π for |k| ≤ π.                           □
+
+Who Supplies the Boundary?   /   Working paper                               29 December 2026   23
+
+[[page 24]]
+DISTINCTIONS      /   FOUNDATIONS                                                   23    PROOF OF THEOREM 3
+
+From detection to an exact interior history
+For clarity the rest of the proof is included. With ν = cm (aL)4m and D = (10 + #ϕ)R12 , the
+Hessians along a fixed truncation satisfy
+
+                 Hλ − Hλ′ = −(λ − λ′ )R6 B + W,               kW k ≤ CN |λ − λ′ |RP +1−b0 .
+
+The error is motion of the approximate solution. Take 4mη > P +14. Then RP +1−b0 /(R6 ν) =
+o(1/D).
+A price is bad if a unit interior-supported u has kHλ uk ≤ e = R−b0 −32 . For two bad prices use
+their witnesses to form d = B 1/2 u/kB 1/2 uk and d′ similarly. Subtraction of the cross matrix
+elements and symmetry give
+                                                       2e
+                                    |hd, d′ i| ≤                 + o(1/D).
+                                                   |λ − λ′ |R6 ν
+
+At price separation R−17 or more this is below 1/(2D) for large R. Any D + 1 such vectors
+would have strictly diagonally dominant Gram matrix, impossible. Cover the bad prices by
+at most D intervals of radius R−17 . Their total length is summable in R. Thus almost every
+fixed price is eventually good, simultaneously for every fixed sufficiently high truncation by
+countable intersection.
+
+The quantifier that still matters
+The adjoint of the interior derivative sends a vector to H applied to its zero extension. Its
+lower bound gives a right inverse of norm at most e−1 using all variables. For residual
+r = ON (R−N −1 ), compose the negative of that inverse with the residual plus nonlinear Taylor
+remainder. On the ball of radius 2r/e this contracts into itself when 2CN RP r/e2 < 1 and
+the ball stays within the polynomial regularity neighborhood. Choose N large after m. Its
+fixed point gives a zero. Taking truncations increasing in stages absorbs the polynomial cost
+of each fixed number of derivatives and yields smooth local convergence.                    □
+Free exterior data remain essential to this argument. The scalar forward solve and the stationary existence result
+cannot be composed to infer a coupled initial-value theorem.
+
+Who Supplies the Boundary?     /   Working paper                                         29 December 2026      24
+
+[[page 25]]
+DISTINCTIONS    /   FOUNDATIONS                                            24   CLOSED WORLDS
+
+Can a local balance law require a blank?
+Replace the special increment of §5 by an arbitrary conserved choice d modulo N =
+2kr . Allow zero. The reverse crossing subtracts the same d. The new interaction reads
+only one tape bit.
+On every contact let g = (−1)w be the sign of the low bit of the visible tape word. A small
+reservoir with integer states −L, . . . , L, L = 4k + 1, must obey
+
+                                            qt+1 − qt = gt .
+
+The equation is a local compatibility relation. A move overflowing the reservoir is unavailable.
+The tape mechanism still evolves by its own reversible rule when the move exists. The reservoir
+lives on links between source events and can reverse by negating the flux on reversed links.
+Theorem 4. For each source, head direction and starting tape, these statements are equiv-
+alent.
+
+   1. A reservoir assignment exists for arbitrarily many contacts.
+   2. The total source on a complete orbit is zero.
+   3. The increment d is odd.
+   4. At the launch phase the orbit passes through every tape word.
+
+In particular every indefinitely viable history has a genuine blank once per LN contacts. No
+local part of the new interaction compares the word to zero.
+Proof. At the same phase one lap later u has changed by σd. XOR with the same mask
+preserves the relation of the parity bits, so
+
+                                           gt+L = (−1)d gt .
+
+Even d repeats a block of odd length whose sum is nonzero. A bounded reservoir cannot
+absorb even 2L + 1 such laps. For odd d the blocks cancel. Over 2L contacts the partial sums
+form a closed walk of range at most L since it has L positive steps. At least L+1 of the 2L+1
+initial reservoir values work indefinitely. Finally the lap translation has order N/ gcd(d, N ),
+equal to N exactly for odd d.                                                                □
+
+Who Supplies the Boundary?   /   Working paper                           29 December 2026    25
+
+[[page 26]]
+DISTINCTIONS    /   FOUNDATIONS                                              25   GENERALIZATION
+
+What the balance law is selecting
+The new reservoir uses O(log k) bits alongside an already existing kr-bit tape. It does not
+recognize a blank, wait through 2kr launch opportunities to reject a bad increment, or store
+the source word. It rules out a class of incomplete searches by their accumulated drift. Several
+of the rejected orbits do visit zero. They fail the stronger requirement of access to every tape
+word.
+
+A general principle for finite autonomous systems
+For a permutation F of finite states and integer source g, the equation q(F z) − q(z) = g(z)
+has a solution on a union of orbits iff every included orbit has zero sum. Necessity follows
+by telescoping. Sufficiency follows by summing from any point around each cycle. The least
+interval width on a cycle is the range of these partial sums. For a general directed graph a
+bounded infinite walk need only visit some viable recurrent part. A single-valued potential
+on a strongly connected part exists precisely when every directed cycle there has zero sum,
+by comparing paths using a common return path.
+
+Which small tests can enforce full access?
+For translation by d on Z/N , take one charge for each prime p | N . At a fixed phase use
+p 1{w mod p=0} −1, or use it at every phase if L is coprime to N and the phase encoding permutes
+residues modulo each p. When p ∤ d each phase visits all residues evenly. Otherwise each
+phase has a fixed residue and the lap sum is nonzero modulo p. Joint neutrality is equivalent
+to gcd(d, N ) = 1. Within this particular list none can be dropped, as the choice d = p shows.
+
+  For arbitrary permutations a swap of adjacent even and odd words can satisfy parity
+  balance on every orbit while missing nearly every word. A second reservoir with cancelling
+  drive, leakage or an overflow reset changes the result. Indefinite compatibility is a selection
+  criterion. It gives no dynamics by which a failed increment learns to change.
+
+Who Supplies the Boundary?   /   Working paper                             29 December 2026     26
+
+[[page 27]]
+DISTINCTIONS    /    FOUNDATIONS                                          26     FIELD EQUATIONS
+
+The same selection in a closed field
+A massless field on a finite closed graph with symmetric stiffness P and P 1 = 0 imposes
+exactly the same neutrality condition,
+                                            ∑
+                           P ψ = ϵg =⇒         gx = 0,    ϵ 6= 0.
+                                                   x
+
+If ker P = R1, this is also sufficient. The solution is unique modulo a constant. Put the tape
+on the primitive cycle, repeating its orbit on a common cover of length divisible by LN . For
+even d the normalized root mean square residual of this equation is at least |ϵ|/L by testing
+against 1. This does not require a probability law. Balancing charges in an ensemble of
+different histories would not suffice.
+
+An exact coupled lift at finite size
+Use the closed, tuned background of prior/Exact_Branches.md, §§2–5, before inserting its
+final extra scalar. Denote the normalized action there by S0 (w, Φ). Its strength array w is
+homogeneous, its 25 supporting scalar components Φ need not be. Here w denotes strengths
+only. Retain the tape as a discrete compatibility rule and use its sign at each site as g. Add
+a new real field with
+
+                    S = S0 − 2a12 ψ ⊤ P (w)ψ + ϵg ⊤ ψ,   P (w) = D(µw) + λQp .               (7)
+
+The new price acts only on the added field and is independent of the supporting stress param-
+eter. The source is coupled directly, with no extra capacity factor. Choose the cycle size M 4
+with M a sufficiently large multiple of 26LN , the offsets from that construction and a = 1/M .
+Theorem 5. On these nondegenerate backgrounds, for fixed even p ≥ 2 and all but finitely
+many λ ∈ [1, 2] at each size, a branch solving every continuous site equation near the back-
+ground for small nonzero ϵ exists for a given tape exactly when d is odd. The metric strengths
+have a nonzero second derivative in ϵ. The model assumes one-way input from the discrete
+tape to the field equations.
+
+Who Supplies the Boundary?   /   Working paper                           29 December 2026     27
+
+[[page 28]]
+DISTINCTIONS    /   FOUNDATIONS                                         27    PROOF OF THEOREM 5
+
+A record can change the finite geometry
+Multiplying the field equation by 1⊤ gives necessity at any strength array. For odd d fix the
+gauge ψ ⊥ 1. Since primitive offset 1 connects the cycle, Q is positive definite there. Thus
+the determinant of restricted P is a polynomial in λ with nonzero leading coefficient. Outside
+its finite exceptional set, the derivative at ϵ = 0, ψ = 0 is the direct sum of the old invertible
+Hessian and −a−2 P on this subspace. The implicit function theorem gives an exact branch.
+Projection discarded no equation, since the missing row is identically satisfied.
+Let y = a2 P −1 g on the mean-free subspace. The old variables have zero first derivative. The
+second derivative solves the old Hessian system with strength forcing
+                                              (           )
+                                           a−2 y ⊤ ∂wi D y i
+
+and zero supporting-field forcing. In coefficient coordinates the first vector consists of sums of
+incident squared differences divided by 2a2 . It is nonzero because y is nonconstant and the unit
+step connects the graph. Conversion back to strengths preserves this. Indeed the site Jacobian
+determinant is µ10 (1 + d log µ[w]) = µ10 (−1 + O(R−1 )), since the inherited C 1 expansion has
+leading capacity | det A|−1/2 , homogeneous of degree −2. The old supporting-field block is
+itself invertible. A vanishing strength response would imply a vanishing supporting response
+and contradict the forcing.                                                                    □
+
+The response can be nonuniform
+Take k = r = 1, zero source word, d = 1, p = 4 and M also divisible by ten. The drive
+is five pluses then five minuses up to phase. On this period the primitive offsets reduce to
+(1, 5, 1, 7). As λ → ∞, λy/a2 → Q−4 g on mean-free data. The unit-step incident energies of
+this ten-vector take three different values by exact rational calculation in core/closure.py.
+Rational dependence then excludes only finitely many prices for nonuniform forcing. The old
+metric block alone is translation invariant and invertible. Its Schur complement approaches
+it as the supporting stiffness grows, so sufficiently large finite stiffness retains a nonuniform
+response.
+
+Who Supplies the Boundary?   /   Working paper                               29 December 2026   28
+
+[[page 29]]
+DISTINCTIONS      /   FOUNDATIONS                                                  27B    A FRESH CHALLENGE
+
+Can the input change after preparation?
+The all-contact drive in §24 can depend on the word being recorded. Comparing solutions after
+changing that word may change the field history. A variant makes a stronger independence
+statement.
+Launch-only balance. Use the same reversible tape and sample only its low bit as the
+head leaves the launch phase. Set
+
+                                             gt = 1{ct =0} (−1)wt .
+
+Between visits permit the source to be any fresh k-bit word, held through that lap. Then a
+two-state reservoir q ∈ {0, 1} with qt+1 = qt + gt admits indefinite operation exactly for odd
+d, with a compatible initial value. On a closed cover as in (7), every choice of the lap words is
+compatible with the same strength and field solution for an allowed orbit at sufficiently small
+fixed coupling.
+Proof. At launch the mask is zero. One lap of encoding and decoding changes the tape from
+z to z + σd, regardless of the word supplied. The sequence of launch drives is therefore
+independent of every word. A two-state reservoir must alternate its nonzero steps, precisely
+the condition that d is odd. The same condition is necessary and sufficient for neutrality on
+the cover. The proof of Theorem 5 applies through the nonzero quadratic response, since the
+drive is nonconstant and independent of the words.
+At the unique blank launch in each N laps, a substituted word is written on every tape after k
+contacts and held for the next k. Even the field variables can be held fixed in the comparison.
+A fresh carrier can exchange its word reversibly with the source at each launch. On a closed
+history one may specify a cyclic train of carriers. The resources providing the carriers and
+their independent alternatives are additional inputs.                                        □
+
+  This version trades a phase-blind monitor for a known launch port. It separates the
+  correlations ensuring an opportunity to write from the information later written. It does
+  not establish compatibility with independent perturbations of the field source, the test
+  that failed in §15.
+
+For k = 3, r = 2 the archive checks all 65,536 choices of increment, initial tape, sign and incoming word for one
+lap. Arbitrary sequences follow by composition.
+
+Who Supplies the Boundary?     /   Working paper                                      29 December 2026        29
+
+[[page 30]]
+DISTINCTIONS    /   FOUNDATIONS                                          28   THERMODYNAMICS BRANCH
+
+Can a physical probe read the balance?
+The new branch manuscript Where the Arrow Begins asks what a minimum-cost weak com-
+parison can reveal. Here is a direct application and a minimax extension of its argument.
+Return to the all-contact rule of §24. It requires no detector. We now add one to see what a
+record of viability would cost.
+
+A finite readout
+Take any 2L successive signs. Rotate a private qubit initially in |+i by e−iπgj Z/4 at each
+contact. For odd d the total vanishes. For even d the sum is twice an odd integer. The final
+X test therefore separates the cases perfectly, at any starting phase. The reader must traverse
+the contacts coherently and stop after two laps. A direct comparison of signs a lap apart also
+suffices if the pair is accessible.
+
+One weak layer, unknown locations
+Consider a stronger task that discards the ordering information. Let n be a multiple of 2L
+and expose n qubits once to
+                                                 ∑
+                                                 n
+                             U (g) = exp(−ih           gi Zi ),   gi ∈ {−1, 1}.
+                                                 i=1
+
+The two alternatives are mean zero or mean an odd multiple of 1/L in [−1, 1], with arbitrary
+permutations. The all-contact tape on complete orbits gives a subset of these profiles. Use
+an input state ρ on just these qubits, charge D = DKL (ρkI/2n ) in nats (quantum relative
+entropy), and permit one common final measurement. The unknown pattern is independent
+of the input microstate. Put Λ = 1/(nh2 ) → ∞ and require L = o(nh).
+Theorem 6. Uniform vanishing decision error requires
+
+                                      D ≥ (π 2 /8 − o(1)) L2 Λ,
+
+and this leading cost is attainable, including for growing odd L under the stated scaling.
+It counts entropy deficit, excluding control work, query cost, reference preparation and any
+external reading of a purification. The bound is for the permutation-robust problem. A reader
+knowing the tape wiring faces an easier problem.
+
+Who Supplies the Boundary?   /   Working paper                                    29 December 2026   30
+
+[[page 31]]
+DISTINCTIONS      /   FOUNDATIONS                                                 29    PROOF OF THEOREM 6
+
+Why a mean becomes the only useful signal
+For the lower bound randomly permute a pattern of mean m = 0 or 1/L. For each fixed sign
+string s of the joint Z basis,
+                               (               )2
+                                  ∑
+                          Eperm h   (gi − m)si    ≤ h2 n2 /(n − 1).
+                                           i
+
+Indeed each variance is 1 − m2 and the off-diagonal covariance is −(1 − m2 )/(n − 1). By
+|eit − 1| ≤ |t|, the mean squared norm difference on a purification from using the constant
+profile m is O(Λ−1 ). Thus the two constant profiles must have trace distance tending to one.
+             ∑
+Write M = i si under the diagonal law of ρ. Their purified overlap Ee−ihM/L tends to zero.
+Since x 7→ (arccos x)2 is convex on [−1, 1],
+
+                         E(hM/L)2 ≥ (arccos E cos(hM/L))2 = π 2 /4 − o(1).
+
+Dephase the input, which cannot increase its deficit. Under uniform signs E exp(tM 2 /(2n)) ≤
+(1 − t)−1/2 for 0 < t < 1 by introducing a standard normal and using cosh x ≤ ex /2 . The
+                                                                                     2
+
+entropy inequality gives D ≥ tEM 2 /(2n) + 21 log(1 − t). Taking t = 1 − 1/Λ proves the claim.
+
+A common readout attaining the bound
+Mix two independent-spin product laws with respective biases ±z, z = πL/(2nh) = o(1),
+equally. For each unordered pair {s, −s} replace its two equal masses by their total on
+            √
+(|si+|−si)/ 2. This costs log 2 more than the mixture, which costs at most n(z 2 /2+O(z 4 )).
+                                                       ∑
+The expectation of X ⊗n after exposure equals E cos(2h i gi si ). Conditional on either bias
+the phase has variance at most 4/Λ and mean ±πLḡ. Hence the output tends uniformly to
++1 or −1 as required.                                                                      □
+This construction imports the coherent sign-pair method from the other branch. A scalar feasibility condition, a
+hardware test for it and a source of the hardware are three different results.
+
+Who Supplies the Boundary?    /   Working paper                                        29 December 2026      31
+
+[[page 32]]
+DISTINCTIONS    /   FOUNDATIONS                                                 30   SYNTHESIS
+
+Who supplies the boundary of a world?
+There need be no first event supplying every later observer. A closed law can make
+the local beginning of an experiment recur. An explanation of why a particular ex-
+periment is being seen requires one more calculation.
+
+What closes internally
+At a cut the rest of the interaction network supplies a functional on the alternatives. Its
+operationally irrelevant directions can be quotiented out. Some cuts become independent
+of distant completions. Some worlds contain a working preparation on every orbit. Some
+repeated interfaces admit a normalization in which unrestricted continuations preserve earlier
+probabilities. These are demonstrably different properties.
+
+What remains global
+A nontrivial transitive cycle admits no equivariant choice of a single vertex. It would have
+to be fixed by a transitive group. An invariant law on that cycle is uniquely uniform. With
+several cycles even the orbit weights remain free. Local preparation events need distinguishing
+structure in the interactions or records.
+
+The next decisive test for gravity
+Pick a microscopic supplier with actual interventions. Hold the prepared records fixed and
+vary every allowed subsequent challenge. Project the induced forcing through (4), or its
+localized counterpart. The image must be a singleton for the old unstable sector to be fixed
+by those records. If a contact can be independently challenged there, §§15–17 quantify the
+obstruction. In the revised law the corresponding scalar burden disappears on the tested
+backgrounds.
+The remaining target is the constrained metric response with physical initial and lateral data
+after eliminating the scalar by its retarded solution. The closed construction in §26 shows
+compatibility with a programmed source and tuned supporting matter. Its small-amplitude
+interval can depend on size. It gives no mechanism for assembling that source or choosing an
+orientation.
+
+  A useful criterion for a proposed origin is to ask which later questions a preparation
+  already has to answer. A mechanism that can face fresh questions has explained more
+  than one that reproduces the same completed record.
+
+Who Supplies the Boundary?   /   Working paper                          29 December 2026    32
+
+[[page 33]]
+DISTINCTIONS    /   FOUNDATIONS                                               APPENDIX A    SELECTION
+
+A sharp test on a branching exterior
+A symmetric factor on each edge suffices. The root marks the site being investigated.
+No time coordinate orders the contacts.
+Give each edge of a depth n tree weight 1 + θσi σj , spins ±1, b ≥ 2 descendants per vertex,
+0 < θ < 1. Summing out free descendants is constant, so the normalized law also arises from
+a fair root and independent sign transmissions with mean θ per edge. Write
+
+          Mn = E[σo | leaves],         Hn = atanh Mn ,      rn = EMn2 ,   λ = bθ,   v = bθ2 .
+
+For a fixed configuration, multiply subtree likelihoods. The exact field recursion and its
+homogeneous map are
+
+                             ∑
+                             b
+                    Hn+1 =         h(Hn,i ),       h(u) = atanh(θ tanh u),   T = bh.
+                             i=1
+
+Pinned leaves have infinite fields with their signs, free leaves zero. For n ≥ 1, |Hn | ≤ b atanh θ.
+Under the free law the joint density of the b subtrees relative to the product of their free laws
+is                                 [∏                   ∏              ]
+                           W = 21      (1 + θMn,i ) +      (1 − θMn,i ) .
+                                            i                i
+
+It lies between (1 − θ) and (1 + θ) . Ignoring this tilt would change the variance and the rate
+                       b                b
+
+constant.
+
+The reachable interval
+The derivative h′ = θ(1 − tanh2 u)/(1 − θ2 tanh2 u) is positive and strictly decreasing on u > 0.
+By monotonicity the maximum field equals T n (+∞). It decreases to zero for λ ≤ 1. For λ > 1
+it decreases to the unique positive fixed point H∗ of T . Put m∗ = tanh H∗ . The two classical
+thresholds in this appendix are established results [1,2]. We give details because the constants
+in the sharper cost comparison depend on them.
+
+Who Supplies the Boundary?   /     Working paper                               29 December 2026    33
+
+[[page 34]]
+DISTINCTIONS    /   FOUNDATIONS                                                APPENDIX A   SELECTION
+
+The cheapest placement of fixed contacts
+Assume λ > 1. On 0 < y < H∗ , define B(y) = limj→∞ λj T −j (y). Here and below the inverse
+is the positive branch. It is strictly convex, with λT −1 (y) = y + O(y 3 ) at zero. Inverse
+iterates decrease to zero, eventually geometrically. The product of successive ratios in the
+definition converges since their deviations from one are summable. This proves finiteness,
+B(y) = y + O(y 3 ) near zero, and
+
+                                   B(T y) = λB(y),       B ′ (0+) = 1.
+
+Convexity passes to the limit. B is strictly increasing, and diverges at H∗ by the functional
+equation. With Ψ = B −1 we have T j (c/λj ) → Ψ(c) for any finite c > 0, by applying B.
+Theorem A. For 0 < x < m∗ the fewest individually fixed leaves giving mean at least x,
+all remaining leaves free, satisfies
+
+                                       Kn (x) ∼ θ−n B(atanh x).
+
+Proof. At fixed count all signs may be taken positive. Write Fn (k) for the largest field using
+k pins. F1 (k) = k atanh θ. If Fn−1 is increasing and discretely concave, so is h ◦ Fn−1 . Moving
+one pin from a larger to a smaller count when they differ by two or more cannot decrease the
+sum. Thus for k = bq + r,
+
+                             Fn (k) = (b − r)h(Fn−1 (q)) + rh(Fn−1 (q + 1)),
+
+omitting a zero term. Its increments repeat each previous transformed increment b times.
+This proves the induction. The optimizer splits as evenly as possible at every fork.
+
+Why counting paths alone misses the constant
+Suppose kθn → c > 0. At depth j0 = dlogb ke each subtree contains zero or one pin.
+Also n − j0 → ∞. Each nonempty field there is atanh(θn−j0 ). The top levels have a finite
+nonlinearity that persists at arbitrarily large depth.
+
+Who Supplies the Boundary?    /   Working paper                                 29 December 2026   34
+
+[[page 35]]
+DISTINCTIONS    /   FOUNDATIONS                                        APPENDIX A   PREDICTION
+
+The size of the typical signal
+At depth i ≤ j0 the counts differ from k/bi by at most one. Since h(u) ≤ θu, the fields
+are bounded by Cc λ−i by linear propagation from j0 (use bj0 ≤ bk). For j sufficiently large,
+h(u) ≥ θu(1 − Cu2 ) at every level below j. Multiplying these lower factors down each path
+loses at most Oc (λ−2j ) relatively. At fixed depth j all the linearized values tend to c/λj .
+Hence
+                             lim sup |Fn (k) − T j (c/λj )| ≤ Cc λ−2j ,
+                                   n
+
+using the Lipschitz bound λj . Send j to infinity, then bracket the target by two choices of c
+to obtain Theorem A.                                                                        □
+
+The variance normalization
+Two independent symmetric posterior messages u, w before gluing have combined mean (u +
+w)/(1 + uw) under the tilt 1 + uw. Averaging the two possible relative signs, their combined
+second moment equals
+                                      u2 + w2 − 2u2 w2
+                                    E                  .
+                                          1 − u2 w 2
+The loss from the sum of moments is between Eu2 Ew2 and 2Eu2 Ew2 , by independence before
+gluing. Combine the b messages θMn successively. A lower bound follows by projecting the
+root on the sum of the leaves, counting pairs by their last common ancestor. Thus
+                                 vn
+                                    ∑         ≤ rn ,   rn+1 ≤ vrn − θ4 rn2 .
+                       1 + (b − 1)θ2 n−1
+                                      i=0 v
+                                            i
+
+Indeed the denominator is the variance of the sum divided by bn , and the root covariance is
+(bθ)n . Hence for v < 1, rn /v n ↓ χ > 0. For v > 1 prediction survives. At v = 1, rn = Θ(1/n)
+by taking reciprocals in the upper bound. We now determine the constant.
+
+Who Supplies the Boundary?   /   Working paper                            29 December 2026   35
+
+[[page 36]]
+DISTINCTIONS    /    FOUNDATIONS                                      APPENDIX A   FLUCTUATIONS
+
+An exact rate beyond the variance
+For v = 1, any fixed integer k ≥ 2 satisfies EHn2k = Ok (n−k ). For k = 1 use bounded fields
+and the variance estimate. In the induction expand the power of the child sum conditional
+on root +. Children then have independent laws tilted by 1 + θMn . Even moments are
+unchanged. An odd power j is bounded in expectation by Cj E|Hn |j+1 . Terms with a single
+index of degree 2k cost at most bθ2k EHn2k . Degree 2k − 1 is paired with degree one and costs
+O(n−1 )EHn2k . All others are O(n−k ). Since bθ2k < 1, iteration proves the bound.
+In the two-message formula the loss differs from 2Eu2 Ew2 by O(Eu4 Ew2 + Eu2 Ew4 ) when
+|w| ≤ θ. Partial sums of at most b fields also have fourth moment O(n−2 ) by the bounded
+density. Therefore
+
+                    rn+1 = rn − b(b − 1)θ4 rn2 + O(n−3 ),   nrn −→ χ = b/(b − 1)
+
+by reciprocal differences. Define sn = v n if v < 1, sn = 1/n if v = 1.
+Theorem B. Let λ > 1 and v ≤ 1, 0 < x < m∗ . With Cn the minimal relative entropy of a
+reweighting of the leaves producing mean root bias at least x,
+
+                                                                 B(atanh x)2
+                       lim −sn log P(Mn ≥ x) = lim sn Cn (x) =               .
+                        n                          n                 2χ
+
+Probabilities refer to the free law. Reweighting keeps the original root conditional given the
+leaves. The same exponent holds for the best acceptance rule with conditional bias at least x.
+The proof first controls the log moment generating function close to zero at the large-deviation
+scale. A second argument transports this small-amplitude result through finitely many upper
+generations.
+
+Who Supplies the Boundary?   /   Working paper                              29 December 2026   36
+
+[[page 37]]
+DISTINCTIONS    /   FOUNDATIONS                                            APPENDIX A   PROOF OF B
+
+Controlling the tilted fields
+Set Kn (t) = log EetHn . We show Kn (t) ≤ Csn t2 for all real t at large n. With H = Hn , put
+
+                     A = E cosh(th(H)),           O = E[θ tanh H sinh(th(H))].
+
+Then eKn+1 (t) = ((A + O)b + (A − O)b )/2. In particular
+
+                                 0 ≤ Kn+1 (t) − b log A ≤ Cb (O/A)2 .
+
+We have A ≤ eKn (θt) . For t ≥ 0 also O/A ≤ θKn′ (θt). Indeed in the cosh(th(H)) tilt
+the integrand is bounded by θ|H| tanh(θt|H|). This is increasing in |H| and the ratio
+cosh(θtH)/ cosh(th(H)) is increasing there too, by h′ ≤ θ. Changing to the larger tilt can
+only increase the expectation.
+
+Below the threshold
+For v < 1, start with any sufficiently small S > 0 at a sufficiently late level so EH 2k ≤
+(2k − 1)!! S k for all k ≥ 1. This is possible by boundedness for large k and vanishing variance
+for the remaining finite set. In coefficientwise order of power series,
+                                        2   2                    2   2
+                                 A   eθ St /2 ,     O   θ2 St eθ St /2 .
+
+Use | tanh H| ≤ |H| and |h(H)| ≤ θ|H|. Keeping only even powers of O gives a new Gaussian
+                                               ( )
+bound with proxy vS + b(b − 1)θ4 S 2 , since 2jb ≤ [b(b − 1)/2]j /j!. The proxies first decrease
+geometrically. Dividing the recursion by v per level and using summability shows they are
+O(v n ). In particular EHn4 = O(s2n ) also in this case.
+
+Who Supplies the Boundary?   /   Working paper                              29 December 2026    37
+
+[[page 38]]
+DISTINCTIONS    /   FOUNDATIONS                                           APPENDIX A    PROOF OF B
+
+At the threshold the scale changes
+For v = 1 fix a large terminal n. Choose θ < d < 1 and k = O(log n) with d−k ≥ n2 . At
+j = n − k boundedness and variance imply Kj (t) ≤ C0 t2 /n for |t| ≤ 1. If Kj (t) ≤ Cj t2 /n on
+[−R, R], then for 0 < t ≤ R/d convexity gives
+
+                                                  Kj (dt)
+                                    Kj′ (θt) ≤            ≤ C ′ Cj t/n.
+                                                 (d − θ)t
+
+The preceding two estimates on A, O imply a bound on [−R/d, R/d] with Cj+1 = Cj +C ′′ Cj2 /n.
+Over k steps these constants remain below 2C0 for large n. Beyond n2 , boundedness gives
+the asserted quadratic bound. This proves the claim at every sufficiently large level.
+
+One comparison step
+In either case EHn2 /sn → χ by the fourth moment bound. Under the cosh(θtH) tilt,
+
+                                    Etilt |H|j ≤ Cj (sj/2
+                                                      n + (sn |t|) ).
+                                                                  j
+
+Indeed the original tail is at most 2e−u /(4Csn ) by Chernoff. Cauchy–Schwarz bounds the tilted
+                                           2
+
+tail by C ′ exp(C ′ sn t2 − cu2 /sn ), with denominator at least one. Integrate beyond a sufficiently
+large multiple of sn |t|.
+Jensen bounds Kn (θt) − log A above by the expectation in that tilt of the difference of log
+                                                                                   √
+coshes. The latter is at most C|t||H|3 min(1, |tH|). Use the fourth moment when |t| sn ≤ 1
+and the third otherwise. The derivative bound for O/A now applies on all of R+ . Combining
+yields
+                           |Kn+1 (t) − bKn (θt)| ≤ C(t2 s2n + t4 s3n ).                (A1)
+
+Who Supplies the Boundary?   /   Working paper                              29 December 2026     38
+
+[[page 39]]
+DISTINCTIONS    /   FOUNDATIONS                                             APPENDIX A     PROOF OF B
+
+A quadratic seed at vanishing bias
+Write fn (t) = sn Kn (t/sn ). In both cases we claim
+
+                                    lim sup |fn (t) − χt2 /2| ≤ Ct4 .                            (A2)
+                                     n→∞
+
+For v < 1, (A1) gives |fj+1 (t) − λ2 fj (t/λ)| ≤ C(t2 v j + t4 ). Iterate to a fixed large level l. The
+cumulative bound is C ′ (t2 v l + t4 ) by summing a geometric series in λ−2 . As n → ∞ the base
+contribution tends to t2 EHl2 /(2sl ) by Taylor expansion. Send l to infinity.
+For v = 1 iterate (A1) for k = O(log n) steps chosen so nθk ≤ n−1 . At step i the argument
+is ntθi and multiplier bi /n. Thus errors sum to O(t2 k/n + t4 ) since bθ2 = 1. The base term
+(bk /n)Kn−k (ntθk ) tends to χt2 /2 by the second and fourth moment bounds. This proves (A2).
+
+A lower bound on the probability
+For y > 0, Chernoff at t = y/χ bounds lim inf n −sn log P(Hn ≥ y) below by y 2 /(2χ) − O(y 4 ).
+To go the other way fix 0 < ϵ < 1 and tilt by exp(tHn /sn ) with t = (1 + ϵ)y/χ. Use Chernoff
+under this tilt at offsets ±ϵy/χ. By (A2), the scaled log probability of each tail outside
+[y, (1 + 2ϵ)y] has limsup at most
+
+                                        −ϵ2 y 2 /(2χ) + O(y 4 ).
+
+It is negative for sufficiently small y. Removing the tilt on this interval gives a limsup cost at
+most t(1 + 2ϵ)y − χt2 /2 + O(y 4 ). Send y to zero first, then ϵ to zero. The two limiting costs
+are asymptotic to y 2 /(2χ) near zero.
+
+Who Supplies the Boundary?   /   Working paper                                29 December 2026      39
+
+[[page 40]]
+DISTINCTIONS    /   FOUNDATIONS                                             APPENDIX A    PROOF OF B
+
+From a small signal to a selected state
+Fix 0 < y < H∗ . Expose k upper levels with bk subtrees of depth n − k. The free law on
+the subtrees differs from their product by a factor between two strictly positive constants
+depending on k. This follows by iterating the bound on W . These constants disappear on
+multiplying logarithms by sn for fixed k. Let yk = T −k y.
+If every subtree has field at least yk , the top field is at least y. Hence the limsup cost at y is at
+most λ2k times the limsup cost at yk , since sn /sn−k → v k . Conversely, replacing the subtree
+fields by absolute values and using concavity on the positive half-line gives
+                                              (                   )
+                                                     ∑
+                                   Hn ≤ T k b−k          |Hn−k,i | .
+                                                    i
+
+Apply Chernoff to the sum under the product law at argument yk /(χsn−k ), using Eet|H| ≤
+2EetH for t ≥ 0. The liminf cost is at least λ2k (yk2 /(2χ) − Cyk4 ). Now send k to infinity in
+both bounds. This proves the claimed tail exponent.
+
+Arbitrary coordinated preparations
+Extend I(x) = B(atanh x)2 /(2χ) evenly, setting I = +∞ at and beyond m∗ . This is convex,
+lower semicontinuous and strictly increasing on [0, m∗ ). For t ≥ 0,
+
+                             lim sn log E exp(tMn /sn ) = sup(tx − I(x)).
+                              n                          x≥0
+
+For the lower bound restrict to a positive tail. For the upper bound partition [0, m∗ ) up to a
+cutoff and bound each cell by the probability at its left edge. The omitted tail costs arbitrarily
+much as the cutoff rises to m∗ . Negative values contribute at most one.
+The entropy inequality at a supporting slope of I proves lim inf sn Cn (x) ≥ I(x). Conditioning
+on Mn ≥ x gives the matching upper bound. Any acceptance rule with success p costs at
+most − log p in relative entropy since its density is at most 1/p. This sandwiches optimal
+acceptance as well.                                                                          □
+
+Who Supplies the Boundary?   /    Working paper                               29 December 2026     40
+
+[[page 41]]
+DISTINCTIONS    /   FOUNDATIONS                                                NOTES   PROVENANCE
+
+Sources and verification
+Earlier work in this program
+When Interactions Make Spacetime and The Price of a Lost Record define the return action,
+regular expansion and stationary solution program. The latter and the technical note Exact
+finite branches of the signed return model are included in prior/. The new proof of §§21–23
+is conditional on the listed smooth and finite estimates. The coupled example in §§26–27
+inherits the prepared supporting sector of the technical note.
+The Laws of Forgetting, Where the Arrow Begins and the 29 December handoff What
+minimum-cost comparison forces motivate the thermodynamic questions. Sections 28–29
+adapt the last branch’s sign-pair construction and entropy bound to detecting a balance
+defect of unknown location.
+
+External precedents
+[1] W. Evans, C. Kenyon, Y. Peres and L. J. Schulman, Broadcasting on Trees and the Ising Model.
+Reconstruction from typical leaves.
+[2] R. Pemantle and Y. Peres, The critical Ising model on trees, concave recursions and nonlinear
+capacity. For sparse random fields see also I. Ayuso Ventura and Q. Berger, Ising model on a
+Galton–Watson tree with a sparse random external field. Our pin problem optimizes a deterministic
+placement. Theorem B asks for fixed-bias costs under the free leaf law.
+[3] C. Külske, lecture notes on stochastic processes on trees, §2.2 on extremality.
+[4] R. Chetrite and H. Touchette, Nonequilibrium Markov processes conditioned on large deviations.
+Positive eigenfunction transforms.
+[5] K. Ji, B. Regula and M. M. Wilde, Postselected communication over quantum channels. Projec-
+tive channel information and composition.
+[6] G. N. Nair and R. J. Evans, Stabilizability of Stochastic Linear Systems with Finite Feedback
+Data Rates. For the distinct issue of higher-order runaway solutions see L. Parker and J. Z. Simon,
+Einstein Equation with Quantum Corrections Reduced to Second Order.
+Run python reproduce.py in the archive. No numerical run verifies the general asymptotic or existence
+proofs. These are working arguments offered for independent scrutiny.
+
+Who Supplies the Boundary?   /   Working paper                                29 December 2026    41

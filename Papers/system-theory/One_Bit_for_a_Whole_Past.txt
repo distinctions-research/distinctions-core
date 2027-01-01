@@ -1,0 +1,469 @@
+One Bit for a Whole Past
+System Theory   /   Research draft
+Source paper   One_Bit_for_a_Whole_Past.pdf
+
+Can every repair have two independent witnesses when there is only one spare bit in the entire archive? Yes, if the witnesses can change with the question.
+
+Eight fair binary events occupy nine cells. The lines mark the cuts for events 2, 5 and 7. Every displayed answer can be checked from either side alone. The cut for one question separates different readers than the cut for another.
+
+Where the cost goes
+
+Two fixed observers who must each recover a whole $n$-bit history need at least $n$ bits of redundancy. A line of readers who divide differently for different questions can do it with one. At the minimum, the record has a forced form. Each interior cell says whether the neighboring answers differed.
+
+What remains finite
+
+With $B$ spare bits and access to at most $r$ consecutive cells on either side, the exact ceiling for integer $B,r$ is $Br$ independent fair binary events. One conserved relation can support a growing history by making old answers more expensive to reach.
+
+“One bit” counts excess capacity over the $n$ bits being recorded. The construction also uses a mobile contact and a supplied local rule. The history is finite and the complete motion reverses.
+
+§ 1   OVERVIEW   /   What to keep fixed when the world closes
+
+If today's output is tomorrow's input, an apparent supply of new failures might be a long periodic sequence. It might also be genuine uncertainty relative to the inherited records. We need to tell those cases apart.
+
+The experiment
+
+Close the system. Supply no new material between encounters. Require the clients to keep receiving their ordinary service, and require the past to remain readable. A bit is new if it has conditional entropy given previously recorded answers. Nothing about this definition creates randomness from a complete microscopic state.
+
+We consider two meanings of independent access. In the first, the same two parts of the world must each recover every answer. In the second, for each question there must be two disjoint regions that can recover its answer. Both are exact requirements. Only the second permits the identity of the readers to depend on the event.
+
+Reading route
+
+3–6 | Closed budgets, the deadline bound and its sharp example
+
+7–9 | Rigidity, error tolerance and the forced local rule
+
+10–13 | Physical repair, return, hidden age and timing
+
+14–17 | Local Hamiltonian, equilibrium and the cost of agreement
+
+18–21 | Cyclic service, restored occupations and imperfect agreement
+
+22–23 | Interpretation, tests and sources
+
+Conventions
+
+All Shannon entropies and capacity deficits are in bits. The basic tape is classical. The Hamiltonian section quantizes its reversible transitions and measures in the specified physical basis. No step assumes collapse, deletion of a bad orbit or replacement of a used carrier. Different constructions in the last part test different obligations.
+
+§ 2   01 / BUDGET   /   What a closed population cannot renew
+
+A history that must survive on two particular wings occupies a real resource even when the carriers and their jobs are allowed to change.
+
+Take a finite closed world with a bijective update and a product reference $\pi=\prod_i\pi_i$ on its cells. Assume $\pi$ has full support and is invariant. Uniform measure always works. Define
+
+    B=D_2(P\Vert\pi).
+
+The probability law $P$ moves under the permutation, so $B$ stays fixed. For uniform binary cells, $B=N-H(X_1,\ldots,X_N)$. A perfectly known bit costs one. A pair of individually fair but equal bits also costs one.
+
+Proposition 1. If $k$ disjoint regions separately recover the same history $W$, then $B\ge(k-1)H(W)$. With losses $\eta_i=H(W\mid A_i)$ on regions $A_i$, subtract $\sum_i\eta_i$ on the right.
+
+Proof. Marginalize onto their union. Relative entropy to a product dominates the sum of the regional entropies less their joint entropy. Expand each entropy using $W$. The conditional total correlation is nonnegative, and the residual term $H(W\mid A_1,\ldots,A_k)$ also has positive sign. □
+
+The regions can change from one reading date to another. The bound only needs them disjoint at the reading cut and fixed independently of the hidden world, or their selection accounted for.
+
+Why the old record matters
+
+If $W=(O,F_1,\ldots,F_n)$ contains the old history and the newer answers, the bill includes $H(O)+\sum_i H(F_i\mid O,F_{<i})$. It is assessed once on the final population. Adding a fresh copy of $B$ at each generation would count the same preparation repeatedly.
+
+§ 3   02 / DISTANCE   /   The deadline bound
+
+Now let every old event choose a different pair of readers. How much entropy can the population keep independently accessible in a small neighborhood?
+
+Number the physical cells from left to right. For question $i$ the right reader uses an interval $[s_i,e_i]$ of length $r_i$. The left reader uses cells strictly before $s_i$. Readers may ignore cells, leave gaps and overlap the readers of other questions. The intervals are specified by the question. Let $h_i=H(F_i\mid F_{<i})$.
+
+Theorem 2. For every integer $r\ge1$,
+
+    \boxed{\displaystyle \sum_{i:r_i\le r} h_i\le r B.}
+
+The reflected statement holds for the left lengths. In particular $n$ independent fair bits readable on both sides with maximum span $r$ require $B\ge n/r$.
+
+Proof. Define the one-site conditional deficits
+
+    d_j=\E D_2\!\left(P(X_j\mid X_{<j})\Vert\pi_j\right).
+
+Their sum is $B$ by the chain rule. Group the selected questions with right start $s$ into a word $Y_s$. Its entropy dominates the sum of their $h_i$, by conditioning on fewer previous answers. It is recoverable from both $X_{<s}$ and $X_J$, where $J=[s,\min(N,s+r-1)]$. Thus
+
+    H(Y_s)\le I(X_{<s};X_J)= \sum_{j\in J}d_j-D_2(P_{X_J}\Vert\pi_J).
+
+This equality is the chain rule on a contiguous block. On summing over $s$, each $d_j$ appears at most $r$ times. □
+
+There is no linearity, weak-correlation or stationary-source assumption. The one-dimensional ordering matters. A decoder that locates its region using extra information must include that information in its accounting.
+
+§ 4   02 / DISTANCE   /   The total cost of reaching the past
+
+The best possible archive has a predictable distribution of access distances. The longest wait alone misses much of its cost.
+
+Allow imperfect readings. Write $\eta_i^L,\eta_i^R$ for the remaining uncertainty in $F_i$ on the respective regions, and $w_i=(h_i-\eta_i^L-\eta_i^R)_+$. Apply the proof on page 4 to the positive terms. The information between the two regions is at least the entropy of their common target less its two conditional entropies. Subadditivity bounds these by the sums of the individual errors in bits. Thus the same bound holds for $w_i$. A binary error probability $p$ costs at most $\hb(p)$.
+
+An exact sum
+
+With $H_*=\sum_i w_i$ and $B>0$,
+
+    \sum_i w_i r_i=\sum_{a\ge0}\sum_{i:r_i>a}w_i \ \ge\ \sum_{a\ge0}(H_*-aB)_+ \ \ge\ \frac{H_*^2}{2B}+\frac{H_*}{2}.
+
+The last inequality follows by integrating the piecewise linear convex function and using trapezoids. For $n$ fair independent bits with perfect readings and integer $1\le B\le n$, write $n=Bq+s$ with $0\le s<B$. Adding both sides gives
+
+    \boxed{\sum_i(\ell_i+r_i)\ge Bq(q+1)+2s(q+1).}
+
+Physical meaning
+
+If an answer must reach the edge beside a cut in $t$ neighboring rounds, each side can depend on at most $t+1$ sites in a unit-speed chain. Therefore $n\le (t+1)B$. Counting spans bounds the causal reach required. An apparatus that shares intermediate calculations may have a different gate count. Reading every answer at once may cost more.
+
+§ 5   03 / ATTAINMENT   /   One relation does all the checking
+
+Take $m$ arbitrary answers and append a zero at either end in the mathematical description. Store only the differences between neighbors.
+
+Write $f_0=f_{m+1}=0$. For $1\le i\le m+1$ set $g_i=f_{i-1}⊕ f_i$. Then
+
+    \bigoplus_{j\le i}g_j=f_i=\bigoplus_{j>i}g_j,\qquad 1\le i\le m .
+
+Both sums telescope. Each side can use a single traveling bit to return the parity, adding it to an arbitrary target. A known reference is needed for an absolute meter reading. No stored cell has to change.
+
+Under independent fair answers the $m+1$ cells are uniform on even parity. Every proper subset is completely uniform. The only deficit from product equilibrium is one bit. The two regions needed by answer $i$ have sizes $i$ and $m+1-i$.
+
+Sharp maximum reading span for 120 fair events. Extra redundancy buys shorter blocks. The axes use logarithmic scales.
+
+Split $n$ answers across $B$ blocks as evenly as possible. Use $q$ answers in each of $B-s$ blocks and $q+1$ in the others. The largest span becomes $\lceil n/B\rceil$ and the integer sum bound on page 5 is attained. A single site used as a witness in one reading may be part of the other wing in another reading.
+
+§ 6   04 / RIGIDITY   /   Does the form of the archive follow?
+
+A designer might use nonlinear codes, arbitrary coordinates or hidden randomness. At the minimum binary width these freedoms disappear.
+
+Theorem 3. Let $n$ independent fair binary answers be encoded in $n+1$ binary cells. Each answer is recoverable from both sides of some interior cut. After ordering the questions by their cuts and possibly complementing individual cells, the encoding is exactly the difference rule on page 6.
+
+Proof. Since all answers are readable, $H(X)\ge n$, so the uniform-reference deficit satisfies $B\le1$. A single bit recovered on both sides gives $B\ge1$. Two distinct answers cannot use the same cut, since they would require $B\ge2$. There are $n$ cuts. Number the answers in their forced spatial order.
+
+The first $i$ cells determine $F_1,\ldots,F_i$. These answers realize every possible $i$-bit word. Hence the map between cell prefixes and answer prefixes is bijective. Likewise cells $i,\ldots,n+1$ correspond bijectively to $F_{i-1},\ldots,F_n$ for $2\le i\le n+1$.
+
+An interior cell $X_i$ is therefore a function of $F_1,\ldots,F_i$ and also of $F_{i-1},\ldots,F_n$. Vary the nonshared inputs while holding the overlap fixed. Every combination occurs, so only $F_{i-1},F_i$ can matter.
+
+Fixing earlier answers fixes the preceding cells. Prefix recovery now requires $X_i$ to distinguish both values of $F_i$ for each $F_{i-1}$. Suffix recovery gives the converse. A binary table whose rows and columns both separate the inputs is XOR or its complement. Each endpoint is its adjacent answer up to a flip. □
+
+The spatial order is forced up to the assignment of questions to cuts. Its identification with chronological order is an additional fact about how a particular archive is built.
+
+§ 7   04 / RIGIDITY   /   What survives imperfect agreement?
+
+Demand that every specified decoder on both sides be correct together with probability at least $1-\epsilon$. A small whole-history error forces a nearly identical local rule.
+
+Theorem 4. In the setting of page 7 with $\epsilon<1/32$, the cuts are distinct. In cut order there are fixed complements such that each cell differs from the difference rule with probability at most $5\epsilon$.
+
+Proof. Assume two answers use the same cut. For each pair value $w$, let $a_w,b_w$ count the two sides' strings reporting it. The success mass for $w$ is at most $1/4$, and at most $2^{-n}a_w b_w$ since a correct whole output identifies all answers. Take the geometric mean and sum. Cauchy--Schwarz and $(\sum a_w)(\sum b_w)=2^{n+1}$ give total success at most $1/\sqrt2$.
+
+For a prefix of length $i$ the decoder maps $2^i$ possible inputs to equally many answer words. At most an $\epsilon$ fraction of the words are missing from its range. The same fraction or fewer have multiple preimages, since every extra preimage consumes a missing word. Choose one inverse per word, filling gaps arbitrarily. Its prediction of the actual prefix fails with probability at most $2\epsilon$. Repeat on suffixes.
+
+The two predictions of $X_i$ disagree with probability at most $3\epsilon$, by a union bound on whole failure and two ambiguous preimages. Given the shared answers the predictions are independent. Predict the left estimate by its conditional majority. This does at least as well as the independent right prediction. Thus a function of the overlap alone predicts $X_i$ with error at most $5\epsilon$.
+
+Combine that function with the predicted preceding prefix and run decoder $i$. The resulting estimate of $F_i$ has error at most $8\epsilon$. A collapsed row of the local table would force error at least $1/4$ by fairness. Repeat from the other side for columns. Endpoints use the same reasoning with a single input. The table must be XOR up to a complement. □
+
+The constants are sufficient. This bounds each cell separately and assumes a high probability of joint success.
+
+§ 8   05 / ENCOUNTER   /   The past helps determine the next event
+
+Put the existing archive on the left. Let its last cell meet the next unused cell. What can the interaction do if the archive must stay at minimum width?
+
+At age $j$ the active interval has $j+1$ cells. In the frame of page 6 its last cell contains $u=F_j$, initially $F_0=0$. Its neighbor on the right contains $v$. The two cells are the only tape cells altered. Use the same convention for earlier cells at successive ages. Let $(L,R)$ be the outgoing pair.
+
+Preserving old readings from the right requires $L⊕ R=u$. The new right reading is $R$. For each $u$ it must distinguish the two values of $v$. Require that the inherited answer genuinely affects the new answer somewhere.
+
+Theorem 5. In this frame these requirements force
+
+    R=u⊕ v⊕ c,\qquad L=v⊕ c
+
+for a fixed bit $c$. With $R(0,0)=0$ the encounter is
+
+    \boxed{(u,v)\longmapsto(v,u⊕ v).}
+
+Proof. Each row of the table of $R$ is a permutation of a bit. Dependence on the old answer makes the rows different. The old parity then determines $L$. □
+
+Three returns
+
+The normalized pair moves as
+
+    (u,v)\to(v,u⊕ v)\to(u⊕ v,u)\to(u,v).
+
+The same period holds for $c=1$. Without dependence on $u$ we also obtain the two rules $R=v⊕ c$. Minimality alone does not require dependence. The two-input requirement is what brings back the three-contact motion from the rapid-return comparison problem.
+
+§ 9   06 / REPAIR   /   Make the event a real failed job
+
+The new answer must report the correction of a physical client. Both sides will use their own client's actual movement.
+
+A mobile contact carries two arbitrary client bits and two arbitrary wire bits. Each client is owed a toggle. For route $k$ a visit acts on the wire and its visitor by $(z,c)\mapsto(z\oplus1,c⊕ z⊕ k)$. Use four visits $ABAB$, with routes $u$ and $1⊕ v$.
+
+On distinct wires both clients toggle. On a common wire each sees the same wire bit twice, so both miss. Wires return to their original values. Thus the first attempt misses precisely when $D=u⊕ v=1$.
+
+The retry
+
+Write $a,b$ for the two intermediate client values. Here are five reversible operations on the two tape cells and the clients, in order.
+
+    v\gets v⊕ u, u\gets u⊕ a, a\gets a⊕ v, (v,b)\gets(b,v), b\gets b⊕ v .
+
+In original variables the result is $(u⊕ a,b,a⊕ D,b⊕ D)$. The clients have both received the missing toggle if one was needed. Let their actual final values be $a',b'$. Add each into its adjacent tape cell with two final XOR gates. The resulting pair is
+
+    (u⊕ Q_A,Q_B),\qquad Q_A=a⊕ a', Q_B=b⊕ b'.
+
+On ordinary inputs $Q_A=Q_B=D$, giving the forced update on page 9. Both jobs succeed for every choice of initial client and wire values.
+
+The two tape cells have acted as route selectors, as working memory for the retry and as the material of the enlarged archive. No extra receipt cell entered the system.
+
+§ 10   06 / REPAIR   /   What did the witness really see?
+
+A record of a correction is stronger than a prediction of a clash. There are still physical histories that it cannot distinguish.
+
+Insert independent reversible flips on the clients after the first attempt and after the retry, before the respective readings. Write $p_A,p_B$ for the first pair and $e_A,e_B$ for the second. For any such test
+
+    Q_A=D⊕ e_A,\qquad Q_B=D⊕ e_B.
+
+A final test flip can undo a correction that should have occurred. Both readings change with their own actual corrective motions. On a previously valid tape, the new left answer is $Q_A$, the right is $Q_B$. If they differ, the total parity becomes odd. Each old right reading is also complemented. The inconsistency is visible to a comparison across the cut.
+
+If the first attempt is known to be faithful and there are no spurious retries on a successful first attempt, a positive answer certifies a repaired failure. With arbitrary $p_A,p_B$, the meter cannot tell whether the first attempt already worked. A second motion could have undone a good job.
+
+Why we did not claim a stronger audit
+
+The previous study’s passive meter had to answer $[a=b\ne c]$ for every three-sample trajectory. It needed three internal alternatives. Here the tape owes a binary record of actual second motion under a specified service law. The two demands differ. The spin example on page 19 returns to the stronger test.
+
+An explicit attack
+
+Take $u=v$ and introduce first-test flips on both clients only. The demanded final toggle is lost. Both receipts still agree on zero corrective motion. Agreement certifies the measured quantity and cannot diagnose that unobserved failure. The code is also fragile against direct damage to a stored tape cell.
+
+§ 11   07 / CLOSED MOTION   /   Nothing new comes in
+
+All the raw bits are present at the outset. After each contact the old frontier becomes the route for the next one.
+
+Use $n+1$ tape cells and a mobile contact at position $j\in\{0,\ldots,n\}$ with direction $d=\pm1$. When $j+d$ exists, apply the page 10 gate on the traversed edge for $d=+1$ and its inverse for $d=-1$, then move there. Otherwise reverse $d$ in place. With $J$ flipping $d$ the step $T$ obeys $JTJ=T^{-1}$ and $T^{2n+2}=I$. The inverse rule on return is supplied.
+
+The dark cell is the frontier. Pale green cells and the frontier together form the archive. On each line, all previous answers can still be read in two ways. Each pair of arbitrary clients continues working.
+
+At the left end let the tape be $(s,v_1,\ldots,v_n)$. Put $F_0=s$ and $F_i=F_{i-1}⊕ v_i$. At age $j$ the tape is exactly
+
+    (v_1,\ldots,v_j,F_j,v_{j+1},\ldots,v_n).
+
+The raw inputs can be recovered from the event sequence and $s$. Independent fair inputs therefore give independent fair events, conditional on either seed. For $i\le j$, left and right parities are $s⊕ F_i$ and $F_i$. One initial relation $s=0$ supports all dates. No step can generate additional independent inputs once the unused suffix ends.
+
+§ 12   07 / CLOSED MOTION   /   How much time can the tape tell?
+
+A perfectly consistent history can be a poor clock when the reader has lost track of where the active archive ends.
+
+Take the stationary uniform ensemble on the valid sector of the closed motion. A state is valid if its tape has even parity through the cursor. The step preserves that parity. Each cursor position $j$ and direction has $2^n$ compatible tapes and all service coordinates remain arbitrary. The sector occupies exactly half the uniform world with one mobile contact. Selecting a specific position and direction would cost an additional $\log_2[2(n+1)]$ bits.
+
+Hide the contact. For an observed tape $x$, the posterior on $j$ is uniform on
+
+    \mathcal J(x)=\{j:\ x_1⊕\cdots⊕ x_{j+1}=0\}.
+
+Every tape except the unique one with all prefix parities odd appears. Each admissible pair $(x,j)$ has equal weight, giving the optimal single-guess probability
+
+    \boxed{\mathbb{P}(\widehat j=j)=\frac{2^{n+1}-1}{(n+1)2^n}.}
+
+For $n=100$ this is just under two percent. The direction bit is independent of the tape even if $j$ is given.
+
+The supplied apparatus matters
+
+Right-hand reading in the growing archive needs the cursor location or an equivalent delimiter. A requested cut also needs a question address. There is no demand that these facts be encoded independently everywhere. The one-bit result is conditional on the reading geometry. At the completed endpoint the whole length is known and no moving delimiter is needed.
+
+Reusing the same parity constraint for many questions creates highly dependent checks. Every answer can be correct even though the archive supplies little evidence for its own age.
+
+§ 13   08 / HAMILTONIAN   /   Can equilibrium favor a valid archive?
+
+Keep the same gates but remove the directed walk. A mobile quantum excitation can couple the two neighboring cells in either direction under one static Hamiltonian.
+
+Give the contact eleven internal positions per completed encounter, corresponding to four wire visits, five retry gates and two taps. There are $L=11n+1$ path positions from $0$ to $L-1$. Let $U_t$ implement the next elementary gate by a real permutation. Its inverse is its transpose. Include the arbitrary wire and client bits in the mobile degrees of freedom.
+
+In the single-contact sector define the positive Hamiltonian by the quadratic form on data vectors $\psi_t$,
+
+    \frac{\langle H\rangle_\psi}{J} =\sum_{t=0}^{L-2}\|\psi_{t+1}-U_t\psi_t\|^2+ \|\Pi_1\psi_0\|^2,\qquad J>0.
+
+Here $\Pi_1$ projects onto a one in the first tape cell. Each edge term has norm $2J$. Assign the eleven stages to the site before the next cell, with the last hop advancing the contact. Each term can then act on one site or two neighbors, with constant local dimension. The single-contact sector and the two boundaries are supplied. No field changes in time.
+
+All matrix elements are real, so complex conjugation reverses the evolution. The extra boundary term tests just the one initial relation. Removing it makes the two parities equally likely at every temperature.
+
+What the construction uses
+
+This is the propagation Hamiltonian of a reversible circuit on a path. The technique is established. Here the gates are the actual repair operations. Only one tape bit is energetically tested, while the other $n$ bits and every payload value are unconstrained. The left boundary is physically distinguished, even though the sign of time is not.
+
+§ 14   08 / HAMILTONIAN   /   The exact price of the boundary check
+
+A change of coordinates makes the spectrum independent of how complicated the local repair appears. All that remains is a difference in endpoint conditions.
+
+Let $V_0=I$ and $V_{t+1}=U_tV_t$. Substitute $\psi_t=V_t\phi_t$. Each squared norm becomes $\|\phi_{t+1}-\phi_t\|^2$. The test at position zero is unchanged. The valid and invalid seed sectors have the same data multiplicity.
+
+Theorem 6. The two path spectra are $4J\sin^2(\theta/2)$, where for $0\le k<L$ the angles are
+
+    \theta_k^+=\pi k/L,\qquad \theta_k^-=\pi(2k+1)/(2L+1).
+
+The gap above the ground space is $4J\sin^2[\pi/(4L+2)]$.
+
+Proof. Use modes $c\cos[(L-t-1/2)\theta]$. At the right end the fictitious value at $L$ equals that at $L-1$. At the left end the fictitious value at $-1$ equals that at zero for the valid sector, and vanishes for the invalid sector. These conditions give the angles above. The squared normalizers are $1/L$ for the valid constant, $2/L$ for the other valid modes and $4/(2L+1)$ for the invalid modes, by summing the squared cosines. Each list has $L$ distinct eigenvalues. □
+
+A stationary construction
+
+At zero temperature the uniform ground ensemble is a mixture over every permitted seed-zero input, with equal clock weights along its coherent computation. Conditioning on a completed contact position $t=11j$ gives the exact age-$j$ distribution on page 12. All completed positions together have probability $(n+1)/(11n+1)$. Conditional on those positions, the mean archive length is $n/2$.
+
+This is an equal-time statement about records in a stationary state. It is not a demonstration that a measured sequence actually traversed the path, or that the ground ensemble prepares itself dynamically.
+
+§ 15   09 / TEMPERATURE   /   How far can the check reach?
+
+There is no cost per stored event in additional neutral cells. There is a thermal length scale.
+
+Use the Gibbs ensemble at inverse temperature $\beta$. Write $p_t$ for the conditional chance of the wrong seed at clock position $t$. Weight each mode on page 15 by its Boltzmann factor times its squared amplitude at $t$, then divide the invalid weight by the sum of both. For global probability use the Boltzmann factors alone.
+
+Large archive limit
+
+Fix $b=\beta J/L^2>0$ and define
+
+    A(b)=\sum_{k\ge0}e^{-b\pi^2k^2},\qquad C(b)=\sum_{k\ge0}e^{-b\pi^2(k+1/2)^2}.
+
+The limiting global and far-end error probabilities are respectively
+
+    \frac{C}{A+C},\qquad \frac{2C}{2A-1+2C}.
+
+Indeed each rescaled eigenvalue converges to the indicated square. The sine chord bound on $[0,\pi/2]$ gives summable Gaussian domination. At the last site the scaled squared weights tend to 2, except for the valid constant mode whose weight is 1.
+
+At $b=1$ the limiting far-end error is 14.50 percent. At $b=3$ it is 0.122 percent. Finite sums give a one-percent crossing near $b=2.144$ for 512 encounters. The path has eleven elementary hops per encounter.
+
+§ 16   09 / TEMPERATURE   /   The distance law is sharp even when hot
+
+The thermal error does not make each entry independently unreliable. It changes one relation shared by the entire past.
+
+At a completed clock position $t=11j$, $j\ge1$, write $S$ for the hidden seed and $p=p_t$. All admissible data inputs within either seed sector have equal statistical weight. The event word $F$ is uniform and independent of $S$. The active tape has the law
+
+    P(g)=2^{-j}\begin{cases} 1-p&\text{even parity},\\ p&\text{odd parity}. \end{cases}
+
+Every proper subset is uniform. At any interior cut the two readings are $(F_i⊕ S,F_i)$. The mutual information between them and the full tape deficit from independent fair cells are both exactly $1-\hb(p)$. Thus
+
+    \sum_{i=1}^{j} [1-H(F_i\mid L_i)-H(F_i\mid R_i)] =j[1-\hb(p)]=jB.
+
+This saturates the imperfect-reading bound at maximum span $j$, for every temperature. All left readings fail together. The likelihood of error on all $j$ is $p$, not $p^j$.
+
+The scale
+
+For $b$ tending to zero the two Gaussian sums have the same leading integral. As $b$ grows the endpoint error is asymptotic to $2\exp(-\pi^2 b/4)$. The crossover thus occurs at $L$ of order $\sqrt{\beta J}$. At fixed finite $\beta J$ and increasing $L$, the two far-end mode sums converge to the same Riemann integral, giving error $1/2$.
+
+The state commutes with $H$. Every time-reversal-odd current has zero thermal expectation here, since the Hamiltonian and Gibbs matrix are real. A cold equilibrium archive with many consistent answers supplies no directed heat flow by itself.
+
+§ 17   10 / REUSE   /   The repair can continue forever
+
+In a second closed construction we demand two permanent readers and a stronger test of the corrective motion. The cost is visible in the statistics of the record.
+
+Circulate $m$ packets containing left and right route bits $x,y$ and one ternary mark per side. The service sector consists of
+
+    P(x,y)=(x,y,V(x⊕ y),V(x⊕ y)),\qquad V(d)=1+d.
+
+Each side can recover the pair. A fixed port uses the old marks to interchange the roles of the routes on this sector. It then uses the old difference to release two neutral meters. The new routes determine which pair of clients works and which wire is used. Actual before, middle and after values drive the three taps. Two reusable bits preserve local access through the interval when both meters are neutral.
+
+The full gate and inverse appear in Handoff.md. The resulting packet update is $P(x,y)\mapsto P(y,x⊕ y)$. It preserves arbitrary inherited parity, toggles the active clients and returns the temporary bits. It never has to reverse those client jobs to release the meters.
+
+When prediction suddenly becomes possible
+
+With uniform independent packet pairs the outgoing repair bit on a visit is $x$. The next two laps give $y$ and $x⊕ y$. Every two of the three forms are independent. At station dates,
+
+    F_{t+2m}=F_t⊕ F_{t+m},\qquad H(F_1,\ldots,F_\ell)=\min(\ell,2m).
+
+A window of $2m$ outcomes is exactly indistinguishable from fresh fair coin flips. The very next outcome is determined. With the inherited archive in hand even the first outcome is fixed.
+
+Service continues with recurring memory. The launch sector costs probability $1/(4\cdot9^m)$ in the uniform register ensemble. The model supplies the port, the two temporary bits and a ring.
+
+§ 18   11 / ENERGY   /   Can the temperature difference come back?
+
+Yes, for a while. Restoring the populations of energy levels is weaker than restoring all the physical resources used to create the records.
+
+Use two banks of 18 equal-gap spins. Split each into groups of nine. Each bank has five excitations, so an occupation $(h,5-h)$ admits $G_h=\binom9h\binom9{5-h}$ arrangements. The initial ensemble consists of one old shared bit and two private six-bit route words. Each bank knows its own word, the old bit, the age and at age $t$ the first $t$ bits of the other word. Ordinary repair verdicts are the mismatches.
+
+Each age requires $128\cdot2^t$ distinguishable states per bank. Ages sharing a shell need disjoint sets because the reader must also know the age. The following path uses a fixed reversible rule.
+
+Age | Occupation | Available | Used at age | Used in shell so far
+
+0 | $(4,1)$ | 1,134 | 128 | 128
+
+1 | $(3,2)$ | 3,024 | 256 | 256
+
+2 | $(4,1)$ | 1,134 | 512 | 640
+
+3 | $(3,2)$ | 3,024 | 1,024 | 1,280
+
+4 | $(2,3)$ | 3,024 | 2,048 | 2,048
+
+At age two the original occupation profile is back. The net energy transfer is zero. Each local Shannon entropy has risen from seven to nine bits. The unseen reserve $\log_2 G_h-H(\mathrm{bank})$ within the original shell has fallen by two bits.
+
+A return to $(4,1)$ at age three would require at least $128+1{,}024=1{,}152$ arrangements. The endpoint alone would fit. Making the retained record tell its age leaves the bank short by exactly 18 states.
+
+An occupation difference is an exact energy observable. The sparse distributions inside shells need not be thermal. “Temperature” here refers only to the interpretation of occupations under an additional equilibrium assumption.
+
+§ 19   11 / ENERGY   /   How many returns can a bank afford?
+
+The same material lasts a different number of encounters depending on what a successor must be able to verify.
+
+For $k$ equal banks, let $d_h$ count complete launch worlds with retained label $h$, including age. Each label is assigned a common occupation in the banks. At a reading cut there is no other storage. Define
+
+    f_k(d)=\min\left\{\sum_i a_i:\ a_i\in\mathbb Z_{\ge1}, \prod_i a_i\ge d\right\}.
+
+Proposition 7. For readable labels and arbitrary permutations within the conserved energy sector, an occupation of width $G$ can accommodate exactly those collections of labels for which $\sum_h f_k(d_h)\le kG$.
+
+Proof. The local sets for different labels must be disjoint. Their product for a given label must contain its $d_h$ worlds. Conversely, balance the $k$ widths as evenly as possible for each label. A balancing step increases the product at fixed sum. Distribute the larger widths cyclically across banks to balance total load, then inject each set of worlds into its own product box. □
+
+Three physical contracts
+
+The 36-spin world admits four forward meetings if all worlds must use one prescribed occupation per age. A fifth requires 4,096 states in a single shell whose maximum is 3,024. If the occupation can depend on the public record, five ordinary meetings fit in 8,064 total states per bank out of 8,568.
+
+Require each passive meter also to detect a genuinely repaired failure under all three-sample tests while retaining its input label. Then five meetings would need $3(128+256+512+1{,}024+2{,}048)=11{,}904$ states. Four are attainable. The construction and its test model are in Closed_Heat.md. The exact ten-stroke orbit for four meetings uses a physical direction bit and many-body gates. It is distinct from the local tape Hamiltonian.
+
+§ 20   12 / ORIENTATION   /   Can neighbors stabilize a direction?
+
+An archive may be accurate and still have no common direction of growth. Another way to spend correlations is to keep local histories aligned.
+
+Take a strip of $W$ workers over $T$ dates with valid local orientations $\sigma_{it}=\pm1$. The linked parity and gap services of the previous paper require equal signs along neighboring edges. Give the closed material independent labels that exempt each edge with probability $1/q$. Condition on all mandatory obligations passing. Every sign field then has weight proportional to $q^{-b}$ where $b$ is its number of disagreeing edges.
+
+A width threshold
+
+Let $M=(WT)^{-1}\sum_{it}\sigma_{it}$. Given the relative signs within each date, the overall signs of consecutive rows have independent relative flips. Their absolute adjacent correlation is at most $\alpha=(q^W-1)/(q^W+1)$, by comparing the weights of $j$ and $W-j$ disagreements. Summing the resulting geometric bound gives
+
+    \E M^2\le\frac{1+\alpha}{T(1-\alpha)}=\frac{q^W}{T}.
+
+Fixed width loses coherence. A contour count in Agreement.md also gives sufficiency in order for $q=32$ with logarithmic width. At a million dates width 2 gives root mean square coherence at most 0.032. Width 9 gives mean absolute coherence at least 0.9632 under the specified conditioning.
+
+The preparation cannot be ignored
+
+Even after local validity, retaining only a spanning tree of the checks gives the upper bound $[(1+1/q)/2]^{WT-1}$ on the success probability. The width-nine result selects a subensemble costing over 8.6 million bits. All labels were present in the finite world at the start. The calculation derives alignment among selected histories. Both signs remain equally probable.
+
+A deliberately placed horizontal line of $W$ missed checks can still cancel the whole signed current for even $T$. Statistical reliability and protection against a chosen defect are different requirements.
+
+§ 21   13 / CONSEQUENCE   /   A probability bound for closed worlds
+
+If all the moments of a finite world are sampled reversibly, how common can an extensive, quickly accessible past be?
+
+Start in an invariant product ensemble $\pi$. Let $G$ be any success condition on a complete finite trajectory, including all its internal decisions. The trajectory is determined by the microscopic state at the reading cut. Conditioning on $G$ costs exactly
+
+    D_2(\pi(\cdot\mid G)\Vert\pi)=-\log_2\mathbb{P}(G).
+
+Suppose that, under the conditional law, the history has $h$ bits of entropy and each answer is readable from two ordered regions with right span at most $r$. Use fixed regions for each question. Applying page 4 on that law gives
+
+    \boxed{\mathbb{P}(G)\le2^{-h/r}.}
+
+With imperfect readings replace $h$ by the sum of the positive weights on page 5. If the contact position is supplied separately, apply the result within a fixed position sector whose remaining reference law is product. Selecting positions based on the data is an additional operation.
+
+For $n$ fair answers and integer $r$ dividing $n$, the even-parity conditions on $n/r$ independent blocks attain the bound at a completed reading cut. With one block the cost stays one bit. With fixed $r$ the probability is exponentially small. This is a statement about accessibility and an ensemble, without a heat postulate.
+
+What this answers
+
+A finite closed population can keep serving and can restore an earlier energy profile. A fixed preparation cannot sustain indefinitely growing conditional novelty with two fast independent readings per event. Something must change in the size, access time, preparation, accuracy or retained obligations. In a closed periodic world the time average of a bounded store's net entropy change is zero.
+
+The one-bit archive gets around the earlier permanent-reader bound by changing who reads each event. The price is a growing physical distance to the answer.
+
+§ 22   NOTES   /   What was verified
+
+Reproducibility
+
+The research archive includes the manuscript source, figures, an offline lab and three detailed supplements. Run python run.py in the extracted directory. The full option also runs Lean and the browser checks.
+
+Moving_Cut.lean proves the normalized two-input rule under the page 9 assumptions, its period and inverse, the correction tap identities, and the parity readings for arbitrary finite lists. The information bounds, rigidity proof, Hamiltonian spectrum and supplement arguments are written mathematics subject to independent review.
+
+rigidity.py searches arbitrary deterministic encoders through four answers with fixed cut ordering, fixing the all-zero codeword up to complements. Only the difference encoding survives. All 65,535 nonempty uniform supports of four cells were also checked for three reading deadlines. The walk was reversed through 1,200 encounters. Mode tests check both path spectra for lengths 2 through 42. Larger thermal values use the analytical sums.
+
+Connections
+
+The parent study Where the Entropy Goes supplied the earlier two-wing problem. The Common World cargo experiments motivate changing the material that acts as observer. The Recursion renewal and Lean collision work motivate separate tests of repeat service, retention and robust agreement. The constructions here use different assumptions.
+
+Rawat et al., Locality and Availability in Distributed Storage describes disjoint recovery sets for stored symbols. Our questions are logical history bits with ordered spatial access.
+
+Riedel, Zurek and Zwolak, The Objective Past of a Quantum Universe studies consistent histories and redundant environmental records. Two classical readings here do not settle consistency of quantum histories.
+
+Bausch and Crosson, Analysis and limitations of modified circuit-to-Hamiltonian constructions gives background for the path propagation method and its gap scale.
+
+No priority claim is intended. All numerical examples concern the stated models. No experimental evidence about cosmological initial conditions is inferred.

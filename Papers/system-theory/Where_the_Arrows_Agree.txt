@@ -1,0 +1,801 @@
+Where the Arrows Agree
+System Theory   /   Research draft
+Source paper   Where_the_Arrows_Agree.pdf
+
+Give each site two ways of reading one bit. Ask only that they agree perfectly somewhere in its life. Let each site choose its own date.
+
+One reversible chain. Green gives the entropy added across any spatial cut. Orange gives the mean of a signed observable on four cells. Each has its own scale.
+
+All those dates have to coincide
+
+For the Hamiltonian constructed here, even four consecutive sites cannot meet this demand at different dates. The bits need never agree between sites. They may even encode a quantum state entangled across the entire population.
+
+On either side of the common date, every spatial cut gains entropy strictly with distance in time. The rate at which the two local readings lose agreement tells us which way that entropy is increasing.
+
+This is a conditional arrow. The service requirement selects a very special set of histories. The dynamics allow both signs. We derive why the signs agree within a branch and quantify what the condition costs.
+
+§ 1   MAP   /   Exactly what follows
+
+The central claim is an implication for every admissible history of a particular Hamiltonian. The premise concerns records. The conclusion concerns time.
+
+The premises 3–8
+
+An infinite line, finite cells, a real hopping interaction with a reversible swap, a physical definition of the two reading ports, and a local agreement test. No common date, reference bit string, initial product law, statistical independence of observers or sign of a current enters the test.
+
+Three consequences on the same chain 9–21
+
+An exact probability law for changes of each backup. Strict growth of the entropy added across every cut, even if the records were already entangled. A local readout of the sign, with an error bound for many disjoint readers.
+
+What fails under perturbation 22–28
+
+Sharp occupancy is a much stronger condition than near-perfect average service. We construct a slow variation of the service dates in the very same model and identify a variational principle that favors coincidence in a simpler version.
+
+Reading costs and other models 29–45
+
+The full model with imperfect records has a common date at minimum entropy cost. A qubit in each cell gains entropy strictly. Pages 33–40 give this extension. Three other models test equilibrium selection, sustained heat flow and reciprocal evidence.
+
+A finite closed chain recurs. The unbounded duration below takes infinite volume first. Nothing here derives space, the existence of a population, the interaction law or a unique cosmological past.
+
+§ 2   I HARDWARE   /   A crossing is a reversible edit
+
+Every cell has two fermionic ports $c,d$ and a backup bit. The backup is the position of a single excitation in two equal-energy wells.
+
+Use the orthogonal modes $b=(c+d)/\sqrt2$ and $a=(c-d)/\sqrt2$. Only the sum $b$ can hop. The difference $a$ stays put by destructive interference. Write $n_u=u^\dagger u$. Measure the primary record by
+
+    X_x=n_{c_x}-n_{d_x}=a_x^\dagger b_x+b_x^\dagger a_x .
+
+Its values are $+1,-1$ for the two single occupations and zero for a vacancy or double occupation. On the backup let $Z_x$ tell the wells apart and $F_x$ exchange them. Thus $F_x Z_x F_x=-Z_x$.
+
+A right or left hop across bond $x$ applies exactly the same exchange $F_x$. A second crossing restores the backup. The bond label belongs to the cell on its left.
+
+    H=-g\sum_{x\in\mathbb Z} (b_{x+1}^\dagger b_x+b_x^\dagger b_{x+1})F_x,\qquad g>0 .
+
+Each term has norm $g$. In units $\hbar=1$ the law is real, static and reversible by complex conjugation. Total particle number and each backup's total bare energy are conserved. Open boxes define the local infinite-volume dynamics. No reading is inserted into that evolution.
+
+§ 3   I SERVICE   /   Agreement with no assigned answer
+
+Definition. At each site $x$ there exists a real $t_x$ for which
+
+    \br{X_x(t_x) Z_x(t_x)}=1. \tag{1}
+
+A test at that site would always find a valid primary word and the same answer on its backup. This is a statement about separate possible tests on the same unmeasured history. Different dates need not define commuting tests.
+
+The labels of the two answers may be exchanged consistently at any station. Even a fixed local inversion of the backup convention is harmless. It can be absorbed into $Z_x$ without changing $F_x$. Condition (1) allows unbiased answers and arbitrary correlations. It also allows a trivial constant answer. Additional demands for variable information are compatible with the proof.
+
+The two claims to separate
+
+Theorem 1. Synchronization. All the $t_x$ coincide. This part needs only certain single occupation at each chosen date and nonzero local agreement contrast $\br{X_x Z_x}$ there. The contrast may have either sign.
+
+Theorem 2. Conditional arrow. Under (1), let the common date be $t_*$. For every spatial cut, the added entropy of either half is strictly increasing in $|t-t_*|$. At every cell the local agreement satisfies
+
+    \br{X_x(t)Z_x(t)}=e^{-g^2(t-t_*)^2}.
+
+The expectation of the observable $-i[H,X_xZ_x]$ therefore points along increasing cut entropy, at every noncentral time.
+
+Theorems 1 and 2 are proved in stages below. The entropy increment is defined by open boxes with one internal cut. Statements about expectations need an additional error analysis for actual readers.
+
+§ 4   I TRANSFORMATION   /   Remove the edits for the calculation
+
+Keep every crossing coherent. A change of basis accounts for the complete history of edits with one parity per bond.
+
+In a finite open box let $N_j=n_{a_j}+n_{b_j}$ and set
+
+    Q_x=\sum_{j\le x}(N_j-1),\qquad V=\prod_x F_x^{Q_x}.
+
+These controlled swaps commute. $V=V^\dagger=V^{-1}$. A hop at bond $x$ changes only $Q_x$ by one unit up to sign. Thus
+
+    V H V=H_0=-g\sum_x(b_{x+1}^\dagger b_x+ b_x^\dagger b_{x+1}).
+
+The number operators $N_j,n_{a_j}$ and primary $X_j$ commute with $V$. The backup observable becomes $(-1)^{Q_j}Z_j$. This transformation is a proof device. It introduces no controller into the dynamics.
+
+A sharp occupation at an arbitrary date
+
+Let $h$ be the hopping matrix and $U(t)=e^{-iht}$. In the free picture at reference date zero the moving orbital tested at $(x,t_x)$ is $f_x=U(-t_x)e_x$, with $e_x$ the unit vector at $x$. Fourier transformation on the line gives
+
+    U(t)_{jx}=i^{j-x}J_{j-x}(2gt), |\langle f_x,f_y\rangle|=|J_{y-x}(2g(t_y-t_x))|.
+
+Here $J_k$ is the Bessel function of the first kind.
+
+The infinite prefix need never exist as a unitary. Restrict a history to growing boxes, transform each box and take a local subsequential state limit. Finite-time orbital tails vanish by the exponential series. The constraints involving $N_j(t_j)$ and fixed dark occupations pass to this limit. Only these local constraints are used in the limit.
+
+§ 5   I NECESSITY   /   Two tested orbitals cannot overlap
+
+The important feature of a readable bit is its coherence between the moving and stationary modes. An overlap between two tests would forbid just that coherence.
+
+Lemma. Under the weaker assumptions of Theorem 1, the $f_x$ at distinct sites are pairwise orthogonal.
+
+Proof. In the free description, sharp single occupation gives the support condition
+
+    n(f_x)=1-n_{a_x}
+
+on the state, for each $x$. Project onto definite stationary occupations at two sites $x,y$. These projections commute with both constraints. If the stationary occupations differ, the moving orbitals must be definitely full and definitely empty in some order.
+
+In any such sector the one-particle density matrix $C$ of the moving modes satisfies $0\le C\le I$ by the fermion relations. A full unit vector is a 1-eigenvector and an empty one a 0-eigenvector. They are orthogonal. So if the orbitals overlap, the two unequal sectors have zero probability.
+
+Return to the physical description. The event $n_{a_x}=n_{a_y}$ is unchanged by the gauge and the dynamics. It would have probability one. But $X_xZ_x$ flips the stationary occupation at $x$ whenever it acts nontrivially and leaves the one at $y$ alone. Its compression to the equal sector vanishes, contradicting nonzero contrast at $t_x$. □
+
+This argument is insensitive to entanglement and mixedness. It replaces a postulated private string of bits by a condition involving only quantities readable within each cell.
+
+§ 6   I FOUR SITES   /   Why four consecutive sites suffice
+
+The hopping amplitudes have exact zeros. A proof based only on nearest neighbors would admit false solutions.
+
+Write $A,B,C$ for the three consecutive increments of $2g t_x$ over four cells. Orthogonality imposes
+
+    \begin{gathered} J_1(A)=J_1(B)=J_1(C)=0,\\ J_2(A+B)=J_2(B+C)=0,\qquad J_3(A+B+C)=0 . \end{gathered}
+
+Fractional parts of positive roots in units of $\pi$. Open ends matter. For two positive first-order roots the sum misses the second-order band. A positive difference misses it too.
+
+For $J_1$ the fractional parts lie in $(0,1/4)$. For $J_2$ they lie in $(1/2,3/4)$. The next page proves both claims. A sum of two positive first-order roots has fractional part below $1/2$. A positive difference has fractional part below $1/4$ or above $3/4$, or zero. Including zero and changing signs gives $A+B=B+C=0$.
+
+Hence $A+B+C=A$. A nonzero common zero of $J_1,J_3$ would also annihilate $J_2$ by $J_1+J_3=4J_2/A$. This is impossible by the bands. Thus all three gaps vanish. Sliding the four-site window proves Theorem 1. Replacing a single valid date by another also proves uniqueness. □
+
+§ 7   I ANALYSIS   /   Locating every positive zero
+
+Put $u(x)=\sqrt{x}J_\nu(x)$, $a=\nu^2-1/4$ for $\nu=1,2$. The equation is $u”+(1-a/x^2)u=0$. Choose the continuous angle $u=R\sin\phi$, $u'=R\cos\phi$ with large-$x$ phase $\phi=x-(\nu/2-1/4)\pi+o(1)$ by the Bessel asymptotics. Then
+
+    \phi'=1-a\sin^2\phi/x^2,\qquad 0<\phi(x)-x+(\nu/2-1/4)\pi =\int_x^\infty\frac{a\sin^2\phi(v)}{v^2}\dd v<\frac{a}{x}.
+
+At a positive zero the phase is an integer multiple of $\pi$. It suffices to show that $a/x<\pi/4$ there.
+
+The small-argument check
+
+$J_1(x)>0$ for $0<x\le1$ by its alternating series, and $1>3/\pi$. For $J_2$ let $w=x^2/4$. On $0\le w\le6$ the normalized series
+
+    \frac{2J_2(2\sqrt w)}{w} =\sum_{j\ge0}\frac{2(-w)^j}{j!(j+2)!}
+
+is bounded below by its degree-five truncation since the remaining tail starts positive and decreases in magnitude. In powers of $6-w$, constant first, that polynomial has coefficients
+
+    \frac{17}{700}, \frac{23}{420}, \frac1{105}, \frac1{840}, \frac1{60480}, \frac1{302400}.
+
+All are positive, and $\sqrt{24}>15/\pi$. This proves the claimed bands at every positive root. The check uses analytic inequalities throughout. A separate integer-grid formalization in the archive verifies only the last arithmetic implication, given the bands and common-zero condition.
+
+§ 8   II STRUCTURE   /   An arbitrary history inside the records
+
+Set $\tau=t-t_*$, $s=g|\tau|$, $z=2g\tau$. At the now derived date $t_*$, (1) forces each site into the two-dimensional subspace spanned by
+
+    \ket{\sigma}_{\rm code} =\frac{a^\dagger+\sigma b^\dagger}{\sqrt2}\ket{\rm vac} \otimes\ket{Z=\sigma}, \sigma=\pm1 .
+
+Let $\rho_{\rm log}$ be the joint logical state. It can be arbitrary. With fixed site order define the free Slater determinant $\Phi(\tau)$ with occupied columns $W=(I,U(\tau))^{\mathsf T}_{\rm block}/\sqrt2$, meaning a vertical stack of $I$ above $U$. Suppress $\tau$ in $U$ below.
+
+Factorization. Apply a controlled sign $L$ at each site, acting by $\sigma^{1-n_a}$ conditional on $Z=\sigma$. The physical state is
+
+    V L\big(\proj{\Phi(\tau)}\otimes\rho_{\rm log}\big)L^\dagger V^\dagger .
+
+Indeed $V$ is trivial on the code at $t_*$ and $L$ makes exactly the required signs there. It commutes with the free evolution.
+
+For a cut divide cells with all their internal parts intact. Every controlled swap on the left uses only the left prefix. On the right replace that prefix by the complementary suffix since $\sum_j(N_j-1)=0$ on the entire evolving support. Consequently $V$ here acts by separate unitaries on the two sides. So does $L$.
+
+The entropy on either side is its old logical entropy plus exactly the free entanglement generated across that cut. Even preexisting entanglement between records cannot offset this increment.
+
+§ 9   II BACKUP   /   The net number of crossings
+
+Let $P$ project onto positions through $x$ on the left, $R=I-2P$, and $T=PUP$ restricted to that half. Put $K=P U^\dagger(I-P)U P$. Its eigenvalues $\lambda_j$ belong to $[0,1]$.
+
+Lemma. The parity average in the free Slater state is
+
+    D=\br{(-1)^{Q_x}}_{\Phi} =(-1)^{\rank P}\det M=\det(T^\dagger T)=\det(I-K).
+
+Here $M=\tfrac12(R+U^\dagger R U)$.
+
+Proof. Overlap of two exterior products is the determinant of their single-particle overlaps. Applying the number parity on both species thus gives $M=W^\dagger(R⊕ R)W$. Write $T'$ for the complementary compression. In left/right blocks $UM=(-T)⊕ T'$. The complementary minor identity gives $\det T'=\det U \overline{\det T}$. This proves the formula, by continuity also at singular compressions. □
+
+The local channel
+
+Conjugating $Z_x$ through $V,L$ yields $Z_x(-1)^{Q_x}$. Its mean is the old logical bias times $D$. Conjugating $F_x$ leaves a factor $(-1)^{1-n_{a_x}}$ of mean zero. For the remaining Pauli component the free factor is the product of those two parities. Its mean vanishes by the same determinant formula with $R$ on the stationary block reversed at $x$. The two reflections then have unequal negative ranks, so their sum has a kernel.
+
+Thus the backup alone is a classical readout of the logical $Z$ bit with flip probability $(1-D)/2$. This also describes the transition if that bit was read at $t_*$. No measurement is needed for the marginal law.
+
+§ 10   II EXACT LAW   /   Why the decay is Gaussian
+
+The product of all the leakage factors has a simpler form than any individual moving orbital.
+
+On the half-line number the sites inward from the boundary, with $S e_j=e_{j+1}$ the unilateral shift. Let $v=g\tau$. By expanding the two shifts on the full line and compressing, with the inward shift applied first, one gets
+
+    T=e^{ivS^\dagger}e^{ivS}.
+
+Thus $T$ is invertible. The determinant of $T^\dagger T$ is that of $e^A e^B e^{-A} e^{-B}$ with $A=-ivS^\dagger$, $B=-ivS$.
+
+Commutator calculation. Let $C(r)=e^{rA}e^B e^{-rA}e^{-B}$. The commutator $[A,B]=-v^2\proj{e_0}$ is trace class. Integrating conjugations shows $C(r)-I$ is trace class. The Fredholm determinant derivative gives
+
+    \frac{\partial_r\det C(r)}{\det C(r)} =\Tr(C'C^{-1})=\Tr(A-e^B A e^{-B})=\Tr[A,B]=-v^2 .
+
+For the last step integrate $e^{uB}[A,B]e^{-uB}$ over $0\le u\le1$ and use cyclicity only for trace-class products. Integrating from zero to one yields
+
+    D=e^{-v^2}.
+
+Which limit is involved
+
+For distance $d$ the absolute propagator is bounded by $\sum_{k\ge d}(2|v|)^k/k!$ in both boxes and line. There are at most $d$ pairs across one cut at distance $d$. Dominated convergence gives Hilbert--Schmidt convergence of the leakage block and trace-norm convergence of $K$, sufficient for determinant convergence. This leaves a single physical cut.
+
+§ 11   II READOUT   /   The same Gaussian controls agreement
+
+The backup may be individually maximally mixed. Even then, its agreement with the primary obeys exactly the same Gaussian.
+
+Write $A_x=X_x Z_x$. Conjugating first by $V$ then by $L$ sends this to $X_x(-1)^{Q_x}$, with no logical operator left. Let $B_x$ be the one-body matrix for $X_x$ and $\mathcal R=R⊕ R$. In the finite Slater state, differentiate the overlap determinant for $e^{rB_x}\mathcal R$ at zero. As $B_x\mathcal R=-B_x$ for this boundary site, this gives
+
+    \frac{\br{A_x}}{D}=-\Tr(M^{-1}W^\dagger B_x W) =-\operatorname{Re}(U M^{-1})_{xx}.
+
+Indeed $W^\dagger B_x W=(\proj{e_x}U+U^\dagger\proj{e_x})/2$. Now use $M^{-1}=((-T^{-1})⊕ T'^{-1})U$. The left block of $U M^{-1}$ is minus the Schur complement of $T'$ in $U$, hence $-(T^\dagger)^{-1}$ by unitarity.
+
+In the half-line limit the corner of $T^{-1}=e^{-ivS}e^{-ivS^\dagger}$ is exactly one. The finite compressions are eventually uniformly invertible at fixed $v$ since their squared singular values are at most one and their product tends to $e^{-v^2}>0$. Extending them by identity, strong convergence then gives strong inverse convergence. Consequently
+
+    \boxed{\ \br{A_x}=e^{-v^2},\qquad \br{-i[H,A_x]}=2g v e^{-v^2}\ } .
+
+The commutator uses only three adjacent cells. Its sign in expectation is fixed for the whole population, independent of the stored state.
+
+§ 12   II LOCAL ENTROPY   /   What a cell loses and where it goes
+
+For initial backup bias $m=\br{Z_x(t_*)}$, its entropy at age $s$ is
+
+    S_{\rm backup}=h_2\!\left(\frac{1+m e^{-s^2}}2\right),
+
+where $h_2$ denotes binary entropy in bits. This rises strictly for $m\ne0$. For an unbiased logical bit it stays one. The information available from the backup about an equiprobable classical bit falls from one to zero as $1-h_2((1-e^{-s^2})/2)$.
+
+The primary can be vacant or doubly occupied. Its probability of being valid oscillates. Mean agreement counts a wrong answer negatively and an invalid one as zero.
+
+The local two-mode covariance in the free picture has diagonal entries $1/2$ and cross term $J_0(z)/2$. Wick's rule gives the single-occupation probability $r=(1+J_0(z)^2)/2$, unaffected by $V,L$. The outcomes $+1,-1,0$ of $A_x$ therefore have probabilities
+
+    (r+D)/2, (r-D)/2, 1-r.
+
+Perfect-read probability can revive. A binary comparison with a fair tie for an invalid reading has error $(1-D)/2$ and strictly increasing error entropy. This last quantity concerns a specified readout. The next argument establishes a physical subsystem entropy without adding a tie rule.
+
+§ 13   III ENTROPY   /   Every spatial division gains entropy
+
+Compute the change on either half of a finite open box. Only after taking the difference send the ends to infinity. This avoids subtracting infinite entropies.
+
+By the factorization on page 9 it suffices to compute the entanglement of $\Phi(\tau)$. Restricting its covariance $WW^\dagger$ to the left gives
+
+    C_L=\tfrac12\begin{pmatrix} I&T^\dagger\\ T&I\end{pmatrix}.
+
+Its eigenvalues come in pairs $(1\pm\sqrt{1-\lambda_j})/2$. A Slater determinant restricted to a region has independent mode occupations in the basis diagonalizing this covariance. This follows by taking the singular decomposition of the occupied columns on that side and expanding their exterior product. Thus
+
+    \boxed{\ \Delta S= \sum_j b(\lambda_j),\qquad b(y)=2 h_2\!\left(\frac{1+\sqrt{1-y}}2\right).\ }
+
+Both halves have the same increment, also for mixed logical inputs. Mutual information between halves increases by $2\Delta S$ because total entropy is constant.
+
+Convergence of the series
+
+Truncating the leakage block to the first $r$ rows gives rank at most $r$. The path bound on page 11 bounds the remaining Hilbert--Schmidt norm by a factorially decreasing tail at fixed time. The singular values after rank $r$ obey that bound by approximation. Since $b(y)=O(\sqrt y)$, the entropy tails are summable uniformly in box size.
+
+The infinite-system increment uses the finite restrictions of the logical state at $t_*$ and open dynamics. We make no assertion about entropy monotonicity of every finite interval.
+
+§ 14   III SPECTRUM   /   Turn elapsed time into a positive integral
+
+Remove row and column phases from the block crossing a cut. Up to reflection its matrix is $B_{ij}=J_{i+j+1}(2s)$, $i,j\ge0$. The squared singular values are the nonzero eigenvalues of $B^2$. A discrete-to-continuous Bessel kernel identity, derived here for this normalization, puts them on a fixed interval.
+
+Lemma. The same nonzero spectrum occurs for the operator on $[0,1]$ with kernel
+
+    K_s(x,y)=\int_0^{s^2}J_0(2\sqrt{xv})J_0(2\sqrt{yv})\dd v.
+
+Proof. On $[0,s]$ set $A_i(u)=(s-u)^i/i!$ and
+
+    C_j(u)=\sum_{k\ge0}\frac{(-s)^k u^{j+k}}{k!(j+k)!}.
+
+Take $A$ to map functions to sequences by integration against $A_i$, and $C$ to map sequences to functions by synthesis. Integrating term by term with the beta integral gives $(AC)_{ij}=J_{i+j+1}(2s)$. Conversely
+
+    (CA)(u,v)=\sum_{j\ge0}C_j(u)(s-v)^j/j!=J_0(2\sqrt{uv})
+
+by Taylor expansion in $v$ at $s$. Absolute factorial bounds justify the sums and compactness. Nonzero eigenvalues of the two self-adjoint products agree with multiplicities by mapping eigenvectors with the factors. Square the continuous kernel and rescale $u=sx$ to obtain the claim. □
+
+Increasing $s$ adds a positive operator, an integral of outer products. By the variational principle every ordered eigenvalue is nondecreasing. This is stronger than growth of the expected number of crossings.
+
+§ 15   III RATE   /   Strict growth at every nonzero age
+
+Let $u=|z|$. Taking the trace, or counting pairs across the cut, gives
+
+    \begin{split} F(u)&=\sum_{k\ge1} kJ_k(u)^2 =\tfrac{u^2}2(J_0^2+J_1^2)-\tfrac u2 J_0J_1,\\ F'(u)&=\tfrac u2(J_0^2+J_1^2)>0 (u>0). \end{split}
+
+For example, differentiating the integral kernel trace gives the derivative by $\int_0^u vJ_0(v)^2\dd v=u^2(J_0^2+J_1^2)/2$. The expression for $F$ follows by differentiation and its initial value. $J_0$ and its derivative $-J_1$ have no common positive zero by uniqueness for the differential equation.
+
+The entropy function $b$ is increasing, concave and has minimum slope $1/\ln 2$. Indeed $b'(y)=\operatorname{atanh}(\sqrt{1-y})/(\sqrt{1-y}\ln2)$. Thus for $u_2>u_1\ge0$,
+
+    \Delta S(u_2)-\Delta S(u_1) \ \ge\ [F(u_2)-F(u_1)]/\ln2>0 .
+
+This completes Theorem 2. □
+
+More than the entropy
+
+The binary spectra of all new mode pairs individually approach uniformity in the ordering by age. For any finite truncation the later probability vector is obtained from the earlier by products of doubly stochastic binary mixing matrices. For the full cut, any convergent additive Rényi entropy of positive order inherits the monotonicity. The old logical spectrum is a fixed tensor factor. These comparisons describe spectra, without inserting mixing operations into the Hamiltonian.
+
+§ 16   III ASYMPTOTICS   /   How much past can cross a cut?
+
+Proposition. At large $u=2g|t-t_*|$ the added entropy in bits is
+
+    \Delta S=\frac{2u}{\pi}+o(u).
+
+Proof. The fixed-order Bessel asymptotics give $F=u/\pi+O(1)$. To show that most of this weight comes from nearly complete transmissions, put $Q=U^\dagger(I-P)U$, a projection. Then
+
+    \Tr K(I-K)=\|P Q(I-P)\|_{\HS}^2 .
+
+Let $Y$ be the lattice position. The matrix $U Y U^\dagger-Y$ is $\tau$ times a bounded nearest-neighbor velocity because the shift and its inverse commute. Its commutator with $P$ has constant rank and norm $O(u)$. Hence $\|[Y,Q]\|_{\HS}^2=O(u^2)$ by conjugation. These identities follow first on finitely supported vectors.
+
+In the last leakage norm keep the $d$ rows closest to the cut at cost at most $d$, since each row has squared norm at most one. All remaining entries span distances at least $d$, costing $O(u^2/d^2)$ by the commutator. Choose $d=\lceil u^{2/3}\rceil$.
+
+The path estimate makes the entropy beyond rank $\lceil 6u\rceil$ exponentially small by the factorial bound $k!\ge(k/e)^k$. On the remaining ranks use $0\le b(y)-2y\le C\sqrt{y(1-y)}$, by continuity including the limiting endpoints. Cauchy--Schwarz bounds the excess by $O(u^{5/6})=o(u)$. □
+
+In units of clock time the asymptotic mean growth is $4g/\pi$ bits per unit time per cut. This is correlation spreading. The complete closed state conserves its entropy.
+
+§ 17   IV OBSERVERS   /   A signal that survives much longer
+
+The local derivative of agreement becomes exponentially small. The same Hamiltonian supplies another observable whose mean falls only as a power. Define
+
+    j_\ell=i(b^\dagger_{\ell+1}b_\ell-b^\dagger_\ell b_{\ell+1})F_\ell,\qquad D_x^{a}=2n_{a_x}-1,\qquad O_x=-D_x^{a}(j_x+2j_{x+1}+j_{x+2}).
+
+$gj_\ell$ is the number current by continuity. $O_x$ is Hermitian, time-reversal odd, supported on four cells and has norm at most four. Neither an age nor a dictionary of answers appears.
+
+Conjugation by $V$ cancels $F_\ell$ in the current. $L$ commutes with the resulting observable. In $\Phi$ the moving modes have covariance $I/2$, so each ordinary current has zero mean. Their covariance with the stationary occupation gives, by the two-point contractions,
+
+    -\br{D_x^a j_{x+r}} =\operatorname{Im}(U_{x+r+1,x}\overline{U_{x+r,x}}) =J_r(z)J_{r+1}(z).
+
+Group the three terms in pairs and apply the Bessel recurrence. For $z\ne0$,
+
+    \boxed{ \mu(z)=\br{O_x}=\frac{2J_1(z)^2+4J_2(z)^2}{z}. }
+
+Consecutive orders have no common positive zero. Thus this signal never reverses or goes blind at a finite nonzero age. Its magnitude is $\Theta(|z|^{-2})$ at large age. Mirroring the apparatus and counting current outward on the other side gives the same verdict.
+
+§ 18   IV RELIABILITY   /   Many readers on one entangled chain
+
+Proposition. For $m$ disjoint four-cell windows, let $Y$ be the sum of their $O_x$ outcomes. Counting ties as failures,
+
+    \mathbb{P}\{\sg(z)Y\le0\}\le \exp[-m\mu(z)^2/140] .
+
+Proof. The full joint law reduces to the free state by the two conjugations. Condition on the stationary occupations $d_k=2n_{a_k}-1$. They are independent fair signs. Conditional on them the moving gas has covariance $(I-U\operatorname{diag}(d)U^\dagger)/2$ by expanding the initial exterior product.
+
+Now $Y$ is a quadratic number observable with one-body eigenvalues $a_i$ satisfying $\sum a_i^2=12m$. In its eigenbasis the joint occupations have determinant generating function $\det(I+C(e^{tA}-I))$ by the Slater overlap, $A=\operatorname{diag}(a_i)$. Split positive and negative coefficients by Cauchy--Schwarz. Within either sign the determinant at $2t$ is bounded by the product of its diagonal factors by moving the square roots of $|e^{2tA}-I|$ to both sides of $C$ and using Hadamard's inequality. The resulting centered Bernoulli factors give
+
+    \E[e^{t(Y-\E[Y|d])}\mid d]\le e^{t^2\sum a_i^2/4}=e^{3mt^2}.
+
+The conditional mean is $\sum_{x,k}d_x d_k B_{xk}$ over selected starts $x$, with $B_{xk}=\sum_{\ell=0}^2 w_\ell J_{x+\ell-k}J_{x+\ell+1-k}$, $w=(1,2,1)$. Absolute row and column sums are at most four by Cauchy--Schwarz. If $c_k$ is the column sum of absolute values, flipping $d_k$ costs at most $2(4\one_{k\ {\rm selected}}+c_k)$. Squared bounds sum to at most $256m$. Bounded differences therefore adds $32mt^2$ to the log moment bound. Optimize the exponential tail. □
+
+§ 19   IV AGREEMENT   /   A direction without a privileged label
+
+At fixed nonzero age, give each of $K$ readers a separate block of $m$ windows. A union bound gives
+
+    \mathbb{P}\{\text{any reader fails}\}\le K e^{-m\mu(z)^2/140}.
+
+In particular $m\ge140\ln(K/\delta)/\mu(z)^2$ suffices for all to be correct with probability at least $1-\delta$. This conservative bound applies without assuming statistical independence. Its infinite-volume proof follows by finite-window limits or by truncating the absolutely summable conditional mean.
+
+Left, the magnitudes of the agreement derivative divided by $g$ and the four-cell mean. Right, a sufficient window count per reader for 100 readers with total failure probability at most 1%.
+
+What can be said without naming positive time?
+
+Complex conjugation sends each signed vote to its negative. The product of two verdicts and the test of agreement are even under that operation. On an equal mixture of a history and its reverse the mean signed verdict vanishes. The probability that all agree remains high when the bound is small. An actual comparison needs access to the relevant degrees of freedom.
+
+The tests establish availability of the distinction. They do not construct self-maintaining readers, allocate their processing time or posit continuous monitoring. The arrow points toward increasing cut entropy relative to the Hamiltonian’s time parameter. Its absolute naming stays conventional.
+
+§ 20   IV ENERGY   /   When is this a thermodynamic arrow?
+
+The one-excitation backup moves energy between wells. If its logical bit was unbiased, there is no average energy transfer. A thermal version of the same swap admits a stronger statement.
+
+Give each well a qubit of splitting $E$. Extend $F$ to the full swap, fixing $00,11$. Add $E\sum_x(n_{1x}+n_{2x})$ to $H$. It commutes with every interaction. In this version require at each site's own date a definite primary answer $\sigma_x$ and a product of local Gibbs marginals with excitation probabilities $a_x>b_x$ below $1/2$, in an order that can follow the answer. Assume those two qubits form a product at the site. No cross-site independence is needed for the local averages.
+
+Sharp primary answers already force the common date by the proof of Theorem 1 using $X_x$ alone. They fix a pure primary product there. The same parity calculation then gives a local mixture of original and swapped Gibbs pairs with swap probability $p=(1-e^{-s^2})/2$. Indeed different prefix parities are orthogonal in the traced primary system. At each site, suppressing $x$,
+
+    Q_{\rm cold}=E(a-b)p,\qquad \Sigma=(\beta_{\rm cold}-\beta_{\rm hot})Q_{\rm cold}.
+
+Both rise strictly with age. The sum of the two marginal entropies becomes $h_2(a-(a-b)p)+h_2(b+(a-b)p)$, strictly increasing by concavity. The same cut proof holds, undoing primary signs by fixed local phases.
+
+The temperature difference is supplied here. This finite heat transfer saturates. The bare logical model already has a common correlation arrow with no thermal gradient. A sustained thermal current requires a further resource.
+
+§ 21   V STABILITY   /   The cost of a date mismatch
+
+Perfect synchrony relies on a sharp physical condition. It is useful to separate accuracy of the answer from certainty that a valid carrier is present.
+
+Suppose each invalid-occupation probability is at most $\epsilon$ at its own date, and $|\br{X_x Z_x}|\ge c>0$. Write $u=|\langle f_i,f_j\rangle|$ and $q=\mathbb{P}(n_{a_i}\ne n_{a_j})$. The agreement operator at $i$ is off-diagonal between equal and unequal sectors even after evolution. Its norm is at most one. Hence $c\le 2\sqrt{q(1-q)}$ by Cauchy--Schwarz.
+
+In each unequal sector one moving mode should be full and the other empty. Their sum of error probabilities is at least $1-\sqrt{1-u^2}$. Indeed the difference of the two one-body rank-one projectors has eigenvalues $\pm\sqrt{1-u^2}$, and $0\le C\le I$. Therefore
+
+    2\epsilon\ge q(1-\sqrt{1-u^2})\ge c^2u^2/8, \qquad u\le 4\sqrt\epsilon/c .
+
+This is dimension independent and applies to entangled logical states.
+
+A bounded horizon
+
+If the three scaled nearest-neighbor gaps lie in $[-M,M]$, consider the maximum absolute value of the six Bessel constraints on page 7. Outside a neighborhood of zero this continuous maximum has a positive minimum on the compact domain. Thus small enough $\epsilon/c^2$ forces all gaps small. Near zero $|J_1(v)|\ge |v|/3$, giving
+
+    2g|t_{i+1}-t_i|\le 12\sqrt\epsilon/c .
+
+The compactness threshold can depend on $M$. Even at bounded gaps, the cumulative drift over $L$ steps may be of order $L\sqrt\epsilon$. The next construction realizes that scale.
+
+§ 22   V COUNTEREXAMPLE   /   The dates can drift
+
+Theorem 3. For all sufficiently small $\alpha>0$ there are histories of the very same Hamiltonian with
+
+    2g t_j=\alpha j,\qquad \br{X_j Z_j}(t_j)\ge 1-C\alpha^2
+
+uniformly in $j$. At date zero some four-cell windows have positive mean $O$ and others have negative mean $O$.
+
+Proof. Use Fourier convention $\widehat e_j(k)=e^{-ijk}$ with normalized measure on a period. The map $\phi(k)=k+\alpha\cos k$ is a circle diffeomorphism. The orbitals
+
+    \widehat w_j(k)=\sqrt{1-\alpha\sin k} e^{-ij\phi(k)}
+
+are an orthonormal basis by change of variable. In the free picture occupy $(a_j+w_j)/\sqrt2$ at every site and set all backups to $Z=+1$, then apply the gauge $V$. We specify the limiting construction on page 25.
+
+At $t_j$ the free primary has mean
+
+    \eta_*(\alpha)=\int_{-\pi}^{\pi}\!\sqrt{1-\alpha\sin k} \frac{\dd k}{2\pi} =1-\alpha^2/16+O(\alpha^4).
+
+Indeed the phase cancels exactly, giving the maximum free primary mean over time by the triangle inequality. This peak statement concerns $X_j$. For the redundant comparison we still have to bound the effect of $V$.
+
+At zero, $w_x$ differs in norm from $U(-t_x)e_x$ by $O(\alpha)$ uniformly. In the current calculation on page 18 replace column $Ue_x$ by $w_x$. The result differs from $\mu(-\alpha x)$ by $O(\alpha)$. Taking $x$ nearest to $\pm 1/\alpha$ gives opposite signs, even though the neighboring dates differ only slightly.
+
+§ 23   V COUNTEREXAMPLE   /   Why the backup remains reliable
+
+At $t_x$ the moving basis matrix $B=U(t_x)W_\alpha$, where $W_\alpha e_j=w_j$, has entries
+
+    B_{\ell j}=\int_{-\pi}^{\pi}\sqrt{1-\alpha\sin k} e^{i(\ell-j)k+i\alpha(x-j)\cos k}\frac{\dd k}{2\pi}.
+
+For indices on opposite sides of the cut at $x$, $d=|\ell-j|\ge1$ and $|x-j|\le d$. Move the contour by $i\sg(\ell-j)$ and subtract the zero-$\alpha$ integrand. The square root is analytic and bounded there for $\alpha\le1/4$. Integrating the derivative in $\alpha$ gives, with an absolute constant,
+
+    |B_{\ell j}|\le C_1\alpha(1+d)e^{-d/2}.
+
+Indeed the exponential correction costs at most $e^{\alpha d\sinh 1}$. Counting the $d$ pairs at each distance bounds $\Tr K=\|(I-P)BP\|_{\HS}^2$ by $C_2\alpha^2$.
+
+For this pure Slater state the prefix charge has mean zero and variance $\Tr K/2$ by the paired eigenvalues on page 14. Thus $\mathbb{P}(Q_x\ {\rm odd})\le\Tr K/2$. As $X_x$ commutes with the parity and has norm one,
+
+    \br{X_xZ_x}_{\rm physical} =\br{X_x(-1)^{Q_x}}_{\rm free} \ge\eta_*(\alpha)-\Tr K .
+
+This proves the uniform quadratic error once the box limit is justified.
+
+The scale $1/\sqrt\epsilon$ is physically relevant. At that separation a systematic drift can make well-functioning local groups infer different directions from the same current test. This defeats uniform global synchronization at fixed nonzero tolerance.
+
+§ 24   V COUNTEREXAMPLE   /   A consistent infinite history
+
+A formal prefix parity at minus infinity could inadvertently supply another boundary condition. Here is an open-box approximation avoiding it.
+
+Let $W_r$ be the orbital transformation on page 23 with $\alpha$ replaced by $r$. It solves $\partial_r W_r=G_r W_r$ on smooth Fourier functions, with
+
+    G_r=v_r(k)\partial_k+\tfrac12 v_r'(k), \qquad v_r(k)=\frac{\cos k}{1-r\sin k}.
+
+This follows by differentiating the change of variable and its square-root Jacobian. $G_r$ is skew symmetric. Compress it to modes $-M,\ldots,M$, use zero outside, and integrate to obtain unitaries $W_r^{(M)}$ equal to identity outside.
+
+For a Fourier polynomial the exact evolved function is smooth uniformly over $0\le r\le1/4$. Its Fourier tails, including first derivatives, vanish uniformly. The generator has uniformly bounded coefficients, so the difference of the compressed and true generators on this evolved function tends to zero in norm. Variation of constants and density give strong convergence of the unitaries. Their adjoints converge strongly too.
+
+For each fixed cut, $[P,G_r]$ is Hilbert--Schmidt uniformly in $r$. Its entries across the cut are bounded by a constant times $(1+|x|+d)e^{-d}$ by analyticity. The compressed commutators converge in that norm. Integrating
+
+    \partial_r (W_r^\dagger P W_r)=W_r^\dagger[P,G_r]W_r
+
+and its box versions now gives Hilbert--Schmidt convergence of $[P,W_r^{(M)}]$ to $[P,W_r]$. Multiplication by the fixed-date propagator preserves this conclusion by the path bound. Thus the leakage estimates pass to the limit. Apply the finite gauges, take a local subsequential state limit and use finite-time locality at each fixed site. One subsequence works for the entire countable family. □
+
+§ 25   V ENTROPY COST   /   The constraint is the scarce resource
+
+How surprising would this history be in a stationary world? That depends on the ensemble, on which dates can be inspected and on how the test is implemented.
+
+At a fixed date and $N$ cells the full cell dimension is eight. The agreement subspace has dimension two per cell. Under the normalized identity the probability of passing all the tests is exactly
+
+    (2/8)^N=2^{-2N}.
+
+Any state supported in the code has entropy at most $N$ bits on those cells, against a maximum of $3N$. Arbitrary logical entanglement does not remove this cost. With a fixed total primary occupation of $N$ in an $N$-cell box the fraction is $1/\binom{2N}N$, with the same exponential rate. A classical choice among $M$ candidate tests costs at most a factor $M$ in a union bound when the alternatives are jointly defined. A continuum of noncommuting tests has no such automatic interpretation.
+
+A different soft criterion
+
+In the free primary model without backups, fix arbitrary signs $\sigma_i$ and demand $\br{\sigma_i X_i(t_i)}\ge\eta$, $0<\eta<1$ on $N$ consecutive sites. Among all dates and all states, the smallest relative entropy against the normalized trace on the involved modes is, in nats,
+
+    N d(\eta)=2N[\ln2-h((1+\eta)/2)] ,
+
+where $h$ is binary entropy with natural logs. For $N\ge4$ every minimizer uses a common date. This is a selection principle for a finite set of tests. Near-optimal entropy density alone need not enforce equality of dates.
+
+§ 26   V VARIATIONAL PRINCIPLE   /   Why the least expensive dates agree
+
+Let $G$ be the Gram matrix of the $N$ tested moving orbitals. Write $Y=\sum_i\sigma_i X_i(t_i)$. Its single-particle spectrum in the stationary and moving sectors consists of $\pm\sqrt{\lambda_j(G)}$ with zeros as needed, by the singular value decomposition. Hence for normalized trace $\omega$,
+
+    \ln\omega(e^{\beta Y})=\Tr f_\beta(G),\qquad f_\beta(v)=2\ln\cosh(\beta\sqrt v/2).
+
+Use any finite mode space containing the tested modes. Positive relative entropy against the Gibbs tilt yields
+
+    D(\rho\Vert\omega)\ge N\beta\eta-\Tr f_\beta(G) \ge N(\beta\eta-f_\beta(1)).
+
+The last inequality is strict unless $G=I$, by strict concavity for $\beta>0$ and $\Tr G=N$. Indeed $\tanh x/x$ decreases on the positive axis. Optimize with $\beta=2\operatorname{atanh}\eta$. At equality the Gibbs tilt is unique for the chosen tests. It independently occupies the two ports at the common date with probabilities $(1\pm\sigma_i\eta)/2$, leaving unused modes tracial. Orthogonality forces a common date by pages 7–8.
+
+A quantitative penalty
+
+For any disjoint tested pairs of absolute overlaps $r_i$, the excess above $N d(\eta)$ is at least
+
+    \sum_i [2f_\beta(1)-f_\beta(1+r_i)-f_\beta(1-r_i)] .
+
+Indeed pinching into the pairs and singletons averages unitary conjugations, increasing the trace of the concave function. Each nonzero overlap costs something. The cost vanishes again for very remote dates as their orbitals cease to overlap. The maximum-entropy principle is an extra assumption for soft records.
+
+§ 27   V OPTIMAL DRIFT   /   An exact accuracy versus slope curve
+
+For the free primary task the tilted orbitals actually attain the largest possible uniform signed contrast for a prescribed linear slope $2g t_j=\alpha j$, $|\alpha|<1$.
+
+Left, the highest free primary contrast at each slope. Right, the actual four-cell signal at a fixed date for a small nonzero slope. The same current values apply after dressing with backups.
+
+Proof. On $N$ sites the maximum expectation of $Y$ is $\Tr\sqrt G$, obtained by filling its positive single-particle modes. The tested orbitals have Fourier functions $e^{-ij\phi(k)}$. Their Gram matrix is Toeplitz with symbol $q(\theta)=1/\phi'(\phi^{-1}(\theta))$. Thus
+
+    \lim_{N\to\infty}N^{-1}\Tr\sqrt{G} =\int\sqrt{q(\theta)} \frac{\dd\theta}{2\pi}=\eta_*(\alpha).
+
+To verify the limit, first take a trigonometric polynomial symbol and a polynomial function of the matrix. The diagonal entries of each fixed power away from the ends equal the constant coefficient of the symbol power. The boundary fraction tends to zero. Approximate the continuous symbol uniformly and then approximate the square root on a common spectral interval. This proves the upper bound. The orthonormal basis on page 23 attains it at every site, inserting the chosen sign on each moving orbital. □
+
+§ 28   VI READING COST   /   How much chain must one see?
+
+A four-cell mean is measurable by repetition. A single late-time sample poses a different question. How large a contiguous region lets one reader determine the branch?
+
+Consider the free primary model at the common date with independent occupations $(1\pm\sigma_j\eta)/2$, fixed $0<\eta\le1$. The word $\sigma$ is arbitrary. Give the reader the magnitude $u=|z|$ and equal prior probabilities for the two signs, and $L$ consecutive cells at a single instant. Allow joint measurements in that interval.
+
+Theorem 4. Two reading scales. As $u\to\infty$, with the word known the error tends to $1/2$ below scale $u^{1/2}$ and can tend to zero above it. With no word and a uniform guarantee over words the corresponding scale is $u^{2/3}$. Below and above mean ratios tending to zero and infinity. No claim at constant ratio is required.
+
+Lower bound with the word
+
+Let $B$ be the $L$-by-$L$ restriction of the positive-time propagator and $D_\sigma$ the word sign matrix. The interval covariance is
+
+    C_+=\tfrac12\begin{pmatrix} I&\eta D_\sigma B^\dagger\\ \eta B D_\sigma&I \end{pmatrix},\qquad C_-=\overline{C_+}.
+
+The relative entropy in bits to the tracial state is at most $2\eta^2\|B\|_{\HS}^2$ by $1-h_2((1+r)/2)\le r^2$, from the positive power series with coefficients summing to one. Uniformly for $L=o(u)$, the entries of $B$ are $O(u^{-1/2})$. This follows from the two nondegenerate stationary points described on page 31. Below the stated scale both states converge to trace in trace distance by Pinsker's inequality. No measurement distinguishes them reliably.
+
+§ 29   VI READING COST   /   Why removing the dictionary costs more
+
+For a lower bound on worst-case error, average over independent fair word signs. This average is precisely dephasing of the stationary occupations in the interval, since changing a word sign acts on that stationary mode only. Equivalently we receive fair signs $d_i=2n_{a_i}-1$ and a conditional moving gas with covariance
+
+    K_+(d)=\tfrac12(I-\eta^2 B D_d B^\dagger), \qquad K_-(d)=\overline{K_+(d)} .
+
+To see this, measure the stationary occupations before free propagation. Locally the moving occupation conditioned on $d_i$ is $(1-\eta^2d_i)/2$ by the two-mode determinant. Outside the measured interval it is $1/2$ after tracing unobserved stationary modes. Propagation and restriction give the formula. This conditional experiment is available even for a fixed unknown word.
+
+Write $b_i$ for the columns of $B$ and $w_i=\|b_i\|^2$. The entropy deficit of the averaged state is bounded by
+
+    \eta^4\E\|B D_d B^\dagger\|_{\HS}^2 =\eta^4\sum_i w_i^2=O(L^3/u^2).
+
+Below scale $u^{2/3}$ the two averaged states therefore converge to trace. This proves the minimax lower bound.
+
+The physical distinction
+
+Knowing the sign at each site lets a reader use a coherence directly. Averaging over that sign removes the coherence. The surviving signal uses a product of two propagation amplitudes tied to the same stationary occupation. Its loss of strength changes the exponent of the required reading length.
+
+§ 30   VI ANALYSIS   /   A uniform oscillatory estimate
+
+It suffices for the upper bounds to take $\sqrt u\ll L\ll u^{3/4}$, discarding cells if necessary. Uniformly over columns,
+
+    w_i\sim L/(\pi u),\qquad |b_i^{\mathsf T} b_i|=o(L/u).
+
+Here $\mathsf T$ has no conjugation. For $|k|\le L$, stationary phase in the Fourier integral for $J_k$ gives
+
+    J_k(u)=\sqrt{\frac{2}{\pi u}}\left[ \cos\!\left(u-\frac{k\pi}2-\frac{\pi}4+\frac{k^2}{2u}\right) +O\!\left(\frac1u+\frac{L^2}{u^2}+\frac{L^4}{u^3}\right)\right].
+
+Indeed the phase $\sin\theta-(k/u)\theta$ has two critical points at $\pm\arccos(k/u)$ with curvature bounded away from zero for $|k|/u\le1/2$. The usual stationary-phase remainder is uniform on this compact parameter interval by taking separate smooth neighborhoods and integrating by parts outside them. Expand the phase value $\sqrt{u^2-k^2}-k\arccos(k/u)$ and its amplitude. The same estimate before expansion gives the entry bound used on page 29.
+
+Now sum $J_k^2$ over the $L$ consecutive offsets of a column. The alternating quadratic oscillation sums to $O(1+L^2/u)$ by pairing terms and bounding first differences. In $\sum(-1)^kJ_k^2$ the nonalternating quadratic oscillation sums to $O(\sqrt u+L^2/u)$ by comparison with the integral. The integral is $O(\sqrt u)$ by scaling and integration by parts past unit argument. Both errors are $o(L)$ before the common factor $1/u$. This proves both estimates.
+
+§ 31   VI OPTIMAL TEST   /   A reader attaining both scales
+
+Given the relevant covariance pair $C_+,C_-$, measure the number observable with one-body matrix $\Delta=C_+-C_-$. Its means are $\pm\Tr(\Delta^2)/2$ by complex conjugation. Its variance under either state is $\Tr[C\Delta(I-C)\Delta]\le\Tr\Delta^2$ by Wick's rule. The sign error is at most $4/\Tr\Delta^2$ when the denominator is positive.
+
+For the known word, $\Tr\Delta^2=\eta^2\|B-\bar B\|_{\HS}^2/2\sim\eta^2 L^2/(\pi u)$ by page 31. This diverges above the first scale.
+
+For the unknown word measure $d$ first. Use $K_\pm(d)$ for the two covariances. Define $M_i=b_i b_i^\dagger-\bar b_i b_i^{\mathsf T}$, and let $G$ be their real Hilbert--Schmidt Gram matrix. Then
+
+    \Tr\Delta^2=\tfrac{\eta^4}4 d^{\mathsf T}Gd,\qquad \Tr G=2\sum_i(w_i^2-|b_i^{\mathsf T} b_i|^2) \sim\frac{2L^3}{\pi^2u^2}.
+
+For real $c$, $\|B D_c B^\dagger\|_{\HS}\le\|D_c B^\dagger\|_{\HS}$, so $\|G\|\le4\max_i w_i$. Independent fair signs give mean $\Tr G$ and variance at most $2\|G\|\Tr G$ for the quadratic form. It diverges in probability above the second scale. Applying the conditional error bound truncated at one proves Theorem 4. □
+
+The unknown-word test also supplies an upper bound on the full coded chain at $\eta=1$. Each moving bilinear in the test can be dressed by the product of swaps between its two sites, entirely inside the interval. The stationary signs are unchanged. The free lower bound need not hold with access to the extra backups.
+
+§ 32   VII SOFT RECORDS   /   The full model with imperfect records
+
+Can the least costly date be forced when a record is defined only by agreement with its backup? The moving swap makes the tests interacting. There is still an exact entropy bound.
+
+Theorem 5. No specified answers. On $N\ge4$ consecutive cells allow individual dates and require
+
+    \br{A_i(t_i)}\ge\eta,\qquad A_i=X_i Z_i, 0<\eta<1 .
+
+Minimize relative entropy to the normalized trace over states and dates. The minimum in nats is precisely
+
+    2N[\ln2-h((1+\eta)/2)].
+
+All minimizing dates coincide. At that date the minimizing state is the product of the local Gibbs tilts of agreement, tracial outside the selected cells. No answer string is fixed or optimized.
+
+Meaning of the optimization
+
+This is a finite family of demands in the infinite chain. Use the supremum of finite-box relative entropies as cost. Relative entropy is invariant under the dynamics here. For example its variational expression is the supremum of $\br{B}-\ln\omega(e^B)$ over self-adjoint local $B$ for normalized trace $\omega$. This follows from the finite-dimensional variational formula and remains unchanged on taking the norm closure. The dynamics preserve that closure and the trace.
+
+The result selects the state losing the least entropy compatible with these tests. It says nothing about convergence to that state under the Hamiltonian. For a uniform population take the local limit of the finite minimizers at a fixed common date. We do not deduce global coincidence from equality of entropy densities.
+
+§ 33   VII SOFT RECORDS   /   An exact bound on the partition function
+
+Use occupation qubits in cell order $a_i,b_i$ and Pauli matrices $\sigma^x,\sigma^y,\sigma^z$. Then
+
+    A_i=(P_i+R_i)/2, P_i=\sigma^x_{a_i}\sigma^x_{b_i}Z_i, R_i=\sigma^y_{a_i}\sigma^y_{b_i}Z_i .
+
+These two involutions commute at their own site. Although individual components may change particle number, their sum conserves it. Set $Y=\sum_i A_i(t_i)$.
+
+Trace bound. For positive $\beta$,
+
+    \omega(e^{\beta Y})\le\cosh(\beta/2)^{2N}.
+
+Proof. In finite open boxes apply $V$ and reorder fermions with all stationary modes before all moving modes. Each component now has a stationary factor proportional to $\sigma^x_{a_i}\mathcal P_a$ or $\sigma^y_{a_i}\mathcal P_a$, where $\mathcal P_a=\prod_j \sigma^z_{a_j}$. Indeed reordering a simultaneous flip adds the stationary string strictly to its right and moving string strictly to its left. $V$ adds both strings through $i$ from the left. Combining the stationary strings gives the stated total parity. Free evolution leaves this factor alone.
+
+A word in these $2N$ components has zero trace unless every component occurs an even number of times. Odd length leaves an odd number of stationary flips. At even length move all global parities together, after which both Pauli counts at every stationary site must be even. This remains true in the local limit.
+
+Every remaining word is unitary and has real part of normalized trace at most one. The exponential series with positive coefficients is therefore bounded by the same expansion for $2N$ independent fair signs. This proves the trace bound. □
+
+§ 34   VII SOFT RECORDS   /   The equality case chooses the date
+
+If the trace bound is saturated at any positive $\beta$, every allowed word must have real trace one. In particular $B C B C$ does, for every two evolved involutions $B,C$ in the list. Since
+
+    \omega([B,C]^\dagger[B,C])=2-2\operatorname{Re}\omega(BCBC),
+
+all of them commute in the tracial representation. In particular so do their site products $P_i(t_i) R_i(t_i)$.
+
+Before evolution $P_i R_i=-\sigma^z_{a_i}\sigma^z_{b_i}$. In the free calculation its moving factor becomes $1-2n(f_i)$. The stationary signs commute with these factors and are unitary. Thus the corresponding moving number operators at different sites commute. One can take the normalized squared commutator in boxes before passing to the limit. It is computed on at most two moving orbitals, where the trace is faithful.
+
+Two rank-one orbital numbers commute only for parallel or orthogonal vectors, as can be seen on the one-particle sector. Parallelism is impossible for distinct sites, since their Fourier phases differ by a nonconstant linear plus cosine phase. Consequently the six zero constraints on page 7 apply again.
+
+Attainment
+
+The relative entropy inequality on page 27 now gives the stated cost at $\beta=2\operatorname{atanh}\eta$. At a common date the involutions all commute and the trace bound is exact. The local density matrix is
+
+    \rho_i=\tfrac18(I+\eta P_i)(I+\eta R_i).
+
+It has $\br{A_i}=\eta$. Equality forces precisely the product tilt on the selected cells with tracial exterior, by the finite variational identity on every larger box at this date. This proves Theorem 5. □
+
+§ 35   VII SOFT RECORDS   /   The imperfect population has a local arrow
+
+In the homogeneous limit of these optimizing states,
+
+    \boxed{\ \br{A_x(t)}=\eta e^{-s^2},\qquad \br{O_x(t)}=\eta^2\mu(z).\ }
+
+Proof. In the expectation of $P_x(t)$ expand the initial density using the two factors per site. The stationary trace rule on page 34 leaves just the term $\eta P_x$. The same holds for $R_x(t)$ and $\eta R_x$. Thus the mean of $A_x(t)$ is exactly $\eta$ times its value at $\eta=1$, already proved. The finite-box identities pass to the local limit.
+
+For the current condition first on the stationary occupations. Their signs $d_i$ are independent fair signs. The moving gas is then diagonal with occupations $(1-\eta^2d_i)/2$ and the backups are tracial, since $P_i R_i=-\sigma^z_{a_i}\sigma^z_{b_i}$. This conditioning is legitimate for $O_x$, which commutes with the stationary occupations. The gauge is trivial on this conditioned density matrix. The current calculation therefore acquires the factor $\eta^2$. □
+
+Physical consequence
+
+Every nonzero contrast suffices under the variational assumption. The disjoint test on page 19 has error bounded by
+
+    \exp\left[-\frac{m\eta^4\mu(z)^2}{4(3+32\eta^4)}\right]
+
+by the same proof, since its conditional mean is scaled by $\eta^2$. No common answer or preferred time sign entered the optimization.
+
+This result coexists with the tilted counterexample. A small local error allowance by itself leaves room for different dates. The variational condition rules them out by penalizing noncommutation. We have not established the full spectral ordering of every spatial cut for these imperfect states.
+
+§ 36   VII LOCAL FACTOR   /   One physical qubit in each cell
+
+One can isolate a fixed two-level subsystem with strictly increasing von Neumann entropy, even for unbiased records. No coin is needed for an invalid primary.
+
+Let $B=X_x^2$ project onto valid occupations, $Z_a=1-2n_{a_x}$. Suppress $x$. Define
+
+    \bar X=A+(1-B)F,\qquad \bar Z=B Z_a+(1-B)Z,\qquad \bar Y=i\bar X\bar Z .
+
+These are particle-number conserving Pauli operators. In each occupation block the first two are anticommuting involutions. They define a fixed qubit tensor factor in the eight-dimensional cell. When the primary is valid, $\bar X$ reads agreement. In the invalid sector it tests the backup in the swap basis.
+
+Theorem 6. For every exact history and for the homogeneous soft optimum, this qubit has entropy in bits
+
+    S_{\rm local}(s)=h_2((1+\eta e^{-s^2})/2)
+
+with $\eta=1$ in the exact case. It increases strictly for $s>0$.
+
+Proof. For exact records, conjugate by $V,L$. The valid part of $\bar Z$ has zero mean by simultaneous particle-hole complement of both modes. Explicitly the free state has equal probabilities of the two single occupations. The valid part of $\bar Y$ reduces to $i X_x Z_a(-1)^{Q_x}$. Its expectation vanishes by complex conjugation followed by staggering both modes on alternating sites. This antiunitary preserves the free evolved state and negates that operator.
+
+In the invalid part the extra $F$ acquires the factor $-Z_a$, so its mean vanishes by equality of the probabilities of zero and double occupation. The remaining two invalid components require accounting for prefix parity.
+
+§ 37   VII LOCAL FACTOR   /   Why the other components vanish
+
+Write $E_x=(-1)^{Q_x}$. Since $E_x/E_{x-1}=(-1)^{N_x-1}=2B-1$ on the occupation basis, the transformed invalid term of $\bar Z$ contains
+
+    (1-B)E_x=(E_x-E_{x-1})/2.
+
+Its mean vanishes because the two cuts have identical parity expectations. For $\bar Y$ the free factor is proportional to $Z_a(1-B)E_x$. It is odd under simultaneous particle-hole complement. The free Slater state is invariant under $b_j\mapsto(-1)^j b_j^\dagger$, $a_j\mapsto-(-1)^j a_j^\dagger$, since both the initial state and the free Hamiltonian are invariant. All statements hold regardless of the logical state.
+
+For the imperfect product tilt the valid $\bar Z$ has zero mean by the conditional occupation law on page 36. The valid $\bar Y$ changes sign under complex conjugation followed by multiplying both modes on alternating sites by $-1$. This antiunitary leaves the evolved state invariant because the staggering sends $H$ to $-H$ and preserves the real initial tilt.
+
+In the gauge picture the initial tilt contains only diagonal backup operators. The invalid terms with $F$ or $iFZ$ thus have zero mean even after evolution. For the invalid $Z$ term, first dephase stationary occupations, which commute with this test at all times. This leaves tracial independent backups as on page 36, giving zero. Thus the sole nonzero Bloch component is $\br{\bar X}=\br A$, proving the entropy formula. □
+
+The factor is fixed by a particular completion of the comparison on invalid inputs. It is a local physical subsystem throughout the motion. Other factorizations can behave differently. Entropy of the entire cell need not obey this formula.
+
+§ 38   VII EXTENSIVE GROWTH   /   A lower bound for imperfect spatial records
+
+The local qubit saturates. What keeps growing? At any fixed nonzero optimum contrast the mutual information between the two halves must grow at least linearly at large age.
+
+Use the soft product tilt and let $P$ denote the left half. Measure all stationary occupations on the left. On the right, moving number bilinears can be read with the swaps on the intervening bonds. Indeed conjugation by $V$ maps these physical operators to ordinary bilinears on the right. This relabeling can also be performed using only the right half by using prefixes starting at its first site. The omitted left factor cancels on every bilinear.
+
+Conditionally the right gas has covariance
+
+    C_d=\tfrac12(I-\eta^2 B D_d B^\dagger),\qquad B=(I-P)U P .
+
+This follows by first dephasing all stationary occupations, permissible for these observables, and averaging the unobserved right signs before evolution. Without the left outcomes the gas is tracial. By data processing and the entropy deficit of the conditional gas, in bits,
+
+    I(L:R)\ge\frac{\eta^4}{2\ln 2}\E\Tr[(B D_d B^\dagger)^2] =\frac{\eta^4}{2\ln 2}\sum_{j\le x}\|B e_j\|^4.
+
+Here $1-h_2((1+r)/2)\ge r^2/(2\ln2)$. Use finite boxes first and then the limit, or the supremum of finite-region mutual informations, truncating both regions at fixed time.
+
+For $u=|z|$ the squared column norms sum to $F(u)\sim u/\pi$. Terms beyond the first $\lceil6u\rceil$ columns have exponentially small total by the path estimate. Cauchy--Schwarz yields
+
+    \liminf_{u\to\infty}\frac{I(L:R)}{u} \ge\frac{\eta^4}{12\pi^2\ln2}.
+
+This lower bound permits fluctuations. The strictly monotone result for imperfect optimal records applies to the local factor on page 37.
+
+§ 39   VII EQUILIBRIUM COST   /   How many states can meet the demand?
+
+The minimum entropy cost has a direct counting interpretation. It gives a selection result with a declared equilibrium prior and an explicit test.
+
+Take $N\ge4$ consecutive sites, a finite menu of possible dates shared by all sites, and $m$ independent replicas of the chain. Choose a date assignment uniformly before the test. In a large finite open box consider the largest subspace on which every unit vector has mean agreement at least $\eta$ at each assigned site, averaged over the replicas. Write $f$ for its fractional dimension. The normalized trace accepts its projector with probability $f$. This is one collective test per assignment.
+
+Let $\beta=2\operatorname{atanh}\eta$. The normalized projector on this subspace has relative entropy $-\ln f$. Applying the variational bound to the sum of $Y$ over replicas gives
+
+    f\le \exp[-m(N d(\eta)+\delta)],\qquad \delta=2N\ln\cosh(\beta/2)-\ln\omega(e^{\beta Y}).
+
+For every nonconstant assignment the limiting $\delta$ is positive by Theorem 5. Finiteness of the menu gives a uniform positive gap on all nonconstant assignments in sufficiently large boxes, with the tested sites far from the ends.
+
+For a common date take joint eigenspaces of the commuting components $P_i,R_i$. Require exactly $k=\lceil m(1+\eta)/2\rceil$ positive outcomes among the replicas for each component. Their tracial sign law is independent and fair. The fractional dimension is
+
+    [2^{-m}\tbinom{m}{k}]^{2N} =\exp[-m N d(\eta)-O(N\ln m)] .
+
+Thus at fixed $N$ the conditional probability of unequal dates falls exponentially with $m$. This test prescribes a menu and optimally chosen projectors. It does not assign joint probabilities to measurements at incompatible dates, or derive an internal mechanism for postselection.
+
+§ 40   VIII SECOND MODEL   /   Can equilibrium select agreement?
+
+The following independent construction starts at the uniform trace. Its two possible dates are supplied. A condition at either end creates a collective preference without favoring either sign.
+
+On a connected regular graph put $N$ modules per edge and $m=dN$ slots per observer of degree $d$. Each slot contains a record in a reading well or a reserve. At either end of a given interval require at least $75%$ of that observer's records to be in the reading well. Each observer chooses separately.
+
+In a module, two uniformly distributed selector shares jointly choose an involution on the two signs of availability. With multiplicities $4,3,1$ out of eight it acts as identity, negative swap or swap. The static interaction $gF$ implements the selected involution $F$ after $T=\pi/(2g)$, up to phase. At $2T$ it returns. Labels remain local. The endpoint tests commute after evolution back to one date.
+
+At the same end the two availability signs are independent. Across different ends their correlation is $-1/4$. The exponential moment for a pair tilted toward high availability loses a factor $1-(1/4)(1/2)^2=15/16$ on a disagreeing edge per module. The binomial threshold estimate and spanning-tree count in Fluctuations.md give
+
+    \mathbb{P}(\text{mixed choice}\mid\text{all qualify}) \le 2[(1+w)^{n-1}-1], w=(m+1)^2(15/16)^N.
+
+For fixed bounded degree and $N\gg\ln n$ the two common choices dominate equally. For $N\ll\ln n$ the probability that any common choice works tends to zero. Unlike exact synchrony, this is a statement about conditional typicality.
+
+§ 41   VIII SECOND MODEL   /   The entropy of a whole observer
+
+Condition on the common qualifying end and measure elapsed duration $r$ away from it. Each observer includes all its reserves and selectors. The limiting single-slot reading probability is
+
+    p_r=0.75-0.1875\sin^2(gr),\qquad 0\le r\le T.
+
+The gain in the entropy per slot of the full observer is $h_2(p_r)-h_2(0.75)+o(1)$. It reaches $0.17742128\ldots$ bits, with a strictly increasing limiting profile. The sum of the marginal gains under common-end conditioning equals the new inter-observer total correlation. Global entropy is conserved.
+
+A different Hamiltonian from the primary chain. The full recurrent cycle shows exactly where the finite-duration statement ends. The marked interval is measured from a qualifying endpoint.
+
+The entropy estimate compares a threshold-conditioned string to independent slots with reading probability $3/4$. Their relative entropy is at most $\log_2(m+1)$ per site. Only the neighboring stars affect the local law. Data processing then gives the limiting density, with details in the supplement.
+
+The event costs $1-h_2(3/4)=0.18872188\ldots$ bits per slot in equilibrium surprisal. Interchanging the two swap multiplicities preserves each observer's unconditioned two-date law but favors opposite choices on a fixed bipartite graph. Equal multiplicities give independent choices in the fixed-graph limit. The cross-observer law matters.
+
+§ 42   VIII OTHER MECHANISMS   /   What sustains a current?
+
+Two thermal streams
+
+The construction in Autonomous.md uses a sorted spatial step of two packet species with different Gibbs occupations $a>b$. Allowed nearest-neighbor exchanges conserve the internal energy. At one contact a real rotation exchanges an excitation with probability $p$. Undoing a crossing undoes the rotation. For $u=2g|t|$, the expected net count across the central cut is the same $F(u)$ as on page 16. The colder inventory gains
+
+    E p(a-b) F(u).
+
+Hence its long-time outward heat rate tends to $2gEp(a-b)/\pi$. The proof tracks packet order through coherent superpositions. For every cut the derivative of the spatial entropy imbalance has the same sign as the bare energy flux. In the ballistic interior, groups of 256 disjoint bonds give a current-sign error bound below $1.10\times10^{-12}$ for $u\ge8$ when that many bonds fit.
+
+There is a genuine resource change here. The sorted interface and infinite thermal supplies replace a finite local energy imbalance. The two long-time stationary current states are reverses. Their equal mixture has zero mean current and persistent agreement in distant blocks.
+
+Answers that need a second witness
+
+Witness.md gives a finite-system capacity inequality for stations that exchange independently variable answers. Missing answers must fit into the slack and decoding uncertainty of their causal neighborhoods. Its separate reversible example uses reciprocal panels and one backup per matched site. With 100 stations, binary answers, four symbols per link and four replicas, the conditional probability of a mixed or ambiguous orientation is below $0.001512$. The event itself costs about 399 bits. Both examples have explicit reverse evolutions.
+
+§ 43   IX SCOPE   /   What has actually been forced?
+
+A symmetry of the law can forbid a preferred sign while permitting every local reader to agree. These statements constrain different statistics.
+
+Let $\Theta$ be reversal, and suppose an ensemble and a qualifying event are invariant under $\Theta$. For any integrable odd observable $J$, changing variables gives $\E[J\mid{\rm qualifies}]=0$. This leaves $\E[J_x J_y\mid{\rm qualifies}]$ unrestricted by that argument. The disjoint-reader bound makes the distinction concrete.
+
+Which part of the result is new to this construction?
+
+Readability somewhere forces a common date here because each local comparison requires coherence between two modes, while shared mobile orbitals forbid that coherence. The same hopping amplitudes then determine the ordering of the entanglement spectra. Local loss of agreement, read as a signed rate, reveals that order. Preexisting logical entanglement is allowed and unnecessary.
+
+Earlier work on successors asked how far a fixed archive could fund another generation. Here the question is whether different portions of an archive can attain local readability at different dates. The two Hamiltonians differ. A successor from the earlier construction has yet to be shown to satisfy this test.
+
+Which part is still missing?
+
+A station here is a physical record with two readouts. No stabilizing metabolism, perception or autonomous construction of the measuring apparatus is derived. The proof supplies a lattice, a Hamiltonian, a basis for local comparison, a time parameter and an exceptionally restrictive service condition. Equilibrium overwhelmingly fails that condition. No part of the argument infers a unique earlier cause from a present agreement.
+
+A sharp next target is a local repair interaction that suppresses the accumulated drift of page 23 at fixed positive error. A satisfactory result would bound drift uniformly in distance or exhibit an ordered phase in which a macroscopic fraction of readers agree. A local overlap bound alone cannot do this.
+
+§ 44   IX SOURCES   /   Sources and reproducibility
+
+Analytic ingredients
+
+NIST Digital Library of Mathematical Functions, \S10.17 gives fixed-order large-argument asymptotics, including derivatives. The zero bands on page 8 use those asymptotics to set the phase at infinity.
+
+H. Moriya, R. Nagao and T. Sasamoto (2019), Exact large deviation function of spin current for the one dimensional XX spin chain with domain wall initial condition. See also O. Gamayun, O. Lychkovskiy and J.-S. Caux (2020), Fredholm determinants, full counting statistics and Loschmidt echo for domain wall profiles in one-dimensional free fermionic chains, particularly Appendix A. These are precedents for the discrete and continuous Bessel kernel method.
+
+J.-M. Stéphan (2017), Return probability after a quench from a domain wall initial state in the spin-1/2 XXZ chain. Gaussian return laws in this setting predate the present calculation. The free-fermion kernels and determinant technology are established tools. No literature priority is claimed.
+
+Reproduction guide
+
+The archive contains the complete source, figures, the offline lab and three independent supplements. Run python run.py for numerical checks. Use --full for Lean and Chromium as well. The finite tests include full-space evolution on four cells, entangled records, direct spatial entropy differences, an independent quadrature of the continuous kernel, and the drifting history. See the README for dependencies.
+
+These are written mathematical arguments with finite numerical checks. The Lean file covers a discrete arithmetic implication only. The analytic physics results await independent review. No computation here certifies a cosmological law.

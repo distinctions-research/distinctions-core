@@ -1,0 +1,2710 @@
+file	declaration	dependencies
+Absence.lean	Absence.count_threshold	none
+Absence.lean	Absence.coverage	Quot.sound, propext
+Absence.lean	Absence.exact_gap	none
+Absence.lean	Absence.fixed_balance	Quot.sound, propext
+Absence.lean	Absence.fixed_bound	Quot.sound, propext
+Absence.lean	Absence.gap_bounds	none
+Absence.lean	Absence.menu_strict	Quot.sound, propext
+Absence.lean	Absence.menu_weight	Quot.sound, propext
+Absence.lean	Absence.moving_bound	Quot.sound, propext
+Absence.lean	Absence.orderAAB	propext
+Absence.lean	Absence.orderABA	propext
+Absence.lean	Absence.order_visible	Quot.sound, propext
+Absence.lean	Absence.quiet_geometric	Quot.sound, propext
+Absence.lean	Absence.quiet_residual	Quot.sound, propext
+Absence.lean	Absence.straight_branch	Quot.sound, propext
+Absence.lean	Absence.sum_scaled	propext
+Absence.lean	Absence.two_readouts	none
+Absence.lean	CyclicCrossing.exclusion_and_repreparation	propext
+Absence.lean	CyclicCrossing.no_removal	Quot.sound, propext
+Absence.lean	CyclicCrossing.reflection_involutive	propext
+Absence.lean	CyclicCrossing.short_horizon	propext
+Absence.lean	CyclicCrossing.single_reflection	propext
+Absence.lean	CyclicCrossing.two_hits_force_all_addresses	propext
+Absence.lean	EvolvingChannels.collision_twice	none
+Absence.lean	EvolvingChannels.predicted_mark	none
+Absence.lean	EvolvingChannels.single_twice	none
+Absence.lean	Vacancy.both_flipped	none
+Absence.lean	Vacancy.bow_contrast	none
+Absence.lean	Vacancy.centered_sixth	none
+Absence.lean	Vacancy.centered_zero	none
+Absence.lean	Vacancy.chain_contrast	Quot.sound, propext
+Absence.lean	Vacancy.early	none
+Absence.lean	Vacancy.equality_contacts	Classical.choice, Quot.sound, propext
+Absence.lean	Vacancy.global_flip	propext
+Absence.lean	Vacancy.invert	none
+Absence.lean	Vacancy.links_rebuild	propext
+Absence.lean	Vacancy.paired_trials	Quot.sound, propext
+Absence.lean	Vacancy.rebuild_links	propext
+Absence.lean	Vacancy.sign_class	propext
+Absence.lean	Vacancy.six_contacts	Quot.sound, propext
+Absence.lean	Vacancy.sixth_value	none
+ActionCost.lean	ActionCost.across	Classical.choice, Quot.sound, propext
+ActionCost.lean	ActionCost.alternate	propext
+ActionCost.lean	ActionCost.edit_index	Quot.sound, propext
+ActionCost.lean	ActionCost.no_protected_sign	Quot.sound, propext
+ActionCost.lean	ActionCost.obstruction	none
+ActionCost.lean	ActionCost.reverse	Classical.choice, Quot.sound, propext
+ActionCost.lean	ActionCost.same_index	Quot.sound, propext
+ActionCost.lean	ActionCost.walk	propext
+ActiveProbe.lean	ProbeSharp.adaptive_live	Classical.choice, Quot.sound, propext
+ActiveProbe.lean	ProbeSharp.agree	propext
+ActiveProbe.lean	ProbeSharp.honest	Classical.choice, Quot.sound, propext
+ActiveProbe.lean	ProbeSharp.legitimate	Classical.choice, Quot.sound, propext
+ActiveProbe.lean	ProbeSharp.parity_law	Classical.choice, Quot.sound, propext
+ActiveProbe.lean	ProbeSharp.working_escape	Classical.choice, Quot.sound, propext
+ArcCount.lean	OrbitSign.equal_on	Quot.sound, propext
+ArcCount.lean	OrbitSign.folded_loss	Classical.choice, Quot.sound, propext
+ArcCount.lean	OrbitSign.near	propext
+ArcCount.lean	OrbitSign.negative_windows	Quot.sound, propext
+ArcCount.lean	OrbitSign.positive_windows	Quot.sound, propext
+ArcCount.lean	OrbitSign.prefix_count	Quot.sound, propext
+ArcCount.lean	OrbitSign.sum4	Quot.sound, propext
+ArcOptimal.lean	ArcOptimal.chord	Quot.sound, propext
+ArcOptimal.lean	ArcOptimal.clustered	Quot.sound, propext
+ArcOptimal.lean	ArcOptimal.gap_sum	Quot.sound, propext
+ArcOptimal.lean	ArcOptimal.kernels	Classical.choice, Quot.sound, propext
+ArcOptimal.lean	ArcOptimal.lower_sum	Quot.sound, propext
+ArcOptimal.lean	ArcOptimal.slopes	Quot.sound, propext
+ArcOptimal.lean	ArcOptimal.upper_sum	Quot.sound, propext
+Archive_Geometry.lean	Archive.cancelMirror	none
+Archive_Geometry.lean	Archive.conservation	none
+Archive_Geometry.lean	Archive.flagTrue	Quot.sound, propext
+Archive_Geometry.lean	Archive.invertServe	propext
+Archive_Geometry.lean	Archive.join	propext
+Archive_Geometry.lean	Archive.lengthOfCover	Classical.choice, Quot.sound, propext
+Archive_Geometry.lean	Archive.noOverflow	propext
+Archive_Geometry.lean	Archive.oneStep	Classical.choice, Quot.sound, propext
+Archive_Geometry.lean	Archive.pack	none
+Archive_Geometry.lean	Archive.pathEnds	propext
+Archive_Geometry.lean	Archive.readCut	propext
+Archive_Geometry.lean	Archive.reattach	none
+Archive_Geometry.lean	Archive.recoverSlow	Quot.sound, propext
+Archive_Geometry.lean	Archive.shockInverse	Quot.sound, propext
+Archive_Geometry.lean	Archive.speed	Quot.sound, propext
+Archive_Geometry.lean	Archive.telescope	none
+Archive_Geometry.lean	Archive.undo	none
+ArrowCurrent.lean	RecordArrow.branch_boundary	Quot.sound, propext
+ArrowCurrent.lean	RecordArrow.identity	Quot.sound, propext
+ArrowCurrent.lean	RecordArrow.positive_current	Quot.sound, propext
+ArrowCurrent.lean	RecordArrow.self_inverse	propext
+ArrowCurrent.lean	RecordArrow.sq_nonneg	Quot.sound, propext
+ArrowCurrent.lean	RecordArrow.sq_zero	propext
+ArrowCurrent.lean	RecordArrow.vanishing	Quot.sound, propext
+ArrowEnergy.lean	ArrowSector.degree_pos	Quot.sound, propext
+ArrowEnergy.lean	ArrowSector.initial_slope	Quot.sound, propext
+ArrowEnergy.lean	ArrowSector.interior_energy	Quot.sound, propext
+ArrowEnergy.lean	ArrowSector.mass_pos	Quot.sound, propext
+ArrowEnergy.lean	ArrowSector.next_energy	Quot.sound, propext
+ArrowEnergy.lean	ArrowSector.second_slope	Quot.sound, propext
+ArrowEnergy.lean	ArrowSector.start_energy	Quot.sound, propext
+ArrowSector.lean	ArrowSector.d_first	Quot.sound, propext
+ArrowSector.lean	ArrowSector.d_next	Quot.sound, propext
+ArrowSector.lean	ArrowSector.doubles	Quot.sound, propext
+ArrowSector.lean	ArrowSector.k_first	Quot.sound, propext
+ArrowSector.lean	ArrowSector.k_later	Quot.sound, propext
+ArrowSector.lean	ArrowSector.k_second	Quot.sound, propext
+ArrowSector.lean	ArrowSector.step	Quot.sound, propext
+ArrowSharp.lean	ArrowSharp.charges	Quot.sound, propext
+ArrowSharp.lean	ArrowSharp.feasible_ratio	Quot.sound, propext
+ArrowSharp.lean	ArrowSharp.geometric_charges	Quot.sound, propext
+ArrowSharp.lean	ArrowSharp.geometric_iff	Quot.sound, propext
+ArrowSharp.lean	ArrowSharp.interval	Classical.choice, Quot.sound, propext
+ArrowSharp.lean	ArrowSharp.min_ratio	Quot.sound, propext
+ArrowSharp.lean	ArrowSharp.row_test	Quot.sound, propext
+ArrowSharp.lean	ArrowSharp.smallest_three	Quot.sound, propext
+ArrowSharp.lean	ArrowSharp.strict_row	Quot.sound, propext
+ArrowSharp.lean	ArrowSharp.taper_shape	Quot.sound, propext
+ArrowSharp.lean	ArrowSharp.three_letters	Classical.choice, Quot.sound, propext
+ArrowSharp.lean	ArrowSharp.two_letters	Classical.choice, Quot.sound, propext
+ArrowSharp.lean	ArrowSharp.witness	Quot.sound, propext
+ArrowStrict.lean	ArrowSector.acceleration_nonneg	Quot.sound, propext
+ArrowStrict.lean	ArrowSector.complex_positive	Quot.sound, propext
+ArrowStrict.lean	ArrowSector.flux_vanish	Quot.sound, propext
+ArrowStrict.lean	ArrowSector.form	Quot.sound, propext
+ArrowStrict.lean	ArrowSector.lag_sum	none
+ArrowStrict.lean	ArrowSector.nonnegative_total	propext
+ArrowStrict.lean	ArrowSector.positive_weight	Quot.sound, propext
+ArrowStrict.lean	ArrowSector.square_nn	Quot.sound, propext
+ArrowStrict.lean	ArrowSector.strictly_positive	Quot.sound, propext
+ArrowStrict.lean	ArrowSector.total_add	Quot.sound, propext
+ArrowStrict.lean	ArrowSector.zero_acceleration	Quot.sound, propext
+ArrowStrict.lean	ArrowSector.zero_forces	Quot.sound, propext
+BackAction.lean	BackAction.fixed	Quot.sound, propext
+BackAction.lean	BackAction.no_defect	Classical.choice, Quot.sound, propext
+BankBound.lean	Collision.Bank.comparison	Classical.choice, Quot.sound, propext
+BankBound.lean	Collision.Bank.same_target	none
+BankBound.lean	Collision.Bank.score_sensitivity	Classical.choice, Quot.sound, propext
+BankBound.lean	Collision.Bank.stationary_floor	Classical.choice, Quot.sound, propext
+BankCycle.lean	Collision.Bank.audit	none
+BankCycle.lean	Collision.Bank.complete	none
+BankCycle.lean	Collision.Bank.odds	none
+BankMean.lean	Collision.Bank.curve	Quot.sound, propext
+BankMean.lean	Collision.Bank.drift_table	Quot.sound, propext
+BankMean.lean	Collision.Bank.threshold	Quot.sound, propext
+BlockReader.lean	BlockReader.affine	Quot.sound, propext
+BlockReader.lean	BlockReader.displacement	Quot.sound, propext
+BlockReader.lean	BlockReader.edge_current	Quot.sound, propext
+BlockReader.lean	BlockReader.first_term	propext
+BlockReader.lean	BlockReader.gap_pos	Quot.sound, propext
+BlockReader.lean	BlockReader.geometric	Quot.sound, propext
+BlockReader.lean	BlockReader.last_term	propext
+BlockReader.lean	BlockReader.mean_sign	Quot.sound, propext
+BlockReader.lean	BlockReader.minus_edge	Quot.sound, propext
+BlockReader.lean	BlockReader.minus_last_pos	Quot.sound, propext
+BlockReader.lean	BlockReader.minus_seam	Quot.sound, propext
+BlockReader.lean	BlockReader.negative_mass	Quot.sound, propext
+BlockReader.lean	BlockReader.normalize	Quot.sound, propext
+BlockReader.lean	BlockReader.normalizer_pos	Quot.sound, propext
+BlockReader.lean	BlockReader.partial_series	Quot.sound, propext
+BlockReader.lean	BlockReader.plus_edge	Quot.sound, propext
+BlockReader.lean	BlockReader.plus_seam	Quot.sound, propext
+BlockReader.lean	BlockReader.positive_mass	Quot.sound, propext
+BlockReader.lean	BlockReader.scale_pos	Quot.sound, propext
+BlockReader.lean	BlockReader.site_pos	Quot.sound, propext
+BlockReader.lean	BlockReader.split_sum	Quot.sound, propext
+BlockReader.lean	BlockReader.stationary	Quot.sound, propext
+BlockReader.lean	BlockReader.term_link	Quot.sound, propext
+BlockReader.lean	BlockReader.two_to_one	Quot.sound, propext
+BlockedFile.lean	BlockedFile.invisible	none
+BlockedFile.lean	BlockedFile.matrix	none
+BlockedFile.lean	BlockedFile.reachable	none
+BoxPacket.lean	Packet.block_sum	Classical.choice, Quot.sound, propext
+BoxPacket.lean	Packet.blocks	Quot.sound, propext
+BoxPacket.lean	Packet.norm_squared	Classical.choice, Quot.sound, propext
+BoxPacket.lean	Packet.outside	Quot.sound, propext
+BoxPacket.lean	Packet.piece	Classical.choice, Quot.sound, propext
+BoxPacket.lean	Packet.second	Quot.sound, propext
+BoxPacket.lean	Packet.support	Quot.sound, propext
+BoxPacket.lean	Packet.telescope	Quot.sound, propext
+BoxPacket.lean	Packet.third	Quot.sound, propext
+Burst_Current.lean	Current.both_read	none
+Burst_Current.lean	Current.closed_count	Quot.sound, propext
+Burst_Current.lean	Current.cost_sum	Quot.sound, propext
+Burst_Current.lean	Current.hit_inverse	none
+Burst_Current.lean	Current.insert	none
+Burst_Current.lean	Current.meet_reverse	none
+Burst_Current.lean	Current.mismatch	none
+Burst_Current.lean	Current.old_read	none
+Burst_Current.lean	Current.reversed	propext
+Burst_Current.lean	Current.taps_reverse	none
+Burst_Current.lean	Current.truthful	none
+Chronology.lean	Chronology.actual_order	propext
+Chronology.lean	Chronology.affine	propext
+Chronology.lean	Chronology.all_histories	propext
+Chronology.lean	Chronology.append_run	propext
+Chronology.lean	Chronology.eliminate	propext
+Chronology.lean	Chronology.equal_entries	Quot.sound, propext
+Chronology.lean	Chronology.free	propext
+Chronology.lean	Chronology.independent	Quot.sound, propext
+Chronology.lean	Chronology.involution	propext
+Chronology.lean	Chronology.missing_near	propext
+Chronology.lean	Chronology.next_answer	propext
+Chronology.lean	Chronology.order	propext
+Chronology.lean	Chronology.read_by_reverse	propext
+Chronology.lean	Chronology.reconstruct	Quot.sound, propext
+Chronology.lean	Chronology.recover_inputs	propext
+Chronology.lean	Chronology.reverse	propext
+Chronology.lean	Chronology.run_inj	propext
+Chronology.lean	Chronology.swap	propext
+Chronology.lean	Chronology.two	propext
+Clock.lean	Clock.clock_size	Classical.choice, Quot.sound, propext
+Clock.lean	Clock.double	Quot.sound, propext
+Clock.lean	Clock.minimal_dvd	Classical.choice, Quot.sound, propext
+Clock.lean	Clock.multiples	propext
+Clock.lean	Clock.stripOdd	propext
+Clock.lean	Clock.total_dimension	propext
+Collision.lean	Collision.accounting	Quot.sound, propext
+Collision.lean	Collision.all_payloads	propext
+Collision.lean	Collision.append_stock	Quot.sound, propext
+Collision.lean	Collision.conserved	none
+Collision.lean	Collision.inverse	none
+Collision.lean	Collision.invert_at	Quot.sound, propext
+Collision.lean	Collision.recycle	Quot.sound, propext
+Collision.lean	Collision.reverse_run	Quot.sound, propext
+Collision.lean	Collision.reverse_scores	none
+Collision.lean	Collision.second_use	none
+Collision.lean	Collision.symmetries	none
+Collision.lean	Collision.unwind	propext
+Collision.lean	Collision.visible	none
+CommonReader.lean	CommonReader.as_ranked	Classical.choice, Quot.sound, propext
+CommonReader.lean	CommonReader.current_overlap	Classical.choice, Quot.sound, propext
+CommonReader.lean	CommonReader.small_reader	Classical.choice, Quot.sound, propext
+CommonReader.lean	CommonReader.test_floor	Classical.choice, Quot.sound, propext
+Comparison.lean	Mistake.Histories.commute	Quot.sound, propext
+Comparison.lean	Mistake.Histories.comparison	Quot.sound, propext
+Comparison.lean	Mistake.Histories.head	propext
+Comparison.lean	Mistake.Histories.row	Quot.sound, propext
+Comparison.lean	Mistake.Histories.symmetric	Quot.sound, propext
+Comparison.lean	Mistake.Histories.tail	none
+Comparison.lean	Mistake.Rule.base_row	Quot.sound, propext
+Comparison.lean	Mistake.Rule.generator_unique	propext
+Comparison.lean	Mistake.Rule.root_table	Quot.sound, propext
+CompletionGate.lean	Completion.armed	Quot.sound, propext
+CompletionGate.lean	Completion.idle	propext
+CompletionGate.lean	Completion.result	Quot.sound, propext
+CompletionGate.lean	Completion.rev	none
+CompletionGate.lean	Completion.support	Classical.choice, Quot.sound, propext
+CompletionGate.lean	Completion.telescopes	none
+CompletionGate.lean	Completion.valid	Classical.choice, Quot.sound, propext
+Components.lean	RepairHistory.correlation	Classical.choice, Quot.sound, propext
+Components.lean	RepairHistory.equal_unequal	Classical.choice, Quot.sound, propext
+Components.lean	RepairHistory.fixed_at	Quot.sound, propext
+Components.lean	RepairHistory.free_bit	Classical.choice, Quot.sound, propext
+Components.lean	RepairHistory.free_flip	Classical.choice, Quot.sound, propext
+Components.lean	RepairHistory.multiplicity	Classical.choice, Quot.sound, propext
+Components.lean	RepairHistory.one_choice	Classical.choice, Quot.sound, propext
+Components.lean	RepairHistory.unmarked_multiplicity	Classical.choice, Quot.sound, propext
+ConeAlgebra.lean	Cone.Scalar.difference	propext
+ConeAlgebra.lean	Cone.Scalar.doubled	none
+ConeAlgebra.lean	Cone.Scalar.selection	propext
+ConeAlgebra.lean	Cone.exact_gap	Quot.sound, propext
+ConeAlgebra.lean	Cone.intModel	Quot.sound, propext
+ConeAlgebra.lean	Cone.resolution	Classical.choice, Quot.sound, propext
+ConeAlgebra.lean	Cone.robust	Classical.choice, Quot.sound, propext
+ConeAlgebra.lean	Cone.sharp	Classical.choice, Quot.sound, propext
+ConeDelivery.lean	Cone.Delivery.diagonal	Quot.sound, propext
+ConeDelivery.lean	Cone.Delivery.from_block	Quot.sound, propext
+ConeDelivery.lean	Cone.Delivery.guaranteed	Quot.sound, propext
+ConeDelivery.lean	Cone.Delivery.monotone	Quot.sound, propext
+ConeDelivery.lean	Cone.Delivery.nonneg	propext
+ConeDelivery.lean	Cone.Delivery.one_le	Quot.sound, propext
+ConeDelivery.lean	Cone.Delivery.price	Quot.sound, propext
+ConeDelivery.lean	Cone.Delivery.select	Classical.choice, Quot.sound, propext
+ConeDelivery.lean	Cone.Delivery.separate	Quot.sound, propext
+ConeDelivery.lean	Cone.Delivery.split_bound	Quot.sound, propext
+ConeDelivery.lean	Cone.Delivery.tight	Classical.choice, Quot.sound, propext
+ConeDelivery.lean	Cone.Delivery.total	Quot.sound, propext
+ConeDelivery.lean	Cone.Delivery.tracial	Quot.sound, propext
+ConeSelect.lean	Cone.common_iff	Classical.choice, Quot.sound, propext
+ConeSelect.lean	Cone.equal	Classical.choice, Quot.sound, propext
+ConeSelect.lean	Cone.selection	Classical.choice, Quot.sound, propext
+ConeSelect.lean	Cone.sign_block	Quot.sound, propext
+ConeSymbol.lean	Cone.bar_bar	propext
+ConeSymbol.lean	Cone.bar_norm	propext
+ConeSymbol.lean	Cone.characteristic	Classical.choice, Quot.sound, propext
+ConeSymbol.lean	Cone.corner	Classical.choice, Quot.sound, propext
+ConeSymbol.lean	Cone.factor_value	Classical.choice, Quot.sound, propext
+ConeSymbol.lean	Cone.from_one_mode	Classical.choice, Quot.sound, propext
+ConeSymbol.lean	Cone.identify	Classical.choice, Quot.sound, propext
+ConeSymbol.lean	Cone.isotropic	Classical.choice, Quot.sound, propext
+ConeSymbol.lean	Cone.norm_nonzero	Quot.sound, propext
+ConeSymbol.lean	Cone.scaled_norm	propext
+ConeSymbol.lean	Cone.square	Classical.choice, Quot.sound, propext
+ConeSymbol.lean	Cone.square_rev	Classical.choice, Quot.sound, propext
+ConeSymbol.lean	Cone.symbol_equal	Classical.choice, Quot.sound, propext
+ConeSymbol.lean	Cone.twice	Classical.choice, Quot.sound, propext
+ConeSymbol.lean	Cone.zero_iff	Classical.choice, Quot.sound, propext
+ContactHistory.lean	ContactHistory.actual	none
+ContactHistory.lean	ContactHistory.actual_receipt	Quot.sound, propext
+ContactHistory.lean	ContactHistory.after_twice	Quot.sound, propext
+ContactHistory.lean	ContactHistory.all_assignments	Classical.choice, Quot.sound, propext
+ContactHistory.lean	ContactHistory.all_trials	Quot.sound, propext
+ContactHistory.lean	ContactHistory.along	propext
+ContactHistory.lean	ContactHistory.by_count	Quot.sound, propext
+ContactHistory.lean	ContactHistory.carry	Quot.sound, propext
+ContactHistory.lean	ContactHistory.direction	Quot.sound, propext
+ContactHistory.lean	ContactHistory.distinct	propext
+ContactHistory.lean	ContactHistory.duty_omitted_changes_sign	none
+ContactHistory.lean	ContactHistory.duty_stable	propext
+ContactHistory.lean	ContactHistory.exactly_connected	Classical.choice, Quot.sound, propext
+ContactHistory.lean	ContactHistory.exchanged_singleton	Quot.sound, propext
+ContactHistory.lean	ContactHistory.exhaustive_invariant	Classical.choice, Quot.sound, propext
+ContactHistory.lean	ContactHistory.factor	Quot.sound, propext
+ContactHistory.lean	ContactHistory.flipped	none
+ContactHistory.lean	ContactHistory.gate_twice	Quot.sound, propext
+ContactHistory.lean	ContactHistory.history_honest	Quot.sound, propext
+ContactHistory.lean	ContactHistory.invert_fits	Classical.choice, Quot.sound, propext
+ContactHistory.lean	ContactHistory.jobs_survive	Quot.sound, propext
+ContactHistory.lean	ContactHistory.measured_count	Quot.sound, propext
+ContactHistory.lean	ContactHistory.measured_physically	Quot.sound, propext
+ContactHistory.lean	ContactHistory.move_involution	propext
+ContactHistory.lean	ContactHistory.mutual_cut	propext
+ContactHistory.lean	ContactHistory.no_past	Quot.sound, propext
+ContactHistory.lean	ContactHistory.no_signal_iff	Classical.choice, Quot.sound, propext
+ContactHistory.lean	ContactHistory.observed	propext
+ContactHistory.lean	ContactHistory.one_gap	propext
+ContactHistory.lean	ContactHistory.one_menu_gap	Quot.sound, propext
+ContactHistory.lean	ContactHistory.opposed_iff	Classical.choice, Quot.sound, propext
+ContactHistory.lean	ContactHistory.paired_square	Quot.sound, propext
+ContactHistory.lean	ContactHistory.pol_product	none
+ContactHistory.lean	ContactHistory.power	Quot.sound, propext
+ContactHistory.lean	ContactHistory.power_count	Quot.sound, propext
+ContactHistory.lean	ContactHistory.read_criterion	Classical.choice, Quot.sound, propext
+ContactHistory.lean	ContactHistory.reverse_one	Quot.sound, propext
+ContactHistory.lean	ContactHistory.reverse_touch	none
+ContactHistory.lean	ContactHistory.reversed_toggle	Quot.sound, propext
+ContactHistory.lean	ContactHistory.same_if_equal	Quot.sound, propext
+ContactHistory.lean	ContactHistory.same_members	Classical.choice, Quot.sound, propext
+ContactHistory.lean	ContactHistory.shift_invariant	none
+ContactHistory.lean	ContactHistory.small_components	Classical.choice, Quot.sound, propext
+ContactHistory.lean	ContactHistory.splice	none
+ContactHistory.lean	ContactHistory.square_nonneg	Quot.sound, propext
+ContactHistory.lean	ContactHistory.square_total	Quot.sound, propext
+ContactHistory.lean	ContactHistory.status_path	none
+ContactHistory.lean	ContactHistory.step_honest	Quot.sound, propext
+ContactHistory.lean	ContactHistory.toggle_path	propext
+ContactHistory.lean	ContactHistory.total_add	Quot.sound, propext
+ContactHistory.lean	ContactHistory.total_change	Quot.sound
+ContactHistory.lean	ContactHistory.total_const	propext
+ContactHistory.lean	ContactHistory.total_perm	Quot.sound, propext
+ContactHistory.lean	ContactHistory.total_scale	propext
+ContactHistory.lean	ContactHistory.total_sub	Quot.sound, propext
+ContactHistory.lean	ContactHistory.total_swap	Quot.sound, propext
+ContactHistory.lean	ContactHistory.travel_append	none
+ContactHistory.lean	ContactHistory.travel_back	Quot.sound, propext
+ContactHistory.lean	ContactHistory.unselected_strict	Classical.choice, Quot.sound, propext
+ContactHistory.lean	ContactHistory.witness_exists	Classical.choice, Quot.sound, propext
+ContactLoss.lean	ContactLoss.code	none
+ContactLoss.lean	ContactLoss.common_future	none
+ContactLoss.lean	ContactLoss.entry	none
+ContactLoss.lean	ContactLoss.equal_outputs	propext
+ContactLoss.lean	ContactLoss.first_wait	none
+ContactLoss.lean	ContactLoss.loss_margin	none
+ContactLoss.lean	ContactLoss.mix	none
+ContactLoss.lean	ContactLoss.mixed_hit	none
+ContactLoss.lean	ContactLoss.mixed_probability	Quot.sound, propext
+ContactLoss.lean	ContactLoss.outside_left	none
+ContactLoss.lean	ContactLoss.outside_right	none
+ContactLoss.lean	ContactLoss.read_left	none
+ContactLoss.lean	ContactLoss.read_right	none
+ContactLoss.lean	ContactLoss.second_wait	none
+ContactLoss.lean	ContactLoss.target_hit	none
+ContactMode.lean	ContactMode.aligned	Quot.sound, propext
+ContactMode.lean	ContactMode.barrier	Quot.sound, propext
+ContactMode.lean	ContactMode.bounded	none
+ContactMode.lean	ContactMode.compensate	Quot.sound, propext
+ContactMode.lean	ContactMode.creation	Quot.sound, propext
+ContactMode.lean	ContactMode.dimensions	none
+ContactMode.lean	ContactMode.drift_eq	Quot.sound, propext
+ContactMode.lean	ContactMode.exponent	none
+ContactMode.lean	ContactMode.finite_exit	Quot.sound, propext
+ContactMode.lean	ContactMode.inner_barrier	Quot.sound, propext
+ContactMode.lean	ContactMode.margin	Quot.sound, propext
+ContactMode.lean	ContactMode.negative_count	propext
+ContactMode.lean	ContactMode.nonnegative_product	Quot.sound, propext
+ContactMode.lean	ContactMode.on_change	none
+ContactMode.lean	ContactMode.outer_barrier	Quot.sound, propext
+ContactMode.lean	ContactMode.positive_count	propext
+ContactMode.lean	ContactMode.powers	none
+ContactMode.lean	ContactMode.product_lower	Quot.sound, propext
+ContactMode.lean	ContactMode.product_upper	Quot.sound, propext
+ContactMode.lean	ContactMode.rise_cap	Quot.sound, propext
+ContactMode.lean	ContactMode.rise_expansion	Quot.sound, propext
+ContactMode.lean	ContactMode.step	Quot.sound, propext
+ContactMode.lean	ContactMode.unknown_role	Classical.choice, Quot.sound, propext
+ContinuationBound.lean	ContinuationBound.advantage	Classical.choice, Quot.sound, propext
+ContinuationBound.lean	ContinuationBound.ceiling	Quot.sound, propext
+ContinuationBound.lean	ContinuationBound.deficit	Quot.sound, propext
+ContinuationBound.lean	ContinuationBound.odd_example	none
+ContinuationBound.lean	ContinuationBound.perfect	Classical.choice, Quot.sound, propext
+ContinuationBound.lean	ContinuationBound.plane	Quot.sound, propext
+ContinuationBound.lean	ContinuationBound.plane_sum	Quot.sound, propext
+ContinuationBound.lean	ContinuationBound.stability	Quot.sound, propext
+CurrentDrive.lean	CurrentDrive.cancel	Quot.sound, propext
+CurrentDrive.lean	CurrentDrive.coupled	Quot.sound, propext
+CurrentDrive.lean	CurrentDrive.crossed	none
+CurrentDrive.lean	CurrentDrive.expand	Quot.sound, propext
+CurrentDrive.lean	CurrentDrive.gradient	Quot.sound, propext
+CurrentDrive.lean	CurrentDrive.on_list	propext
+CurrentDrive.lean	CurrentDrive.positive	Classical.choice, Quot.sound, propext
+CurrentDrive.lean	CurrentDrive.repair_sign	Quot.sound, propext
+CurrentDrive.lean	CurrentDrive.reversible	none
+CurrentDrive.lean	CurrentDrive.total_cost	Quot.sound, propext
+CurrentDrive.lean	CurrentDrive.witness	Quot.sound, propext
+Cursorless.lean	Cursorless.LazyWalk.all_restarts	Quot.sound, propext
+Cursorless.lean	Cursorless.LazyWalk.beyond	Quot.sound, propext
+Cursorless.lean	Cursorless.LazyWalk.central_step	Quot.sound, propext
+Cursorless.lean	Cursorless.LazyWalk.edge	Quot.sound, propext
+Cursorless.lean	Cursorless.LazyWalk.first_hit	Quot.sound, propext
+Cursorless.lean	Cursorless.LazyWalk.free_formula	Quot.sound, propext
+Cursorless.lean	Cursorless.LazyWalk.image_formula	Quot.sound, propext
+Cursorless.lean	Cursorless.LazyWalk.image_step	Quot.sound, propext
+Cursorless.lean	Cursorless.LazyWalk.image_zero	none
+Cursorless.lean	Cursorless.LazyWalk.off_step	Quot.sound, propext
+Cursorless.lean	Cursorless.LazyWalk.one_away	Quot.sound, propext
+Cursorless.lean	Cursorless.LazyWalk.reflection	Quot.sound, propext
+Cursorless.lean	Cursorless.LazyWalk.renewal	Quot.sound, propext
+Cursorless.lean	Cursorless.LazyWalk.renewal_image	Quot.sound, propext
+Cursorless.lean	Cursorless.LazyWalk.symmetry	Quot.sound, propext
+Cursorless.lean	Cursorless.accepted_reversal	propext
+Cursorless.lean	Cursorless.all_incidents	none
+Cursorless.lean	Cursorless.clean	none
+Cursorless.lean	Cursorless.disjoint_strong	none
+Cursorless.lean	Cursorless.either_side	none
+Cursorless.lean	Cursorless.exact_reversal	propext
+Cursorless.lean	Cursorless.fair_counts	propext
+Cursorless.lean	Cursorless.full_exchange	none
+Cursorless.lean	Cursorless.incident_strong	none
+Cursorless.lean	Cursorless.independent_reads	propext
+Cursorless.lean	Cursorless.keep_labels	none
+Cursorless.lean	Cursorless.no_third_access	none
+Cursorless.lean	Cursorless.par_ready	none
+Cursorless.lean	Cursorless.par_write	none
+Cursorless.lean	Cursorless.ready_labels	none
+Cursorless.lean	Cursorless.ready_out	none
+Cursorless.lean	Cursorless.repair_strong	none
+Cursorless.lean	Cursorless.routed	propext
+CutBudget.lean	CutBudget.additional	Quot.sound, propext
+CutBudget.lean	CutBudget.distinct_orders	Quot.sound, propext
+CutBudget.lean	CutBudget.equality_case	propext
+CutBudget.lean	CutBudget.factorial_attainable	Classical.choice, Quot.sound, propext
+CutBudget.lean	CutBudget.factorial_lower	Classical.choice, Quot.sound, propext
+CutBudget.lean	CutBudget.injective_on	Quot.sound, propext
+CutBudget.lean	CutBudget.local_budget	Quot.sound, propext
+CutBudget.lean	CutBudget.many_cut	Quot.sound, propext
+CutBudget.lean	CutBudget.minima_fit	Quot.sound, propext
+CutBudget.lean	CutBudget.one_hot_lower	Classical.choice, Quot.sound, propext
+CutBudget.lean	CutBudget.order_count	Classical.choice, Quot.sound, propext
+CutBudget.lean	CutBudget.order_iff	Classical.choice, Quot.sound, propext
+CutBudget.lean	CutBudget.ordered	Quot.sound, propext
+CutBudget.lean	CutBudget.product_budget	Quot.sound, propext
+CutBudget.lean	CutBudget.repeated_sum	propext
+CutBudget.lean	CutBudget.separate	propext
+CutRecovery.lean	CutRecovery.attached	propext
+CutRecovery.lean	CutRecovery.blind_swap	propext
+CutRecovery.lean	CutRecovery.character	propext
+CutRecovery.lean	CutRecovery.continuing	propext
+CutRecovery.lean	CutRecovery.eject_here	none
+CutRecovery.lean	CutRecovery.empty_v	none
+CutRecovery.lean	CutRecovery.fragment_capacity	Classical.choice, Quot.sound, propext
+CutRecovery.lean	CutRecovery.fragment_decode	Quot.sound, propext
+CutRecovery.lean	CutRecovery.fragment_injective	Quot.sound, propext
+CutRecovery.lean	CutRecovery.fragments_distinct	Classical.choice, Quot.sound, propext
+CutRecovery.lean	CutRecovery.fragments_size	Quot.sound, propext
+CutRecovery.lean	CutRecovery.gap_equivalence	Quot.sound, propext
+CutRecovery.lean	CutRecovery.gap_read	none
+CutRecovery.lean	CutRecovery.heralding_bound	Quot.sound, propext
+CutRecovery.lean	CutRecovery.indistinguishable	propext
+CutRecovery.lean	CutRecovery.insert_here	Quot.sound, propext
+CutRecovery.lean	CutRecovery.larger	propext
+CutRecovery.lean	CutRecovery.legal	propext
+CutRecovery.lean	CutRecovery.load_cons	none
+CutRecovery.lean	CutRecovery.loaded_attempt	none
+CutRecovery.lean	CutRecovery.mask_cons_grow	none
+CutRecovery.lean	CutRecovery.no_blind_transfer	propext
+CutRecovery.lean	CutRecovery.no_release	propext
+CutRecovery.lean	CutRecovery.passes	propext
+CutRecovery.lean	CutRecovery.projection	propext
+CutRecovery.lean	CutRecovery.push_read	none
+CutRecovery.lean	CutRecovery.record_needed	propext
+CutRecovery.lean	CutRecovery.reject_wrong	propext
+CutRecovery.lean	CutRecovery.retreat_swap	propext
+CutRecovery.lean	CutRecovery.rotate_back	propext
+CutRecovery.lean	CutRecovery.seeds_count	Quot.sound, propext
+CutRecovery.lean	CutRecovery.seeds_distinct	Quot.sound, propext
+CutRecovery.lean	CutRecovery.seeds_spec	Classical.choice, Quot.sound, propext
+CutRecovery.lean	CutRecovery.sizes	propext
+CutRecovery.lean	CutRecovery.stop_failure	none
+CutRecovery.lean	CutRecovery.swap_anywhere	propext
+CutRecovery.lean	CutRecovery.swap_here	none
+CutRecovery.lean	CutRecovery.trade_back	propext
+CutRecovery.lean	CutRecovery.under_prefix	propext
+CutRecovery.lean	CutRecovery.under_push	propext
+CutRecovery.lean	CutRecovery.unique_head	propext
+CutRecovery.lean	CutRecovery.withdraw_recruit	propext
+Cycle.lean	SevenPorts.accumulate	Classical.choice, Quot.sound, propext
+Cycle.lean	SevenPorts.advance_sum	Quot.sound, propext
+Cycle.lean	SevenPorts.all_choices	Classical.choice, Quot.sound, propext
+Cycle.lean	SevenPorts.compose_ports	propext
+Cycle.lean	SevenPorts.constant_offset	Quot.sound, propext
+Cycle.lean	SevenPorts.diameter_budget	Quot.sound, propext
+Cycle.lean	SevenPorts.equal_residuals	Quot.sound, propext
+Cycle.lean	SevenPorts.equal_spacing	Classical.choice, Quot.sound, propext
+Cycle.lean	SevenPorts.independent_contingencies	Classical.choice, Quot.sound, propext
+Cycle.lean	SevenPorts.loop_commute	Quot.sound, propext
+Cycle.lean	SevenPorts.mean_bounds	Quot.sound, propext
+Cycle.lean	SevenPorts.midpoint_error	Classical.choice, Quot.sound, propext
+Cycle.lean	SevenPorts.no_fixed	Quot.sound, propext
+Cycle.lean	SevenPorts.nontrivial_transitive	propext
+Cycle.lean	SevenPorts.oriented_rot	Quot.sound, propext
+Cycle.lean	SevenPorts.path_order	propext
+Cycle.lean	SevenPorts.path_rotation	Quot.sound, propext
+Cycle.lean	SevenPorts.rotate_sum	Quot.sound, propext
+Cycle.lean	SevenPorts.six_gaps	Quot.sound, propext
+Cycle.lean	SevenPorts.split_residual	Quot.sound, propext
+Cycle.lean	SevenPorts.unique_slot	Classical.choice, Quot.sound, propext
+Cycle.lean	SevenPorts.wire_means	Quot.sound, propext
+DenseForce.lean	R68.Force.D2	Quot.sound, propext
+DenseForce.lean	R68.Force.D3_count	Classical.choice, Quot.sound, propext
+DenseForce.lean	R68.Force.balanced_window	Classical.choice, Quot.sound, propext
+DenseForce.lean	R68.Force.black_period	Quot.sound, propext
+DenseForce.lean	R68.Force.black_valid	Classical.choice, Quot.sound, propext
+DenseForce.lean	R68.Force.bracket_left	Quot.sound, propext
+DenseForce.lean	R68.Force.bracket_right	Quot.sound, propext
+DenseForce.lean	R68.Force.branch_bound	Classical.choice, Quot.sound, propext
+DenseForce.lean	R68.Force.budget_empty	Quot.sound, propext
+DenseForce.lean	R68.Force.budget_open	Quot.sound, propext
+DenseForce.lean	R68.Force.cancel	none
+DenseForce.lean	R68.Force.copies_left	Quot.sound, propext
+DenseForce.lean	R68.Force.copies_right	Quot.sound, propext
+DenseForce.lean	R68.Force.correction_bracket	Quot.sound, propext
+DenseForce.lean	R68.Force.difference_split	Quot.sound, propext
+DenseForce.lean	R68.Force.distinct_sites	Classical.choice, Quot.sound, propext
+DenseForce.lean	R68.Force.example_exponents	none
+DenseForce.lean	R68.Force.extend_grade	Classical.choice, Quot.sound, propext
+DenseForce.lean	R68.Force.fast_contact_choice	Classical.choice, Quot.sound, propext
+DenseForce.lean	R68.Force.fast_contact_limit	Quot.sound, propext
+DenseForce.lean	R68.Force.finite_telescope	Quot.sound, propext
+DenseForce.lean	R68.Force.initial_grade	Quot.sound, propext
+DenseForce.lean	R68.Force.inverse_unique	none
+DenseForce.lean	R68.Force.mn	none
+DenseForce.lean	R68.Force.mz	none
+DenseForce.lean	R68.Force.na	none
+DenseForce.lean	R68.Force.necessary_power	Quot.sound, propext
+DenseForce.lean	R68.Force.negadd	Quot.sound, propext
+DenseForce.lean	R68.Force.negzero	none
+DenseForce.lean	R68.Force.nm	none
+DenseForce.lean	R68.Force.nn	none
+DenseForce.lean	R68.Force.odd_trace_zero	Quot.sound, propext
+DenseForce.lean	R68.Force.pairings_bound	Quot.sound, propext
+DenseForce.lean	R68.Force.paths_le_budget	Classical.choice, Quot.sound, propext
+DenseForce.lean	R68.Force.reverse_edit	Classical.choice, Quot.sound, propext
+DenseForce.lean	R68.Force.sandwich_add	propext
+DenseForce.lean	R68.Force.sandwich_bracket	none
+DenseForce.lean	R68.Force.second_choice_unique	Quot.sound, propext
+DenseForce.lean	R68.Force.shift_identity	Quot.sound, propext
+DenseForce.lean	R68.Force.toggle_nodup	Quot.sound, propext
+DenseForce.lean	R68.Force.toggled_site	Classical.choice, Quot.sound, propext
+DenseForce.lean	R68.Force.triangle_bracket	Quot.sound, propext
+DenseForce.lean	R68.Force.untoggled_site	Classical.choice, Quot.sound, propext
+DenseForce.lean	R68.Force.za	none
+DenseForce.lean	R68.Force.zm	none
+DirectedCurrent.lean	RepairHistory.Path.constant_on	none
+DirectedCurrent.lean	RepairHistory.Path.idle	none
+DirectedCurrent.lean	RepairHistory.active_anchor	none
+DirectedCurrent.lean	RepairHistory.changes	Classical.choice, Quot.sound, propext
+DirectedCurrent.lean	RepairHistory.current_comparison	Classical.choice, Quot.sound, propext
+DirectedCurrent.lean	RepairHistory.forced	none
+DirectedCurrent.lean	RepairHistory.forced_count	Classical.choice, Quot.sound, propext
+DirectedCurrent.lean	RepairHistory.imbalance	Classical.choice, Quot.sound, propext
+DirectedCurrent.lean	RepairHistory.marked_flow	Classical.choice, Quot.sound, propext
+DirectedCurrent.lean	RepairHistory.unforced_balance	Classical.choice, Quot.sound, propext
+DirectedCurrent.lean	RepairHistory.unmarked_flow	Classical.choice, Quot.sound, propext
+Echo_Service.lean	EchoService.balanced	none
+Echo_Service.lean	EchoService.coincide	none
+Echo_Service.lean	EchoService.color_involution	none
+Echo_Service.lean	EchoService.double	none
+Echo_Service.lean	EchoService.eliminate	none
+Echo_Service.lean	EchoService.joint_frame	none
+Echo_Service.lean	EchoService.middle_alias	Classical.choice, Quot.sound, propext
+Echo_Service.lean	EchoService.no_alias	Classical.choice, Quot.sound, propext
+Echo_Service.lean	EchoService.pulse_difference	none
+Echo_Service.lean	EchoService.reversal	propext
+Echo_Service.lean	EchoService.same_register_fails	none
+Echo_Service.lean	EchoService.second_layer	none
+Echo_Service.lean	EchoService.single	none
+Echo_Service.lean	EchoService.trivial_kernel	Classical.choice, Quot.sound, propext
+EffectPower.lean	EffectPower.Inverse.add	Quot.sound, propext
+EffectPower.lean	EffectPower.Inverse.after	none
+EffectPower.lean	EffectPower.Inverse.before	none
+EffectPower.lean	EffectPower.Inverse.next	none
+EffectPower.lean	EffectPower.Inverse.opposite	Quot.sound, propext
+EffectPower.lean	EffectPower.Inverse.prev	propext
+EffectPower.lean	EffectPower.Inverse.product	none
+EffectPower.lean	EffectPower.Inverse.swap	none
+EffectPower.lean	EffectPower.Inverse.unique	none
+EffectPower.lean	EffectPower.assoc	none
+EffectPower.lean	EffectPower.left	none
+EffectPower.lean	EffectPower.one	none
+EffectPower.lean	EffectPower.rev	none
+EffectPower.lean	EffectPower.right	none
+EffectPower.lean	EffectPower.zero	none
+Encounter.lean	BoundedEncounter.cap	propext
+Encounter.lean	BoundedEncounter.detect	Quot.sound, propext
+Encounter.lean	BoundedEncounter.guard	propext
+Encounter.lean	BoundedEncounter.join	propext
+Encounter.lean	BoundedEncounter.lower	none
+Encounter.lean	BoundedEncounter.recognition	Quot.sound, propext
+Encounter.lean	BoundedEncounter.reflect	propext
+Encounter.lean	BoundedEncounter.swap_iff	propext
+Encounter.lean	BoundedEncounter.symmetry	Quot.sound, propext
+Encounter.lean	BoundedEncounter.twice	Quot.sound, propext
+EncounterProgress.lean	BoundedEncounter.advance	Classical.choice, Quot.sound, propext
+EncounterProgress.lean	BoundedEncounter.counts	propext
+EncounterProgress.lean	BoundedEncounter.decrease	Quot.sound, propext
+EncounterProgress.lean	BoundedEncounter.earlier	Quot.sound, propext
+EncounterProgress.lean	BoundedEncounter.find_one	propext
+EncounterProgress.lean	BoundedEncounter.instant	Quot.sound, propext
+EncounterProgress.lean	BoundedEncounter.jam	Quot.sound, propext
+EncounterProgress.lean	BoundedEncounter.normal	propext
+EncounterProgress.lean	BoundedEncounter.obstacle	Quot.sound, propext
+EncounterProgress.lean	BoundedEncounter.progress	Classical.choice, Quot.sound, propext
+EncounterProgress.lean	BoundedEncounter.sort	Classical.choice, Quot.sound, propext
+EncounterRadius.lean	BoundedEncounter.blocked	Quot.sound, propext
+EncounterRadius.lean	BoundedEncounter.example_ok	Quot.sound, propext
+EncounterRadius.lean	BoundedEncounter.from_zero	none
+EncounterRadius.lean	BoundedEncounter.full_run	Quot.sound, propext
+EncounterRadius.lean	BoundedEncounter.ones	none
+EncounterRadius.lean	BoundedEncounter.sharp	Quot.sound, propext
+EncounterRadius.lean	BoundedEncounter.sorted_ok	propext
+EncounterRadius.lean	BoundedEncounter.zero_tail	propext
+EncounterRadius.lean	BoundedEncounter.zeros	none
+Encounters.lean	Encounter.Kin.different_answers	none
+Encounters.lean	Encounter.Kin.far_endpoints	none
+Encounters.lean	Encounter.Kin.intervention	none
+Encounters.lean	Encounter.Kin.invariant	none
+Encounters.lean	Encounter.Kin.isolated	none
+Encounters.lean	Encounter.Kin.opening	propext
+Encounters.lean	Encounter.Kin.read_on_close	propext
+Encounters.lean	Encounter.Kin.remembered	none
+Encounters.lean	Encounter.Kin.reroute	none
+Encounters.lean	Encounter.Kin.shares_hidden	none
+Encounters.lean	Encounter.Kin.shares_joint	none
+Encounters.lean	Encounter.Kin.stored	propext
+Encounters.lean	Encounter.Legal.inside	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.corner_unique	Quot.sound, propext
+Encounters.lean	Encounter.corner_value	Quot.sound, propext
+Encounters.lean	Encounter.disjoint_writes	Quot.sound, propext
+Encounters.lean	Encounter.distinct_arrivals	Quot.sound, propext
+Encounters.lean	Encounter.drain_cancel	Quot.sound, propext
+Encounters.lean	Encounter.drain_exists	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.drain_unique	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.drop_count	Quot.sound, propext
+Encounters.lean	Encounter.exchange	Quot.sound, propext
+Encounters.lean	Encounter.frame_invariance	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.keep_pair	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.local_closed	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.local_independent	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.local_squares	Quot.sound, propext
+Encounters.lean	Encounter.lower_at	Quot.sound, propext
+Encounters.lean	Encounter.lower_else	Quot.sound, propext
+Encounters.lean	Encounter.lower_height	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.necessary	Quot.sound, propext
+Encounters.lean	Encounter.no_trace	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.presented_at	Quot.sound, propext
+Encounters.lean	Encounter.read_back	propext
+Encounters.lean	Encounter.remains	Quot.sound, propext
+Encounters.lean	Encounter.restore	Quot.sound, propext
+Encounters.lean	Encounter.reunion	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.reunion_after	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.reverse_use	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.shape_ext	Quot.sound, propext
+Encounters.lean	Encounter.square	Quot.sound, propext
+Encounters.lean	Encounter.square_criterion	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.sufficient	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.telescope	Classical.choice, Quot.sound, propext
+Encounters.lean	Encounter.terminal	Quot.sound, propext
+Encounters.lean	Encounter.untouched	propext
+EndpointCost.lean	EndpointCost.classification_floor	Quot.sound, propext
+EndpointCost.lean	EndpointCost.den_pos	none
+EndpointCost.lean	EndpointCost.eight_exact	none
+EndpointCost.lean	EndpointCost.eight_fails	none
+EndpointCost.lean	EndpointCost.loss_pos	none
+EndpointCost.lean	EndpointCost.nine_exact	none
+EndpointCost.lean	EndpointCost.nine_passes	none
+EndpointCost.lean	EndpointCost.posterior_exact	Quot.sound, propext
+EndpointCost.lean	EndpointCost.square_floor	Quot.sound, propext
+EndpointCost.lean	EndpointCost.square_loss	Quot.sound, propext
+Extremes.lean	Seed.Examples.flat_run	Quot.sound, propext
+Extremes.lean	Seed.Examples.seed_start	Quot.sound, propext
+Extremes.lean	Seed.Examples.sharp_even	Quot.sound, propext
+Extremes.lean	Seed.Examples.sharp_odd	Quot.sound, propext
+Extremes.lean	Seed.Examples.sharp_single	Quot.sound, propext
+Fanout.lean	Seed.Network.fanout	Classical.choice, Quot.sound, propext
+Fanout.lean	Seed.Network.mix_read	Quot.sound, propext
+Fanout.lean	Seed.Network.orth_mix	Quot.sound, propext
+Fanout.lean	Seed.Network.price	Quot.sound, propext
+Fifteen.lean	Mistake.Rule.base_table	propext
+Fifteen.lean	Mistake.Rule.center	propext
+Fifteen.lean	Mistake.Rule.central	propext
+Fifteen.lean	Mistake.Rule.column	propext
+Fifteen.lean	Mistake.Rule.columns	propext
+Fifteen.lean	Mistake.Rule.diagonals	propext
+Fifteen.lean	Mistake.Rule.invertible	propext
+Fifteen.lean	Mistake.Rule.row_expansion	propext
+Fifteen.lean	Mistake.neutral	propext
+Film.lean	Film.comparator_value	Quot.sound, propext
+Film.lean	Film.compare_attains	Quot.sound, propext
+Film.lean	Film.compare_odd	Quot.sound, propext
+Film.lean	Film.comparison_triangle	Quot.sound, propext
+Film.lean	Film.endpoint_optimal	Quot.sound, propext
+Film.lean	Film.odd_anticorrelation	Quot.sound, propext
+Film.lean	Film.odd_repeat	Quot.sound, propext
+Film.lean	Film.rank_identity	Quot.sound, propext
+Film.lean	Film.rank_second_moment	Quot.sound, propext
+Film.lean	Film.reverse_density	Quot.sound, propext
+Film.lean	Film.reversed_order	Quot.sound, propext
+Film.lean	Film.rotate_triple	Quot.sound, propext
+Film.lean	Film.scalar_right	Quot.sound, propext
+Film.lean	Film.split_pair	Quot.sound, propext
+Film.lean	Film.split_triple	Quot.sound, propext
+Film.lean	Film.swap_sum	Quot.sound, propext
+FilmBudget.lean	Film.Window.atomic_bound	Quot.sound, propext
+FilmBudget.lean	Film.Window.initial_energy	propext
+FilmBudget.lean	Film.Window.movie_bound	Quot.sound, propext
+FilmBudget.lean	Film.Window.pooled_cs	Quot.sound, propext
+FilmBudget.lean	Film.Window.pooled_energy_nn	Quot.sound, propext
+FilmBudget.lean	Film.Window.pooled_gap	Quot.sound, propext
+FilmBudget.lean	Film.Window.pooled_loss_nn	Quot.sound, propext
+FilmBudget.lean	Film.Window.pooled_moment	Quot.sound, propext
+FilmBudget.lean	Film.Window.pooled_tie_nn	Quot.sound, propext
+FilmBudget.lean	Film.Window.sample_count	Quot.sound, propext
+FilmBudget.lean	Film.Window.seed_cap	Quot.sound, propext
+FilmBudget.lean	Film.Window.smoothed_energy	Quot.sound, propext
+FilmBudget.lean	Film.append_ints	propext
+FilmBudget.lean	Film.contrast_burn	Quot.sound, propext
+FilmBudget.lean	Film.energy_shuffle	Quot.sound, propext
+FilmBudget.lean	Film.finite_seed_budget	Quot.sound, propext
+FilmBudget.lean	Film.fresh_balance	Quot.sound, propext
+FilmBudget.lean	Film.passive_contraction	Quot.sound, propext
+FilmBudget.lean	Film.passive_refill	Quot.sound, propext
+FilmBudget.lean	Film.pool_sum	propext
+FilmBudget.lean	Film.renewal_budget	Quot.sound, propext
+FilmBudget.lean	Film.row_contrast	Quot.sound, propext
+FilmBudget.lean	Film.row_loss	Quot.sound, propext
+FilmBudget.lean	Film.row_triangle	Quot.sound, propext
+FilmBudget.lean	Film.scale_nonneg	Quot.sound, propext
+FilmBudget.lean	Film.sustained_renewal	Quot.sound, propext
+FilmOdds.lean	Collision.Bank.Movie.binary_cap	propext
+FilmOdds.lean	Collision.Bank.Movie.change_level	Quot.sound, propext
+FilmOdds.lean	Collision.Bank.Movie.closed	Quot.sound, propext
+FilmOdds.lean	Collision.Bank.Movie.fits	Quot.sound, propext
+FilmOdds.lean	Collision.Bank.Movie.hidden_sum	Quot.sound, propext
+FilmOdds.lean	Collision.Bank.Movie.invert	Quot.sound, propext
+FilmOdds.lean	Collision.Bank.Movie.ledger	Quot.sound, propext
+FilmOdds.lean	Collision.Bank.Movie.length	propext
+FilmOdds.lean	Collision.Bank.Movie.lift_scene	propext
+FilmOdds.lean	Collision.Bank.Movie.local_balance	Quot.sound, propext
+FilmOdds.lean	Collision.Bank.Movie.one_site	propext
+FilmOdds.lean	Collision.Bank.Movie.ratio	Quot.sound, propext
+FilmOdds.lean	Collision.Bank.Movie.reversal	Quot.sound, propext
+FilmOdds.lean	Collision.Bank.Movie.step_inverse	Quot.sound, propext
+FilmOdds.lean	Collision.Bank.Movie.tail_sum	propext
+FilmOdds.lean	Collision.Bank.Movie.unwind	propext
+FilmSeed.lean	FilmSeed.abs_triangle	Quot.sound, propext
+FilmSeed.lean	FilmSeed.approximate_film	Quot.sound, propext
+FilmSeed.lean	FilmSeed.approximate_mixture	Quot.sound, propext
+FilmSeed.lean	FilmSeed.approximate_seed	Quot.sound, propext
+FilmSeed.lean	FilmSeed.arrow_stability	Quot.sound, propext
+FilmSeed.lean	FilmSeed.coin_example	Quot.sound, propext
+FilmSeed.lean	FilmSeed.distance_comm	Quot.sound, propext
+FilmSeed.lean	FilmSeed.distance_triangle	Quot.sound, propext
+FilmSeed.lean	FilmSeed.fair_mixture	Quot.sound, propext
+FilmSeed.lean	FilmSeed.no_arrow	Quot.sound, propext
+FilmSeed.lean	FilmSeed.same_sign_count	Quot.sound, propext
+FilmSeed.lean	FilmSeed.seed_separation	Quot.sound, propext
+FilmSeed.lean	FilmSeed.specified_seed	Quot.sound, propext
+FilmSeed.lean	FilmSeed.tilt_mass	Quot.sound, propext
+FilmSeed.lean	FilmSeed.tilt_positive	Quot.sound, propext
+FilmSeed.lean	FilmSeed.two_density_errors	Quot.sound, propext
+FilmSharp.lean	Film.agree_entries	propext
+FilmSharp.lean	Film.example_contrast	Classical.choice, Quot.sound, propext
+FilmSharp.lean	Film.example_loss	Classical.choice, Quot.sound, propext
+FilmSharp.lean	Film.example_moment	Classical.choice, Quot.sound, propext
+FilmSharp.lean	Film.example_nonzero	Classical.choice, Quot.sound, propext
+FilmSharp.lean	Film.example_ties	Classical.choice, Quot.sound, propext
+FilmSharp.lean	Film.finite_size_bound	Classical.choice, Quot.sound, propext
+FilmSharp.lean	Film.finite_size_exact	Classical.choice, Quot.sound, propext
+FilmSharp.lean	Film.ladder_values	Classical.choice, Quot.sound, propext
+FilmSharp.lean	Film.level_cmp	Classical.choice, Quot.sound, propext
+FilmSharp.lean	Film.level_sums	Quot.sound, propext
+FilmSharp.lean	Film.range_rank	Quot.sound, propext
+FilmSharp.lean	Film.range_ties	Quot.sound, propext
+FilmSharp.lean	Film.row_minimum_ties	Classical.choice, Quot.sound, propext
+FilmSharp.lean	Film.ties_present	Classical.choice, Quot.sound, propext
+FinalChain.lean	Joint.chain	Classical.choice, Quot.sound, propext
+FinalChain.lean	Joint.from_delivery	Classical.choice, Quot.sound, propext
+FinalChain.lean	Joint.verified_epoch	Classical.choice, Quot.sound, propext
+Flux.lean	Seed.Network.carry_next	Quot.sound, propext
+Flux.lean	Seed.Network.loss	Quot.sound, propext
+Flux.lean	Seed.Network.reserve_nn	Quot.sound, propext
+Flux.lean	Seed.Network.reserve_step	Quot.sound, propext
+Flux.lean	Seed.Network.weak	Quot.sound, propext
+Flux.lean	Seed.Q_add	Quot.sound, propext
+Flux.lean	Seed.Q_nn	Quot.sound, propext
+Flux.lean	Seed.Q_sub	Quot.sound, propext
+Flux.lean	Seed.cs	Quot.sound, propext
+Flux.lean	Seed.difference_sq	Quot.sound, propext
+Flux.lean	Seed.linear_sq	Quot.sound, propext
+Flux.lean	Seed.polarized	Quot.sound, propext
+Flux.lean	Seed.product_sq	Quot.sound, propext
+Flux.lean	Seed.sq_nn	Quot.sound, propext
+Flux.lean	Seed.sum_add	Quot.sound, propext
+Flux.lean	Seed.sum_cons	propext
+Flux.lean	Seed.sum_const	propext
+Flux.lean	Seed.sum_le	propext
+Flux.lean	Seed.sum_mul	propext
+Flux.lean	Seed.sum_sub	Quot.sound, propext
+Flux.lean	Seed.twice	Quot.sound, propext
+FourFunctions.lean	HistoryLattice.Face.both	none
+FourFunctions.lean	HistoryLattice.Face.left	none
+FourFunctions.lean	HistoryLattice.Face.right	propext
+FourFunctions.lean	HistoryLattice.four	Quot.sound, propext
+FourFunctions.lean	HistoryLattice.scale	Quot.sound, propext
+FourFunctions.lean	HistoryLattice.sum_of_cross	Quot.sound, propext
+FourFunctions.lean	HistoryLattice.two_terms	Quot.sound, propext
+FourReadings.lean	Mistake.Readings.all_times	Classical.choice, Quot.sound, propext
+FourReadings.lean	Mistake.Readings.along	Classical.choice, Quot.sound, propext
+FourReadings.lean	Mistake.Readings.ambiguity	Quot.sound, propext
+FourReadings.lean	Mistake.Readings.blind	Classical.choice, Quot.sound, propext
+FourReadings.lean	Mistake.Readings.difference	Classical.choice, Quot.sound, propext
+FourReadings.lean	Mistake.Readings.hom	propext
+FourReadings.lean	Mistake.Readings.lattice	Quot.sound, propext
+FourReadings.lean	Mistake.Readings.mod_recover	Classical.choice, Quot.sound, propext
+FourReadings.lean	Mistake.Readings.realize	Classical.choice, Quot.sound, propext
+FourReadings.lean	Mistake.Readings.recover	Classical.choice, Quot.sound, propext
+FourReadings.lean	Mistake.Readings.stable	Quot.sound, propext
+FourReadings.lean	Mistake.Readings.two_turns	Classical.choice, Quot.sound, propext
+FourWitness.lean	Collision.Bank.all_sizes	Quot.sound, propext
+FourWitness.lean	Collision.Bank.eliminate	Quot.sound, propext
+FourWitness.lean	Collision.Bank.four_floor	Quot.sound, propext
+FourWitness.lean	Collision.Bank.four_obstruction	Quot.sound, propext
+FourWitness.lean	Collision.Bank.observed_flips	none
+FourWitness.lean	Collision.Bank.permute_three	none
+FourWitness.lean	Collision.Bank.three_equilibrium	Quot.sound, propext
+FourWitness.lean	Collision.Bank.three_gradient	none
+FourWitness.lean	Collision.Bank.triple_match	propext
+GrowingPath.lean	GrowingPath.Socket.Modes.count_lower	Quot.sound, propext
+GrowingPath.lean	GrowingPath.Socket.Modes.count_upper	Quot.sound, propext
+GrowingPath.lean	GrowingPath.Socket.Modes.error_upper	Quot.sound, propext
+GrowingPath.lean	GrowingPath.Socket.compose	propext
+GrowingPath.lean	GrowingPath.Socket.inverse	propext
+GrowingPath.lean	GrowingPath.Socket.involution	propext
+GrowingPath.lean	GrowingPath.Socket.reads_both	none
+GrowingPath.lean	GrowingPath.accepts	propext
+GrowingPath.lean	GrowingPath.all_or_none	none
+GrowingPath.lean	GrowingPath.count_subset	Classical.choice, Quot.sound, propext
+GrowingPath.lean	GrowingPath.downstream	Quot.sound, propext
+GrowingPath.lean	GrowingPath.extend_invert	propext
+GrowingPath.lean	GrowingPath.extend_retract	propext
+GrowingPath.lean	GrowingPath.full_capacity	propext
+GrowingPath.lean	GrowingPath.grow_length	propext
+GrowingPath.lean	GrowingPath.head_balance	Quot.sound, propext
+GrowingPath.lean	GrowingPath.inherited	none
+GrowingPath.lean	GrowingPath.invert_invert	propext
+GrowingPath.lean	GrowingPath.left_inverse	propext
+GrowingPath.lean	GrowingPath.old_errors	propext
+GrowingPath.lean	GrowingPath.output_involution	propext
+GrowingPath.lean	GrowingPath.port_test	none
+GrowingPath.lean	GrowingPath.prefix_iff	Classical.choice, Quot.sound, propext
+GrowingPath.lean	GrowingPath.prescribe	Classical.choice, Quot.sound, propext
+GrowingPath.lean	GrowingPath.quarter	Classical.choice, Quot.sound, propext
+GrowingPath.lean	GrowingPath.readable_capacity	Classical.choice, Quot.sound, propext
+GrowingPath.lean	GrowingPath.replay_undo	propext
+GrowingPath.lean	GrowingPath.retract_extend	propext
+GrowingPath.lean	GrowingPath.right_inverse	propext
+GrowingPath.lean	GrowingPath.same_port	propext
+GrowingPath.lean	GrowingPath.same_route	propext
+GrowingPath.lean	GrowingPath.sector_balance	Classical.choice, Quot.sound, propext
+GrowingPath.lean	GrowingPath.sector_size	none
+GrowingPath.lean	GrowingPath.sector_spec	propext
+GrowingPath.lean	GrowingPath.stock_exhaustive	propext
+GrowingPath.lean	GrowingPath.stock_size	none
+GrowingPath.lean	GrowingPath.undo_grow	propext
+GrowingPath.lean	GrowingPath.undo_replay	propext
+GrowingPath.lean	GrowingPath.uniform_channel	none
+GrowingPath.lean	GrowingPath.unique_choice	propext
+Headline.lean	Headline.audit_bound	Classical.choice, Quot.sound, propext
+Headline.lean	Headline.sequential	Classical.choice, Quot.sound, propext
+Headline.lean	Headline.table_and_banks	Classical.choice, Quot.sound, propext
+HiddenCurrent.lean	Collision.closed_word	none
+HiddenCurrent.lean	Collision.cycle_odds	propext
+HiddenCurrent.lean	Collision.detailed	Quot.sound, propext
+HiddenCurrent.lean	Collision.positive_factor	Quot.sound, propext
+HiddenCurrent.lean	Collision.resolved	Quot.sound, propext
+HiddenCurrent.lean	Collision.slot_rate	Quot.sound, propext
+HistoryCount.lean	RepairHistory.at_least_half	Classical.choice, Quot.sound, propext
+HistoryCount.lean	RepairHistory.chosen	Classical.choice, Quot.sound, propext
+HistoryCount.lean	RepairHistory.combine	none
+HistoryCount.lean	RepairHistory.constant	none
+HistoryCount.lean	RepairHistory.edge_inequality	Classical.choice, Quot.sound, propext
+HistoryCount.lean	RepairHistory.equal_step	Classical.choice, Quot.sound, propext
+HistoryCount.lean	RepairHistory.extend_iff	Quot.sound, propext
+HistoryCount.lean	RepairHistory.flips_inj	Quot.sound, propext
+HistoryCount.lean	RepairHistory.half	Classical.choice, Quot.sound, propext
+HistoryCount.lean	RepairHistory.inj_size	Classical.choice, Quot.sound, propext
+HistoryCount.lean	RepairHistory.monotone	Classical.choice, Quot.sound, propext
+HistoryCount.lean	RepairHistory.positive	Classical.choice, Quot.sound, propext
+HistoryCount.lean	RepairHistory.relax	Classical.choice, Quot.sound, propext
+HistoryCount.lean	RepairHistory.split_count	Classical.choice, Quot.sound, propext
+HistoryCount.lean	RepairHistory.strip	Classical.choice, Quot.sound, propext
+HistoryCount.lean	RepairHistory.transfer	Classical.choice, Quot.sound, propext
+HistoryCount.lean	RepairHistory.xor_switch	none
+HitBudget.lean	HitBudget.Device.history	propext
+HitBudget.lean	HitBudget.Device.single	propext
+HitBudget.lean	HitBudget.Device.support_bound	Classical.choice, Quot.sound, propext
+HitBudget.lean	HitBudget.Queue.exact_capacity	Classical.choice, Quot.sound, propext
+HitBudget.lean	HitBudget.Queue.full_recovery	propext
+HitBudget.lean	HitBudget.Queue.queue_run	propext
+HitBudget.lean	HitBudget.Queue.step_clear	propext
+HitBudget.lean	HitBudget.Queue.turn_undo	propext
+HitBudget.lean	HitBudget.Queue.undo_turn	propext
+HitBudget.lean	HitBudget.cases_count	propext
+HitBudget.lean	HitBudget.cases_distinct	Quot.sound, propext
+HitBudget.lean	HitBudget.conditional_budget	Quot.sound, propext
+HitBudget.lean	HitBudget.fresh_capacity	Classical.choice, Quot.sound, propext
+HitBudget.lean	HitBudget.record_capacity	Classical.choice, Quot.sound, propext
+HitBudget.lean	HitBudget.words_count	propext
+HitBudget.lean	HitBudget.words_distinct	Quot.sound, propext
+HitBudget.lean	HitBudget.words_exact	Classical.choice, Quot.sound, propext
+Inventory.lean	Inventory.back_cone	none
+Inventory.lean	Inventory.capacity_with_correlation	Quot.sound, propext
+Inventory.lean	Inventory.exact_rank	none
+Inventory.lean	Inventory.finite_horizon	Quot.sound, propext
+Inventory.lean	Inventory.iterate	Quot.sound, propext
+Inventory.lean	Inventory.no_fresh_reserve	Quot.sound, propext
+Inventory.lean	Inventory.one_round	Quot.sound, propext
+Inventory.lean	Inventory.runningSum_step	none
+JobLoops.lean	JobLoops.block_eq	Quot.sound, propext
+JobLoops.lean	JobLoops.displacement	Quot.sound, propext
+JobLoops.lean	JobLoops.envelope	Quot.sound, propext
+JobLoops.lean	JobLoops.first_difference	Classical.choice, Quot.sound, propext
+JobLoops.lean	JobLoops.first_order	propext
+JobLoops.lean	JobLoops.general_return	Quot.sound, propext
+JobLoops.lean	JobLoops.loop_eq	Quot.sound, propext
+JobLoops.lean	JobLoops.minus_plus	propext
+JobLoops.lean	JobLoops.next	Classical.choice, Quot.sound, propext
+JobLoops.lean	JobLoops.pack_count	Classical.choice, Quot.sound, propext
+JobLoops.lean	JobLoops.pack_mass	Quot.sound, propext
+JobLoops.lean	JobLoops.pack_total	Quot.sound, propext
+JobLoops.lean	JobLoops.period	Quot.sound, propext
+JobLoops.lean	JobLoops.period_eq	Quot.sound, propext
+JobLoops.lean	JobLoops.plus_minus	propext
+JobLoops.lean	JobLoops.plus_plus	propext
+JobLoops.lean	JobLoops.plus_return	propext
+JobLoops.lean	JobLoops.plus_zero	propext
+JobLoops.lean	JobLoops.price	Quot.sound, propext
+JobLoops.lean	JobLoops.remove_known	Quot.sound, propext
+JobLoops.lean	JobLoops.residual	Quot.sound, propext
+JobLoops.lean	JobLoops.reversible	propext
+JobLoops.lean	JobLoops.same_pack	Quot.sound, propext
+JobLoops.lean	JobLoops.sharp	Classical.choice, Quot.sound, propext
+JobLoops.lean	JobLoops.split_block	none
+JobLoops.lean	JobLoops.split_count	none
+JobLoops.lean	JobLoops.split_mass	none
+JobLoops.lean	JobLoops.triangular	Quot.sound, propext
+JobLoops.lean	JobLoops.two_orders	Quot.sound, propext
+Joint_Repair.lean	JointRepair.active_sector	propext
+Joint_Repair.lean	JointRepair.active_sum	propext
+Joint_Repair.lean	JointRepair.add_pair_cost	Quot.sound, propext
+Joint_Repair.lean	JointRepair.all_modes	propext
+Joint_Repair.lean	JointRepair.all_waiting	none
+Joint_Repair.lean	JointRepair.anticommutator	Quot.sound, propext
+Joint_Repair.lean	JointRepair.closure	none
+Joint_Repair.lean	JointRepair.comparison_active	propext
+Joint_Repair.lean	JointRepair.dark_iff	Classical.choice, Quot.sound, propext
+Joint_Repair.lean	JointRepair.diamond_bright	Quot.sound, propext
+Joint_Repair.lean	JointRepair.diamond_dark	Quot.sound, propext
+Joint_Repair.lean	JointRepair.energy_form	Quot.sound, propext
+Joint_Repair.lean	JointRepair.exactly_one_wrong	none
+Joint_Repair.lean	JointRepair.exposed_at_most_rows	Quot.sound, propext
+Joint_Repair.lean	JointRepair.extended_comparison	propext
+Joint_Repair.lean	JointRepair.full_coordinates	propext
+Joint_Repair.lean	JointRepair.indistinguishable	propext
+Joint_Repair.lean	JointRepair.involution	none
+Joint_Repair.lean	JointRepair.joint_skew	propext
+Joint_Repair.lean	JointRepair.joint_square	propext
+Joint_Repair.lean	JointRepair.labels_fixed	none
+Joint_Repair.lean	JointRepair.matched_derivatives	propext
+Joint_Repair.lean	JointRepair.matched_iff	Quot.sound, propext
+Joint_Repair.lean	JointRepair.narrow_window	Quot.sound, propext
+Joint_Repair.lean	JointRepair.opposite_response	propext
+Joint_Repair.lean	JointRepair.orthogonal_projectors	propext
+Joint_Repair.lean	JointRepair.reverse_both	propext
+Joint_Repair.lean	JointRepair.rotation_square	propext
+Joint_Repair.lean	JointRepair.row_identity	Quot.sound, propext
+Joint_Repair.lean	JointRepair.same_positions	propext
+Joint_Repair.lean	JointRepair.same_weight	propext
+Joint_Repair.lean	JointRepair.single_bound	Quot.sound, propext
+Joint_Repair.lean	JointRepair.skew	propext
+Joint_Repair.lean	JointRepair.split_input	propext
+Joint_Repair.lean	JointRepair.split_output	propext
+Joint_Repair.lean	JointRepair.tensor_fusion	propext
+Joint_Repair.lean	JointRepair.toggles	none
+Joint_Repair.lean	JointRepair.triangle	Quot.sound, propext
+Joint_Repair.lean	JointRepair.two_receipts	propext
+Last_Repair.lean	LastRepair.aligned	Quot.sound, propext
+Last_Repair.lean	LastRepair.bulk_length	Quot.sound, propext
+Last_Repair.lean	LastRepair.bulk_phase	Quot.sound, propext
+Last_Repair.lean	LastRepair.disjoint_paths	Quot.sound, propext
+Last_Repair.lean	LastRepair.equality	Quot.sound, propext
+Last_Repair.lean	LastRepair.first_gap	Classical.choice, Quot.sound, propext
+Last_Repair.lean	LastRepair.full_rate	Quot.sound, propext
+Last_Repair.lean	LastRepair.hidden_share	Classical.choice, Quot.sound, propext
+Last_Repair.lean	LastRepair.interior_test	Classical.choice, Quot.sound, propext
+Last_Repair.lean	LastRepair.lower_witness	Classical.choice, Quot.sound, propext
+Last_Repair.lean	LastRepair.many	Quot.sound, propext
+Last_Repair.lean	LastRepair.minus_gap	Quot.sound, propext
+Last_Repair.lean	LastRepair.norm_bound	Classical.choice, Quot.sound, propext
+Last_Repair.lean	LastRepair.odd_dark	Classical.choice, Quot.sound, propext
+Last_Repair.lean	LastRepair.odd_difference	Quot.sound, propext
+Last_Repair.lean	LastRepair.opposed	Classical.choice, Quot.sound, propext
+Last_Repair.lean	LastRepair.plus_gap	Quot.sound, propext
+Last_Repair.lean	LastRepair.single	Quot.sound, propext
+Last_Repair.lean	LastRepair.sq_nonneg	Quot.sound, propext
+Last_Repair.lean	LastRepair.square_mod	Quot.sound, propext
+Last_Repair.lean	LastRepair.three_shares	Classical.choice, Quot.sound, propext
+Last_Repair.lean	LastRepair.twice_product	Quot.sound, propext
+Last_Repair.lean	LastRepair.two_moving	Classical.choice, Quot.sound, propext
+Last_Repair.lean	LastRepair.unseen_seam	Classical.choice, Quot.sound, propext
+Last_Repair.lean	LastRepair.upper_witness	Classical.choice, Quot.sound, propext
+LegacyMode.lean	LegacyMode.balanced_paths	Quot.sound, propext
+LegacyMode.lean	LegacyMode.cauchy	Quot.sound, propext
+LegacyMode.lean	LegacyMode.congestion	Quot.sound, propext
+LegacyMode.lean	LegacyMode.dissipation	Quot.sound, propext
+LegacyMode.lean	LegacyMode.exchange_sums	Quot.sound, propext
+LegacyMode.lean	LegacyMode.frozen	none
+LegacyMode.lean	LegacyMode.null_lines	Quot.sound, propext
+LegacyMode.lean	LegacyMode.odd_blocks	Quot.sound, propext
+LegacyMode.lean	LegacyMode.path_cost	Quot.sound, propext
+LegacyMode.lean	LegacyMode.price	Quot.sound, propext
+LegacyMode.lean	LegacyMode.range_total	propext
+LegacyMode.lean	LegacyMode.target	Quot.sound, propext
+LegacyMode.lean	LegacyMode.unwritable	none
+LegacyMode.lean	LegacyMode.wallis_bracket	none
+LegacyMode.lean	LegacyMode.write_step	Quot.sound, propext
+LegacyOpening.lean	LegacyOpening.opening_bound	Quot.sound, propext
+LegacyOpening.lean	LegacyOpening.opening_length	Quot.sound, propext
+LegacyOpening.lean	LegacyOpening.slack	Quot.sound, propext
+LegacyOpening.lean	LegacyOpening.weighted_square	Quot.sound, propext
+License.lean	License.binary_words	propext
+License.lean	License.certain	propext
+License.lean	License.code_approved	Classical.choice, Quot.sound, propext
+License.lean	License.complete_count	propext
+License.lean	License.different	none
+License.lean	License.distinct_targets	Classical.choice, Quot.sound, propext
+License.lean	License.encode_injective	Classical.choice, Quot.sound, propext
+License.lean	License.exactly_one_empty	propext
+License.lean	License.forced_target	propext
+License.lean	License.four_codes	Classical.choice, Quot.sound, propext
+License.lean	License.grant_agrees	Classical.choice, Quot.sound, propext
+License.lean	License.grant_duty	Classical.choice, Quot.sound, propext
+License.lean	License.grant_iff	Classical.choice, Quot.sound, propext
+License.lean	License.incomplete_count	propext
+License.lean	License.maximal	Classical.choice, Quot.sound, propext
+License.lean	License.no_work	propext
+License.lean	License.order_iff	propext
+License.lean	License.reversible	propext
+License.lean	License.same_target	none
+License.lean	License.sum_join	propext
+License.lean	License.switch	propext
+License.lean	License.twice	propext
+License.lean	License.two_of_eighty_one	Classical.choice, Quot.sound, propext
+License.lean	License.undo	none
+License.lean	License.unique_completion	Classical.choice, Quot.sound, propext
+License.lean	License.unique_view	propext
+Lifetime.lean	Seed.Network.adjacent_budget	Quot.sound, propext
+Lifetime.lean	Seed.Network.exact_budget	Quot.sound, propext
+Lifetime.lean	Seed.Network.full_identity	Quot.sound, propext
+Lifetime.lean	Seed.Network.hold_budget	Quot.sound, propext
+Lifetime.lean	Seed.Network.propagated	Quot.sound, propext
+Lifetime.lean	Seed.Network.renewal	Quot.sound, propext
+Lifetime.lean	Seed.Network.score_le	Quot.sound, propext
+Lifetime.lean	Seed.telescope	Quot.sound, propext
+Lifetime.lean	Seed.test_bound	Quot.sound, propext
+Lifetime.lean	Seed.test_norm	Quot.sound, propext
+Lifetime.lean	Seed.total_const	propext
+Lifetime.lean	Seed.total_le	Quot.sound, propext
+Lifetime.lean	Seed.total_mul	propext
+Live_Answer.lean	LiveAnswer.above_step	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.bottom_tail	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.countFrom_eq	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.current_label	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.depth_le_width	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.east_test	Classical.choice, Quot.sound, propext
+Live_Answer.lean	LiveAnswer.exterior_none	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.exterior_some	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.interior_step	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.live_eq_width	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.live_step	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.lost_link	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.no_cross	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.north_test	Classical.choice, Quot.sound, propext
+Live_Answer.lean	LiveAnswer.odd_step	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.overflow_loses_bit	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.overflow_same_q	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.overlap_eq	none
+Live_Answer.lean	LiveAnswer.phase	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.positive	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.radius	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.readout	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.root_recovered	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.row_bound	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.row_zero	none
+Live_Answer.lean	LiveAnswer.same_shape	Quot.sound, propext
+Live_Answer.lean	LiveAnswer.sign_mul	none
+Live_Answer.lean	LiveAnswer.trace_link	none
+LivingCost.lean	LivingRing.change_charge	propext
+LivingCost.lean	LivingRing.charge_move	Quot.sound, propext
+LivingCost.lean	LivingRing.continuing_split	Classical.choice, Quot.sound, propext
+LivingCost.lean	LivingRing.low_charge	propext
+LivingCost.lean	LivingRing.mixed_block	Classical.choice, Quot.sound, propext
+LivingCost.lean	LivingRing.next_donor	Classical.choice, Quot.sound, propext
+LivingCost.lean	LivingRing.periodic_mod	propext
+LivingCost.lean	LivingRing.pulse_changes	Classical.choice, Quot.sound, propext
+LivingCost.lean	LivingRing.redraw_attained	Classical.choice, Quot.sound, propext
+LivingCost.lean	LivingRing.redraw_lower	Classical.choice, Quot.sound, propext
+LivingCost.lean	LivingRing.redraw_period	Classical.choice, Quot.sound, propext
+LivingCost.lean	LivingRing.repeat_charge	Quot.sound, propext
+LivingCost.lean	LivingRing.sign_triangle	none
+LivingCost.lean	LivingRing.slack_span	Classical.choice, Quot.sound, propext
+LivingCost.lean	LivingRing.split_charge	propext
+LivingCost.lean	LivingRing.two_changes	Quot.sound, propext
+LivingDriver.lean	LivingRing.controller_cost	Classical.choice, Quot.sound, propext
+LivingDriver.lean	LivingRing.flips_period	Quot.sound, propext
+LivingDriver.lean	LivingRing.fundamental_divides	Quot.sound, propext
+LivingDriver.lean	LivingRing.fundamental_exists	Classical.choice, Quot.sound, propext
+LivingDriver.lean	LivingRing.fundamental_mixed	Quot.sound, propext
+LivingDriver.lean	LivingRing.period_price	Quot.sound, propext
+LivingDriver.lean	LivingRing.period_remainder	propext
+LivingDriver.lean	LivingRing.prime_occupancy	Classical.choice, Quot.sound, propext
+LivingDriver.lean	LivingRing.pulse_fundamental	Quot.sound, propext
+LivingDriver.lean	LivingRing.recurrence_period	Quot.sound, propext
+LivingDriver.lean	LivingRing.repeat_mult	propext
+LivingDriver.lean	LivingRing.same_future	none
+LivingDriver.lean	LivingRing.spectrum_attained	Classical.choice, Quot.sound, propext
+LivingDriver.lean	LivingRing.state_separation	Quot.sound, propext
+LivingGate.lean	LivingRing.gate_complete	Classical.choice, Quot.sound, propext
+LivingGate.lean	LivingRing.gate_defect	Quot.sound, propext
+LivingGate.lean	LivingRing.gate_retains	Quot.sound, propext
+LivingGate.lean	LivingRing.gate_sustains	Classical.choice, Quot.sound, propext
+LivingGate.lean	LivingRing.handoff_twice	propext
+LivingGate.lean	LivingRing.local_realization	Classical.choice, Quot.sound, propext
+LivingGate.lean	LivingRing.retune_aligned	none
+LivingGate.lean	LivingRing.retune_inverse	none
+LivingGate.lean	LivingRing.two_sites_insufficient	Classical.choice, Quot.sound, propext
+LivingRing.lean	LivingRing.arrange_retains	Quot.sound, propext
+LivingRing.lean	LivingRing.arrange_word	none
+LivingRing.lean	LivingRing.capacity_iff	Classical.choice, Quot.sound, propext
+LivingRing.lean	LivingRing.classify_orders	Quot.sound, propext
+LivingRing.lean	LivingRing.forced_redraw	Classical.choice, Quot.sound, propext
+LivingRing.lean	LivingRing.mixed_service	Classical.choice, Quot.sound, propext
+LivingRing.lean	LivingRing.one_period_uniform	none
+LivingRing.lean	LivingRing.pulse_mixed	Quot.sound, propext
+LivingRing.lean	LivingRing.pulse_repeats	propext
+LivingRing.lean	LivingRing.read_slot	Quot.sound, propext
+LivingRing.lean	LivingRing.read_vacancy	Quot.sound, propext
+LivingRing.lean	LivingRing.realize_word	Classical.choice, Quot.sound, propext
+LivingRing.lean	LivingRing.redraw_exact	Quot.sound, propext
+LivingRing.lean	LivingRing.redraw_on_success	Classical.choice, Quot.sound, propext
+LivingRing.lean	LivingRing.service_period	Classical.choice, Quot.sound, propext
+LivingRing.lean	LivingRing.shortfall	Classical.choice, Quot.sound, propext
+LivingRing.lean	LivingRing.sign_totals	Quot.sound, propext
+LivingRing.lean	LivingRing.tour_consensus	Classical.choice, Quot.sound, propext
+LivingRing.lean	LivingRing.zero_change	none
+LocalWitness.lean	Receiver.both_needed	propext
+LocalWitness.lean	Receiver.extremes	Quot.sound, propext
+LocalWitness.lean	Receiver.sound	Quot.sound, propext
+LocalWitness.lean	Receiver.unanimous	Quot.sound, propext
+LocalWitness.lean	Receiver.visited	Classical.choice, Quot.sound, propext
+LoopForce.lean	LoopForce.driven_current	Classical.choice, Quot.sound, propext
+LoopForce.lean	LoopForce.edge_certificate	Quot.sound, propext
+LoopForce.lean	LoopForce.force_production	Classical.choice, Quot.sound, propext
+LoopForce.lean	LoopForce.hit_exchange	Quot.sound, propext
+LoopForce.lean	LoopForce.hits_positive	Classical.choice, Quot.sound, propext
+LoopForce.lean	LoopForce.join_sum	propext
+LoopForce.lean	LoopForce.loop_family	Classical.choice, Quot.sound, propext
+LoopForce.lean	LoopForce.loop_telescope	Quot.sound, propext
+LoopForce.lean	LoopForce.one_tour	Quot.sound, propext
+LoopForce.lean	LoopForce.orientation_free	Quot.sound, propext
+LoopForce.lean	LoopForce.overlap_bound	Classical.choice, Quot.sound, propext
+LoopForce.lean	LoopForce.overlap_columns	Quot.sound, propext
+LoopForce.lean	LoopForce.ratio_family	Classical.choice, Quot.sound, propext
+LoopForce.lean	LoopForce.visit_defect	Quot.sound, propext
+LoopForce.lean	LoopForce.visit_total	propext
+MarkCost.lean	Receiver.no_three	Quot.sound, propext
+MarkCost.lean	Receiver.obligation	Quot.sound, propext
+MarkCost.lean	Receiver.works	Quot.sound, propext
+MatchingBridge.lean	MatchingBridge.digits	Quot.sound, propext
+MatchingBridge.lean	MatchingBridge.handoff	Quot.sound, propext
+MatchingBridge.lean	MatchingBridge.hole	Quot.sound, propext
+MatchingBridge.lean	MatchingBridge.lift	none
+MatchingBridge.lean	MatchingBridge.same	Quot.sound, propext
+MatchingBridge.lean	MatchingBridge.two_sweep_estimate	Quot.sound, propext
+MatchingGap.lean	MatchingGap.coherent_optimum	Classical.choice, Quot.sound, propext
+MatchingGap.lean	MatchingGap.coherent_two	Quot.sound, propext
+MatchingGap.lean	MatchingGap.cost	Quot.sound, propext
+MatchingGap.lean	MatchingGap.cyclic_zero	Quot.sound, propext
+MatchingGap.lean	MatchingGap.even_source	Quot.sound, propext
+MatchingGap.lean	MatchingGap.even_start	Quot.sound, propext
+MatchingGap.lean	MatchingGap.inverse_cost	Quot.sound, propext
+MatchingGap.lean	MatchingGap.matching_degree	Classical.choice, Quot.sound, propext
+MatchingGap.lean	MatchingGap.matching_floor	Classical.choice, Quot.sound, propext
+MatchingGap.lean	MatchingGap.odd_gap	Quot.sound, propext
+MatchingGap.lean	MatchingGap.odd_source	Classical.choice, Quot.sound, propext
+MatchingGap.lean	MatchingGap.off_diagonal	Quot.sound, propext
+MatchingGap.lean	MatchingGap.power_bound	Quot.sound, propext
+MatchingGap.lean	MatchingGap.skew_diag	Quot.sound, propext
+MatchingGap.lean	MatchingGap.slide	Quot.sound, propext
+MatchingGap.lean	MatchingGap.spectral_cost	Quot.sound, propext
+MatchingGap.lean	MatchingGap.spectral_score	Quot.sound, propext
+MatchingGap.lean	MatchingGap.start_deficit	Classical.choice, Quot.sound, propext
+MatchingGap.lean	MatchingGap.start_target	Quot.sound, propext
+MatchingGap.lean	MatchingGap.target	Classical.choice, Quot.sound, propext
+MistakeRoots.lean	Mistake.base_root	propext
+MistakeRoots.lean	Mistake.census	propext
+MistakeRoots.lean	Mistake.dot_add	Quot.sound, propext
+MistakeRoots.lean	Mistake.dot_addR	Quot.sound, propext
+MistakeRoots.lean	Mistake.dot_comm	propext
+MistakeRoots.lean	Mistake.dot_neg	Quot.sound, propext
+MistakeRoots.lean	Mistake.dot_negR	Quot.sound, propext
+MistakeRoots.lean	Mistake.faithful	Classical.choice, Quot.sound, propext
+MistakeRoots.lean	Mistake.generate	Quot.sound, propext
+MistakeRoots.lean	Mistake.integral	Classical.choice, Quot.sound, propext
+MistakeRoots.lean	Mistake.negate	Quot.sound, propext
+MistakeRoots.lean	Mistake.size	none
+Mobility.lean	Mobility.conservation	Quot.sound, propext
+Mobility.lean	Mobility.excess	Quot.sound, propext
+Mobility.lean	Mobility.joint_cost	Quot.sound, propext
+Mobility.lean	Mobility.minimum	Quot.sound, propext
+Mobility.lean	Mobility.power	Quot.sound, propext
+Mobility.lean	Mobility.reduce	Quot.sound, propext
+Moving_Cut.lean	MovingCut.actualMotion	none
+Moving_Cut.lean	MovingCut.add	propext
+Moving_Cut.lean	MovingCut.charge	none
+Moving_Cut.lean	MovingCut.completeJob	none
+Moving_Cut.lean	MovingCut.force	Quot.sound, propext
+Moving_Cut.lean	MovingCut.inverse	none
+Moving_Cut.lean	MovingCut.inverseOther	none
+Moving_Cut.lean	MovingCut.neutral	propext
+Moving_Cut.lean	MovingCut.ordinary	none
+Moving_Cut.lean	MovingCut.periodThree	none
+Moving_Cut.lean	MovingCut.realize	propext
+Moving_Cut.lean	MovingCut.twoReadings	propext
+OddPending.lean	OddPending.odd_bound	Classical.choice, Quot.sound, propext
+OddPending.lean	OddPending.one_loss	Quot.sound, propext
+OddPending.lean	OddPending.product_floor	Quot.sound, propext
+OddPending.lean	OddPending.same_side	Classical.choice, Quot.sound, propext
+OddPending.lean	OddPending.split_sign	Quot.sound, propext
+OneContact.lean	Mistake.Readings.classification	Classical.choice, Quot.sound, propext
+OneContact.lean	Mistake.Readings.contact	Quot.sound, propext
+OneContact.lean	Mistake.Readings.decompose	Classical.choice, Quot.sound, propext
+OneContact.lean	Mistake.Readings.distinguish	Classical.choice, Quot.sound, propext
+OneContact.lean	Mistake.Readings.inventory	none
+OneContact.lean	Mistake.Readings.linear	Classical.choice, Quot.sound, propext
+OneContact.lean	Mistake.Readings.missed	Quot.sound, propext
+OneContact.lean	Mistake.Readings.run_difference	Classical.choice, Quot.sound, propext
+OrbitSign.lean	OrbitSign.antipode	Quot.sound, propext
+OrbitSign.lean	OrbitSign.back	Quot.sound, propext
+OrbitSign.lean	OrbitSign.clock	Quot.sound, propext
+OrbitSign.lean	OrbitSign.finish	Quot.sound, propext
+OrbitSign.lean	OrbitSign.mirror	Quot.sound, propext
+OrbitSign.lean	OrbitSign.odd	Quot.sound, propext
+OrbitSign.lean	OrbitSign.pm	Quot.sound, propext
+OrbitSign.lean	OrbitSign.start	Quot.sound, propext
+OrbitSign.lean	OrbitSign.wrap	propext
+OrbitSign.lean	OrbitSign.write_read	Quot.sound, propext
+PacketBudget.lean	Window.control	Classical.choice, Quot.sound, propext
+PacketBudget.lean	Window.finite_bound	Classical.choice, Quot.sound, propext
+PacketBudget.lean	Window.match_width	Classical.choice, Quot.sound, propext
+PacketBudget.lean	Window.spanBudget	Quot.sound, propext
+PacketMass.lean	Packet.count	Quot.sound, propext
+PacketMass.lean	Packet.last	Quot.sound, propext
+PacketMass.lean	Packet.lower	Classical.choice, Quot.sound, propext
+PacketMass.lean	Packet.mass	Classical.choice, Quot.sound, propext
+PacketMass.lean	Packet.replicate	Quot.sound, propext
+PacketMass.lean	Packet.start	Classical.choice, Quot.sound, propext
+PacketMass.lean	Packet.tally	Classical.choice, Quot.sound, propext
+PacketMass.lean	Packet.total_add	Quot.sound, propext
+PacketMass.lean	Packet.total_sum	Quot.sound, propext
+PairParity.lean	PairParity.K_commute	Quot.sound, propext
+PairParity.lean	PairParity.K_square_A	Quot.sound, propext
+PairParity.lean	PairParity.K_square_B	Quot.sound, propext
+PairParity.lean	PairParity.channels	Quot.sound, propext
+PairParity.lean	PairParity.conjugate_A	Quot.sound, propext
+PairParity.lean	PairParity.conjugate_B	Quot.sound, propext
+PairParity.lean	PairParity.contact_unchanged	Quot.sound, propext
+PairParity.lean	PairParity.echo_one	Quot.sound, propext
+PairParity.lean	PairParity.echo_pair	Quot.sound, propext
+PairParity.lean	PairParity.endpoint_commute	Quot.sound, propext
+PairParity.lean	PairParity.exact_parity	Quot.sound, propext
+PairParity.lean	PairParity.full_commute	Quot.sound, propext
+PairParity.lean	PairParity.half_commute	Quot.sound, propext
+PairParity.lean	PairParity.half_recover	Quot.sound, propext
+PairParity.lean	PairParity.half_zero	Quot.sound, propext
+PairParity.lean	PairParity.linear_A	Quot.sound, propext
+PairParity.lean	PairParity.linear_B	Quot.sound, propext
+PairParity.lean	PairParity.linear_fault	Quot.sound, propext
+PairParity.lean	PairParity.matched_undo	Quot.sound, propext
+PairParity.lean	PairParity.midpoint_disjoint	Quot.sound, propext
+PairParity.lean	PairParity.mixed_after_fault	none
+PairParity.lean	PairParity.mixed_marginal	none
+PairParity.lean	PairParity.mixed_vacancy	none
+PairParity.lean	PairParity.no_kernel_X	Quot.sound, propext
+PairParity.lean	PairParity.no_kernel_Z	Quot.sound, propext
+PairParity.lean	PairParity.sector_fault	propext
+PairParity.lean	PairParity.sector_flip	propext
+PairParity.lean	PairParity.sector_scale	propext
+PairParity.lean	PairParity.spare_restored	Quot.sound, propext
+PairParity.lean	PairParity.square_A	Quot.sound, propext
+PairParity.lean	PairParity.square_B	Quot.sound, propext
+PairParity.lean	PairParity.two_controls	propext
+PairParity.lean	PairParity.vacuum_even	propext
+Parity.lean	Seed.Timing.constant_read	Quot.sound, propext
+Parity.lean	Seed.Timing.criterion	Quot.sound, propext
+Parity.lean	Seed.Timing.equal_neighbors	Quot.sound, propext
+Parity.lean	Seed.Timing.linear_growth	Quot.sound, propext
+Parity.lean	Seed.Timing.mode	Quot.sound, propext
+Parity.lean	Seed.Timing.runs_for	Quot.sound, propext
+Parity.lean	Seed.Timing.same_parity	Quot.sound, propext
+Parity.lean	Seed.Timing.separated	Quot.sound, propext
+Parity.lean	Seed.Timing.starts	Quot.sound, propext
+Parity.lean	Seed.Timing.unit	propext
+PassiveReader.lean	PassiveReader.identical	Quot.sound, propext
+PassiveReader.lean	PassiveReader.invariant	Quot.sound, propext
+PassiveReader.lean	PassiveReader.kernel	Quot.sound, propext
+PassiveReader.lean	PassiveReader.loss	Quot.sound, propext
+PassiveReader.lean	PassiveReader.pairing	Quot.sound, propext
+PassiveReader.lean	PassiveReader.refill	Quot.sound, propext
+PassiveReader.lean	PassiveReader.same_support	Quot.sound, propext
+PassiveReader.lean	PassiveReader.zero_norm	Quot.sound, propext
+PastCarry.lean	Carry.Cassini.advance	none
+PastCarry.lean	Carry.Cassini.constant	none
+PastCarry.lean	Carry.Cassini.mapEquation	none
+PastCarry.lean	Carry.Cassini.shuffle	none
+PastCarry.lean	Carry.Cassini.square	none
+PastCarry.lean	Carry.Prefix.entry	propext
+PastCarry.lean	Carry.Prefix.returns	propext
+PastCarry.lean	Carry.Prefix.table	propext
+PastCarry.lean	Carry.Sparse.support	Quot.sound, propext
+PastCarry.lean	Carry.Sparse.unique	Quot.sound, propext
+PastCarry.lean	Carry.apart	none
+PastCarry.lean	Carry.cancel	none
+PastCarry.lean	Carry.cancelLeft	none
+PastCarry.lean	Carry.distributive	none
+PastCarry.lean	Carry.forced	none
+PastCarry.lean	Carry.globalFreedom	none
+PastCarry.lean	Carry.gramUnchanged	none
+PastCarry.lean	Carry.interchange	none
+PastCarry.lean	Carry.pairCancel	propext
+PastCarry.lean	Carry.projection	none
+PastCarry.lean	Carry.redo	Quot.sound, propext
+PastCarry.lean	Carry.relativeSwap	none
+PastCarry.lean	Carry.reversal	Quot.sound, propext
+PastCarry.lean	Carry.sameGap	none
+PastCarry.lean	Carry.sensitive	none
+PastCarry.lean	Carry.skewAll	none
+PastCarry.lean	Carry.skewEntry	none
+PastCarry.lean	Carry.skewSum	none
+PastCarry.lean	Carry.twiceSwap	none
+PastCarry.lean	Carry.twiceSwitch	Quot.sound, propext
+PastCarry.lean	Carry.undo	Quot.sound, propext
+PendingGap.lean	PendingGap.contrast	Classical.choice, Quot.sound, propext
+PendingGap.lean	PendingGap.critical	none
+PendingGap.lean	PendingGap.exit_squares	Quot.sound, propext
+PendingGap.lean	PendingGap.fast	Quot.sound, propext
+PendingGap.lean	PendingGap.shifted	Quot.sound, propext
+PendingGap.lean	PendingGap.slow	Quot.sound, propext
+PendingSign.lean	PendingSign.deficit	Quot.sound, propext
+PendingSign.lean	PendingSign.missing_column	Quot.sound, propext
+PendingSign.lean	PendingSign.orthogonal	Classical.choice, Quot.sound, propext
+PendingSign.lean	PendingSign.perfect	Classical.choice, Quot.sound, propext
+PendingSign.lean	PendingSign.zero_norm	Quot.sound, propext
+PopulationRead.lean	Mistake.Readings.Network.characterization	Classical.choice, Quot.sound, propext
+PopulationRead.lean	Mistake.Readings.Network.local_criterion	Classical.choice, Quot.sound, propext
+PopulationRead.lean	Mistake.Readings.Network.propagate	Quot.sound, propext
+PopulationRead.lean	Mistake.Readings.Network.recover_all	Classical.choice, Quot.sound, propext
+PopulationRead.lean	Mistake.Readings.Network.uncovered	Classical.choice, Quot.sound, propext
+PortCycle.lean	PortCycle.accumulated_charge	Quot.sound, propext
+PortCycle.lean	PortCycle.all_live	Quot.sound, propext
+PortCycle.lean	PortCycle.backward_gate	Classical.choice, Quot.sound, propext
+PortCycle.lean	PortCycle.cross_inverse	propext
+PortCycle.lean	PortCycle.cross_return	Classical.choice, Quot.sound, propext
+PortCycle.lean	PortCycle.cycle_charge	Quot.sound, propext
+PortCycle.lean	PortCycle.cycle_inverses	Classical.choice, Quot.sound, propext
+PortCycle.lean	PortCycle.endpoint_stops	Quot.sound, propext
+PortCycle.lean	PortCycle.finite_return	Classical.choice, Quot.sound, propext
+PortCycle.lean	PortCycle.forward_charge	Quot.sound, propext
+PortCycle.lean	PortCycle.forward_gate	Quot.sound, propext
+PortCycle.lean	PortCycle.global_magnitude	Quot.sound, propext
+PortCycle.lean	PortCycle.iter_join	none
+PortCycle.lean	PortCycle.iter_shift	propext
+PortCycle.lean	PortCycle.local_magnitude	Quot.sound, propext
+PortCycle.lean	PortCycle.other_socket	Quot.sound, propext
+PortCycle.lean	PortCycle.path_magnitude	Quot.sound, propext
+PortCycle.lean	PortCycle.positive_iff	Classical.choice, Quot.sound, propext
+PortCycle.lean	PortCycle.positive_port	Quot.sound, propext
+PortCycle.lean	PortCycle.return_time	Classical.choice, Quot.sound, propext
+PortCycle.lean	PortCycle.reverse_charge	Quot.sound, propext
+PortCycle.lean	PortCycle.single_cycle	Classical.choice, Quot.sound, propext
+PortCycle.lean	PortCycle.successor_bijective	Classical.choice, Quot.sound, propext
+PortCycle.lean	PortCycle.traverse_residents	Classical.choice, Quot.sound, propext
+ProbeBudget.lean	ProbeBudget.add_left	propext
+ProbeBudget.lean	ProbeBudget.add_right	Quot.sound, propext
+ProbeBudget.lean	ProbeBudget.collision	Classical.choice, Quot.sound, propext
+ProbeBudget.lean	ProbeBudget.dot_add	propext
+ProbeBudget.lean	ProbeBudget.dot_basis	propext
+ProbeBudget.lean	ProbeBudget.dot_swap	propext
+ProbeBudget.lean	ProbeBudget.entry	propext
+ProbeBudget.lean	ProbeBudget.faithful	Quot.sound, propext
+ProbeBudget.lean	ProbeBudget.fixed	propext
+ProbeBudget.lean	ProbeBudget.kernel	Classical.choice, Quot.sound, propext
+ProbeBudget.lean	ProbeBudget.linear_eval	Quot.sound, propext
+ProbeBudget.lean	ProbeBudget.missed_form	Classical.choice, Quot.sound, propext
+ProbeBudget.lean	ProbeBudget.xor_shuffle	none
+ProbeSharp.lean	ProbeSharp.adaptive	Classical.choice, Quot.sound, propext
+ProbeSharp.lean	ProbeSharp.adjacent	Classical.choice, Quot.sound, propext
+ProbeSharp.lean	ProbeSharp.axis_bits	Quot.sound, propext
+ProbeSharp.lean	ProbeSharp.axis_root	propext
+ProbeSharp.lean	ProbeSharp.bit_add	Quot.sound, propext
+ProbeSharp.lean	ProbeSharp.bit_neg	Classical.choice, Quot.sound, propext
+ProbeSharp.lean	ProbeSharp.compatible	Classical.choice, Quot.sound, propext
+ProbeSharp.lean	ProbeSharp.escape	Classical.choice, Quot.sound, propext
+ProbeSharp.lean	ProbeSharp.even	Quot.sound, propext
+ProbeSharp.lean	ProbeSharp.fifteen	Quot.sound, propext
+ProbeSharp.lean	ProbeSharp.fourteen	Classical.choice, Quot.sound, propext
+ProbeSharp.lean	ProbeSharp.link	propext
+ProbeSharp.lean	ProbeSharp.minimum	Classical.choice, Quot.sound, propext
+ProbeSharp.lean	ProbeSharp.opposite	Classical.choice, Quot.sound, propext
+ProbeSharp.lean	ProbeSharp.project	Quot.sound, propext
+ProbeSharp.lean	ProbeSharp.same_path	propext
+ProbeSharp.lean	ProbeSharp.toggle_rev	Quot.sound, propext
+ProbeSharp.lean	ProbeSharp.toggle_sum	Quot.sound
+ProbeSharp.lean	ProbeSharp.toggle_zero	Quot.sound, propext
+R67Chain.lean	R67.deck_opposite	Quot.sound, propext
+R67Chain.lean	R67.reflection_test	Quot.sound, propext
+R67Chain.lean	R67.renewal_chain	Classical.choice, Quot.sound, propext
+R67Cone.lean	R67.ConeLaws.doubleZero	none
+R67Cone.lean	R67.ConeLaws.mulSub	propext
+R67Cone.lean	R67.ConeLaws.mulZeroIff	none
+R67Cone.lean	R67.ConeLaws.plusMinusDiff	propext
+R67Cone.lean	R67.ConeLaws.plusMinusSum	none
+R67Cone.lean	R67.ConeLaws.squareDiff	propext
+R67Cone.lean	R67.ConeLaws.subEq	none
+R67Cone.lean	R67.ConeLaws.subZero	propext
+R67Cone.lean	R67.common_dark_from_cone	propext
+R67Cone.lean	R67.common_staggered_dark	propext
+R67Cone.lean	R67.cone_with_creation_iff	propext
+R67Cone.lean	R67.connected_dark_iff	propext
+R67Cone.lean	R67.edgewise_dark_column	propext
+R67Cone.lean	R67.integer_cone_laws	Quot.sound, propext
+R67Cone.lean	R67.pair_dark_iff	propext
+R67Cone.lean	R67.paired_edge_coefficient	propext
+R67Cone.lean	R67.parity_along_edge	propext
+R67Cone.lean	R67.path_parity	propext
+R67Cone.lean	R67.single_cone_branches	propext
+R67Cone.lean	R67.single_cone_iff	propext
+R67Cone.lean	R67.staggered_dark	propext
+R67Cone.lean	R67.staggered_dark_converse	propext
+R67Cone.lean	R67.staggered_opposite	propext
+R67Cone.lean	R67.straight_creation	propext
+R67Continuation.lean	R67.Cyclic.bound_attained	Quot.sound, propext
+R67Continuation.lean	R67.Cyclic.component_bound	Quot.sound, propext
+R67Continuation.lean	R67.Cyclic.crossA	none
+R67Continuation.lean	R67.Cyclic.crossB	none
+R67Continuation.lean	R67.Cyclic.example_valid	Quot.sound, propext
+R67Continuation.lean	R67.Cyclic.fourth	none
+R67Continuation.lean	R67.Cyclic.sixteen	Quot.sound, propext
+R67Continuation.lean	R67.D4.action_on_generator	Quot.sound, propext
+R67Continuation.lean	R67.D4.action_product	Quot.sound, propext
+R67Continuation.lean	R67.D4.all_reached	Quot.sound, propext
+R67Continuation.lean	R67.D4.central_half_turn	Quot.sound, propext
+R67Continuation.lean	R67.D4.collapse_to_half_turn	Quot.sound, propext
+R67Continuation.lean	R67.D4.collision	Quot.sound, propext
+R67Continuation.lean	R67.D4.d4_assoc	Quot.sound, propext
+R67Continuation.lean	R67.D4.eight	propext
+R67Continuation.lean	R67.D4.eight_outcomes_iff	Quot.sound, propext
+R67Continuation.lean	R67.D4.faithful	Quot.sound, propext
+R67Continuation.lean	R67.D4.four_outcomes	Quot.sound, propext
+R67Continuation.lean	R67.D4.inverse	Quot.sound, propext
+R67Continuation.lean	R67.D4.kernel_test	Quot.sound, propext
+R67Continuation.lean	R67.D4.left_diff	Quot.sound, propext
+R67Continuation.lean	R67.D4.normal_form	Quot.sound, propext
+R67Continuation.lean	R67.D4.only_turns	Quot.sound, propext
+R67Continuation.lean	R67.D4.opposite_square	none
+R67Continuation.lean	R67.D4.order_witness	Quot.sound, propext
+R67Continuation.lean	R67.D4.reduce_append	Quot.sound, propext
+R67Continuation.lean	R67.D4.reflection_product	Quot.sound, propext
+R67Continuation.lean	R67.D4.regular_example	Quot.sound, propext
+R67Continuation.lean	R67.D4.run_append	none
+R67Continuation.lean	R67.D4.same_history_iff	Quot.sound, propext
+R67Continuation.lean	R67.D4.turn_difference	Quot.sound, propext
+R67Continuation.lean	R67.D4.turn_moves	Quot.sound, propext
+R67Continuation.lean	R67.D4.turn_test	Quot.sound, propext
+R67Continuation.lean	R67.D4.unit	Quot.sound, propext
+R67Continuation.lean	R67.D4.vertex_example	propext
+R67Continuation.lean	R67.claim_relocation	propext
+R67Continuation.lean	R67.closed_history_idle	Quot.sound, propext
+R67Continuation.lean	R67.diagonal_square	Quot.sound, propext
+R67Continuation.lean	R67.diagonal_square_entry	propext
+R67Continuation.lean	R67.dress_involutive	Quot.sound, propext
+R67Continuation.lean	R67.edit_is_conjugation	Quot.sound, propext
+R67Continuation.lean	R67.fiveSlot_forces_diagonal	Quot.sound, propext
+R67Continuation.lean	R67.fiveSlot_of_phase	Quot.sound, propext
+R67Continuation.lean	R67.fiveSlot_phase	Quot.sound, propext
+R67Continuation.lean	R67.four_scales	Quot.sound, propext
+R67Continuation.lean	R67.gated_xor	propext
+R67Continuation.lean	R67.handover_phase	Quot.sound, propext
+R67Continuation.lean	R67.history_parity	Quot.sound, propext
+R67Continuation.lean	R67.mm_scale	Quot.sound, propext
+R67Continuation.lean	R67.normalize_involution	Quot.sound, propext
+R67Continuation.lean	R67.projective_square_iff	Quot.sound, propext
+R67Continuation.lean	R67.revision_is_parity	propext
+R67Orbit.lean	R67.backwardTransfer_iff	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.cancelOffset	propext
+R67Orbit.lean	R67.chart_horizontal	Quot.sound, propext
+R67Orbit.lean	R67.chart_injective	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.chart_matching	Quot.sound, propext
+R67Orbit.lean	R67.chart_patch	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.chart_vertical	propext
+R67Orbit.lean	R67.cycle_adjacency	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.first_exact_return	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.forwardTransfer_iff	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.holeAt_period	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.holeAt_reduce	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.holeAt_succ	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.holeAt_zero	propext
+R67Orbit.lean	R67.matchAt_eq_iff	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.matchAt_injective	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.matchAt_period	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.matchAt_reduce	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.matchAt_succ	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.matchAt_zero	Quot.sound, propext
+R67Orbit.lean	R67.matchIndex	none
+R67Orbit.lean	R67.matching_covers	Quot.sound, propext
+R67Orbit.lean	R67.matching_first	Quot.sound, propext
+R67Orbit.lean	R67.matching_injective	Quot.sound, propext
+R67Orbit.lean	R67.matching_misses_vacancy	Quot.sound, propext
+R67Orbit.lean	R67.matching_pair_injective	Quot.sound, propext
+R67Orbit.lean	R67.matching_parameters	Quot.sound, propext
+R67Orbit.lean	R67.offsetInj	Quot.sound, propext
+R67Orbit.lean	R67.orbitLength_pos	Quot.sound, propext
+R67Orbit.lean	R67.orbit_digits	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.orbit_neighbours	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.orbit_neighbours_distinct	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.orbit_step	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.predecessor_step	Quot.sound, propext
+R67Orbit.lean	R67.residue_cast	Quot.sound, propext
+R67Orbit.lean	R67.residue_lt	Quot.sound, propext
+R67Orbit.lean	R67.sameConfiguration_iff	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.signed_digits	Quot.sound, propext
+R67Orbit.lean	R67.signed_holeAt	Quot.sound, propext
+R67Orbit.lean	R67.signed_matchAt	Quot.sound, propext
+R67Orbit.lean	R67.signed_orbit_equal	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.signed_orbit_step	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.small_zero	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.succ_digits	Classical.choice, Quot.sound, propext
+R67Orbit.lean	R67.suffix_carry	Quot.sound, propext
+R67Orbit.lean	R67.vacancyIndex	Quot.sound, propext
+R67Orbit.lean	R67.vacancy_carry	Quot.sound, propext
+R67Use.lean	R67.accumulate	none
+R67Use.lean	R67.acts_and_checks	propext
+R67Use.lean	R67.corner_reflections	none
+R67Use.lean	R67.local_effect	none
+R67Use.lean	R67.one_hit	propext
+R67Use.lean	R67.pair_back	propext
+R67Use.lean	R67.repeated_use	Quot.sound, propext
+R67Use.lean	R67.scaling_budget	Quot.sound, propext
+R67Use.lean	R67.stripe_cancel	Quot.sound, propext
+R67Witness.lean	R67.cutmod	Quot.sound, propext
+R67Witness.lean	R67.distance_certificate	Classical.choice, Quot.sound, propext
+R67Witness.lean	R67.neighbour_certificate	Classical.choice, Quot.sound, propext
+R67Witness.lean	R67.pulse_lap	Classical.choice, Quot.sound, propext
+R67Witness.lean	R67.recurring_pulse	Classical.choice, Quot.sound, propext
+RankCut.lean	RankCut.Binary.socket_adjacent	Classical.choice, Quot.sound, propext
+RankCut.lean	RankCut.Binary.socket_uphill	Classical.choice, Quot.sound, propext
+RankCut.lean	RankCut.adjacent_bound	Classical.choice, Quot.sound, propext
+RankCut.lean	RankCut.binary_ranks	Classical.choice, Quot.sound, propext
+RankCut.lean	RankCut.compare_rates	Quot.sound, propext
+RankCut.lean	RankCut.cut_balance	none
+RankCut.lean	RankCut.cut_bound	Classical.choice, Quot.sound, propext
+RankCut.lean	RankCut.cut_hit	propext
+RankCut.lean	RankCut.paired_ranks	Classical.choice, Quot.sound, propext
+RankCut.lean	RankCut.positive_total	Quot.sound, propext
+RankCut.lean	RankCut.sorted_weights	Quot.sound, propext
+RankCut.lean	RankCut.uphill_witness	Classical.choice, Quot.sound, propext
+RankDecision.lean	RankDecision.aggregate	Classical.choice, Quot.sound, propext
+RankDecision.lean	RankDecision.card_on_ranking	propext
+RankDecision.lean	RankDecision.choose_bottom	Classical.choice, Quot.sound, propext
+RankDecision.lean	RankDecision.decision_attained	Quot.sound, propext
+RankDecision.lean	RankDecision.decision_bound	Classical.choice, Quot.sound, propext
+RankDecision.lean	RankDecision.eight_suffices	none
+RankDecision.lean	RankDecision.growth_step	Quot.sound, propext
+RankDecision.lean	RankDecision.initial_mass	Quot.sound, propext
+RankDecision.lean	RankDecision.inward	Quot.sound, propext
+RankDecision.lean	RankDecision.ladder_attains	Quot.sound, propext
+RankDecision.lean	RankDecision.ladder_ranked	Quot.sound, propext
+RankDecision.lean	RankDecision.opposite_order	Quot.sound, propext
+RankDecision.lean	RankDecision.ordered_split	Classical.choice, Quot.sound, propext
+RankDecision.lean	RankDecision.randomized_floor	Classical.choice, Quot.sound, propext
+RankDecision.lean	RankDecision.rank_error	Classical.choice, Quot.sound, propext
+RankDecision.lean	RankDecision.same_decision	Quot.sound, propext
+RankDecision.lean	RankDecision.seven_comparison	Quot.sound, propext
+RankDecision.lean	RankDecision.seven_floor	Quot.sound, propext
+RankDecision.lean	RankDecision.seven_impossible	Classical.choice, Quot.sound, propext
+RankDecision.lean	RankDecision.seven_randomized	Classical.choice, Quot.sound, propext
+RankDecision.lean	RankDecision.sharp_split	Classical.choice, Quot.sound, propext
+RankDecision.lean	RankDecision.strict_power	Quot.sound, propext
+RankMass.lean	RankMass.bottom_sum	Quot.sound, propext
+RankMass.lean	RankMass.cross	Quot.sound, propext
+RankMass.lean	RankMass.geometric_step	Quot.sound, propext
+RankMass.lean	RankMass.integer_floor	Quot.sound, propext
+RankMass.lean	RankMass.one_power	propext
+RankMass.lean	RankMass.rational_floor	Quot.sound, propext
+RankMass.lean	RankMass.rectangle	Quot.sound, propext
+RankMass.lean	RankMass.simultaneous_equality	Quot.sound, propext
+RankMass.lean	RankMass.uniform_floor	Quot.sound, propext
+RankRisk.lean	RankRisk.abel	Quot.sound, propext
+RankRisk.lean	RankRisk.risk_neg	Quot.sound, propext
+RankRisk.lean	RankRisk.simultaneous	Quot.sound, propext
+RankRisk.lean	RankRisk.subset	Classical.choice, Quot.sound, propext
+ReadDeadline.lean	ReadDeadline.all_starts	Classical.choice, Quot.sound, propext
+ReadDeadline.lean	ReadDeadline.branches	Quot.sound, propext
+ReadDeadline.lean	ReadDeadline.dates	none
+ReadDeadline.lean	ReadDeadline.initial	Quot.sound, propext
+ReadDeadline.lean	ReadDeadline.mirror	Quot.sound, propext
+ReadDeadline.lean	ReadDeadline.spatial	Classical.choice, Quot.sound, propext
+ReadDeadline.lean	ReadDeadline.temporal	Classical.choice, Quot.sound, propext
+ReadDeadline.lean	ReadDeadline.thereafter	Classical.choice, Quot.sound, propext
+ReadDeadline.lean	ReadDeadline.too_early	Classical.choice, Quot.sound, propext
+ReadDeadline.lean	ReadDeadline.worst	Classical.choice, Quot.sound, propext
+ReaderTrade.lean	ReaderTrade.at_min	Quot.sound, propext
+ReaderTrade.lean	ReaderTrade.dual_current	Quot.sound, propext
+ReaderTrade.lean	ReaderTrade.dual_edge	Quot.sound, propext
+ReaderTrade.lean	ReaderTrade.floor	Classical.choice, Quot.sound, propext
+ReaderTrade.lean	ReaderTrade.minimum	Classical.choice, Quot.sound, propext
+ReaderTrade.lean	ReaderTrade.prev	Classical.choice, Quot.sound, propext
+ReceiverPhase.lean	Receiver.contact	Classical.choice, Quot.sound, propext
+ReceiverPhase.lean	Receiver.local_change	Classical.choice, Quot.sound, propext
+ReceiverPhase.lean	Receiver.no_false_certificate	none
+ReceiverPhase.lean	Receiver.readout	Quot.sound, propext
+ReceiverPhase.lean	Receiver.residue	Quot.sound, propext
+ReceiverPhase.lean	Receiver.service	Classical.choice, Quot.sound, propext
+ReceiverPhase.lean	Receiver.simultaneous	Quot.sound, propext
+Recharge.lean	Collision.Bank.backward	Classical.choice, Quot.sound, propext
+Recharge.lean	Collision.Bank.balance	Quot.sound, propext
+Recharge.lean	Collision.Bank.delay	none
+Recharge.lean	Collision.Bank.parity_swap	none
+Recharge.lean	Collision.Bank.preserves	none
+Recharge.lean	Collision.Bank.reversible	propext
+Recharge.lean	Collision.Bank.succession	propext
+Recharge.lean	Collision.Bank.uniform_marginals	propext
+Record_Return.lean	Circulation.all_decay	none
+Record_Return.lean	Circulation.both_read	none
+Record_Return.lean	Circulation.full_law	propext
+Record_Return.lean	Circulation.half	Classical.choice, Quot.sound, propext
+Record_Return.lean	Circulation.hit_inverse	none
+Record_Return.lean	Circulation.independent_reads	none
+Record_Return.lean	Circulation.insert	none
+Record_Return.lean	Circulation.marked_decay	none
+Record_Return.lean	Circulation.marked_mass	propext
+Record_Return.lean	Circulation.meet_reverse	none
+Record_Return.lean	Circulation.mismatch	none
+Record_Return.lean	Circulation.no_return	propext
+Record_Return.lean	Circulation.old_read	none
+Record_Return.lean	Circulation.return_exact	none
+Record_Return.lean	Circulation.reversed	propext
+Record_Return.lean	Circulation.seven	none
+Record_Return.lean	Circulation.taps_reverse	none
+Record_Return.lean	Circulation.truthful	none
+RelativePhase.lean	RelativePhase.absolute_alias	Classical.choice, Quot.sound, propext
+RelativePhase.lean	RelativePhase.all_invariants	Classical.choice, Quot.sound, propext
+RelativePhase.lean	RelativePhase.append_alias	Classical.choice, Quot.sound, propext
+RelativePhase.lean	RelativePhase.arbitrary_winding	Classical.choice, Quot.sound, propext
+RelativePhase.lean	RelativePhase.both_returns_generate	Quot.sound, propext
+RelativePhase.lean	RelativePhase.decode_return	Classical.choice, Quot.sound, propext
+RelativePhase.lean	RelativePhase.distinguish_conventions	Classical.choice, Quot.sound, propext
+RelativePhase.lean	RelativePhase.generated_nonzero	Quot.sound, propext
+RelativePhase.lean	RelativePhase.generates_product	propext
+RelativePhase.lean	RelativePhase.invert_phase_path	Quot.sound, propext
+RelativePhase.lean	RelativePhase.named_circuits	Classical.choice, Quot.sound, propext
+RelativePhase.lean	RelativePhase.negative_generates	propext
+RelativePhase.lean	RelativePhase.path_stock	Quot.sound, propext
+RelativePhase.lean	RelativePhase.phase_classes	Classical.choice, Quot.sound, propext
+RelativePhase.lean	RelativePhase.relative_reversal	Quot.sound, propext
+RelativePhase.lean	RelativePhase.repeat_return	Quot.sound, propext
+RelativePhase.lean	RelativePhase.residues	Classical.choice, Quot.sound, propext
+RelativePhase.lean	RelativePhase.return_reading	Classical.choice, Quot.sound, propext
+RelativePhase.lean	RelativePhase.reverse_zero	Quot.sound, propext
+RelativePhase.lean	RelativePhase.sign_unbounded	Classical.choice, Quot.sound, propext
+RelativePhase.lean	RelativePhase.stable_classification	Classical.choice, Quot.sound, propext
+RelativePhase.lean	RelativePhase.stable_path	Quot.sound, propext
+RelativePhase.lean	RelativePhase.swap_convention	propext
+RelativePhase.lean	RelativePhase.tick_finite	Quot.sound, propext
+RelativePhase.lean	RelativePhase.tick_join	propext
+RelativePhase.lean	RelativePhase.transplant	Quot.sound, propext
+RelativePhase.lean	RelativePhase.two_generates	Quot.sound, propext
+Relay.lean	Relay.active_id	none
+Relay.lean	Relay.adjust_head	propext
+Relay.lean	Relay.adjust_supply	Quot.sound, propext
+Relay.lean	Relay.branch	propext
+Relay.lean	Relay.carried_difference	propext
+Relay.lean	Relay.carry_one	none
+Relay.lean	Relay.complementary	none
+Relay.lean	Relay.conserve	Quot.sound, propext
+Relay.lean	Relay.count_order	none
+Relay.lean	Relay.different_firing	propext
+Relay.lean	Relay.distinct_destinations	none
+Relay.lean	Relay.edit_supply	Quot.sound, propext
+Relay.lean	Relay.even_change_supply	propext
+Relay.lean	Relay.even_changes_iff	propext
+Relay.lean	Relay.even_fixed	none
+Relay.lean	Relay.firing_fixed	none
+Relay.lean	Relay.first_passage	propext
+Relay.lean	Relay.first_slot_shared	none
+Relay.lean	Relay.flip_supply	none
+Relay.lean	Relay.inverse_run	Quot.sound, propext
+Relay.lean	Relay.inverse_turn	propext
+Relay.lean	Relay.labels_both	none
+Relay.lean	Relay.length_six	none
+Relay.lean	Relay.local_control	Quot.sound, propext
+Relay.lean	Relay.loop_status	none
+Relay.lean	Relay.loop_transport	none
+Relay.lean	Relay.matching_role	none
+Relay.lean	Relay.missed_first	propext
+Relay.lean	Relay.mobile_control	Quot.sound, propext
+Relay.lean	Relay.motion_status	propext
+Relay.lean	Relay.motion_twice	propext
+Relay.lean	Relay.motion_xor	propext
+Relay.lean	Relay.no_trigger	propext
+Relay.lean	Relay.odd_copy	propext
+Relay.lean	Relay.odd_exchange	propext
+Relay.lean	Relay.one_edit	none
+Relay.lean	Relay.opposite_launch	propext
+Relay.lean	Relay.ordered_active	none
+Relay.lean	Relay.ordered_both	none
+Relay.lean	Relay.ordered_count	none
+Relay.lean	Relay.ordered_passive	none
+Relay.lean	Relay.ordered_unique	none
+Relay.lean	Relay.other_slot_differs	none
+Relay.lean	Relay.overlap_value	propext
+Relay.lean	Relay.overwrite	none
+Relay.lean	Relay.passive_id	none
+Relay.lean	Relay.placed	none
+Relay.lean	Relay.relay	propext
+Relay.lean	Relay.run_append	Quot.sound, propext
+Relay.lean	Relay.run_injective	Quot.sound, propext
+Relay.lean	Relay.same	none
+Relay.lean	Relay.same_link	propext
+Relay.lean	Relay.service_involution	propext
+Relay.lean	Relay.shade_get	none
+Relay.lean	Relay.shade_ordered	none
+Relay.lean	Relay.supply_iff	propext
+Relay.lean	Relay.xor_choice	none
+Relay.lean	Relay.xor_get	none
+Relay.lean	Relay.xor_order	none
+Relays.lean	Relays.bitInverts	none
+Relays.lean	Relays.bitReach	propext
+Relays.lean	Relays.bit_joint	Quot.sound, propext
+Relays.lean	Relays.bit_marginals	Quot.sound, propext
+Relays.lean	Relays.chain_count	propext
+Relays.lean	Relays.chain_outside	propext
+Relays.lean	Relays.compile_count	Quot.sound, propext
+Relays.lean	Relays.cover_bound	Quot.sound, propext
+Relays.lean	Relays.cycle_bound	Quot.sound, propext
+Relays.lean	Relays.family_bound	Quot.sound, propext
+Relays.lean	Relays.family_covers	Quot.sound, propext
+Relays.lean	Relays.family_local	Quot.sound, propext
+Relays.lean	Relays.family_size	Quot.sound, propext
+Relays.lean	Relays.graph_score	Quot.sound, propext
+Relays.lean	Relays.lane_cover	Quot.sound, propext
+Relays.lean	Relays.lane_local	propext
+Relays.lean	Relays.local_comp	propext
+Relays.lean	Relays.local_id	none
+Relays.lean	Relays.mass_exact	Quot.sound, propext
+Relays.lean	Relays.member_le	Quot.sound, propext
+Relays.lean	Relays.network_fraction	Quot.sound, propext
+Relays.lean	Relays.network_rotates	Quot.sound, propext
+Relays.lean	Relays.not_cons	propext
+Relays.lean	Relays.outside_network	propext
+Relays.lean	Relays.pair_bound	Quot.sound, propext
+Relays.lean	Relays.pair_fraction	Quot.sound, propext
+Relays.lean	Relays.pair_marginals	Quot.sound, propext
+Relays.lean	Relays.passive_calibration	none
+Relays.lean	Relays.passive_fails	none
+Relays.lean	Relays.rotate	Quot.sound, propext
+Relays.lean	Relays.route_append	propext
+Relays.lean	Relays.same_direction	Quot.sound, propext
+Relays.lean	Relays.singleton_tot	Quot.sound, propext
+Relays.lean	Relays.source_calibration	none
+Relays.lean	Relays.source_normal	none
+Relays.lean	Relays.source_sharp	none
+Relays.lean	Relays.tot_add	Quot.sound, propext
+Relays.lean	Relays.tot_const	Quot.sound, propext
+Relays.lean	Relays.tot_mono	propext
+Relays.lean	Relays.tot_switch	Quot.sound, propext
+Relays.lean	Relays.two_marginals	Quot.sound, propext
+Renewal.lean	ClosedVacancy.approxWindow	none
+Renewal.lean	ClosedVacancy.arrival	Classical.choice, Quot.sound, propext
+Renewal.lean	ClosedVacancy.evenRoots	none
+Renewal.lean	ClosedVacancy.failed	none
+Renewal.lean	ClosedVacancy.good	none
+Renewal.lean	ClosedVacancy.incompatible	Quot.sound, propext
+Renewal.lean	ClosedVacancy.oddRoots	none
+Renewal.lean	ClosedVacancy.pellOdd	Classical.choice, Quot.sound, propext
+Renewal.lean	ClosedVacancy.randomTime	none
+Renewal.lean	ClosedVacancy.residues5	none
+Renewal.lean	ClosedVacancy.residues7	none
+Renewal.lean	ClosedVacancy.size4	none
+Renewal.lean	ClosedVacancy.size5	none
+Renewal.lean	ClosedVacancy.size7	none
+Renewal.lean	ClosedVacancy.unknownCut	none
+Renewal.lean	Junction.accumulated	Classical.choice, Quot.sound, propext
+Renewal.lean	Junction.every_word	Classical.choice, Quot.sound, propext
+Renewal.lean	Junction.minimum	Classical.choice, Quot.sound, propext
+Renewal.lean	Junction.potentials	none
+Renewal.lean	Junction.restores	none
+Renewal.lean	Junction.reverse	none
+Renewal.lean	Junction.six_shorts	none
+Renewal.lean	Junction.strength	none
+Renewal.lean	Junction.threshold	none
+Renewal.lean	Junction.wears	none
+Renewal.lean	MovingInstrument.change_of_hand	propext
+Renewal.lean	MovingInstrument.cubic_chirality	none
+Renewal.lean	MovingInstrument.cumulative_recovery	none
+Renewal.lean	MovingInstrument.exchange_odd_pulse	none
+Renewal.lean	MovingInstrument.pulse_square	none
+Renewal.lean	MovingInstrument.two_site_trace_zero	none
+Renewal.lean	TwoJobs.binary_impossible	Classical.choice, Quot.sound, propext
+Renewal.lean	TwoJobs.color_change	none
+Renewal.lean	TwoJobs.orbit	none
+Renewal.lean	TwoJobs.pivotal	none
+Renewal.lean	TwoJobs.qutrit	none
+Renewal.lean	TwoJobs.raw_count	none
+Renewal.lean	TwoJobs.rev_involutive	propext
+Renewal.lean	TwoJobs.schedule	none
+Renewal.lean	TwoJobs.spin	none
+RenewalAudit.lean	Window.Trial.hybrid	none
+RenewalAudit.lean	Window.accumulated	Quot.sound, propext
+RenewalAudit.lean	Window.failure	Classical.choice, Quot.sound, propext
+RenewalAudit.lean	Window.positive_norm	Classical.choice, Quot.sound, propext
+RenewalLaw.lean	Collision.adjacent_rates	Quot.sound, propext
+RenewalLaw.lean	Collision.alignment	Quot.sound, propext
+RenewalLaw.lean	Collision.dissipation	Quot.sound, propext
+RenewalLaw.lean	Collision.down	Quot.sound, propext
+RenewalLaw.lean	Collision.feedback	Quot.sound, propext
+RenewalLaw.lean	Collision.independent_of_mask	none
+RenewalLaw.lean	Collision.neutral	Quot.sound, propext
+RenewalLaw.lean	Collision.normalize	Quot.sound, propext
+RenewalLaw.lean	Collision.renewal_identity	Quot.sound, propext
+RenewalLaw.lean	Collision.symmetry_threshold	Quot.sound, propext
+RenewalLaw.lean	Collision.up	Quot.sound, propext
+RenewalWindow.lean	Window.enough	Quot.sound, propext
+RenewalWindow.lean	Window.large	Quot.sound, propext
+RenewalWindow.lean	Window.narrow	Quot.sound, propext
+RenewalWindow.lean	Window.renewal	Classical.choice, Quot.sound, propext
+RenewalWindow.lean	Window.sheet	Classical.choice, Quot.sound, propext
+RenewalWindow.lean	Window.unwrap	Quot.sound, propext
+RepairCapacity.lean	RepairCapacity.add_total	Quot.sound, propext
+RepairCapacity.lean	RepairCapacity.admissible	Quot.sound, propext
+RepairCapacity.lean	RepairCapacity.alphabet	propext
+RepairCapacity.lean	RepairCapacity.append_total	propext
+RepairCapacity.lean	RepairCapacity.bank_power	Quot.sound, propext
+RepairCapacity.lean	RepairCapacity.compare_powers	propext
+RepairCapacity.lean	RepairCapacity.conditional_count	Quot.sound, propext
+RepairCapacity.lean	RepairCapacity.cons_total	propext
+RepairCapacity.lean	RepairCapacity.cross_total	propext
+RepairCapacity.lean	RepairCapacity.entropy_current	Quot.sound, propext
+RepairCapacity.lean	RepairCapacity.map_total	propext
+RepairCapacity.lean	RepairCapacity.mass_step	Quot.sound, propext
+RepairCapacity.lean	RepairCapacity.neutral	Quot.sound, propext
+RepairCapacity.lean	RepairCapacity.row_power	Quot.sound, propext
+RepairCapacity.lean	RepairCapacity.rows_eligible	none
+RepairCapacity.lean	RepairCapacity.strict_gain	Classical.choice, Quot.sound, propext
+RepairCapacity.lean	RepairCapacity.times_total	propext
+RepairCapacity.lean	RepairCapacity.total_const	propext
+RepairCapacity.lean	RepairCapacity.total_times	propext
+RepairCapacity.lean	RepairCapacity.turn	Quot.sound, propext
+RepairCapacity.lean	RepairCapacity.work_step	Quot.sound, propext
+RepairDirection.lean	RepairDirection.balance	Classical.choice, Quot.sound, propext
+RepairDirection.lean	RepairDirection.conserved	propext
+RepairDirection.lean	RepairDirection.conserved_along_rail	Classical.choice, Quot.sound, propext
+RepairDirection.lean	RepairDirection.crossing	propext
+RepairDirection.lean	RepairDirection.evolves	Classical.choice, Quot.sound, propext
+RepairDirection.lean	RepairDirection.forced	propext
+RepairDirection.lean	RepairDirection.inverse	Quot.sound, propext
+RepairDirection.lean	RepairDirection.isumAppend	propext
+RepairDirection.lean	RepairDirection.joint_constant	Classical.choice, Quot.sound, propext
+RepairDirection.lean	RepairDirection.measured_current	Classical.choice, Quot.sound, propext
+RepairDirection.lean	RepairDirection.no_adaptive_gain	Quot.sound, propext
+RepairDirection.lean	RepairDirection.no_prospective_current	Quot.sound, propext
+RepairDirection.lean	RepairDirection.positions	Classical.choice, Quot.sound, propext
+RepairDirection.lean	RepairDirection.reciprocal	propext
+RepairDirection.lean	RepairDirection.reflect_twice	Quot.sound, propext
+RepairDirection.lean	RepairDirection.reflected_current	Quot.sound, propext
+RepairDirection.lean	RepairDirection.representation	Quot.sound, propext
+RepairDirection.lean	RepairDirection.reverse_history	Classical.choice, Quot.sound, propext
+RepairDirection.lean	RepairDirection.reversed_flux	Quot.sound, propext
+RepairDirection.lean	RepairDirection.rows	Quot.sound, propext
+RepairDirection.lean	RepairDirection.scale_sum	propext
+RepairDirection.lean	RepairDirection.single_direction	propext
+RepairDirection.lean	RepairDirection.sum_minus	Quot.sound, propext
+RepairDirection.lean	RepairDirection.time_reversal	Classical.choice, Quot.sound, propext
+RepairDirection.lean	RepairDirection.visible	propext
+RepairDirection.lean	RepairDirection.window	Quot.sound, propext
+RepairOrder.lean	RepairOrder.aligned	propext
+RepairOrder.lean	RepairOrder.eligible	Classical.choice, Quot.sound, propext
+RepairOrder.lean	RepairOrder.nine_contacts	none
+RepairOrder.lean	RepairOrder.preserve	Classical.choice, Quot.sound, propext
+RepairOrder.lean	RepairOrder.reciprocal	Quot.sound, propext
+RepairOrder.lean	RepairOrder.reverses	propext
+RepairOrder.lean	RepairOrder.ten_contacts	none
+RepairOrder.lean	RepairOrder.three_contacts	none
+RepairOrder.lean	RepairOrder.two_contacts	none
+RepairOrder.lean	RepairOrder.witness	Classical.choice, Quot.sound, propext
+RepairOrder.lean	RepairOrder.working	Classical.choice, Quot.sound, propext
+Repair_Current.lean	RepairCurrent.allPaths	none
+Repair_Current.lean	RepairCurrent.connected	none
+Repair_Current.lean	RepairCurrent.contention	none
+Repair_Current.lean	RepairCurrent.energy	none
+Repair_Current.lean	RepairCurrent.gapLaw	none
+Repair_Current.lean	RepairCurrent.inverse	none
+Repair_Current.lean	RepairCurrent.nominal	none
+Repair_Current.lean	RepairCurrent.parity	none
+Repair_Current.lean	RepairCurrent.reversed	none
+Repair_Current.lean	RepairCurrent.third	none
+Repair_Current.lean	RepairCurrent.twoVisits	none
+Repair_Current.lean	RepairCurrent.uniqueStart	none
+Repair_Current.lean	RepairCurrent.valid	none
+RestartDial.lean	RestartDial.actual_shift	Classical.choice, Quot.sound, propext
+RestartDial.lean	RestartDial.both_choices	Classical.choice, Quot.sound, propext
+RestartDial.lean	RestartDial.counts	none
+RestartDial.lean	RestartDial.finish	Classical.choice, Quot.sound, propext
+RestartDial.lean	RestartDial.labels	none
+RestartDial.lean	RestartDial.odd_sign	Quot.sound, propext
+RestartDial.lean	RestartDial.pair_scores	Classical.choice, Quot.sound, propext
+RestartDial.lean	RestartDial.score_pair	Classical.choice, Quot.sound, propext
+RestartDial.lean	RestartDial.start	Classical.choice, Quot.sound, propext
+RestartDial.lean	RestartDial.turn_left	Quot.sound, propext
+RestartDial.lean	RestartDial.turn_right	Classical.choice, Quot.sound, propext
+RestartPrice.lean	RestartPrice.allocated	Quot.sound, propext
+RestartPrice.lean	RestartPrice.at_center	Quot.sound, propext
+RestartPrice.lean	RestartPrice.atmost	Quot.sound, propext
+RestartPrice.lean	RestartPrice.balance	Quot.sound, propext
+RestartPrice.lean	RestartPrice.cover	propext
+RestartPrice.lean	RestartPrice.mixed_bound	Quot.sound, propext
+RestartPrice.lean	RestartPrice.paid_bound	Quot.sound, propext
+RestartPrice.lean	RestartPrice.pos	none
+RestartPrice.lean	RestartPrice.positive	propext
+RestartPrice.lean	RestartPrice.price	Classical.choice, Quot.sound, propext
+RestartPrice.lean	RestartPrice.reserve	Quot.sound, propext
+RestartPrice.lean	RestartPrice.rev_links	Quot.sound, propext
+RestartPrice.lean	RestartPrice.shared_bound	Quot.sound, propext
+RestartPrice.lean	RestartPrice.swap	Quot.sound, propext
+RestartPrice.lean	RestartPrice.symmetric	none
+RestartPrice.lean	RestartPrice.total_gain	Quot.sound, propext
+RestartRoute.lean	RestartRoute.agree	propext
+RestartRoute.lean	RestartRoute.attain	Classical.choice, Quot.sound, propext
+RestartRoute.lean	RestartRoute.closed	Classical.choice, Quot.sound, propext
+RestartRoute.lean	RestartRoute.fixed	Quot.sound, propext
+RestartRoute.lean	RestartRoute.inverse	Classical.choice, Quot.sound, propext
+RestartRoute.lean	RestartRoute.inverse_update	Classical.choice, Quot.sound, propext
+RestartRoute.lean	RestartRoute.lift	Classical.choice, Quot.sound, propext
+RestartRoute.lean	RestartRoute.progress	none
+RestartRoute.lean	RestartRoute.quotient	Classical.choice, Quot.sound, propext
+RestartRoute.lean	RestartRoute.refuses	Quot.sound, propext
+RestartRoute.lean	RestartRoute.shortest	Classical.choice, Quot.sound, propext
+RestartRoute.lean	RestartRoute.speed	none
+RestartRoute.lean	RestartRoute.swapped	Classical.choice, Quot.sound, propext
+RestartRoute.lean	RestartRoute.target	none
+RestartRoute.lean	RestartRoute.worst	none
+ReturnCurrent.lean	Seed.Network.ball	Quot.sound, propext
+ReturnCurrent.lean	Seed.Network.centered	Quot.sound, propext
+ReturnCurrent.lean	Seed.Network.contracts	Quot.sound, propext
+ReturnCurrent.lean	Seed.Network.disjoint_all	Quot.sound, propext
+ReturnCurrent.lean	Seed.Network.disjoint_even	Quot.sound, propext
+ReturnCurrent.lean	Seed.Network.even_own	Classical.choice, Quot.sound, propext
+ReturnCurrent.lean	Seed.Network.halfway	Quot.sound, propext
+ReturnCurrent.lean	Seed.Network.integrated	Quot.sound, propext
+ReturnCurrent.lean	Seed.Network.move_steps	Quot.sound, propext
+ReturnCurrent.lean	Seed.Network.own	Classical.choice, Quot.sound, propext
+ReturnCurrent.lean	Seed.Network.reciprocity	Quot.sound, propext
+ReturnCurrent.lean	Seed.Network.response_density	Quot.sound, propext
+ReturnCurrent.lean	Seed.Network.slide	Quot.sound, propext
+ReturnCurrent.lean	Seed.between	Classical.choice, Quot.sound, propext
+ReturnCurrent.lean	Seed.minus_right	Quot.sound, propext
+ReturnCurrent.lean	Seed.plus_right	Quot.sound, propext
+ReturnCurrent.lean	Seed.self_pair	none
+ReturnCurrent.lean	Seed.symmetric	Quot.sound, propext
+ReturnCurrent.lean	Seed.twice_shift	Quot.sound, propext
+RoomCut.lean	RoomCut.at_most_one	Quot.sound, propext
+RoomCut.lean	RoomCut.budget	Quot.sound, propext
+RoomCut.lean	RoomCut.commute	Quot.sound, propext
+RoomCut.lean	RoomCut.different	Quot.sound, propext
+RoomCut.lean	RoomCut.dimension_test	Classical.choice, Quot.sound, propext
+RoomCut.lean	RoomCut.member_bound	Quot.sound, propext
+RoomCut.lean	RoomCut.one_cell	Quot.sound, propext
+RoomCut.lean	RoomCut.option_lower	Quot.sound, propext
+RoomCut.lean	RoomCut.saturated	Quot.sound, propext
+RoomCut.lean	RoomCut.site_total	Quot.sound, propext
+RoomCut.lean	RoomCut.worst	Quot.sound, propext
+RoomPeriods.lean	RoomPeriods.along	Quot.sound, propext
+RoomPeriods.lean	RoomPeriods.cross	propext
+RoomPeriods.lean	RoomPeriods.gap	Classical.choice, Quot.sound, propext
+RoomPeriods.lean	RoomPeriods.intact	Classical.choice, Quot.sound, propext
+RoomPeriods.lean	RoomPeriods.periods	Classical.choice, Quot.sound, propext
+RoomPeriods.lean	RoomPeriods.retained	Classical.choice, Quot.sound, propext
+RoomPeriods.lean	RoomPeriods.same_orbit	Classical.choice, Quot.sound, propext
+RoomPeriods.lean	RoomPeriods.subtract	Quot.sound, propext
+RoomPeriods.lean	RoomPeriods.unit_twist	Classical.choice, Quot.sound, propext
+RoomShape.lean	RoomShape.long_faces	Quot.sound, propext
+RoomShape.lean	RoomShape.min_cost	Quot.sound, propext
+RoomShape.lean	RoomShape.penalty_sign	Classical.choice, Quot.sound, propext
+RoomShape.lean	RoomShape.range_three	Quot.sound, propext
+RoomShape.lean	RoomShape.range_two	Quot.sound, propext
+RoomShape.lean	RoomShape.square_cost	Quot.sound, propext
+RoomShape.lean	RoomShape.stability	Quot.sound, propext
+RoomShape.lean	RoomShape.tight_face	Quot.sound, propext
+RoomShape.lean	RoomShape.total	Quot.sound, propext
+RoomShape.lean	RoomShape.twelve	Classical.choice, Quot.sound, propext
+Roots.lean	Synchrony.exclude_positive	Quot.sound, propext
+Roots.lean	Synchrony.j1_cases	Quot.sound, propext
+Roots.lean	Synchrony.j1_neg	Quot.sound, propext
+Roots.lean	Synchrony.no_inner_multiple	Quot.sound, propext
+Roots.lean	Synchrony.pair_vanishes	Quot.sound, propext
+Roots.lean	Synchrony.three_gaps	Classical.choice, Quot.sound, propext
+SafeStrip.lean	Strip.away	Classical.choice, Quot.sound, propext
+SafeStrip.lean	Strip.chart_size	Classical.choice, Quot.sound, propext
+SafeStrip.lean	Strip.launch_budget	Quot.sound, propext
+SafeStrip.lean	Strip.plateau	Classical.choice, Quot.sound, propext
+SafeStrip.lean	Strip.robust	Classical.choice, Quot.sound, propext
+SafeStrip.lean	Strip.room	Quot.sound, propext
+SecondObserver.lean	SecondObserver.accumulated	propext
+SecondObserver.lean	SecondObserver.active_contrast	propext
+SecondObserver.lean	SecondObserver.alias_allowed	none
+SecondObserver.lean	SecondObserver.bits_size	Quot.sound, propext
+SecondObserver.lean	SecondObserver.bool_form	propext
+SecondObserver.lean	SecondObserver.capacity	Classical.choice, Quot.sound, propext
+SecondObserver.lean	SecondObserver.carrier_attained	none
+SecondObserver.lean	SecondObserver.carrier_injection	Quot.sound
+SecondObserver.lean	SecondObserver.cascade	propext
+SecondObserver.lean	SecondObserver.cascade_recovery	propext
+SecondObserver.lean	SecondObserver.common_mode	propext
+SecondObserver.lean	SecondObserver.compulsory_record	propext
+SecondObserver.lean	SecondObserver.compulsory_response	propext
+SecondObserver.lean	SecondObserver.counts	Classical.choice, Quot.sound, propext
+SecondObserver.lean	SecondObserver.delivery_faithful	none
+SecondObserver.lean	SecondObserver.delivery_minimal	none
+SecondObserver.lean	SecondObserver.differential	propext
+SecondObserver.lean	SecondObserver.differential_criterion	propext
+SecondObserver.lean	SecondObserver.discrepancy	propext
+SecondObserver.lean	SecondObserver.earlier_use	propext
+SecondObserver.lean	SecondObserver.effect_iff	propext
+SecondObserver.lean	SecondObserver.exact_error	propext
+SecondObserver.lean	SecondObserver.exact_restoration	Quot.sound, propext
+SecondObserver.lean	SecondObserver.exact_test	Classical.choice, Quot.sound, propext
+SecondObserver.lean	SecondObserver.forced_update	propext
+SecondObserver.lean	SecondObserver.from_backup	propext
+SecondObserver.lean	SecondObserver.history_preserves	propext
+SecondObserver.lean	SecondObserver.hit_nontrivial	none
+SecondObserver.lean	SecondObserver.hit_preserves	none
+SecondObserver.lean	SecondObserver.hit_reversible	none
+SecondObserver.lean	SecondObserver.idle_also_preserves	none
+SecondObserver.lean	SecondObserver.independent_attained	none
+SecondObserver.lean	SecondObserver.independent_cost	Classical.choice, Quot.sound, propext
+SecondObserver.lean	SecondObserver.known_necessary	Classical.choice, Quot.sound, propext
+SecondObserver.lean	SecondObserver.known_suffices	Classical.choice, Quot.sound, propext
+SecondObserver.lean	SecondObserver.mapped	Quot.sound, propext
+SecondObserver.lean	SecondObserver.mask_distinct	none
+SecondObserver.lean	SecondObserver.mask_inverse	none
+SecondObserver.lean	SecondObserver.mask_recovers	none
+SecondObserver.lean	SecondObserver.no_agreement_no_reader	Classical.choice, Quot.sound, propext
+SecondObserver.lean	SecondObserver.occupied	none
+SecondObserver.lean	SecondObserver.old_response_forced	Quot.sound
+SecondObserver.lean	SecondObserver.old_response_suffices	propext
+SecondObserver.lean	SecondObserver.orientation_matched	propext
+SecondObserver.lean	SecondObserver.parallel_blind	propext
+SecondObserver.lean	SecondObserver.physical_inverse	none
+SecondObserver.lean	SecondObserver.product_size	Quot.sound, propext
+SecondObserver.lean	SecondObserver.pulse_form	propext
+SecondObserver.lean	SecondObserver.rect_length	propext
+SecondObserver.lean	SecondObserver.rect_mem	Quot.sound, propext
+SecondObserver.lean	SecondObserver.rect_nd	Quot.sound, propext
+SecondObserver.lean	SecondObserver.response_curve	none
+SecondObserver.lean	SecondObserver.rolling_receipt	propext
+SecondObserver.lean	SecondObserver.same_wire_forced	Quot.sound, propext
+SecondObserver.lean	SecondObserver.separated	propext
+SecondObserver.lean	SecondObserver.service_form	propext
+SecondObserver.lean	SecondObserver.single_blind	none
+SecondObserver.lean	SecondObserver.size_bool	propext
+SecondObserver.lean	SecondObserver.size_le	Classical.choice, Quot.sound, propext
+SecondObserver.lean	SecondObserver.solve_xor	none
+SecondObserver.lean	SecondObserver.two_histories	propext
+SecondObserver.lean	SecondObserver.xrd	propext
+ServiceClock.lean	ServiceClock.balance	Quot.sound, propext
+ServiceClock.lean	ServiceClock.best	Classical.choice, Quot.sound, propext
+ServiceClock.lean	ServiceClock.clock_change	none
+ServiceClock.lean	ServiceClock.exact	Quot.sound, propext
+ServiceClock.lean	ServiceClock.feasible	Classical.choice, Quot.sound, propext
+ServiceClock.lean	ServiceClock.ordered_costs	Quot.sound, propext
+ServiceClock.lean	ServiceClock.reflected_flux	Quot.sound, propext
+ServiceClock.lean	ServiceClock.signed_cost	Quot.sound, propext
+ServiceClock.lean	ServiceClock.threshold	Quot.sound, propext
+ServiceComparison.lean	RepairHistory.Path.grow	none
+ServiceComparison.lean	RepairHistory.allowed_perm	Quot.sound, propext
+ServiceComparison.lean	RepairHistory.comparison	Classical.choice, Quot.sound, propext
+ServiceComparison.lean	RepairHistory.coupled_increasing	Classical.choice, Quot.sound, propext
+ServiceComparison.lean	RepairHistory.marked_perm	Classical.choice, Quot.sound, propext
+ServiceComparison.lean	RepairHistory.normalizations	Classical.choice, Quot.sound, propext
+ServiceComparison.lean	RepairHistory.partition_pos	none
+ServiceComparison.lean	RepairHistory.partition_sub	none
+ServiceComparison.lean	RepairHistory.unmarked_perm	Classical.choice, Quot.sound, propext
+ServiceComparison.lean	RepairHistory.weights	Classical.choice, Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.available	none
+SharedBudgets.lean	SharedBudgets.compress	Classical.choice, Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.count_conflicts	Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.cut_exact	Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.cut_lower	Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.distance	Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.feasible_iff	Classical.choice, Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.late_bound	Classical.choice, Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.late_le	propext
+SharedBudgets.lean	SharedBudgets.late_pins	Classical.choice, Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.least	Classical.choice, Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.minimum_cut	Classical.choice, Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.nested	propext
+SharedBudgets.lean	SharedBudgets.passive_full	none
+SharedBudgets.lean	SharedBudgets.path_lower	Classical.choice, Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.potential	Classical.choice, Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.propagation	Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.relay_budgets	Classical.choice, Quot.sound, propext
+SharedBudgets.lean	SharedBudgets.sweep_count	Quot.sound, propext
+SharedCycle.lean	SharedCycle.across	Quot.sound, propext
+SharedCycle.lean	SharedCycle.changes	none
+SharedCycle.lean	SharedCycle.circuit	Quot.sound, propext
+SharedCycle.lean	SharedCycle.closed_streams	Quot.sound, propext
+SharedCycle.lean	SharedCycle.concatenate	Quot.sound, propext
+SharedCycle.lean	SharedCycle.detected	Quot.sound, propext
+SharedCycle.lean	SharedCycle.distinct	Quot.sound, propext
+SharedCycle.lean	SharedCycle.follows	none
+SharedCycle.lean	SharedCycle.front	Quot.sound, propext
+SharedCycle.lean	SharedCycle.full_return	Quot.sound, propext
+SharedCycle.lean	SharedCycle.half_even	Quot.sound, propext
+SharedCycle.lean	SharedCycle.half_ring	Quot.sound, propext
+SharedCycle.lean	SharedCycle.halfway	Quot.sound, propext
+SharedCycle.lean	SharedCycle.impossible	Quot.sound, propext
+SharedCycle.lean	SharedCycle.independent_origin	Quot.sound, propext
+SharedCycle.lean	SharedCycle.indistinguishable	Quot.sound, propext
+SharedCycle.lean	SharedCycle.periodic_up	Quot.sound, propext
+SharedCycle.lean	SharedCycle.phase_criterion	Quot.sound, propext
+SharedCycle.lean	SharedCycle.pulse_closed	propext
+SharedCycle.lean	SharedCycle.pulse_signal	propext
+SharedCycle.lean	SharedCycle.recurrence	Quot.sound, propext
+SharedCycle.lean	SharedCycle.reversed	Quot.sound, propext
+SharedCycle.lean	SharedCycle.sector	Quot.sound, propext
+SharedCycle.lean	SharedCycle.swap_tail	none
+SharedCycle.lean	SharedCycle.telescope	Quot.sound, propext
+SharedCycle.lean	SharedCycle.trajectory	Quot.sound, propext
+SharedDate.lean	DateCheck.cancel	none
+SharedDate.lean	DateCheck.inv	none
+SharedDate.lean	DateCheck.left	propext
+SharedDate.lean	DateCheck.linear	none
+SharedDate.lean	DateCheck.moves	none
+SharedDate.lean	DateCheck.passes	none
+SharedDate.lean	DateCheck.reverse	none
+SharedDate.lean	DateCheck.right	propext
+SharedDate.lean	DateCheck.shift	none
+SharedEvidence.lean	Evidence.both_advance	Quot.sound, propext
+SharedEvidence.lean	Evidence.common_change	none
+SharedEvidence.lean	Evidence.exactly_one_can_advance	Quot.sound, propext
+SharedEvidence.lean	Evidence.parity_iff_same_change	none
+SharedEvidence.lean	Evidence.possible_ambiguity	none
+SharedEvidence.lean	Evidence.recovery	none
+SharedEvidence.lean	Evidence.sandwich	Classical.choice, Quot.sound, propext
+SharedReaders.lean	Readers.eighth_distance	Quot.sound, propext
+SharedReaders.lean	Readers.entropy_sum	Quot.sound, propext
+SharedReaders.lean	Readers.exponent_converse	Quot.sound, propext
+SharedReaders.lean	Readers.identity	Quot.sound, propext
+SharedReaders.lean	Readers.intermediate	Quot.sound, propext
+SharedReaders.lean	Readers.quarter_distance	Quot.sound, propext
+SharedRepair.lean	Repair.changed	none
+SharedRepair.lean	Repair.complement	none
+SharedRepair.lean	Repair.forced	Quot.sound
+SharedRepair.lean	Repair.inside	none
+SharedRepair.lean	Repair.outside	none
+SharedRepair.lean	Repair.reversible	none
+SharedRepair.lean	Repair.transport	none
+SharedRepair.lean	Repair.wrong_bit	none
+SharedSeam.lean	SharedSeam.add_left	Quot.sound, propext
+SharedSeam.lean	SharedSeam.add_right	Classical.choice, Quot.sound, propext
+SharedSeam.lean	SharedSeam.append	Quot.sound, propext
+SharedSeam.lean	SharedSeam.denominators	Classical.choice, Quot.sound, propext
+SharedSeam.lean	SharedSeam.direct_contacts	Quot.sound, propext
+SharedSeam.lean	SharedSeam.extend_count	Quot.sound, propext
+SharedSeam.lean	SharedSeam.gap	Quot.sound, propext
+SharedSeam.lean	SharedSeam.parallel_mass	Quot.sound, propext
+SharedSeam.lean	SharedSeam.recurrence	Quot.sound, propext
+SharedSeam.lean	SharedSeam.reflect	Quot.sound, propext
+SharedSeam.lean	SharedSeam.signed_path	Quot.sound, propext
+SharedSeam.lean	SharedSeam.standalone	Quot.sound, propext
+SharedSeam.lean	SharedSeam.step	Quot.sound, propext
+SharedSeam.lean	SharedSeam.transmission_comparison	Classical.choice, Quot.sound, propext
+SharedSeam.lean	SharedSeam.travel	Quot.sound, propext
+SharedStreams.lean	SharedStreams.alias	Quot.sound, propext
+SharedStreams.lean	SharedStreams.exchange	none
+SharedStreams.lean	SharedStreams.first	none
+SharedStreams.lean	SharedStreams.inverse	Quot.sound, propext
+SharedStreams.lean	SharedStreams.paired	none
+SharedStreams.lean	SharedStreams.projection	none
+SharedStreams.lean	SharedStreams.returning	propext
+SharedStreams.lean	SharedStreams.score_tie	Quot.sound, propext
+SharedStreams.lean	SharedStreams.second	propext
+SharedStreams.lean	SharedStreams.second'	propext
+SharedStreams.lean	SharedStreams.streams	propext
+SharedStreams.lean	SharedStreams.travel	Quot.sound, propext
+SharedStreams.lean	SharedStreams.trial_law	Quot.sound, propext
+SharedStreams.lean	SharedStreams.true_date	Quot.sound, propext
+SharedStreams.lean	SharedStreams.undo_e	Quot.sound, propext
+SharedStreams.lean	SharedStreams.undo_o	Quot.sound, propext
+SharedTrial.lean	SharedTrial.cancel	none
+SharedTrial.lean	SharedTrial.decode_encode	Classical.choice, Quot.sound, propext
+SharedTrial.lean	SharedTrial.encode_decode	Classical.choice, Quot.sound, propext
+SharedTrial.lean	SharedTrial.exact_error_count	Classical.choice, Quot.sound, propext
+SharedTrial.lean	SharedTrial.exact_lengths	Classical.choice, Quot.sound, propext
+SharedTrial.lean	SharedTrial.law	Quot.sound, propext
+SharedTrial.lean	SharedTrial.length	propext
+SharedTrial.lean	SharedTrial.slide	Quot.sound, propext
+SharedTrial.lean	SharedTrial.uniform	Classical.choice, Quot.sound, propext
+SharedTurn.lean	Mistake.Readings.Network.price	Classical.choice, Quot.sound, propext
+SharedTurn.lean	Mistake.Readings.Network.turns_suffice	Classical.choice, Quot.sound, propext
+SharedTurn.lean	Mistake.Readings.allowed	Classical.choice, Quot.sound, propext
+SharedTurn.lean	Mistake.Readings.equivalence	Quot.sound, propext
+SharedTurn.lean	Mistake.Readings.keeps_periods	Quot.sound, propext
+SharedTurn.lean	Mistake.Readings.read_link	Quot.sound, propext
+SharedTurn.lean	Mistake.Readings.restore_pair	Classical.choice, Quot.sound, propext
+Shared_Time.lean	SharedTime.exact_edge	propext
+Shared_Time.lean	SharedTime.involution	none
+Shared_Time.lean	SharedTime.local_unique	propext
+Shared_Time.lean	SharedTime.missing_unique	none
+Shared_Time.lean	SharedTime.odd_loop	propext
+Shared_Time.lean	SharedTime.one_match	Classical.choice, Quot.sound, propext
+Shared_Time.lean	SharedTime.path_agreement	propext
+Shared_Time.lean	SharedTime.path_parity	propext
+Shared_Time.lean	SharedTime.reverse	none
+Shared_Time.lean	SharedTime.time_neutral	propext
+Spatial_Repair.lean	SpatialRepair.clear_sq	propext
+Spatial_Repair.lean	SpatialRepair.damage_sq	propext
+Spatial_Repair.lean	SpatialRepair.exchange_sq	none
+Spatial_Repair.lean	SpatialRepair.failure_and_receipts	propext
+Spatial_Repair.lean	SpatialRepair.left_inverse	Quot.sound, propext
+Spatial_Repair.lean	SpatialRepair.right_inverse	Quot.sound, propext
+Spatial_Repair.lean	SpatialRepair.share_sq	Quot.sound, propext
+Spatial_Repair.lean	SpatialRepair.star_replicates	Quot.sound, propext
+Spatial_Repair.lean	SpatialRepair.star_sq	Quot.sound, propext
+Spatial_Repair.lean	SpatialRepair.station_restored	none
+Spatial_Repair.lean	SpatialRepair.turn	propext
+Staggered.lean	Staggered.all_edges	Classical.choice, Quot.sound, propext
+Staggered.lean	Staggered.dark	Classical.choice, Quot.sound, propext
+Staggered.lean	Staggered.defect	Classical.choice, Quot.sound, propext
+Staggered.lean	Staggered.mixed	Classical.choice, Quot.sound, propext
+Staggered.lean	Staggered.only_words	Classical.choice, Quot.sound, propext
+Staggered.lean	Staggered.powers	none
+SteadyWork.lean	Collision.lower_slack	Quot.sound, propext
+SteadyWork.lean	Collision.polynomial	Quot.sound, propext
+SteadyWork.lean	Collision.positive_work	Quot.sound, propext
+SteadyWork.lean	Collision.potential_delta	Quot.sound, propext
+Successor_Relay.lean	Reclaim.disjoint	propext
+Successor_Relay.lean	Reclaim.first_capacity	none
+Successor_Relay.lean	Successor.both_read	none
+Successor_Relay.lean	Successor.contraction	Quot.sound, propext
+Successor_Relay.lean	Successor.critical	Classical.choice, Quot.sound, propext
+Successor_Relay.lean	Successor.cyclic	none
+Successor_Relay.lean	Successor.dynamic_correct	Quot.sound, propext
+Successor_Relay.lean	Successor.hit_inverse	none
+Successor_Relay.lean	Successor.insert	none
+Successor_Relay.lean	Successor.meet_reverse	none
+Successor_Relay.lean	Successor.mismatch	none
+Successor_Relay.lean	Successor.old_read	none
+Successor_Relay.lean	Successor.one	propext
+Successor_Relay.lean	Successor.positive_certificate	none
+Successor_Relay.lean	Successor.private_counts	propext
+Successor_Relay.lean	Successor.reversed	propext
+Successor_Relay.lean	Successor.row_general	Quot.sound, propext
+Successor_Relay.lean	Successor.shared_counts	propext
+Successor_Relay.lean	Successor.taps_reverse	none
+Successor_Relay.lean	Successor.three	Quot.sound, propext
+Successor_Relay.lean	Successor.truthful	none
+Successor_Relay.lean	Successor.two	Quot.sound, propext
+Successor_Relay.lean	Successor.unchanged	none
+ThreeReader.lean	ThreeReader.binary_obstruction	Classical.choice, Quot.sound, propext
+ThreeReader.lean	ThreeReader.charge_on_return	Quot.sound, propext
+ThreeReader.lean	ThreeReader.cross_at_each	none
+ThreeReader.lean	ThreeReader.evidence_current	Quot.sound, propext
+ThreeReader.lean	ThreeReader.idle_potential	Quot.sound, propext
+ThreeReader.lean	ThreeReader.path_potential	Quot.sound, propext
+ThreeReader.lean	ThreeReader.same_is_fixed	none
+ThreeReader.lean	ThreeReader.singleton_obstruction	Quot.sound, propext
+ThreeReader.lean	ThreeReader.stationary_gradient	Quot.sound, propext
+ThreeReader.lean	ThreeReader.three_suffice	Quot.sound, propext
+ThreeReader.lean	ThreeReader.toggle_uniform	Quot.sound, propext
+ThreeReader.lean	ThreeReader.triangle_circulation	Quot.sound, propext
+ThreeReader.lean	ThreeReader.triangle_connected	none
+ThreeReader.lean	ThreeReader.triangle_current	Quot.sound, propext
+ThreeReader.lean	ThreeReader.triangle_cycles	none
+ThreeReader.lean	ThreeReader.triangle_positive	Quot.sound, propext
+ThreeReader.lean	ThreeReader.triangle_reversible	none
+ThreeReader.lean	ThreeReader.triangle_stationary	Quot.sound, propext
+ThreeReader.lean	ThreeReader.triangle_swap	Quot.sound, propext
+ThreeReader.lean	ThreeReader.triangle_total	Quot.sound, propext
+ThreeReader.lean	ThreeReader.triangle_tv	Quot.sound, propext
+ThreeReader.lean	ThreeReader.triangle_tv_ceiling	Quot.sound, propext
+ThreeReader.lean	ThreeReader.triangle_unique	Quot.sound, propext
+ThreeReader.lean	ThreeReader.two_alternatives	Classical.choice, Quot.sound, propext
+ThreeReader.lean	ThreeReader.undo_charge	Quot.sound, propext
+ThroughReader.lean	ThroughReader.adjacent	Quot.sound, propext
+ThroughReader.lean	ThroughReader.blocks	propext
+ThroughReader.lean	ThroughReader.both_directions	Quot.sound, propext
+ThroughReader.lean	ThroughReader.bounded	Quot.sound, propext
+ThroughReader.lean	ThroughReader.eight	none
+ThroughReader.lean	ThroughReader.error	Quot.sound, propext
+ThroughReader.lean	ThroughReader.hits_snoc	propext
+ThroughReader.lean	ThroughReader.inverse	Quot.sound, propext
+ThroughReader.lean	ThroughReader.invert	Quot.sound, propext
+ThroughReader.lean	ThroughReader.last	propext
+ThroughReader.lean	ThroughReader.local_mass	Quot.sound, propext
+ThroughReader.lean	ThroughReader.local_stock	Quot.sound, propext
+ThroughReader.lean	ThroughReader.lower	Quot.sound, propext
+ThroughReader.lean	ThroughReader.plus_run	Quot.sound, propext
+ThroughReader.lean	ThroughReader.prepare_cost	Quot.sound, propext
+ThroughReader.lean	ThroughReader.run_length	propext
+ThroughReader.lean	ThroughReader.synchronizes	Quot.sound, propext
+ThroughReader.lean	ThroughReader.transparent	Quot.sound, propext
+ThroughReader.lean	ThroughReader.upper	Quot.sound, propext
+ThroughReader.lean	ThroughReader.valid	Quot.sound, propext
+ThroughReader.lean	ThroughReader.word_last	propext
+TimedRenewal.lean	ArmRenewal.add_step	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.balance	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.centered_bound	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.centered_sharp	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.essential	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.finite_supply	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.floor_total	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.heat	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.lag_bound	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.lag_cancels	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.lag_energy	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.lower_increment	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.pair_identity	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.shifted_sum	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.slack	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.source_credit	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.square_line	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.three_lags	Quot.sound, propext
+TimedRenewal.lean	ArmRenewal.upper_increment	Quot.sound, propext
+Timing.lean	Seed.Network.atom_bound	Quot.sound, propext
+Timing.lean	Seed.Network.jitter	Quot.sound, propext
+Timing.lean	Seed.Network.later	Quot.sound, propext
+Timing.lean	Seed.Timing.abs_sign	Quot.sound, propext
+Timing.lean	Seed.Timing.factor	Quot.sound, propext
+Timing.lean	Seed.Timing.support	Quot.sound, propext
+Timing.lean	Seed.combine	Quot.sound, propext
+Timing.lean	Seed.sum_append	propext
+Timing.lean	Seed.sum_copies	propext
+Timing.lean	Seed.sum_sq	Quot.sound, propext
+Timing.lean	Seed.swap_totals	Quot.sound, propext
+Toggle.lean	Toggle.Reads.suffix	none
+Toggle.lean	Toggle.adjacent_iff	Classical.choice, Quot.sound, propext
+Toggle.lean	Toggle.ambiguous_iff	Classical.choice, Quot.sound, propext
+Toggle.lean	Toggle.apart	none
+Toggle.lean	Toggle.available	propext
+Toggle.lean	Toggle.before_irrefl	propext
+Toggle.lean	Toggle.before_total	Quot.sound, propext
+Toggle.lean	Toggle.blocks_trans	propext
+Toggle.lean	Toggle.complete_pair	Classical.choice, Quot.sound, propext
+Toggle.lean	Toggle.cover	Classical.choice, Quot.sound, propext
+Toggle.lean	Toggle.cut_transitive	Classical.choice, Quot.sound, propext
+Toggle.lean	Toggle.exact_order	Classical.choice, Quot.sound, propext
+Toggle.lean	Toggle.expose	Classical.choice, Quot.sound, propext
+Toggle.lean	Toggle.extend	Classical.choice, Quot.sound, propext
+Toggle.lean	Toggle.flip_else	propext
+Toggle.lean	Toggle.flip_self	propext
+Toggle.lean	Toggle.invert	Quot.sound, propext
+Toggle.lean	Toggle.lower_rank	Classical.choice, Quot.sound, propext
+Toggle.lean	Toggle.maximal_blocker	Classical.choice, Quot.sound, propext
+Toggle.lean	Toggle.necessary	propext
+Toggle.lean	Toggle.not_self	none
+Toggle.lean	Toggle.obstructs	propext
+Toggle.lean	Toggle.order_characterization	Classical.choice, Quot.sound, propext
+Toggle.lean	Toggle.paired_orders	Classical.choice, Quot.sound, propext
+Toggle.lean	Toggle.prefix_run	Quot.sound, propext
+Toggle.lean	Toggle.prepend_path	Quot.sound, propext
+Toggle.lean	Toggle.reads_occurs	Quot.sound, propext
+Toggle.lean	Toggle.realize	Classical.choice, Quot.sound, propext
+Toggle.lean	Toggle.retrace	Quot.sound, propext
+Toggle.lean	Toggle.retrace_payload	Quot.sound, propext
+Toggle.lean	Toggle.shrinks	propext
+Toggle.lean	Toggle.start	none
+Toggle.lean	Toggle.unchanged	propext
+Traffic.lean	Traffic.Table.active	Quot.sound, propext
+Traffic.lean	Traffic.Table.clears	Quot.sound, propext
+Traffic.lean	Traffic.Table.coarsen	Quot.sound, propext
+Traffic.lean	Traffic.Table.cost_ceiling	Classical.choice, Quot.sound, propext
+Traffic.lean	Traffic.Table.cost_formula	propext
+Traffic.lean	Traffic.Table.cost_nonneg	Quot.sound, propext
+Traffic.lean	Traffic.Table.decomposition	Quot.sound, propext
+Traffic.lean	Traffic.Table.exact_exists	Quot.sound, propext
+Traffic.lean	Traffic.Table.exact_line	Quot.sound, propext
+Traffic.lean	Traffic.Table.exact_of_scale	Quot.sound, propext
+Traffic.lean	Traffic.Table.grouped	propext
+Traffic.lean	Traffic.Table.idle	Quot.sound, propext
+Traffic.lean	Traffic.Table.least_budget	Quot.sound, propext
+Traffic.lean	Traffic.Table.mean_exists	Quot.sound, propext
+Traffic.lean	Traffic.Table.net_limit	Quot.sound, propext
+Traffic.lean	Traffic.Table.optimal_test	Quot.sound, propext
+Traffic.lean	Traffic.Table.readout	Quot.sound, propext
+Traffic.lean	Traffic.Table.signed_limit	Quot.sound, propext
+Traffic.lean	Traffic.Table.sum_join	propext
+Traffic.lean	Traffic.Table.tight_iff	Quot.sound, propext
+Traffic.lean	Traffic.Table.unit_load	Quot.sound, propext
+Traffic.lean	Traffic.Table.unit_signed	Quot.sound, propext
+Traffic.lean	Traffic.Table.vanishing_cost	Quot.sound, propext
+Traffic.lean	Traffic.Table.variance	Quot.sound, propext
+Traffic.lean	Traffic.Table.volume_nonneg	Quot.sound, propext
+Traffic.lean	Traffic.Table.weighted	propext
+Traffic.lean	Traffic.Table.zero_square	Quot.sound, propext
+TrafficOverlap.lean	Traffic.Readers.positive_hidden	none
+TrafficOverlap.lean	Traffic.Readers.reader_exact	propext
+TrafficOverlap.lean	Traffic.Shared.shared_exact	propext
+TrafficOverlap.lean	Traffic.Shared.strict_overlap	none
+TrafficOverlap.lean	Traffic.Table.disjoint_limit	Quot.sound, propext
+TrafficOverlap.lean	Traffic.Table.hidden_current	Quot.sound, propext
+TrafficOverlap.lean	Traffic.Table.joint_limit	Quot.sound, propext
+TrafficOverlap.lean	Traffic.Table.overlap_credits	propext
+TrafficOverlap.lean	Traffic.commute_pair	Quot.sound, propext
+TrafficOverlap.lean	Traffic.conditional_cs	Quot.sound, propext
+TrafficOverlap.lean	Traffic.pair_first	Quot.sound, propext
+TrafficOverlap.lean	Traffic.remove_orthogonal	Quot.sound, propext
+TrafficOverlap.lean	Traffic.removed_norm	Quot.sound, propext
+TrafficOverlap.lean	Traffic.removed_product	Quot.sound, propext
+TrafficPath.lean	Traffic.Path.add_event	Quot.sound, propext
+TrafficPath.lean	Traffic.Path.count_signed	Quot.sound, propext
+TrafficPath.lean	Traffic.Path.gradient_sum	Quot.sound, propext
+TrafficPath.lean	Traffic.Path.path_budget	Quot.sound, propext
+TrafficPath.lean	Traffic.Path.point_sum	propext
+TrafficRenewal.lean	Traffic.Cycle.best_load	Quot.sound, propext
+TrafficRenewal.lean	Traffic.Cycle.closed_machine	Quot.sound, propext
+TrafficRenewal.lean	Traffic.Cycle.machine_exact	none
+TrafficRenewal.lean	Traffic.Cycle.strict_gain	none
+TrafficRenewal.lean	Traffic.Table.combine_credit	Quot.sound, propext
+TrafficRenewal.lean	Traffic.Table.cycle_bound	Quot.sound, propext
+TrafficRenewal.lean	Traffic.Table.finite_stock	Quot.sound, propext
+TrafficRenewal.lean	Traffic.Table.gradient_stalls	Quot.sound, propext
+TrafficRenewal.lean	Traffic.Table.operating_rate	Quot.sound, propext
+TrafficRenewal.lean	Traffic.Table.optimal_adjustment	Quot.sound, propext
+TrafficRenewal.lean	Traffic.Table.required_cost	Quot.sound, propext
+Transfer.lean	Seed.Network.measures_response	Quot.sound, propext
+Transfer.lean	Seed.Network.transfer	Quot.sound, propext
+Transfer.lean	Seed.norm_scale	Quot.sound, propext
+Transfer.lean	Seed.orthogonal	Quot.sound, propext
+Transfer.lean	Seed.projection	Quot.sound, propext
+Transfer.lean	Seed.radius	Quot.sound, propext
+Transfer.lean	Seed.scale_right	Quot.sound, propext
+TurnCost.lean	TurnWait.comparison	Quot.sound, propext
+TurnCost.lean	TurnWait.initial	Quot.sound, propext
+TurnCost.lean	TurnWait.intervals	Quot.sound, propext
+TurnCost.lean	TurnWait.maximum	Quot.sound, propext
+TurnCost.lean	TurnWait.normalization	Quot.sound, propext
+TurnCost.lean	TurnWait.thresholds	Quot.sound, propext
+TurnCost.lean	TurnWait.unique	Quot.sound, propext
+TurnThreshold.lean	TurnWait.comparison_num	Quot.sound, propext
+TurnThreshold.lean	TurnWait.cutoff	Quot.sound, propext
+TurnThreshold.lean	TurnWait.growth	Quot.sound, propext
+TurnThreshold.lean	TurnWait.insufficient	Quot.sound, propext
+TurnThreshold.lean	TurnWait.short	none
+TurnThreshold.lean	TurnWait.sufficient	Quot.sound, propext
+TurnWait.lean	TurnWait.inside	Quot.sound, propext
+TurnWait.lean	TurnWait.left	Quot.sound, propext
+TurnWait.lean	TurnWait.recurrence	Classical.choice, Quot.sound, propext
+TurnWait.lean	TurnWait.right	Quot.sound, propext
+Turnover.lean	Turnover.agree	Classical.choice, Quot.sound, propext
+Turnover.lean	Turnover.defect	Classical.choice, Quot.sound, propext
+Turnover.lean	Turnover.excess	Quot.sound, propext
+Turnover.lean	Turnover.excess_rev	Quot.sound, propext
+Turnover.lean	Turnover.slack	Classical.choice, Quot.sound, propext
+Turnover.lean	Turnover.steps	Classical.choice, Quot.sound, propext
+Turnover.lean	Turnover.turnover_balance	Classical.choice, Quot.sound, propext
+Turnover.lean	Turnover.turnover_cover	Classical.choice, Quot.sound, propext
+Turnover.lean	Turnover.turnover_transfer	Classical.choice, Quot.sound, propext
+Turnover.lean	Turnover.two_scenarios	Classical.choice, Quot.sound, propext
+TurnoverBit.lean	Receiver.closed	Quot.sound, propext
+TurnoverBit.lean	Receiver.display	Quot.sound, propext
+TurnoverBit.lean	Receiver.dressing	Quot.sound
+TurnoverBit.lean	Receiver.endpoints	Quot.sound
+TurnoverBit.lean	Receiver.fresh	Quot.sound, propext
+TurnoverBit.lean	Receiver.no_false	Quot.sound, propext
+TurnoverBit.lean	Receiver.physical	Classical.choice, Quot.sound, propext
+TurnoverBit.lean	Receiver.undo	Quot.sound, propext
+TurnoverBit.lean	Receiver.witness	Quot.sound, propext
+UniformService.lean	UniformService.all_reassigned	Classical.choice, Quot.sound, propext
+UniformService.lean	UniformService.at_every_table	Classical.choice, Quot.sound, propext
+UniformService.lean	UniformService.collect	Classical.choice, Quot.sound, propext
+UniformService.lean	UniformService.congr_total	Quot.sound, propext
+UniformService.lean	UniformService.squared	Classical.choice, Quot.sound, propext
+UniformService.lean	UniformService.white	Classical.choice, Quot.sound, propext
+VacancyBoard.lean	Vacancy.bounds	Classical.choice, Quot.sound, propext
+VacancyBoard.lean	Vacancy.first	Classical.choice, Quot.sound, propext
+VacancyBoard.lean	Vacancy.full	Classical.choice, Quot.sound, propext
+VacancyBoard.lean	Vacancy.hole	Classical.choice, Quot.sound, propext
+VacancyBoard.lean	Vacancy.is_matching	Classical.choice, Quot.sound, propext
+VacancyBoard.lean	Vacancy.part	Quot.sound, propext
+VacancyBoard.lean	Vacancy.recover	Classical.choice, Quot.sound, propext
+VacancyBoard.lean	Vacancy.simple	none
+VacancyBoard.lean	Vacancy.small	Quot.sound, propext
+VacancyBoard.lean	Vacancy.translate	propext
+VacancyBoard.lean	Vacancy.unique_height	Quot.sound, propext
+VacancyBoard.lean	Vacancy.vacant	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.advances	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.all_dates	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.at_coord	Quot.sound, propext
+VacancyOrbit.lean	Vacancy.backward	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.changed	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.decode_exact	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.encode_decode	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.forward	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.inverse	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.natural	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.only_dates	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.orbit	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.period	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.receiver_unique	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.retreats	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.start	Classical.choice, Quot.sound, propext
+VacancyOrbit.lean	Vacancy.transfer	Classical.choice, Quot.sound, propext
+VacancySheet.lean	Vacancy.Chart.horizontal	Classical.choice, Quot.sound, propext
+VacancySheet.lean	Vacancy.Chart.inbound	Classical.choice, Quot.sound, propext
+VacancySheet.lean	Vacancy.Chart.injective	Classical.choice, Quot.sound, propext
+VacancySheet.lean	Vacancy.Chart.line	Classical.choice, Quot.sound, propext
+VacancySheet.lean	Vacancy.Chart.margin	Classical.choice, Quot.sound, propext
+VacancySheet.lean	Vacancy.Chart.mobile	Classical.choice, Quot.sound, propext
+VacancySheet.lean	Vacancy.Chart.outbound	Classical.choice, Quot.sound, propext
+VacancySheet.lean	Vacancy.Chart.real	Classical.choice, Quot.sound, propext
+VacancySheet.lean	Vacancy.Chart.region	Classical.choice, Quot.sound, propext
+VacancySheet.lean	Vacancy.Chart.steep	Quot.sound, propext
+VacancySheet.lean	Vacancy.large_product	Quot.sound, propext
+VacancySheet.lean	Vacancy.product_bound	Classical.choice, Quot.sound, propext
+VacancySheet.lean	Vacancy.signed	Classical.choice, Quot.sound, propext
+Verdict.lean	Encounter.Verdict.act_twice	propext
+Verdict.lean	Encounter.Verdict.complete	Quot.sound, propext
+Verdict.lean	Encounter.Verdict.distinct_keys	propext
+Verdict.lean	Encounter.Verdict.exactly_six	Quot.sound, propext
+Verdict.lean	Encounter.Verdict.exclusions	propext
+Verdict.lean	Encounter.Verdict.first_plus	propext
+Verdict.lean	Encounter.Verdict.forced	propext
+Verdict.lean	Encounter.Verdict.key_iff	propext
+Verdict.lean	Encounter.Verdict.key_required	propext
+Verdict.lean	Encounter.Verdict.key_sufficient	propext
+Verdict.lean	Encounter.Verdict.last_value	none
+Verdict.lean	Encounter.Verdict.no_binary	propext
+Verdict.lean	Encounter.Verdict.pick_inj	propext
+Verdict.lean	Encounter.Verdict.recover_first	propext
+Verdict.lean	Encounter.Verdict.repeat_verdict	propext
+Verdict.lean	Encounter.Verdict.return_trit	propext
+Verdict.lean	Encounter.Verdict.reverse_step	propext
+Verdict.lean	Encounter.Verdict.row_zero	propext
+Verdict.lean	Encounter.Verdict.tables	Quot.sound, propext
+Verdict.lean	Encounter.Verdict.three_distinct	propext
+Verdict.lean	Encounter.Verdict.trit_sums	propext
+VisibleTally.lean	VisibleTally.advanceGate_twice	propext
+VisibleTally.lean	VisibleTally.aligned_insertion	Classical.choice, Quot.sound, propext
+VisibleTally.lean	VisibleTally.defect_involution	propext
+VisibleTally.lean	VisibleTally.join_pairs	propext
+VisibleTally.lean	VisibleTally.occupied_change	Classical.choice, Quot.sound, propext
+VisibleTally.lean	VisibleTally.odds_cancel	propext
+VisibleTally.lean	VisibleTally.odds_product	Quot.sound, propext
+VisibleTally.lean	VisibleTally.one_tally	Quot.sound, propext
+VisibleTally.lean	VisibleTally.parity_transfer	propext
+VisibleTally.lean	VisibleTally.repair_occupancy	Classical.choice, Quot.sound, propext
+VisibleTally.lean	VisibleTally.repaired_inverse	propext
+VisibleTally.lean	VisibleTally.repaired_state	propext
+VisibleTally.lean	VisibleTally.reverse_path	Quot.sound, propext
+VisibleTally.lean	VisibleTally.tally_cancels	Quot.sound, propext
+VisibleTally.lean	VisibleTally.trajectory_account	Quot.sound, propext
+VisibleTally.lean	VisibleTally.transported_defect	Quot.sound, propext
+VisibleTally.lean	VisibleTally.turnover_limit	Quot.sound, propext
+VisibleTally.lean	VisibleTally.visible_tally	Quot.sound, propext
+WaitingBlocks.lean	Waiting.OrderBlock.separation	Quot.sound, propext
+WaitingBlocks.lean	Waiting.OrderBlock.visible	none
+WaitingRank.lean	Waiting.Entry.coherence_nonneg	Quot.sound, propext
+WaitingRank.lean	Waiting.Entry.nonneg	Quot.sound, propext
+WaitingRank.lean	Waiting.Entry.pinched	Quot.sound, propext
+WaitingRank.lean	Waiting.Entry.rank_bound	Quot.sound, propext
+WaitingRank.lean	Waiting.Entry.rank_price	Quot.sound, propext
+WaitingRank.lean	Waiting.Entry.row	Quot.sound, propext
+WaitingRank.lean	Waiting.Entry.some_launch	Classical.choice, Quot.sound, propext
+WaitingRank.lean	Waiting.Entry.square	Quot.sound, propext
+WaitingService.lean	Waiting.Flat.all_gates	Quot.sound, propext
+WaitingService.lean	Waiting.Flat.first	Quot.sound, propext
+WaitingService.lean	Waiting.Flat.fraction	Quot.sound, propext
+WaitingService.lean	Waiting.Flat.mass	Quot.sound, propext
+WaitingService.lean	Waiting.Flat.two	Quot.sound, propext
+WaitingService.lean	Waiting.Flat.uniform	Quot.sound, propext
+WaitingService.lean	Waiting.Flat.unrestricted	Quot.sound, propext
+WaitingService.lean	Waiting.Service.available	Quot.sound, propext
+WaitingService.lean	Waiting.Service.invariant	Quot.sound, propext
+WaitingService.lean	Waiting.equality	Classical.choice, Quot.sound, propext
+WaitingService.lean	Waiting.penalty	Quot.sound, propext
+WitnessBit.lean	WitnessBit.Bell.attain	Quot.sound, propext
+WitnessBit.lean	WitnessBit.Bell.best_blind	Classical.choice, Quot.sound, propext
+WitnessBit.lean	WitnessBit.Bell.blind	Quot.sound, propext
+WitnessBit.lean	WitnessBit.Bell.ceiling	Quot.sound, propext
+WitnessBit.lean	WitnessBit.Bell.full_access	Quot.sound, propext
+WitnessBit.lean	WitnessBit.Bell.partition	Quot.sound, propext
+WitnessBit.lean	WitnessBit.Bell.proper	Classical.choice, Quot.sound, propext
+WitnessBit.lean	WitnessBit.Bell.upper	Quot.sound, propext
+WitnessBit.lean	WitnessBit.Spectrum.arithmetic	Classical.choice, Quot.sound, propext
+WitnessBit.lean	WitnessBit.Spectrum.exchange	Quot.sound, propext
+WitnessBit.lean	WitnessBit.Spectrum.expanded_mem	Quot.sound, propext
+WitnessBit.lean	WitnessBit.Spectrum.expanded_size	propext
+WitnessBit.lean	WitnessBit.Spectrum.expanded_total	Quot.sound, propext
+WitnessBit.lean	WitnessBit.Spectrum.flat_purity	propext
+WitnessBit.lean	WitnessBit.Spectrum.no_high	Quot.sound, propext
+WitnessBit.lean	WitnessBit.Spectrum.no_low	Quot.sound, propext
+WitnessBit.lean	WitnessBit.Spectrum.product_pos	propext
+WitnessBit.lean	WitnessBit.Spectrum.repeats	Quot.sound, propext
+WitnessBit.lean	WitnessBit.Spectrum.spectral_bound	Classical.choice, Quot.sound, propext
+WitnessBit.lean	WitnessBit.Spectrum.split_prod	propext
+WitnessBit.lean	WitnessBit.Spectrum.split_sum	Quot.sound, propext
+WitnessBit.lean	WitnessBit.anti_sign	Classical.choice, Quot.sound, propext
+WitnessBit.lean	WitnessBit.any_loss	Classical.choice, Quot.sound, propext
+WitnessBit.lean	WitnessBit.balanced	Quot.sound, propext
+WitnessBit.lean	WitnessBit.branch_distinct	propext
+WitnessBit.lean	WitnessBit.cancel_switch	Quot.sound, propext
+WitnessBit.lean	WitnessBit.cancel_toggle	Quot.sound, propext
+WitnessBit.lean	WitnessBit.center_fixed	Classical.choice, Quot.sound, propext
+WitnessBit.lean	WitnessBit.complementary	Quot.sound, propext
+WitnessBit.lean	WitnessBit.conserved	none
+WitnessBit.lean	WitnessBit.correction	none
+WitnessBit.lean	WitnessBit.defect_expand	Quot.sound, propext
+WitnessBit.lean	WitnessBit.defect_identity	Quot.sound, propext
+WitnessBit.lean	WitnessBit.discarded_center	Classical.choice, Quot.sound, propext
+WitnessBit.lean	WitnessBit.dot_reindex	Quot.sound, propext
+WitnessBit.lean	WitnessBit.erased	Classical.choice, Quot.sound, propext
+WitnessBit.lean	WitnessBit.head_dot	propext
+WitnessBit.lean	WitnessBit.independent_access	Quot.sound, propext
+WitnessBit.lean	WitnessBit.last_bit	Classical.choice, Quot.sound, propext
+WitnessBit.lean	WitnessBit.norm_detect	Quot.sound, propext
+WitnessBit.lean	WitnessBit.norm_nonneg	Quot.sound, propext
+WitnessBit.lean	WitnessBit.norm_parts	Quot.sound, propext
+WitnessBit.lean	WitnessBit.one_loss_stability	Classical.choice, Quot.sound, propext
+WitnessBit.lean	WitnessBit.path	none
+WitnessBit.lean	WitnessBit.purity_price	Quot.sound, propext
+WitnessBit.lean	WitnessBit.receipt	Classical.choice, Quot.sound, propext
+WitnessBit.lean	WitnessBit.reorder	Classical.choice, Quot.sound, propext
+WitnessBit.lean	WitnessBit.rigidity	Classical.choice, Quot.sound, propext
+WitnessBit.lean	WitnessBit.separable	none
+WitnessBit.lean	WitnessBit.sq_nonneg	Quot.sound, propext
+WitnessBit.lean	WitnessBit.square	Quot.sound, propext
+WitnessBit.lean	WitnessBit.sum_reorder	Quot.sound, propext
+WitnessBit.lean	WitnessBit.two_hits	none
+WitnessBit.lean	WitnessBit.two_sided	Classical.choice, Quot.sound, propext
+WorkRate.lean	Collision.all_trials	Quot.sound, propext
+WorkRate.lean	Collision.branch	Quot.sound, propext
+WorkRate.lean	Collision.mass_pos	Quot.sound, propext
+WorkRate.lean	Collision.nonnegative_stay	Quot.sound, propext
+WorkRate.lean	Collision.one_step	Quot.sound, propext
+WorkRate.lean	Collision.positive_rise	Quot.sound, propext
+WorkRate.lean	Collision.rise_cap	Quot.sound, propext
+WorkService.lean	Service.blocked_unit_descends	Classical.choice, Quot.sound, propext
+WorkService.lean	Service.count_bound	Classical.choice, Quot.sound, propext
+WorkService.lean	Service.exchange_raises_center	Classical.choice, Quot.sound, propext
+WorkService.lean	Service.forward_iff_costs	none
+WorkService.lean	Service.forward_iff_legal_after	none
+WorkService.lean	Service.forward_iff_strict_min	Classical.choice, Quot.sound, propext
+WorkService.lean	Service.forward_no_triples	none
+WorkService.lean	Service.lower_iff_lower	Classical.choice, Quot.sound, propext
+WorkService.lean	Service.mixed_iff_bounded_cost	none
+WorkService.lean	Service.near_iff_abs	Classical.choice, Quot.sound, propext
+WorkService.lean	Service.patch_fixed_iff	none
+WorkService.lean	Service.patch_inverse	none
+WorkService.lean	Service.patch_swaps	none
+WorkService.lean	Service.patch_transport	none
+WorkService.lean	Service.patch_unique	none
+WorkService.lean	Service.raise_iff_upper	Classical.choice, Quot.sound, propext
+WorkService.lean	Service.raise_unit_iff_strict	Classical.choice, Quot.sound, propext
+WorkService.lean	Service.reverse_on_legal_input	none
+WorkService.lean	Service.tight_deficit	Quot.sound, propext
+WorkService.lean	Service.tight_forces_deficient	Quot.sound, propext
+WorkService.lean	Service.tight_forces_excess	Quot.sound, propext
+WorkService.lean	Service.window_iff_four_bounds	Classical.choice, Quot.sound, propext

@@ -1,0 +1,1056 @@
+[[page 1]]
+DISTINCTIONS      /   RETURN                                                                       SYNTHESIS
+
+DISTINCTIONS     /    COMMON WORLD AND GRAVITY
+
+Ten Particles and One Bit
+Can a closed observer read a variable geometry that never responds to matter? A
+test using two histories with identical incoming and outgoing particles.
+
+  The experiment. A single stationary bit steers ten flying particles through a reversible
+  sequence. Their outgoing configurations agree exactly. A wave passing through during
+  the sequence can still distinguish their stresses. The same shape of wave can do different
+  work in the two histories.
+
+The result
+Suppose a weak radiative sector exists, localized measurements and their transformed copies
+can be compared, and no other sector takes up the mixed energy of the wave and the setting.
+Then the emitted radiation is a single strictly positive multiple of the wave inferred from the
+work. We need no prior formula for the energy of a free wave or for the response to its source.
+
+The limit
+The result constrains propagating tensor waves. A universe with just a fixed Minkowski
+geometry still supports the entire particle experiment. Its observers cannot prepare different
+incident gravitational waves. The paper isolates the additional physical steps from a working
+memory to a gravitating one.
+Working paper with analytic proofs and a computational replay. The main argument occupies §§1–15. Sections 16–
+23 give separate tests on constrained systems, quantum records and shear. The last pages compare the hypotheses
+with the earlier field equation.
+
+Ten Particles and One Bit   /   Working paper                                         29 December 2026       1
+
+[[page 2]]
+DISTINCTIONS      /   RETURN                                                         01   START
+
+What the counterexample actually defeats
+A finite observer needs interaction, storage, access to some distinctions and protection from
+others. Any description in terms of just these operations that is exactly realized by a flat-
+space apparatus also holds for the same apparatus on a prescribed flat spacetime with no
+response to stress. One can add operationally silent variables to such a description without
+changing its record statistics.
+Take ten massive particles, an inertial marker with two internal states, elastic scattering and
+free motion. Assign the ambient metric once and for all. The construction below has a genuine
+internal controller, different intermediate stresses, exact restoration of the mobile data and a
+reversible dynamics. The metric never changes.
+
+Where to look for a stronger premise
+In the previous paper passive density changes selected a conditional local law
+
+                                                tfRic = χ tfT.
+
+That argument assumed the existence of a Lorentz metric, a continuous local response to the
+matter list and appropriate shrinking solutions. It allowed χ = 0. Additional hypotheses
+produced conservation. In particular conservation could not be inferred by dividing by zero.
+Here we give the would-be counterexample more power. Let geometry have a propagating
+physical degree of freedom that can affect comparisons. Give the observer a means of selecting
+different material histories. Require a closed account of the work in joint variations of those
+choices. The issue is whether geometry can then remain an autonomous input.
+
+  Three conclusions have different premises. The particle result is exact. The radiation re-
+  sult is conditional on weak physical experiments. The quantum price requires an operator
+  relation or its verified matrix elements. None of these alone derives the other two.
+
+Ten Particles and One Bit   /   Working paper                             29 December 2026     2
+
+[[page 3]]
+DISTINCTIONS      /   RETURN                                                       02   DEVICE
+
+A controller that acts only at meetings
+Use clight = 1 and four velocities (+v, 0), (−v, 0), (0, +v), (0, −v) in that order, 0 < v < 1.
+Distance units below are one flight of duration one. Let X denote the opposite horizontal
+pair, Y the vertical pair. Keep at most one particle per velocity at a site. An isolated X
+becomes Y , and an isolated Y becomes X. All other occupations pass through. This is the
+familiar four-velocity lattice gas rule.
+At the origin alone put a stationary two-state device. Write the incident pair as p = 0 for X
+or 1 for Y and the stored bit as m. Replace the exchange by
+
+                                          (p, m) 7−→ (m, p ⊕ m).                            (1)
+
+It is a permutation. The inverse on (b, r) gives (b ⊕ r, b). It conserves particle number and
+four-momentum for a degenerate memory and equal particle energies. In the absence of a
+pair nothing happens.
+
+One preparation
+Put X at the origin. Put four particles at (±2, 0), (0, ±2) moving inward. Put four more at
+(±3, ±1) moving horizontally toward the vertical axis. Vary only the bit at the origin. After
+each scattering, stream every particle by one flight. The controller sees just three meetings,
+
+                                       incident outgoing final
+                                    m 0 2 4 0 2 4 m
+                                    0 X Y Y X X Y          0
+                                    1 X X X Y Y Y          1
+
+The other collisions require no instructions. The controller is fixed in space in this example.
+Its physical frame and the existence of the interaction are inputs. No clock has to issue a
+command at any of the five times.
+
+Ten Particles and One Bit   /   Working paper                            29 December 2026    3
+
+[[page 4]]
+DISTINCTIONS       /    RETURN                                                                          03   TRAFFIC
+
+A temporary change in the world
+        Initial bit 0   /      time 0        Initial bit 0   /      time 2        Initial bit 0   /     time 4
+
+                Stored bit 0                         Stored bit 1                        Stored bit 0
+
+        Initial bit 1   /      time 0        Initial bit 1   /      time 2        Initial bit 1   /     time 4
+
+                Stored bit 1                         Stored bit 1                        Stored bit 1
+
+The arrows are outgoing velocities just after each listed meeting. Horizontal motion is teal and vertical motion is
+rust. Read each row left to right. At time two even the stored bits agree. The distinction then lives in the particle
+traffic.
+
+A finite proof by streaming
+At time one the four axial sites receive one common inward particle each. In the first history
+the horizontal sites also receive outward partners and turn. In the second the vertical sites
+turn. At time two the untouched inward singles form the opposite pair at the origin. At each
+of the four corners one of the two histories has an opposite horizontal pair, while the other
+has a perpendicular pair. The horizontal pair turns.
+The outward vertical rays at these corners agree. At time three in the first history the
+vertical sites receive opposite horizontal pairs and turn. In the second history the horizontal
+sites receive opposite vertical pairs and turn. The outward rays again agree. The remaining
+inward pair strikes the origin at time four. Rule (1) gives Y in both runs and restores the
+original bit.                                                                                □
+
+  The controller is a reversible memory. It retains its initial label after the comparison.
+  Neither the choice of that label nor the emergence of the gate from unstructured matter
+  has been derived.
+
+Ten Particles and One Bit      /   Working paper                                          29 December 2026         4
+
+[[page 5]]
+DISTINCTIONS      /   RETURN                                                                         04    EVENTS
+
+The complete signed collision history
+At a spacetime point let the signed exchange be +1 for X to Y , −1 for the reverse and zero
+for no turn. Subtract history zero from history one. The result c counts changes of exchanges.
+It can take value two at a single meeting.
+         t=0                     t=1                  t=2                    t=3                   t=4
+
+                                  −1             +1           +1              −1
+
+          +1                −1            −1            +2              −1            −1             +1
+
+                                  −1             +1           +1              −1
+
+         sum 1                   sum -4               sum 6                  sum -4                sum 1
+
+Every nonzero site is shown. The middle point has opposite turns in the two runs. There are fifteen distinct events
+in the difference and sixteen units of absolute exchange.
+
+For di = (1, vi ) let Si translate an event along ray i by one unit of time. With δ0 at the initial
+meeting, the figure gives
+
+                                  c = (1 − S1 )(1 − S2 )(1 − S3 )(1 − S4 )δ0 .                                 (2)
+
+The two opposite-pair translations coincide. This accounts for the central two.
+
+Why a background grid is dispensable
+The gravity branch observed that every initial particle has even x+y. At integer t all have even
+x + y + t. Opposite movers on the same line therefore have even separation and cannot meet
+strictly inside a flight. Perpendicular movers can coincide only at an integer time because
+each crosses the other’s fixed integral coordinate. The same holds for the origin. Thus a
+continuous coincidence rule generates this entire list of events.
+The result uses exact trajectories. Perturbing point particles can suppress a contact altogeth-
+er. A scattering plane, an axis label at the origin and a finite response width for any robust
+implementation are physical issues. The integer proof is independent of such robustness.
+
+Ten Particles and One Bit   /    Working paper                                             29 December 2026      5
+
+[[page 6]]
+DISTINCTIONS      /   RETURN                                                 05   FACTORIZATION
+
+What every matched history must forget
+Use the four fixed velocities, positive common energy E and a single exchange reaction with
+signs σ = (−1, −1, 1, 1). Suppose the mobile differences ni and the net exchange difference c
+have compact support in spacetime and satisfy
+
+                                    Di ni = σi c,   Di = ∂t + vi · ∇.
+
+Counts can be measures or distributions. For a finite set of particles the equations hold by
+differentiating the occupation along each straight segment.
+Theorem 1. There is a compactly supported distribution p such that
+                                                     Y
+                       c = D1 D2 D3 D4 p,   n i = σi   Dj p.                                   (3)
+                                                               j̸=i
+
+Conversely these equations give matched transport differences. Positivity of the two histories
+is a separate question.
+Proof. Project c along di to the space of its parallel lines. The result is zero since c is a
+derivative in the fiber. A compact distribution whose projection vanishes has a compact
+primitive in that direction. Convolve along the fiber with the step function. Above the
+support the result is the zero projection and below it the result vanishes. This primitive is
+unique among compact distributions.
+Take the first primitive. Its projection along every other ray has zero derivative in the project-
+ed first direction. That direction is nonzero since the rays are distinct. A compact distribution
+invariant under a nonzero translation flow vanishes. Thus all other projection conditions per-
+sist. Iterate and use uniqueness once more for the ni .                                         □
+
+  Every polynomial of degree below four pairs to zero with c. Every degree below three
+  pairs to zero with ni . The four required cancellations follow from matching along the four
+  rays, independently of how the choices were made.
+
+Ten Particles and One Bit   /   Working paper                               29 December 2026    6
+
+[[page 7]]
+DISTINCTIONS      /   RETURN                                                                  06    OPTIMALITY
+
+Fifteen events are necessary even off grid
+Theorem 2. If c is nonzero and has finitely many point masses, its support has at least
+fifteen points. With integer weights its total absolute weight is at least sixteen. Equation (2)
+attains both.
+Proof. Work in the three-dimensional spacetime of the experiment. Every occupied line par-
+allel to any di has total weight zero. The hull of the support has full dimension, since through
+each point there is a second point along every direction.
+Consider a linear functional normal to di . A maximizing point must share its value with the
+other points on its di line. Thus no such functional uniquely exposes a vertex. The open cone
+of directions uniquely exposing a given vertex lies inside a single chamber of the four planes
+d⊥
+ i .
+
+These planes have fourteen chambers. Indeed the four evaluations of a covector obey exactly
+l1 + l2 = l3 + l4 . All sign patterns are feasible except (+ + −−) and (− − ++). Each chamber
+contains generic directions exposing single vertices. There must therefore be at least fourteen
+vertices.
+With only fourteen support points the vertex cones coincide with those chambers up to their
+boundaries. Across a generic wall the two vertices form an edge parallel to the associated
+di . The endpoint weights are exact opposites by line cancellation, since there are no other
+support points on the edge. The chamber graph is connected. Crossing a wall reverses one
+sign, so the weights have the same magnitude and alternating signs according to parity. Of
+the sixteen sign patterns, two even ones were removed. The resulting counts are six and eight.
+The total cannot vanish. This rules out fourteen.
+An integer signed pattern of total zero has even absolute weight. The result follows.                          □
+For a finite set of parallel experimental planes the argument applies within any affected plane. This bound counts
+net changes between two histories. It does not count every actual contact with unchanged outcome.
+
+Ten Particles and One Bit   /   Working paper                                           29 December 2026        7
+
+[[page 8]]
+DISTINCTIONS      /   RETURN                                                     07   OPTIMALITY
+
+Four flights and ten particles
+Theorem 3. On the common flight lattice a nonzero matched exchange spans at least four
+time intervals. Every shortest history uses at least ten mobile particles per setting. The gate
+in (1) attains both bounds.
+Proof. Use Laurent variables t, x, y for translations. Vanishing line totals make c divisible by
+each of the four factors
+
+                                  1 − tx,   1 − t/x,   1 − ty,   1 − t/y.
+
+Indeed, substituting the root for t sums over precisely those lines. The factors are distinct
+nonassociate primes in the Laurent ring. Their product has temporal width four, and extreme
+powers cannot cancel in a product. Thus at minimum width the quotient, after a shift, is
+p(x, y) 6= 0. The middle slice is
+
+                                     c2 = 2 + (x + x−1 )(y + y −1 ) p.
+
+It has at least five nonzero sites. To see this, the convex hull of exponents of a product is
+the sum of the two hulls, because exposed face polynomials multiply with no zero divisors.
+The diamond of the first factor forces at least four vertices. If there were just four terms they
+would sit on a rectangle in the diagonal directions.
+Put u = xy, w = x/y. Each edge parallel to u would have a two-term polynomial divisible by
+1 + u up to monomials, and similarly for w. The coefficients at the four corners must therefore
+factor into a product of two binomials, up to an overall monomial. But 2 + u + 1/u + w + 1/w
+cannot divide such a product. Choose a generic nonzero complex u, then solve for nonzero
+w on this curve. Finitely many forbidden values of either variable can be avoided. Lift by
+x2 = uw.
+                                                                                       P
+At time two the difference in total arrival count vanishes at each site. Indeed it is − i<j (σi +
+σj )Si Sj p, zero by cancellation of the opposite pairs. Each of the five or more changed sites
+needs at least two incident particles in one run, hence in both.                                □
+
+Ten Particles and One Bit   /   Working paper                               29 December 2026   8
+
+[[page 9]]
+DISTINCTIONS      /   RETURN                                                         08   WORK
+
+The strain that can tell the histories apart
+Adopt signature + − −− and use the spatial metric δ + 2q, so δgij = −2qij . Let F be the
+difference of kinetic stresses. At leading order
+                                   X
+                          F µν = E     ni (1, vi )µ (1, vi )ν , ∂µ F µν = 0.
+                                        i
+                               P
+The last equality follows from i σi (1, vi ) = 0. A stationary degenerate controller contributes
+no difference in this ideal model. In a physical model all additional stresses must be included.
+Let u be a free transverse, trace-free spatial wave, abbreviated TT. In the interaction region
+use u = Dg(t−z) with D = diag(1, −1, 0), with diagonal entries as indicated. In the following
+formulas F : u contracts spatial indices. The work delivered by the matter has coefficient
+                          Z                   X              Z
+                                                      ⊤
+                     J = F : u̇ d x = −E
+                                    4
+                                                 σi (vi Dvi ) g(t − z) dc
+                                               i                                           (4)
+                            = 4Ev 2 [g0 − 4g1 + 6g2 − 4g3 + g4 ].
+
+The first step integrates along the rays, all at z = 0. The last uses (2). Here gj = g(j). The
+matter energy change has the opposite sign. For v = 3/5 and E = 5/4, a profile equal to one
+at the initial event and zero at the others gives J = 9/5.
+
+  This is a mixed response coefficient. The outgoing particles agree in the zero-field ex-
+  periment. If the wave exchanges energy with the apparatus, their energies, the energy of
+  the apparatus or both must change at the next order. It would be inconsistent to impose
+  exact energetic restoration in the perturbed experiment as well.
+
+Ten Particles and One Bit   /   Working paper                             29 December 2026    9
+
+[[page 10]]
+DISTINCTIONS        /   RETURN                                                                          09   FILTER
+
+A memory that rejects slow changes
+                        Work amplitude                                          Stress amplitude
+
+ 15.0                                                       5
+
+ 12.5
+                                                            4
+ 10.0
+                                                            3
+  7.5
+                                                            2
+  5.0
+
+  2.5                                                       1
+
+  0.0                                                        0
+    0.00   0.25    0.50 0.75 1.00 1.25 1.50 1.75        2.00 0.00   0.25    0.50 0.75 1.00 1.25 1.50 1.75        2.00
+                  Angular frequency × flight time / π                      Angular frequency × flight time / π
+
+Magnitudes in units of 4Ev 2 for unit flight time. The left curve is |1 − eiω |4 . Dividing by |ω| gives the stress
+amplitude at right. Zero frequency is defined by continuity.
+
+For a sinusoidal probe the normal-incidence mixed work vanishes as the fourth power of
+frequency. In a coherent toy implementation in which each flight receives only its kinetic
+                                                              R
+phase shift, the accumulated phase difference instead samples F : u/ℏ. The bit controls a
+reversible path and the common outgoing mobile state factors out. A final phase measurement
+can read the difference. This model of phase accumulation is an added assumption.
+
+Preparing a finite wave
+To localize the plane probe, use Pij = δij ∆ − ∂i ∂j and
+
+                                           Dij,kl = Pik Pjl − 12 Pij Pkl
+
+on symmetric seeds. This gives a TT field since P 2 = ∆P , tr P = 2∆ and ∂i Pij = 0. Take a
+fourth primitive G of g. The operator sends DG(t − z) to Dg(t − z). Cut off the seed and its
+time derivative on an initial slice outside the required domain of dependence, evolve freely,
+then apply D. Finite propagation gives exactly the prescribed wave on the interaction region.
+Convolving F with a common compact smooth unit bump preserves conservation. If the probe has plateaux on the
+translated vertex supports, the factor 9/5 is unchanged. This regularizes radiation energy. It does not establish
+stable collisions for displaced particles.
+
+Ten Particles and One Bit    /   Working paper                                             29 December 2026        10
+
+[[page 11]]
+DISTINCTIONS      /   RETURN                                                                10   BRIDGE
+
+Two waves with different definitions
+Use the real Hilbert space of finite energy free TT data on R3 , with zero norm modes removed.
+Use the mathematical norm
+                                         Z
+                              hu, xi∗ =      (u̇ : ẋ + ∂j u : ∂j x) d3 y.
+                                                 R3
+
+It is time independent. We have yet to assign physical energy. An experiment i has two
+settings. Associate to it two free packets.
+
+The work packet ri
+The smooth compact conserved stress difference Fi defines a bounded linear functional x 7→
+R                         R
+  Fi : ẋ d4 y, bounded by kFi (t)k2 dt times kxk∗ . Let its representative be ri . Equivalently
+solve the mathematical comparison problem
+
+                                □vi = ΠTT Fi ,        vi = 0 before the source.
+
+Here ΠTT is the spatial Fourier projection. Differentiating the energy pairing with a free x
+shows that the late free datum of vi is precisely ri . In particular
+                                              Z
+                                   hri , xi∗ = Fi : ẋ d4 y.                             (5)
+
+This computation uses a Green function to represent a linear functional. It makes no assump-
+tion that matter emits this wave.
+
+The emitted packet wi
+Measure the difference between the two outgoing physical waves in the same strain convention.
+Call the leading difference wi . Even wi = 0 is admitted at this stage. The work sector has
+two real transverse polarizations. An additional radiating sector that takes up mixed work
+would have to be included.
+
+  The question for the next four sections is whether all these pairs have to obey wi = χri
+  for a common positive constant. No local Ricci response will be used in that argument.
+
+Ten Particles and One Bit   /   Working paper                                     29 December 2026   11
+
+[[page 12]]
+DISTINCTIONS      /   RETURN                                                       11   HYPOTHESES
+
+What a closed comparison must supply
+Scale the material stress and incident strain by a common small parameter ε. The useful
+work is of order ε2 . All assertions below concern fixed preparations in this limit. Require the
+following on the family tested.
+
+H1     Weak preparation and work
+In the two settings the stress difference is εFi + o(ε) to leading order independent of the
+incident packet. A common change of incident wave changes the linear field by the same free
+wave. Include all control stress and assume matter conservation even at zero coupling. In the
+chosen coordinates,
+                                    √               √
+                                ∂µ ( −g T µ 0 ) = 12 −g T µν ∂t gµν .
+This identity follows by expanding ∇µ T µ 0 = 0 for symmetric stress. On integration with no
+missed flux, the difference between settings of the change in matter energy, compared again
+between two incident waves differing by x, is −ε2 hri , xi∗ + o(ε2 ). Require the expansions to
+permit this pairing and include any endpoint conversions.
+
+H2     One account of the outgoing energy
+Adjust the input so that the reference outgoing wave is x and the other is x + wi in scaled
+units. Repeat with reference output zero. All incoming radiation terms common to the two
+settings cancel. Require a common nonnegative scaled excess energy hε of separated radiation,
+hε (0) = 0. After dividing by ε2 , the mixed change in all energy outside the matter must be
+
+                                   hε (x + wi ) − hε (x) − hε (wi ) + o(1).
+
+Thus only the mixed change is specified. A battery or gravitational boundary term depending
+jointly on the settings invalidates this step. Assume the comparisons exist for all fixed finite
+sums and differences needed below. This includes cancellation against an emitted packet. A
+compact TT projection is not presumed.
+
+Ten Particles and One Bit   /   Working paper                                 29 December 2026   12
+
+[[page 13]]
+DISTINCTIONS      /   RETURN                                                                12   RECIPROCITY
+
+A finite difference substitutes for a wave action
+By total energy balance in H1–H2,
+
+                                hε (x + wi ) − hε (x) − hε (wi ) = hri , xi∗ + o(1).                      (6)
+
+There is no derivative of the energy functional in this formula.
+Lemma 1. A device with nonzero work cannot be silent. All pairings satisfy
+                                               X
+                   hri , wj i∗ = hwi , rj i∗ ,   ai aj hri , wj i∗ ≥ 0                                    (7)
+                                                             ij
+
+for finite real lists a.
+Proof. For wi = 0 the left side of (6) vanishes for all x. One admissible nonzero overlap
+suffices for a contradiction. Put x = wj and exchange indices. The left sides agree exactly.
+This proves symmetry. The admissible x must include a detecting witness even if all emissions
+happen to vanish.
+            P               P
+Write w =      ni w i , r =   ni ri with integers ni . Telescope (6) at translated arguments and
+subtract the same telescope at zero. Negative increments use (6) in reverse. One obtains the
+same formula for (r, w). At x = −w this gives
+
+                                      hε (w) + hε (−w) = hr, wi∗ + o(1).
+
+Nonnegativity proves the second claim for integers, hence by scaling and continuity of the
+finite quadratic form for all real lists.                                               □
+
+What a finite error can hide
+An absolute defect at most δ per application of (6) permits a pair mismatch at most 2δ when
+zero is a common reference. If a device is silent its entire detected work must fit within δ. For
+(4) with the plateau pulse that means at least 9/5 in the chosen scaled units. With unrelated
+references, subtraction of two increments on each side allows 4δ.
+
+Ten Particles and One Bit   /    Working paper                                         29 December 2026   13
+
+[[page 14]]
+DISTINCTIONS      /   RETURN                                                         13   WAVES
+
+Two orientations determine the wave response
+H3 Transformed tests. Admit translated, rotated and properly boosted copies of one
+localized test. Its work and emission amplitudes transform in the same real massless spin-
+two representation. Amplitudes are continuous off zero in local polarization frames. Along
+one detecting direction require the finite localization property in §14. Matter controls and
+geometry must transform jointly.
+For (5) the work amplitude is the on-shell Fourier transform of the conserved stress projected
+onto transverse polarizations, up to the common choice of mode normalization. Polarizations
+differing by a pure gauge contraction k(µ λν) give identical pairings since kµ Fbµν = 0. One can
+use invariant light-cone measure for the amplitudes. The energy inner product then includes a
+positive frequency weight. It need not be boost invariant. The transformation of the emitted
+amplitudes remains an independent physical assumption.
+Lemma 2. At each nonzero future null momentum k, a Hermitian matrix M (k) sends all
+the localized ri (k) to wi (k).
+Proof. Apply (7) to device i and a spacetime translate of device j. The finite-energy products
+are integrable. Uniqueness of the Fourier transform of finite measures and separation of the
+two frequency cones give
+                                 ri (k)∗ wj (k) = wi (k)∗ rj (k).
+Indeed the real pairing adds the conjugate measure on the opposite cone. The common
+positive weight cancels. Continuity gives equality everywhere off zero for each pair.
+Along the positive z axis the cycle has nonzero plus polarization at some frequency by (4).
+A rotation by π/4 gives an independent cross polarization. Proper boosts and rotations take
+this basis to every other future null k. If a linear combination of work vectors vanishes at k,
+the associated combination of emissions is orthogonal to both basis vectors by the displayed
+equality. It therefore vanishes. This defines M (k) and proves Hermiticity.                  □
+
+Ten Particles and One Bit   /   Working paper                            29 December 2026    14
+
+[[page 15]]
+DISTINCTIONS      /   RETURN                                                         14   SIGN
+
+One positive coefficient for both helicities
+Theorem 4. Under H1–H3, including the localization condition below, for one nonzero test
+and all devices compared with its transformed copies,
+
+                                           wi = χri ,   χ > 0.                             (8)
+
+Proof. A rotation about the propagation axis acts by twice its angle on the real polarization
+plane. The Hermitian matrices commuting with all these rotations are aI + ibJ, where J
+is the real quarter-turn matrix and a, b are real. Joint covariance conjugates M along the
+cone. Rotations and longitudinal boosts therefore make its two helicity eigenvalues constant.
+Equivalently a, b are constant in oriented transverse frames.
+
+H3 continued          Matching through zero frequency
+Work along a signed ray (s, sn). In a fixed real frame use the same normalization for both
+amplitudes. Suppose the work amplitude has a first nonzero coefficient (is)m R with R real and
+nonzero, and emission has a common two-sided Taylor expansion through order m. Reality
+conjugates the positive-frequency matrix on the negative half. Comparing the two coefficients
+gives 2ibJR = 0. Thus b = 0. Without a localization condition or a reflection symmetry this
+argument permits two distinct helicity responses.
+For example, compact real curvature data and their rates on a late free slice suffice. Form the
+                                                                              b
+spatial curvature contraction C of §16, project TT along fixed n and take ∂t C(sn)      b
+                                                                                    − isC(sn).
+The signed expression is analytic and selects the positive traveling component for s > 0.
+The same curvature factor applied to the compact-stress work packet clears inverse powers
+of frequency. In the source amplitude of the cycle the leading order is three, from (4) after
+division by one temporal derivative.
+Finally (7) forces a ≥ 0 and nonzero work excludes zero. Set χ = a. For any further device,
+w − χr is orthogonal to all the tested translates by (7). Fourier uniqueness and the spanning
+pair in §13 give zero even for finite-energy data specified only almost everywhere.        □
+
+Ten Particles and One Bit   /   Working paper                          29 December 2026     15
+
+[[page 16]]
+DISTINCTIONS      /   RETURN                                                        15   ENERGY
+
+A binary choice determines a quadratic cost
+Theorem 5. With the same tests, scaled energy on the additive group L generated by the
+emitted packets satisfies
+                                             kwk2∗
+                                lim hε (w) =       .                               (9)
+                                ε→0           2χ
+The group is dense. A continuous limit on the full energy space, if it exists, obeys the same
+formula everywhere.
+Proof. First take the closed additive subgroup generated by translations of the smooth cycle
+and its rotated copies. It contains any real multiple of each time derivative, as the limit of n
+copies of the difference of two translates separated by t/n. These derivatives exist in energy
+norm by smooth compact regularization of the source and (8). Translating the derivatives
+and using Fourier uniqueness as in §13 shows their real span is dense. Time differentiation
+multiplies by a nonzero scalar at nonzero frequency. Thus the closed subgroup is the whole
+space.
+Subtract the right side of (9) and call the remainder bε . Equations (6) and (8) imply asymp-
+totic additivity on L. From nonnegativity and the opposite-sign sum in §12,
+
+                                                              kwk2∗
+                                         lim sup |bε (w)| ≤         .
+                                           ε→0                 2χ
+For fixed n and z ∈ L apply this bound to n copies of z and the residual w − nz. The upper
+bound becomes
+                                    nkzk2∗ + kw − nzk2∗
+                                                        .
+                                            2χ
+Approximate w/n by z, then send n to infinity. Each weak limit was taken at a fixed finite
+list of translated arguments.                                                           □
+
+  No arbitrary linear material actuator was used. The required freedom is in the incident
+  waves and comparison of endpoint energies. Density alone cannot transfer convergence
+  from the group to all packets. There is no assertion of a stable inversion in measurement
+  noise.
+
+Ten Particles and One Bit   /   Working paper                            29 December 2026    16
+
+[[page 17]]
+DISTINCTIONS      /   RETURN                                                      16   CURVATURE
+
+One curvature combination on two cuts
+We now give a different operational test. Assume the earlier trace-free Ricci law at linear
+order around flat spacetime. Use hij = δgij = −2qij . For spatial loops measure Cij = δ kl Rkilj .
+              R
+Write C[f ] = Cij fij d3 x and use a dot on C to differentiate the field only.
+For a free TT tensor f with compact initial data set A = ∆f . Two integrations by parts in
+the linearized Riemann formula give
+                         Z                                   Z
+
+             C[f ] = − 2 h : ∆f,
+                       1
+                                    W = −2 Ċ[f ] − C[f˙] = (A : ḣ − Ȧ : h).
+
+In particular no inverse Laplacian or knowledge of the metric at spatial infinity is required.
+The loops and their rates must be calibrated. Use cuts and a region containing the propagated
+test support.
+Proposition 6. With the usual curvature convention giving RicTT = −□hTT /2,
+                                           Z
+                            Wi − Wf = 2χ A : T d4 x.                                         (10)
+
+                                               R
+Proof. Differentiate W and use Ä = ∆A. In A : □h all gradients, traces and scalar source
+                                                                R
+terms vanish by transversality and zero trace. The result is −2χ A : T on the slice. Integrate
+in time.                                                                                    □
+For χ = 0 even a large incoming free signal within the linear regime drops out of the defect.
+The identity is invariant under linearized gauge transformations on a flat background. Mov-
+ing relational cuts, missing boundaries, nonlinearities and merely approximate cancellations
+require error terms. It is an independent consistency test of (8) where the theories overlap.
+
+Ten Particles and One Bit   /   Working paper                             29 December 2026     17
+
+[[page 18]]
+DISTINCTIONS      /   RETURN                                                                        17   PROBES
+
+A response without a complete geometric algebra
+Classically let U carry one physical section to the next by a Poisson map. Put K = Wi −U ∗ Wf .
+For a recorded statistic B the two physical susceptibilities differ by
+
+                                   {U ∗ B, Wi } − U ∗ {B, Wf } = {U ∗ B, K}.
+
+Neither cut needs to have an independent tensor factor for all geometry. A nonzero mismatch
+rules out a conserved W on the tested neighborhood. Reading a variable is weaker than being
+able to generate its Hamiltonian flow.
+
+Quantum alternative
+Use a unitary U including all records and a pure state ψ with purification if needed. For an
+output reflection Y put
+
+                       Z = U † Y U,      K = Wi − U † Wf U,        c = |ImhZψ, Kψi| .
+
+Here c denotes contrast in units of W and is unrelated to the exchange pattern of §4. The
+output part ImhY U ψ, Wf U ψi vanishes for commuting readings. Otherwise measure or bound
+it separately. For σ 2 = Varψ (Wi ) > 0 prepare
+                                                                           √
+                                ϕ = (Wi − hWi i)ψ/σ,         ψ± = (ψ ± iϕ)/ 2.
+
+The difference of the two measured Y means is −2 ImhZψ, Wi ψi/σ. This test replaces a
+geometric kick with two specified preparations. It does not show that either preparation is
+available.
+If W is conserved on the code, c = 0. A nonzero c need not follow from ordinary sensitivity to a classical back-
+ground. The next two tests apply (10) to matrix elements, an extra physical requirement. A law for a single expec-
+tation value would be insufficient.
+
+Ten Particles and One Bit   /    Working paper                                         29 December 2026        18
+
+[[page 19]]
+DISTINCTIONS       /   RETURN                                                                           18   PRICE
+
+A bound on the original preparation
+Suppose (10) holds as a form on the span of ψ, Zψ with stresses pulled back to the input. Use
+positive operator-valued kinetic populations of speed at most v and conserved total energy E
+to this order. Define
+                                  Z                                  Z
+    α(t) = sup kA(t, y)kop , L = α dt, H = |χ|LhEiψ , X = |χ| α htr Tspatial iψ d4 y.
+              y
+
+For positive χ, the sum over three axes of the mean of each opposite pair of null Ricci readings,
+integrated with α over the whole system, is Qtot = 3H + X. For negative χ take the negative
+of this sum. The scalar curvature term cancels.
+Theorem 7. Suppose hEiZψ ≤ κhEiψ , κ > 0. Then for v > 0,
+
+                                     √                                 (3 + v 2 )c
+                                c ≤ 2 Xκv 2 H,            Qtot (ψ) ≥        √ .                               (11)
+                                                                        2v 2 κ
+
+Proof. Pointwise ±A : T ≤ α tr Tspatial by testing each velocity dyad. Write P =
+   R                                                                      p
+|χ| α tr Tspatial . The form inequalities −2P ≤ K ≤ 2P imply |hz, Kψi| ≤ 2 hP iz hP iψ by
+factoring through P 1/2 . Take z = Zψ. Now 0 ≤ X ≤ v 2 H and hP iz ≤ κv 2 H. For X > 0
+                    √
+minimize (3 + x)/ x over 0 < x = X/H ≤ v 2 . The zero cases are immediate.             □
+A degenerate record with energy-preserving phase and energy-preserving evolution gives κ = 1. This is a com-
+mon price for one input. It implies neither a contrast of apparatus fields nor a pointwise lower bound on the curva-
+ture at the marker.
+
+Ten Particles and One Bit   /   Working paper                                           29 December 2026         19
+
+[[page 20]]
+DISTINCTIONS      /   RETURN                                                           19     PRICE
+
+How to evade the bound
+Exact obstruction at the level of forms
+Let ψ = (1, 0), Z the Pauli X matrix and S the Pauli Y matrix. For d > 0 put
+
+                                  E = diag(d, d−1 ),     P± = (E ± S)/2.
+
+Both populations are positive by the determinant test. Attribute them to two orthogonal
+axes, split equally into opposite beams of speed v. With unit integrated weight and a test
+with eigenvalues (1, −1, 0) the algebra gives K = 2χv 2 S, c = 2|χ|v 2 , Qtot = |χ|(3 + v 2 )d,
+κ = d−2 . Equation (11) is attained. The common price can tend to zero at fixed contrast if
+the virtual phase can reach arbitrarily energetic states. This is a sharpness example for the
+inequalities, not an existence proof for a gravitational solution.
+
+A local form
+Use kA(t, y)kop in place of α(t) to obtain XA and QA . The second argument is still bounded
+by the global energy. Hence if H > 0,
+
+                                                       (3 + v 2 )c2
+                                           QA (ψ) ≥                 .
+                                                         4κv 4 H
+An operator residual in (10) of norm η replaces c throughout by (c − η)+ .
+
+A change of units cannot create a witness
+Multiplying W by a constant multiplies the measured contrast and the weighted price by
+its absolute value. A mode of inertia Z0 with velocity bracket 1/Z0 may have a vanishing
+response to all bounded pulses as Z0 → ∞. Uniform reachability across theories is a separate
+requirement. In particular a positive lower bound on χ needs a finite calibrated energy and a
+witnessed contrast.
+
+Ten Particles and One Bit   /   Working paper                              29 December 2026      20
+
+[[page 21]]
+DISTINCTIONS      /   RETURN                                                                         20   ECHO
+
+A finite displacement and a second input
+The paired null forms below relax the kinetic requirement. At each point diagonalize A =
+P                                                                                    P
+   aj n j n ⊤
+            j , and let Mj average T (k, k) over k = (1, ±nj ). As tr A = 0, A : T =   aj Mj . If
+the Mj are positive forms, then with
+                                             Z        X
+                                    Q = |χ| kAkop         Mj d 4 y
+
+we have ±K ≤ 2rQ for r = 1. Kinetic populations allow r = v 2 /(3 + v 2 ) by the ratio for each
+velocity. Noncommuting populations are allowed.
+Take sW in action units. Let
+
+                                a(s) = e−isWi /ℏ ψ,     b(s) = U † e−isWf /ℏ U ψ.
+
+A classical report distinguishing U a(θ) from U b(θ) with total variation d satisfies, for θ > 0,
+                                Z θ                               √
+                                      hQia(s) + hQib(s)      ℏ(1 − 1 − d2 )
+                                                        ds ≥                .                               (12)
+                                  0           2                   2r
+
+                                                                        p
+Proof. The overlap derivative is iha, Kbi/ℏ. Its modulus is at most 2r hQia hQib /ℏ. Use
+the arithmetic mean and integrate. The initial overlap is one. The final modulus is at most
+√
+  1 − d2 by trace-distance contraction.                                                  □
+Use finite-dimensional dynamics or appropriate common form domains and differentiable orbits. All outcomes,
+including failures, count. This is a price for both swept preparations. Omitting the virtual return path from the
+accounting would give an unjustified single-run conclusion.
+
+Ten Particles and One Bit   /    Working paper                                        29 December 2026        21
+
+[[page 22]]
+DISTINCTIONS      /   RETURN                                                            21    NEGATIVE ENERGY
+
+What survives when a null reading is negative?
+Positive local null stress is a substantive assumption. Here is one controlled replacemen-
+t. Restrict the source to a normal-ordered free massless minimally coupled scalar on four-
+dimensional Minkowski spacetime. On each inertial timelike line, the Fewster–Roman bound
+for k = (1, n) gives, in units with ℏ = 1,
+                              Z                            Z
+                                                       1
+                                 g hT (k, k)i dt ≥ −
+                                  2
+                                                             |g ′′ |2 dt.
+                                                     12π 2
+Take real smooth compact g and appropriate Hadamard states. The direction is fixed on each
+line. This is not a bound for integration along null rays.
+
+A finite additive allowance
+Use a smooth temporal window b2 with compact support in the slab. Integrate (10) by parts
+                                                     R
+with that weight. The tested defect becomes Kb = (b2 )′ W dt when endpoint terms vanish.
+Work with the six fixed spatial directions given by the three axes and their three pairwise
+                                                                                P
+positive bisectors. The six dyads form a basis of symmetric matrices. Write A = j aj nj n⊤
+                                                                                         j .
+The coefficients are smooth and sum to zero.
+Choose a nonnegative smooth spatial cutoff p equal to one on the test support and a constant
+                                           p
+D larger than all |aj | there. Put gj± = bp D ± aj . Then
+                            Z         X                            X          Z
+                                                           |χ|
+                Qb = |χ|        2 2
+                                bpD             4
+                                            Mj d y,    B=      max                |∂t2 gj± |2 d4 y.
+                                        j
+                                                          12π 2 ± j
+
+Applying the bound to each pair gives ±Kb ≤ 2(Qb + BI). Positivity is required only of
+the shifted form. The estimate on matrix elements follows when the state class contains the
+needed superpositions.
+A windowed estimator requires interior data. The shift can exhaust the entire signal. No blanket positivity claim
+for an interacting quantum field or metric has been used. See Fewster and Roman, equation (III.10).
+
+Ten Particles and One Bit   /   Working paper                                          29 December 2026       22
+
+[[page 23]]
+DISTINCTIONS      /   RETURN                                                      22   RECORDS
+
+An independent finite test with only record phases
+Suppose a coherent two-level carrier has preparations ρi and measured effects Bj . A finite
+closed unitary U couples it to all the apparatus, prepared in one fixed τ . The response table
+Pij = tr(ρi Bj ) refers to the unevolved carrier. Let s1 , s2 be the two largest singular values
+after centering each column.
+A material answer has sign Y = 2Π − I. Let F be any achieved difference of its positive
+probability between two carrier preparations. Run U , apply e−iθY to the record, and return
+through U † . Write R for the largest absolute change of any carrier probability in the original
+table between θ = ±π/4 or between π/2 and zero.
+Finite echo theorem. For an n by m calibration,
+                                                     2s1 s2 2
+                                                R≥         F .                              (13)
+                                                      nm
+
+The supplement flat.md proves this estimate with no access to arbitrary input states. The
+useful identity is exact. With Z = U † (I ⊗ Y )U and C = Trapp [(I ⊗ τ )Z], subtracting the two
+signed carrier outputs gives −i[C, ρ]. The second comparison detects disturbance even when
+the first difference points outside the measured plane. A two-axis example attains quadratic
+scaling. A commuting carrier readout lets F = 1 coexist with R = 0.
+
+The identification problem
+To use this as a gravitational test the carrier must be geometric, incoming conditions must
+match, and the final detector must have no independent material channel. The autonomy
+assumption at χ = 0 must include the coherences under test. Classical vacuum uniqueness
+alone does not guarantee this. An ordinary material carrier in flat spacetime passes (13).
+
+Ten Particles and One Bit   /   Working paper                            29 December 2026     23
+
+[[page 24]]
+DISTINCTIONS      /   RETURN                                                                 23   CONSTRAINTS
+
+A comparison without gravitational waves
+An alternative classical model uses a marked three-torus with diagonal scale factors ai . Write
+     Q
+V = ai , β = 12 log(ay /az ), C = V (Hy − Hz ) with Hi = ȧi /ai . The inherited difference of
+the spatial Ricci equations gives
+
+                                   β̇ = C/(2V ),         Ċ = χV (Py − Pz ).
+
+Marking is physical here. Shape on this torus can be read through winding modes. Compare
+equal-volume sections where volume is monotone.
+For massive beams with opposite comoving momenta along y, z, let u be half their popu-
+lation difference and ϕ their relative phase. Assume ϕ̇ = Ey − Ez with Ej2 = m2 + k 2 /a2j .
+At an exchange-symmetric background the linear change of this rate is −Kδβ with K =
+2(k/ay )2 /Ey > 0.
+
+Why two pulses suffice
+Assume a closed four-dimensional odd tangent sector (β, C, ϕ, u) with regular Poisson matrix
+P0 on the initial section and Poisson free transport. Allow two alternative normalized phase
+generators in different time windows. At χ = 0 their pulled-back covectors are
+
+                                  gj = eϕ − Bj eβ − Dj eC ,          B2 > B1 ,
+                     Rt
+where Bj averages 0 K over its window and Dj includes the integrated free shear. Both
+columns P0 gj must have zero geometric components because geometry is unaffected. Sub-
+traction forces {β, C} = 0. Substitution gives {β, ϕ} = {C, ϕ} = 0. The first two rows then
+have at most the u column left. The matrix is singular, a contradiction.
+The physical phase generators, sector regularity and closure do real work. Hidden conjugates can evade this result.
+See reciprocal.md for the constrained derivation, stability estimates and escapes.
+
+Ten Particles and One Bit   /   Working paper                                          29 December 2026         24
+
+[[page 25]]
+DISTINCTIONS      /   RETURN                                                         24   CAUSALITY
+
+Another route to the universal coefficient
+The gravity branch proposed replacing the boost argument by a condition on the earliest
+arrival. This version uses a single smooth preparation. Retain (6), translations and spatial
+rotations. Instead of boosts assume a bounded response matrix along each frequency line,
+the regularity to evaluate the axial responses almost everywhere on the line, and the front
+condition below.
+On the normal axis, take the two orientations of the same cycle with identical smearing in
+the retarded time coordinate. Their work curvature columns in the convention of §14 are
+proportional to
+                                    is(1 − e−ish )4 ρb(s)
+times a real basis, with h the flight time. This follows from (4), one inverse derivative for
+stress and two spatial derivatives for curvature. We use a time transform with delay multiplier
+e−ish . For the chosen smearing these columns span almost everywhere. Translations and the
+proof of §13 give a Hermitian response matrix M (s) there. Rotations transport the result to
+other directions. Take an axial representative justified by continuity of the measured packet
+amplitudes away from zero. Use reality on negative frequencies.
+Let m be the inverse Fourier transform of M as a tempered matrix distribution. Hermiticity
+and reality give m(−t) = m(t)T . Let Sa delay by a. Require the outgoing curvature for the
+two actual probes to have no response before the first possible source front, up to the known
+location of the smearing support. After shifting the front to zero this means
+
+                                (1 − Sh )4 (m′ ∗ ρ) is supported in [0, ∞).
+
+Only the filtered response is assumed to be causal. The deconvolution step matters since the
+filter has zeros.
+
+  The boost test assumes a family of moving devices. The front test instead constrains
+  temporal support and the growth of a response at high frequency. Neither follows from
+  the existence of a static record.
+
+Ten Particles and One Bit   /   Working paper                                 29 December 2026   25
+
+[[page 26]]
+DISTINCTIONS      /   RETURN                                                                 25   CAUSALITY
+
+A fixed smooth pulse is sufficient
+Let ρ be the convolution of countably many normalized uniform interval measures on [0, dj ],
+                  P
+with dj > 0 and j dj < ∞. The sum of the corresponding independent random variables
+converges absolutely. The first j factors bound its characteristic function by a constant times
+|s|−j at high frequency. Hence the density and all infinite tails are smooth, compact and
+nonnegative. To realize it in the projection t − z, distribute alternating intervals between t
+and −z and use a compact transverse bump.
+Lemma 3. Under §24 the response is a constant scalar.
+Proof. If (1 − Sa )B has no support before zero, the pairing of B against any smooth test
+strictly before zero is the same as against every earlier translate by an integer multiple of a.
+For each distribution encountered here the pairings tend to zero by the Riemann–Lebesgue
+lemma. Its transform is a bounded matrix times s times bounded trigonometric or probability
+factors, paired against a rapidly decreasing function. Thus B itself has no earlier support.
+Remove all four differences in this way. Differentiate m′ ∗ ρ once to turn the first box into
+(1−Sd1 )/d1 . Remove this difference as well. Repeat to leave m′ convolved with each successive
+tail supported after zero. The tail supports shrink to zero and their masses equal one. Taking
+the distributional limit proves causality of m′ .
+Transpose symmetry now forces m′ to be supported at zero. A distribution with point support
+is a finite sum of delta derivatives. Thus isM (s) is polynomial. Boundedness near zero
+and infinity leaves M constant almost everywhere. Reality, symmetry and commutation
+with rotations give a scalar matrix. Lemma 1 forces a strictly positive scalar for a nonzero
+detectable test.                                                                          □
+This is an exact support argument with no claim of stable inversion from finite noisy data. Allowing polynomial
+growth admits derivative responses. A detector with unknown leading support requires its own calibration.
+
+Ten Particles and One Bit   /   Working paper                                       29 December 2026        26
+
+[[page 27]]
+DISTINCTIONS      /   RETURN                                                          26   LIMITS
+
+Three ways the conclusion can fail
+A shared world with a fixed metric
+Set the spacetime to Minkowski and use the traffic of §§2–4. Its reversible interactions are
+consistent. The initial bit returns and can be compared afterward. Other matter records can
+read local velocities. A matter wave, substituted for the incident geometry, may also transfer
+energy. The radiative hypothesis about the metric then has no test family. A device that can
+be simulated as matter is not automatically a metric mode.
+
+A one-way metric with a missing reservoir
+Take an incident wave that acts on matter, prescribe wi = 0 and include another sector whose
+mixed energy change is ε2 hri , xi∗ . This cancels the entire work. If a negative-energy field is
+allowed, wi = −ri and h(x) = −kxk2∗ /2 also solve (6). Each example identifies the premise
+that excludes it.
+
+Agreement on radiation without a unique local equation
+In a linear model an extra response hextra
+                                       µν    = λTµν for compactly supported stress differences
+vanishes outside their support. It normally has nonzero curvature inside. Its linear Einstein
+tensor contains derivatives of the source. It does not change the outgoing free radiation. This
+observation is a nonuniqueness of the inverse data. It does not assert that such a term has a
+healthy nonlinear completion.
+
+  A wave experiment determines a response on the null dispersion surface. Static forces,
+  contact terms and nonlinear dynamics require additional information. The local density
+  tests of the previous paper address a complementary part of that problem.
+
+Ten Particles and One Bit   /   Working paper                             29 December 2026    27
+
+[[page 28]]
+DISTINCTIONS      /   RETURN                                                  27   COMBINATION
+
+When the two coefficients are the same
+Now assume the hypotheses of the previous paper on the same sector, including the trace-free
+Ricci response to the total matter. On the weak flat family the TT part reads
+
+                                           □q TT = χlocal ΠTT T.
+
+If the two material settings have the same incident field, uniqueness for the retarded difference
+gives wi = χlocal ri . The calibrated test has ri 6= 0. Therefore (8) implies
+
+                                          χlocal = χradiation > 0.
+
+This is the logical step at which radiation can constrain static response. Matter that carries
+the records is included only insofar as it belongs to that universal source sector. An untested
+species or an apparatus with its own hidden fields requires separate work.
+
+Restoring the trace
+For Gab = Ricab − Rgab /2 the trace-free law implies Gab = χTab + ψgab . Conservation and the
+contracted Bianchi identity then make ψ constant on each connected spacetime. With the
+sign convention of the earlier paper,
+
+                                            Gab = χTab + Λgab .
+
+The flat radiative limit must lie in a compatible sector, for example Λ = 0, or a controlled
+approximation with curvature scales far above the laboratory scale. No value of Λ or numerical
+value of χ has been derived.
+
+Normalization check
+                                                R
+If χ = 8πGN , equation (9) for strain h = −2q is (|ḣ|2 +|∇h|2 )/(64πGN ). This is the usual free
+weak-wave normalization in these conventions. Deriving it from measured energy differences
+still requires every premise of the common account.
+
+Ten Particles and One Bit   /   Working paper                             29 December 2026    28
+
+[[page 29]]
+DISTINCTIONS      /   RETURN                                                     28   NEXT TEST
+
+What would make the construction physical?
+First, stabilize the meeting rule
+The exact gas gives a distributional source difference. Its smoothed translate average gives
+a legitimate conserved test function. These are distinct achievements. A finite-width au-
+tonomous scatterer would need to keep the relevant overlap when the incident wave moves
+the meetings. A useful target is
+                                   Z
+                                      (Fe − F ) : u̇ < 9/5.
+
+This leaves a strict witness for the specified pulse. The stronger error margin < 9/10 leaves
+half the ideal signal. Include the support of the origin bit, all failed runs and every steering
+field in Fe. A smooth probe tolerates weak convergence of stress, even when the trajectories
+themselves differ appreciably.
+
+Then, audit the energy outside the traffic
+A remote energy store can always pay a mixed deficit. Bound the sum of its contribution,
+near fields and unmeasured boundary charges by less than the remaining signal. A global
+energy for an isolated general spacetime cannot be presumed merely because a local stress
+equation is known.
+
+Finally, identify the common physical mode
+Require the variable measured by different matter species to agree under replacement and to
+calibrate the same clocks, null paths and momentum comparisons. Without such an identifi-
+cation the same logic can describe waves in a medium on a fixed metric. The prior cone and
+forgetting results constrain the possible records and response times. They do not prove that
+this mode exists.
+
+  The present counterexample has changed shape. One can still have a common world on
+  an immutable background. One cannot, under the stated comparison hypotheses, have
+  a freely readable and energetically closed tensor radiation sector that forever ignores the
+  matter it moves.
+
+Ten Particles and One Bit   /   Working paper                            29 December 2026    29
+
+[[page 30]]
+DISTINCTIONS      /   RETURN                                                                    29   SOURCES
+
+Research record and replay
+Companion arguments
+The parent branch developed the comparison from the opposite direction. Replies VII–XVI
+include the conjugate test, balance under persistent contacts, the continuous-flight obser-
+vation in §4, commuting energy increments in §12, the finite-order reality condition in §14
+and the front method in §§24–25. Outgoing notes XIII–XXIV in the archive document the
+collaboration. This paper consolidates assumptions and signs. In §8 the sign is work by
+matter.
+
+Related literature
+The underlying collision rule belongs to the Hardy, de Pazzis and Pomeau lattice gas. For
+the line-sum method compare Hajdu and Tijdeman on discrete tomography. For universal
+gravitational coupling see Weinberg’s S-matrix argument. For energy and work in linear
+gravity see Balbus. For compact observables see Fröb, Hack and Higuchi. For quantum
+measurement limits see Ozawa, Downes and collaborators, and Fewster and Roman, especially
+equation (III.10). The present working results make no priority claim.
+
+Computational evidence
+Run python replay.py from the research archive. Exact symbolic and integer checks es-
+tablish finite examples. The Fourier and quantum programs also include floating-point tests.
+The additional technical notes give independent phase, energy and channel derivations. The
+checks do not establish convergence of a physical matter model or the endpoint assumption.
+No theorem in this paper has been certified by a proof assistant.
+The earlier articles are The Collision That Chooses Itself and One Collision and the Field Equation.
+The present radiative proof can be read independently of their source classification. The combined claim in §27
+depends on that classification.
+
+Ten Particles and One Bit   /   Working paper                                       29 December 2026        30

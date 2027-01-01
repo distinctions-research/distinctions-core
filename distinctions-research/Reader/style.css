@@ -1,0 +1,30 @@
+:root{--paper:#faf8f1;--ink:#102e35;--tone:#4b6263;--sea:#00655e;--terra:#a33d22;--rule:#b7c9c2;--wash:#e6f1ea;--serif:Georgia,'Liberation Serif','Times New Roman',serif;--sans:system-ui,'Segoe UI',sans-serif;--mono:ui-monospace,Consolas,'Liberation Mono',monospace;--size:1.25rem}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--paper);color:var(--ink);font:1rem/1.52 var(--sans);text-rendering:optimizeLegibility}
+a{color:var(--sea);text-decoration-thickness:1px;text-underline-offset:.23em;overflow-wrap:anywhere}
+a:hover{color:var(--terra)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,[tabindex="0"]:focus-visible,summary:focus-visible{outline:3px solid #bf502d;outline-offset:4px}
+button,select,input{font:inherit;color:inherit}
+button,summary,select{cursor:pointer}
+button{background:transparent;border:1px solid var(--rule);border-radius:3px;padding:.48rem .8rem}
+button:hover{color:var(--sea);background:var(--wash)}
+.skip{position:absolute;top:-90px;left:1rem;padding:1em;color:var(--paper);background:var(--ink);z-index:10}
+.skip:focus{top:4px}
+.frame{max-width:1250px;width:91%;margin:auto}
+.mast{display:flex;align-items:center;gap:1.5rem;padding:1.2rem 0;border-bottom:1px solid var(--ink);flex-wrap:wrap}
+.mast a,.colophon a{color:var(--ink);font-size:.91rem;text-decoration:none}
+.mast a:hover,.colophon a:hover{text-decoration:underline;color:var(--terra)}
+.mast .name{display:flex;align-items:center;gap:12px;font:1.85rem var(--serif);letter-spacing:-.04em;margin-right:auto}
+.name:before{content:"";display:inline-block;width:28px;height:28px;border:1px solid var(--sea);border-radius:50%;background:linear-gradient(60deg,transparent 48%,var(--terra) 49%,var(--terra) 51%,transparent 52%),repeating-radial-gradient(ellipse 50% 16% at center,transparent 0%,transparent 66%,var(--sea) 68%,var(--sea) 78%,transparent 81%,transparent 100%)}
+.flag{font:650 .74rem/1.45 var(--sans);text-transform:uppercase;letter-spacing:.145em;color:var(--sea)}
+h1,h2,h3{font:normal 2.15rem/1.14 var(--serif);text-wrap:balance;margin:0;letter-spacing:-.022em;overflow-wrap:anywhere}
+h1{font-size:clamp(2.35rem,5.1vw,4.3rem);line-height:1.04;letter-spacing:-.042em}
+h3{font-size:1.5rem}
+code,pre{font-family:var(--mono);letter-spacing:0}
+code{font-size:.86em;overflow-wrap:anywhere}
+p{margin:1em 0;text-wrap:pretty}
+p a{overflow-wrap:anywhere}
+.colophon{margin-top:4.5rem;border-top:1px solid var(--rule);padding:1.4rem 0 2rem;display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;color:var(--tone);font-size:.92rem}
+.colophon span{margin-right:auto}
+@media(max-width:720px){.mast{gap:.6rem 1rem;padding:.8rem 0}.mast .name{width:100%;font-size:1.6rem}.mast a{font-size:.84rem}.frame{width:90%}}
+@media print{.mast,.skip,.colophon,button{display:none}body{background:white;color:black}.frame{width:100%}}

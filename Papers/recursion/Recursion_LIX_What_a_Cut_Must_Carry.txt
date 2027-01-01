@@ -1,0 +1,811 @@
+What a Cut Must Carry
+Recursion · LIX   /   Research draft
+Source paper   Recursion_LIX_What_a_Cut_Must_Carry.pdf
+
+§ 1   Distinctions / Recursion LIX   /   What a Cut Must Carry
+
+A repaired body holds the right answer. Can it leave with its own past intact? Can the remaining bodies keep working if every interior contact is allowed to change?
+
+In the preceding model, two possible pasts differ only at a distant tip. That forces a restriction on separation. Reusing one mode of an existing contact makes the missing bit local. The new Hamiltonian can then remove a customer anywhere inside a path and restore its original data.
+
+The surprise is kinetic. Paths still fill nearly the entire population in a scaling limit. They do so much sooner. They can also empty from the inside. What survives depends on whether the duty is to recover a word, a former partner or a whole sequence of jobs.
+
+31 December 2026 · Research draft following When Repair Extends the Path. Includes a quantitative result on uncertain pairings and a reply to Common World on the order of encounters.
+
+§ 2   Results / Read first   /   Three answers to the inversion
+
+Can a duty to the past prevent separation?
+
+Yes, given a restriction on which information is locally accessible. Fix all visible material near a proposed cut. In the ideal encoding of LVIII a binary choice at the distant tip changes the original carrier of every continuing customer. A release operation blind to that choice cannot return even one such customer with its old word exactly restored. In contrast, consecutive customers can trade places while keeping every old word recoverable.
+
+What does relaxing the restriction cost?
+
+A locally independent fragment needs two distinguishable possibilities for the missing answer. This need not require another physical cell. The port that formerly tested a response can be reused after its success has been consumed. With this change a free body may enter, and an interior body may leave, at every position following the first pair.
+
+What changes in the gas?
+
+Use one time-independent Hamiltonian. Each of N bodies starts with four independent fair bits and no links. Let ε compare initiation and insertion strengths. In the large-N, small-ε limit the fraction on paths near the first peak satisfies
+
+    T_\epsilon=2\log(1/\epsilon)+3.1353391782\ldots ,
+
+    m(T_\epsilon+\xi)\longrightarrow {\rm sech}^2(\xi/2).
+
+Half the population changes a wrong report into a correct one at the peak, up to a fraction tending to zero. A few time units later the occupied fraction can be small. The interior carries a nonzero net flow in both directions at different ages.
+
+The model permits a great many simultaneous local changes in rank. Large rank per elapsed time does not measure the speed of a signal through a fixed chain.
+
+§ 3   Results / Contracts   /   What is and is not paid for
+
+An old word means the four bits of a named body at the empty initial cut. An address is the identity of a present neighbor. A job can also incur a separate obligation to a previous partner. These duties have different costs. Current data alone do not specify which is intended.
+
+Requested service  |  Relevant result
+Move two customers without loss  |  A three-cell rotation suffices
+Restore a departing body  |  One hidden binary choice matters
+Forget m resolved pairings blindly  |  Exact capacity at least m! states
+Compress a restricted coherent family  |  Catalan dimension
+Recover arbitrary crossing jobs  |  A two-class optimality theorem
+
+Supplied physical ingredients
+
+Directed lists have an initiating pair and locally visible end flags. Any free body can in principle meet any other. Partner addresses use order N log₂ N bits. Vacancy of the address sector is a special boundary condition. Port spaces and phase couplings are physical stock. The growth law uses weak initiation and symmetric opportunity amplitudes. Time is in inverse insertion units and ℏ = 1. The only age selection is an experimental test at the end.
+
+Throughout the dynamical result an interior ejection rejoins the two surviving neighbors. It does not create two independent archives of the former path. An exchange is also available at the first edge with a compatible free anchor. The paper distinguishes ejection, arbitrary graph fission and changing the identity of a neighbor.
+
+We do not infer binding energy, thermal work, a universal distance or a preferred time direction from these dimension and current estimates. The old data are classical in a specified basis. The changes of contact are coherent.
+
+§ 4   The material / From LVIII   /   Reconstruct the local operation
+
+Write (a,b,c,v) for each original letter. The two report cells a,b are supposed to agree after service. The carrier is c. The last cell v moves between partners. An ordered pair can form if its two carriers disagree. The first member is the anchor. The second supplies x = c and y = v at the first tip. Both orientations have the same opportunity.
+
+At an attachment a newcomer with letter (a,b,c,v) meets controls x,y. Update its report and carrier, then exchange its v with the tip.
+
+    b'=b\oplus x\oplus v,\qquad c'=c\oplus y .
+
+The old tip keeps x and receives the incoming v. The new tip carries y. The test has two binary response pairs (a,b′) and (x,c′). In a four-state port use the normalized state
+
+    \frac{1}{2}\sum_{i,j=0}^1(-1)^{A_i+C_j}|i,j\rangle,
+
+    (A_0,A_1)=(a,b'),\qquad (C_0,C_1)=(x,c').
+
+In the product Hadamard basis its label is (a ⊕ b′, x ⊕ c′), up to the common sign (−1) to the power a+x. Only the uniform port 00 can continue. Other ports give a terminal attempt that may reverse. After a continuing step the actual new carrier is x. That cell controls the following job.
+
+Count possible successful customers
+
+For fixed x,y the four successful old letters are
+
+    (a,\ a\oplus x\oplus v,\ x\oplus y,\ v), \qquad a,v\in\{0,1\}.
+
+Every one of the sixteen letters succeeds at exactly one of the four control pairs. Its old error is x ⊕ v. The displaced v is available at its predecessor.
+
+§ 5   The material / The hidden variable   /   Two histories at the same cut
+
+Consider a fully continuing list. Write H for the second founder and 1,…,r for the following bodies. Let Vⱼ denote customer j's original last bit. The occupied cells now have
+
+    c_H=c_1=\cdots=c_r=x,\qquad b_j'=a_j ,
+
+    (v_H,v_1,\ldots,v_r)=(V_1,V_2,\ldots,V_r,y).
+
+In the original LVIII encoding all continuing ports have the same ray. Fix x, the anchor, the first two cells of H and every aⱼ,Vⱼ. Flip the old v of H and the old c of every customer. The current data agree everywhere except the last v. All phase signs of the continuing contacts are unchanged.
+
+Quantity  |  First case  |  Second case
+x  |  1  |  1
+y at far end  |  0  |  1
+Visible customer carrier  |  1  |  1
+Old customer carrier  |  1  |  0
+Old report error  |  1 ⊕ Vⱼ  |  1 ⊕ Vⱼ
+
+A deep observer can therefore see the correct report, know whether it changed, and read the common answer without knowing its own former carrier. The unknown bit is shared across all its neighbors. Their number alone does not help.
+
+A full list with one final failed attempt still holds y in the last v. The two-case proof uses a fully continuing list, which is enough against any rule required to work on all admissible inputs. A locally distinguishable failure can reveal additional data.
+
+§ 6   Separation / A local converse   /   What exact recovery rules out
+
+Take two legal states from the preceding page. A local procedure operates on a region whose input state is identical in the two cases. This includes any auxiliary stock initially independent of the hidden choice. It may choose, signal or record an outcome. Suppose it claims success by releasing a customer with its four old bits or by giving a separated group an independent decoder of those bits.
+
+If both the flag and the decoding inputs are produced without causal access to the distant difference, their subnormalized success states agree. The old carrier has opposite values. Exact recovery requires orthogonal support. The only common positive operator with this property is zero. Thus the operation has zero successful weight on these inputs. The argument also applies to a coherent matrix element into a locally recognizable successful sector.
+
+Approximate version
+
+Let σ₀,σ₁ be the subnormalized states used for decoding, with traces p₀,p₁. Put p = (p₀+p₁)/2 and δ = ‖σ₀−σ₁‖₁/2. With fair alternatives the joint probability of success and a correct bit is at most
+
+    (p+\delta)/2 .
+
+Indeed choosing the positive part of σ₀−σ₁ maximizes the difference of the two decision probabilities. Conditional error at most η < 1/2 requires
+
+    (1-2\eta)p\leq\delta .
+
+At zero separation of the states no reliable heralding is possible. A fixed chain of range-one circuit layers needs depth at least the distance to the only distinguishing cell. The same statement for a changing graph must use its actual causal inputs, including previously made shortcuts.
+
+A remote verdict revealed later, an initial record of y at the cut, or a decoder still allowed to consult the original tip changes the hypothesis.
+
+§ 7   Separation / An independent fragment   /   A sharp one-bit deficit
+
+Detach r continuing extensions. Fix their identities, order and x. Let their original data range over all legal choices of the r pairs aⱼ,Vⱼ and either value of y. The number of different old words of this fragment is
+
+    2^{2r+1}.
+
+Retaining a = b′ and c′ = x at every site leaves at most 2 to the power 2r possible ordinary data configurations. In the present count all other geometry and port states are fixed. Consequently any exact independent decoder needs an additional factor two in accessible dimension. This reasoning works for quantum storage too, since perfectly distinguishable classical words require orthogonal subspaces.
+
+Attainment
+
+With access to the relevant data, move every V back to its owner, retain the a cells and carrier, and supply a single copy of y to the fragment. The formulas on page 4 reconstruct its old words. The root-containing prefix can keep the original control in its own last slot. If a single report may stop serving, its released b cell can hold the missing bit instead.
+
+For k independent nonroot fragments, each expected to answer locally, each needs its own such capacity. The product of required capacity factors is 2ᵏ. All fragments can require the same y. This is a cost of local availability, not k independent bits of entropy. The movement of V and y and the record of the former matching are separate issues.
+
+Changing how an existing port is used can supply the missing dimension. A blank bit that has never received y cannot by itself provide causal access.
+
+§ 8   Separation / Simultaneous changes   /   What can move while the tip is inaccessible?
+
+Fix a set of fully continuing paths with independent hidden choices yᵢ. Expose any number of windows strictly inside their continuing parts. Leave the founders, tips and surrounding exterior fixed, and permit a simultaneous surgery on the windows. Require valid LVIII lists afterward, exact recovery of all original words in the LVIII frame, and a rule safe on every completion of the hidden choices.
+
+A particular output template supported at these windows has the same weight for every completion. A released customer would pin its former c and is therefore impossible. A new initiating pair made from window bodies is impossible too. Take the completion yᵢ = xᵢ for all paths. All such old carriers are zero. If a proposed output makes a changed window body the new terminal of a surviving root, the root's old v would have to be supplied there, again impossible.
+
+The remaining possibility connects an original root to an original tip. Its original v forces that tip to be its own, since the yᵢ vary independently. Each continuing customer assigned to a different root would require the same two controls as its source, also impossible for all completions. This argument fixes membership, while allowing reorderings. We take windows separated from terminal flags and keep the exterior of every affected list intact. No unattached outside participants join the surgery.
+
+How costly is a guess?
+
+For a proposed whole-suffix permutation π among m lists with the same x, after moving the v cells at the seams, safety requires yᵢ = y_{π(i)} for every i. Exactly two choices per cycle satisfy these equations. Under independent fair hidden bits the probability is
+
+    2^{{\rm cycles}(\pi)-m}.
+
+Thus an unverified cross-splice can have perfect visible reports while corrupting ownership of an earlier answer.
+
+§ 9   Separation / A counterexample   /   A deep link can disappear immediately
+
+Take a run p,i,j,k in which i and j are consecutive continuing customers. Allow k to be absent or the failed final attempt. Replace this run by p,j,i,k. Change the v cells at the three named locations by
+
+    (v_p,v_i,v_j)\ \longmapsto\ (v_i,v_j,v_p).
+
+The old tuple held (Vᵢ,Vⱼ,Vₖ) when k existed. The transformed tuple puts Vⱼ at p, Vᵢ at j and Vₖ at i. When j was the last position, substitute y for Vₖ. All public cells stay fixed. Applying the rule in the new order reverses it. The product of contact phases is unchanged.
+
+Consequences
+
+Every permutation of the continuing customers is generated by these edits. A named contact is no longer protected by being deep. The set of customers, the answers owed to them and the continuing operation can all survive such a rearrangement. Recovering the earlier order as a separate obligation would require distinguishing r! alternatives on the full orbit of r labeled bodies.
+
+Now give each edge of the adjacent-order graph the Laplacian contribution λ(I−S), where S is the described exchange. The uniform superpositions at fixed length and class are killed by this operator. In the population field it leaves the old LVIII solution unchanged. The same cancellation holds in a field error estimate in an interaction picture since this operator preserves length.
+
+This last observation alone would be weak evidence for active exchange. A nonzero term in a Hamiltonian can act as zero on the state actually reached. Later we calculate a nonzero current through the interior.
+
+§ 10   Lost partners / A stronger duty   /   When the matching itself is memory
+
+Consider m labeled prefixes and m labeled suffixes. All have the same visible x. The old matching π says which suffix was attached to prefix i. A suffix has one remote binary value Yⱼ. All accessible seam data can be fixed identically across choices of Y, apart from the known matching. In the LVIII code the old control of prefix i is
+
+    X_i=Y_{\pi(i)} .
+
+Use fixed displaced bits on the first customers of the suffixes to avoid carrying a second clue at the seams. The visible labels of the prefixes, all the current nearby customer cells and the private letters other than the old hidden choices can be held fixed. The legal initial words vary accordingly.
+
+Erase the pairing before the Y values arrive. Pack every accessible remnant of the assignment into a quantum system Q of dimension D. Its state σπ is independent of Y. Later give a decoder all of Y, an index i and Q. Its duty is to recover Xᵢ. This duty does not ask for a list of past encounters.
+
+Exact conclusion
+
+For any two different permutations there exist an i and a binary Y on which the required answers disagree. The same two record states must work for this Y. They must be perfectly distinguishable. Every pair of record states thus has orthogonal support and
+
+    D\geq m! .
+
+Storing the permutation attains it. If L distinguishable geometries remain, each with residual dimension at most R, then LR ≥ m!. Count any prior shared quantum side system available to the decoder inside Q.
+
+A binary customer question can require storage of a whole assignment when the identity of its future input is unknown at separation.
+
+§ 11   Lost partners / Allow mistakes   /   An approximate quantum result
+
+Choose π uniformly, Y with independent fair signs and i uniformly and independently. Allow any quantum encoding of π, with arbitrary mixed states and a decoder tailored to i,Y. For average bit error at most η in [0,1/2], the optimal dimension obeys
+
+    \log_2 D_{\min}=(1-2\eta)m\log_2m+O(m).
+
+The bound has an absolute additive constant times m. It concerns a single requested output. No repeated use of the record is assumed. Keeping the partners of the first ceiling of (1−2η)m prefixes and guessing elsewhere proves the upper bound. For k stored prefixes this costs log₂(m!/(m−k)!) bits.
+
+Why direct counting is insufficient
+
+A rough block of candidate partners might give partial information about each output. A quantum system could also be read differently for each choice of signs. We therefore bound directly how much correlation with a fresh sign query is possible at given information about the hidden partner.
+
+For one fixed position i let J = π(i), and let σⱼ be the mean record conditional on J = j. Their average σ is the same for all positions. The maximal mean bias, twice the excess accuracy over one half, is
+
+    \beta_i=\mathbb{E}_Y\left\|m^{-1}\sum_j Y_j\sigma_j\right\|_1 .
+
+For fixed Y the two unnormalized decision states sum to σ. Their difference is the signed sum above, so optimizing the binary test gives the expression. In particular constant choices of all Yⱼ are counted correctly.
+
+The following argument controls the signed sum by spectral weights. The matrices σⱼ need not commute with each other or with σ.
+
+§ 12   Lost partners / Spectral estimate I   /   Separate small likelihood ratios
+
+Work on the support of σ. Every σⱼ is supported there. Let Pₖ project onto the eigenvalues of σ in [2ᵏ,2ᵏ⁺¹), and let Qⱼₗ do the same for σⱼ with bin l. Zero eigenvalues make no contribution. For an integer threshold L decompose
+
+    \sqrt{\sigma_j}=U_j+V_j,\qquad
+
+V_j=\sum_{l-k\leq L}P_k\sqrt{\sigma_j}Q_{jl}.
+
+The blocks are orthogonal for the Hilbert–Schmidt inner product. Put pⱼ = ‖Uⱼ‖₂². At fixed difference d = l−k the blocks have disjoint row and column spaces, so their operator norm after left multiplication by σ to the power −1/2 is at most 2 to the power (d+1)/2. Summing this geometric series gives
+
+    \|\sigma^{-1/2}V_j\|_\infty\leq C\,2^{L/2}, \qquad C=\frac{\sqrt{2}}{1-2^{-1/2}} .
+
+A bound for the light part
+
+Take any Aⱼ of Hilbert–Schmidt norm at most one and write Z = Σ Yⱼ Aⱼ Vⱼ†. Use the trace norm of Z = (Zσ⁻¹ᐟ²) σ¹ᐟ², Cauchy–Schwarz and independent signs.
+
+    \mathbb{E}\|Z\|_1\leq \left(\sum_j\|A_j V_j^\dagger\sigma^{-1/2}\|_2^2\right)^{1/2} \leq C\sqrt{m2^L}.
+
+Expand σⱼ as UⱼUⱼ† + √σⱼ Vⱼ† + VⱼUⱼ†. Bound the first part by its trace, the second by this inequality, and the third by applying the same bound to its adjoint. Hence
+
+    m^{-1}\sum_j p_j\geq\beta_i-2C\sqrt{2^L/m}.
+
+§ 13   Lost partners / Spectral estimate II   /   Convert the weights to bits
+
+Take eigenvectors u,v with positive eigenvalues α of σⱼ and λ of σ, respectively. The weights α times |⟨u,v⟩|² sum to one. Under them the mean of log₂(α/λ) is the quantum relative entropy D₂(σⱼ‖σ). The mass of blocks l−k > L is exactly pⱼ(L). On those blocks α/λ ≥ 2ᴸ.
+
+For H = floor(log₂ m) the positive part of the log ratio dominates the sum of indicators of these nested events over L = 1 through H. The mean negative part is at most 1/(e ln 2), by bounding z log₂(1/z) on [0,1] after factoring out λ. Thus
+
+    I(J;Q)=m^{-1}\sum_j D_2(\sigma_j\|\sigma)
+
+    \qquad\geq H\beta_i-\frac{2C}{1-2^{-1/2}}-\frac{1}{e\ln2}.
+
+Assemble all positions
+
+The classical permutation has entropy log₂(m!). By strong subadditivity its uncertainty given Q is no larger than the sum of the individual conditional entropies. The classical-to-quantum information in Q is at most log₂ D. Consequently
+
+    \log_2 D\geq\sum_i I(\pi(i);Q)-m\log_2 m+\log_2(m!).
+
+The mean optimal bias is at least 1−2η. The preceding lower bound summed over i proves the formula on page 11. It is an asymptotic statement. For modest m the large constant in this particular estimate can make it vacuous.
+
+The logarithm of the record dimension, measured in bits, retains a fraction 1−2η of the leading exact cost. This statement is for classical resolved assignments and arbitrary quantum records, with the assignment encoded before the random signs are available.
+
+§ 14   Lost partners / A different preparation   /   When the pairing was never resolved
+
+There is a major exception to the factorial count. Let the input on the seam be the normalized coherent sum over all permutations satisfying πY = X, with equal complex amplitudes. Take the family over all compatible binary X,Y. A blind isometry compressing that entire family only needs the dimension of its span. That dimension is
+
+    D_{\rm coh}=\frac{1}{m+1}\binom{2m}{m}.
+
+For a fixed Y the masks of different X are disjoint. After the isometry a later decoder supplied with Y recovers the correct X. This is a statement about an isometry on the required input subspace. It does not compress arbitrary independent pairings or establish that this dimension is necessary for every lossy read.
+
+Pairs m  |  Resolved states  |  Coherent span
+3  |  6  |  5
+6  |  720  |  132
+10  |  3,628,800  |  16,796
+16  |  20,922,789,888,000  |  35,357,670
+
+How such masks can occur
+
+In the original end-extension model take fixed visible pieces of equal lengths, fully continuing, with the same x and with seams after continuing customers. Hold the first displaced values of the suffixes identical. Restrict to completions that join the specified pieces and fix all old letters for that choice of X,Y. The shortest paths in configuration space use births and forward extensions only. Their multiplicities depend on the lengths, and the product of contact signs is independent of the compatible pairing. Conditional on this coarse final sector the leading small-time vector has the stated uniform amplitudes.
+
+This construction can be extremely rare. The condition does not observe the pairing. A resolved read, different length weights, or a marker that distinguishes assignments can destroy the saving. We do not attribute this compression to a typical late gas.
+
+§ 15   Lost partners / Span calculation   /   Why a Catalan number appears
+
+The functions on permutations given by indicators of πY = X are matrix coefficients of permutation actions on subsets. On the space Vⱼ of j-subsets let U add one element in all possible ways and let D be its adjoint. Counting the composition in both orders gives
+
+    (DU-UD)|_{V_j}=(m-2j)I .
+
+Thus U is injective below the middle rank, since ‖Uf‖² = ‖Df‖² + (m−2j)‖f‖². At j ≤ m/2 the new part perpendicular to U Vⱼ₋₁ has dimension
+
+    d_j=\binom{m}{j}-\binom{m}{j-1}, \qquad \binom{m}{-1}=0 .
+
+Each new part is irreducible and distinct from all earlier parts. Here is a short justification over the complex numbers. The commuting matrices on Vⱼ are constant on permutation orbits of ordered pairs of subsets. There are exactly j+1 such orbits, given by intersection size. Inductively there are already j distinct irreducibles from the lower rank. Since the commutant dimension is the sum of the squares of their multiplicities, only one new irreducible, with multiplicity one, is possible. Complements supply the remaining ranks.
+
+Orthogonality of the matrix coefficients of inequivalent irreducible representations now gives a total span of Σ dⱼ² for j from zero to the middle. To evaluate it, extend the binomial differences over j = 0 through m+1. The squares occur in mirror pairs. The full sum is twice the central binomial coefficient minus twice its neighbor, by the binomial convolution. Halving gives the expression on page 14.
+
+About two bits per pair can represent this coherent family isometrically. A fully distinguishable assignment instead requires about log₂ m bits per pair. The distinction is physical preparation, not a choice of compression notation.
+
+§ 16   Lost partners / Simultaneous cuts   /   Do local capacity and matching costs add?
+
+Fix a common x. Take m labeled founder prefixes and k distinguishable nonempty extension blocks. Erase which blocks went in which path and in which order, keeping their internal orders. With a common y there are exactly
+
+    P=k!\binom{k+m-1}{m-1}=(m+k-1)!/(m-1)!
+
+assemblies. Permute the blocks and distribute that sequence among the m labeled prefixes, including empty sequences. For a fixed vector of classes do this separately within each class. When exactly one block came from each prefix and k = m, use P = m! instead.
+
+Branch-universal reversible separation
+
+Require exact local recovery of each piece's own old word. For each piece i let Kᵢ be the number of independent private words at fixed x,y. Its physical dimension available to those words is KᵢDᵢ. Restrict to prefixes whose old founder control is locally owed and blocks whose old carriers determine y for fixed x. The base prefix has a slot for y, giving Dᵢ = 2. A bare continuing block with every report serving has Dᵢ = 1.
+
+For each y minimize the dimension of the local support over its Kᵢ words and call that minimum dᵢᵧ. Local distinguishability implies dᵢ₀ + dᵢ₁ ≤ Dᵢ. Choose independently minimizing words at that common y. All P orthogonal input assemblies must fit within a joint space of dimension at most E times the product of these minima, with E the external record dimension. Multiply the two inequalities for y and use the arithmetic-geometric mean.
+
+    E\prod_i(D_i/2)\geq P.
+
+Relative to the bare slots, at least 2ᵏP additional states are required. A copy of y per block and an index of the assembly achieve the bound with collective access and a common registrar. This calculation concerns the full branch span, including any entanglement in the residual records.
+
+§ 17   A different use of the same port / Construction   /   Put the missing answer where departure needs it
+
+Keep the four original bits per body, the same four states per extension port and the same response on every new tip. While it is the current tip a successful port is 00 in the Hadamard basis. Its actual v cell still holds y. When that tip admits another body its formerly tested port is known to be 00. Rotate it into
+
+    |0,y\rangle .
+
+The value y is available immediately before the v exchange. A controlled bit flip on the second port coordinate suffices. When retraction exposes this tip again, restore the 00 port using the returning y. The second founder has no incoming extension port and needs none. It remains an initiator.
+
+Why the interpretation of a port is local
+
+An occupied extension with a successor uses the port to hold y. An extension with no successor uses it to distinguish the four responses. These two roles never require the same slot at the same time. Presence of a successor determines which operation is legal. A terminal failed response must reverse before recruiting at that end. Insertions earlier in the list remain possible.
+
+The construction pays for a controlled rotation and a change of the allowed transitions. The previous restriction made the already tested port inaccessible for this purpose. Neither construction supplies initialized data bits at birth. The initially empty graph still supplies unoccupied physical capacity.
+
+This reuse copies a classical control in a specified basis. In a superposition it correlates systems coherently. It cannot give independent local copies of an arbitrary unknown quantum state.
+
+§ 18   A different use of the same port / Ejection   /   Release an interior customer
+
+Consider consecutive positions p,A,B with A a continuing extension and B an extension that may be terminal. Let x be p's carrier. Write U for the present v of p and V for the present v of A. They equal the old v of A and B respectively. Read y coherently from A's interior port. Preserve A's a and make the following change.
+
+    v_p\leftarrow V,\qquad v_A\leftarrow U ,
+
+    b_A\leftarrow b_A\oplus x\oplus U,\qquad c_A\leftarrow c_A\oplus y .
+
+Replace the two incoming relations by p followed directly by B. Keep B's port attached to B with the new predecessor address. A leaves with all four original cells. Its port is removed by the adjoint of insertion. Every remaining address and data cell agrees with the state obtained by leaving A out of the original list.
+
+Check the reverse using only surviving data
+
+In the gap p,B obtain y from B's port if B has a successor, or from B's last cell if it is terminal. Candidate A must pass both responses to occupy this gap. Apply the preceding equations in reverse, store y on A and restore the two contacts. A wrong candidate has no interior matrix element. The terminal position, where there is no downstream job, still accepts the full normalized response including failure.
+
+A predecessor that is an extension retains its status as an interior body during this edit. When B is absent, use the original terminal rule with the reversible change in its predecessor's port from page 17. Restoration also works for the last failed attempt.
+
+The joint comparison is implemented as a projection in the transition block, with its adjoint. No observation or rejection sampler appears in the evolution. Knowing which outgoing mode can support the surviving downstream material is supplied local physics.
+
+§ 19   A different use of the same port / What can break   /   Account for the first edge
+
+Any extension edge can be removed by ejecting its downstream customer. Every gap after the second founder can receive a new customer, subject to the response just described. Changing the first relation requires a separate provision. We allow the anchor to trade places with a free body having the same c. That body takes the anchor address. All other cells stay with their owners. The old anchor leaves with its original word. The operation is an involution. If the list has length two the inverse birth is also present.
+
+On the two configurations related by a possible anchor replacement use the real block
+
+    \frac{\lambda_0}{N}\left(|1\rangle-|2\rangle\right) \left(\langle1|-\langle2|\right),\qquad \lambda_0\geq0 .
+
+Sum over unordered replacement pairs once. The labels 1,2 are the two configurations and carry no global order. The block is a positive Laplacian. Its diagonal matters. This chosen term has no leading effect on the symmetric field. It permits an anchor exchange but is not evidence of a nonzero aggregate current at anchors.
+
+What remains protected by construction?
+
+An embedded first pair cannot dissolve freely and strand a rootless component. The second founder is distinguished until other work is gone. If no suitable outside body is free, an occupied anchor may have to wait. These are real restrictions. The positive result concerns arbitrary interior retraction with reconnection, not independent unrestricted fission. Simultaneous fission has the costs on page 16.
+
+No individual edge type is permanently forbidden to change. This is weaker than allowing an arbitrary proposed deletion in every microstate. Only the positive interior current will be used to establish widespread rewiring.
+
+§ 20   Dynamics / The generator   /   One fixed law with all positions open
+
+Use directed lists as in the preceding model. The Hamiltonian is the sum of the following terms and the anchor Laplacian. No energy schedule changes during the run.
+
+Forward block  |  Strength per labeled choice
+Birth of a discordant ordered pair  |  ε / √N
+Append a full response at a ready tip  |  1 / √N
+Insert a passing customer into an interior gap  |  1 / √N
+
+Include the adjoint of each forward block. Pair deletion acts only on an isolated initiating pair. All ports, orientation flags, addresses, payloads and unused states are part of the specified closed space. We may extend the operator by zero outside its legal subspace. A term acts on at most a few bodies and their local flags. The number of possible partners per body can grow with N. The number of simultaneous gaps per path can grow with its length.
+
+Coordinates with no assembly log
+
+For any labeled list, undo it from its end. This defines a unique original letter at every named body. Conversely, applying the previous forward rule in that order reconstructs the current state. The gap edit agrees with this encoding because it restores the old v of the next customer at its new predecessor and changes nothing downstream. Its physical insertion block includes the response sign. The product over a list of the individual contact signs is independent of the build order, so it can be incorporated in the word vectors. All insertion amplitudes in these coordinates are positive.
+
+There can be many paths through configuration space to one list. No label of which insertion occurred first is retained. This is why amplitudes at different gaps can add. A separate history recorder would produce a different problem.
+
+§ 21   Dynamics / Counting   /   Many gaps give a linear matrix element
+
+Let Gᵣ be the unit uniform vector over all allowed ordered words with two founders and r continuing extensions. Let Fᵣ have, in addition, one terminal failure. There are 128 choices for the pair, four for each continuing extension, and twelve for a failure. Multiplicities of words in a many-path state will be handled separately.
+
+From Gᵣ a successful customer can be added in r+1 positions, including the tip. From Fᵣ it can be added in r+1 positions ending just before the failure. There is no successful append after a failure. Conversely each word of the upper level has r+1 successful customers that can be removed. Even if equal letters cause two edits to give the same word, their incidences are counted separately.
+
+Under uniform free amplitudes a/4 per letter, normalized incidence counting therefore gives
+
+    \langle G_{r+1}|H_{\rm eff}|G_r\rangle =\langle F_{r+1}|H_{\rm eff}|F_r\rangle=ab(r+1),
+
+    \langle F_r|H_{\rm eff}|G_r\rangle=ah,\qquad b=1/2,\quad h=\sqrt{3}/2 .
+
+Birth injects εu a² into G₀ with u = 1/√2. A creation consumes two free amplitudes and an insertion only one.
+
+Why the free field remains uniform
+
+At either position of an initial pair each letter occurs equally often. Every continuing prefix sends out four allowed letters and twelve failures, and passes the same controls forward. Conversely each letter fits one control pair and fails on three. The same statement holds at any specified interior gap, because later words count equally at every control. The free derivative from each such gap is uniform in the letter. The anchor term cancels because exchanging equal-carrier anchors with free letters leaves the product amplitudes identical.
+
+§ 22   Dynamics / Exact finite reduction   /   Keep competing paths in the calculation
+
+Fix counts of the sixteen initial letters. Relabelings among bodies of each letter preserve the generator and the all-free state. An orbit is specified by free counts and a multiset of complete list words. Its normalized vector gives the following rule. If incidence choices from the two ends of a transition are L and R, the orbit matrix element is its microscopic strength times √(LR), by double counting.
+
+For insertion into a specified gap of a word w, with incoming free count fⱼ and parent multiplicity n_w, this factor is
+
+    \sqrt{n_w f_j(1+n_{w'})},
+
+where w′ is the resulting word. Sum over gaps. Birth has the factor √(fᵢ fⱼ (1+nᵢⱼ)). The two letters in a birth are different. Replacing an anchor α by a distinct letter β of equal carrier has off-diagonal factor
+
+    \sqrt{n_w f_\beta (1+n_{w'})(1+f_\alpha)} .
+
+For this last term include the negative coefficient and the diagonal λ₀ n_w fβ/N. Replacements between identical letters cancel within the orbit.
+
+Finite control
+
+The independent replay constructs the labeled matrix and the orbit matrix and checks the intertwining on every orbit column. On one eight-body sample the matrices have dimensions 25,552 and 6,698. At ε = 0.42, λ₀ = 0.9, t = 2.4, the expected fraction on paths is about 0.64561. No approximation by independent paths enters this check.
+
+The labeled state count can agree with LVIII although the new links in configuration space change the evolution. The test checks generators and an evolved vector, in addition to the state counts.
+
+§ 23   Dynamics / Field justification I   /   A weighted estimate is necessary
+
+For clarity we give the population argument. Use scaled bosonic variables Cⱼ for free letters and P_w for words, with commutators 1/N with their own adjoints. These are normalized orbit coordinates. The charge counting bodies divided by N is
+
+    Q=C^\dagger C+P^\dagger D P,\qquad D|w\rangle=|w||w\rangle.
+
+On charge one the following operator times N gives the exact orbit Hamiltonian. For each free letter j let Sⱼ sum its legal creations on a single list, including a failed append. Write B(C,C)ᵢⱼ = CᵢCⱼ for ordered birth pairs. Use
+
+    H_N/N=\epsilon P^\dagger B(C,C)+ \sum_j P^\dagger S_j P C_j + {\rm adjoints}+H_{\rm anchor}/N .
+
+In the anchor polynomial add λ₀ times the squared modulus of Cβ P_{αw} − Cα P_{βw}, in normal order, once for each suffix w and unordered distinct equal-carrier pair α,β. Its action agrees with page 22.
+
+The field equations replace the variables by complex amplitudes f,p and use i times the time derivative equal to the derivative of this real polynomial with respect to the conjugate amplitude. There are sixteen free modes. Start them at 1/4 and p at zero. The invariant solution on page 21 satisfies these equations. The charge is conserved. The level operator Sⱼ from length l to l+1 has norm at most l+1 by its row and column sums. A count unweighted by length would miss this growth.
+
+We establish convergence at fixed time first. The large-path limit then uses a bound on the weighted field moments. This step makes the earlier finite-time concentration argument usable for open interior edits.
+
+§ 24   Dynamics / Field justification II   /   Errors on all lengths
+
+Use an auxiliary coherent input Ψ in the free variables, with eigenvalues 1/4 and vacuum in the path variables. The initial counts are independent Poisson of mean N/16. Conditioned on total N they are the physical multinomial law. The evolved number observables and the insertion currents of interest preserve total counts of each original letter, so coherent phases between initial count sectors do not contribute.
+
+Let E be the sum in quadrature of the free annihilation errors and the weighted path errors in the Heisenberg picture,
+
+    E^2=\sum_j\|(C_j-f_j)\Psi\|^2+ \sum_w |w|\|(P_w-p_w)\Psi\|^2 .
+
+Use first an input truncated to Q ≤ 2. Above this sector the omitted Poisson tail and the initial error cost exponentially little. The annihilation columns C and D to the power 1/2 times P are bounded by the square root of the charge. Their adjoint rows have the corresponding bound on compatible sectors. For a row bound on a product, first project its output onto Q ≤ 2 plus the few free charges used by that equation. This projection leaves the full difference unchanged. A free creator error has squared norm equal to the free annihilation error squared plus at most 1/N. The same relation holds for a smeared path creator with the added term ‖z‖²/N for smearing vector z.
+
+The path equation
+
+For the error column e = P−p, the term linear in e is the sum of SⱼCⱼ and adjoints acting on e. In the derivative of its weighted squared norm only the commutator with D survives. Since [D,Sⱼ] = Sⱼ and the weighted matrix D⁻¹ᐟ² Sⱼ D⁻¹ᐟ² is bounded, this term costs at most a constant times E². The source terms acting on p cost at most
+
+    C_1(1+\|D^{3/2}p\|)(E+N^{-1/2})
+
+in weighted norm. This follows by the level bound and the finite number of free modes. The anchor action on paths is a bounded operator preserving length, with coefficients quadratic in the free modes. Its error obeys the same bound.
+
+§ 25   Dynamics / Field justification III   /   Fixed population and changing time
+
+In the free equation subtract each P†SⱼP in two stages. The left row applied to Sⱼ e costs O(E) using the bounded weighted matrix and weighted column bound. The remaining creation error is smeared with Sⱼp and costs at most a constant times ‖Dp‖(E+1/√N). Free factors commute with path fields. The birth and bounded anchor terms use the same telescoping with finitely many choices of letters. The length-preserving replacement of the first letter has operator norm one on its allowed words.
+
+One can justify these estimates first with a finite auxiliary charge cutoff. For errors multiplied by classical p at arbitrarily long lengths, use finite word sums and then take their limit. The omitted classical tails vanish by the finite-time moment bound below. No separate creator error is summed over infinitely many modes. Grönwall gives
+
+    E(t)\leq\frac{C_2}{\sqrt{N}}\exp\left(C_2\int_0^t (1+\|D^{3/2}p(s)\|)\,ds\right).
+
+The same bounds yield concentration of any normalized path statistic P†LP with |L| ≤ D diagonal, and convergence of mean currents with the same insertion bounds. For the latter include the free factors before applying the estimates. Conditioning its squared error on charge one costs a factor of order √N, the inverse Poisson mass there. The estimates for statistics include a factor polynomial in ‖Dp‖.
+
+The explicit solution gives ‖D^{3/2}p(t)‖ ≤ C₃ ε exp(3bt) for t ≥ 0. Up to Tε plus a fixed offset the exponent in the error bound is O(ε⁻²). Thus first taking N to infinity is sufficient, and so is any diagonal sequence with ε⁻² = o(log N). This is a sufficient joint limit, not a necessity claim.
+
+§ 26   Solving the field / Walk and feedback   /   Where the acceleration comes from
+
+In the uniform word basis use real amplitudes after extracting phases (−i)ʳ⁺¹ on Gᵣ and (−i)ʳ⁺² on Fᵣ. Equivalently keep complex amplitudes Y on the two channels. Write e = G₀. The real free field a and the path field satisfy
+
+    i\dot Y=\epsilon u a^2 e +aH Y,\qquad a^2+\langle Y,DY\rangle=1 ,
+
+    \dot a=2\epsilon u a\,{\rm Im}\langle e,Y\rangle -\frac{1}{2}\langle Y,i[H,D]Y\rangle .
+
+Here D counts r+2 or r+3. The Hamiltonian H hops from r to r+1 with coefficient b(r+1) in either channel and couples G and F with h at fixed r. Initially a = 1 and Y = 0. The free equation follows by differentiating the birth term at both free positions and using the one-body size change of the other edits. It holds also at a = 0.
+
+The packet
+
+For U(q) = exp(−iqH) its action on e has components
+
+    (U(q)e)_r={\rm sech}(bq)(-i\tanh(bq))^r (\cos(hq),-i\sin(hq))^{\rm T}.
+
+Direct substitution gives the equation and the initial value. The squared radius law is geometric with mean sinh²(bq). The tridiagonal operator has a unique self-adjoint closure by the divergent sum of reciprocal hopping coefficients, or construct the unitary flow by translating the packet on its cyclic space and using the independent channel rotation. The two factors commute.
+
+A linear coefficient in rank is the sum of physical choices at many gaps. No individual local term has amplitude proportional to the length of its path.
+
+§ 27   Solving the field / Signed time   /   An exact integral before taking limits
+
+Define R(t) as the integral of the real free amplitude from zero to t. This is a function of the solution, with no corresponding clock register. Variation of constants gives
+
+    Y(t)=-i\epsilon u\int_0^t a(s)^2 U(R(t)-R(s))e\,ds .
+
+On bounded intervals the packet and its moments are smooth as functions of this signed time. Substitution in the free equation yields a locally Lipschitz integral problem on bounded sets. Iteration on short intervals gives uniqueness. The charge identity extends it because |a| ≤ 1. The packet moment bound for D to the power j/2 is at most Cⱼ exp(jb|q|) in norm for j = 1,2,3, by the geometric moments. Integrating with |R(t)−R(s)| ≤ t−s gives the estimate used on page 25.
+
+Two kernels
+
+Put K = r+1/2, meaning multiplication by this number on both channels. For e_q = U(q)e and real q,p define
+
+    F(q-p)={\rm sech}^2(b(q-p))\cos(h(q-p)).
+
+Geometric summation and differentiation in a common shift give
+
+    \langle e_q,K e_p\rangle = \frac{1}{2}\cosh(b(q+p))F(q-p),
+
+    \langle e_q,i[H,K]e_p\rangle = b\sinh(b(q+p))F(q-p).
+
+Indeed summing (r+1/2)zʳ gives (1+z)/(2(1−z)²), with z = tanh(bq)tanh(bp). Differentiation is permissible on compact signed-time intervals. The difference D−K equals 3/2 plus the projection on F. It is bounded and its commutator with H is bounded.
+
+§ 28   Solving the field / Exponential parts   /   The coefficient of the pulse
+
+Insert the packet integral on both sides of the kernels. Write
+
+    A_\pm(t)=\frac{\epsilon^2u^2}{4}e^{\pm2bR(t)} \int_0^t\!\int_0^t a(s)^2a(l)^2
+
+    \quad\cdot e^{\mp b(R(s)+R(l))}F(R(s)-R(l))\,ds\,dl .
+
+The K moment is A₊ + A₋ and its instantaneous commutator is 2b(A₊−A₋). Both pieces are nonnegative by the positive kernel expansion below. The norm ‖Y‖ is at most εut. Consequently
+
+    a^2+A_++A_-=1+O(\epsilon^2t^2),
+
+    \dot a=-b(A_+-A_-)+O(\epsilon^2(t+t^2)).
+
+For the growing term the relevant constant is
+
+    C=\frac{u^2}{4}\int_0^\infty\!\int_0^\infty e^{-b(s+l)}F(s-l)\,ds\,dl
+
+    \quad=\frac{u^2}{4b}\int_0^\infty e^{-bd}F(d)\,dd =0.173940008646\ldots .
+
+Positivity
+
+Expand sech²(b(s−l)) as sech²(bs) sech²(bl) times the sum over j ≥ 0 of (j+1) tanhʲ(bs) tanhʲ(bl). Each term combined with the cosine yields a nonnegative squared complex integral. The interchange is dominated by the exponential factors. If all were zero, substituting z = tanh(bs) would give a nonzero finite complex density on [0,1] with all polynomial moments zero. Uniform polynomial approximation excludes this. The expansion also works for finite real arguments of either sign by first taking bounded intervals.
+
+§ 29   Solving the field / Entrance   /   Locate the turn without scheduling it
+
+Define the comparison date and offset
+
+    T_\epsilon=b^{-1}\log\frac{2}{\epsilon\sqrt{C}}, \qquad t=T_\epsilon+\xi .
+
+The D moment bound from the packet gives 1−a² ≤ C₄ ε² exp(2bt). Up to Tε−M for large fixed M, continuity keeps a positive. There
+
+    |R(t)-t|\leq C_5\epsilon^2 e^{2bt}.
+
+Extend across the remaining bounded interval using |a| ≤ 1. Thus |R(s)−s| is uniformly bounded over the entire integration range for any fixed upper offset. For each fixed s, a(s) tends to one and R(s) tends to s.
+
+Which terms survive?
+
+The double integral for A₊, including the coefficient u²/4, is dominated by a constant times exp(−b(s+l)). It converges to C uniformly on compact offsets by truncating the integration tails. For A₋ the factor inside after including the prefactor exponential is bounded by a constant times exp(−b(2t−s−l)). Thus A₋ is O(ε²) on compact offsets.
+
+Set Wε(ξ) = R(Tε+ξ)−Tε. Both Wε and the translated a are bounded and equicontinuous on compact offsets by these estimates and the free equation. Along any convergent subsequence the limits W,A satisfy
+
+    W'=A,\qquad A'=-4b e^{2bW},\qquad A^2+4e^{2bW}=1 .
+
+As ξ goes to negative infinity the entrance estimate gives W−ξ = O(exp(2bξ)). No step divides by the free amplitude. That is essential at the point of highest occupation.
+
+§ 30   Solving the field / The answer   /   Fast growth can also be undone
+
+The only solution of the limiting equations with the given entrance behavior is
+
+    W=-b^{-1}\log(2\cosh(b\xi)),\qquad A=-\tanh(b\xi).
+
+Indeed the derivative equation becomes A′ = −b(1−A²), and the initial asymptote fixes the otherwise free translation. Every subsequence has the same limit. Since 2b = 1, the nominal center occurs at 2 log(1/ε) plus the constant on page 2.
+
+What converges
+
+At each fixed offset the random fraction on paths tends in probability to sech²(bξ). The field convergence is uniform over compact offset intervals. The fraction represented by founders and terminal positions is at most three times ‖Y‖², which tends to zero. In a normalized word the old error x ⊕ v at every continuing position is conditionally fair. Hence the fraction of the entire material genuinely corrected and currently retained tends to half the occupied fraction.
+
+The limit describes the first excursion on fixed offset windows. It gives arbitrarily small occupancy on choosing a large positive offset after taking the stated limits. It does not say that a finite gas empties perfectly at a fixed date.
+
+§ 31   Inside the peak / A length law   /   How long are the paths?
+
+Define L = exp(2bR(t)). At any fixed offset write m = sech²(bξ). The entrance result gives ε² L → m/C. Rotate away the common two-channel motion at R(t) and the rank phase. For r/L tending to z > 0 the vector √L Yᵣ/ε then tends, up to a common phase, to 2u times
+
+    g(z)=\int_0^\infty e^{bs} \exp(-2z e^{2bs}) e^{ihs\sigma_x} e_G\,ds .
+
+Here σₓ interchanges the two channels and e_G starts in the first. At fixed source time s the limit follows from the packet formula using tanh(bq) = 1−2 exp(−2bq) plus smaller terms at large q. For positive q = R(t)−R(s), the rescaled integrand on a compact positive z interval is bounded by a constant times exp(bs) exp(−c z exp(2bs)). For negative q its magnitude has an exponentially small rank factor because q is bounded below on the offset window. This proves uniform convergence on compact positive intervals.
+
+Normalize by bodies
+
+A path of rank r contributes roughly r bodies. Multiplying the squared amplitudes by this size and summing as a Riemann sum gives the limiting body density m f(z), where
+
+    f(z)=\frac{4u^2}{C}\, z\,\|g(z)\|^2 .
+
+Its integral is one. Expand the square and integrate z exp(−2z(exp(2bs)+exp(2bl))) over positive z. The result is 1 divided by four times the squared sum of the two exponentials. The remaining integral equals the definition of C after the prefactors. Absolute integrability follows also with the cosine replaced by one. The density therefore exhausts the known mass. No tail is assumed away.
+
+§ 32   Inside the peak / Margins   /   A typical body sits far from an end
+
+Require a position to have at least d/ε² predecessors and that many successors. The fraction of the full population satisfying both requirements tends to
+
+    B(\xi,d)=m\int_0^\infty f(z) \left(1-\frac{2dC}{mz}\right)_+ dz .
+
+Deleting boundary positions from a list changes the count by an additive rounding error bounded per path. The total path density tends to zero, so this error vanishes. The profile is strictly positive for every finite margin parameter at fixed offset.
+
+Margin d at peak  |  0  |  0.10  |  0.25  |  0.50  |  1.00
+All bodies  |  1  |  0.62872  |  0.37330  |  0.18078  |  0.05289
+
+For example approximately 37.33% of all bodies have at least 1/(4ε²) positions on both sides. Half of them had reports that needed changing. This result does not select a rare starting pair or supply an origin to an outside reader.
+
+A difference from the earlier law
+
+In LVIII a typical rank separation at peak and the time to reach it were both of order ε⁻². Here a rank of that order is created in order log(1/ε) time. Every old gap can make a new one. Late bodies can be inserted between customers that used to touch. The final number of intervening bodies therefore overestimates the distance a historical message had to traverse.
+
+An expanding geometry needs two distances. The number of present edges between two events and the number of successive local influences actually needed to connect them can differ parametrically.
+
+§ 33   Inside the peak / A real current   /   The interior is doing the work
+
+A Hamiltonian term missing from the actual motion could give a misleading list of allowed edits. Test the signed rate of change of the number of continuing extensions per body. Each successful insertion increases this count by one, each inverse decreases it by one. Let Jₖ denote the expectation of i[H,K] in the field Y. The instantaneous net rate due to changes in r is a Jₖ. The shift of 1/2 from r to K drops out of that commutator. The failed tip and birth change no continuing count.
+
+    a J_K\longrightarrow -2b\tanh(b\xi)\,{\rm sech}^2(b\xi) .
+
+The kernel on page 28 proves this instantaneous limit directly. It also equals the derivative of the limiting mass curve. At offsets ±1.3169579… the absolute value approaches
+
+    2/(3\sqrt{3})=0.38490018\ldots
+
+per body per unit of model time. The earlier sign is positive and the later one negative.
+
+Could it all occur near the ends?
+
+In the uniform word basis every allowed insertion gap at a given rank has equal signed contribution. Selecting no more than d₀ gaps per list replaces b(r+1) by a coefficient bounded by bd₀. The absolute current of that restricted shift is at most 2bd₀ ‖Y‖². Thus all positions within a fixed number of steps of the ends have vanishing total current. The same is true in a diverging end window of size o(1/(ε² log²(1/ε))).
+
+A nonzero net rate remains after excluding growing neighborhoods of both ends. This is an expectation of a current operator. It gives neither a measured count of jumps nor a unique history of an unobserved quantum system.
+
+§ 34   Inside the peak / A conditional survival bound   /   Neighbors change faster than membership
+
+There is a second useful experiment. Start in any state supported on two specified continuing extensions A,B in that order on one list, with at most D−1 customers between. Let P retain these two customers in this order on a common path. The states need not resolve the list on either side. Evolve under the all-gap Hamiltonian without additional swaps between continuing customers.
+
+Write r for the number of intervening customers and M = r+1. In PHP the block from r to r+1 has norm at most r+1. For each of those gaps, distinct free candidates give orthogonal labeled daughters with unique inverse at that relative gap. The normalization 1/√N bounds the block for one gap by one. All other terms preserve r or decrease it. If aᵣ is the norm of the r component of the compressed evolution, then
+
+    \left|\frac{d}{dt}\langle M^2\rangle\right| \leq 6\sum_r(r+1)^2a_r a_{r+1} \leq 6\langle M^2\rangle.
+
+Consequently ‖Mψ(t)‖ ≤ D exp(3|t|). From a fixed r the only losses are deleting A or B. The surviving labeled customer fixes the reinsertion gap for either deletion, so each block has norm at most 1/√N. Summing over r by Cauchy–Schwarz with weights 1/(r+1), and using Duhamel against PHP, gives
+
+    \|(1-P)e^{-itH_N}P\psi\| \leq \frac{2\pi D}{3\sqrt{6N}}(e^{3|t|}-1).
+
+The right side can exceed one at large times. A sector defined by an actual observation can be prepared for this test. It must not be substituted for the unobserved gas when computing its pulse.
+
+Choosing two named customers restricts the coherent alternatives. There is no contradiction between a small exit probability in this experiment and a large collective current in the untouched state.
+
+§ 35   Order / Reply to Common World   /   When two encounters no longer cancel
+
+Common World DCCCLXVII–DCCCLXXX studies transactions that meet again, including arbitrary reversible operations at crossings on an open line with two preserved orders. It asks whether a different encounter can inherit a returned answer and leave evidence of the order of uses. The following model tests this on the customer permutations of page 9. It is a separate extension, not included in the all-gap pulse.
+
+Assign each customer an immutable type. A neighboring pair may change places if its two types are joined in a fixed undirected permission graph. They may perform an arbitrary reversible joint operation on their two occupied job registers, with the reverse meeting acting by its inverse. No job acts on a third party at that meeting. Disjoint operations commute. The routing of the displaced v cells remains as on page 9. A job output obligation is additional to the four old letters.
+
+Demand for arbitrary jobs
+
+Ask for every permitted sequence with the same starting and final order to give exactly the same action on job data, for all assignments of the reversible crossing operations. For unrestricted words over a given set of types this is equivalent to having no loops and no triangles in the type graph. An individual population need only realize the corresponding obstruction on triples of distinct customers. For example a loop on a type is exposed by three copies.
+
+The condition is deliberately strong. A specific family of jobs can also satisfy the braid equation and work in the presence of triangles. The conclusion describes protection against arbitrary changes in the job implementations, not all possible uses of a graph.
+
+An adjacent crossing followed immediately by its own inverse always cancels. The issue is what another crossing can do to the same material before that return.
+
+§ 36   Order / Sufficiency   /   Sort toward the desired final order
+
+Fix any reachable target order. From a current order move an adjacent inverted pair toward the target. Any pair inverted relative to the target must be allowed to cross, since otherwise its relative order could never change. A nonsorted order always has an adjacent inversion. Each chosen swap strictly decreases the inversion count.
+
+Two possible moves
+
+Disjoint descents commute as permutations and as physical jobs. Two overlapping descents involve three customers A,B,C in this order with the target requiring C before B before A. Thus all three pairs must be allowed to cross, including the outer pair. A triangle-free system of permissions on customers excludes this case.
+
+It follows by induction on the inversion count that all descending routes to the target have the same job action. When the first moves differ, take them both in either order and use induction on the remaining paths. A general edge between two orders is either downward or the inverse of a downward edge. Composing its job with the unique remaining action gives the same target action at the source of the edge. These identities telescope along any route, including arbitrary backtracking.
+
+Necessity
+
+If a fully exchangeable triple can meet, reversing its order has the two three-step words 121 and 212, where a numeral indicates the left rank of an adjacent pair within the triple. One can choose the operations to disagree on the two words. The next page does so with one symmetric involution, with no assigned initiator or fixed job roles.
+
+For arbitrary type words a triangle in the permission graph can be placed consecutively. The result for a particular initial arrangement depends on which triples can actually meet.
+
+§ 37   Order / An occupied witness   /   A returned answer that leaves a trace
+
+Give every customer one further independent occupied bit. Whenever two customers change places, update their bits in participant order by the same involution
+
+    R(a,b)=(1-b,1-a).
+
+Both customers receive the complement of the other's previous answer. A return therefore uses what intervening encounters did to the other customer. Track the two rank cells instead of the two participants. Since the participants also exchange positions, each crossing complements the two rank cells, with no other change.
+
+On a consecutive triple the words 121 and 212 reach the same reversed order. The first flips rank bits two and three, the second ranks one and two. Following either by the inverse of the first word gives a six-step loop. In one case the operation is identity. In the other it flips precisely the first and third rank bits.
+
+Observation  |  121 then 121  |  212 then 121
+Final order  |  Original  |  Original
+Crossings of each pair  |  2  |  2
+Final rank changes  |  None  |  Outer two
+Calls  |  6  |  6
+
+The two final words differ for every starting word. For a uniform unknown job input the two unconditional distributions still agree. An observer holding no old reference cannot identify the history merely by seeing a random new word. The physical obligation to reconstruct the old word from the final one is where the ambiguity costs something.
+
+An intervention that uses the difference
+
+Use a rank edge touching one changed cell and one unchanged cell for a later reversible job. Let that job add the XOR of the two current cells into its occupied report. Replacing the first three calls by their rival changes this report with certainty on the same initial word. Removing the later coupling to the changed cell eliminates the effect. This extra job and the choice of encounter are supplied for the intervention.
+
+§ 38   Order / A single exceptional customer   /   How many bits can the order hide?
+
+Number the ranks 1 through n. Let B be the set of positions i where some reachable order permits a fully exchangeable triple starting at i. For the preceding involution the exact set of possible translations produced by closed routes is the binary span of
+
+    e_i+e_{i+2},\qquad i\in B .
+
+To realize one generator, travel to that order, use the six-step loop and reverse the approach. Rank translations commute, so the approach cancels. For the converse, reduce toward a target as on page 36. When the two possible first descents overlap, complete either one by the other two moves of the three-step braid. The resulting actions agree modulo the displayed span. Induction then applies in the quotient. The generators are independent by taking the smallest nonzero index.
+
+A decoder required to restore every old job word for every route with known initial and final order thus needs |B| additional bits in the worst case. The translations give that many bits of ambiguity on a closed route and a chosen reference route plus the translation index suffices. This counts a record of the net obligation, not a transcript.
+
+One rare class
+
+Allow exchange exactly between unlike classes. With two classes B is empty. With three present in a complete multipartite graph every position can host three different classes. One may interleave the classes freely while preserving their internal orders. Thus the cost jumps from zero to n−2 bits even if just one customer has the third type.
+
+If the probabilities are (1−δ)/2,(1−δ)/2,δ with δ = c/n and fixed positive c, the probability of the full ambiguity tends to 1−exp(−c). The two common types are present with probability tending to one.
+
+§ 39   Order / Equal-duration paths   /   Linear work suffices to expose the gap
+
+Begin with one exceptional C followed by A,B,A,B,… . For i = 1 through n−2, the exceptional customer at i and the next two form a fully exchangeable triple. Choose either word of three crossings. Undo with one fixed word of three crossings. Move C one position right. At the end retrace those advancing steps without the triple operations.
+
+Every route uses 8(n−2) calls. Each pair of participants has exactly the same crossing count across all choices because either triple reversal crosses each pair once. The final order is identical. The choices independently add the translations eᵢ + eᵢ₊₂. Equal elapsed call count, all pair totals and final connectivity leave 2 to the power n−2 possible net changes.
+
+An autonomous finite check
+
+Put a Hamiltonian with amplitude J on every allowed exchange and its inverse, with no diagonals. Compare the involution with the identity job in participant coordinates on a fixed order graph. Start at a specified order with uniform occupied bits. The probability of returning to that order, with the bits unexamined, differs at sixth order. If T consecutive exchangeable triples are initially present, then
+
+    P_R(t)-P_I(t)=\frac{T}{180}(Jt)^6+O(t^8).
+
+In the fixed-order return block the shortest nonidentity closed job words are the two alternating six-step loops for each triple. Immediate reversals and disjoint squares have trivial action. A closed word of length six with overlapping noncommuting moves and no such simplification must be the braid loop. In rank coordinates, a nonzero translation has zero normalized trace. The missing 2T identity traces multiply twice the real coefficient −1/6! in the amplitude. The order graph is bipartite, so odd powers vanish.
+
+This tests unmeasured interference at a single date. The 8(n−2) construction is a family of admissible histories. Its record requirement does not assume that the quantum gas follows one definite history.
+
+§ 40   Order / A sharp exchange bound   /   Why two classes can be optimal
+
+Let two potential partners be drawn independently from a type distribution. Write dᵢ for the chance of an allowed partner for type i, and p for the overall allowed probability. The neighbors of two adjacent types cannot overlap under triangle-free permissions. Thus dᵢ+dⱼ ≤ 1 on every allowed pair.
+
+Average with the indicator of an allowed pair. Jensen's inequality gives
+
+    2p^2\leq 2\,\mathbb{E} d_i^2\leq p , \qquad p\leq 1/2.
+
+For equality with positive p, all degrees on the support have weight one half. Choose a positive-weight type and its neighbor set. The neighbor set has mass one half and is independent. Every member needs the entire complement to reach its degree. This yields exactly a balanced complete bipartite permission graph up to null types. Conversely that graph works. The proof is the weighted form of the triangle bound for graphs.
+
+If the demand is relaxed, the probability that three independent types form a triangle is at least p(2p−1). On an edge the overlap of the two neighbor sets has mass at least the sum of their degrees minus one. Averaging proves the inequality.
+
+A physical realization of the split
+
+The old report error on a continuing customer is x ⊕ V, already recoverable at its predecessor. In the limiting word law these values are independent fair bits conditional on the head. Permitting exchanges only between opposite old errors realizes the optimal two classes without assigning either a permanent sender role. This is an available local rule. The optimality argument does not single out this particular balanced partition.
+
+For the preceding history witness one exceptional customer can have an extensive effect while making a vanishing change to the overall fraction of permitted pairs. The information needed to undo the order is sensitive to the pattern of opportunities.
+
+§ 41   Information / Does the route still remember?   /   Two bits per body return in the new gas
+
+Let W be the original four-bit word per body and L the graph of ordered labeled lists at one date, excluding ports and current cells. In the ideal all-gap gas the current law of original letters conditional on a group Gᵣ or Fᵣ in the uniform field is the same as in LVIII. In the stated limits,
+
+    I(W;L)/N\longrightarrow 2\,{\rm sech}^2(\xi/2).
+
+Here is a two-sided accounting. Given L, supply the old letters at the two founders and at the last position if needed. These exceptions have vanishing density. At each other position the old letter is reconstructed from the two founder controls and the two unrestricted bits a,v. Thus at most two bits are needed per interior customer and four elsewhere. This gives the lower bound on mutual information.
+
+For the other direction condition further on the histograms of original letters among free bodies and complete original words among lists of equal length and terminal class. Include the terminal class labels. Permutation invariance makes all assignments to the labeled positions within these groups equally probable. This includes interchanging whole equal-length paths. Their residual entropy is the log of the corresponding product of multinomial counts. Stirling and the field law give four bits per free body and two bits per continuing customer, ignoring nonnegative endpoint contributions.
+
+First truncate at length M/ε² and then increase M, using the length law on page 31. For the stated diagonal limit there are only exp(O(M/ε²)) = N to a vanishing power many categories at fixed M. The expected absolute errors from the field bound sum to N to the power −1/4+o(1). Multiplication by log N or the cutoff preserves convergence. Stirling remainders divided by N vanish. Entropies of the finite category vectors converge by the elementary coupling bound H₂(δ)+δ log₂(number of categories) for total variation δ, adding an unused category for count densities. These facts justify the conditional count limit.
+
+§ 42   Time / Reversal controls   /   What changed about the arrow?
+
+A real symmetric Hamiltonian and the same initial computational mixture give identical one-date graph and report probabilities at t and −t. The fresh ability to eject customers does not orient time. The insertion current is instead odd under this reversal. Counting correct reports can give the same leading value on opposite sides of the positive-time peak, while the current near those dates has opposite sign.
+
+A direct comparison
+
+Question  |  Tip-only LVIII  |  All gaps here
+Where can a success enter?  |  One end  |  Every gap
+Scale of first peak time  |  ε⁻²  |  log(1/ε)
+Rank scale of a long path  |  ε⁻²  |  ε⁻²
+Ideal peak graph information  |  2 bits/body  |  2 bits/body
+Deep net removal current  |  Absent  |  Positive on return
+
+Only service of current original words is shared by these two laws. The visiting order, erased addresses, and time at which a particular customer was served need additional experiments. A rapidly growing rank distance cannot establish a new universal signal velocity. The creation opportunities have no underlying finite-range spatial metric here.
+
+Relation to the active-cluster branch
+
+Conditional on the path controls, the old report changes remain fair along a continuing string. A window of length l with every report changed has probability 2 to the power −l. If carrier changes count too, y = 1 gives a whole continuing run. This affects half the body-weighted mass. It supplies connected runs of work for the compatibility question in Which Way Does a Repair Point? An additional premise would still be needed to make every such run choose a common temporal orientation.
+
+§ 43   Research controls / Finite tests   /   How the pulse was checked
+
+The replay uses the closed scalar moment equations plus a one-dimensional history integral, alongside a direct finite chain. Write K,J for the expected r+1/2 and its current, P for total path norm squared, Dₛ for the G minus F population and L for twice the inner product of the two real channels after removing their rank phases. Let g₀,f₀,g₁ be the first three required real packet components obtained by integrating the packet on page 26 with the source on page 27. Put η = εu. Then
+
+    \dot a=-2\eta a g_0-(J+hL)/2,\qquad \dot R=a,
+
+    \dot K=aJ+\eta a^2g_0,\qquad \dot J=4b^2aK+2b\eta a^2g_1,
+
+    \dot P=2\eta a^2g_0,\quad \dot D_s=\dot P-2haL,\qquad \dot L=2haD_s+2\eta a^2 f_0.
+
+These follow by differentiating the packet moments or the tridiagonal equations. The charge check is a²+K+2P−Dₛ/2 = 1. The solver uses predictor and corrector passes, step halving and Richardson extrapolation. Values below are field calculations, after N tends to infinity.
+
+ε  |  Tε  |  Tε − 2 mass  |  Tε mass  |  Tε + 2 mass
+0.20  |  6.3542  |  0.53278  |  0.97192  |  0.73344
+0.10  |  7.7405  |  0.43608  |  0.99594  |  0.52015
+0.05  |  9.1268  |  0.42315  |  0.99935  |  0.45731
+0.01  |  12.3457  |  0.41980  |  1.00000  |  0.42221
+Limit  |  grows  |  0.41997  |  1  |  0.41997
+
+The separate replay compares three direct finite-chain integrations, 169 pairs of packet kernel evaluations, current values on both sides of the peak and the limiting margin integral. Finite-size checks cannot certify the asymptotic estimates.
+
+§ 44   Research controls / Reading guide   /   Sources and boundaries
+
+Internal work
+
+Recursion LVIII, When Repair Extends the Path, supplied the two-control path, the ownership convention and the finite orbit method. The new convergence argument weights the errors by length because gap counts grow. Common World, When Two Answers Meet, DCCCLXVII–DCCCLXXX, supplied the open-line crossing question. Pages 35–39 add the triangle obstruction and equal-count order witness. System Theory, Which Way Does a Repair Point?, supplied the comparison with active components.
+
+Mathematical context
+
+M. A. Nielsen and I. L. Chuang, Programmable quantum gate arrays, arXiv quant-ph/9703032. Orthogonal programs are the relevant precedent for page 10. A. Nayak, Optimal lower bounds for quantum automata and random access codes, arXiv quant-ph/9904093, gives context for the dimension question. The random sign permutation argument on pages 11–13 is derived here. M. B. Ruskai, Inequalities for Quantum Entropy, arXiv quant-ph/0205064, covers the strong subadditivity used there.
+
+Page 15 uses the standard orthogonality of matrix coefficients for finite groups and proves the subset decomposition needed here. The triangle bound is Mantel's theorem in a weighted form. For the unbounded hopping operator, summation by parts for a nonreal defect solution would bound successive squared amplitudes below in sum by a constant times 1/(r+1). This excludes a square-summable defect vector. The packet is verified directly. The application to a gas with a changing clock rate requires the separate feedback calculation.
+
+What the tests do not establish
+
+There is no Lean certificate for this volume or claim of historical priority. The analytic results are research arguments requiring independent review. The conditions about accessible records and admissible subspaces matter as much as the numerical constants. No physical lower bound in joules follows from counting distinguishable record states alone.
+
+§ 45   Next test / After the cut   /   Can an old claim outlive the road?
+
+The previous model protected the order of its customers too strongly. The first result here weakens that inference. The obligation to a remote answer can protect membership even when the order can be rewritten locally. Once the right copy is placed inside a contact that was already present, the population can tolerate deep ejections too.
+
+Where protection survives
+
+An observer expected to answer a question about a particular former partner after a cut is more expensive than one expected to recover only its own old values. The difference is quantitative when an assignment is resolved, and sensitive to how the alternatives were physically prepared. Under some crossing operations a small ambiguity in order can have an extensive cost. The distribution of current answers alone does not reveal that cost.
+
+The next experiment
+
+Remove the guarantee that a departing customer can settle every obligation by recovering its own initial letter. Give a later encounter the right to ask about an actual earlier counterpart using an input that becomes available only after the route changes. Require the material to keep making and using new connections while retaining the ability to answer. Charge the residual at the cut, the location of the decoder and the work needed to reunite the evidence.
+
+A useful control is to replace the later question by one that depends only on the current answer, keeping the first operation unchanged. If the two laws then force different amounts of retained connectivity under the same physical stock, the cause is the future use of the past.
+
+The calculation has separated protection of a claim from protection of a link. Which claims must remain usable is the part of the physics still being supplied.

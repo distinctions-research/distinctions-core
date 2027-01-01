@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" role="img" aria-labelledby="title desc">
+<title id="title">Correct reports out of every 32 outgoing pairs</title>
+<desc id="desc">Of 32 trials, twelve have one parent. With no pair the best test needs 24 reports to catch all twelve. With a Bell pair it can give three certain reports or catch all twelve in 21 reports. A shared qutrit pair gives six certain reports or all twelve in 18 reports.</desc>
+<rect width="1120" height="640" fill="#faf7ee"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193838">
+<text x="104" y="51" font-size="30" font-weight="bold">How many of the reports are right?</text>
+<g font-size="22">
+<path d="M107 95h55" fill="none" stroke="#315389" stroke-width="5" stroke-dasharray="4 6"/>
+<text x="178" y="102">No pair</text>
+<path d="M348 95h55" fill="none" stroke="#ae482b" stroke-width="5" stroke-dasharray="14 6"/>
+<text x="418" y="102">Bell pair</text>
+<path d="M618 95h55" fill="none" stroke="#00756a" stroke-width="5"/>
+<text x="689" y="102">Maximally entangled qutrits</text>
+</g>
+<g transform="translate(105 150)">
+<path fill="#fffdf7" d="M0 0H896V384H0Z"/>
+<path d="M0 0H896M0 96H896M0 192H896M0 288H896M168 0V384M336 0V384M504 0V384M672 0V384M896 0V384" stroke="#d1d6c9" stroke-width="2"/>
+<path d="M0 0V384H896" stroke="#193838" stroke-width="2.5" fill="none"/>
+<g font-size="21" text-anchor="end">
+<text x="-18" y="7">12</text><text x="-18" y="103">9</text><text x="-18" y="199">6</text><text x="-18" y="295">3</text><text x="-18" y="391">0</text>
+</g>
+<g font-size="21" text-anchor="middle">
+<text x="0" y="420">0</text><text x="168" y="420">6</text><text x="336" y="420">12</text><text x="504" y="420">18</text><text x="672" y="420">24</text><text x="896" y="420">32</text>
+<text x="448" y="465" font-size="24">Reports per 32 trials</text>
+<text transform="translate(-65 192) rotate(-90)" font-size="22">Correct reports</text>
+</g>
+<g fill="none" stroke-width="5" stroke-linejoin="round">
+<path d="M0 384L168 192L504 0H896" stroke="#00756a"/>
+<path d="M0 384L84 288L588 0H896" stroke="#ae482b" stroke-dasharray="14 6"/>
+<path d="M0 384L672 0H896" stroke="#315389" stroke-dasharray="4 6"/>
+</g>
+<g stroke="#fffdf7" stroke-width="2">
+<circle cx="168" cy="192" r="8" fill="#00756a"/><circle cx="504" cy="0" r="8" fill="#00756a"/>
+<path d="M84 278l10 10 -10 10 -10 -10Z M588 -10l10 10 -10 10 -10 -10Z" fill="#ae482b"/>
+<rect x="665" y="-7" width="14" height="14" fill="#315389"/>
+</g>
+<g font-size="20" font-weight="bold">
+<text x="30" y="55" fill="#00665d">Six certain reports</text>
+<path d="M147 68L165 177" stroke="#00665d" stroke-width="2"/>
+<text x="550" y="228" fill="#193838">All twelve cases found</text>
+<path d="M686 199L675 17" stroke="#193838" stroke-width="2"/>
+</g>
+</g>
+</g>
+</svg>

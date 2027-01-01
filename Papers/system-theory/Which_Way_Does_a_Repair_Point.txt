@@ -1,0 +1,701 @@
+Which Way Does a Repair Point?
+System Theory   /   Research draft
+Source paper   Which_Way_Does_a_Repair_Point.pdf
+
+A population can agree on the direction of time because the jobs that actually change something connect its members. An idle contact lets the two sides disagree. A working contact can take that freedom away.
+
+Three finite samples of the reversible repair model. Each segment is a nonzero correction. Green and orange correspond to the two possible temporal orders. Empty space permits a change of order. These are samples at different activity weights, not frames of a physical evolution.
+
+The experiment in one sentence
+
+Take an equilibrium history and keep it if every local group of obligations can be met together on either side of its encounter. Supply no collective sign. Does a direction emerge over arbitrarily large distances and durations?
+
+The answer in this model
+
+Yes. With three equally likely levels, one of the two ordered phases carries at least $0.6357$ units of net energy and gains at least $1.5113$ bits in the receiving stream per shared contact. Its reverse has the opposite signs. With two independent uses of the repair, the sum of the two banks' entropies increases by exactly the receiving stream's gain.
+
+The condition of sustained service is time symmetric and exponentially selective. The calculation explains how histories that meet it can acquire a shared direction. It leaves open why such histories should be plentiful in nature.
+
+§ 1   READING GUIDE   /   Working backward from the arrow
+
+If you give me two films of the same world played in opposite directions, what could let a population inside either film call one end its future?
+
+A completed repair is a candidate. It makes an inherited answer usable again. But in isolation a repair and a failure are the same reversible encounter with the endpoints exchanged. Even a billion such encounters need not pick the same end.
+
+The proposed missing ingredient is overlap. Suppose my functioning depends on four jobs working together. One of those four is also necessary to you. If it already works at both ends, we can each count a different end as our successful one. If it works at only one end, our freedom to choose independently disappears. A chain of such contacts carries the constraint arbitrarily far.
+
+Three different statements to keep apart
+
+Deterministic. A connected component of actual repairs has one direction in every passing history. Two disconnected components can choose opposite directions at no cost to one another.
+
+Statistical. In a specified equilibrium ensemble conditioned on service, a component can span arbitrarily large distances. The choice between the two possible orientations is spontaneous in the sense of an infinite-volume phase. A finite population has no preferred sign on average.
+
+Thermodynamic. We follow material on two actual rails. The shared direction has a calculable energy current. A second, independently needed action can turn entropy transfer into growth of the sum of the two local entropies.
+
+How to read the argument
+
+The contact and population are built first. The next sections count histories, derive the currents and expose the cost of conditioning. The final sections compare the result with a reciprocal handoff, a coherent processor and a continuously evolving quantum chain. Those tests use different physical assumptions.
+
+§ 2   LOCAL MECHANICS   /   What must survive the encounter?
+
+Use a finite alphabet $\mathbb Z_q$ and write every displacement modulo $q$. An edge joins two jobs with visible answers $z_1,z_2$. A single physical displacement $u$ affects both. A second rail carries a movable level $y$. The reversible contact is
+
+    C:(u,y,z_1,z_2)\longmapsto(y,u,z_1+u-y,z_2+u-y).
+
+The two inherited answers and the total displacement are
+
+    F_i=z_i+u,\qquad d=u+y.
+
+They are conserved. In particular, the relative answer $z_1-z_2$ survives throughout. Both $F_i$ can vary freely. No fixed value is privileged as the correct answer to either job.
+
+Why the shift has this form
+
+If the contact exchanges the pockets and preserves $F_i$, then $z_i'=F_i-y$ is forced. Preserving a relative answer throughout also forces equal displacements of the two visible answers. We have supplied the shared mode and the exchange law. The invariants fix the compensating actions once those choices are made.
+
+What counts as working
+
+Immediate use of the bare answer must give $F_i$ for every inherited value. This happens precisely when the pocket on the client side is zero. It is equivalent to the other rail carrying $d$. For a client with arbitrary unknown quantum data, replace addition of $k$ by the shift $X^k$. The equation holds on superpositions within each displacement sector, including data entangled with a spectator.
+
+Access matters. A user able to read $z_i$ and $u$ together can always reconstruct $F_i$. The task here requires immediate use of the visible answer alone. Removing this restriction removes the need for repair.
+
+A uniform prior on the $z_i$ makes the $F_i$ independent uniform values at any fixed $u,y$. This is an encoding assumption. Why an agent values this information remains a separate physical question.
+
+§ 3   LOCAL MECHANICS   /   When independent use requires evidence
+
+Imagine two customers who must each be able to compensate a displacement after the rails separate. They cannot confer during those uses.
+
+A customer arrives with arbitrary data $X^{-d}\ket{\psi}$. Successful service restores $\ket{\psi}$. A local interaction must therefore realize $X^d$ on every input. On the right, the working level $y=d$ already suffices. On the left, introduce the smallest classical program $b\in\mathbb Z_q$, unchanged during the exchange. Its command is $X^b$. The additional duty requires $b=d$.
+
+A three-level contact. The conserved answer is 1. The left and right programs both supply the shift 2 at the working end. Swapping the endpoints gives a legal reverse history.
+
+How much preparation was added?
+
+Start $b$ uniformly and independently. Requiring $b=d$ costs a factor $1/q$ per edge, identical for every possible trajectory of the exchange. Conditioning on that service leaves the distribution of all displacements unchanged. One may instead provide $b$ as a compensating charge in a fixed sector. That supplies the correlation from the start.
+
+This distinguishes two physical tasks. The first only restores the visible data. The second also requires independent command of the same transformation at the working end. The latter is a stronger functional demand. We compare them at exactly the same frequency and pattern of repairs.
+
+§ 4   LOCAL MECHANICS   /   A command can be a physical record
+
+Lemma 1. Exact local action.
+
+Suppose a fixed reversible processor implements $U_d$ on arbitrary independently supplied data using only a local program. Inequivalent unitaries, modulo a scalar phase, require mutually orthogonal program supports before service and mutually orthogonal residual supports afterward.
+
+Proof. For pure programs $p_d$, purity of each correct output and linearity on sums force the joint result to be $r_d\otimes U_d\ket{\psi}$ with $r_d$ independent of $\psi$. Preservation of inner products for all pairs of inputs gives
+
+    \langle p_d|p_e\rangle I=\langle r_d|r_e\rangle U_d^\dagger U_e.
+
+If the right operator is nonscalar, both overlaps vanish. For mixed programs every vector in the support must realize the same pure output on a pure test input. Apply the same argument to the supports. □
+
+This is the deterministic programming argument of Nielsen and Chuang. It tells us why the program in the example has at least $q$ distinguishable states when all shifts are possible. Neither customer needs to ask for a report. An independent requirement to act already makes the distinction available to an appropriate local test.
+
+What it does and does not buy
+
+If $u=0$, the left side must know $d=y$ for the second service. In a fully viable history, if $u\ne0$, the opposite level must be zero. Thus the left side can reconstruct $y$ on both surfaces. The same reasoning works without a literal register named $b$, provided the local displacement remains accessible and the exact commands must be available at a working surface, including a tie.
+
+For the entropy calculation the right bank is the set of $y$ levels. If it contains extra material, that material's correlations matter. A program being readable also says nothing by itself about the entropy of the actual ensemble. A fixed known command has zero uncertainty.
+
+§ 5   LOCAL MECHANICS   /   A static source of the exchange
+
+Assign energy zero to level 0 and energy $\varepsilon>0$ to every other level on each rail. The visible answers and optional command $b$ are degenerate. For one contact let $H_0$ be the sum of the two level energies. Because $C$ is a real symmetric permutation with $C^2=I$ and $[C,H_0]=0$, the time-independent Hamiltonian
+
+    H=H_0+\frac{\pi\hbar}{2\tau}(I-C)
+
+implements $e^{-iH_0\tau/\hbar}C$ after time $\tau$. This follows by resolving $C$ into its two eigenspaces. The bare phase is immaterial for the classical levels and does not depend on the payload.
+
+Use disjoint pockets on different edges. Summing these terms gives a finite-range real Hamiltonian of bounded local strength at fixed $\tau$. Complex conjugation reverses its evolution. The product Gibbs distribution for $H_0$ commutes with $H$. At infinite temperature, also called the trace state, it is Gibbs for the full Hamiltonian. At finite temperature we use a stationary state of the bare energies.
+
+The microscopic prior
+
+Write $\beta\ge0$ for inverse temperature in inverse energy units. Both levels are independent samples of $\mu$ with
+
+    \lambda=(q-1)e^{-\beta\varepsilon}, w=1+\lambda, \mu(0)=1/w, \mu(k\ne0)=e^{-\beta\varepsilon}/w
+
+where the last expression is per individual symbol. Set $a=\lambda/w$ and $h=H_2(\mu)=h_2(a)+a\log_2(q-1)$ bits, with $h_2$ binary entropy. Time reversal exchanges the surfaces and leaves their joint law unchanged.
+
+This Hamiltonian alone repeats the exchange and undoes it. Long service needs moving material. The extended model below uses an explicit reversible translation rule. It would be incorrect to attribute the full sustained process to this single two-pocket Hamiltonian.
+
+§ 6   POPULATION   /   One physical job, two claims on it
+
+Put one contact on each edge of a graph $G=(V,E)$. Give its two endpoints the two different visible answers. A vertex is a local episode of service. The vertex needs all its answers usable together on one of two surfaces. Label the two surfaces $-$ and $+$ for calculation. Let $u_e,y_e$ denote the levels at the first surface. The event at vertex $v$ is
+
+    \mathcal V_v=\{\forall e\ni v,\ u_e=0\} \ \cup\ \{\forall e\ni v,\ y_e=0\}.
+
+Take $\mathcal V=\bigcap_v \mathcal V_v$. Each vertex can satisfy either alternative. Reversal swaps them. Nothing requires adjacent vertices to pick the same one.
+
+$u_e$ | $y_e$ | Working end | Consequence
+
+0 | 0 | Both | Idle, leaves a choice
+
+$\ne0$ | 0 | $+$ | A repair toward $+$
+
+0 | $\ne0$ | $-$ | A repair toward $-$
+
+$\ne0$ | $\ne0$ | Neither | Cannot serve these jobs
+
+Theorem 2. Propagation of a working end.
+
+In every passing history, all active edges in a connected component have the same sign. Conversely, any choice of one sign per active component gives a passing history when its active levels are filled with arbitrary nonzero symbols and the other levels are zero.
+
+Proof. At a common vertex, two active edges of opposite signs have no common working end. Iterate this observation along paths. The converse follows from the table. □
+
+The input is local simultaneity. If a vertex can collect and store the jobs at unrelated times without limit, it may use a different surface for each job. The implication then fails.
+
+§ 7   POPULATION   /   A network that extends through time
+
+Make the vertical direction of the graph be actual elapsed time. This requires a dynamical model because adjacent rows must use some of the same physical history.
+
+Place a track between every two neighboring stations $i,i+1$ on a line. One pair of packets crosses its contact on each step. At layer $t$, take the sites with $i+t$ even. Each needs the two contacts immediately to its left and right, both just before and just after layer $t$. Each contact now belongs to two successive episodes, at adjacent sites.
+
+The small squares are physical exchanges. Dots are local service episodes. All four contacts incident to the green dot must work together. Two are also used in the preceding layer and two in the following layer. The undirected graph is a rotated square lattice.
+
+Use cuts $t-1$ and $t+1$. On the first cut both pairs on each track are incoming, one next to the contact and one a single step away. On the second cut both are outgoing, again within one step. The same physical pair is therefore present on the appropriate side for each of its two episodes.
+
+The checkerboard choice specifies which nearby packets are needed together. It is invariant under $t\mapsto-t$. It supplies a rhythm and spatial wiring. No rule tests a proposed time sign. The construction describes repeated windows of simultaneous usability, without proving the existence of a metabolizing agent who needs those windows.
+
+§ 8   POPULATION   /   The translation rule and its inverse
+
+On each track fold two half-lines, one for the client packet and one for the receiving level. On each half-line use an incoming and outgoing velocity channel at every depth. Write $j=-1,-2,\ldots$ for incoming positions and $j=0,1,\ldots$ for outgoing positions. Depth is $|j+1/2|$. Pair the two arms at equal $j$ for notation.
+
+Advance $j$ to $j+1$. Only on the link from $-1$ to 0 apply $C$. The optional left program rides with the client. No information skips a neighbor. The same update acts at every tick. Reversal $R$ sends $j$ to $-1-j$, flipping velocity at fixed depth on both arms.
+
+    R^2=I,\qquad RTR=T^{-1}.
+
+Indeed every translation is undone, and the one crossing uses the self-inverse $C$ in either order. All bare energy is conserved. An independent product of the specified levels and uniform data is stationary. A finite version joins the channels at their outer ends. Use packets before their first return.
+
+Which resources are physical inputs?
+
+The infinite version has infinitely many material carriers. A run of duration $T_0$ needs depth of order $T_0$ before returns. There is no erasure at the interface. Each packet can be recovered by reversing velocities, and a returned packet can cancel the entire gain.
+
+The automaton has bounded local state for fixed $q$, a discrete time parameter and a specified propagation speed. The bare contact has an autonomous Hamiltonian realization. An exact bounded, static, continuous-time local generator for this whole streaming construction has not been established.
+
+The orientation to be explained is a choice between the two orders of already existing physical events. Neither elapsed time nor the graph of possible contacts has been derived from nothing.
+
+§ 9   COUNTING HISTORIES   /   No direction labels in the prior
+
+Let $A$ be the set of active edges and $k_*(A)$ the number of connected components that contain at least one edge. An isolated vertex is idle at both ends. Its history occurs once.
+
+Theorem 3. Unmarked histories.
+
+Conditional on $\mathcal V$, the distribution of active edges is
+
+    \mathbb{P}(A\mid\mathcal V)=\frac{\lambda^{|A|}2^{k_*(A)}}{Z_*},\qquad Z_*=\sum_{B\subseteq E}\lambda^{|B|}2^{k_*(B)} .
+
+Given $A$, its active components receive independent fair signs. Nonzero symbols on their edges are independent and uniform on $1,\ldots,q-1$.
+
+Proof. The idle pair has probability $w^{-2}$. Each specified active orientation has probability $\lambda w^{-2}$ after summing symbols. Use Theorem 2 and multiply the independent edge factors. The auxiliary command requirement multiplies every probability by $q^{-|E|}$ and cancels from the conditional law. □
+
+Let $\sigma_v$ be the sign of the repairs at $v$, or zero if none occur there. For two distinct vertices in a free finite graph,
+
+    \boxed{\ \E[\sigma_v\sigma_z\mid\mathcal V]= \mathbb{P}(v\longleftrightarrow z\text{ by active edges}\mid\mathcal V).\ }
+
+Different components contribute zero. The same component contributes one. No external observer has to declare a preferred direction for this correlation to exist.
+
+A useful identification
+
+Equivalently put a plus, a minus or a vacancy on each edge. Adjacent opposite signs are forbidden. Each occupied edge has weight $\lambda$. This is the two-species Widom--Rowlinson exclusion model on the line graph of $G$. That identification describes the conditional statistics. The Hamiltonian has no term rewarding sign agreement.
+
+§ 10   COUNTING HISTORIES   /   A solvable comparison population
+
+Add one private contact per vertex, in the symmetric sector in which exactly one pocket is nonzero. It always needs real work, equally often toward either end before conditioning. Denote its working end by $s_v=\pm1$. In this comparison model every vertex has a physical sign, even if all its shared contacts are idle.
+
+Theorem 4. Ising comparison.
+
+After conditioning on service, the signs have the zero-field Ising law
+
+    \mathbb{P}(s\mid\mathcal V)\propto w^{-|\partial s|} \propto\exp\!\left(K\sum_{vz\in E}s_vs_z\right), \qquad K=\tfrac12\ln w ,
+
+where $\partial s$ is the set of edges with opposite endpoints.
+
+Proof. For equal signs one specified pocket must be zero, of probability $1/w$. For opposite signs both pockets must be zero, of probability $1/w^2$. The independent private choices have constant prior weight. Multiply. Given the signs, equal-sign edges independently become active with probability $a$ and the others stay idle. □
+
+Summing first over signs gives the random-cluster weight
+
+    \lambda^{|A|} 2^{k(A)},\qquad k(A)=k_*(A)+i(A)
+
+with $i(A)$ the number of isolated vertices. This is the usual Edwards--Sokal coupling. The unmarked model differs by the factor $2^{-i(A)}$.
+
+A common counting error is to sum a free choice of orientation at every idle vertex. This counts multiple copies of the same physical history. The comparison population makes those choices distinguishable. The original population does not need them.
+
+On one shared edge at $q=2,\ \beta=0$, the unmarked activation probability is $2/3$. With private work the probability is $1/2$. The distinction survives even on the smallest graph.
+
+§ 11   COUNTING HISTORIES   /   What survives removing the private work?
+
+For a square lattice let $m$ be the spontaneous magnetization in the comparison model. The exact square-lattice Ising result gives
+
+    m(w)=\begin{cases}0,&w\le 1+\sqrt2,\\ [1-\sinh^{-4}(\ln w)]^{1/8},&w>1+\sqrt2 . \end{cases}
+
+The temperature in this formula is an effective Ising parameter. Here the sign coupling comes from the number of ways to fulfill a job. Raising the physical temperature can increase the number of accessible displacements and strengthen the coupling.
+
+Theorem 5. Comparison without private work.
+
+For free boundaries, or with all boundary vertices required to allow $+$, every increasing event of the active edges is at least as probable in the unmarked population as in the comparison population.
+
+Proof. In the boundary case, a component touching the boundary has one allowed sign. In the comparison model count only components disjoint from it, including interior isolates. The ratio of unnormalized weights is again $2^{-i_{\rm int}}$. Treat the boundary as wired for the component count. The free case uses all isolates.
+
+The comparison measure is positively associated by the FKG inequality. Indeed the component count is supermodular since graph rank is submodular, and the edge factor is modular on the log scale. Both an increasing event indicator and $2^{-i_{\rm int}}$ increase on adding edges. Their nonnegative covariance gives the claim after normalization. □
+
+For example, a bulk vertex in the plus-boundary population has probability at least $m$ in the limit of joining the boundary through repairs. In free boxes, the two-point function in Theorem 3 dominates the corresponding Ising correlation. At large separations in the infinite square lattice this gives a lower limit of $m^2$. Neither result needs an orientation assigned to a motionless site.
+
+§ 12   COUNTING HISTORIES   /   A physical current orders with the repairs
+
+Set $J_e=\one[u_e\ne0]-\one[y_e\ne0]$. This is the change of energy of the receiving arm in units of $\varepsilon$ on the arbitrary ordering of our surfaces. It is defined even for failed histories. It reverses sign under reversal.
+
+Theorem 6. Two current phases.
+
+In the plus-boundary limit of the unmarked square population and its reverse, the current densities obey
+
+    j_+\ \ge a m(w),\qquad j_-=-j_+ .
+
+Here and below densities are per shared contact. Equality with $a m$ holds for the comparison population.
+
+Proof. In the plus-boundary ensemble only edges connected to the boundary contribute to the average. Every other active component is equally likely to have either sign. The event that the edge is active and joined to the boundary is increasing. Apply Theorem 5. In the comparison model, conditional on the vertex signs,
+
+    \E[J_{vz}\mid s]=a(s_v+s_z)/2 .
+
+Taking the bulk limit proves the bound. Reversal proves the second claim. □
+
+Existence of the limits
+
+Order signed edges by $-<0<+$. The allowed neighbor matrix has all entries one except the two opposite extremes, which are zero. Every ordered two-by-two minor is nonnegative. Equivalently, the single-edge conditional distribution increases as neighbors increase. An exterior of plus edges forbids incident minus edges, exactly the boundary condition used above. Monotone finite-volume limits from the top and bottom give the maximal and minimal Gibbs states. Their distinction follows from the current bound. Maximality also gives extremality, since every Gibbs state in a decomposition is dominated by the maximal one. Lattice symmetries preserve these states.
+
+The selected sign here specifies a phase for calculation. It is not a sign selected by the underlying reversible equations.
+
+§ 13   COUNTING HISTORIES   /   What if nobody chooses a boundary?
+
+A plus boundary might seem to have put the arrow in by hand. We can discard it and prove a stronger result for a time-symmetric population.
+
+Condition on viability on square tori without a pin. Take any subsequential local weak limit as their sides tend to infinity. Equivalently for the claims below, take a translation-invariant bulk limit formed by averaging the observation origin over growing free boxes. All following spatial averages use expanding squares after this limit. On the tilted graph these are averages in space and elapsed time.
+
+Theorem 7. Spontaneous orientation.
+
+If $\lambda>\sqrt2$, almost surely there is a unique infinite component of actual repairs in this unmarked limit. The densities among all vertices and all edges are at least $m$ and $a m$, respectively. Its sign $S$ is fair. The signed mean current of an individual history converges almost surely to $S$ times the edge fraction of this component.
+
+Step 1. A comparison in the same infinite world
+
+Use Theorem 5 to couple the two finite active graphs with inclusion of the comparison graph in the unmarked graph. This is finite stochastic domination, equivalently the monotone coupling theorem. Pass to a joint subsequential limit by compactness, retaining inclusion on every edge. The two marginals are translation invariant. In the comparison model keep the joint signs and open edges as well.
+
+In either active marginal, the conditional odds of opening an edge given all other edges lie between $\lambda/2$ and $2\lambda$. Indeed adding one edge can change the number of counted components by at most one. The bounds pass first to finite cylinder events and then by conditional expectation to the full exterior. The Burton--Keane uniqueness theorem therefore gives at most one infinite component in each marginal. This uses the unsigned graph. A signed edge can be forbidden by its neighbors.
+
+§ 14   COUNTING HISTORIES   /   How much belongs to the common direction?
+
+Step 2. Count the comparison component
+
+The limiting comparison spins are a zero-field square Ising Gibbs state. By the Aizenman--Higuchi theorem this state is a mixture of the two pure phases. Reversal gives equal weights. The ergodic theorem gives an almost sure spin average of $+m$ or $-m$. Given the spins, open edges between equal signs independently with probability $a$. By the conditional current formula and averaging, the signed edge mean is $+am$ or $-am$ with the same choice. For the latter step the conditional variance about its predicted mean is $O(1/L^2)$ in a square of side $L$, summable over $L$.
+
+Step 3. Finite components cancel
+
+On any given finite component either sign is equally likely, independently of the remaining components. One can see this directly by flipping its sign with its boundary edges closed. For components of diameter at most $r$, two contributions more than $2r+2$ apart have zero product expectation by this symmetry. Their spatial mean has variance $O_r(L^{-2})$ and converges almost surely to zero. Let $r$ grow after taking the spatial limit. By the ergodic theorem the fraction in larger but still finite components tends to zero almost surely. Apply this to edges and vertices, including isolated spins in the comparison model.
+
+Thus a unique infinite comparison component must carry both means. It has vertex density $m$ and edge density $am$. Its inclusion in the unmarked graph and uniqueness there give the claimed lower bounds. The same cancellation leaves the unmarked current entirely on the unique infinite component. Global reversal makes its sign fair. □
+
+Every statement here is compatible with zero mean current in the symmetric ensemble. Its realizations have a nonzero macroscopic current of either sign. No assertion about a particular finite box containing a crossing at a specified time is required.
+
+§ 15   THERMODYNAMICS   /   The exact entropy current
+
+Write $U=(u_e)$ and $Y=(y_e)$ for the two banks on the first cut. On the second cut the right bank contains $U$. Its entropy gain in bits is $\Delta H_R=H(U)-H(Y)$, with the full joint distribution used for each bank.
+
+Theorem 8. An exact identity.
+
+For the unmarked hard service law with free boundaries, or plus boundaries imposed by forbidding incident minus jobs,
+
+    \boxed{ \Delta H_R=\frac{h}{a}\sum_e\E J_e . }
+
+This includes arbitrary finite graphs. In a translation-invariant infinite phase the same equality holds for densities.
+
+Proof. Hold the whole $Y$ word fixed. An edge may carry a nonzero $u$ precisely if neither that edge nor any edge sharing a vertex carries a nonzero $y$. At those eligible positions the $u$ levels are independent with their original law $\mu$. All other positions are zero. Thus $H(U\mid Y)$ is $h$ times the expected number of eligible positions, while $\sum_e\mathbb{P}(u_e\ne0)$ is $a$ times that same number.
+
+Reverse the roles. The same argument applies to $H(Y\mid U)$, removing any boundary positions where a minus job is forbidden. Subtract and use
+
+    H(U)-H(Y)=H(U\mid Y)-H(Y\mid U).
+
+All correlations internal to a bank have been counted. □
+
+What is surprising about the ratio?
+
+A single working contact can carry any of $q-1$ nonzero commands. Counting only those commands misses how much the presence or absence of a job reveals. The information per net active transfer is
+
+    \frac{h}{a}=\log_2(q-1)+\frac{h_2(a)}{a}.
+
+At infinite temperature with three levels this is about 2.377 bits per net transfer, spread over multiple contacts. No three-state symbol contains more than $\log_2 3$ bits.
+
+§ 16   THERMODYNAMICS   /   The same identity in a history with a sign
+
+In the symmetric ensemble both bank entropies agree. For observers inside one phase, which distribution is appropriate?
+
+In Theorem 7 the sign $S$ is determined outside every finite set. Removing finitely many edges from the infinite component leaves at least one infinite piece, all such pieces having the same sign. Thus conditioning on $S=+$ preserves the local Gibbs conditional probabilities. This is an infinite-volume statement. Conditioning a small finite sample on a positive total current would change those probabilities.
+
+Let $W$ be a finite window. Its boundary $B$ consists of the edges of $W$ touching an exterior edge. Given all of $Y$, the variables $U_W$ obey the eligibility rule from Theorem 8. To justify this directly, condition first on all other variables outside $U_W$. The local law for $U_W$ depends only on $Y$, so one can average the other exterior variables away. The reverse law holds as well.
+
+If only $Y_W$ is known, exterior $Y$ can affect $U_W$ through at most one eligibility bit per boundary edge. Hence
+
+    0\le H(U_W\mid Y_W)-H(U_W\mid Y)\le |B|.
+
+Subtract the corresponding reverse inequality. The absolute error in Theorem 8 for the window is at most $|B|$ bits. The error per contact vanishes in a growing square. In the positive phase,
+
+    \boxed{ \frac{\Delta E_R}{|W|}=\varepsilon j,\qquad \lim_{W\uparrow\mathbb Z^2}\frac{\Delta H_R}{|W|}=\frac{h}{a}j \ \ge\ h m . }
+
+Here $j$ is the phase mean per edge, with equal treatment of both lattice directions. The window energy equation uses expectations. For rectangular limits take both dimensions large. One finite-width strip need not stay oriented forever.
+
+This is the entropy of successive blocks of material before and after transit. It is not the derivative of the entropy of an infinite stationary universe.
+
+§ 17   THERMODYNAMICS   /   When does the sum of local entropies grow?
+
+Let $L$ include the pocket $u$, both visible answers and any local program. Let $R$ include the level $y$. These are the same physical arms on both surfaces. Use the whole packet block and the same division on both sides of the exchange. The fine-grained joint entropy is constant by reversibility. Thus
+
+    \Delta[H(L)+H(R)]=\Delta I(L:R).
+
+Entropy changes in units of a positive right-bank gain. The two versions have identical energy currents. The second must keep the transformation available on both sides of the separation.
+
+Theorem 9. Two functions, two balances.
+
+With independent uniform visible payloads and no extra left command, $H(L)$ changes by $-\Delta H_R$. With independent local use required on both arms as in Lemma 1, $H(L)$ is constant and the sum grows by $\Delta H_R$.
+
+Proof. In the first case the visible payloads remain uniform conditionally on both banks. The left level entropy changes from $H(U)$ to $H(Y)$. In the second case $R$ is a function of $L$ at both ends. In the explicit realization $y=b-u$ on each cut. More generally use the local command at a working end and the forced zero at any nonworking end. Therefore $H(L)=H(L,R)$ at both ends. □
+
+The second proof uses classical histories and a right bank consisting only of the specified level. It also holds with classical labels perfectly distinguished in orthogonal left subspaces. Extra correlated material on the right could change this balance.
+
+§ 18   THERMODYNAMICS   /   Where did the low entropy come from?
+
+The same identity that gives the current reveals exactly how much preparation is hidden in the successful histories.
+
+Use relative entropy in bits and let $\mu^M$ be the equilibrium law of a bank of $M$ incoming levels. Put $D_Y=D_2(P_Y\Vert\mu^M)$ and similarly $D_U$. The equilibrium surprisal of a word with $n$ excitations is $M\log_2 w+\beta\varepsilon n/\ln 2$. Hence
+
+    D_Y-D_U=\Delta H_R-\frac{\beta\varepsilon}{\ln 2}\sum_e\E J_e.
+
+Substitute Theorem 8 and $h=\log_2 w+\beta\varepsilon a/\ln 2$.
+
+    \boxed{ D_Y-D_U=\frac{\log_2 w}{a}\sum_e\E J_e . }
+
+For windows in a phase this again has an error of at most the number of boundary edges. The input to the receiving arm is already farther from equilibrium than the output. The positive phase consumes at least $m\log_2 w$ bits of relative entropy per shared contact on that arm. The other phase interchanges their roles.
+
+A three-level population at trace
+
+Quantity in the positive phase | Bound
+
+Fraction of vertices in the infinite component | $\ge 0.95356$
+
+Net transfers per contact | $\ge 0.63570$
+
+Receiving entropy gain per contact | $\ge 1.51136$ bits
+
+Incoming receiving entropy per contact | $\le 0.07361$ bits
+
+Entropy of both banks together | unchanged
+
+The last upper bound uses $H(U)/M\le\log_2 3$. There was no universal direction in the prior. Conditioning has selected histories with an extremely asymmetric distribution of usable material.
+
+§ 19   THERMODYNAMICS   /   The probability of remaining able to work
+
+For the bare equilibrium trial on $M$ edges the basic service probability is exactly $Z_*/w^{2M}$. Without the additional command requirement,
+
+    w^{-M}\le\mathbb{P}(\mathcal V)\le (1-a^2)^M .
+
+The lower bound takes all $y$ levels zero. For the upper bound each edge must avoid having both levels nonzero. The additional independent command requirement for an initially uniform $b$ multiplies the probability by $q^{-M}$.
+
+A sharper bound in the ordered regime
+
+Take a sequence of boxes with plus boundary service. Write $P$ for the original product law and $Q$ for its restriction to the event of probability $p$ with that boundary. Then
+
+    -\log_2 p=D_2(Q\Vert P)\ge D_Y\ge D_Y-D_U.
+
+Theorem 6 and the identity on the preceding page give a limiting inferior exponent of $m\log_2 w$ per edge. This price applies to free boxes as well. From any free successful assignment, erase the active levels touching the boundary. Each fixed exterior of those edges has a sum of allowed weights on them at most $(1+2\lambda)^b$ times the all-idle choice, with $b$ the number of erased edges. The all-idle choice is legal with the plus requirement. The difference in log costs is therefore at most of surface order.
+
+At three levels and trace, the neutral success cost lies between $1.51136$ and $1.58497$ bits per edge asymptotically. The model with an extra independent $b$ pays another $\log_2 3$ bits per edge.
+
+The sign is free. Maintaining the conditions under which the population can choose one is expensive. Treating the selection as ordinary equilibrium relaxation would lose precisely the resource we set out to explain.
+
+§ 20   THERMODYNAMICS   /   Conditioning on a past cannot do this
+
+Proposition 10. A prospective test.
+
+Under the original product law, let $B$ be any positive-probability event determined by packets already encountered, the present stations and any finite number of additional layers. The untouched packets beyond those layers still have their original independent product law. No rule choosing a temporal sign using only $B$ and the inspected levels can predict a nonzero mean current on the untouched tracks.
+
+Proof. Condition on the sigma field of all inspected packet identities and values, with inspection confined to a fixed region. Every far enough packet is independent of this field. Each $J_e$ has mean zero. Multiplying it by a bounded sign determined inside the field keeps the mean zero. For $M$ fresh edges the probability of complete service remains at most $(1-a^2)^M$. □
+
+Thus the existence of one successful population here does not cause the next supply of ordered material. The phase is a law on histories conditioned on sustained operation. If we stop conditioning at a time surface and present ordinary equilibrium material beyond it, the current disappears there.
+
+Which second law has been obtained?
+
+For the double duty the thermodynamic entropy assigned separately to the two banks, in units of $\kb\ln 2$, grows at a strictly positive average rate in the direction of successful work. It is the joint Shannon entropy of each bank summed over two specified regions. The difference from the global entropy is mutual information. There is no universal pointwise monotonicity, no external bath and no general identification of all the transmitted energy with dissipated heat.
+
+The equilibrium path law and its reverse agree. Even after imposing time-neutral service, their relative entropy is zero. This is compatible with a phase-dependent local entropy change. Equating that change with the log odds of a history against its own reverse under the neutral ensemble would give a false result.
+
+§ 21   ROBUSTNESS   /   If a few obligations can fail
+
+For a solvable tolerance experiment return to the comparison population with private work. Give every missed shared endpoint a factor $x$ in the weight of a history, where $0\le x\le1$.
+
+If $B$ is the number of endpoint misses, the factor is $x^B$. This can also mean that every miss must encounter an independently available fallback with probability $x$. No direction is favored. Let $s$ be the end serving each private job. Test each shared job at its own vertex's $s$.
+
+Theorem 11. Soft comparison.
+
+The vertex signs again have the square Ising law with $w$ replaced by
+
+    w_{\rm eff}=\frac{w(1+\lambda x^2)}{(1+\lambda x)^2}.
+
+The signed energy transfer per shared contact, in units of $\varepsilon$, in the positive phase is
+
+    j_x=\left[a-\frac{\lambda x^2}{1+\lambda x^2}\right]m(w_{\rm eff}).
+
+Proof. Equal ends test the same level twice. Their average acceptance is $(1+\lambda x^2)/w$. Opposite ends test two independent levels, giving $[(1+\lambda x)/w]^2$. Take the ratio. At equal ends the tested level is excited with probability $\lambda x^2/(1+\lambda x^2)$, and the untested level with probability $a$. At mixed ends the laws agree with one another. Average over the signs as in Theorem 6. □
+
+Since $w_{\rm eff}$ decreases continuously from $w$ to 1, a nonzero interval of imperfect service retains ordering whenever $w>1+\sqrt2$. This is a statement about a specific softened ensemble. Hard unmarked eligibility, the exact entropy ratio and the threshold for this comparison are different conclusions.
+
+§ 22   ROBUSTNESS   /   How many jobs can be missed?
+
+Left, exact alignment and energy transfer in the hard comparison model. They are lower bounds for the corresponding unmarked ordered quantities. Right, exact alignment with tolerance in the comparison model at trace. The horizontal axis is the factor per miss, not the fraction missed.
+
+Let $r(t)=\lambda t/(1+\lambda t)$ and $c=\E s_v s_z$ for neighbors. The expected fraction of endpoint jobs missed is
+
+    f(x)=\tfrac{1+c}{2}r(x^2)+\tfrac{1-c}{2}r(x).
+
+At the critical point, the established square Ising nearest-neighbor correlation is $1/\sqrt2$. Solve $w_{\rm eff}=1+\sqrt2$ and substitute this value.
+
+Levels at trace | $m$ at $x=0$ | Critical $x$ | Mean misses there
+
+3 | 0.95356 | 0.05933 | 2.150%
+
+4 | 0.98951 | 0.10243 | 6.047%
+
+6 | 0.99826 | 0.12795 | 12.171%
+
+10 | 0.99979 | 0.13215 | 19.548%
+
+The fraction is evaluated in the biased population. It is not a worst-case guarantee for adversarial defects. A sparse line of failures can split a large population. The falloff in the plotted curves is continuous with the Ising exponent $1/8$. It appears steep on a linear axis.
+
+§ 23   ROBUSTNESS   /   Where a population fails to agree
+
+A rigorous disorder interval without private work
+
+In the active graph the upper conditional odds are $2\lambda$. Expose a self-avoiding path of $\ell$ edges. Its probability of being active is at most $[2\lambda/(1+2\lambda)]^\ell$. There are at most $4\cdot3^{\ell-1}$ such paths from a square-lattice vertex. Thus for $\lambda<1/4$, long connections have exponentially decaying probability. Finite components choose signs fairly and their contributions cancel. The condition $\lambda>\sqrt2$ for order is sufficient. We have not determined the exact transition between these regimes.
+
+Duration and width
+
+For one isolated chain, any cut has a strictly positive conditional probability of being idle at finite $\lambda$. For a fixed finite strip, there is likewise a uniform positive lower bound on an entire transverse cut being idle, by exposing finitely many edges. Exposing many disjoint cuts bounds the chance of traversing all of them by a geometric tail. A narrow population can enjoy a long run of agreement, yet lose it eventually.
+
+A change in the job can destroy the phase
+
+Give every endpoint a private independent pair of levels instead of sharing a displacement. With disjoint input variables the conditioned law factorizes over vertices, so distant signs remain uncorrelated. Alternatively let the user wait and read each answer on a separately convenient end. Then the conditioning factorizes over edges. Either change removes the mechanism of Theorem 2 while leaving every individual exchange reversible.
+
+Finally, let a population use opposite physical conventions on a link. The propagation law becomes $\sigma_z=\eta_{vz}\sigma_v$, with $\eta=\pm1$ fixed by the port geometry. A loop of active links requires $\prod\eta=1$. Otherwise at least one link must be idle or fail. A shared convention for what counts as working is a real physical assumption.
+
+§ 24   NUMERICAL TEST   /   How far can finite populations see?
+
+Use a cylinder of circumference $L$, infinite in the other direction. Each vertical edge has three states, minus, idle or plus. For two adjacent vertical rows sum over all horizontal edges compatible at every vertex. Split vertical weights equally between neighboring transfer steps. The resulting symmetric transfer matrix commutes with global sign reversal.
+
+Let $\Lambda_0$ be its positive leading eigenvalue and $|\Lambda_1|$ the greatest absolute eigenvalue in the odd sector. Define $\xi^{-1}=\ln(\Lambda_0/|\Lambda_1|)$. This measures persistence of the slowest odd mode. The implementation contracts a row using small local factors without storing the full dense $3^L$ by $3^L$ matrix.
+
+| Unmarked $\xi/L$ at activity $\lambda$
+
+$L$ | 0.5 | 1 | $\sqrt2$ | 2
+
+3 | 0.3462 | 0.7945 | 1.4651 | 3.0805
+
+4 | 0.2670 | 0.7126 | 1.6262 | 4.6680
+
+6 | 0.1801 | 0.5703 | 1.9379 | 10.6911
+
+8 | 0.1353 | 0.4650 | 2.2844 | 24.7884
+
+10 | 0.1083 | 0.3880 | 2.6940 | 58.3705
+
+For three levels at trace, the width-ten strip has an odd correlation length of roughly 584 rows. A binary contact at trace has roughly 3.88 rows at the same width. This contrast is large despite changing only the alphabet.
+
+Adjacent-width crossings of $\xi/L$ move from $\lambda=1.221667$ at widths 3 and 4 to $1.270908$ at widths 9 and 10. This suggests that the private-work threshold is conservative and that binary trace contacts are disordered in the unmarked model. The extrapolation is unproved. The archive gives the full table and direct small-matrix checks.
+
+§ 25   INDEPENDENT EVIDENCE   /   Can another observer verify the past?
+
+The additional left program and right level can be used without a clock reading the moment of the collision. At the working end the two disjoint laboratories can each apply $X^d$. If a known probe is supplied, either can determine $d$ exactly. For the right side this is the literal output word. For the left it follows from the action lemma. The data can be used again, subject to physical access to the separated materials.
+
+What can be inferred from a single cut?
+
+In the two-command realization, at any observed cut $y=b-u$. Under the involution the other surface has $u'=y$ and $z_i'=z_i+u-y$. Thus one side with $u,b,z_i$ reconstructs the actual alternate answer without a stored copy of $z_i'$. A right observer who knows it has the working end can infer the former shift $d=y$ and whether a real correction occurred. With neither a working-end promise nor the left variables, a zero right word is ambiguous. The two observers' abilities are different.
+
+A consistency check uses equality of the two command responses at a proposed working end. At equilibrium without service, independent $b,y$ would agree with probability $1/q$ on a given edge and $q^{-k}$ on $k$ specified disjoint edges. This is a false-acceptance probability for that prior. A posterior probability of a particular origin additionally needs prior odds and likelihoods for competing histories.
+
+These records can certify a relationship that the next action needs. The dynamics has a reverse and permits repeated encounters. The same evidence cannot establish a unique cosmic beginning, the age of the record or the absence of earlier cycles.
+
+The calculation connects back to the original distinction between reliably orienting oneself and recognizing a specified past. Even a large cluster of reliable commands only establishes what its actual engagement with the world tests.
+
+§ 26   CROSS-CHECKS   /   If the contact is a handoff instead
+
+The common displacement is only one way to link two duties. In the alternate construction each endpoint owes the other an independent $h$-bit answer and must remain able to show which question it had to answer. All the words at a vertex must fit simultaneously. The two surfaces must present the vertex's own words on one end and all the corresponding replies on the other.
+
+The capacity obstruction
+
+Fix proposed signs on the vertices. On every mismatched edge the same word appears twice at the first surface. Its independent partner is missing there and has to appear twice at the second. A fixed transport that can see only the words present on the first surface must guess the missing ones. Given that surface's prescribed words, the others are independent uniform. Even a normalized quantum transition kernel using those words has mean success at most
+
+    2^{-h|\partial s|}.
+
+This is relative to already presenting the required first surface. At trace there is a separate constant cost for that presentation. A swap achieves the bound because the missing word must equal the duplicated word. The full calculation, including access to side information, is in Alignment.md.
+
+Relation to the main model
+
+A handoff with unequal tags fixes a common local direction. Equal tags allow either. Summing over actual histories without input signs gives the same unmarked component count with $\lambda=2^h-1$. This mechanism uses independent questions and full ports. The common displacement example uses a single shared mode with distinct visible payloads.
+
+The difference matters. With extra side information or a weaker decoding requirement the handoff penalty can vanish. And the handoff alone carries no specified energy. It independently tests the inference of common direction, leaving the thermodynamic part to the contact model.
+
+§ 27   CROSS-CHECKS   /   Can a coherent observer uncompute the act?
+
+In the earlier return construction a temporary distinction could circulate through an entire array and be erased coherently once a single repair finished. A separate customer's unknown data can change this accounting.
+
+Let $\Omega$ be an entire processor with purification $F$, and let the independent customer input have purification $B$. In this section $Y$ denotes a command, not a rail. In the auxiliary classical-quantum state that labels program sectors by $Y$, write $D'$ for the acted-on customer. Then
+
+    \Delta S(\Omega)=I(Y:D'B\mid F).
+
+Indeed the orthogonal residual subspaces from Lemma 1 make the exterior marginal a mixture over commands. The acted-on customer with its reference is conditionally pure and independent of $F$ given the command. Take entropies of the two complementary systems. If the alternatives on $D'B$ are orthogonal the gain is exactly $H(Y\mid F)$.
+
+How much has to come back?
+
+For a uniform orbit of binary physical representatives, let the command depend on $r$ independent binary phases in the conjugate basis. Fully distinguishing these commands dephases the orbit in those directions. The best success in reconstructing the old representative inside is $2^{-r}$. After at most $b$ qubits return, it is bounded by
+
+    P_{\rm old}\le\min(1,2^{2b-r}).
+
+Each returned system of dimension $D$ can improve guessing probability at most $D^2$ times, by $\rho_{AB}\le D \rho_A\otimes I_B$ and the partial trace of the decoding measurement. The paired Bell encoding in Actions.md attains the bound for a specified family.
+
+An old logical answer can survive even when its physical representative is lost. This cost applies only if a later job needs that representative. A returning customer can also undo the original interaction exactly.
+
+§ 28   CROSS-CHECKS   /   Can an autonomous collision supply the faults?
+
+The continuous-time test uses a different initial ensemble. Set $\hbar=1$. Take two kinds of particles on a line, initially sorted on opposite sides, with neutral internal levels. A nearest-neighbor hopping term of strength $J$ exchanges unlike particles. Its real contact at the interface also interchanges
+
+    \ket{0,0} \text{and} (\ket{+,-}+\ket{-,+})/\sqrt2 .
+
+An actuator temporarily holds the particle charge at a matching station, displacing an unknown client. Release must restore the pocket to zero and undo that displacement. The available charge sectors force the released particle to carry the sign. The reverse exchange reloads the actuator.
+
+A spatial entropy formula
+
+Let $n_x$ count particles that have crossed a fixed cut into the other material, net of reverse moves. Order is preserved within each species. In the sector $n_x=n$, controlled rearrangements on the two sides reveal $n$ independent entangled pairs across the cut. All other pairs are internal to one side. The spatial entropy for initially pure product clients is exactly
+
+    S_x(t)=S^{\rm hop}_x(t)+\E n_x(t).
+
+The free hopping term is sublinear and the crossing count has asymptotic rate $2J/\pi$ per unit $|t|$. The derivation and finite-chain tests are in Motion.md. The infinite line limit precedes the long duration limit.
+
+One defect can visit many stations. Counting every use of its sign as a new bit would overstate the entropy. Here the sign is created at the collision, transported by compulsory repairs and removable by exact reunion.
+
+This example has no bare-energy current on the stated initial sector. It has continuous autonomous entanglement growth and a prepared interface. It is a separate control, not a continuous-time implementation of the unmarked phase.
+
+§ 29   CROSS-CHECKS   /   Agreement without an absolute direction
+
+For the moving interface, distinct disjoint release bonds have commuting current operators. In either of the two evolved states at conjugate durations, take a group of $n$ separated stations well inside the moving region. At sufficiently late times the probability that the sign of their summed current is wrong or zero satisfies
+
+    P_{\rm error}\le \exp(-0.042 n).
+
+The supplement proves this by a determinant estimate for the occupied free orbitals. Grouping a number of stations proportional to $\ln(2+J|t|)$ and taking a union bound gives simultaneous agreement of order $J|t|/\ln(2+J|t|)$ groups with probability tending to one. The signs use a specified convention for outward release. Pairwise sign products are time even. A joint readout of these commuting observables is an experimental test, not a detector built into the mechanics.
+
+Three ways the calculation could mislead
+
+Counting the wrong resource. Teleporting an answer into a correlation can preserve global reversibility while making it unusable at a deadline. Only the loss experienced across the actual access boundary is relevant.
+
+Calling every entropy gain heat. Degenerate levels can carry distinctions. Two motions can have exactly the same energy currents and different changes of mutual information. The figures on the entropy balance page show that separation explicitly.
+
+Combining incompatible premises. The chain starts with ordered matter. The square population starts with a stationary prior and further conditions on a time-extended event. The coherent processor uses independent customers. A proof with all three conclusions for a single autonomously generated population is still missing.
+
+The common thread is the constraint on what has to remain locally usable after a separation. The source and lifetime of that constraint must be specified in each model.
+
+§ 30   RESEARCH OUTLOOK   /   The next experiment should risk failure
+
+Can an already operating population make the conditions for its continuation more likely, even when no future service is selected?
+
+A decisive test would prepare a finite seed region by conditioning only on its past work. Everything outside would be drawn from a specified stationary ensemble. No trial would be discarded because the next generation failed. Score the number of descendants that can recover old obligations, the signed currents over growing windows and the surviving mutual information between separated parts.
+
+A concrete obstruction
+
+In a finite system with stationary prior $P$, conditioning on a seed event of probability $p$ supplies exactly $-\log_2 p$ bits of relative entropy. Under an invertible $P$-preserving evolution that budget is constant. If an event $B$ has unconditioned probability at most $2^{-\gamma M}$, then
+
+    \mathbb{P}(B\mid\text{seed})\le \min(1,2^{-\gamma M}/p).
+
+This elementary bound already rules out explaining indefinite success on a specified exponentially costly support by a fixed finite seed alone.
+
+A possible escape that can be tested
+
+Allow different descendants to occupy different successful subsets. Count distinct accessible subsets, not histories renamed by a permutation. If there are at most $2^{\alpha M}$ possible supports and each costs at least $\gamma M$ bits, the same union bound gives decay for $\alpha<\gamma$. Above that threshold the overlaps decide the problem. A successful construction must pay for locating and using an appropriate support while retaining the obligations.
+
+The question becomes whether adaptable populations can physically move the boundary of what must be kept alive fast enough. A viable answer would explain the prevalence of useful histories. A phase transition in a conditioned ensemble alone cannot do that.
+
+§ 31   UNSELECTED HISTORIES   /   Trying the escape in equilibrium
+
+Give each link several independent contacts. Allow a population to use whichever ones already work. Keep every equilibrium trial. What becomes possible?
+
+For a fixed direction, a single real repair is available with probability $p=a(1-a)$. For the additional two-command duty with independent $b$ the probability is $p=a(1-a)/q$. A link with $n$ parallel candidates admits at least one such repair with probability
+
+    p_n=1-(1-p)^n .
+
+Each direction separately gives independent bond percolation on the square lattice. The two graphs are correlated with one another.
+
+Theorem 12. Both directions or neither.
+
+By the Harris--Kesten threshold, if $p_n>1/2$ then both directions have an infinite connected network of available work almost surely. For $p_n\le1/2$ neither does. Take the intersection of the two probability-one statements. No independence between the two directions is needed.
+
+Three levels at trace | $n$ | $p_n$ | Infinite networks
+
+Visible answer only | 2 | 0.395062 | Neither
+
+| 3 | 0.529492 | Both
+
+Independent commands | 9 | 0.499751 | Neither
+
+| 10 | 0.536807 | Both
+
+This is an existence calculation for variable supports. In a contact that admits real work in one direction, that same lane cannot admit it in reverse. Two directions on the same link necessarily use different lanes. They can share vertices here because we have imposed no exclusion between groups at a vertex and no requirement to cover every job.
+
+This result does not build a local selector, preserve a predetermined list of clients or show that the connected routes are directed causal paths. The new freedom removes a rare-event cost and also removes the uniqueness of the shared direction.
+
+§ 32   UNSELECTED HISTORIES   /   Why a unique future cannot be read off the stock
+
+Proposition 13. An ergodicity obstruction.
+
+Suppose the whole ensemble of histories is translation ergodic and invariant under time reversal $\Theta$. There is no measurable sign $S$ that is almost surely defined, unchanged by translations, and satisfies $S(\Theta\omega)=-S(\omega)$.
+
+Proof. The event $S=+$ is translation invariant, so it has probability zero or one. Reversal makes it exactly one half. □
+
+The unselected independent tracks meet these hypotheses. For example, an origin-independent rule that identified exactly one population-wide oriented network almost surely would furnish the forbidden sign. Local rules that depend on a distinguished seed need not be translation invariant. They face the separate issue of communicating the seed's choice.
+
+The conditioned population of Theorem 7 evades this argument in a precise way. Its symmetric infinite law has a translation-invariant random sign. It is therefore not ergodic. The two opposite choices of sign are distinct sectors of the law. A finite population with a fair distribution has no contradiction to resolve.
+
+Numerical stress test
+
+In 240 independent $128\times128$ squares with three candidate contacts per link and no second command duty, 239 exhibited left-to-right crossings of both signs. With ten candidates and both duties, all 240 did. Nine candidates with both duties still produced 67 double crossings. This last case sits just below the infinite threshold. The finite pictures can look convincing even there.
+
+An equilibrium world can contain connected opportunities to do real work in either direction. A single future for an entire population requires some additional relationship between which opportunities its members must use.
+
+§ 33   VERIFICATION   /   What was checked
+
+Against physical variables
+
+The program phase.py constructs the contact matrices at $q=2,3,4$, checks exponentiation with nonzero bare energies and enumerates the actual level pairs on three finite graphs at two temperatures with and without a boundary pin. It verifies component multiplicities, free signed correlations, the conditional entropy identity, the two-bank reconstruction and 384 soft sign cases.
+
+On a four-edge cycle at infinite temperature and $q=3$, precisely 177 of 6,561 assignments of the two rails are viable. With a single vertex required to allow plus, 97 remain. In that conditional four-edge experiment the net mean transfer is $2.103093$ and the receiving entropy gain is $4.999985$ bits for the whole cycle. With no pin both signed means vanish.
+
+Against dynamics and alternative models
+
+The tape test checks 99 combinations of width and duration for inversion, conserved quantities, local availability of both cuts and reversal of the observed flux. The transfer calculation compares 16 small dense matrices and 32 extremal eigenvalues against its compressed implementation. The optional-support experiment uses 2,880 finite squares. The supplements test actual quantum contact sectors, reduced-state spectra, action information and handoff counts. The browser checks exercise the two offline labs.
+
+Proof status
+
+The two Lean files check finite algebra, uniqueness of compatible edge signs, elementary count inequalities, deterministic handoff and propagation along paths. They do not certify the phase, entropy, quantum or limiting arguments. Those are mathematical drafts. Numerical agreement can expose errors but cannot prove the infinite results.
+
+Program lineage
+
+This continues When the First Repair Finishes, especially its final question on spatially distinct interventions. The earlier return square and the new service graph are physically different models.
+
+§ 34   REFERENCES   /   Sources and reproducibility
+
+Statistical mechanics
+
+C. N. Yang, The Spontaneous Magnetization of a Two-Dimensional Ising Model (1952). B. M. McCoy, Ising model, exact results. The critical coupling and magnetization are imported results.
+
+L. Coquille and Y. Velenik, A Finite-Volume Version of Aizenman--Higuchi Theorem for the 2d Ising Model. Used for the classification of the comparison spin limit only. C. Hongler and S. Smirnov, The energy density in the planar Ising model, for the critical nearest-neighbor value.
+
+G. Grimmett, Uniqueness and multiplicity of infinite clusters. B. Bollobás and O. Riordan, A short proof of the Harris--Kesten Theorem. These supply the finite-energy uniqueness theorem and independent square bond threshold.
+
+R. G. Edwards and A. D. Sokal, Generalization of the Fortuin--Kasteleyn--Swendsen--Wang representation and Monte Carlo algorithm. For background on exclusion gases see H.-O. Georgii and V. Zagrebnov, Entropy-driven phase transitions in multitype lattice gas models.
+
+Information and trajectories
+
+M. A. Nielsen and I. L. Chuang, Programmable quantum gate arrays. R. L. Jack and J. P. Garrahan, Metastable states and space-time phase transitions in a spin-glass model, for context on statistical ensembles of histories.
+
+Replication
+
+The archive contains the complete manuscript source, figure generator, two offline labs, two Lean files, three technical supplements and deterministic checks. See README.md. This report claims a model-specific derivation and makes no claim of historical priority.
+
+Reversal symmetry allows a shared arrow. In this model a connected population selects one through the simultaneous demands of its own work. Why nature supplies a population able to keep making those demands remains open.

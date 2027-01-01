@@ -1,0 +1,503 @@
+When Repair Falls Behind
+System Theory   /   Research draft
+Source paper   When_Repair_Falls_Behind.pdf
+
+Can a reversible world force its observers to send entropy away? Yes, if they must keep serving while new distinctions arrive faster than their old records can accommodate them.
+
+A possible trace. A primary mismatch opens three more contacts. One internal port reorganizes one old archive per encounter. The other active contacts use exterior archives. A colored cell marks a write opportunity even when the written value is zero.
+
+A current with a physical cause
+
+The damage and the response are two parts of one fixed interaction. In the simplest implementation there are 1.25 actual corrections per encounter on average. The outside receives 1.5 bits of new information given the repair receipts. A reader who sees only the outside finds 2.217 bits. The difference measures information about when the heavy work occurred.
+
+A limit on hiding the bursts
+
+With $b$ bits of working memory the smallest exterior entropy rate is $1.5+\Theta((b+1)^{-2})$. This order survives coherent quantum processing. A time-independent exchange Hamiltonian carries the same workload past a stationary observer.
+
+No universal sign follows. The system needs incoming matter, prior organization and a specified obligation. All transitions have inverses. In a closed finite realization, the current cannot continue forever.
+
+§ 1   QUESTION   /   What can actually be forced?
+
+A damaged observer might fail outright. An entropy current is forced only if a working response exists and something about the encounter cannot fit inside it.
+
+The distinction between two rates
+
+A population that can complete one indispensable physical operation per tick cannot survive two such obligations per tick merely by acquiring a larger waste bin. We give the station enough gates to correct all damaged clients. The slower operation is reorganizing its own past while keeping that past independently readable.
+
+In the preceding study, The Shape of a Shared Past, the internal network could take many steps to rebuild. The entropy calculation allowed a global choice of the destination network. Here a single binary connection limits how much a nearby population can put into its old records per encounter. The remainder must reach a different population or the service fails.
+
+Three claims and their scope
+
+A necessary flow. We prove a lower bound for every reversible processor with the stated input law, output duties and physical ports. A no-return condition on the working interval comes from finite propagation on outgoing wires.
+
+A realization. A finite reversible port graph performs the work. A second realization uses a real, static, nearest-neighbor Hamiltonian. Both generate their own sequences of mismatches from the matter encountered. Neither is given a schedule of which clients must fail.
+
+A limitation. Supplying a well organized population and distinct incoming streams picks a special ensemble. Revealing the role of that ensemble is essential to understanding the result.
+
+Read pages 3–8 for the local construction, 9–13 for the memory law, and 14–19 for the autonomous dynamics. The final sections test alternative explanations and the limits of the result.
+
+§ 2   LOCAL RULE   /   The observer is a pair of responses
+
+Begin with four pairs of clients. A pair owes the same answer $F$ to two separately callable users. Their stored bits are $P=Q=F$.
+
+How the collision produces a fault
+
+On each active lane two physical inputs $x,y$ arrive. They successively toggle the live client $P$ when their bits are one. Then the contact transfers the original parity out of the first incoming position.
+
+    P\gets P⊕ x, P\gets P⊕ y, x\gets x⊕ y⊕ P⊕ Q .
+
+For an initially agreeing pair the result is $(F⊕ D,F,0,y)$, with $D=x_{\rm in}⊕ y$. The client itself now carries a possible error. The guard $Q$ still holds the inherited answer. The controls have become a zero and an independent bit. Every operation is reversible, including off this sector.
+
+How a burst starts
+
+The primary pair always interacts. Its actual comparison $P⊕ Q$ at this intermediate stage controls the same collision on three other pairs. They bypass it if the primary agrees. The original number three is a chosen, finite coordination number. The interaction creates the activation pattern.
+
+How soon the response is due
+
+The outgoing cells separate onto dedicated lines at the fastest signal speed of the discrete model. A later correction from the station cannot catch them. The station owes the next user a restored answer and each departing side a usable report. The last common contact is therefore the last place to complete the transaction without extra links.
+
+This is a deadline relative to separation. The requirement that the departing users receive the answers is supplied. No particular reading time in seconds, cosmological direction or statistical law of failures is encoded in the comparison.
+
+§ 3   LOCAL RULE   /   One more fact in the same four cells
+
+The population has a store of old records. Each tile contains $(a,a,b,b)$, with two ways to read each of the inherited facts $a,b$.
+
+In this example $a=1$ and $b=0$. Only the middle two physical cells change. Both halves now independently give the newly stored bit $z=1$ by parity.
+
+The reversible contact
+
+Take a port bit $z$ and a tile $(a,l,r,b)$. Compute $\delta=z⊕ a⊕ l$ and toggle $z,l,r$ by $\delta$. The value of $\delta$ is unchanged by the operation. Applying it twice gives the identity. In the intended sector,
+
+    (z ; a,a,b,b)\longleftrightarrow (0 ; a,a⊕ z,b⊕ z,b).
+
+The first and last cells retain their answers. The other three cells together give the same answer as the excluded endpoint. Cutting the path at its center yields two separate readings of $z$.
+
+Why one extra bit is the limit
+
+Suppose $a,b$ are independent fair bits and even just $a$ must be reconstructed from two disjoint parts of the tile. The two parts have mutual information at least one bit. Their union, completed by the unused sites, has entropy at most three. Preserving both old answers leaves at most one additional bit of conditional entropy. This gate reaches that bound.
+
+The tile spends a relation. For fair old labels each physical bit looks random before and after. The entropy of the four cells together can rise from two bits to three.
+
+§ 4   LOCAL RULE   /   The record measures a physical correction
+
+Separate the work from its evidence
+
+At the damaged cut the inputs are $(p,q,0,y)$ on an active lane. Transfer $y$ into a tile as on page 4. The returned zero supplies the second temporary position. Let the two positions be $u,v$. The station now performs
+
+    \begin{array}{rl} \text{first taps} &u\gets u⊕ p, v\gets v⊕ p,\\ \text{correction} &p\gets p⊕ u⊕ q,\\ \text{last taps} &u\gets u⊕ p, v\gets v⊕ p . \end{array}
+
+Each tap observes the same physical line before and after it moves. The whole gate is an involution. With the two available zeros, $p$ returns to $q$ and each report equals the actual change $p_{\rm before}⊕ p_{\rm after}$. Insert an additional test flip immediately before the last taps and both reports change. They would register a blocked correction too.
+
+What the two readers know
+
+The responses leave on distinct wires. Each reader can identify the intervening change without touching the other wire. To distinguish an inactive secondary from an active one, give each side its own primary report. A quiet frame leaves all six secondary inputs unchanged. The reports of the primary supply the activation bit on each side.
+
+These witnesses share a cause. Agreement can verify the transaction under the given gates. It cannot rule out a world prepared with counterfeit records, a common defective tap, or an unknown failure before the designated contact.
+
+No forgotten branch
+
+From the two receipts and the tile's new parity, one recovers $y$ and $x=D⊕ y$. The old facts remain. The entire frame can be reconstructed. There is no need for the receipts to encode every detail of how the disturbance was made.
+
+§ 5   BALANCE   /   More damage than the archive can absorb
+
+Let the eight incoming controls in each frame be independent fair bits. This is one initial distribution over the whole stream. No coin is tossed by the law of motion.
+
+Proposition 1. The mean number of actual corrections is $5/4$ per encounter. The mean number of residual bits after specifying all protected outputs is $5/2$. These are different loads.
+
+Proof. With probability $1/2$ the primary is quiet. There is one active contact and no correction. With probability $1/2$ it needs correction. It then activates three other contacts, each needing correction with probability $1/2$. The unconditional mean is $(1+3/2)/2=5/4$.
+
+For an active lane the change of coordinates $(x,y)\leftrightarrow(D,y)$ is bijective. The two reported copies of $D$ leave one fair bit unresolved. An inactive pair returns unchanged, leaving no ambiguity. The mean residual count is $(1+4)/2=5/2$. □
+
+The conservation equation
+
+The four protected response pairs jointly have entropy
+
+    H(C)=1+\tfrac12\cdot6+\tfrac12\cdot3=5.5 .
+
+The first bit gives the primary result. A quiet frame carries six untouched bits. A burst carries three further corrections. The other $8-5.5=2.5$ bits still exist, even if the outside only observes the occurrence of a repair.
+
+A fair comparison
+
+Give the station one binary port into its own old archives and three into another population's archives. One use per port is physically possible per tick. The two populations have the same kind of four-cell tiles. Their separation and access paths define the boundary being tested.
+
+The law of the damage can be held fixed while the assignment of the absorbing records changes. Reclassifying or expanding the interior changes what crosses its boundary.
+
+§ 6   BALANCE   /   A necessary entropy current
+
+Theorem 2. Let $T$ be the number of encounters, $V^T$ the discretionary interior output and $Y^T$ the exterior payload. Allow a processor with $b$ bits of persistent state. Assume no other expressive degrees of freedom beyond these and the prescribed responses. Then
+
+    \boxed{ H(Y^T\mid C^T)\ \ge\ \tfrac32 T-b . }
+
+All statements may condition on the independent initial old records. On the exterior the new payload and original records determine the new tiles and vice versa.
+
+Proof. Let $S$ count the primary mismatches. Once the response word is fixed there are exactly $2^{T+3S}$ equally probable possible input frames taken together. Reversibility makes them distinguishable at exit. Even knowing the exterior, the interior output and final state can distinguish at most $2^{T+b}$ possibilities. Average $3S-b$ over $S$. □
+
+What happens if the exit closes?
+
+With $d$ external bits available over the whole service window the probability of success on every frame satisfies
+
+    \mathbb{P}(\text{all succeed})\le \E\min(1,2^{d+b-3S}),\qquad S\sim{\rm Binomial}(T,1/2).
+
+For a fixed initial state and no hidden output this follows by the same count within each class of prescribed responses. It even allows a processor that knows the input in advance. At zero exterior and zero additional memory this gives exactly $(9/16)^T$ as the counting ceiling. The successful inputs with all active secondary residuals zero attain it by a reversible partial mapping. A separate fixed sector can distinguish failure.
+
+The choice imposed by the boundary
+
+At $T=32$ that ceiling is about $10^{-8}$. With all four ports available internally, direct insertion into the four old archives works on every input and nothing need cross outside. The binary internal connection, together with the obligations and source ensemble, is doing real work.
+
+§ 7   BALANCE   /   What a reader of the exterior learns
+
+The least exposed information in an unbuffered station is strictly greater than the average number of bits it must move.
+
+The direct gate emits 000 when quiet. In a burst it emits three independent bits, which can also happen to be 000. No extra marker announces the event.
+
+Proposition 3. With no additional working memory the exact minimum marginal entropy of the exterior is
+
+    H(Y)=4-\tfrac9{16}\log 9=2.216917\ldots
+
+bits per encounter. The protected words explain $0.716917\ldots$ bits of it.
+
+Proof. Conditional on any protected burst word, 16 equally likely input possibilities must fit into two interior times eight exterior states. Every state is used once. The exterior is uniform. The quiet law minimizing the entropy of the equal mixture is a point mass by concavity. The gate above achieves this. Thus the eight probabilities are $9/16$ and seven copies of $1/16$. The conditional entropy is $3/2$. □
+
+Where the difference appears
+
+In the direct gate the interior residual is independently fair. Including the exterior, the joint entropy balance is
+
+    5.5+1+2.216917\ldots-0.716917\ldots=8 .
+
+The last subtraction removes the shared information. A nonzero exterior value reveals a burst even to a reader completely cut off from the station.
+
+§ 8   MEMORY   /   Can a finite memory hide every burst?
+
+A buffer can spread the work of a single violent encounter over quiet ones. It cannot smooth the fluctuations of every time interval.
+
+Theorem 4. Let $J_b$ be the infimum of the long-run marginal entropy rate of the exterior stream over causal reversible processors with at most $2^b$ internal states and the ports of page 6. There are absolute positive constants such that
+
+    \boxed{\frac32+\frac{1}{4096(b+1)^2} \ \le\ J_b\ \le\ \frac32+\frac{C_*}{(b+1)^2}.}
+
+The same bounds hold with $b$ qubits, coherent processing and the von Neumann entropy rate. Protected answers must be exact classical outputs with no hidden multiplicity. There is no uncharged side memory, shared input purification or returning tape.
+
+Why the exponent is two
+
+In $n$ independent encounters the number of bursts has standard deviation $\sqrt n/2$. The number of additional unresolved bits has three times this fluctuation. A $b$-bit buffer cannot conceal the difference between typical heavy and light windows once $n$ is a sufficiently large multiple of $(b+1)^2$.
+
+The nontrivial point is that the observer can choose what to send inside, use part of the interior as a delay, or correlate successive outside messages. Each interval still costs a constant additional amount. An alternative reversible coding table attains the same inverse-square order. The next four pages give the argument. The complete estimates are in FiniteMemory.md.
+
+The exponent concerns the number of working bits. The gate implementing the upper bound may grow with that number. We have no uniform bound on the elementary circuit depth needed to implement every such table.
+
+§ 9   MEMORY   /   Two ways to pay for a heavy interval
+
+Window identity
+
+Take a block of $n=64(b+1)^2$ encounters. Write $C,V,Y$ for the words in this block, $M,M'$ for entering and leaving state, and $R$ for the earlier exterior and protected words. Put $K=3S$ within the block. By invertibility and independence of fresh inputs,
+
+    \begin{aligned} H(Y\mid R)={}&\E K +H(M\mid R)-H(M'\mid R,C,Y)\\ &+\E L(R,C)+I(Y;C\mid R),\\ L(r,c)={}& n-H(V\mid M',Y,R=r,C=c)\ge0. \end{aligned}
+
+The state terms cancel between adjacent blocks. The left sides sum to at most the total exterior entropy, by conditioning. The excess terms quantify unused interior capacity and information about the visible history.
+
+Why one of them must be positive
+
+At fixed history and context $c$, every output $y$ has probability at most $2^{b-K(c)}$ by counting preimages. Also the output entropy is at most $K(c)+b+L(r,c)$.
+
+Low and high windows with $S$ respectively below and above its mean by at least $\sqrt n/4$ each have probability at least $3/32$. This follows from the second and fourth moments of $2S-n$. Their $K$ values differ by at least $12(b+1)$.
+
+If the average unused capacity is small, a large fraction of low windows has $L\le1$. For each of these the entropy upper bound concentrates most mass on a set too small to carry much high-window probability. The resulting total variation distance is at least $1/2$. Pinsker's inequality then forces information about the window type to appear outside.
+
+Section 3 of the supplement gives the sets, tail bounds and constants. The two excess terms together contribute at least $1/64$ bit per block, yielding the lower bound on page 9.
+
+§ 10   MEMORY   /   Even a coherent controller pays
+
+Could a quantum memory hide the heavy windows in entanglement with everything it has already emitted?
+
+Keep the emitted quantum state
+
+Condition on earlier classical protected words. Let $R$ now denote the quantum exterior prefix. It can be entangled with the memory. Each fresh visible context $C$ is independent of $MR$ before the encounter. Conditional on $C=c$, the remaining input is maximally mixed on $2^{n+K(c)}$ dimensions.
+
+The window identity on page 10 holds with conditional von Neumann entropy, by isometry and the chain rule. The term $n-S(V\mid M'YR,c)$ is still nonnegative. The information term is at least $I(Y;C)$, because $I(Y;C\mid R)=I(YR;C)$ here. No measurement of the past prefix is needed.
+
+Compare the two output density matrices
+
+Trace out the prefix first. Isometry preserves the input upper bound on eigenvalues. Tracing over $n$ interior output qubits and $b$ memory qubits gives
+
+    \|\rho_Y^{c}\|_\infty\le2^{b-K(c)},\qquad S(\rho_Y^{c})\le K(c)+2b+L .
+
+The extra $b$ in the second bound is important. The leaving memory may have negative entropy conditional on the exterior. The comparison in the previous proof has enough slack for this extra term.
+
+Choose the spectral projector on the larger eigenvalues of the low-load state. Its rank limits how much of the high-load state can lie in that subspace. The states have trace distance at least $1/2$ on the same good classes. The quantum Pinsker inequality gives the same lower constant.
+
+The input uncertainty here is classical, and the obligation is to output exact records. Allowing arbitrary coherent processing does not remove the bound. An initially shared entangled resource would need to enter the account.
+
+§ 11   MEMORY   /   How a reversible station smooths the flow
+
+The fixed table
+
+Send the primary residual straight to the internal tile. The remaining payload is a uniform integer $z$ with $k=0$ or $3$ bits. The inverse knows $k$ from the primary receipt. Choose a reference distribution $q$ on the eight exterior letters with entropy $\mu=1.5$, one heavy letter and seven equal light ones. Put $\ell_y=-\log q_y$.
+
+Rank the $8\cdot2^b$ pairs of next memory $m'$ and letter $y$ by increasing $\ell_y+V(m')$, with deterministic tie breaks. At state $m=1,\ldots,2^b$, choose the pair of rank
+
+    2^k(m-1)+z+1.
+
+Given $k$, the rank reconstructs $m,z$. For quiet inputs only a subset of ranks is used. Complete the permutation on the unused wire patterns.
+
+How to choose the cost of a state
+
+It is sufficient to find $V$ satisfying
+
+    \E[\ell_Y+V(m')\mid m]\le V(m)+\mu+O(b^{-2})
+
+at every state. The potentials telescope. The expected sum of the $\ell$'s bounds the joint entropy by the product-reference inequality.
+
+Write $V(m)=v(\log m)$. For a local slope $s$ the expected sorted cost increment in the continuous approximation is
+
+    f(s)=s\mu-s\log\sum_y 2^{-\ell_y/s}.
+
+It peaks at $s=1$ with negative second derivative. This leaves a quadratic allowance for gently changing slope. The construction increases the slope from $1/4$ to $4$ across the available log ranks, most slowly near one. It keeps the penalty from both ends of the finite memory under control.
+
+The existence proof in Section 4 of FiniteMemory.md handles integer rounding, both endpoints and curvature. The table is fixed before service. Its implementation needs neither a running estimate of the distribution nor stored future arrivals.
+
+§ 12   MEMORY   /   Bounds a finite machine can certify
+
+Achievable upper bounds for the marginal exterior rate. Each point uses the better of the direct unbuffered gate and the indicated size of sorted table. The dashed line marks the raw unresolved load. The curve is not a fit to the asymptotic theorem.
+
+Working bits | Possible states | Rate ceiling in bits per encounter
+
+0 | 1 | 2.216918
+
+4 | 16 | 1.984248
+
+8 | 256 | 1.756884
+
+12 | 4,096 | 1.663141
+
+14 | 16,384 | 1.634592
+
+How to verify a point
+
+The code iterates a proposed potential and sorts the eight possible output costs at every state. It then checks the mean increment inequality at all states, using integer arithmetic and a rational upper bound on the Kraft sum. Whatever the performance of the iteration, the final inequality itself certifies the rate ceiling.
+
+The calculation is deliberately conservative. At 14 bits, for example, the largest certified drift before normalization is $1.634591051875$. A better choice of reference or table could lower it. We make no claim that this particular finite table is optimal.
+
+A separate group of numerical tests checks the quantum identities on 49 small windows. These computations test individual steps. The proof of the order of the excess is analytic.
+
+§ 13   AUTONOMY   /   Close the graph and reverse every step
+
+So far the equations specify a transaction. We also need a world that produces a sequence of them without a person supplying inputs one at a time.
+
+Two involutions
+
+Each vertex stores one slot per incident edge. An edge exchange $E$ simultaneously swaps the two endpoint slots on every edge. A scattering $S$ acts independently at each vertex. The complete discrete law is $U=ES$.
+
+On a wire, $S$ exchanges its two ports. At the reflecting tip it is the identity. At the service vertex, a full set of arriving packets and vacant response ports triggers the four-lane permutation. The outputs fill the response ports. The opposite pattern applies the inverse. Other occupancy patterns are fixed. The occupied and vacant patterns are physical states.
+
+Four neighboring vertices each operate on one tile stream and one binary shuttle. The involution of page 4 places the previous shuttle's content in the arriving tile and sends its recovered zero back. One is connected to the internal library, three to exterior libraries. A constant number of initial shuttle zeros are included.
+
+A physical time reversal
+
+The local scattering is an involution even on unused states, as is edge exchange. Thus
+
+    S U S=U^{-1}.
+
+Put all raw arrivals, old records and vacancies on their wires initially. During the forward window one packet per wire reaches the service vertex per tick. Only earlier emissions can appear at the distant ends. Encounters eventually cease or change when the reflected matter returns.
+
+The replay checks all $2^{20}$ words of the central permutation, including invalid preparations, then follows a closed graph through 256 ticks with 637 active contacts. It reverses the whole graph and compares every register with its initial value. No incoming slot is reset during the run.
+
+§ 14   CONTINUOUS TIME   /   One time-independent interaction
+
+Now remove the tick. Put a stationary observer at a marked site of a one-dimensional chain. Matter can cross it in either direction, including in coherent superposition.
+
+Local degrees of freedom
+
+An $A$ carrier has four incoming bit pairs, later used for its receipts. A $B$ carrier has four old tiles, one assigned to the observer and three to the exterior. Each site also has a stationary material marker. The marked site holds $P,Q$ for the four clients, and, if used, the finite controller. Give the contact the same local type rule on every bond. The marker is supplied, remains fixed and contains no schedule.
+
+If the local order is $AB$, exchange to $BA$ by a permutation of the payloads and any affected stationary fields. If the right site is marked, apply the damage part when the $A$ enters it. If the left site is marked, apply the service part on exit. Else simply transport. Reverse order uses the inverse exchange. Fix an arbitrary unitary completion on unused sectors by pairing the unused basis vectors. For the one-marker sector write this oriented partial isometry as $T_x$ on bond $x,x+1$.
+
+    \boxed{\mathcal H=J\sum_x (T_x+T_x^\dagger), J>0.}
+
+Each bond term has norm $J$. It connects only neighboring sites. The Hamiltonian is real in the displayed basis, conserves energy and needs no external gate sequence. Complex conjugation takes its unitary evolution at $t$ to the evolution at $-t$.
+
+One operator, several physical roles
+
+The local matrix distinguishes a marker from ordinary matter. It implements the two different stages through the location of the marker relative to the incoming archive. This is one static interaction with designed local structure. Set the action with two adjacent markers to zero, a sector never visited here. No claim of spontaneous formation of that structure is needed for the theorem.
+
+Set $\hbar=1$. The reversible circuit on the preceding pages is the payload operation of the Hamiltonian. Discrete ticks and physical units of time are now different quantities.
+
+§ 15   CONTINUOUS TIME   /   Why a backward crossing is harmless
+
+Launch
+
+Use sites $-L+1,\ldots,0,\ldots,L$. Initially the left half through site 0 contains $A$'s, the right half $B$'s. All clients agree. The first $A$, already at the marked site, has zero controls and represents the harmless exceptional first transaction. Each later $A$ carries an independent uniform eight-bit word. Each $B$ has four tiles in the convention of page 4, with two old facts per tile.
+
+Attach data to a carrier arrangement
+
+Let $n$ be the number of $A$'s strictly to the right of 0. Number $A$'s from right to left, and $B$'s from left to right. No two of the same kind pass each other. The first $n$ of each kind have met at the service bond. Use the first $n$ outputs of the discrete station to decorate these carriers. Its controller is at its state after $n$ transactions.
+
+If site 0 contains an $A$, it is $A_{n+1}$. Set that packet and the live clients to their state just after the damage operation. Otherwise the clients are restored. Every other unprocessed carrier retains its original payload.
+
+The exact reduction
+
+At the left bond of the marker, a local exchange creates or undoes precisely that damaged state. At the right bond, a forward exchange necessarily pairs $A_{n+1}$ with $B_{n+1}$. The inverse pairs $A_n$ with $B_n$. Other exchanges carry their own decorations. This proves that for each input word the decoration isometry $W$ satisfies
+
+    \mathcal H W=W H_{\rm hop},
+
+where $H_{\rm hop}$ swaps unequal neighboring tags with amplitude $J$. The same identity follows for the evolution operators. All orders of motion leading to a given carrier arrangement have exactly the same data there.
+
+The stationary client can still be damaged while an $A$ waits at site 0. A receipt certifies the completed net transaction in a branch. It makes no assertion about a classical list of unmeasured quantum paths.
+
+§ 16   CONTINUOUS TIME   /   The inverse at a service crossing
+
+A combined update
+
+While an $A$ occupies the marked site its active first inputs are zero. Its second inputs contain the residual bits. At a service exchange put the primary residual into the first $B$ tile by the involution of page 4. Insert the other three residuals into the other tiles on a burst. In a quiet encounter use zeros on those tiles and leave the inactive pairs untouched. The resulting temporary zeros on active lanes enable the correction taps.
+
+For a buffered table, combine the secondary residuals with the stationary controller. Use its output letter in the three exterior tiles. The table takes three neutral positions in a quiet encounter. Equivalently extract the available zero parities of the waiting tiles as those positions. On the intended sector all remaining outputs are fixed by the new tile values, corrected clients, controller and reported word.
+
+Local invertibility on the reachable sector
+
+Decode the primary report to determine whether three more lanes were active. The two halves of each arriving tile identify the payload. Invert the table if present. Restore the old tile halves, undo the taps and return each active second input. The inactive inputs were already present. The controller inverse needs only its current value, the emitted letter and the primary report. This proves injectivity of the specified local map and justifies its finite permutation completion.
+
+Independent access
+
+Give the two receipt fields to distinct readers on separate legs of each $A$ site. Both can use their own copy of the primary report to interpret the other fields. A known carrier position suffices. For independent locating, duplicate each tag on the two legs and move it with the same contact. Each reader counts its own tags from the service bond. This spends additional tag organization and leaves the hopping reduction unchanged.
+
+The archive data on each $B$ remain separately readable. The $A$ receipt determines whether work happened. The $B$ parity remembers which of several inputs requiring the same response actually arrived.
+
+§ 17   CONTINUOUS TIME   /   A current through a fixed spatial cut
+
+Theorem 5. Take $L\to\infty$ before the long-time limit. At any fixed cut upstream of the observer the mean signed flux of $B$'s approaches $2J/\pi$ for positive time. For the unbuffered station the resulting tagged payload currents in bits per time are
+
+    j_{\rm given\ receipts}=\frac{3J}{\pi},\qquad j_{\rm marginal}=\frac{2J}{\pi} \left(4-\tfrac9{16}\log 9\right).
+
+Carrier flux times the steady conditional payload of 1.5 bits, with $J=1$. The first carrier has known controls. Its finite-time contribution to the actual information current must be subtracted. It has zero limiting rate.
+
+Transport calculation
+
+Regard $B$ as occupation. Ordered nearest-neighbor hopping is the free fermion chain. Its initial one-body projection occupies $x\ge1$. With $h_1$ the one-particle adjacency times $J$, set $C_t=e^{-ih_1t}C_0 e^{ih_1t}$. At fixed $x$, the continuity equation and local momentum limit give
+
+    \frac{d}{dt}\E m_x=2J \operatorname{Im} C_t(x+1,x) \longrightarrow 2J \operatorname{Im}\int_0^\pi e^{ik}\frac{dk}{2\pi} =\frac{2J}{\pi},
+
+where $m_x$ counts $B$'s at or to the left of $x$. Section 4 of Hamiltonian.md derives this limit, including the order of limits. That supplement also works a separate example with a smaller majority-repair gate.
+
+§ 18   ACCOUNTING   /   Which entropy is moving?
+
+The proof of the payload rates
+
+Fix a cut to the left of both active bonds. Conditional on a carrier arrangement, precisely the first $m_x$ serviced $B$'s have crossed it in net count. Their payloads at each fixed crossing index are independent of the arrangement by the isometry on page 16. Exclude the deterministic first one by putting $m_*=(m_x-1)_+$.
+
+The unbuffered exterior parity letters have joint Shannon entropy $2.216917\ldots \E m_*$ given the carrier positions. Further conditioning on the corresponding primary reports gives $1.5 \E m_*$. The first-carrier correction has vanishing derivative at long times. Indeed the empty-left probability tends to zero by the free-fermion variance bound $\operatorname{Var}(m_x)\le\E m_x$. Its derivative is bounded by a constant times the square root of that probability, using the single cut commutator. This completes Theorem 5. □
+
+A local observable
+
+Give each exported letter $y$ the score $-\log P_Y(y)$ for the direct unbuffered law. Sum the scores of $B$'s to the left of the cut. Only the crossing bond changes this sum. Its mean derivative tends to the marginal current above. This score is a specified observable. It has no general interpretation as an entropy operator on arbitrary states.
+
+The scope of the lower bound
+
+For a finite classical table the window bound applies conditional on each carrier arrangement, since its word is an ordinary prefix of service. Averaging and dividing by time gives a marginal tagged rate at least $(2J/\pi)[1.5+1/(4096(b+1)^2)]$ in the liminf. The bounded exceptional first input affects only the endpoint term.
+
+The rates specify the payload carried by an identified stream. They exclude uncertainty about the carrier positions. They also exclude unrelated incoming traffic through that same spatial cut. The entropy of all matter in a spatial half-chain need not grow at this rate.
+
+§ 19   CONTROL   /   Two genuine failures and zero export
+
+There is a sharp counterexample to inferring the current from a log of failed attempts, even a log that looks perfectly random.
+
+An observer with a delay line
+
+In the separate model of Echo.md, exactly two of three jobs fail on each tick. Their corrective motions are recorded independently by local taps. A two-bit rank $X_t$ distinguishes the detailed failed routes. An exterior stream carries independent fair two-bit digits $Y_t$. For a delay $q$, choose
+
+    X_t=Y_t⊕ Y_{t-q}⊕ N_t .
+
+The $N_t$ are independent innovations of entropy $h\in[0,2]$ bits per tick. A reversible contact can implement the XOR upstream. The stored delay and the law of the inputs are explicit.
+
+A record that defeats every short test
+
+The $X_t$ are independent fair digits at every $h$. This follows by successively solving for $Y_t$ from the differences and the first $q$ digits. Even the joint law of the two streams on any contiguous interval of at most $q$ ticks is the same in every regime. The delayed digits independently mask the relationship.
+
+Over $T$ observations the conditional entropy of the ranks given the simultaneous exterior digits is exactly
+
+    2\min(T,q)+(T-q)_+h .
+
+With a delay loop the population recovers the innovation. Give it one extra interior storage bit per tick. The supplement's coordinate choices attain the exact asymptotic exterior increase $(h-1)_+$.
+
+Two failures on every tick are compatible with zero export. What matters is how much uncertainty remains after conditioning on the surviving obligations and the actual material available to the observers. A sufficiently long delayed correlation can be invisible to every test of a fixed duration.
+
+§ 20   POPULATIONS   /   Enough total capacity can still be too late
+
+A separate lattice calculation finds a stricter condition than the total area of the exit or the total number of free memory cells.
+
+The frame
+
+Take $S$ columns of depth $L$, with exits on one face. Each site receives $r$ independent residual bits per tick after conditioning on protected answers. It has a buffer of $b$ bits. Forward links and outlets each carry at most $c$ bits per tick. Arriving information and retained information must share the next buffer. Each signal moves at most one edge per tick.
+
+For $T$ ticks put
+
+    F(p,d)=\sum_{t=1}^T [rp-\min(rt,rp,d)]-pb .
+
+Proposition 6. For the routing contract of Boundary.md, even with additional lateral and backward links, the exact maximum probability of serving the complete frame is $2^{-\delta}$, with
+
+    \delta=S\max\{0,F(L,c),F(L-1,\min(b,c))\}.
+
+An eight-by-eight-by-eight population
+
+Take $r=2$, $c=16$ and $T=8$. The 64 outlets can handle all 8,192 residual bits on a total-count test. At eight bits of buffer per site the whole-slab bound also allows success after charging travel. But the cut immediately before the outlet layer gives a deficit of 256 bits. The success ceiling is $2^{-256}$. With nine bits per site perfect service is attainable.
+
+The proof constructs the full network of possible routes in space and time. A cut with deficit $\delta$ loses that many binary choices. Integral routing realizes the complementary capacity with reversible switches.
+
+The slab theorem allows supplied schedules and initialized receiving positions. It generalizes the physical obstruction. It does not claim autonomous optimal routing by the four-lane gate.
+
+§ 21   GENERALITY   /   Is the current an artifact of copying?
+
+Remove the prescribed receipt format. Even let each reader use an arbitrary code over the entire history. The leading current still follows from independent access.
+
+Theorem 7. Let $A$ be the full sequence of true correction events. Each tick has nine possible reports, one quiet outcome and eight burst outcomes. Thus $H(A)=2.5T$. The two readers each receive at most $4T$ bits, denoted $L,R$. Keep the inherited facts fixed, allow $cT$ further interior bits, $b$ controller bits and exterior $Y$. For arbitrary reversible encodings of the eight fair input bits per tick,
+
+    H(Y\mid A)\ge H(A)-cT-b-H(A\mid L)-H(A\mid R).
+
+Proof. Conditional on $A$ there remain $8T-H(A)$ input bits of entropy to preserve. The length bound gives
+
+    H(L\mid A)=H(L)-H(A)+H(A\mid L) \le4T-H(A)+H(A\mid L).
+
+The other reader obeys the same inequality. Bound the entropy of all remaining outputs by $cT+b+H(Y\mid A)$ and use subadditivity. □
+
+Even imperfect evidence can force export
+
+With per-frame error at most $\epsilon\le1/2$ on each side, Fano's inequality bounds either ambiguity by $T[h_2(\epsilon)+3\epsilon]$. At 5% error and $c=1$, at least $0.627$ bits per encounter must leave asymptotically. With perfect evidence the earlier $1.5$ returns.
+
+Neither exact physical copies nor unchanged bypass bits are needed for this leading bound. The sharper inverse-square theorem uses the more specific causal response contract. The zero-export control with four internal ports changes the available interior capacity.
+
+§ 22   TIME   /   Why a current still needs a beginning
+
+What the dynamics supplies
+
+The continuous model needs no fresh instructions. The approach of matter to the marked site, its disturbance of the live clients, the conditional opening of other contacts and the subsequent correction are all terms of the same static law. The flux is computed across a fixed spatial cut. Coherent reverse exchanges do not produce inconsistent records.
+
+What the state supplies
+
+The incoming controls are independent and fair. The old facts have organized duplicate encodings. A population is present with specified responses, finite ports and a marked encounter site. The carrier types start spatially separated. The exterior receives the displaced uncertainty by spending the redundancy of its own tiles.
+
+The rank theorem makes these requirements quantitative. Internal capacity, receipt obligations and input predictability all enter the answer. A low-entropy support restriction can be paid with correlations even if all visible individual bits look entirely fair.
+
+Why reversal matters
+
+For the real Hamiltonian and real initial density matrix, the state at $-t$ is the complex conjugate of the state at $t$. Diagonal record statistics are even. The signed transport current is odd. Records and exterior uncertainty accumulate as one travels away from the prepared state in either direction. A finite stationary equilibrium cannot have the same sustained net growth of a bounded store.
+
+The transfer is an information current. The unitary conserves total von Neumann entropy. Positive heat release would need an energy and reservoir argument. Here degenerate internal labels can move information with zero assigned change of label energy.
+
+The result establishes a necessary response to sustained, unpredictable pressure under a specified service contract. It explains neither why the world began in the required ensemble nor why all populations must inhabit the same side of it.
+
+§ 23   RESEARCH NOTES   /   Evidence and remaining questions
+
+How to test the claims
+
+Open the offline lab and reverse a repaired contact. Then keep the disturbance trace fixed and move the population boundary. The last experiment shows the transport signal at a chosen bond and its reflection in time.
+
+Run python run.py in the extracted archive. The full option adds Lean and Chromium. The checks cover all 1,048,576 central gate inputs, 116,064 decorated exchanges of the main model, numerical flux convergence, finite memory certificates, random quantum windows and the three independent supplements.
+
+Burst_Current.lean verifies local inverses, tap identities with a test flip, inherited readings on a tile, reversal of the two-involution law and selected arithmetic consequences. Information inequalities, asymptotic analysis and Hamiltonian reduction are written proofs. Finite tests do not establish their universal validity.
+
+How this connects to prior work
+
+The starting point was the moving archive of One Bit for a Whole Past and the cost of geometry in The Shape of a Shared Past. The sorted-state construction is related to Duda's asymmetric numeral systems. For quantum entropy inequalities see Watrous, The Theory of Quantum Information, chapter 5.
+
+The ballistic substrate uses established free-fermion transport, including Antal et al. on XX-chain profiles and Eisler and Rácz on a propagating quantum front. The accompanying Hamiltonian supplement gives the derivation and a second example. No priority claim is intended.
+
+The next physical problem
+
+Can a population that receives the displaced information use it to build additional internal connections before its usable old correlations run out? The answer requires a model in which control hardware, signal time and topology change under the same microscopic rule. Merely moving the boundary cannot renew the global resource.

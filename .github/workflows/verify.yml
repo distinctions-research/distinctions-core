@@ -1,0 +1,124 @@
+name: Verify proofs
+"on": [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  release:
+    name: Edition integrity and numerical replay
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Verify the clean checkout and replay exact checks
+        run: python3 -B verify.py
+      - name: Replay the paper with NumPy and SciPy
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y python3-venv
+          /usr/bin/python3 -m venv "$RUNNER_TEMP/replay"
+          source "$RUNNER_TEMP/replay/bin/activate"
+          python3 -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+          python3 -B replay.py
+          python3 -B Formation/Selection/check.py --matrix
+          python3 -B Papers/WorkReplay/replay.py
+          for test in Witness/{check,renewal,controls,echo_use} Formation/{force,hot,extras,barrier,count,during}; do
+            python3 -B "$test.py"
+          done
+
+  kernel:
+    name: Lean 4.19.0 and transitive axiom checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      LEAN_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Select the common toolchain
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          test "$(cat lean-toolchain)" = "leanprover/lean4:v4.19.0"
+          test "$(cat Renewal/lean-toolchain)" = "$(cat lean-toolchain)"
+          test "$(cat Collision/lean-toolchain)" = "$(cat Renewal/lean-toolchain)"
+          elan default "$(cat Renewal/lean-toolchain)"
+          lean --version | grep -F 'version 4.19.0,'
+      - name: Build the root Lake project
+        run: lake --wfail build
+      - name: Check Renewal in a fresh module directory
+        run: python3 -B Renewal/check.py
+      - name: Replay the contact supplement
+        run: python3 -B Formation/Selection/check.py --lean
+      - name: Check Collision in a separate fresh module directory
+        run: python3 -B Collision/check.py
+
+  examples:
+    defaults:
+      run:
+        working-directory: distinctions-research
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Check sources, archive inventory and discovery
+        run: |
+          python3 -B tools/check_release.py
+          python3 -B tools/verify.py lint
+          python3 -B tools/index_lean.py --check
+          python3 -B tools/theorems.py
+          python3 -B tools/check_edition.py
+          python3 -B tools/explore.py --check
+          python3 -B tools/test_find.py
+          python3 -B tools/check_discovery.py
+          python3 -B tools/check_renewal.py
+      - name: Replay the finite examples
+        run: |
+          python3 -B tools/flagships.py
+          python3 -B tools/check_population.py
+          python3 -B tools/check_turn.py
+          for test in tools/check_*.cjs; do node "$test"; done
+      - name: Build the Std examples in an empty directory
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          elan toolchain install "$(cat distinctions-lean/lean-toolchain)"
+          python3 -B tools/verify.py
+  library:
+    defaults:
+      run:
+        working-directory: distinctions-research
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [distinctions-lean, Lean, Certified, Planar/Lean]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      LEAN_NUM_THREADS: '3'
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Install the project toolchain
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          elan toolchain install "$(cat "${{ matrix.project }}/lean-toolchain")"
+      - name: Build and compare dependencies
+        env:
+          MATHLIB_CACHE_DIR: ${{ runner.temp }}/mathlib/${{ matrix.project }}
+        run: bash tools/ci.sh "${{ matrix.project }}"

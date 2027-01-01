@@ -1,0 +1,1540 @@
+project,origin,declaration,transitive_axioms
+Lean,Distinctions.Collective,Classical.choose.congr_simp,#[Classical.choice]
+Lean,Distinctions.Batch,Distinctions.Batch.Exact.eq_1,#[]
+Lean,Distinctions.Batch,Distinctions.Batch.Generated.brecOn,#[]
+Lean,Distinctions.Batch,Distinctions.Batch.attainable_closed,#[propext]
+Lean,Distinctions.Batch,Distinctions.Batch.eventual_period,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.eventual_period._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.eventual_period._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.eventual_period._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.eventual_period._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.eventual_period._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.exact_iff,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.gap_subadditive_iff,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.gap_subadditive_iff._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.gap_subadditive_iff._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.gap_subadditive_iff._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.gap_subadditive_iff._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.gap_subadditive_iff._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.gap_subadditive_iff._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.gap_subadditive_iff._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.gap_subadditive_iff._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.indecomposable,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.indecomposable._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.missing_generator,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.missing_generator._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.missing_generator._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.missing_generator._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.missing_generator._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.mixed_closed,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.mixed_closed._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.price.eq_1,#[]
+Lean,Distinctions.Batch,Distinctions.Batch.price_formula,"#[Quot.sound, propext]"
+Lean,Distinctions.Batch,Distinctions.Batch.price_formula._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.rate_modulus,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.rate_modulus._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.three_five,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.three_five._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.three_five._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.three_five._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Batch,Distinctions.Batch.three_five._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.Changed.eq_1,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.ExchangeFamily.exchange,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.ExchangeFamily.existsGood,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.ExchangeFamily.mk.inj,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.ExchangeFamily.mk.injEq,#[propext]
+Lean,Distinctions.Collective,Distinctions.Collective.ExchangeFamily.mk.sizeOf_spec,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.ExchangeFamily.permute,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.Tree.ask.inj,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.Tree.ask.injEq,#[propext]
+Lean,Distinctions.Collective,Distinctions.Collective.Tree.ask.sizeOf_spec,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.Tree.stop.inj,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.Tree.stop.injEq,#[propext]
+Lean,Distinctions.Collective,Distinctions.Collective.Tree.stop.sizeOf_spec,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.change.eq_1,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.change_formula,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.change_formula._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.change_formula._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.change_injective,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Collective,Distinctions.Collective.change_injective._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.change_injective._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.change_injective._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.change_pos,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Collective,Distinctions.Collective.change_pos._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.change_pos._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.change_strict,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Collective,Distinctions.Collective.change_strict._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.change_strict._proof_1_2,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.change_strict._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.change_strict._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.cover_characterization,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Collective,Distinctions.Collective.detection_lower,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Collective,Distinctions.Collective.exchangeIncidence,#[propext]
+Lean,Distinctions.Collective,Distinctions.Collective.fixed_identifies,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.forcedClique,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.forcedClique._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.identification_detects,#[propext]
+Lean,Distinctions.Collective,Distinctions.Collective.label.eq_1,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.label.eq_2,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.label_correct,#[propext]
+Lean,Distinctions.Collective,Distinctions.Collective.labeled.eq_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.labeled.eq_2,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.labeled_cover,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.labeled_separates,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.labeled_separates._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.labeled_separates._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.labeled_support,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.next_change,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.next_change._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.next_change._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.next_change._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.next_change._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.next_change._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.panel_upper,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.path.eq_1,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.path.eq_2,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.run.eq_1,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.run.eq_2,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.samePathResult,#[propext]
+Lean,Distinctions.Collective,Distinctions.Collective.samePathResult._simp_1_6,#[propext]
+Lean,Distinctions.Collective,Distinctions.Collective.schedule.eq_1,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.schedule.eq_2,#[]
+Lean,Distinctions.Collective,Distinctions.Collective.schedule_path,#[propext]
+Lean,Distinctions.Collective,Distinctions.Collective.schedule_run,#[propext]
+Lean,Distinctions.Collective,Distinctions.Collective.starOrTop,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Collective,Distinctions.Collective.swapIn.eq_1,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.B_bound,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.B_global,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.B_global._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.B_global._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.B_global._simp_1_1,#[propext]
+Lean,Distinctions.Timing,Distinctions.Counting.B_identifies,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.H_bound,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Timing,Distinctions.Counting.H_bound._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.H_global,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Timing,Distinctions.Counting.H_price,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.H_price._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.H_price._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.H_price._simp_1_1,#[propext]
+Lean,Distinctions.Timing,Distinctions.Counting.Hedges.eq_1,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.Net6.ext,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.Net6.shift,#[propext]
+Lean,Distinctions.Timing,Distinctions.Counting.Net6.step0,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.Net6.step1,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.Net6.step2,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.Net6.step3,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.Net6.step4,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.Net6.step5,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.box_size,#[propext]
+Lean,Distinctions.Timing,Distinctions.Counting.boxes.eq_1,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.boxes.eq_2,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.cartesian,#[propext]
+Lean,Distinctions.Timing,Distinctions.Counting.edgeCapacity.eq_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.fiber_list,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow.eq_1,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow.eq_10,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow.eq_11,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow.eq_12,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow.eq_2,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow.eq_3,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow.eq_4,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow.eq_5,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow.eq_6,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow.eq_7,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow.eq_8,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow.eq_9,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow_coset,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow_net,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow_net._proof_1_16,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow_net._proof_1_17,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow_net._proof_1_18,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.fiveFlow_net._proof_1_19,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.forward_certificate,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.in_boxes,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.join_squares,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Timing,Distinctions.Counting.join_squares._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.join_squares._proof_1_2,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.join_squares._proof_1_3,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.join_squares._proof_1_4,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.join_squares._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.large_fiber,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.large_fiber._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.large_fiber._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.list_injection,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.list_injection._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.list_injection._simp_1_1,#[propext]
+Lean,Distinctions.Timing,Distinctions.Counting.list_injection._simp_1_2,#[propext]
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow.eq_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow.eq_10,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow.eq_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow.eq_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow.eq_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow.eq_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow.eq_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow.eq_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow.eq_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow.eq_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow_coset,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow_net,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow_net._proof_1_13,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow_net._proof_1_14,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow_net._proof_1_15,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.parityFlow_net._proof_1_16,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Timing,Distinctions.Counting.project.eq_1,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.projection_bound,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.reverse_certificate,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.split_size,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.split_size._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.split_size._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.square_certificate,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.square_certificate._proof_1_3,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.vol_H,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Counting.volume.eq_1,#[]
+Lean,Distinctions.Timing,Distinctions.Counting.volume.eq_2,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.Decodes.left,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.Decodes.right,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.Trace.brecOn,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.Trace.rectangle,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.Trace.unique,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.ambiguity,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.branch_error,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.branch_error._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.branch_measurement,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.branch_measurement._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.chain.eq_1,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.chain_charge,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.chain_charge._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.chain_charge._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.chain_charge._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.chain_charge._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.compatible_linear_list,#[propext]
+Lean,Distinctions.Exchange,Distinctions.Exchange.cut_bound,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.cut_bound._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.cut_bound._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.diagonal.eq_1,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.diagonal_bill,#[propext]
+Lean,Distinctions.Exchange,Distinctions.Exchange.doubled_cut,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.doubled_cut._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.eventual_period,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.eventual_period._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.eventual_period._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.filled.eq_1,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.filled.eq_2,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.first_order_insufficient,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.five_pair_table,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.grid_min,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.grid_min._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.independent_transport,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.independent_transport._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.independent_transport._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.mass.eq_1,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.mass_add,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.mass_add._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.mass_cons,#[propext]
+Lean,Distinctions.Exchange,Distinctions.Exchange.mass_const,#[propext]
+Lean,Distinctions.Exchange,Distinctions.Exchange.mass_le,#[propext]
+Lean,Distinctions.Exchange,Distinctions.Exchange.mass_mul,#[propext]
+Lean,Distinctions.Exchange,Distinctions.Exchange.mass_nil,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.mass_swap,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.merge_groups,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.merge_groups._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.pairs2.eq_1,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.pairs2_even,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.pairs2_even._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.pairs_add,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.pairs_add._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.pairs_add._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.plan.eq_1,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.reroute,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.reroute._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.reroute._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.reroute._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.reroute._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.reroute._simp_1_3,#[propext]
+Lean,Distinctions.Exchange,Distinctions.Exchange.resolves_or_xor,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.separating_workload,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.separating_workload._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.separating_workload._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.separating_workload._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.separating_workload._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shared_slot,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares.eq_1,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares.eq_2,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares_attain,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares_attain._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares_attain._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares_upper,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares_upper._proof_1_10,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares_upper._proof_1_11,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares_upper._proof_1_12,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares_upper._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares_upper._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares_upper._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares_upper._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares_upper._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shares_upper._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.sharp_ratio,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.sharp_ratio._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.sharp_ratio._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.sharp_ratio._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.sharp_ratio._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.sharp_ratio._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.shorts.eq_1,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.slide,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.slide._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.slide._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.small_workloads,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.small_workloads._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.small_workloads._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.small_workloads._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.stabilize,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.transfer,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.transfer._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.transfer._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.transfer._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.transfer._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.triangular_forces_diagonal,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.triangular_forces_diagonal._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.triangular_forces_diagonal._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,Distinctions.Exchange.window.eq_1,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.window.eq_2,#[]
+Lean,Distinctions.Exchange,Distinctions.Exchange.xor_additive,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.Load.base.sizeOf_spec,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.Load.skipRow.inj,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.Load.skipRow.injEq,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.Load.skipRow.sizeOf_spec,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.Load.useRow.inj,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.Load.useRow.injEq,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.Load.useRow.sizeOf_spec,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.Path.brecOn,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.Sel.base.sizeOf_spec,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.Sel.off.inj,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.Sel.off.injEq,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.Sel.off.sizeOf_spec,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.Sel.on.inj,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.Sel.on.injEq,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.Sel.on.sizeOf_spec,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.Table.fork.inj,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.Table.fork.injEq,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.Table.fork.sizeOf_spec,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.Table.leaf.inj,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.Table.leaf.injEq,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.Table.leaf.sizeOf_spec,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.agreeByOneBranch,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.agreeByOneBranch._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.agreeByOneBranch._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.allRows.eq_1,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.allRows.eq_2,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.alt.eq_1,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.alt.eq_2,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.altW.eq_1,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.altW.eq_2,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.altW.eq_3,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.altW_symmetry,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.altW_symmetry._proof_1_13,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.altW_symmetry._proof_1_14,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.altW_symmetry._proof_1_15,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_10,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_11,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_12,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_13,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_14,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_15,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_16,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_17,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_18,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_19,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_20,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_21,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_22,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_inside._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_outside,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_outside._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_outside._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_outside._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_outside._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_spacing,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_spacing._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_spacing._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_spacing._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_spacing._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_spacing._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.alt_spacing._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.balanced_fuse,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.balanced_fuse._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.balanced_fuse._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.blank.eq_1,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.blank.eq_2,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.boundary,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.boundary._proof_1_13,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.boundary._proof_1_14,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.boundary._proof_1_15,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.boundary._proof_1_16,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.coefficient,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.coefficient._proof_1_16,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.coefficient._proof_1_17,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.coefficient._proof_1_18,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.degree.eq_1,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.degree.eq_2,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.degree.eq_3,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.degree_all,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.degree_blank,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.discrepancyWidth,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Identification,Distinctions.Identification.discrepancyWidth._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.discrepancyWidth._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.discrepancyWidth._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.discrepancyWidth._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.exhaustive,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.finalPanel,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Identification,Distinctions.Identification.finalPanel._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.fuse.eq_1,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.fuse.eq_2,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.fuse_hits,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.fuse_hits._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.fuse_moment,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.fuse_moment._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.fuse_moment._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.fuse_saving,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.fuse_saving._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.fuse_saving._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.fuse_weighted,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.fuse_weighted._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.fuse_weighted._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.hits.eq_1,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.hits.eq_2,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.hits.eq_3,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.hits_blank,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.hits_le,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.hits_le._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.identifyByMoments,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.identifyByMoments._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.identifyThin,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.moment.eq_1,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.moment.eq_2,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.moment.eq_3,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.moment_equiv,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Identification,Distinctions.Identification.moment_equiv._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.moment_equiv._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.noHiddenMixture,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Identification,Distinctions.Identification.noHiddenMixture._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.noHiddenMixture._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.noHiddenMixture._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.noHiddenMixture._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.noHiddenMixture._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.noHiddenMixture._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.noisyIdentification,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Identification,Distinctions.Identification.noisyIdentification._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.orient.eq_1,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.orient.eq_2,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.orient_abs,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.orient_abs._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.orient_sub,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.orient_sub._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.panelCounts,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.panelCounts._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.panelCounts._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.panelSufficient,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.parityDifference,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.parityLower,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.parityLower._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.parityLower._proof_1_13,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.parityPair.eq_1,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.parityPair.eq_2,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.parityWidth,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.parityWidth._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.pathLoss,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.pathLoss._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.recover,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Identification,Distinctions.Identification.recover._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.recover._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.recover._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.recover._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.recover._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.recover._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.recover._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.restrictCounts,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.restrictCounts._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.restrictMoments,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.restrictMoments._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.restrictMoments._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.sameWidth,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.saturated,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.saturated._proof_1_10,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.saturated._proof_1_11,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.saturated._proof_1_12,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.saturated._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.saving.eq_1,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.saving.eq_2,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.saving.eq_3,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.sel.eq_1,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.sel.eq_2,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.sel.eq_3,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.sharedRecord,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Identification,Distinctions.Identification.sharedRecord._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.sharpPair,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Identification,Distinctions.Identification.sharpPair._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.sharpPair._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.sharpPair._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.sharpPair._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.sharpPair._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.sharpPair._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.sharpPair._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.unbalancedThin,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.unbalancedThin._proof_1_13,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.unbalancedThin._proof_1_14,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.unbalancedThin._proof_1_15,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.unbalancedThin._proof_1_16,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.unbalancedThin._proof_1_17,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.unbalancedThin._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.uniformIdentification,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.weighted.eq_1,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.weighted.eq_2,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.weighted.eq_3,#[propext]
+Lean,Distinctions.Identification,Distinctions.Identification.weightedCoefficient,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.weightedCoefficient._proof_1_17,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.weightedCoefficient._proof_1_18,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.weightedCoefficient._proof_1_19,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.width.eq_1,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.width.eq_2,#[]
+Lean,Distinctions.Identification,Distinctions.Identification.width_fuse,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.zeroMoment,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.zeroSel,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.zeroWidth,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.zeroWidth._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.zeroWidth._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.zeroWidth._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Identification,Distinctions.Identification.zeroWidth._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Immediate.Tree.brecOn,#[]
+Lean,Distinctions.Timing,Distinctions.Immediate.count_labels,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Immediate.count_labels._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Immediate.public_and_backward,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Immediate.tree_bound,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.MassRules.aa,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.MassRules.ac,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.MassRules.az,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.MassRules.dm,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.MassRules.mc,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.MassRules.md,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.MassRules.mz,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.MassRules.regroup,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.MassRules.zm,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.active_of_change,"#[Quot.sound, Classical.choice, propext]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.all_closed,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.antisymm,#[Quot.sound]
+Lean,Distinctions.Intervals,Distinctions.Intervals.avoid_upper,#[Quot.sound]
+Lean,Distinctions.Intervals,Distinctions.Intervals.before_strict,#[Quot.sound]
+Lean,Distinctions.Intervals,Distinctions.Intervals.between_join,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.commute,"#[Quot.sound, propext]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.constant_slice,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.convex_iff_coverage,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.convex_iff_exact,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.coverage_exact,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.coverage_rectangular,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.coverage_strict,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.cross.eq_1,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.cross_mem,"#[propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.cross_nd,"#[propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.dedup_list,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.dedup_list._simp_1_1,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.disjoint_coverage,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.disjoint_exact,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.disjoint_iff_exact,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.disjoint_product,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.disjoint_uniform,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.down,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.exact_from_minimal,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.exact_pairs,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.exchange.eq_1,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.exchange_inv,"#[Quot.sound, propext]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.flip.congr_simp,#[Quot.sound]
+Lean,Distinctions.Intervals,Distinctions.Intervals.flip.eq_1,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.flip_closed,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.flip_eq,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.flip_ne,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.flip_twice,"#[Quot.sound, propext]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.full_corners,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.ignored_in_slice,"#[Quot.sound, Classical.choice, propext]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.involution_sum,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.left,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.literals_suffice,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.mass.eq_1,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.mass.eq_2,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.mass_append,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.mass_map,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.mass_mul,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.mass_perm,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.mass_pos,"#[propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.mass_pos._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.mass_pos._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.mass_zero,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.merge,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.minimal_attains,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.nat_rules,"#[propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.opposite,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.pair_coverage,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.pairs_iff_exact,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.perm_complete,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.productWeight.eq_1,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.productWeight.eq_2,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.product_exchange,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.rectangular_disjoint,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.rectangular_iff_exact,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.restricted.eq_1,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.right,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.shrink_strict,#[Quot.sound]
+Lean,Distinctions.Intervals,Distinctions.Intervals.singleton_obstruction,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.slice.eq_1,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.slice_closed,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.slice_mem,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.slice_mem._simp_1,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.slice_shrinks,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.splice.eq_1,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.splice_independent,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.splice_mem,#[propext]
+Lean,Distinctions.Intervals,Distinctions.Intervals.support_iff,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.swap,#[]
+Lean,Distinctions.Intervals,Distinctions.Intervals.t5,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.uniform_iff_exact,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.uniform_rectangular,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Intervals,Distinctions.Intervals.unique_edge,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Caps.jobs.eq_1,#[]
+Lean,Distinctions.Networks,Distinctions.Networks.Caps.mk.inj,#[]
+Lean,Distinctions.Networks,Distinctions.Networks.Caps.mk.injEq,#[propext]
+Lean,Distinctions.Networks,Distinctions.Networks.Caps.mk.sizeOf_spec,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.Caps.plus.eq_1,#[]
+Lean,Distinctions.Networks,Distinctions.Networks.Caps.scale.eq_1,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_10,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_11,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_12,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_13,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_14,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_15,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.cuts._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.get0,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.Code.get1,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.Code.get2,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.Code.keep0,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.Code.keep1,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.Code.keep2,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.Code.mk.inj,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.Code.mk.injEq,#[propext]
+Lean,Distinctions.Memory,Distinctions.Networks.Code.mk.sizeOf_spec,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.Code.tensor._proof_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.tensor._proof_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.tensor._proof_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.tensor._proof_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.tensor._proof_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Code.tensor._proof_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.Inputs.mk.inj,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.Inputs.mk.injEq,#[propext]
+Lean,Distinctions.Memory,Distinctions.Networks.Inputs.mk.sizeOf_spec,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.Inputs.wire.eq_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.bit_bound,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Memory,Distinctions.Networks.bit_bound._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.bit_bound._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.blank._proof_1,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.cat._proof_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.cat._proof_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.cat_inj,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_10,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_11,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_12,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_13,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_14,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_15,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_16,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_17,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_18,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_19,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_20,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_21,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_22,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_23,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_pack._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_scale,#[propext]
+Lean,Distinctions.Networks,Distinctions.Networks.cuts_scale._simp_1_1,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.cycleMix,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.directCode._proof_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.directCode._proof_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.directCode._proof_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.directCode._proof_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.directCode._proof_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.directCode._proof_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.exact_three_reader_cuts,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Memory,Distinctions.Networks.exact_three_reader_law,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Memory,Distinctions.Networks.exact_three_reader_law._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.fin_size,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.fin_size._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.fin_size._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.fin_size._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.fin_size._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.fin_size._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.fin_size._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.fin_size._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.fin_size._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.high._proof_1,#[propext]
+Lean,Distinctions.Memory,Distinctions.Networks.inputs_ext,#[propext]
+Lean,Distinctions.Memory,Distinctions.Networks.joint._proof_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.joint._proof_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.joint._proof_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.joint._proof_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.joint._proof_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.joint._proof_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.low._proof_1,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.mix._proof_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.mix.eq_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.mix_assoc,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.mix_self_left,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.mix_self_left._simp_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.mix_swap,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.no_fractional_gain,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Networks,Distinctions.Networks.no_fractional_gain._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.no_fractional_gain._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.null,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.null._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_10,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_11,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_12,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_13,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_14,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_15,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_cuts._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,Distinctions.Networks.pack_scale,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Networks,Distinctions.Networks.packing_characterization,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Memory,Distinctions.Networks.packing_code,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.packing_code._proof_1_10,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.packing_code._proof_1_12,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.packing_code._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.packing_code._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.packing_code._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.packing_code._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.packing_code._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.packing_code._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.packing_code._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.packing_code._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.pair0._proof_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.pair0._proof_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.pair0._proof_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.pair0._proof_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.pair1._proof_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.pair1._proof_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.pair1._proof_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.pair1._proof_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.pair2._proof_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.pair2._proof_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.pair2._proof_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.pair2._proof_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.rawCode._proof_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.rawCode._proof_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.rawCode._proof_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.rawCode_fixed,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.raw_lower,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Memory,Distinctions.Networks.raw_lower._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.readWire.eq_1,#[propext]
+Lean,Distinctions.Memory,Distinctions.Networks.recat,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.recoverLeft,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.recoverRight,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.transposeMix,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.triangleA._proof_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.triangleA._proof_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.triangleA._proof_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.triangleB._proof_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.triangleB._proof_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.triangleB._proof_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.uniform.eq_1,#[]
+Lean,Distinctions.Memory,Distinctions.Networks.uniform_lower,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Memory,Distinctions.Networks.uniform_lower._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.unit_capacity_separation,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Memory,Distinctions.Networks.wire_injective,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,Distinctions.Networks.wire_read,"#[propext, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.Detail.lift.inj,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.Detail.lift.injEq,#[propext]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.Detail.lift.sizeOf_spec,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.Detail.rival.inj,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.Detail.rival.injEq,#[propext]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.Detail.rival.sizeOf_spec,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.Detail.start.sizeOf_spec,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.Label.rival.inj,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.Label.rival.injEq,#[propext]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.Label.rival.sizeOf_spec,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.Label.start.sizeOf_spec,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.Label.target.sizeOf_spec,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.agrees_iff,"#[propext, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.coarse_strict,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.collapse.eq_1,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.collapse.eq_2,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.collapse.eq_3,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.fine.eq_1,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.fine_strict,"#[propext, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.onto,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.sharp,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.sharp._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.sharp_covers,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Sharp.target_iff,#[propext]
+Lean,Distinctions.Observers,Distinctions.Observers.Strict.irrefl,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.Strict.trans,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.attains_complete,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.compact_exact,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.covers_sound,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.descend,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Observers,Distinctions.Observers.discernibility_iff,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.encode._proof_1,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.evolve.eq_1,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.evolve.eq_2,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.exact_compose,#[propext]
+Lean,Distinctions.Observers,Distinctions.Observers.factor_iff,#[Classical.choice]
+Lean,Distinctions.Observers,Distinctions.Observers.fin_mem,#[propext]
+Lean,Distinctions.Observers,Distinctions.Observers.fin_nodup,"#[propext, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.future_coarsest,"#[Classical.choice, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.future_stable,#[Quot.sound]
+Lean,Distinctions.Observers,Distinctions.Observers.goal_size,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Observers,Distinctions.Observers.list_minimal,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Observers,Distinctions.Observers.listed_bits,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Observers,Distinctions.Observers.listed_prod,"#[propext, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.loss_at_most_iff,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.loss_at_most_iff._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.loss_iff_hits,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.mapped_nodup,"#[propext, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.message_bound,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.needed_split,#[]
+Lean,Distinctions.Observers,Distinctions.Observers.nodup_le_of_inclusion,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.nodup_le_of_inclusion._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.oneWay_iff,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.pair_covers,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Observers,Distinctions.Observers.project_evolve,"#[Quot.sound, propext]"
+Lean,Distinctions.Observers,Distinctions.Observers.rows_compose,#[Classical.choice]
+Lean,Distinctions.Observers,Distinctions.Observers.shrink_loss,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Observers,Distinctions.Observers.stable_iff,#[Classical.choice]
+Lean,Distinctions.Observers,Distinctions.Observers.t6,"#[Quot.sound, propext, Classical.choice]"
+Lean,Distinctions.Observers,Distinctions.Observers.tuple_iff,"#[Classical.choice, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.commute_of_period,"#[propext, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.commute_of_period._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.commute_of_period._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.commute_of_period._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.commute_of_period._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.finite_period,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.finite_period._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.finite_period._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.free_gate,#[Quot.sound]
+Lean,Distinctions.Operators,Distinctions.Operators.halve,"#[propext, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.halve._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.intertwine,#[propext]
+Lean,Distinctions.Operators,Distinctions.Operators.it.eq_1,#[]
+Lean,Distinctions.Operators,Distinctions.Operators.it.eq_2,#[]
+Lean,Distinctions.Operators,Distinctions.Operators.iter_add,#[]
+Lean,Distinctions.Operators,Distinctions.Operators.iter_injective,#[]
+Lean,Distinctions.Operators,Distinctions.Operators.multiple,#[]
+Lean,Distinctions.Operators,Distinctions.Operators.obstruction,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.power_identity,#[]
+Lean,Distinctions.Operators,Distinctions.Operators.precomposition,#[]
+Lean,Distinctions.Operators,Distinctions.Operators.repeat_in_list,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.repeat_in_list._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.repeat_in_list._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Operators,Distinctions.Operators.subsequent_gate,#[Quot.sound]
+Lean,Distinctions.Precision,Distinctions.Precision.Plan.ask.inj,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.Plan.ask.injEq,#[propext]
+Lean,Distinctions.Precision,Distinctions.Precision.Plan.ask.sizeOf_spec,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.Plan.stop.inj,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.Plan.stop.injEq,#[propext]
+Lean,Distinctions.Precision,Distinctions.Precision.Plan.stop.sizeOf_spec,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.adaptive_lower,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.cbFalse,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.cbMiss,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.cbTrue,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.choose.eq_1,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.choose.eq_2,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.choose.eq_3,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.choose.eq_4,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.choose_mono,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.choose_mono._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.coupling,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.coupling._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.coupling._proof_1_3,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.covers.eq_1,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.covers.eq_2,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.cube.eq_1,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.cube.eq_2,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.cube_size,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.cube_size._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.disguise.eq_1,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.energy.eq_1,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.energy_on_family,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Precision,Distinctions.Precision.energy_split,#[propext]
+Lean,Distinctions.Precision,Distinctions.Precision.flag.eq_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.hidden_parity,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.hidden_parity._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.hidden_parity._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.hit_needed,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.hit_needed._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.hit_needed._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.hit_needed._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.indistinguishable,#[propext]
+Lean,Distinctions.Precision,Distinctions.Precision.indistinguishable._simp_1_6,#[propext]
+Lean,Distinctions.Precision,Distinctions.Precision.layer.eq_1,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.layer.eq_2,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.layer.eq_3,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.layer.eq_4,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.layer_size,#[propext]
+Lean,Distinctions.Precision,Distinctions.Precision.layer_sub,#[propext]
+Lean,Distinctions.Precision,Distinctions.Precision.legal_disguise,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.legal_disguise._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.legal_disguise._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.move_mass,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.move_mass._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.names_count,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.order_lower,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.order_lower._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.overlap,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.overlap._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.overlap._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.panel_lower,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.parallelogram,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.parallelogram._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.parseval,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Precision,Distinctions.Precision.path.eq_1,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.path.eq_2,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.path_energy,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Precision,Distinctions.Precision.pop.eq_1,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.pop.eq_2,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.popFalse,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.popTrue,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.query_cost,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.query_cost._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.report.eq_1,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.report.eq_2,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.restrictBit.eq_1,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.term_le_total,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.term_le_total._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.term_le_total._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.total.eq_1,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.total.eq_2,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.total_add,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.total_add._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.total_append,#[propext]
+Lean,Distinctions.Precision,Distinctions.Precision.total_const,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.total_const._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.total_map,#[propext]
+Lean,Distinctions.Precision,Distinctions.Precision.total_mono,#[propext]
+Lean,Distinctions.Precision,Distinctions.Precision.total_mul,#[propext]
+Lean,Distinctions.Precision,Distinctions.Precision.total_sublist,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.total_sublist._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.total_swap,"#[propext, Quot.sound]"
+Lean,Distinctions.Precision,Distinctions.Precision.total_zero,#[propext]
+Lean,Distinctions.Precision,Distinctions.Precision.walsh.eq_1,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.walsh.eq_2,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.walsh_left,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.walsh_right,#[]
+Lean,Distinctions.Precision,Distinctions.Precision.walsh_split,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.Compress.brecOn,#[]
+Lean,Distinctions.Rounds,Distinctions.Rounds.Free.brecOn,#[]
+Lean,Distinctions.Rounds,Distinctions.Rounds.compressionBound,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.compressionBound._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.denominator.eq_1,#[]
+Lean,Distinctions.Rounds,Distinctions.Rounds.exponent,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.exponent._simp_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.exponent_excess,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.exponent_excess._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.freeBound,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.freeBound._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.loss.eq_1,#[]
+Lean,Distinctions.Rounds,Distinctions.Rounds.loss.eq_2,#[]
+Lean,Distinctions.Rounds,Distinctions.Rounds.loss_eq,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.loss_eq._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.lowerPower,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.numerator.eq_1,#[]
+Lean,Distinctions.Rounds,Distinctions.Rounds.pivot_charge,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.pivot_charge._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.pivot_charge._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.sharp_unique,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.sharp_unique._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.sharp_unique._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.sharp_unique._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.sharp_unique._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.sharp_unique._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.strictlySuperlinear,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.strictlySuperlinear._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.upperPower,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.viable,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.viable._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Rounds,Distinctions.Rounds.width_table,#[]
+Lean,Distinctions.Sparse,Distinctions.Sparse.add_bound,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.add_bound._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.add_bound._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.agreement_bound,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.agreement_bound._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.agreement_bound._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.agreement_bound._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.agreement_sharp,#[propext]
+Lean,Distinctions.Sparse,Distinctions.Sparse.agreement_volume,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.agreement_volume._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.agreement_volume._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.bit.eq_1,#[]
+Lean,Distinctions.Sparse,Distinctions.Sparse.bit_le,#[]
+Lean,Distinctions.Sparse,Distinctions.Sparse.common_shift,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.composition,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.composition._simp_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.conditioned,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.conditioned._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.count._proof_1,#[propext]
+Lean,Distinctions.Sparse,Distinctions.Sparse.count.eq_1,#[propext]
+Lean,Distinctions.Sparse,Distinctions.Sparse.count_full,#[propext]
+Lean,Distinctions.Sparse,Distinctions.Sparse.count_le,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.count_le._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.count_mono,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.count_mono._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.cube,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.cube._proof_1_10,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.cube._proof_1_11,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.cube._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.cube._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.cube._proof_1_4,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.cube._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.cube._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.cube._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.cube._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.cube_bound,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.cube_bound._proof_1_1,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.deletion_multiple,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.deletion_multiple._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.deletion_single,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.deletion_single._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.four_cases,#[propext]
+Lean,Distinctions.Sparse,Distinctions.Sparse.freq.eq_1,#[propext]
+Lean,Distinctions.Sparse,Distinctions.Sparse.freq_le,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.freq_le._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.freq_two,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.freq_two._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.marked_center,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.one_edge,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.pair_bound,#[propext]
+Lean,Distinctions.Sparse,Distinctions.Sparse.perm_xor,#[propext]
+Lean,Distinctions.Sparse,Distinctions.Sparse.perm_xor._simp_1_1,#[propext]
+Lean,Distinctions.Sparse,Distinctions.Sparse.recovery,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.rectangle,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.square,#[propext]
+Lean,Distinctions.Sparse,Distinctions.Sparse.total.eq_1,#[propext]
+Lean,Distinctions.Sparse,Distinctions.Sparse.two_edges,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.two_edges._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.two_marks,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.two_marks._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.two_marks._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.two_marks._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.two_marks_volume,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.two_marks_volume._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.volume.eq_1,#[propext]
+Lean,Distinctions.Sparse,Distinctions.Sparse.volume_swap,"#[propext, Quot.sound]"
+Lean,Distinctions.Sparse,Distinctions.Sparse.xor_pattern,#[propext]
+Lean,Distinctions.Sparse,Distinctions.Sparse.xor_pattern._proof_1_1,#[propext]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Example.easy,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Example.hard,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Example.hard._proof_1_2,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Example.involution,#[propext]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Example.outside,#[propext]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Example.positive,#[propext]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Example.triples,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Example.two_bits,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Example.word._proof_1,#[propext]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.GroupCode.decode,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.GroupCode.fanout,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.GroupCode.mk.inj,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.GroupCode.mk.injEq,#[propext]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.GroupCode.mk.sizeOf_spec,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Part.mk.inj,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Part.mk.injEq,#[propext]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Part.mk.sizeOf_spec,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Part.ordered,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Part.scale,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Protocol.empty,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Protocol.fanout,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Protocol.localAt,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Protocol.mk.inj,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Protocol.mk.injEq,#[propext]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Protocol.mk.sizeOf_spec,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.Protocol.step,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.UnitData.empty,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.UnitData.mk.inj,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.UnitData.mk.injEq,#[propext]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.UnitData.mk.sizeOf_spec,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.UnitData.near,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.approximate_four,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.center_transfer,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.certificate,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.certificate._proof_1_6,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.certificate_zero,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.certificate_zero._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.certificate_zero._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.certificate_zero._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.certificate_zero._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.certificate_zero._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.cross_bounds,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.edge_hits,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.edge_hits._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.exception_bound,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.exception_bound._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.exception_bound._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.exception_bound._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.exception_bound._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.exceptional.eq_1,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.exceptional.eq_2,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.flat.eq_1,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.four_rows_broadcast,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.four_rows_one_bit,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.grouped_encoder,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.grouped_intersects,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.grouped_of_intersects,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.grouped_transfer,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.mainTerm.eq_1,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.main_bounds,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.main_bounds._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.main_bounds._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.main_bounds._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.main_bounds._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.main_bounds._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.mass_bounds,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.mass_bounds._proof_1_6,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.minority.eq_1,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.minority.eq_2,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.one_bit_converse,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.one_bit_encoder,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.pairMass.eq_1,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.pairMass.eq_2,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.pairs_add,"#[propext, Classical.choice, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.pairs_add._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.parity.eq_1,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.parity.eq_2,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.parity_split,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.pivot,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.pivot._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.profile_bound,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.protocol_to_units,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.quartic.eq_1,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.quartic.eq_2,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.totalQ.eq_1,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.totalQ.eq_2,#[]
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.unit_grouped,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.z_bounds,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.z_bounds._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.z_bounds._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Thresholds,Distinctions.Thresholds.zero_total,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Timing,Distinctions.Timing.Jobs.mk.inj,#[]
+Lean,Distinctions.Timing,Distinctions.Timing.Jobs.mk.injEq,#[propext]
+Lean,Distinctions.Timing,Distinctions.Timing.Jobs.mk.sizeOf_spec,#[]
+Lean,Distinctions.Timing,Distinctions.Timing.Jobs.wire.eq_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Timing.Transcript.mk.inj,#[]
+Lean,Distinctions.Timing,Distinctions.Timing.Transcript.mk.injEq,#[propext]
+Lean,Distinctions.Timing,Distinctions.Timing.Transcript.mk.sizeOf_spec,#[]
+Lean,Distinctions.Timing,Distinctions.Timing.Tuple.mk.inj,#[]
+Lean,Distinctions.Timing,Distinctions.Timing.Tuple.mk.injEq,#[propext]
+Lean,Distinctions.Timing,Distinctions.Timing.Tuple.mk.sizeOf_spec,#[]
+Lean,Distinctions.Timing,Distinctions.Timing.all_answers,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Timing.feasible.eq_1,#[]
+Lean,Distinctions.Timing,Distinctions.Timing.halfPacking.eq_1,#[]
+Lean,Distinctions.Timing,Distinctions.Timing.halfPacking_exact,"#[Quot.sound, propext]"
+Lean,Distinctions.Timing,Distinctions.Timing.halfPacking_exact._simp_1_3,#[propext]
+Lean,Distinctions.Timing,Distinctions.Timing.halfPacking_exact._simp_1_4,#[propext]
+Lean,Distinctions.Timing,Distinctions.Timing.load.eq_1,#[]
+Lean,Distinctions.Timing,Distinctions.Timing.no_shorter_transcript,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Timing,Distinctions.Timing.no_shorter_transcript._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Timing.no_shorter_transcript._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Timing.packing_bound,"#[Quot.sound, propext]"
+Lean,Distinctions.Timing,Distinctions.Timing.packing_bound._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Timing.price_per_tuple,"#[Quot.sound, propext]"
+Lean,Distinctions.Timing,Distinctions.Timing.price_per_tuple._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Timing.price_per_tuple._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Timing.price_per_tuple._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Timing.price_per_tuple._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Timing.readWire8.eq_1,#[propext]
+Lean,Distinctions.Timing,Distinctions.Timing.read_all,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,Distinctions.Timing.send.eq_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Collective,_private.Distinctions.Collective.0.Distinctions.Collective.labeled.match_1.eq_1,#[]
+Lean,Distinctions.Collective,_private.Distinctions.Collective.0.Distinctions.Collective.labeled.match_1.eq_2,#[]
+Lean,Distinctions.Collective,_private.Distinctions.Collective.0.Distinctions.Collective.run.match_1.eq_1,#[]
+Lean,Distinctions.Collective,_private.Distinctions.Collective.0.Distinctions.Collective.run.match_1.eq_2,#[]
+Lean,Distinctions.Collective,_private.Distinctions.Collective.0.Distinctions.Collective.schedule.match_1.eq_1,#[]
+Lean,Distinctions.Collective,_private.Distinctions.Collective.0.Distinctions.Collective.schedule.match_1.eq_2,#[]
+Lean,Distinctions.Exchange,_private.Distinctions.Exchange.0.Distinctions.Exchange.filled.match_1.eq_1,#[]
+Lean,Distinctions.Exchange,_private.Distinctions.Exchange.0.Distinctions.Exchange.filled.match_1.eq_2,#[]
+Lean,Distinctions.Exchange,_private.Distinctions.Exchange.0.Distinctions.Exchange.same_sum,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,_private.Distinctions.Exchange.0.Distinctions.Exchange.same_sum._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Exchange,_private.Distinctions.Exchange.0.Distinctions.Exchange.shares.match_1.eq_1,#[]
+Lean,Distinctions.Exchange,_private.Distinctions.Exchange.0.Distinctions.Exchange.shares.match_1.eq_2,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.alt.match_1.eq_1,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.alt.match_1.eq_2,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.altW.match_1.eq_1,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.altW.match_1.eq_2,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.altW.match_1.eq_3,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.blank.match_1.eq_1,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.blank.match_1.eq_2,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.bothArgs,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.degree.match_1.eq_1,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.degree.match_1.eq_2,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.degree.match_1.eq_3,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.fuse.match_1.eq_1,#[propext]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.fuse.match_1.eq_2,#[propext]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.hits.match_1.eq_1,#[propext]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.hits.match_1.eq_2,#[propext]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.hits.match_1.eq_3,#[propext]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.orient.match_1.eq_1,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.orient.match_1.eq_2,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.saving.match_1.eq_1,#[propext]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.saving.match_1.eq_2,#[propext]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.saving.match_1.eq_3,#[propext]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.sel.match_1.eq_1,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.sel.match_1.eq_2,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.sel.match_1.eq_3,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.weighted.match_1.eq_1,#[propext]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.weighted.match_1.eq_2,#[propext]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.weighted.match_1.eq_3,#[propext]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.width.match_1.eq_1,#[]
+Lean,Distinctions.Identification,_private.Distinctions.Identification.0.Distinctions.Identification.width.match_1.eq_2,#[]
+Lean,Distinctions.Intervals,_private.Distinctions.Intervals.0.Distinctions.Intervals.mass.match_1.eq_1,#[]
+Lean,Distinctions.Intervals,_private.Distinctions.Intervals.0.Distinctions.Intervals.mass.match_1.eq_2,#[]
+Lean,Distinctions.Memory,_private.Distinctions.Memory.0.Distinctions.Networks.cap_eq,#[propext]
+Lean,Distinctions.Memory,_private.Distinctions.Memory.0.Distinctions.Networks.part_eq,"#[propext, Quot.sound]"
+Lean,Distinctions.Memory,_private.Distinctions.Memory.0.Distinctions.Networks.transport,#[]
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_10,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_11,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_12,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_13,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_14,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_15,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.fill._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.minThree,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.minThree._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.residualRooms,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.residualRooms._proof_1_1,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.triangleBudget,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.triangleBudget._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.triangleBudget._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.triangleBudget._proof_1_3,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.triangleBudget._proof_1_4,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.triangleBudget._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.triangleBudget._proof_1_6,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.triangleBudget._proof_1_7,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.triangleBudget._proof_1_8,"#[propext, Quot.sound]"
+Lean,Distinctions.Networks,_private.Distinctions.Networks.0.Distinctions.Networks.triangleBudget._proof_1_9,"#[propext, Quot.sound]"
+Lean,Distinctions.Observers,_private.Distinctions.Observers.0.Distinctions.Observers.Sharp.collapse.match_1.eq_1,#[]
+Lean,Distinctions.Observers,_private.Distinctions.Observers.0.Distinctions.Observers.Sharp.collapse.match_1.eq_2,#[]
+Lean,Distinctions.Observers,_private.Distinctions.Observers.0.Distinctions.Observers.Sharp.collapse.match_1.eq_3,#[]
+Lean,Distinctions.Observers,_private.Distinctions.Observers.0.Distinctions.Observers.evolve.match_1.eq_1,#[]
+Lean,Distinctions.Observers,_private.Distinctions.Observers.0.Distinctions.Observers.evolve.match_1.eq_2,#[]
+Lean,Distinctions.Operators,_private.Distinctions.Operators.0.Distinctions.Operators.it.match_1.eq_1,#[]
+Lean,Distinctions.Operators,_private.Distinctions.Operators.0.Distinctions.Operators.it.match_1.eq_2,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.Bits.match_1.eq_1,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.Bits.match_1.eq_2,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.choose.match_1.eq_1,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.choose.match_1.eq_2,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.choose.match_1.eq_3,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.choose.match_1.eq_4,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.covers.match_1.eq_1,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.covers.match_1.eq_2,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.pop.match_1.eq_1,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.pop.match_1.eq_2,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.report.match_1.eq_1,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.report.match_1.eq_2,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.total.match_1.eq_1,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.total.match_1.eq_2,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.walsh.match_1.eq_1,#[]
+Lean,Distinctions.Precision,_private.Distinctions.Precision.0.Distinctions.Precision.walsh.match_1.eq_2,#[]
+Lean,Distinctions.Rounds,_private.Distinctions.Rounds.0.Distinctions.Rounds.loss.match_1.eq_1,#[]
+Lean,Distinctions.Rounds,_private.Distinctions.Rounds.0.Distinctions.Rounds.loss.match_1.eq_2,#[]
+Lean,Distinctions.Thresholds,_private.Distinctions.Thresholds.0.Distinctions.Thresholds.minority.match_1.eq_1,#[]
+Lean,Distinctions.Thresholds,_private.Distinctions.Thresholds.0.Distinctions.Thresholds.minority.match_1.eq_2,#[]
+Lean,Distinctions.Thresholds,_private.Distinctions.Thresholds.0.Distinctions.Thresholds.parity.match_1.eq_1,#[]
+Lean,Distinctions.Thresholds,_private.Distinctions.Thresholds.0.Distinctions.Thresholds.parity.match_1.eq_2,#[]
+Lean,Distinctions.Thresholds,_private.Distinctions.Thresholds.0.Distinctions.Thresholds.totalQ.match_1.eq_1,#[]
+Lean,Distinctions.Thresholds,_private.Distinctions.Thresholds.0.Distinctions.Thresholds.totalQ.match_1.eq_2,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.boxes.match_1.eq_1,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.boxes.match_1.eq_2,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.cross_term,"#[propext, Quot.sound, Classical.choice]"
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.cross_term._proof_1_1,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.cross_term._proof_1_2,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.cross_term._proof_1_3,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.cross_term._proof_1_4,"#[Classical.choice, propext, Quot.sound]"
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.cross_term._proof_1_5,"#[propext, Quot.sound]"
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.fiveFlow.match_1.eq_1,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.fiveFlow.match_1.eq_10,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.fiveFlow.match_1.eq_11,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.fiveFlow.match_1.eq_12,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.fiveFlow.match_1.eq_2,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.fiveFlow.match_1.eq_3,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.fiveFlow.match_1.eq_4,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.fiveFlow.match_1.eq_5,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.fiveFlow.match_1.eq_6,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.fiveFlow.match_1.eq_7,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.fiveFlow.match_1.eq_8,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.fiveFlow.match_1.eq_9,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.fiveFlow.match_3.eq_1,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.parityFlow.match_1.eq_1,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.parityFlow.match_1.eq_10,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.parityFlow.match_1.eq_2,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.parityFlow.match_1.eq_3,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.parityFlow.match_1.eq_4,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.parityFlow.match_1.eq_5,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.parityFlow.match_1.eq_6,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.parityFlow.match_1.eq_7,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.parityFlow.match_1.eq_8,#[]
+Lean,Distinctions.Timing,_private.Distinctions.Timing.0.Distinctions.Counting.parityFlow.match_1.eq_9,#[]
+Certified,Extensions.Boundary,Distinctions.Boundary.aggregate,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Boundary,Distinctions.Boundary.flat_face,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Boundary,Distinctions.Boundary.generators,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Boundary,Distinctions.Boundary.group_score,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Boundary,Distinctions.Boundary.group_score._proof_1,"#[propext, Quot.sound]"
+Certified,Extensions.Boundary,Distinctions.Boundary.round_scores,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Boundary,Distinctions.Boundary.round_scores._proof_1,"#[propext, Quot.sound]"
+Certified,Extensions.Communication,Distinctions.Communication.count_success,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Communication,Distinctions.Communication.cover,"#[Classical.choice, propext, Quot.sound]"
+Certified,Extensions.Communication,Distinctions.Communication.displacement,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Communication,Distinctions.Communication.fanout,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Communication,Distinctions.Communication.fiber_criterion,"#[Classical.choice, propext, Quot.sound]"
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.Agree.a,#[]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.Agree.b,#[]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.Agree.c,#[]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.Agree.d,#[]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.Input.mk.inj,#[]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.Input.mk.injEq,#[propext]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.Input.mk.sizeOf_spec,#[]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.Valid.a,#[]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.Valid.b,#[]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.Valid.c,#[]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.Valid.d,#[]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.achievability,"#[propext, Quot.sound]"
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.alphabet_count,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.change_coordinate,#[Quot.sound]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.converse,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.exact_columns,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.exact_price,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.exact_price.functorial,#[]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.normalize,#[Quot.sound]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.pad.eq_1,#[]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.pad_injective,"#[Quot.sound, propext]"
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.plus.eq_1,#[]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.price_eq,"#[propext, Quot.sound]"
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.price_eq._proof_1,"#[propext, Quot.sound]"
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.send.eq_1,#[]
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.separated,"#[Quot.sound, propext, Classical.choice]"
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.sign_price,"#[propext, Quot.sound]"
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.sign_price._proof_1,"#[propext, Quot.sound]"
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.word_count,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.FiveReaders,Distinctions.FiveReaders.xor_cancel,"#[Quot.sound, propext]"
+Certified,Extensions.MessageRate,Distinctions.MessageRate.lower,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.MessageRate,Distinctions.MessageRate.upper,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Translates,Distinctions.Translates.bernoulli,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Translates,Distinctions.Translates.bernoulli._proof_1,"#[propext, Quot.sound]"
+Certified,Extensions.Translates,Distinctions.Translates.cover,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Translates,Distinctions.Translates.enough,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Translates,Distinctions.Translates.enough._proof_1,"#[propext, Quot.sound]"
+Certified,Extensions.Translates,Distinctions.Translates.enough._proof_2,"#[propext, Quot.sound]"
+Certified,Extensions.Translates,Distinctions.Translates.short_cover,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Witness,Distinctions.Witness.diagonal,"#[propext, Classical.choice, Quot.sound]"
+Certified,Extensions.Witness,Distinctions.Witness.first_even,"#[propext, Classical.choice, Quot.sound]"
+Certified,Extensions.Witness,Distinctions.Witness.independent,"#[propext, Classical.choice, Quot.sound]"
+Certified,Extensions.Witness,Distinctions.Witness.multiply._proof_1,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Witness,Distinctions.Witness.multiply._proof_2,"#[propext, Quot.sound, Classical.choice]"
+Certified,Extensions.Witness,Distinctions.Witness.panel.eq_1,"#[propext, Classical.choice, Quot.sound]"
+Certified,Extensions.Witness,Distinctions.Witness.panel.eq_2,"#[propext, Classical.choice, Quot.sound]"
+Certified,Extensions.Witness,Distinctions.Witness.run.eq_1,"#[propext, Classical.choice, Quot.sound]"
+Certified,Extensions.Witness,Distinctions.Witness.run.eq_2,"#[propext, Classical.choice, Quot.sound]"
+Certified,Extensions.Witness,Distinctions.Witness.spans,"#[propext, Classical.choice, Quot.sound]"
+Certified,Extensions.Witness,Distinctions.Witness.tagged,"#[propext, Classical.choice, Quot.sound]"
+Certified,Extensions.Witness,Distinctions.Witness.test,"#[propext, Classical.choice, Quot.sound]"
+Certified,Extensions.Witness,Distinctions.Witness.thin_spec,"#[propext, Classical.choice, Quot.sound]"
+Certified,Extensions.Witness,_private.Extensions.Witness.0.Distinctions.Witness.panel.match_1.eq_1,#[]
+Certified,Extensions.Witness,_private.Extensions.Witness.0.Distinctions.Witness.panel.match_1.eq_2,#[]
+Certified,Extensions.Witness,_private.Extensions.Witness.0.Distinctions.Witness.run.match_1.eq_1,#[]
+Certified,Extensions.Witness,_private.Extensions.Witness.0.Distinctions.Witness.run.match_1.eq_2,#[]
+Planar/Lean,Concentration,Distinctions.Regime._proof_1,#[]
+Planar/Lean,Concentration,Distinctions.Regime._proof_2,#[]
+Planar/Lean,Concentration,Distinctions.Regime._proof_3,#[]
+Planar/Lean,Concentration,Distinctions.Regime._proof_4,#[]
+Planar/Lean,Concentration,Distinctions.Regime._proof_5,#[]
+Planar/Lean,Concentration,Distinctions.Regime._proof_6,#[]
+Planar/Lean,SplitSigns,Distinctions.abs_ge_deficit,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Transverse,Distinctions.balanced_signs,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Transverse,Distinctions.balanced_signs._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,Conjecture,Distinctions.ben_av_conjecture_3_3,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Deletion,Distinctions.charge_lower._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,Deletion,Distinctions.charge_lower._proof_2,"#[propext, Quot.sound]"
+Planar/Lean,CompactTie,Distinctions.compact_tie,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Comparison,Distinctions.comparison_combined,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Comparison,Distinctions.comparison_log_sub,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Comparison,Distinctions.comparison_logs,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Comparison,Distinctions.comparison_polynomial,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Comparison,Distinctions.comparison_powers,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Comparison,Distinctions.comparison_seven_powers,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Transverse,Distinctions.corrected_spread,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Five,Distinctions.critical_entropy_lower,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Rate,Distinctions.critical_first_order,"#[Quot.sound, propext, Classical.choice]"
+Planar/Lean,Limit,Distinctions.critical_le_two,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,QuantUpper,Distinctions.critical_le_two_sub,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,SharpUpper,Distinctions.critical_log_bound,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Limit,Distinctions.critical_lower,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Upper,Distinctions.critical_lt_of_better,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Previous,Distinctions.critical_lt_of_comparison,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Upper,Distinctions.critical_lt_two,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Previous,Distinctions.critical_one_lt,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Previous,Distinctions.critical_previous_bound,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Previous,Distinctions.critical_previous_bound._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,Previous,Distinctions.critical_previous_bound._proof_2,"#[propext, Quot.sound]"
+Planar/Lean,Winners,Distinctions.critical_step,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Winners,Distinctions.critical_step._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,Winners,Distinctions.critical_step._proof_2,"#[propext, Quot.sound]"
+Planar/Lean,Winners,Distinctions.critical_step._proof_3,"#[propext, Quot.sound]"
+Planar/Lean,Conjecture,Distinctions.critical_strictMono,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Conjecture,Distinctions.critical_strictMono._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,Conjecture,Distinctions.critical_strictMono._proof_2,"#[propext, Quot.sound]"
+Planar/Lean,Limit,Distinctions.critical_tendsto_two,"#[Quot.sound, propext, Classical.choice]"
+Planar/Lean,Five,Distinctions.critical_two_ge,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Previous,Distinctions.critical_two_lt,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,DeleteConcentrated,Distinctions.delete_concentrated,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Deletion,Distinctions.deletion_exists,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Deletion,Distinctions.deletion_exists._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,Deletion,Distinctions.deletion_from_edges,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Deletion,Distinctions.deletion_gain,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,DeletePair,Distinctions.deletion_suboptimal,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,DeletePair,Distinctions.deletion_suboptimal._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,DeletePair,Distinctions.deletion_suboptimal._proof_2,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Moments,Distinctions.dot2._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,Moments,Distinctions.dot2._proof_2,"#[propext, Quot.sound]"
+Planar/Lean,Moments,Distinctions.dot3._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,Moments,Distinctions.dot3._proof_2,"#[propext, Quot.sound]"
+Planar/Lean,Moments,Distinctions.dot4._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,Moments,Distinctions.dot4._proof_2,"#[propext, Quot.sound]"
+Planar/Lean,Upper,Distinctions.energy_continuousAt,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,EntropyFrame,Distinctions.entropy._proof_1,#[]
+Planar/Lean,Estimates,Distinctions.entropy_estimates,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Estimates,Distinctions.entropy_linear,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,EntropyFrame,Distinctions.entropy_lower,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,EntropyFrame,Distinctions.entropy_lower._proof_2,"#[propext, Quot.sound]"
+Planar/Lean,EntropyFrame,Distinctions.entropy_lower._proof_3,"#[propext, Quot.sound]"
+Planar/Lean,Entropy,Distinctions.entropy_scalar,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,EntropyFrame,Distinctions.entropy_upper,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,EntropyFrame,Distinctions.entropy_upper._proof_2,"#[propext, Quot.sound]"
+Planar/Lean,EntropyFrame,Distinctions.entropy_upper._proof_3,"#[propext, Quot.sound]"
+Planar/Lean,Moments,Distinctions.fourth_moment,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Moments,Distinctions.fourth_moment._proof_1,#[]
+Planar/Lean,Moments,Distinctions.fourth_moment._proof_2,#[]
+Planar/Lean,DeletePair,Distinctions.leftPt.eq_1,#[]
+Planar/Lean,Parity,Distinctions.odd_projection,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Limit,Distinctions.optimal_below,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Limit,Distinctions.optimal_below._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,Limit,Distinctions.optimal_below._proof_2,"#[propext, Quot.sound]"
+Planar/Lean,CompactTie,Distinctions.optimal_below_critical,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,CompactTie,Distinctions.optimal_critical,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Axes,Distinctions.principal_axes,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Upper,Distinctions.realize_configuration,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Upper,Distinctions.repeated_attains,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Upper,Distinctions.repeated_attains._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,DeletePair,Distinctions.rightPt.eq_1,#[]
+Planar/Lean,Entropy,Distinctions.rpow_tangent,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Moments,Distinctions.second_moment,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Small,Distinctions.small_excluded,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,SplitSigns,Distinctions.split_equiv,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,SplitSigns,Distinctions.split_equiv._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,SplitSigns,Distinctions.split_equiv._proof_2,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,SplitSigns,Distinctions.split_equiv._proof_3,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,CompactTie,Distinctions.spread._proof_1,#[]
+Planar/Lean,CompactTie,Distinctions.strict_winner_above,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,DeletePair,Distinctions.sum_split,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,QuantUpper,Distinctions.symmetric_bound,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,QuantUpper,Distinctions.symmetric_configuration,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,QuantUpper,Distinctions.symmetric_configuration._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,QuantUpper,Distinctions.symmetric_configuration._proof_2,#[]
+Planar/Lean,Moments,Distinctions.third_moment,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Moments,Distinctions.third_moment._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,Moments,Distinctions.third_moment._proof_2,"#[propext, Quot.sound]"
+Planar/Lean,Concentration,Distinctions.tie_concentration,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Upper,Distinctions.tight_attains_two,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Upper,Distinctions.tight_attains_two._proof_1,"#[propext, Quot.sound]"
+Planar/Lean,Transverse,Distinctions.transverse_gap,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Upper,Distinctions.two_not_optimal,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Winners,Distinctions.winner_bounds,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Axes,_private.Axes.0.Distinctions.align_moments,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Axes,_private.Axes.0.Distinctions.half_turn,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,CompactTie,_private.CompactTie.0.Distinctions.cx,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,CompactTie,_private.CompactTie.0.Distinctions.cy,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,CompactTie,_private.CompactTie.0.Distinctions.energy_cont,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,CompactTie,_private.CompactTie.0.Distinctions.spread_cont,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,CompactTie,_private.CompactTie.0.Distinctions.unit_bound,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Comparison,_private.Comparison.0.Distinctions.comparison_exp,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Comparison,_private.Comparison.0.Distinctions.comparison_rpow,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Concentration,_private.Concentration.0.Distinctions.lower_linear,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Concentration,_private.Concentration.0.Distinctions.quadratic_pos,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Concentration,_private.Concentration.0.Distinctions.small_poly,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,DeleteConcentrated,_private.DeleteConcentrated.0.Distinctions.deficit_bound,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,DeleteConcentrated,_private.DeleteConcentrated.0.Distinctions.regroup_deficit,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,DeletePair,_private.DeletePair.0.Distinctions.block_tie,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,DeletePair,_private.DeletePair.0.Distinctions.optimal_subframe,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,DeletePair,_private.DeletePair.0.Distinctions.pair_erasure,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Deletion,_private.Deletion.0.Distinctions.charge_lower,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Entropy,_private.Entropy.0.Distinctions.lastFactor._proof_4,#[]
+Planar/Lean,Entropy,_private.Entropy.0.Distinctions.lastFactor._proof_5,#[]
+Planar/Lean,Entropy,_private.Entropy.0.Distinctions.lastFactor._proof_6,#[]
+Planar/Lean,Entropy,_private.Entropy.0.Distinctions.residual._proof_1,#[]
+Planar/Lean,Entropy,_private.Entropy.0.Distinctions.residual._proof_2,#[]
+Planar/Lean,Entropy,_private.Entropy.0.Distinctions.residual._proof_3,#[]
+Planar/Lean,Entropy,_private.Entropy.0.Distinctions.residual.eq_1,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Entropy,_private.Entropy.0.Distinctions.residual_deriv,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Entropy,_private.Entropy.0.Distinctions.residual_mvt,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Entropy,_private.Entropy.0.Distinctions.residual_nonneg,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Estimates,_private.Estimates.0.Distinctions.entropy_core,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Five,_private.Five.0.Distinctions.entropy_to_deficit,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Five,_private.Five.0.Distinctions.log_coeff_pos,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Limit,_private.Limit.0.Distinctions.critical_bdd,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Limit,_private.Limit.0.Distinctions.pair_bound,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Limit,_private.Limit.0.Distinctions.row_defect,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Limit,_private.Limit.0.Distinctions.unit_dot_bound,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Moments,_private.Moments.0.Distinctions.axial,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Moments,_private.Moments.0.Distinctions.dot2,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Moments,_private.Moments.0.Distinctions.dot3,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Moments,_private.Moments.0.Distinctions.dot4,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Parity,_private.Parity.0.Distinctions.round_signs,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,QuantUpper,_private.QuantUpper.0.Distinctions.power_loss,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,SharpUpper,_private.SharpUpper.0.Distinctions.comparison_at_log_bound,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,SharpUpper,_private.SharpUpper.0.Distinctions.loss_bound,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,SplitSigns,_private.SplitSigns.0.Distinctions.sign_card_bound,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Transverse,_private.Transverse.0.Distinctions.large_spread,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Transverse,_private.Transverse.0.Distinctions.tangent_bound,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Transverse,_private.Transverse.0.Distinctions.transverse_cauchy,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Winners,_private.Winners.0.Distinctions.gap_large,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Winners,_private.Winners.0.Distinctions.row_entropy_nonneg,"#[propext, Quot.sound, Classical.choice]"
+Planar/Lean,Winners,_private.Winners.0.Distinctions.size_gap,"#[propext, Quot.sound, Classical.choice]"

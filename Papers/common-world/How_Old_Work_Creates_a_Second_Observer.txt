@@ -1,0 +1,649 @@
+How Old Work Creates a Second Observer
+Common World · DCCXLIII–DCCXLVIII   /   Research draft
+Source paper   How_Old_Work_Creates_a_Second_Observer.pdf
+
+Exchange, recovery and the cost of keeping a receipt
+
+Three contacts each either pass an occupied job to the other side or leave it alone. A first job went through contacts 1 and 2 and had to cross exactly once. Another went through 2 and 3 with the same duty. What can still be used after both jobs have left?
+
+Nobody needs to know which row was present. In either row the outer contacts agreed. Exchanging the first two makes the outer contacts disagree. A new job passing through the two outer contacts now crosses exactly when the exchange happened.
+
+Result
+
+We derive a quantum encounter for which this rearrangement is forced by the continued recovery of an old job. The physical distinction it records is the exchange symmetry of two incoming systems. Their individual states can remain completely unknown. The same delivery operation then uses the record on a later occupied job.
+
+Broad survival requirements alone allow a population that never makes this record. We identify the extra obligations, derive the conditional law, and show how reusing a finite record changes the dynamics.
+
+Common World DCCXLIII--DCCXLVIII Research draft Companion to What Recovery Forces. The main arguments are given here.
+
+§ 1   01 SCOPE   /   Which obligations force a record?
+
+Can the occupants continue doing every job that has already been promised? If so, must another part of the population learn something about a new encounter? The answers depend on what becomes inaccessible between the encounter and delivery.
+
+Three levels of the argument
+
+Survival alone. Keeping unknown jobs recoverable, preserving unordered letters after a miss, and retaining one earlier opportunity from each origin at either departure do not force a record of exchange symmetry. Section 2 gives explicit alternatives.
+
+A competing delivery. Each of two pairs of occupied slots can have two different requests. Require the old order to remain untouched if the other pair supplies identical requests. When both have different requests, require either recipient to have an equal chance of retaining each alternative. These tests select a unitary even among noisy channels. A second derivation uses immediate exact return and a nontrivial response instead of equal chances.
+
+An unfinished old job. Suppose a job affected by that unitary has to be delivered after the other pair has left. Its last operation is fixed by an earlier contract. We derive the compensating action on the contacts by which delivery is completed. Two older deliveries make that action readable with no knowledge of the starting orientation.
+
+What the derivation buys
+
+A single eligible encounter forces exactly the equal redistribution of signed pair weights obtained in §§8A--C of What Recovery Forces. It also leaves a usable record in the population. At a later time the same finite apparatus can instead report the parity of several contacts. We compute the change in the law under repeated use.
+
+Sections 3–6 concern two lists of competing requests. Sections 7–13 use three pieces of older material and a busy delivery. The final sections treat repeated use, quantitative limits and links to the other branches.
+
+§ 2   02 NEGATIVE RESULT   /   Why the earlier duties leave a choice
+
+A relation slot has Hilbert space $\C^d$, $d\ge3$. Write $F$ for interchange of two slots and $P$ for the projector on $\Phi=d^{-1/2}\sum_i\ket{ii}$. Earlier calculations derived this test from recovery with a hidden route, exchange symmetry, repeatability and acceptance of some identical inputs. We take that result as input. Let
+
+    S=(I+F)/2-P,\qquad A=(I-F)/2,\qquad Q=I-P .
+
+On a miss a remaining freedom is the coefficient $z$ multiplying $S\rho A$. The adjoint block has its conjugate. Both diagonal blocks survive.
+
+Two ways to avoid making a usable observer
+
+First let recognition use $P$ with the usual occupied service, and failure use $Q$ alone. The missed pair retains every unordered alternative of an admissible alphabet and $z=1$. A separate resolved service can still exchange one of two spares on each side uniformly. One old opportunity per origin remains available on each side. This is the earlier interruption duty. Its spare choices need never depend on the exchange sign of a missed pair.
+
+Second, put a fair classical bit beside the failed pair. Interchange the pair on one bit value and do nothing on the other. On an exchange eigenstate the chosen action is only a phase. The bit remains in its old mixed state in both cases. Ignoring it gives $z=0$. Someone with the bit can even undo the interchange on arbitrary inputs. No measurement of that bit tells the sign.
+
+Which record does the earlier equivalence refer to?
+
+A purification of the random bit would turn the relative phase into a distinguishable joint state. Such a purification might never be accessible to the population. The earlier equivalence concerns the complete dilation. It does not imply the existence of a second material reader.
+
+The original obligations allow either counterexample on misses. One must supply a reason for a competing delivery to interfere with older work and a reason why the old work still has to be delivered after separation.
+
+§ 3   03 COMPETING CLAIMS   /   An inverse problem for one encounter
+
+Write $X=(X_1,X_2)$ and $C=(C_1,C_2)$ for two lists of two equal slots each. Their dimensions can differ between lists and are at least three. A general quantum channel acts on the four slots. Ancillas and losses are allowed. No memory reaches the tests below unless included in those slots.
+
+Preserve what the two lists used to contain
+
+For each list, in any orthonormal alphabet, a reader of that list alone must recover the unordered pair of distinct input letters. The reader knows the alphabet. It receives no indication of whether the encounter ran or the list was left alone. Both orders and arbitrary inputs on the other list are allowed. The two letters can go to different recipients.
+
+We apply this test to arbitrary occupied jobs in every basis. When it is applied to relation slots only on the old miss space, real alphabets and the previous miss restriction suffice. Section 4 explains the adjustment.
+
+Two decisions about delivery
+
+If one list agrees, preserve the other order. When $C$ has two identical letters, an ordered distinct input on $X$ must remain in order. Require the reverse statement too. This preserves an established delivery in the absence of competing alternatives. It is an additional requirement.
+
+If both lists disagree, protect either departure. Prepare two different orthogonal letters on each list. Each output position of either list may be the only one available next. Require that each old letter be found there with probability at least $1/2$. This is the largest common guarantee possible since a position has only two alternatives. Equivalently require equal marginal opportunities. No independence of the two lists' assignments is requested.
+
+Guaranteeing that some alternative survives does not imply the equal guarantee for each possible demand. Section 6 replaces this probability requirement by a different recovery test.
+
+The choices are tested on counterfactual inputs. There is no runtime test for equality of unknown quantum states. The old split of two already paired opportunities is discussed separately in §13.
+
+§ 4   04 CLASSIFICATION   /   Why only the exchange sectors survive
+
+Dilate the encounter to an isometry $V$. Take matrix elements of $V$ in the other list and the environment. Each resulting operator $K$ on the first list obeys, for two distinct letters of any fixed basis,
+
+    K\ket{xy}=a_{xy}\ket{xy}+b_{xy}\ket{yx}+\sum_j c_j\ket{jj}.
+
+Indeed each idle ordered input with a different unordered label must be orthogonal to the output, including each of its component vectors. This follows from the certain reading.
+
+Eliminate the diagonal
+
+Rotate $y$ with a third letter $v$ to $(y\pm v)/\sqrt2$. The diagonal terms in $K\ket{xy}\pm K\ket{xv}$ cannot produce an off-diagonal word within the rotated $y,v$ plane. Using both signs shows $c_y=c_v$ for the original $K\ket{xy}$. Replace $v$ by $\ii v$ and repeat. Its diagonal coefficient changes sign, so both coefficients vanish. Rotating $x$ instead removes the last coefficient.
+
+Expand the same rotated inputs after this elimination. The two coefficients $a,b$ agree along each row and column of ordered distinct pairs. These pairs are connected by such moves for dimension at least three. The coefficients are unchanged by a two-coordinate rotation, using a third fixed coordinate. Sums of rotated off-diagonal words now determine $K$ on $\ket{xx}-\ket{yy}$ and, with a phase, $\ket{xx}+\ket{yy}$. Thus $K=aI+bF$.
+
+Apply the argument twice
+
+Let $E_0=(I+F)/2$ and $E_1=(I-F)/2$. Applying the same argument to the other list gives unit environment vectors $e_{ab}$ with
+
+    V=\sum_{a,b=0}^1 E_a^X E_b^C\otimes e_{ab}.
+
+Each norm is one by isometry. On a relation list restricted to $Q$ replace $E_0$ by $S$. With real bases any remaining diagonal leakage is a multiple of $\Phi$. It vanishes if the miss stays in $Q$. The real diagonal differences span the rest.
+
+The proof used no exchange symmetry of the channel itself. On the restricted list one can use equal complex letters with $x^{\mathsf T}x=0$ for the agreement trial, or a known symmetric traceless input.
+
+§ 5   05 RIGIDITY   /   Two deliveries force a reciprocal unitary
+
+For an ordered orthogonal input, the normalized even and odd exchange components have equal amplitudes. Mixing them back into the two orders makes the reversal probability one fourth the squared distance between their environment vectors.
+
+With an identical companion, the order test of §3 consequently gives
+
+    e_{00}=e_{10}=e_{01}=e .
+
+For two distinct letters on each side let $v=e_{11}$. There is weight $1/2$ in the odd companion sector. Only that sector can reverse the first list. Hence for either list
+
+    p_{\rm reverse}=\frac{1-\Re\langle e,v\rangle}{4} \le\frac12 .
+
+The equal departure guarantee forces equality. Two unit vectors have real inner product $-1$ only when $v=-e$. Thus even the environment factors out. The forced material gate is
+
+    \boxed{ G_{XC}=I-2 E_1^X E_1^C = E_0^X\otimes I_C+E_1^X\otimes F_C = I_X\otimes E_0^C+F_X\otimes E_1^C .}
+
+Either pair can be regarded as the one that observed the other. There is no designated direction in the interaction.
+
+Where the sign becomes readable
+
+When $X$ is in sector $s=0,1$, an ordered pair $uv$ on $C$ leaves as $uv$ or $vu$. For orthogonal $u,v$ these are perfectly distinguishable. For general independent density matrices $\rho,\sigma$, the residual exchange coherence on $X$ is $\Tr F_C(\rho\otimes\sigma)=\Tr\rho\sigma$. A shared preparation $\tau$ instead gives $\Tr(F_C\tau)$.
+
+The forced gate is coherent. Nobody measured an ordered input. On a superposition of exchange sectors, the order of the other pair can carry away the missing phase information.
+
+The two marginals need no supplied common coin. Expansion gives $(I+F_X+F_C-F_XF_C)/2$. On distinct product letters the four order assignments each have probability $1/4$. The minus sign is necessary for the old idle delivery.
+
+§ 6   06 SECOND DERIVATION   /   Replace fairness by exact return
+
+Suppose the same channel, used twice on the two lists, restores all their contents with arbitrary references. The second use has no access to a hidden memory of the first. Keep the unordered and agreement tests. Require only some nontrivial response on the two lists.
+
+Section 5 leaves a single overlap $\gamma$ multiplying coherence between the odd-odd block and the other three. Repetition squares that overlap. Since the identity channel restores all such coherences, $\gamma^2=1$. The choice $+1$ has no effect on any input. The only remaining possibility is $-1$, exactly the same $G$. No statistical target or preferred rate enters this derivation.
+
+A quantitative version
+
+Maintain exact preservation of unordered contents. Suppose the two quiet reversal probabilities are at most $\epsilon$, and the active reversal chance of $X$ is at least $1/2-\delta$. Then
+
+    \|e_{10}-e_{00}\|,\ \|e_{01}-e_{00}\|\le2\sqrt\epsilon,\qquad \|e_{11}+e_{01}\|\le 2\sqrt{\epsilon+2\delta}.
+
+For the last inequality use the sum of the two squared distances $\|e_{10}-e_{00}\|^2+\|e_{11}-e_{01}\|^2$, which equals eight times the active reversal chance. Orthogonality of the four material sectors then bounds the isometry error relative to $G\otimes e_{00}$ by
+
+    2\sqrt\epsilon+2\sqrt{\epsilon+2\delta}.
+
+This also bounds half the channel diamond distance by applying the isometries to a purified input, including any reference, and discarding the environment.
+
+Why the agreement test matters
+
+Independent half exchanges $(I+\ii F_X)(I+\ii F_C)/2$ preserve both unordered lists and give the same four fair frequencies. They never create a record in the opposite list. They fail the quiet test. Requiring only a possible later inverse admits all odd-odd phases when the inverse can be chosen separately.
+
+The two derivations select the same coherent gate for different reasons. Immediate exact return means the same channel used again on the same material. Merely having reversible microscopic equations does not imply that duty.
+
+§ 7   07 THE MISSING STEP   /   Make the old service carry the answer
+
+There is a trap in §5. Arbitrary cargo need not arrive as orthogonal letters. For example, on a pair of identical jobs $F_C$ has no effect at all. The cargo itself cannot be the sole reliable record. The important case is an old job which must still be delivered after the source of the permutation is gone.
+
+A cut in the permitted access
+
+The interaction from §5 acts on $X$ and on a physical pair $C$ of occupied loads. For definite exchange sector $s$ of $X$ it acts as $F_C^s$. The other degrees of freedom that remain with the job can be updated during the encounter. After the cut $X$ is inaccessible. The previously specified delivery must work with the material that remains.
+
+First suppose the old logical job is the raw input to $C$ and a common downstream channel has to return it. Write $\tau_s$ for the state of all advice accompanying the reversed or unreversed job. For each definite $s$ the physical job channel is unitary on its entire input, so this advice cannot depend on the unknown job. To see this, purify the operation. Each basis input has a pure job marginal. Superposing any two basis inputs forces the two environmental vectors to coincide.
+
+Send either $uv$ with $s=0$ or $vu$ with $s=1$, using orthogonal letters. The same physical job $uv$ arrives in both cases, but recovery must return different answers. Contractivity of trace distance gives
+
+    1\le\tfrac12\|\tau_0-\tau_1\|_1\le1 .
+
+Hence the remaining advice must be a perfect sign record. With worst wrong-answer probability at most $\epsilon$ the bound becomes $1-2\epsilon$.
+
+What has been assumed
+
+The gate is calibrated as a bare interaction. We retain its action on the job for each definite sector when coupling the other material. The extended channel can dephase the sectors. Requiring the entire reduced $XC$ channel still to be unitary would forbid all such records.
+
+This is the orthogonal-program argument for a concrete task. The next sections replace the unspecified advice and downstream recovery by contact material and the same old service.
+
+§ 8   08 MATERIAL   /   Two successful jobs leave one usable relation
+
+Let $Y_1,Y_2,Y_3$ be three complete contact registers. Each contains a pair of $d$-level relation slots. $P_j$ denotes its native Bell test, $Q_j=I-P_j$. We write $b_j=1$ on $P_j$ and $b_j=0$ on $Q_j$. No projective measurement is required for the coherent gate
+
+    D_j(C)=Q_j\otimes I_C+P_j\otimes F_C .
+
+Recognition exchanges two occupied cells and preserves both unknown states. The expression uses the coherent form of this service. Its implementation is an input. For definite statuses it agrees with the resolved action.
+
+Use the old jobs to characterize the material
+
+One independent job pair had to be exchanged by $D_2D_1$, a different one by $D_3D_2$. Both were required to work for every input including references. During these two passages the contacts were retained. Each exchange is correct exactly when its two status values differ. To prove necessity even for superpositions, put orthogonal letters on the job. The wrong output has squared norm equal to the weight on the wrong parity. The two parity projectors commute. The entire prior support must therefore lie in
+
+    \boxed{\mathcal L=\mathrm{ran}(Q_1P_2Q_3+P_1Q_2P_3).}
+
+Conversely this support suffices. On it the two job channels are swaps tensored with identity on the contact material. Arbitrary internal states, coherent superpositions of 010 and 101, and mixtures remain allowed.
+
+Is that a hidden initial bit?
+
+There are two correlated constraints. No individual answer is fixed. For independent tracial registers $p=\Pr(P)=1/d^2$. The weight of $\mathcal L$ is
+
+    p(1-p)^2+p^2(1-p)=p(1-p).
+
+At $d=3$ the fraction is $8/81$. This counts a sector of an initial ensemble. Conditioning on successful past work cannot itself prepare an entire population in that sector.
+
+The two old crossings are substantive tasks on independent jobs. They are additional structure relative to the original all-pairs gas. The result explains the material available if they have been fulfilled.
+
+§ 9   09 NECESSITY   /   What has to change to finish a third job?
+
+Let $g=b_1=b_3$ on the old support, so $b_2=1-g$. An unfinished third job has an agreed interpretation. Its physical pair $C$ would have been delivered by $D_1(C)$, so its logical value is $F_C^g$ applied to its current contents. This statement is coherent, meaning the logical pair is defined in the frame given by $D_1$. Every logical input is allowed.
+
+Now perform the competing delivery on $X,C$. The effect on the physical pair for sign $s$ is $F_C^s$. The first two contact registers can change. Contact 3 is elsewhere and remains untouched. The only final delivery of the old job is still $D_1$. No appeal to $X$ or its past is possible.
+
+Forced change of the first contact
+
+On each old status block and definite $s$, the physical job has undergone a unitary. As in §7 the remaining material cannot learn its unknown contents. The old duty thus implies
+
+    F_C^{b'_1} F_C^s=F_C^g \Longrightarrow b'_1=g⊕ s .
+
+The equation holds on output support. A wrong status would reverse an ordered pair of orthogonal letters. Its probability cannot be canceled by the other status. Orthogonality on each block and linearity extend the support statement to superpositions, even with an external reference.
+
+As $b_3=g$ we obtain
+
+    \boxed{b'_1⊕ b_3=s.}
+
+No one was required to report $s$. The first contact must change its effective response to preserve the old work. The distant contact still has the old response. Their difference is precisely the new distinction.
+
+What remains free
+
+If the two available contacts must keep their multiset of answers, they must exchange the answers for $s=1$. Their internal transformations on degenerate spaces and possible phases are not fixed. If $C$ may be directly reversed again before the cut, the old job can bypass the contact change.
+
+Only a relative action matters. If contact 3 can also change by the same bit, agreement can persist and the new distinction can disappear. With a uniformly hidden $g$ the first contact alone has zero distinguishing power.
+
+§ 10   10 SUFFICIENCY   /   One gate performs the compensation
+
+Write $Y=(Y_1,Y_2)$ and let $F_Y$ exchange the two whole contact registers. Use the reciprocal operation of §5 on two different pairs of lists. Their product on the full input is
+
+    U=G_{XC}G_{XY} = E_0^X\otimes I + E_1^X\otimes F_CF_Y .
+
+The two operations commute. They need no order signal. The second application of the same type of interaction exchanges whatever the two old contact registers actually hold. Contact 3 stays out of the interaction.
+
+The logical job survives with every reference
+
+On the subspace $b_1\ne b_2$, preserved by $U$, there is an operator identity
+
+    \boxed{D_1(C) U D_1(C)=G_{XY}\otimes I_C.}
+
+In the odd branch, exactly one of the old or new first contacts passes. Its swap cancels the physical reversal. The even branch does nothing. Thus in the logical frame $C$ is untouched for every input. The earlier two completed jobs are already gone. No correction on their outputs is needed.
+
+The old operation is already a reader
+
+Let $B$ be a different occupied job pair arriving after $X$ has left. The two previous contact operations $D_1(B)$ and $D_3(B)$ commute. By §9, on the outgoing sector their combined action is $F_B^s$. Both occupied cells reach definite outputs on each sign. Orthogonal letters can reveal this effect, but no known letter is needed to use the operation.
+
+    \begin{array}{cccc} \text{prior}&s&\text{after }U&\text{action at 1 and 3}\\ 010,\ 101&0&010,\ 101&I_B\\ 010,\ 101&1&100,\ 011&F_B\\ \end{array}
+
+The occupied third job can be delivered first. The second observer is the joint material at 1 and 3. Their later accessibility to the same job matters. A private observer allowed only one of these contacts need not learn the answer.
+
+§ 11   11 REDISTRIBUTION   /   The service selects the averaged law
+
+On the two relevant exchange sectors of a failed contact $X=(i,j)$ the other material has disjoint supports according to $b'_1⊕ b_3$. Tracing it removes the $S\rho A$ and $A\rho S$ terms. This remains true even for a coherent starting orientation and entangled outside spectators, provided the initial contact support is eligible. The realized $U$ preserves the diagonal blocks. Including a distinguished recognition $P$ on the relation pair, with separate outcome, gives
+
+    \mathcal T(\rho)=P\rho P+S\rho S+A\rho A .
+
+Here any delivery on recognition acts on other work, leaving $P$ in place. The displayed map is on relations with the record ignored.
+
+The current
+
+Use the common real frame of the former record and generators $J^{ab}=\ii(\ket a\bra b-\ket b\bra a)$ for $a<b$. Products summed over $a,b$ give $J_i\cdot J_j=F_{ij}-dP_{ij}$. Define signed weight $w_{ij}=-\langle J_i\cdot J_j\rangle/(d-1)$.
+
+All three projectors commute with $J_i+J_j$. The difference $J_i-J_j$ changes sign under exchange, so all three diagonal blocks of this difference vanish. Hence for every other relation slot $k$ left outside the service,
+
+    \boxed{w'_{ik}=w'_{jk}=\tfrac12(w_{ik}+w_{jk}),\qquad w'_{ij}=w_{ij}.}
+
+One can also use $U$ on the full pair without a separate $P$ mark. Then the two diagonal blocks are $E_0,E_1$ and the same weight equations hold.
+
+Which observer selected it?
+
+On $X$ itself the exchange sign remains a conserved sharp distinction. The continuing material independently controls a later operation using that sign. An initial order superposition is generally no longer recoverable on $X$ alone. With all the material retained, $U$ is its own inverse.
+
+The law describes unreported encounters. Conditioning on recognition or on a later job can give different weights. The contacts serving as memory are included in the interaction and cannot simultaneously be counted as untouched spectators.
+
+§ 12   12 PREPARATION   /   How much old agreement is needed?
+
+Use just the first old crossing. It forces $b_1\ne b_2$ and suffices for the reversible compensation in §10. It does not tell a later user whether those two statuses have switched. At a uniform prior on 01 and 10 with the same conditional internal states carried by their respective answers, the switch leaves the mixed carrier state identical. Its overlap as a controlled transformation is zero since it moves between orthogonal answer spaces. Thus even a perfectly compensating device can give the equal weight law while its surviving contact state carries no individually readable sign.
+
+One earlier shared answer closes the gap
+
+Contact 3 supplies a relation to the former order. More generally suppose the old first and third answers disagree with probability $e$, and the first two are still opposite. After the new encounter the two-contact action on the next job is
+
+    F_B^{s⊕ a},\qquad a=b_1⊕ b_3 .
+
+Its wrong-action probability on an ordered diagnostic is exactly $e$. The output contrast between the two signs is $|1-2e|$ for that diagnostic when the prior error is common. Relative to the joint probability of two wrong or incomplete earlier deliveries, $e$ has a direct meaning. If the two parity requirements of §8 each fail with probabilities $e_1,e_2$, then $\Pr(a=1)\le e_1+e_2$. No independence is needed.
+
+Minimality in this implementation
+
+If an unknown ordering of two opposite answers must be allowed, no measurement of those two alone can distinguish a swap for all allowed inputs. Both preparations 01 and 10 are legal. The output 01 is consistent with either sign. A third contact aligned by earlier work suffices. This counts uncertain native answers. A prescribed order or access to other remnants changes the count.
+
+The initial relations are a resource made available by completed work. Erasing the orientation while preserving equality to the distant contact is harmless. Erasing their correlation makes the sign unreadable in this experiment.
+
+§ 13   13 OBLIGATION AUDIT   /   The earlier promises are different
+
+An exact obstruction
+
+Suppose both older routes have to continue exchanging arbitrary new jobs forever with the same two contacts and no correction. They would require $b'_1⊕ b'_2=b'_2⊕ b_3=1$. These equations imply $b'_1=b_3$. The third job requires $b'_1⊕ b_3=s$. Thus an odd encounter is impossible under the combined duties. In the realized system 12 keeps its function, while 23 can have a new use. All jobs already completed remain delivered.
+
+The earlier spare experiment
+
+Two departing packages each had to retain a certain native link from each of two origins, conditional on the routing outcome. At minimum capacity a service exchanges one spare from either side. Those four assignments have classical probabilities. They do not by themselves impose §3's quiet test, a coherent reciprocal gate, or the interrupted delivery of §9.
+
+One can use $G_{XY}$ to route two old spare ends in $X$ with complementary status material $Y$. If the sign of $Y$ is resolved then $X$ undergoes identity or exchange with equal probabilities. Each permutation maintains exact links to untouched outside references, one end at each assigned recipient. Two independent choices suffice for two origins. This is an extension using a choice register per origin, with a fixed assignment of recipient positions.
+
+The incompatible reading
+
+The choice is the symmetry of $Y$. The new sign record is in its order. If the former is copied perfectly to a lost external register, dephasing $Y$ by $\sigma\mapsto(\sigma+F_Y\sigma F_Y)/2$ leaves identical outputs for the two possible source signs. Their old relative order can no longer carry the receipt. One may use the two interpretations in alternative experiments. Claiming both at once costs extra matter or changes the duty.
+
+We have not proved that the earlier continuously eligible packages regain positive value. The mobile-bank tariff of DCCXLII and its extra storage costs do not transfer automatically. The earlier permanent-route promise and the temporary use of a route as a record are incompatible here.
+
+§ 14   14 NO DIRECT READER   /   Can the old routes read it by themselves?
+
+So far a new job could travel through 1 and 3. That would be a new route. There is a stronger implementation. Write
+
+    R_{12}=D_1(B)D_2(B),\qquad R_{23}=D_2(B)D_3(B).
+
+These are exactly the two previous services, now acting on new cargo $B$. Let $q=b_1⊕ b_3$ denote the current relative answer. While the first two contacts remain opposite, $R_{12}$ swaps $B$ and $R_{23}$ swaps it only when $q=0$. Even if just one old route is chosen uniformly without revealing which, a definite odd encounter changes the probability of a swap from one to one half.
+
+Remove the choice of when to read
+
+Use three autonomous Poisson processes, each of unit rate. One applies $U$ with an incoming pair of fixed sector $s$. The others apply $R_{12}$ and $R_{23}$, respectively, to the same occupied test pair. Start from the earlier agreement $q=0$. All three operate throughout. No register counts the events. Each realization is reversible given its sequence. The randomness of the opportunities is a supplied resource.
+
+For $s=0$ the probability of finding the other job in the first position is $(1-e^{-4t})/2$. For $s=1$, $q$ toggles at unit rate. With $m_a(t)$ the expected value of $(-1)^{\#\text{ swaps}}$ times the indicator $q=a$, we have
+
+    \dot m=\begin{pmatrix}-5&1\\1&-3\end{pmatrix}m,\qquad m(0)=(1,0)^{\mathsf T}.
+
+The swap rate at $q=0,1$ is respectively two and one. Summing the two coordinates yields the exact difference
+
+    p_0(t)-p_1(t)=\tfrac12 e^{-4t}(\cosh(\sqrt2 t)-1).
+
+At $t=1/2$ the two probabilities are $0.4323324$ and $0.4146987$. The gap vanishes at long times. The old logical job is untouched at every step.
+
+This uses the two old routes as physical operations. Each route is a product of commuting tests, taken as one event. No control reads the elapsed time. The next experiment also removes the random choice of events.
+
+§ 15   15 CLOSED EVOLUTION   /   One time-independent Hamiltonian
+
+Use the same three involutions and take $\hbar=1$. Give them equal strength, with no modulation or pulse sequence,
+
+    \boxed{\displaystyle H=\frac{I-U}{2}+ \frac{I-R_{12}}2+\frac{I-R_{23}}2 .}
+
+For an isolated involution $V$, its term alone generates $V$ at time $\pi$. Here the terms need not commute. We chose this positive generator as a concrete continuous implementation. The inverse theorem for the discrete service does not uniquely determine a continuous Hamiltonian.
+
+Solve the full motion on the eligible support
+
+Pass to the logical frame by $D_1(C)$. It leaves the two $R$ terms invariant. The old job $C$ therefore sees identity for every elapsed time and every reference. The contact carrier consists of the old subspace $\mathcal L$ with $q=0$, and its orthogonal image under $F_Y$ with $q=1$. Identify the latter by the same $F_Y$. This identification preserves all contact multiplicities and all coherences in the unknown old orientation.
+
+Let $s,b$ denote the exchange bits of $X,B$ respectively. For fixed $s,b$ all the remaining evolution acts on two coordinates. Writing $\sigma_x$ for their exchange,
+
+    H_{sb}=\tfrac{s}{2}(I-\sigma_x) + b\begin{pmatrix}2&0\\0&1\end{pmatrix}.
+
+There is no assumption that the busy cargo has definite symmetry. For an ordered input of orthogonal letters it occupies both sectors equally. Put $v_{sb}(t)=e^{-\ii tH_{sb}}\ket0$. The probability of finding the two jobs exchanged is
+
+    p_s(t)=\tfrac12\left[1-\Re\langle v_{s0}(t),v_{s1}(t)\rangle\right].
+
+The expression follows by resolving the observed order into even and odd vectors, and tracing out the contact carrier.
+
+These are many-register interactions with a particular support. The two old routes are supplied. They do all the reading. No separate 1–3 comparison, detector, recent event list, supply of random encounters or clock enters the Hamiltonian.
+
+§ 16   16 UNIFORM RETURN   /   An almost perfect transfer at equal strengths
+
+At times $t_k=2\pi k$ all sectors except $s=b=1$ return exactly. In that sector the eigenvalues of $H_{11}$ are $2\pm1/\sqrt2$. The remaining rotation has angle $\pi k\sqrt2$. Hence
+
+    p_0(t_k)=0,\qquad p_1(t_k)=\frac{1-\cos(\pi k\sqrt2)}{2}.
+
+For any odd integer $m$ the operator error relative to $G_{XB}$ tensored with identity on the contact carrier and old work is
+
+    \|e^{-\ii t_k H}-G_{XB}\|_{\rm op} = 2|\sin(\pi(k\sqrt2-m)/2)|.
+
+Here and below the norm is on the invariant carrier space. The ideal comparison also commutes with the logical frame. The estimate applies to arbitrary occupied inputs, superpositions of the signs and arbitrary outside references.
+
+Choose observation times after solving the motion
+
+Set $m+k\sqrt2=(1+\sqrt2)^j$ for positive integer $j$. Then $m$ is odd and $m^2-2k^2=(-1)^j$, so the error is at most $\pi/(m+k\sqrt2)$. The wrong delivery probability on the odd diagnostic is bounded by one quarter of the squared error.
+
+$k$ | $m$ | $p_1(2\pi k)$ | operator error
+
+1 | 1 | 0.63312767 | 1.211400
+
+2 | 3 | 0.92910809 | 0.532511
+
+5 | 7 | 0.98758974 | 0.222803
+
+12 | 17 | 0.99786339 | 0.092447
+
+29 | 41 | 0.99963320 | 0.038304
+
+70 | 99 | 0.99993706 | 0.015867
+
+The old job is protected exactly between these times too. The transfer of the new job is oscillatory and reversible. A user waiting for an accurate delivered copy must have access in an appropriate interval.
+
+The replay checks both the two-coordinate solution and a direct evolution on all three two-level Bell tests, three pairs of occupied two-level words and an outside reference. The classification in §§3–4 is for dimensions at least three. The constructed gate itself works also for two.
+
+§ 17   17 WHERE THE PHASE WENT   /   The receipt can migrate to the next job
+
+At the special times the old carrier is almost back in its initial subspace. A calculation of its state alone would miss why the new job still responds. Only the odd-odd sector has a component outside the returned subspace, with probability $\sin^2(\pi k\sqrt2)/2$. In the limit of good transfers the sector phase is instead recorded by the action on $B$.
+
+The identity of the receiver matters
+
+For an independent cargo state $\rho_B$ with odd weight $\eta=\Tr E_1^B\rho_B$, the overlap between the outgoing environments of the even and odd source sectors, in one conjugation convention, is
+
+    1-\eta+\eta\left(\cos\theta-\frac{\ii}{\sqrt2}\sin\theta\right), \qquad \theta=\pi k\sqrt2 .
+
+The even input makes no change at $t_k$. Taking the $q=0$ matrix element of the odd evolution gives the formula. At a good transfer the overlap approaches $1-2\eta$. Orthogonal ordered jobs have $\eta=1/2$ and become reliable observers. Identical jobs have $\eta=0$ and receive no sign. A known input exchange eigenstate may acquire only a phase.
+
+A control with no stored asymmetry
+
+If the three contacts begin in a permutation-invariant state, and only the discrete swap on $Y$ acts before the old routes read it, the two resulting contact marginals coincide. A raw change on other work is a different observation. The completed pair of earlier duties breaks the symmetry under exchanging 1 and 2. The unchanged third contact fixes a relation to the former order.
+
+Equal sharing in §11 is an exact claim at a specified encounter boundary. It is not an instantaneous law of this continuous implementation at every time. The place where the sign remains accessible moves during the process.
+
+In the closed example, an accurate coherent handoff can simultaneously return the old carrier. Reusing that carrier does not erase the sign from the universe. It can remain in the new cargo or in correlations with the source.
+
+§ 18   17A UNSELECTED MATERIAL   /   What survives at full disorder?
+
+The earlier successful jobs are a strong restriction. Can the same physical ingredients affect a job if the contact registers start completely mixed, nobody selects histories, and no observation resolves the old answers?
+
+Use an extension that protects the old job everywhere
+
+Take $U_*=D_1(C)G_{XY}D_1(C)$ on the entire contact space, in place of $U$ in §15. This is one time-independent interaction term. On the old complementary sector it is precisely $U$. Outside it the raw job is reversed only if the first two answers differ and the source is odd. It gives up a compulsory reversal on unqualified inputs. In the logical frame given by $D_1$, the entire generator is independent of the old job. This protects any logical input. Storing a desired logical word initially uses the same encoding frame.
+
+Start with independent tracial contact pairs and put $p=1/d^2$. A fraction $2p(1-p)$ of their weight has opposite first two answers. For this sector the same two-dimensional calculation applies whether the relative answer starts at zero or one. At $t_k$ the two diagonal amplitudes of the odd-odd evolution are conjugate, hence give identical swap probabilities. In the equal-answer sector $R_{12}=I$, and $R_{23}$ commutes with the register exchange there. At $t_k$ both job permutations therefore return to identity. Adding all sectors without observation gives
+
+    \boxed{p^{\rm mix}_0(t_k)=0,\qquad p^{\rm mix}_1(t_k)=2p(1-p)\sin^2(\pi k\sqrt2/2).}
+
+At $d=3$ and $k=12$ this is a $19.71%$ delivery chance on the odd input versus zero on the even one. On the previously eligible material it was $99.79%$.
+
+What the effect does and does not establish
+
+A positive test rules out the even input in this model. Conditional on definite source sign, completely tracial contacts alone stay tracial under an isolated $G_{XY}$. The unsorted signal uses ongoing interaction with distinguishable cargo. No old orientation or list of exits is read.
+
+This is a second boundary condition and a specified extension of the Hamiltonian. It preserves the logical job for every input. It does not make the two earlier jobs succeed on unqualified material or deliver perfectly on arbitrary incoming work.
+
+§ 19   17B COST OF THE PAST   /   How old work affects future capacity
+
+The same control without a special observation time
+
+Run the random service of §14 with $U_*$, with rate $\nu$ for odd arrivals, zero for the even control. Initially take the same independent tracial contacts as in §17A. If $b_1=b_2$ then swapping those contacts cannot change either physical route decision. Otherwise the relative answer starts fair because the two opposite orders are equally likely. The mean swap parity in this latter sector is
+
+    L_\nu(t)=e^{-(3+\nu)t} \left[\cosh(\omega t)+\frac{\nu}{\omega}\sinh(\omega t)\right], \qquad\omega=\sqrt{1+\nu^2}.
+
+Use the two-by-two evolution of §14 with initial column $(1/2,1/2)$. Hence the excess probability of a swap for the odd source, averaged over all contacts, is
+
+    p(1-p) [L_0(t)-L_\nu(t)] .
+
+It is positive for $t,\nu>0$. Indeed on the complementary sector the rate of swaps takes values one and two with stationary fair occupancy. Its time average has the same mean for every $\nu$. By strict convexity, the exponential of minus twice the integrated rate lies below the straight line between the two constant-rate cases whenever both rates are visited. Averaging proves the claim.
+
+A limit on manufacturing the eligible sector
+
+Let $D=d^6$ and $r=Dp(1-p)$ be the dimension of the three registers and the rank of $\mathcal L$. If every possible state of these registers must be carried reversibly into $\mathcal L$ and an additional initially fixed register of dimension $a$, then $ra\ge D$ by isometry. This remains true if further fully occupied work must also be restored. A spectator reference can test that condition. Conversely enumeration of an orthogonal basis gives an isometry when $ra\ge D$, without imposing locality or dynamics.
+
+    a\ge \left\lceil1/[p(1-p)]\right\rceil .
+
+At $d=3$ this costs at least eleven additional levels. Restricting the initial support, tolerating failures, or exporting the missing information changes the task.
+
+At complete disorder the ongoing cargo can detect a past it helped to create. An observer guaranteed to read every new sign is a stronger physical resource. The exact finite-bank obstruction is in §23.
+
+§ 20   18 CHANGING PARTNERS   /   Repeated use without fresh records
+
+Put an $X$ pair and a receiving package $(Y_1,Y_2,Y_3,C)$ at each of $n$ sites. At every ordered pair $i\ne j$, apply the discrete $U$ from source $i$ to package $j$ at rate $1/(n-1)$. Start the contacts in their old eligible subspaces. This version uses the whole-pair unitary with no separate $P$ mark on $X$. Initially keep $B$ outside the calculation. No job uses an alternative encoding at a prescribed time. Old logical jobs survive for every history.
+
+In the logical frame the update at $j$ toggles its $q_j$ iff $s_i=1$. With $M_{ij}$ the number of services modulo two, the exact response is
+
+    q_j=\bigoplus_{i\ne j} M_{ij}s_i .
+
+The matrix is a history variable for analysis. It is absent from the dynamics. A contact either changes the material or leaves it alone.
+
+A fixed local test at finite density
+
+If $r_j$ sources other than $j$ are odd, the probability that a new job through 1 and 3 exchanges is
+
+    \Pr(q_j=1)=\tfrac12(1-e^{-2r_jt/(n-1)}).
+
+The sources have fixed exchange sectors in this test. A single specified source changes the reading by at most order $t/n$ at bounded $t$. A nonzero fraction of odd sources has a finite effect.
+
+The two old routes may instead do their own reading as in §14 throughout the process. Put $\nu=r_j/(n-1)$ in place of the single toggle rate. The swap probability of that ongoing cargo becomes
+
+    \tfrac12\left[1-e^{-(3+\nu)t} \left(\cosh(\omega t)+\tfrac{\nu-1}{\omega}\sinh(\omega t)\right)\right], \qquad \omega=\sqrt{1+\nu^2}.
+
+This follows by changing the off-diagonal entries to $\nu$ and the diagonal to $-4-\nu,-2-\nu$ in §14.
+
+There is continued activity at a nonvanishing rate and fixed local capacity. This particular gas conserves the source signs, has ordered source and recipient functions, and supplies uniform potential encounters. It does not derive their origin.
+
+§ 21   19 RECOHERENCE   /   A finite population remembers a parity
+
+Again take the receiving packages with no additional cargo reads. For a fixed history, two source sign strings $s,s'$ retain their cross term exactly when $M^{\mathsf T}(s⊕ s')=0$ over binary arithmetic. Otherwise at least one carrier has orthogonal answers. The initial internal states can be arbitrary within the prior support. The two histories with the same parity have applied exactly the same permutations.
+
+For $r$ differing signs define $f(k)=(1+e^{-2kt/(n-1)})/2$. Independence of the destination columns gives the exact coherence multiplier
+
+    \boxed{\Gamma_{n,r}(t)=f(r-1)^r f(r)^{n-r}}\qquad (1\le r\le n).
+
+For the $r$ affected sites there are $r-1$ incoming differences. At every other site there are $r$. Each relevant count has to be even.
+
+The correction to equal sharing
+
+For one source pair the imbalance between its signed weights to a fixed untouched spectator is odd under $F_X$. Its expectation is multiplied by $\Gamma_{n,1}$. A perfect independent record of every trial would instead give $e^{-t}$, the probability of no service. Using $\log\cosh x\le x^2/2$ gives
+
+    0\le\log\Gamma_{n,r}+rt\le \frac{[r(r-1)^2+(n-r)r^2]t^2}{2(n-1)^2}.
+
+The proof is to factor $e^{-kt/(n-1)}$ out of each $f(k)$ and integrate $\tanh x\le x$ for $x\ge0$. For fixed $r$ the ratio to independent recording converges to one for $t=o(\sqrt n)$. At fixed $n$, $\Gamma_{n,1}$ tends to $2^{-(n-1)}$. Even two successive uses of the very same recipient return the original coherence exactly if nothing else intervenes.
+
+At $t=2$, the one-source multipliers for $n=4,16,64$ are $0.25219$, $0.15458$, $0.13970$. The independent value is $0.13534$. No old job has failed during this deviation.
+
+§ 22   20 BACK ACTION   /   Reading can change subsequent motion
+
+Put the ongoing old-route cargo $B_j$ back into every package. This separates a measurement after the fact from the repeated use of an actual record. Assume initial cargo independent across packages and independent of the other material. Write $\beta_j=\Tr(F_{B_j}\rho_{B_j})$. For a pair of source strings, let $\lambda$ equal the number of their differences outside $j$, divided by $n-1$.
+
+The relative parity $q_j⊕ q'_j$ toggles at rate $\lambda$. A use of route 12 never changes relative cargo order. A use of route 23 changes relative cargo order precisely during the intervals where the relative parity is one. Both source alternatives see the same opportunity process.
+
+One exact factor
+
+Write $v_c(t)$ for the upper left entry of
+
+    \exp t\begin{pmatrix} -\lambda&\lambda\\ \lambda&-\lambda-c \end{pmatrix}.
+
+For the carrier to agree finally, the relative parity must end at zero. Conditional on spending time $T_1$ in relative parity one, the mean sign of the difference in swap count is $e^{-2T_1}$. The even and odd probabilities are $(1\pm e^{-2T_1})/2$. If the cargo permutations differ, tracing them against one another gives $\beta_j$. Thus the original factor $f$ at this package becomes
+
+    \boxed{\tfrac{1+\beta_j}2 v_0(t) +\tfrac{1-\beta_j}2 v_2(t).}
+
+The formula for $v_c$ follows by evolving the two parity probabilities with weight $e^{-cT_1}$. Multiply these factors over packages.
+
+The limiting difference
+
+If $\lambda>0$, $v_0$ tends to $1/2$ while $v_2$ tends to zero. Each affected package therefore contributes $(1+\beta_j)/4$ at late times. Orthogonal ordered loads halve its residual factor compared with identical loads. An odd load can contribute a random phase without itself providing a distinguishable record.
+
+This model charges the opportunity process as external randomness. Each discrete action is unitary. Reversing the averaged channel without an event history is a different task from inverting the realized sequence.
+
+§ 23   20A THE FIRST RETURN   /   A certain reunion can recover almost no phase
+
+Lean XIX asks how much of a phase returns when the meeting itself is produced by the motion. Consider §18 without extra cargo reads. Tag a first contact of a source with its naturally chosen recipient $j$. Start with two alternative source states that differ in that one exchange sector. Use their equal-amplitude sum or difference as a phase question. Follow them until that source next meets $j$. No one asks the law to select this destination.
+
+Exact visibility
+
+The reunion occurs almost surely and has mean wait $n-1$. At that event the two visits to $j$ cancel. Each other recipient must have seen an even number of visits by the tagged source for the two alternatives to retain a cross term. Other sources with common signs cause no discrepancy. For a first return at elapsed time $t$ the remaining visibility is therefore
+
+    \left(\frac{1+e^{-2t/(n-1)}}2\right)^{n-2}.
+
+The other streams are independent of the first-return time. With $m=n-2$ and $x=e^{-t/(n-1)}$ the average is
+
+    V_m=\int_0^1\left(\frac{1+x^2}2\right)^m dx, V_0=1,\qquad V_m=\frac{1+mV_{m-1}}{2m+1}.
+
+Integrate the derivative of $x((1+x^2)/2)^m$ for the recurrence. Substitution $x=1-y/m$ and domination by $e^{-y/2}$ prove $mV_m\to1$. The integrand after substitution tends to $e^{-y}$ for each fixed $y$.
+
+What the original pair can recover
+
+With equal priors the optimum phase guessing probability from the source is $(1+V_m)/2$ by the two-by-two density matrices. At $n=64$ this is $0.50807$ despite certain return. For a typical wait comparable to $n$ the surviving contrast is exponentially small. Short returns contribute disproportionately to the average.
+
+The stopping event is a diagnostic. A physical reader at a fixed time cannot assume knowledge of the reunion. A history of contacts can identify lost visibility but cannot restore an orthogonal spectator record by itself. This comparison uses uniform potential meetings, with no installed ring.
+
+§ 24   21 ACTIVE RECIPIENTS   /   What if the signs themselves change?
+
+A second construction in observer/Crossing.md lets a given relation slot face different partners and uses a previous Bell pair plus an arbitrary open quantum letter as the memory. Let $V_i x$ insert the letter at $i$ among three slots with a Bell pair elsewhere. Then $V_i^\dagger V_j=I/d$ for $i\ne j$ by contracting indices. Put $u=1/d$ and use the two orthogonal routes
+
+    L=V_3,\qquad B=(V_1-uL)/\sqrt{1-u^2}.
+
+The original native test on 12 reads the route exactly. The unknown letter is untouched as a logical factor. On the displaced route the test on 23 succeeds with probability $1-1/d^2$, the maximum possible on the orthogonal complement of 12. This follows from $V_1^\dagger(I-LL^\dagger)V_1=(1-u^2)I$.
+
+Where equal redistribution holds
+
+Each missed encounter acts coherently on its symmetric and antisymmetric sectors. The latter toggles a carrier at each endpoint and reverses the phase of the corresponding busy qubit. A recognition exchanges a logical job and the opposite occupied cargo. The supplement constructs the reversible operations and verifies that the encoding and decoding factors cancel on every history, also with references.
+
+For a fixed miss graph let $H$ be its binary incidence matrix. Different sign histories $b,b'$ leave identical route patterns only if $H(b⊕ b')=0$. For a forest, remove leaves successively. The kernel is zero. Independent sign resolution therefore holds exactly on those histories. Two successive misses at the same pair can instead undo one another.
+
+For uniform Poisson opportunities at rate $1/(n-1)$ per unordered pair, the deviation in half trace distance for $k$ specified local outputs after discarding carriers is at most
+
+    \min\{1,\ k(k+1)(e^{2t}-1)/[4(n-1)]\}.
+
+The supplement bounds the chance of a repeated vertex in the backward set of relevant contacts. It includes the losses from all omitted histories.
+
+This is a different gas. Its coherent routing operation, previously issued pairs, separation of jobs from internal slots and temporary loss of a certain old contact are explicit inputs. Its active signs need not commute on overlapping pairs.
+
+§ 25   22 CAPACITY   /   Why occupied matter needs a relation
+
+An independent $D$-dimensional job uses all $D$ dimensions of its carrier. Can that same carrier hold a new sign without changing how well the job can be recovered? The supplement bounds/Bounds.md treats arbitrary channels and allows different recovery experiments.
+
+A dimension bound
+
+For $m$ equiprobable labels, let the joint returned material have dimension $M$. Let $\rho_s$ be its state together with the reference of a maximally entangled old input, and $\mathcal R_s$ the successful decoding operation declaring $s$ and returning the job. Since $\rho_s\le I$, the mean simultaneous success of the correct label and a Bell test is at most
+
+    \frac1m\sum_s\Tr[(\mathrm{id}\otimes\mathcal R_s^*)(P_D)] =\frac{M}{mD}.
+
+Here the sum of decoding operations is trace preserving. Certainty requires at least $mD$ dimensions. Disjoint copies of the old space suffice.
+
+Even if sign reading and recovery are alternative experiments, for $M=D$ the two optimal old-work Bell fidelities $F_0,F_1$ and the sign contrast $c$ on the tracial input satisfy the sharp bound
+
+    \sqrt{F_0}+\sqrt{F_1}\le1+\sqrt{1-c}.
+
+In particular a perfect sign reading forces one fidelity to be at most $1/4$. The proof and attaining channels are in the supplement.
+
+Where the apparent extra space came from
+
+Our three old tests had correlations. Allowed inputs occupied $\mathcal L$. The exchanged space $F_Y\mathcal L$ is orthogonal to it and of exactly the same dimension. One binary answer now fits while every original internal amplitude can be preserved. No empty job cell was introduced. The restriction on the old material is exactly the resource an unrestricted full-space bound would have excluded.
+
+A local register can be busy, have unknown contents and still be redundant relative to another register. Keeping all original jobs is compatible with consuming one such relation.
+
+§ 26   23 FINITE HISTORIES   /   Four levels can hide four missing signs
+
+Consider a closed auxiliary bank with $a$ levels, spectrum $\tau$ of rank $r$, and $N=2^m$ possible sign histories. Each history controls a unitary. There may also be an arbitrary occupied job. Compare the coherent channel, discarding job and bank, with independent dephasing of the histories and discarding the job. Call their half diamond distance $\epsilon$. For uniform histories let $p$ be the best probability of identifying the history from the bank and tracial job.
+
+A sharp separation
+
+The supplement proves, for $N>a$,
+
+    \epsilon\ge\max(0,1-ar/N),\qquad p\le\frac aN\min\{1,a/N+\epsilon\}.
+
+Test a uniform coherent sum of histories with a job entangled with a reference. The complementary state includes a purification of $\tau$. Its largest $k$ purification levels have their original probability and joint rank at most $k$ times the physical bank and job dimension. Comparing against the ideal tracial output gives $\sum_j(\lambda_j(\tau)-a/N)_+\le\epsilon$. The largest-eigenvalue bound on guessing then gives the result.
+
+For $a=4$ and four binary contacts, exact dephasing permits at most $1/16$ history success. A stationary qubit shift and basis change attains it. If four distinct unresolved jobs acquired one of two orthogonal phase errors each, their best joint Bell fidelity is precisely that history success. If one job receives four such errors, a single parity can suffice instead.
+
+A new demand each time
+
+If a closed reversible bank has to report even just the newest sign at every step for all possible inputs, it must support the full history. Two histories differ at a last position. Their outputs there are orthogonal. Their common subsequent unitaries preserve orthogonality. Hence $a\ge 2^m r$ with a fully occupied job counted separately.
+
+Independent dephasing can persist longer than independent recall. Reuse in §§18–20 protects a cumulative obligation. It is not a way to retain a separate answer for every visit in a finite bank.
+
+§ 27   24 BRANCH EXCHANGE   /   What the other branches can test
+
+System Theory and Independent Pasts
+
+The earlier gas distinguishes an ordered contact history from an equally compatible final snapshot. Here the actual delivery operations retain a relative answer. For two compared branches it can be read by the same occupied jobs. Erasing the earlier alignment destroys the response even when the individual orientations remain fair. The four-time comparison and the date of first contact in Independent Pasts do not follow from this parity. Overlapping paths and the allowed earlier passages are still physical inputs.
+
+Recursion DCXLIII–DCXLV
+
+The earlier terminal pair resolves arrival only with a suitable opening. Here two completed jobs enforce the correlation on the eligible support. Section 14 uses exactly the previous delivery paths. Sections 15–17 give one closed generator with no intervening phase pulse. Sections 18–21 separate changing partners from an unchanging pair of exchange sectors. None of these results derives the installation of all possible contacts.
+
+Lean XVIII–XIX and Gravity
+
+A fixed earlier relation supplies the comparison, as the set bond in the collision example marked a location. In our construction no status bit is required to have a particular value. The old route incidence is supplied. A phase can affect later delivery while a conserved exchange sector stays fixed. The Hamiltonian is an explicit choice in dimensionless units. No identification of a memory cost with stress, mass, space or a gravitational field is assumed or derived.
+
+The unresolved selection
+
+At a given cut we know when a second observer is compulsory. To obtain a self-sustaining origin one must show that unselected encounters preferentially supply the overlapping, recoverable old jobs. The success weight $p(1-p)$ is a way to falsify a proposed preparation that quietly conditions on those jobs.
+
+The first challenge for a new law is to produce the eligible sector at a stated rate, restore any expended agreement and keep independent incoming jobs available. The present examples give conditional dynamics and explicit controls.
+
+§ 28   25 VERIFICATION   /   Proof and replay guide
+
+What has been checked
+
+The main derivations are analytic. The numerical replay tests the four exchange sectors, protected old delivery, the compensating permutation, a coherent unknown orientation, ordered cargo and the three-register population. Its continuous calculation compares the reduced solution with the unreduced physical evolution on a small instance. The population calculation enumerates all directed parity patterns through four sites and checks the extra response when the old routes keep operating.
+
+The two supplements supply a second finite population with changing active partners and a separate sharp analysis of limited auxiliary storage. Each has its own numerical checks. The offline laboratory allows changes to the sector phase, old responses, observation time and population size.
+
+Formal component
+
+SecondObserver.lean is a classical proof using Lean 4.19 and the standard library. It proves that any faithful old binary service has an orientation. Preserving its answer forces that orientation to compensate for a reversible change to the physical word. A shared earlier response is sufficient for two old services to act on a subsequent job in either order. The proof gives the prior-support criterion, a common-change control, and capacity bounds for independent old jobs. There are 54 printed dependency checks. The quantum channel theorems, Hamiltonian and limit statements remain written proofs.
+
+Background
+
+The orthogonal-program reasoning in §7 is related to \refx{ and Chuang, Programmable quantum gate arrays}. Exchange comparison appears in \refx{ Cleve, Watrous and de Wolf, Quantum fingerprinting}. For protected subsystems see \refx{ Laflamme and Viola, Theory of Quantum Error Correction for General Noise}. The construction here is a research draft. No priority claim is made.
+
+Common World DCCXLIII–DCCXLVIII 31 December 2026 The replay includes the source, scripts and validation transcripts.

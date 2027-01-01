@@ -1,0 +1,19 @@
+10 packets. 2400 words. 614400 states. 3138560 directed moves.
+Equilibrium projected energy 0.0008855039
+Channel ceiling 0.0059615385, seed fraction 0.9931444857
+  Residual 2.1e-13, iterations 116
+u=0.02 v=0.0 A=0.02 J_P=0.0000177069 J_F=0.0000354138 energy=0.0008853457
+  Residual 7.1e-14, iterations 161
+u=0.5 v=0.0 A=0.5 J_P=0.0003969272 J_F=0.0007938543 energy=0.0007938543
+  Residual 1.3e-13, iterations 175
+u=0.0 v=0.25 A=0.5 J_P=0.0004392290 J_F=0.0008784580 energy=0.0008784580
+  Residual 2.3e-16, iterations 0
+u=1.0 v=-0.5 exact tilted start, J_P and J_F vanish.
+  Residual 4e-13, iterations 157
+u=0.5 v=-0.5 A=-0.5 J_P=-0.0004159050 J_F=-0.0008318101 energy=0.0008318101
+Fixed 30 offers, q=3, u=2. All 2^30 parity tapes per lift and order.
+Loop (P,F)=(-2,-4), paired odds for v=0,-1,-2: 1/81, 1, 81
+  27409860 exact returns (1 with nonzero P), 6700556288 rejected calls, 18811142144 blocked calls.
+Loop (P,F)=(2,4), paired odds for v=0,-1,-2: 81, 1, 1/81
+  27409860 exact returns (1 with nonzero P), 6700556288 rejected calls, 18811142144 blocked calls.
+Counts use forward order. Reverse order and every raw-pair inverse checked.

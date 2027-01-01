@@ -1,0 +1,1055 @@
+When Encounters Resist Reversal
+Recursion · LXI   /   Research draft
+Source paper   Recursion_LXI_When_Encounters_Resist_Reversal.pdf
+
+§ 1   Distinctions / Recursion LXI   /   When Encounters Resist Reversal
+
+Two populations have exactly the same state of all their contacts. They also have exactly the same state of all their occupied qubits. Let the same motion act on both. Can one population be coming together while the other is coming apart?
+
+Yes. The encounters create correlations which reverse the direction of the vacancy current. The two participants that created a link can still remove it. Neither loses access to its data.
+
+A population of n bodies with at most six current neighbors also misses a growing number of complete returns of a comparison gas. Large scale separation and complete vacancy recur on different time scales. A separate example lets us change just the correlations and take a fully connected population all the way back to an empty graph.
+
+These statements concern a specified physical motion. Grant an experimenter every possible operation on the same material and the exact inverse always wins.
+
+31 December 2026 · Distinctions research draft following What Holds a World Together. Includes a stochastic comparison and the independent supplement When a Return Misses.
+
+§ 2   Overview / What to compare   /   Three meanings of protection
+
+An encounter can leave a record without preserving it. A population can stay connected while losing the record. And a record can persist while every constituent changes. We give each proposition its own test.
+
+Test  |  Observable  |  Price paid
+Same motion, same marginals  |  Direction of change  |  Two coherent paths
+Return from vacancy  |  Size and timing of breakup  |  Tuned coupling ratio
+Retention through renewal  |  Sign at two dates  |  Stochastic affinity
+Same motion, a spin echo  |  All connected or all vacant  |  Quadratic contact stock
+
+How to read the results
+
+The main model proves the first two rows and measures how much of its past remains distinguishable. Appendix A supplies the estimate needed at dates that grow with population. Appendix B gives the third row. The supplement gives the fourth and a test of incomplete reversal. Its short proof can be read on its own.
+
+Every quantum probability about a graph uses one terminal measurement. In particular, a statement valid at any chosen date does not describe a continuously watched trajectory. The classical comparison does have paths and proves a statement throughout an interval.
+
+The most direct evidence of causation comes from changing the correlations alone. A long recurrence by itself is weak evidence. Two clocks with slightly different periods can do that.
+
+§ 3   Premises / The previous obstruction   /   When exchange is invisible
+
+In Recursion LX a graph was a partial matching of slots. Each toggle could swap the two qubits when creating a pair and swap them back when removing it. On every matching G the product of swaps W(G) on its disjoint edges is well defined. The entire exchange generator was a change of basis of the idle generator, conditional on G.
+
+A loop in the graph then leaves no net permutation of the data. Starting empty, an observation of the graph alone sees exactly the idle probabilities. Much of the resistance proved there concerned subsequent operations restricted to the graph. Under the original full Hamiltonian the correlation had no effect on graph probabilities at any date.
+
+Remove that restriction
+
+We change the material to permit overlapping exchanges. An address change can occur either with the data or without them, coherently. Return by one path after leaving by the other. The addresses return while the data have undergone a transposition. A single change of basis conditional on the addresses cannot remove both histories.
+
+This is a change of model. We have not solved the optimal fragmentation problem on the old matching space. We give the two endpoints access to their own data in every term and ask for a consequence under the same interactions which made the record.
+
+The history can matter precisely because two ways of undoing the visible change do different things to the material.
+
+§ 4   Premises / Universal reversal   /   Which freedom cannot be removed?
+
+Write E for the empty address sector, including the occupied data. At every age the occupied subspace is the image of E under the actual evolution. It fits back into E by the inverse. If each term of H is allowed, changing the sign of every term and waiting the same duration implements that inverse with exactly the same support and norm budget.
+
+Even when the motion is never switched, a fixed finite Hamiltonian returns arbitrarily close to its initial action. Divide the torus of its finitely many eigenphases into equal boxes and compare sufficiently many integer dates. Two occupy one box. Their positive difference gives a near return. Refining the boxes gives unbounded dates, or an exact period whose multiples suffice.
+
+An initial resource
+
+The fully mixed state of the whole material would remain unchanged. We supply empty addresses and maximally mixed data. This specifies where entropy can initially go. We do not derive the empty sector, or use a prescribed equilibrium distribution to describe the quantum walk.
+
+Thus an absolute obstruction to reversal is impossible here. A meaningful comparison is the time and probability of breakup under a stated, stationary, fully coupled rule. A second comparison changes part of the prepared state at one instant, then restores precisely the same rule.
+
+No reset, readout, rejection of failed preparations, external clock or thermal bath enters either unperturbed quantum evolution. A diagnostic intervention has its own stated cost.
+
+§ 5   Material / One layer   /   Contacts carried as addresses
+
+There are n bodies. Each stores an outgoing address and one qubit in each of three independent layers. In a layer the list of addresses is a permutation. Write g for the inverse list, so body i holds g⁻¹(i). Each possible list is an orthogonal state. At vacancy every address is its own holder. All qubits start independently in I/2.
+
+An address different from its holder gives an undirected link between them. Ignore multiplicities and loops for connectivity. The cycles of one permutation have at most two neighbors per body. The three layers together have at most six. A body is isolated exactly when all three lists fix it.
+
+Physical accounting
+
+The valid address space has dimension (n!)³. Storing unconstrained addresses would use 3n registers of ⌈log₂ n⌉ bits. Exchanges preserve the valid sector. There are 3n occupied data qubits. The self-address preparation fixes one vector out of the full valid address space.
+
+Any two holders can meet. Their encounter swaps their addresses and acts on their two data qubits. It changes only two stored entries even when the addresses name distant parties. The support is bounded in holders. There is no uniform bound on the number of possible partners or on the bit length of an address.
+
+All pair opportunities and the ability to exchange address tokens are supplied. The emergent graph describes current contacts. It does not limit who can next interact.
+
+§ 6   Material / Dynamics   /   Two outcomes of one encounter
+
+For τ = (ij) let Lτ multiply g on the left by τ, and let Sτ exchange the two qubits. For one layer use the following unscaled class sums and physical Hamiltonian.
+
+    A=\sum_\tau L_\tau\otimes I,\quad B=\sum_\tau L_\tau\otimes S_\tau,\quad H=\frac{aA+bB}{\sqrt{n}}.
+
+The full generator sums the layers. We choose
+
+    a=(3-\sqrt{2})^{-1/2},\qquad b=-\sqrt{2}\,a .
+
+The encounter amplitude is the same in both directions. On symmetric and antisymmetric two-qubit states it is proportional to a+b and a−b respectively. Both are nonzero. A choice of qubit state cannot switch off the operator on that address transition. An interfering sum of histories can still cancel.
+
+Matching the initial scale
+
+For the normalized trace on the two qubits, the swap has mean 1/2. Consequently
+
+    Q(a,b)=a^2+ab+b^2=1,\qquad \langle H^2\rangle_0=(n-1)/2 .
+
+Distinct transpositions lead to orthogonal lists. This explains the variance and matches the exchange-only control a = 0, b = 1, including the initial probability coefficient for each pair. The mean energy vanishes. Both laws have the same quadratic onset of vacancy loss.
+
+This normalization matches initial mean square strength. Operator norms, spectra, relative signs and subsequent scattering amplitudes need not agree. The negative sign and irrational ratio are choices in the law.
+
+§ 7   Algebra / Two orders   /   Why both paths can be followed exactly
+
+Let P be the qubit permutation representation. Use the address-controlled change of basis W.
+
+    W=\sum_g |g\rangle\langle g|\otimes P_g,\qquad B=WAW^\dagger .
+
+The equality follows from the representation law. The sum of all transpositions is central in the group algebra, so A commutes with each left transposition and hence with B. Terms at overlapping pairs need not commute. It is the complete sums which do.
+
+Let x = at, y = bt and set
+
+    U(x,y)=\exp[-i(xA+yB)/\sqrt{n}],\quad u_x(g)=\langle g|e^{-ixA/\sqrt{n}}|e\rangle .
+
+Here e is the identity list and the idle data factor is suppressed. Either sum alone has period Pₙ = 2π√n in its physical parameter, since on each irreducible diagram the transposition sum acts by the integer sum of box contents. Appendix A describes this identity.
+
+Two useful frames
+
+Act with B first. Each list g acquires data operator P_g. The remaining A motion acts only on the list. For the opposite order, apply W† to the final state, which has no effect on any address probability. In this frame the first A motion is tagged by P_g† and the final B motion is bare.
+
+We shall put whichever offset is farther from its period first. This trick concerns address probabilities. It does not interchange the physical data and address marginals.
+
+§ 8   Correlations / The exact state   /   A record without a changed spin marginal
+
+Let G denote the complete list in a layer and D all its data. Immediately after the B factor the reduced address state is
+
+    K_y(g,h)=u_y(g)\overline{u_y(h)}\,2^{c(h^{-1}g)-n},
+
+where c counts all cycles, including fixed points. This is the normalized trace of a relative qubit permutation. Indeed a basis word contributes to its trace exactly when constant on each cycle. The later A factor merely conjugates K by the bare address walk. In the other frame the same Gram entries result by inversion and cyclicity.
+
+Tracing the addresses instead gives a mixture of unitary permutations of maximally mixed data. Thus at every date
+
+    \rho_D=I/2^n,\quad S(GD)=n,\quad I(G:D)=S(G).
+
+All entropies here use bits. The joint entropy is constant by unitarity. The reduced list entropy is at most 2n because K is a Gram matrix of operators on n qubits. Later we find its asymptotic value including the transition to this ceiling.
+
+What is recorded?
+
+The paths are distinguishable to the extent their data permutations differ on the mixed input in the normalized operator inner product. This is a quantum mutual information statement. An individual does not hold a readable list of past meetings. A two-bit mutual information per body need not yield two recoverable classical bits per body.
+
+The record is generated without changing the state of the qubits as a group. The phase of a history relative to another can still affect a later contact.
+
+§ 9   Intervention / A current   /   Erase only the association
+
+Let Fₙ(x,y) be the expected fraction of addresses equal to their holders. Its derivative under the uninterrupted law is the vacancy current j. A positive value means that vacancies are being made faster than they disappear. It does not measure a total number of individual quantum jumps.
+
+At a chosen instant compare to the product of the two complete current marginals. One implementation takes two independent realizations at the same date and exchanges their data registers. Each population then has precisely the required product state. This consumes an independent realization and a timed swap in the diagnostic. It changes no Hamiltonian during the later motion.
+
+For an observable of G, the commutator with B on the product state reduces after tracing D to the commutator with A/2. The derivative in x already depends only on G. Therefore, with all derivatives at the cut,
+
+    j=a\,\partial_x F_n+b\,\partial_y F_n,\qquad
+
+    j_{\rm product}=(a+b/2)\,\partial_x F_n .
+
+This equality is exact at every size. It concerns the first derivative after the cut. Correlations can grow again as soon as the motion resumes.
+
+If these expressions have different signs, the current contact statistics and the complete independent data state together fail to determine which way contacts are changing. The missing variable is their association.
+
+§ 10   Intervention / Result   /   The sign changes
+
+At time 1.9 the same pair law gives the following numbers. Entries are per layer and per body. The rows through n = 6 are evaluations of the finite quantum evolution, rounded. The last row is the analytic limit derived next.
+
+n  |  Vacancy fraction  |  Intact current  |  Product current
+2  |  0.790948  |  +0.171900  |  +0.132588
+3  |  0.439856  |  −0.107832  |  +0.075683
+4  |  0.329976  |  −0.091692  |  +0.057571
+5  |  0.269161  |  −0.087432  |  +0.046678
+6  |  0.229592  |  −0.088114  |  +0.039461
+Limit  |  0.038544  |  −0.114409  |  +0.007486
+
+The second population begins to shed contacts which the first continues to build. Analytic continuity gives an open interval of dates and an open range of nearby coefficients for the strict reversal in the limit. The two-body row is a useful warning against inferring the effect from a single isolated meeting.
+
+Neither the finite table nor the sign at one date proves a lifetime. We derive the lifetime separately. The supplementary echo compares whole outcomes under identical subsequent dynamics.
+
+§ 11   Local law / Fixed time   /   A two-variable response
+
+Let Rₘ be the following real functions, with J the Bessel function of the first kind.
+
+    R_m(s)=J_m(2s)+J_{m+2}(2s),\qquad m=0,1,\ldots
+
+For fixed physical offsets x,y, define
+
+    h(x,y)=\sum_{m\geq0}(-1/2)^m R_m(x)R_m(y),\qquad F(x,y)=h(x,y)^2.
+
+For any fixed number r of specified distinct bodies, the probability that all r are fixed in one measured list obeys, uniformly for |x|+|y| ≤ K,
+
+    p_{n,r}(x,y)=F(x,y)^r+O_{K,r}((|x|+|y|)^2/n).
+
+The first derivatives converge uniformly on compact sets as well. Taking r = 1 and 2 gives the mean and concentration. For the measured fraction V of fixed bodies, putting s = max(|x|,|y|), we obtain
+
+    \mathbb{E} V=F+O_K(s^2/n),\qquad {\rm Var}(V)=O_K(s^2/n).
+
+The diagonal contribution to the variance is at most (1−E V)/n, which has the stated size by the quadratic expansion below. The power of s matters at nearly complete returns.
+
+Proof plan
+
+Discard moves among unobserved bodies at the outside of the two factors. Count closed words on the remaining pairs. A history that leaves a stack of open exchanges between the two types of motion supplies the factor 2 raised to minus its length.
+
+§ 12   Local law / Reduction   /   Discard only the outside motions
+
+Use the group algebra with operator coefficients. For X with coefficients X_g on the qubits use the trace which takes the normalized matrix trace at the identity coefficient. This is also the normalized trace in the regular representation tensored with the data. Its Hilbert space norm satisfies
+
+    \|X\|_2^2=\sum_g 2^{-n}{\rm Tr}(X_g^\dagger X_g).
+
+Let K fix the r specified roots pointwise and let Π keep just the coefficients in K. Then the probability in question is the squared norm of Π applied to the product of the two exponential factors, A on the left and B on the right. Initially the list is e and the data are mixed, exactly as this norm requires.
+
+Removing external factors
+
+Split each class sum into the part on nonroots and the part touching at least one root. The two parts within the same class sum commute. For A this follows by centrality, and for B by the homomorphism τ ↦ Lτ ⊗ Sτ extended to the group. Pull the nonroot exponential of A to the far left and that of B to the far right.
+
+Multiplication on either side by a unitary supported on K preserves the projected norm. Indeed a group element outside K stays outside, and the trace norm above is unitarily invariant on both sides. Remove those two factors exactly. No commutation of an A star through a B star has been assumed.
+
+Every remaining letter touches a root. This converts an all-pairs calculation into finitely many overlapping stars without restricting the original physical access.
+
+§ 13   Local law / Leading words   /   Why the matches are nested
+
+Expand the two factors and their adjoints in the norm square. Read a closed list word from the starting identity through the first amplitude and back through its conjugate. At the junction the permutation must fix all roots. Each nonroot label used anywhere occurs at least twice. Otherwise its sole exchange cannot be undone.
+
+At length 2d the scale is n⁻ᵈ. A leading word uses d different nonroots, each twice, and no root-root pair. Odd closed lengths are impossible by parity. The first use of each fresh label merges its singleton cycle with a root cycle. To return to the identity all d second uses must split cycles.
+
+Consequences of the split count
+
+A second use cannot join different root cycles. On each root the fresh labels form an ordered stack in its cycle. Returning to a label below the most recent one detaches a cycle of unresolved labels without a root. Touching it again requires a merge. Thus each closing step pops the most recent label on that root. The different roots interleave freely.
+
+A root is fixed at the junction precisely when its stack is empty there. Hence no leading label spans the two halves. Within either half some pairs can span the seam between the A letters and the B letters. These are the only ones that leave a data operation after all internal pairs are canceled in nested order.
+
+A root fixed by the visible word can still have a nonempty data history. It is the seam inside a half, rather than the projection between halves, that carries this information.
+
+§ 14   Local law / Sum the histories   /   A semicircle for each open stack
+
+In one half, let m pairs cross the seam on one root. Internal labeled pairs cancel. The m remaining swaps on distinct leaves form a cycle of length m+1 with their root, of normalized trace 2⁻ᵐ. Joining to the second half multiplies these factors since its leaves are all new. Different roots also multiply.
+
+For one root, the number of possible opening and closing patterns of length l ending at height m, starting at zero and staying nonnegative, is
+
+    \int z^l U_m(z/2)\,d\sigma(z),\quad d\sigma(z)=\frac{\sqrt{4-z^2}}{2\pi}\,dz,\quad |z|\leq2 .
+
+Indeed the Chebyshev polynomials of the second kind are orthonormal here, and multiplication by z steps up or down with a wall at zero. The second segment is read backwards from the empty end. Summing the exponential series on either segment gives
+
+    \int e^{-isz}U_m(z/2)\,d\sigma(z)=(-i)^m R_m(s).
+
+Substitute z = 2 cos θ and use twice the product of the two sines as a difference of cosines to obtain this Fourier integral. The two phases in one half give (−1)ᵐ. Summing the seam height gives h. The conjugate half gives its conjugate. Interleavings across roots cancel the exponential factorials by the multinomial formula. The result is F raised to r.
+
+§ 15   Local law / Control of tails   /   From formal words to probabilities
+
+For fixed r the number of equality patterns of words of length L is at most Cᵣ raised to L times the Bell number B_L. Choose the root incidences and any root-root moves, then partition the nonroot positions by their labels. Each trace has magnitude at most one. For L = 2d, patterns with fewer than d labels lose at least 1/n after normalization.
+
+A leading pattern has normalized label count (n−r) falling through d choices divided by nᵈ. Its deviation from one is at most Cᵣ(1+L)²/n, by summing collision probabilities, including exhaustion. After summing the four series at a fixed length the absolute time weight is
+
+    (2|x|+2|y|)^L/L! .
+
+The exponential generating function of B_L is exp(exp(z)−1), entire even after multiplication of coefficients by fixed powers of L. There is no error at lengths zero and one. This proves the compact estimate with its quadratic factor and permits termwise derivatives.
+
+Strict return condition
+
+Parseval gives ΣRₘ(s)² = 1. At nonzero s the constant Fourier component has magnitude strictly less than one since σ is continuous. The factor 2⁻ᵐ in h then gives F < 1 off the origin by Cauchy–Schwarz. At the origin,
+
+    F(x,y)=1-(x^2+xy+y^2)+O((|x|+|y|)^4).
+
+The quadratic form lies between one half and three halves of the Euclidean squared radius. Along our normalized motion the initial curvature agrees with the control.
+
+§ 16   Local law / Certified signs   /   A check independent of finite size
+
+The previous formula distinguishes a difference of order one from a small positive derivative. To settle its sign one can work entirely with intervals. Use t = 19/10 and the exact coefficients from the dynamics page. The two arguments x and y have absolute value below 3.
+
+In h retain m through 40. In each Jⱼ(2s) use the series
+
+    \sum_{k=0}^{40}\frac{(-1)^k s^{2k+j}}{k!(k+j)!}.
+
+The first omitted term is bounded by 3⁸²/(41!)² for every j ≥ 0, with remaining ratio below 9/42². Derivatives use Jⱼ₋₁−Jⱼ₊₁ and J₋₁ = −J₁, avoiding differentiated remainders. For the omitted m tail use |Rₘ| ≤ 1 and |R′ₘ| ≤ 2 from the integrals. The resulting errors in h and its partial derivatives are bounded by 2⁻⁴⁰ and twice that, apart from the much smaller series rounding and remainder.
+
+Quantity  |  Lower bound  |  Upper bound
+Vacancy  |  0.0385442  |  0.0385444
+Intact current  |  −0.1144095  |  −0.1144092
+Product current  |  0.0074854  |  0.0074857
+
+These deliberately wide intervals are checked in limits.py. The finite-size calculation in encounters.py independently compares the full joint evolution and the reduced construction through four bodies. It then uses the reduced construction through six.
+
+An unknown long-time phase distribution is unnecessary for this sign test. It is a transient produced by the actual empty start.
+
+§ 17   Record size / An exact entropy rate   /   How much history can the encounters leave?
+
+Reduce y modulo Pₙ into the centered interval. Let f be the limiting fraction of fixed sites of the bare walk at this offset. For a finite limit y₀ it is R₀(y₀)² by the local law. For diverging absolute reduced offset it is zero by Appendix A and Markov’s inequality. In both cases the fraction converges in probability.
+
+Define a four-component probability vector and use H₂ for its Shannon entropy in bits.
+
+    p=\left(\frac{1+3f}{4},\frac{1-f}{4},\frac{1-f}{4},\frac{1-f}{4}\right).
+
+Then, for arbitrary simultaneous x,
+
+    \frac{I(G:D)}{n}\longrightarrow H_2(p).
+
+In particular the record approaches two bits per body per layer when the tagged factor is far from a return. At its exact return the address state is pure and this mutual information vanishes. The bare motion can still leave a giant component at precisely such a date.
+
+Why this is an entropy calculation
+
+A small overlap between two typical records would not prove a nearly maximal entropy. Rare large eigenvalues or a hidden low-dimensional support would change the answer. We determine the mass of the permutation symmetry sectors of the entire operator ensemble. Their dimensions then determine the entropy to leading order.
+
+The physical strength of a record, the fraction connected, and the probability of full reversal are three different observables.
+
+§ 18   Record size / A small marginal   /   The four local possibilities
+
+Vectorize the data operators in normalized Hilbert–Schmidt space, pairing one output and one input index at each body. The mixed operator ensemble
+
+    M_y=\sum_g |u_y(g)|^2 |P_g\rangle\!\rangle\langle\!\langle P_g|
+
+has the same nonzero eigenvalues as K by the two Gram products. Vectorization uses a mathematical copy of each input index. It is not a physical bank of clean qubits.
+
+A normalized permutation vector is a product of Bell pairs connecting each input index to its permuted output. A fixed site contains one whole Bell pair. At a moved site the two indices meet other sites. For a uniform sample of k sites, the probability of any link between distinct sampled sites is at most k(k−1)/(n−1). Outside that event each sampled moved site contributes I/4 independently.
+
+The list law is unchanged by relabeling. Given the fraction fixed, a fixed sample sees the same indicators as sampling without replacement. As this fraction concentrates, the k-site reduced state therefore converges to
+
+    \rho_f^{\otimes k},\qquad \rho_f=f|\Phi\rangle\langle\Phi|+(1-f)I/4 ,
+
+where Φ is the local Bell vector. Its eigenvalues are p.
+
+Fixed-size marginals alone do not generally determine a many-body entropy. The extra ingredient here is exact invariance under every body permutation with a fixed local dimension of four.
+
+§ 19   Record size / Sector weights   /   Recover the diagram from four moments
+
+Under simultaneous relabeling M commutes with the permutation action on n sites of dimension four. Its irreducible sectors ν have at most four rows. Put qᵢ = νᵢ/n, padding by zeros. For a uniform k-cycle with fixed k ≥ 2 the normalized character on a sector equals
+
+    \sum_i q_i^k+O_k(1/n).
+
+To see this, sum Jᵢ raised to k−1 over i, where Jᵢ is the sum of transpositions with i and a smaller index. Terms with distinct smaller labels give every k-cycle once by its largest symbol. Repeats cost Oₖ(nᵏ⁻¹) in norm. The eigenvalue is the sum of box contents raised to k−1, which for four rows differs from Σνᵢᵏ/k by Oₖ(nᵏ⁻¹). Divide by the number of k-cycles.
+
+Two independent k-cycles are disjoint except with probability Oₖ(1/n). Thus the mean and second moment of this normalized character, over the sector weights, converge by the marginal calculation to Tr(ρ_fᵏ) and its square. Variance vanishes. The first four power sums determine the sorted four entries by Newton’s identities. Compactness gives q → p in probability.
+
+Entropy
+
+On each irreducible factor the invariant state is maximally mixed. There are polynomially many sector and multiplicity dimensions at fixed row bound by Schur–Weyl duality. The hook dimension formula and Stirling give log₂ dim ν = nH₂(q)+O(log n) uniformly. Averaging and adding the at most logarithmic remaining entropy proves the rate.
+
+§ 20   Breakup / From entropy to a cut   /   What the list cannot do on a late return
+
+Let u be the larger absolute centered offset of x and y. We will show that for every fixed δ > 0, when u > 0,
+
+    \Pr(V>1/4+\delta)\leq C_\delta(n^{-1/2}+u^{-2}).
+
+The conclusion concerns a list measurement. In particular it also holds when the larger offset is x, even if the actual physical mutual information vanishes.
+
+Use the frame placing that offset first, as a tagged bare walk. The reduced list state has symmetry under conjugation g ↦ τgτ⁻¹. In its Gram construction the map sending a list basis vector to its weighted permutation vector intertwines this action with simultaneous permutation of the four-dimensional operator sites. The weights depend only on the cycle type. Complex conjugation of weights, or using inverse permutation vectors, leaves the argument unchanged.
+
+Hence the occupied conjugation sectors have at most four rows. The later bare walk commutes with conjugation, preserving their weights. A list with l fixed points is invariant under permutations among these points. Its projection to diagram ν is zero if ν₁ < l, by restricting to the subgroup Sₗ and removing boxes one by one until a single row remains.
+
+The number of vacancies of the final list is constrained by a representation carried by the record before the final factor. This is a proof using the exact evolution, with no new graph-only restriction on physical disturbances.
+
+§ 21   Breakup / A uniform estimate   /   One transposition is enough
+
+For a random transposition τ, the mean trace of conjugating the tagged list by τ is an average of the normalized data trace of a commutator. For each intermediate g this is one if g preserves the pair of τ. Otherwise the two transpositions in the commutator are distinct. Whether disjoint or sharing one point, their product reduces the cycle count by two, giving 1/4. The class amplitude cancels against its conjugate.
+
+Thus the expected normalized character in the occupied sectors is
+
+    \frac{1}{4}+\frac{3}{4}\,\Pr(g\ {\rm preserves\ the\ pair}).
+
+The probability is at most the expected bare fraction fixed plus 1/(n−1), since a preserved pair is either fixed pointwise or forms a two-cycle. With θ = u/√n, Appendix A bounds the first term by C(1/√n + 1/u²), using |θ| ≤ π and |1−exp(iθ)| ≥ 2|θ|/π.
+
+The character on ν is exactly
+
+    \frac{\sum_i \nu_i(\nu_i+1-2i)}{n(n-1)}=\frac{1}{4}+\sum_{i=1}^4(q_i-1/4)^2+O(1/n).
+
+Apply Markov to the sum of squares. The vacancy event projects onto a conjugation-invariant subspace, so it commutes with the sector projectors. The preceding branching constraint proves the desired bound.
+
+A single-site mean estimated by Appendix A has become a tail bound for the fully coupled list. The proof also covers returns arbitrarily close to a period of just one factor.
+
+§ 22   Breakup / Combining layers   /   A component of at least three quarters
+
+Conditional on its cycle type, a list is uniformly relabeled. For j = pn with 0 < p ≤ 1/2, invariant j-sets are unions of cycles. If l points are fixed, the generating polynomial evaluated at positive z is at most
+
+    (1+z)^l(1+z^2)^{(n-l)/2}.
+
+This uses monotonicity of the two-coordinate power norm for cycles of length at least two. Set z² = p/(1−p) and divide by zʲ. Since 1+z ≤ √(2(1+z²)), the number of invariant sets is at most exp(nH(p)/2) times 2 raised to l/2, with binary entropy H in nats.
+
+For three independent lists, multiply the three counts and divide by the binomial coefficient squared to bound the expected number of common invariant sets. When all l/n ≤ 0.26 the exponent per body is at most
+
+    -H(p)/2+0.39\ln 2+O((\ln n)/n).
+
+It is negative uniformly from p = 1/4 to 1/2. If no component exceeds 3n/4 there is a union of components in this range. Take one component or its complement if possible. Otherwise collect small ones until reaching n/4. Such a set would be invariant in all layers.
+
+Whenever u tends to infinity, a component larger than 3n/4 exists with probability tending to one. This sufficient fraction is not claimed sharp. When vacancies vanish the same count for any fixed positive lower cut size gives a component of fraction tending to one.
+
+§ 23   Long windows / A different estimate   /   Nearly everyone belongs at most dates
+
+A pointwise bound of one quarter on vacancy allows some exceptional dates. Over any interval whose length tends to infinity, the expected vacant fraction averaged over that interval tends to zero, uniformly in its starting date. Consequently at a uniform date in such an interval the largest component fraction tends to one in probability.
+
+Why the age can be arbitrary
+
+Use a mathematical probe carrying the natural n-dimensional permutation representation V. Write C_R for the scaled sum of Lτ ⊗ Rτ with R trivial, data D, probe V, or DV. Unused factors are identities. C denotes the trivial version. In normalized trace,
+
+    F_n(x,y)={\rm tr}\left(e^{iyC_D}e^{ixC}e^{-ixC_V}e^{-iyC_{DV}}\right).
+
+The regular trace matches the two final list labels. The additional normalized probe trace is the fraction fixed. By cyclicity and the class sums this becomes
+
+    {\rm tr}\left(e^{ix(C-C_V)}e^{iy(C_D-C_{DV})}\right).
+
+Indeed C is central on the first factor and C_D commutes with C_DV, since it is central in the diagonal regular-data action. These statements do not require the two displayed differences to commute.
+
+Expand the two exponentials in their spectral projectors. Each coefficient tr(PQ) is nonnegative and they sum to one. Thus the response is the Fourier transform of a genuine two-dimensional probability law, even though its two generators need not commute.
+
+§ 24   Long windows / Uniformity   /   A continuous distribution of frequencies
+
+By the compact response and the continuity theorem for characteristic functions, the probability laws just constructed converge weakly. The limiting function F is the square of the Fourier transform of the following bounded kernel against two semicircle measures.
+
+    \sum_{m\geq0}2^{-m}U_m(z/2)U_m(w/2).
+
+Absolute uniform convergence follows from |Uₘ| ≤ m+1. The formula follows by integrating the two exponentials as before. Thus the limiting measure is an absolutely continuous convolution. Its projection onto any nonzero direction (a,b) is atomless. Write μₙ for the finite projected laws.
+
+For an interval of length T centered at c, majorize its indicator by exp(1/8) times the Gaussian of width T centered at c. Since Fₙ is nonnegative, Fourier transformation and taking absolute values bound its interval mean by
+
+    e^{1/8}\sqrt{2\pi}\int e^{-T^2\lambda^2/2}\,d\mu_n(\lambda).
+
+First keep only a fixed neighborhood of zero, with exponentially small error outside as T grows. Weak convergence bounds its limiting mass by that of the closed neighborhood. Shrink it to zero. This proves the assertion for arbitrary centers. Markov and the cut count give the connectivity claim.
+
+For b nonzero the fraction of interval time spent within any fixed distance of a tagged return is O(1/T + 1/√n). Thus at most dates in the same sense the physical mutual information approaches two bits per body per layer.
+
+This calculation averages the observation time only. Neither equilibration nor a randomly chosen sequence of encounters appears in the derivation.
+
+§ 25   Return times / The two scales   /   State the tests before waiting
+
+Take a sufficiently large constant t₀, independent of n, to exclude the initial departure. Define the two return times as infima over real t ≥ t₀ at which the indicated one-date probability reaches at least 1/2.
+
+Return test  |  Required event  |  Time scale
+Macroscopic  |  At least 90% isolated  |  Θ(n)
+Complete  |  Every address vacant  |  Θ(n³ᐟ²)
+
+The exchange-only control returns exactly at Pₙ = 2π√n and every multiple. In the combined law, at every sequence t → ∞ with t = o(n), a component exceeding three quarters exists with probability approaching one. This includes any choice from a growing list of the first o(√n) control returns. The estimates apply to the chosen observation. They make no claim about successive projective measurements on one specimen.
+
+The source of the separation
+
+Macroscopic breakup requires the two phases to approach their returns within a bounded physical offset. Exact vacancy with appreciable probability requires alignment on a finer scale of order 1/√n. A single irrational ratio converts these two tolerances to different times.
+
+Neither scale is a universal constant of matter. We could make the ratio rational and still generate extensive correlations. The next pages prove the time estimates and quantify the alignment needed, including the case of a true full return.
+
+§ 26   Return times / Lower bounds   /   How close can two factors come?
+
+Let k and l be nearest integers to at/Pₙ and −bt/Pₙ. Write u for the larger absolute centered residual in physical units. For k ≥ 1 and l near √2 k,
+
+    |\sqrt{2}k-l|=\frac{|2k^2-l^2|}{\sqrt{2} k+l}\geq c/k,\qquad
+
+    (1+\sqrt{2})u\geq P_n|\sqrt{2} k-l|.
+
+The same lower estimate with a constant applies whenever k ≥ 1 since rounding makes l = O(k). Thus u ≥ c′ n/t there. With k = 0 the first residual is at itself. In particular u diverges for every sequence t → ∞ with t = o(n). The cut theorem excludes macroscopic separation. At bounded t ≥ t₀ use the compact response, which tends to zero as t grows by the integrable Fourier density, and concentration. Take t₀ large enough to keep F below 1/2 throughout that ray.
+
+The finer test
+
+For t → ∞ with t = o(n³ᐟ²), we still have √n u → ∞. If u diverges, the same cut theorem suffices. If u stays bounded away from zero on a compact interval, F < 1 and concentration exclude complete vacancy. For u tending to zero, the expected moved fraction is at least c u² with variance at most C u²/n. Chebyshev bounds even one layer’s complete vacancy probability by C′/(n u²).
+
+Subsequences cover the remaining cases, including bounded dates. These exclusions prove the two lower orders by contradiction.
+
+§ 27   Return times / Attainment   /   How to come back
+
+Positive solutions to l²−2k² = ±1 arise by expanding
+
+    l+k\sqrt{2}=(1+\sqrt{2})^j .
+
+Their consecutive k ratios are bounded. Choose a denominator between L√n and 3L√n for a sufficiently large fixed L. At t = kPₙ/a the first factor returns exactly, and the wrapped second offset has size at most C/L. By the compact estimate the expected fraction of nonisolated bodies is at most 3 times a single-layer moved fraction, of order L⁻². Choose L large enough for Markov to give the macroscopic test.
+
+For a complete return instead take k between Ln and 3Ln. The second residual is then at most C/(L√n). For any residuals x,y, the probability of leaving the initial list in one layer is bounded by the mean squared displacement of the initial vectors. The spectral inequality |exp(−iz)−1| ≤ |z| gives
+
+    \Pr(g\ne e)\leq (n-1)Q(x,y)/2 .
+
+A union bound over the layers suffices. These dates prove the upper orders with no switching in the physical law.
+
+A finite arithmetic control
+
+Take a = 5/7, b = −8/7. Again Q = 1 and a±b are nonzero. At the first six control periods at least one factor has a diverging residual as n grows, so the giant persists. At the seventh the entire state returns exactly. Extensive recording can coexist with this short recurrence.
+
+§ 28   Return times / The boundary   /   Probability of the last missing link
+
+If the two centered residuals are x = u/√n and y = v/√n for fixed u,v, the limiting probability that a single layer is empty is
+
+    \exp[-Q(u,v)/2].
+
+Cube this for three layers. Here is a direct derivation that does not infer a rare event from a mean.
+
+Consider Z = (uA+vB)/n in the tracial algebra above. In a fixed moment of order 2d, words returning to the identity can use at most 2d distinct vertices. Each touched vertex occurs at least twice. At the leading count every vertex occurs twice. A connected component on l vertices needs at least l−1 cycle merges because its first connections between previously separate components merge permutation cycles. It needs as many splits. With only l letters on that component, this forces l = 2. Thus leading words consist of disjoint doubled pairs.
+
+For a pairing of the positions, assigning the d unordered edges contributes asymptotically 2⁻ᵈ after normalization. The data trace contributes Qᵈ. Odd moments vanish. These are Gaussian moments of variance Q/2. More strongly the identity coefficient of each fixed power converges in normalized data square norm to that Gaussian scalar moment times I. Indeed its squared norm also counts closed doubled words, now with a return required in the middle, forcing both occurrences of each leading pair into the same half. This yields the square of the scalar moment.
+
+Taylor truncation at degree m−1 costs at most tr(Z²ᵐ)/(m!)² in squared norm, also after projection. Its limiting bound tends to zero with m. Hence the identity amplitude tends to exp(−Q/4) in that norm. Squaring proves the claim.
+
+§ 29   Past / A record of elapsed work   /   Which missed return was this?
+
+Imagine a single sample at a uniformly unknown date among 0, Pₙ, 2Pₙ, …, LPₙ, where L is the integer part of √n/ln n. In the control all of these states coincide. In the coupled gas one joint measurement can identify the date with error tending to zero. This provides a distinguishable alphabet whose log size is asymptotic to half log₂ n.
+
+Let E embed the initial data space of dimension d = 2³ⁿ with every address vacant. Write Wⱼ for its time evolution to date jPₙ. Each date gives the maximally mixed state on the isometry image. By stationarity,
+
+    d^{-1}\|W_i^\dagger W_j\|_{\rm HS}^2=p_{\rm empty}((j-i)P_n).
+
+The norm here is the ordinary unnormalized matrix norm. Let δₖ be the larger distance of ka and kb to the nearest integers. By the one-layer vacancy bound and independence,
+
+    p_{\rm empty}(kP_n)\leq C\left(n^{-1/2}+\frac{1}{n\delta_k^2}\right)^3 .
+
+For positive k ≤ L the torus points are separated from zero and from each other by c/L, using the irrational ratio estimate on differences. Packing a disk of radius r admits at most O((1+rL)²) points. Summing on dyadic annuli yields Σδₖ⁻⁶ = O(L⁶).
+
+These are histories of the same unswitched law. There is no message writer in this test. An external observer would need a joint measurement to use this proof.
+
+§ 30   Past / A decoder   /   Recovering an index without a clock inside
+
+Concatenate the Wⱼ as columns of a matrix T and choose a polar isometry V, extending on the kernel. The ambient dimension is ample. Comparing eigenvalues using (√z−1)² ≤ (z−1)² for z ≥ 0 gives
+
+    \|T-V\|_{\rm HS}^2\leq\|T^\dagger T-I\|_{\rm HS}^2.
+
+Project onto the mutually orthogonal blocks of V. The mean error is at most the left side divided by (L+1)d, since the distance of a column to the correct subspace is no greater than its distance to its corresponding orthonormal column. The right side after division is at most
+
+    2\sum_{k=1}^L p_{\rm empty}(kP_n)=O(Ln^{-3/2}+L^6/n^3)=o(1).
+
+This lower bound on readable age is distinct from the extensive quantum mutual information generated by the encounters. The latter may concern relations within one state even when only one date is offered.
+
+What is physically missing?
+
+The polar isometry is an existence proof for a collective measurement. It does not give a small autonomous device or a count of encounters made by a named body. The comparison distinguishes these elapsed dates, without establishing an absolute direction of time or estimating arbitrary continuous ages.
+
+The next test replaces the collective decoder with ordinary forward motion followed by a count of a body’s own occupied contacts. Doing that here will cost considerably more contact space.
+
+§ 31   Local reading / A second material   /   A record with no separate carrier
+
+Consider now the perpendicular spin gas in the supplement When a Return Misses. We give the reading result here so that its connection to the age calculation is explicit. The supplement proves connectivity and the effect of imperfect reversal independently.
+
+In each of three layers put one maximally mixed spin on each of N bodies and two vacant binary contact registers on every unordered pair. Their flip operators are X. The spin operators on the two channels are X and Z. The dynamics of one layer is
+
+    H=\sum_{i<j}\left[X_{ij,1}(X_i+X_j)+X_{ij,2}(Z_i+Z_j)\right].
+
+All pair coefficients are one. Write H as the sum of its endpoint contributions Hᵢ. Distinct endpoint contributions commute. Flipping a spin by Y anticommutes with its own contribution and commutes with all others.
+
+At time T/2, the two possible histories of duration +T/2 and −T/2 from vacancy have identical contact marginals and identical joint spin marginals. Indeed they are related by Y on every spin and the spin state stays maximally mixed. After another T/2 of ordinary forward motion, the negative history is vacant. The positive history is connected except with exponentially small probability for 1 ≤ T ≤ N¹ᐟ⁴ by the supplement.
+
+The sign of displacement from the vacant cut is readable from the joint state. It is invisible separately to even a perfect observer of all spins or all contacts. The law itself makes no choice between the two time directions.
+
+§ 32   Local reading / Many simultaneous changes   /   Can a body detect its own reversal?
+
+Work in one layer and take T = π/2. At the midpoint apply Y independently to each spin with probability 1/2. A spin receiving Y is called reversed, one receiving no pulse is called active. These are test labels only. They were absent during formation. All masks leave both complete marginals unchanged. For each individual mask the second half uses the original H.
+
+Because different endpoints commute, the final contact law is exactly that of the active endpoints evolving for duration T. The reversed endpoints have net duration zero. The final spin rotations are invisible to the contact observation.
+
+A body counts the fraction dᵢ of its N−1 partners with at least one of the two contact registers occupied in this layer. It makes the following inference at the final date.
+
+    d_i>0.55\ \Longrightarrow\ {\rm active},\qquad d_i\leq0.55\ \Longrightarrow\ {\rm reversed}.
+
+The probability of a wrong answer tends to zero for each specified body. The fraction of wrong answers tends to zero in probability. All three layers can use independent masks. There is no reference set, list of anchors or decoding order. This is a statement about a terminal observable. We have not built a physical counting circuit.
+
+The masks stress the record with extensive local changes. The bits selecting those changes are supplied to the test. The ordinary encounters generate the state that makes those bits physically visible afterward.
+
+§ 33   Local reading / A finite observation   /   What a few links see
+
+Fix finitely many pairs in a layer and any subset of their contact bits. The expectation of the product of contact Z on that subset is obtained by flipping the corresponding X signs in the supplement’s sign representation. All other signs are common. The endpoint overlap is a cosine of the change of rotation angle up to a vanishing error.
+
+More explicitly, remove all signs between the finitely many participating bodies from their two-component background sums. The remaining vectors divided by √N converge jointly to independent standard two-dimensional Gaussians. Each removed vector is bounded. Except on a vanishing small-radius event, the unit axes change by o(1), and the radii differ by the projected sign difference plus o(1), by Taylor expansion.
+
+For an active endpoint the limiting overlap is the cosine of twice T times the signed sum of the corresponding components of its random unit direction. For a reversed endpoint the overlap is one. Expand each cosine using one independent fair sign per vertex and absorb this sign into its uniform angle. Finally average the flipped signs independently. The result for each observed bit on channel a is a factor
+
+    \cos\left(2T(v_{i,a}+v_{j,a})\right),
+
+inside an average of the product. Here v is zero for a reversed vertex and an independent uniform unit circle vector for each active vertex.
+
+All finite Z moments thus agree in the limit with conditionally independent occupations of probability sin²(T(vᵢ,ₐ + vⱼ,ₐ)). The random vectors arise from the quantum calculation. They are never installed in the gas.
+
+§ 34   Local reading / No reference group   /   A gap in the distribution of degrees
+
+In the limiting description, the conditional probability of a link to a given partner is
+
+    K(v,w)=1-\prod_{a=1}^2\cos^2(T(v_a+w_a)).
+
+Given v, average over a partner W that is zero half the time and uniform on the circle otherwise. The measured dᵢ converges in distribution to D(v) = E K(v,W). Indeed each fixed moment samples finitely many partners, with repetitions costing O(1/N) at fixed order. The finite observation law gives the moments of D(v). Moments determine a law on [0,1].
+
+For a reversed body D(0) ≤ 1/2. For an active one at least one coordinate has magnitude ≥ 1/√2. At T = π/2 a reversed partner therefore links with probability at least
+
+    1-\cos^2(\pi/(2\sqrt{2}))>0.80.
+
+An active partner links with probability bounded below by the first channel alone. Averaging its angle gives
+
+    \frac{1-J_0(\pi)\cos(\pi v_1)}{2}\geq\frac{1-|J_0(\pi)|}{2}>0.34.
+
+Thus D(v) > 0.57 uniformly for active bodies. The proposed threshold lies in a true gap. Weak convergence proves the individual assertion, and Markov applied to the mean error proves the fraction assertion. Strict inequalities and compactness tolerate a small change in the common half-duration.
+
+This proof does not claim that every body simultaneously gets its answer right. The gap is asymptotic. The replay integrates the angular expressions and checks a finite-spin readout directly.
+
+§ 35   Local reading / An information lower bound   /   What was there before the pulses?
+
+Let M denote all 3N independent fair test bits. Just after the pulses, each conditional state has the same two marginals as the undisturbed midpoint state ρ and exactly the same joint entropy. The average state has entropy at most the sum of the two marginal entropies. Therefore, in bits,
+
+    I(M:GD)=S(\overline{\rho})-S(\rho)\leq I_\rho(G:D).
+
+Here G includes all contact qubits and D all spins. The second half is a fixed unitary, followed by a measurement of the contacts. By data processing its classical output cannot contain more information about M than this bound.
+
+By the individual decoding guarantee, conditional entropy of the mask given the output is at most the sum of binary entropies of the individual error probabilities, hence o(N). This proves
+
+    I_\rho(G:D)\geq 3N-o(N)
+
+in the undisturbed state at π/4. We paid no entropy of the test bits into the initial gas to obtain this bound. The test demonstrates which associations had already been made usable.
+
+A counterfactual check
+
+Replace the midpoint by the product of its two marginals. Every spin mask now gives exactly the same input to the later dynamics. No measurement can beat a fair guess for even one bit. The original gas can convey almost one bit per spin with the same subsequent Hamiltonian.
+
+The ability to distinguish local reversals is made by the encounters. Which reversals to apply is external. This separates a physical resource from a message encoded with it.
+
+§ 36   Local reading / Remove the prior   /   One unexpected reversal is enough
+
+The previous argument used fair sampling. A stronger test works for every deterministic mask chosen independently of the initial state, including a single reversed spin. Change the total duration to T = 1. At each body form two numbers, the average of the measured Z values over all its incident contacts in each channel. Equivalently each number is one minus twice that channel’s occupied fraction.
+
+Call a body reversed if both averages exceed 0.19. The error at any specified body tends to zero uniformly over all masks. This remains true even if different bodies receive their single Y pulse at different dates within 0.01 of the midpoint.
+
+Proof
+
+A pulse at time τ gives signed duration 2τ−1 instead of zero, by endpoint commutation. Put rᵢ equal to its absolute value, with rᵢ = 1 if untouched. In the finite observation argument replace Tvᵢ by rᵢuᵢ for uniform circle directions uᵢ. A negative duration can be absorbed in the direction. Write
+
+    c_N=N^{-1}\sum_i J_0(2r_i).
+
+The two averages for body i converge in law along converging subsequences of rᵢ and c_N to the two coordinates of
+
+    c_N\left(\cos(2r_i u_{i,1}),\cos(2r_i u_{i,2})\right)
+
+in the sense of vanishing distributional discrepancy. This follows by the same moment sampling, using different channels in any order. Repeated partners cost O(1/N). For each distinct sampled partner the angular mean contributes J₀(2rⱼ). Bounded durations make the finite observation estimates uniform.
+
+§ 37   Local reading / An inversion   /   Reading duration from the population
+
+For 0 ≤ r ≤ 1 the angular integral of cos(2r cos θ) decreases from one to J₀(2) > 0.223. A reversed body with r ≤ 0.02 has both limiting averages at least 0.223 cos(0.04) > 0.22. An untouched one has a coordinate with magnitude of the direction at least 1/√2. The smaller average is at most cos(√2) < 0.157. This proves the uniform gap by subsequence compactness. Detecting a specified rare error differs from locating every rare error in a single large sample.
+
+Arbitrary durations
+
+If every endpoint has arbitrary signed duration of magnitude at most one, let M be the population mean of the first channel averages. Then M−cₙ² tends to zero in probability. Its first moment follows from sampling one pair. Its second follows from sampling disjoint pairs, since coincident indices cost O(1/N) and the limiting angular variables of the two pairs are independent.
+
+Estimate c_N by the square root of M clipped to [0.04,1]. Divide the two observed averages by that estimate, clip each ratio to [−1,1], and take arccos to obtain angles α and β. Then
+
+    \widehat r_i=\frac{1}{2}\sqrt{\alpha^2+\beta^2}
+
+converges in probability to rᵢ in the sense of vanishing error. Indeed arccos recovers the absolute projected arguments in [0,2], and their squared sum removes the unknown angle. The same argument permits any prescribed sequence of Y changes with these net durations.
+
+Only the binary test is local. Recovering arbitrary durations uses one shared scalar. Contact observations lose the sign. No history of separate changes can be recovered beyond their net effect.
+
+§ 38   Local reading / Finite populations   /   How often is a reversal missed?
+
+For exact midpoint changes at T = 1, focus on a specified reversed body. Its endpoint contributes zero. Measure one channel of all contacts to it. Condition in the X basis on every other contact sign. Each tested bit sees just its other endpoint. The conditional outcomes are independent since each such spin serves just one tested bit. Each background sign affects at most two conditional laws. One may therefore realize the outcomes using independent signs and one independent random variable per tested bit.
+
+Write μ for the expected Z of a tested bit with active partner. A reversed partner gives one. Apply the repeated Cauchy–Schwarz bound of the supplement to the exponential moment of the centered sum. Each summand has range two, so the square root of its doubled exponential moment is at most exp(λ²) by the bounded-variable exponential inequality. Optimizing λ and taking both channels gives, for threshold h < μ,
+
+    \Pr({\rm reversed\ body\ missed})\leq 2e^{-(N-1)(\mu-h)^2/4}.
+
+Compute μ by averaging the dot product of the supplement’s rotation vectors at (x+1,y) and (x−1,y), with independent fair-sign sums of lengths N−2 and N−1. Numerical evaluations, capped at one, give
+
+N  |  Mean μ  |  Bound at 0.19  |  Bound at 0.11
+2,048  |  0.223572  |  1  |  0.00272
+8,192  |  0.223802  |  0.19273  |  6.08 × 10⁻¹²
+65,536  |  0.223878  |  1.37 × 10⁻⁸  |  1.07 × 10⁻⁹²
+
+The 0.11 threshold also works asymptotically if at most half are reversed. Then cₙ ≤ 0.612 and the active limit is below 0.097 in one channel. No finite false-positive guarantee is asserted. At N = 3 a lone reversal is missed about 96.1% of the time at threshold 0.19. The asymptotic effect needs many encounters.
+
+§ 39   Branch reply / Common World CMXL   /   Which way do two currents agree?
+
+The new Common World report When Two Beginnings Meet gives a test of what the readout actually buys. Use its reversible projected population on an admissible fixed ring of N packets. Let P and F be its signed totals of pivots and collisions, and D the sum of group signs. Its path identity and a return loop on the projected material give
+
+    2P-F=\Delta D,\qquad (P,F)_{\rm loop}=(-1,-2).
+
+The first quantity stays bounded in magnitude by 2N, a deliberately loose bound. The second means 2P+F can change by −4 without changing the projected material. On a double loop even the physical bits of the stated example return.
+
+Now suppose the presented collision convention is flipped by an unknown sign ε, so the offered increment is ε times the old one. Which relation is bounded? Couple two initially identical d-level systems, prepared uniformly over their d basis vectors in coherent superposition. Give level j, starting at zero, a phase on every event, of angle
+
+    \frac{2\pi j}{M}\left(2\,\delta P\ \pm\ \epsilon\,\delta F\right).
+
+Use odd M ≥ d. Reversing an event inverts its operation. Both probes work on every relevant event. The comparator weights and the two candidate signs have been supplied. The correct candidate has total phase proportional to ΔD even after the currents reverse.
+
+The wrong candidate accumulates a winding on the loop. The right candidate stays near its input at every age. This distinction can be read without requesting either cumulative total.
+
+§ 40   Branch reply / What is paid   /   Finite detection of a relative sign
+
+Test both probes for their initial state. For the bounded candidate the probability of failing that test is at most
+
+    (4\pi(d-1)N/M)^2
+
+by the norm displacement bound, uniformly over paths and times. For the other candidate lift the finite projected Markov process by its phase index modulo M. The lift is irreducible because the base is irreducible and repeated loops add −4, a generator for odd M. Traversing a path to the loop and back adds zero outside the loop. Uniform phase index times base stationarity is stationary by the permutation update. Continuous-time convergence makes the wrong probe pass with probability tending to 1/d by character orthogonality.
+
+Thus the probability of failing to identify the unique bounded candidate is at most the displayed bound plus 1/d and a vanishing term at long times on a fixed ring. Increasing d and then choosing M large in comparison with dN gives arbitrarily small limiting error. There is no claimed uniform relaxation time as M grows. Inverting the conventions of both currents preserves the answer.
+
+The remaining physical issue
+
+A d-level probe here stores a Fourier component of a cumulative count. Calling it a phase does not remove this memory or the required phase precision. The apparatus also receives all events and starts coherent. It is an explicit comparison to the requested counter-free inheritance, which remains open. Conversely, no operation on a returned microstate alone can distinguish a history from one with an extra exact return loop inserted.
+
+Common World CMXXXIV–CMXL supplies the identity, irreducibility and loop. This argument is conditional on those properties. It transfers a relative orientation to a receiver, without deriving a duty to keep it or a local carrier that needs to act on it.
+
+§ 41   Interpretation / What lasts?   /   Memory, structure and turnover
+
+The compact address gas has extensive correlations at most dates, a joint date measurement, and a delayed breakup. The dense gas has a local readout and an exact pulse control. Neither proof shows that the same individual pairing survives, or that a particular classical answer is continuously copied into fresh material.
+
+Appendix B changes the physical assumptions to ask for the latter kind of persistence. A fair population selects a collective sign during formation. The same local encounters that make contacts stabilize agreement across them. For exponentially long times the sign survives with high probability even though a logarithmic-squared interval suffices for every spin to have flipped and every original edge to have been deleted at least once.
+
+Why the distinction matters
+
+In the stochastic example every elementary reverse rate is strictly positive. An opposite affinity has the same available changes but mixes in polynomial time. Random proposals and the favorable comparison are supplied. The closed quantum models have no such proposals, no stochastic paths and no sign protected by that proof.
+
+The three examples separate several questions that a count of connected bodies alone cannot decide. Long recurrence can come from arithmetic. A surviving collective variable can coexist with rapid local changes. A perturbation can preserve both marginal states and still determine the fate of the entire population.
+
+No shared hidden history, future demand to preserve a specified word, or controller enters the formation laws. A comparison of local spins, an exchange representation or the available axes are physical structure in those laws.
+
+§ 42   Sources / Scope of verification   /   Where the mathematics enters
+
+The program context is Recursion LX, What Holds a World Together, together with the Common World question on replenishing opportunities in How Far a Beginning Can Reach, the service requirement in The Order of Staying Bound, and the Lean branch’s distinction between direction and actual activity. Those questions motivate separate time, current and turnover tests.
+
+Mathematical background
+
+H. Gerhardt and J. Watrous, Continuous-time quantum walks on the symmetric group, arXiv:quant-ph/0305182. The bare transposition walk is established background. Appendix A derives the fixed-site coefficient and the uniform estimate used here.
+
+P. Etingof et al., Introduction to Representation Theory, chapter 5, for symmetric groups and Schur–Weyl duality. The transposition content rule, branching and the hook dimension formula are standard representation theory. Appendix A identifies the infinite-wedge and Bessel sources. The current calculation and its counting argument are given explicitly in this paper.
+
+The classical comparison uses the Curie–Weiss weight, variance decomposition and reversible-chain comparison. All rates and the needed estimates appear in Appendix B. No universality or priority claim is made.
+
+Status
+
+This is a research draft. The accompanying programs test finite cases, interval estimates and independent reductions. They do not verify asymptotic theorems by enumeration. No formal Lean proof or external review is represented by these checks.
+
+The next target is a sparse version of the local reversal test. Can each body leave only finitely many current links, keep every contact channel invertible, and reveal its own recent reversal with vanishing error through the same law?
+
+§ 43   Appendix A / Branching   /   One specified point in the bare walk
+
+On n bodies let C be the unscaled sum of all left transpositions on the permutation basis of Sₙ. Start at the identity. Write fₙ(θ) for the probability that a specified point is fixed in the permutation measured after exp(−iθC). Relabeling leaves this probability unchanged. We will give an exact polynomial and a bound uniform in θ.
+
+For a Young diagram λ write dλ for the dimension of its irreducible representation, χλ for its character and c(λ) for the sum of its box contents. The box in row i and column j has content j−i. The transposition sum acts by c(λ), since the successive Jucys–Murphy sums act by the contents of the boxes added along a standard tableau. Fourier inversion in the regular representation gives amplitude
+
+    \frac{1}{n!}\sum_{\lambda\vdash n}d_\lambda e^{-i\theta c(\lambda)}\chi_\lambda(\pi^{-1}).
+
+Sum the squared modulus over the subgroup fixing the point. Each restricted character contains once every diagram obtained by removing one corner. Subgroup character orthogonality contributes (n−1)!. Put z = exp(iθ) and factor out the common phase for each smaller diagram μ. Conjugating the remaining scalar leaves its magnitude unchanged. Thus
+
+    n\cdot n!\, f_n(\theta)=\sum_{\mu\vdash n-1}\left|\sum_{\lambda\searrow\mu}d_\lambda z^{c(\lambda)-c(\mu)}\right|^2 .
+
+Here λ ↘ μ denotes one corner removal. At θ = 0 the inner sum is n times dμ by induction of representations, giving probability one.
+
+§ 44   Appendix A / Generating function   /   Collect all sizes in one vector
+
+Use an orthonormal basis of diagrams with empty diagram Ω. Let U add a box in all possible ways and D remove one. Denote the weighted removal operator by D(z), written with a subscript in the formulas. It removes a box of content j with coefficient zʲ. The coefficient of λ in UⁿΩ is dλ by the tableau recursion. The last sum on the preceding page is the squared norm of D(z) applied to UⁿΩ.
+
+The identity DU−UD = I follows by matching the two orders of a distinct addition and removal. On the diagonal there is one more addable corner than removable corner. For real t, differentiate the following expression using DΩ = 0 and the commutator to obtain
+
+    e^{t(U-D)}\Omega=e^{-t^2/2}e^{tU}\Omega .
+
+Different sizes remain orthogonal after a removal. Consequently, with w = t²,
+
+    F(w)=e^{-w}\sum_{n\geq1}n f_n(\theta)\frac{w^n}{n!}
+
+    \qquad=\left\|e^{-t(U-D)}D_z e^{t(U-D)}\Omega\right\|^2 .
+
+The occupied positions
+
+Represent λ by the occupied integers λᵢ−i, extending the rows by zeros. The empty diagram occupies every negative integer. Moving an occupied position one step right into a gap adds a box. Moving j left into a gap removes a box of content j. This gives the infinite wedge description with adjacent moves of positive sign. It is an auxiliary representation of the counting problem. No extra sites enter the physical walk.
+
+§ 45   Appendix A / Conjugation   /   Transport the removal operation
+
+On the one-particle integer basis let S move j to j+1 and Z multiply position j by zʲ. Write A = S−S⁻¹ and b = S⁻¹Z. The corresponding many-particle operators are U−D and D(z). For a general matrix the corresponding operation moves an occupied position into a gap with the sign from reordering the occupied list. On the diagonal subtract the empty diagram’s occupation before summing. This subtraction makes its vacuum expectation zero.
+
+Under conjugation by exp(t(U−D)) the transformed removal is the operation of the following matrix plus a scalar multiple of the identity.
+
+    b_t=e^{-tA}b e^{tA}=S^{-1}\exp[t((z-1)S-(z^{-1}-1)S^{-1})]Z .
+
+Indeed replacing one occupied factor at a time in an exterior product gives the ordinary matrix commutator, since terms on different factors cancel. Subtracting the vacuum diagonals changes a commutator only by a scalar. These facts also follow by truncating the occupied sea at both ends and keeping the diagonal subtraction.
+
+For precision one can work coefficient by coefficient in t. At each degree the matrices have finite bandwidth. After diagonal subtraction only a finite neighborhood of the occupied boundary and the finitely many deviations from it can act on a given diagram. Truncate beyond all deviations and the maximum displacement at that degree. This justifies the commutator computation without assuming convergence of an infinite diagonal trace.
+
+§ 46   Appendix A / Vacuum contribution   /   Recover the missing scalar
+
+Put x = |1−z|² and first suppose x > 0. Set α = (z−1)/√x and s = 2t√x. The Bessel generating series for exp((s/2)(v−1/v)) has Laurent coefficients Jₖ(s). Since α has unit magnitude, the transported matrix has entries
+
+    (b_t)_{j+k,j}=z^j\alpha^{k+1}J_{k+1}(s).
+
+Write B(t) for the conjugated removal in the norm on the second page and h(t) for its vacuum expectation. Differentiation gives the vacuum expectation of [B(t),U−D]. The only single-box move from the vacuum takes −1 to 0. Since U−D is skew adjoint, both terms contribute with positive sign.
+
+    h'(t)=(b_t)_{-1,0}+(b_t)_{0,-1}=J_0(s)-J_2(s).
+
+Here α²/z = −1. The derivative formula for J₁ and h(0) = 0 give h(t) = J₁(s)/√x. For each displacement k ≥ 1, precisely k occupied positions cross the boundary into gaps. They give mutually orthogonal states distinguished by the hole and the new position. Adding their squared amplitudes to the squared scalar gives
+
+    F(w)=\frac{J_1(2\sqrt{wx})^2}{x}+\sum_{k\geq1} k J_{k+1}(2\sqrt{wx})^2 .
+
+Omitting the scalar would remove the entire linear term in w. The expression extends to complex w by ordinary squares. Each square is entire in w, and factorial decay in the Bessel order gives local uniform convergence. At x = 0 the continuous limit is F(w) = w.
+
+§ 47   Appendix A / Exact coefficients   /   A polynomial for a finite population
+
+The Bessel formula can be checked at fixed n without evaluating an oscillatory integral. Multiplying two power series and using the binomial convolution gives, for nonnegative integers m and j,
+
+    [y^m]\,J_j(2\sqrt{y})^2=\frac{(-1)^{m-j}}{(m!)^2}\binom{2m}{m-j}.
+
+Use zero for a negative lower index. For the part weighted by k, the remaining alternating sum is
+
+    \sum_{k=1}^{m-1} k(-1)^{m-1-k}\binom{2m}{m-1-k}
+
+    \qquad=(-1)^m\binom{2m-2}{m-2}.
+
+For m ≥ 2, expand the product of (1−v) raised to 2m and (1−v) raised to −2. Its coefficient of degree m−2 gives precisely the two sides, since the second factor has coefficient k at degree k−1. Multiplying F by exp(w) now recovers the fixed-size identity
+
+    n\cdot n!\,f_n(\theta)=\sum_{m=1}^n (-1)^{m-1}(n-m)!\binom{n}{m}^2 x^{m-1}
+
+    \qquad\times\left[\binom{2m}{m-1}-x\binom{2m-2}{m-2}\right] .
+
+This is the integer polynomial in content.py. In particular f₁ is one and f₂ is cos² θ. Large terms may cancel, so exact coefficients are useful for tests. The original subgroup sum provides an independent check by collecting content differences and expressing their cosines recursively in x = 2−2 cos θ.
+
+For the infinite wedge and related Bessel methods see A. Okounkov, Infinite wedge and random partitions, arXiv:math/9907127, and A. Borodin, A. Okounkov and G. Olshanski, Asymptotics of Plancherel measures for symmetric groups, arXiv:math/9905032.
+
+§ 48   Appendix A / Uniform estimate   /   Control the return at every date
+
+On the Cauchy circle w = n exp(iφ) put s = 2√(wx). Apply Parseval to exp(is sin v) and its derivative in the real variable v. The Fourier coefficients are Jₖ(s). Summing over integers gives
+
+    \sum_k |J_k(s)|^2\leq e^{2|\Im s|},\qquad
+
+    \sum_k k^2|J_k(s)|^2\leq |s|^2 e^{2|\Im s|}.
+
+Cauchy–Schwarz bounds the first absolute moment by |s| times the same exponential. In the weighted series each positive weight k is less than its order k+1. Thus |F(w)| is at most (1/x+2√(nx)) times that exponential. Extract the coefficient of degree n in exp(w)F(w), multiplying by n!/n. After separating exp(n) the remaining exponent obeys
+
+    n(\cos\phi-1)+2|\Im s|\leq -n\sin^2(\phi/2)+4x .
+
+Since x ≤ 4 and |sin(φ/2)| ≥ |φ|/π for |φ| ≤ π, the angular integral costs at most a constant times 1/√n. Stirling bounds the remaining prefactor n! exp(n) divided by n raised to n+1 by another constant times 1/√n. For a universal constant K and every x > 0 we obtain
+
+    f_n(\theta)\leq\min\left(1,K\left[\sqrt{\frac{x}{n}}+\frac{1}{nx}\right]\right).
+
+In particular the probability vanishes along every sequence with nx diverging. At exact multiples of 2π the probability is one. No sampling of the date is needed for either conclusion. The mean over one period is O(1/√n) by integrating the bound separately inside and outside distance 1/√n from a return.
+
+§ 49   Appendix B / A stochastic comparison   /   A sign that outlives its carriers
+
+There is a second way to test whether material can protect a record through ordinary encounters. Let the record be the collective sign of a population. Its value at a fixed early date must predict its value much later, while every spin flips and every contact present at the early date breaks. This test never enters the transition law.
+
+Take n even, with independent fair spins σᵢ equal to ±1 and an initially empty simple graph. Every pair can meet. An occupied edge is favorable when the product of its endpoint spins equals τ. Use τ = +1 in the main experiment and τ = −1 in the control. Let aᵢ count favorable contacts at i. In continuous time take c = 1/2 and z = 1/8.
+
+Change  |  Rate
+Add an absent edge  |  c/n
+Remove a favorable edge  |  z
+Remove another edge  |  1
+Flip spin i  |  z raised to aᵢ
+
+Each spin proposes a change at unit rate. Each favorable neighbor independently allows it with probability z. The same favorable contact slows its own deletion and suppresses flips at both endpoints. Each spin also affects the lifetime of that contact.
+
+Every individual change remains possible, including every reverse. The law supplies local affinity, an empty initial graph and stochastic proposals. This appendix does not model the source of the randomness as a closed quantum system.
+
+§ 50   Appendix B / Exact equilibrium   /   Integrate out the contacts
+
+Write b for the number of edges and a for the number of favorable edges in the whole population. The chain is finite and irreducible. Its stationary law is
+
+    \pi(\sigma,G)=Z^{-1}(c/n)^b z^{-a}.
+
+For an edge addition the weight ratio is the forward rate divided by the reverse. A spin flip replaces aᵢ favorable contacts by the previous unfavorable ones. The change in a is the new favorable count at i minus the old, again giving the forward to reverse ratio. This proves detailed balance for every elementary move.
+
+Conditional on spins, edges are independent. Their respective probabilities are 4/(n+4) and 0.5/(n+0.5) for favorable and unfavorable pairs. Summing over them gives a spin marginal μ. Put m equal to the mean spin.
+
+    \mu(\sigma)\propto\exp(\tau J_n n m^2/2),\qquad
+
+    J_n=\frac{n}{2}\ln\frac{1+4/n}{1+0.5/n}\longrightarrow 1.75 .
+
+Indeed the number of favorable pairs is a constant plus τ times the squared total spin divided by four. This is the Curie–Weiss distribution with a size-dependent coefficient.
+
+A perturbation to one spin can change the rates of its neighboring contacts. The contact configuration can change the rate of the same spin flipping back. We next bound how rapidly this feedback reaches the relevant distribution from the specified vacant cut.
+
+§ 51   Appendix B / A comparison of rates   /   A route through empty contacts
+
+For a real observable f, let Dₑ and Dₛ denote the edge and spin parts of the stationary Dirichlet form. Each is half the stationary sum of the rate times the squared change. Put g(σ) equal to the conditional mean of f given σ. Product variance decomposition and the two-state edge gap of at least z give
+
+    \mathbb{E}_\mu {\rm Var}(f\mid\sigma)\leq D_e/z .
+
+The product bound follows by revealing independent coordinates successively and using Jensen on each martingale difference. Let Aᵢ be the conditional variance over the edges touching i, averaged over all other edges at fixed spins. Applying the product bound just to these incident edges and counting each edge twice gives
+
+    \sum_i \mathbb{E}_\mu A_i\leq 2D_e/z .
+
+The probability of no contact touching i at fixed σ is at least (1+4/n) raised to −(n−1), hence at least exp(−4). Let bᵢ be the mean of f given σ and this vacancy. The squared difference between g and bᵢ is at most exp(4) Aᵢ. This follows by conditioning first on the other edges and bounding the contribution of the vacant outcome to the variance.
+
+Vacancy is a comparison event used to prove fast formation. Actual spins can flip with all their contacts present. The small probability of a particular crowded spin flipping need not control relaxation from the empty input.
+
+§ 52   Appendix B / Project the dynamics   /   A polynomial route to either sign
+
+Compare to an auxiliary spin chain with the Metropolis rate at i given by the smaller of one and μ(σⁱ)/μ(σ), where σⁱ flips i. Denote its Dirichlet form by Dₘ. For each difference of g, insert bᵢ at each endpoint. The squared sum of the three differences is bounded by three times the sum of their squares. The two outer terms have equal contributions by reversibility of the auxiliary chain. For the middle term, the edge law away from i agrees at both endpoints. Jensen bounds the difference of the means by the mean squared flip difference at vacancy, where the real spin flip rate is one. Therefore
+
+    D_m(g)\leq 6 e^4 D_e/z+3e^4 D_s .
+
+This auxiliary chain is used only in a variance inequality. We need no Markov assumption for the spin marginal of an evolving population.
+
+For the positive affinity, restrict f to be invariant under body permutations and simultaneous sign reversal. The generator preserves this subspace and the initial density relative to π lies in it. The function g depends only on the larger of the two sign counts. Its auxiliary chain reduces to a nearest-neighbor walk on that count. This allows fast equilibration inside the symmetric ensemble even though a population prepared with a specified sign can remember it for much longer.
+
+§ 53   Appendix B / The folded count   /   Fast formation from the vacant cut
+
+For τ = +1 the count k of positive spins has weight proportional to the binomial coefficient times the exponential in the spin marginal. With s = 2k−n+1 the forward log ratio is
+
+    R(s)=\ln\frac{n+1-s}{n+1+s}+2J_n s/n .
+
+On positive s this function is strictly concave with R(0) = 0. Its signs can only pass from positive to negative. Folding onto k ≥ n/2 doubles just the first forward ratio. If R(1) is negative, every ratio after the first is below one. Otherwise the first ratio remains above one. Thus the folded weights are unimodal in either case.
+
+Every adjacent stationary flow of the auxiliary walk is at least the smaller endpoint weight by the Metropolis rule and the number of available flips, including the doubled central exit. In the pair formula for variance, telescope each difference along the interval. Cauchy–Schwarz costs at most n. At each cut the product of the two side masses is at most n+1 times the smaller endpoint weight by unimodality. Thus
+
+    {\rm Var}_\mu(g)\leq n(n+1)D_m(g).
+
+The preceding bounds give a gap at least a constant times n⁻² on the invariant subspace. The vacant fair input density is bounded by exp(2n) since the conditional partition sums over graphs are at most that large. Exponential decay of centered densities in stationary square norm now gives exponentially small total variation after C n³ time for sufficiently large C.
+
+§ 54   Appendix B / A connected record   /   The majority lasts through turnover
+
+For the positive law the log weight per body at mean m differs by a constant and a uniform O((ln n)/n) error from
+
+    \Phi(m)=H((1+m)/2)+1.75m^2/2 ,
+
+with H binary entropy in nats. Differentiation gives maxima at ±m₀, where m₀ = tanh(1.75m₀) is about 0.924252. The loss from the maximum to the best point with absolute mean at most 0.8 is 0.023506… nats per body. Summing over n+1 counts preserves that exponential rate.
+
+For majority size l above 0.9n, absence of a majority component larger than 2l/3 implies a disconnected cut of that induced graph with both sides at least l/3. Either one component works or collect smaller ones. Its probability is at most
+
+    2^l\exp[-(4/(n+4))\,2l^2/9]\leq e^{-(0.0961+o(1))n}.
+
+At stationarity, the chance of ever seeing either bad event in duration T is at most its stationary weight times 1+O(n²)T. Count the initial event and bound the incoming flux by the outgoing flux. Total variation after formation bounds the additional error on the whole future.
+
+For T = exp(0.01n) the same sign stays above 90 percent and a component of that sign exceeds 60 percent throughout, with probability approaching one. The two signs have equal chances. No success conditioning is used.
+
+§ 55   Appendix B / Renewal   /   Every carrier can change
+
+Any present edge has a deletion hazard of at least z. Starting at any fixed date, a union bound over fewer than n² edges shows that within (3/z) ln n every initially present edge has suffered deletion with probability at least 1−1/n. An edge may subsequently reappear.
+
+For one body, dominate the incident edges by independent two-state processes with birth rate c/n and death rate z, all starting occupied. Use common births, common baseline deaths and additional deaths in the original process. After (3/z) ln n each dominating edge has occupancy at most 4/(n+4)+n⁻³. Thus for large n the chance of an empty incident set is at least exp(−4)/2. Over the next unit, no incident proposal and at least one spin attempt have joint probability at least
+
+    e^{-c}(1-e^{-1}).
+
+Such an attempt flips the spin. Repeat from any state in successive blocks. Failure for one body falls geometrically in the number of blocks. A sufficiently large constant times ln n blocks suffices for every spin to have flipped at least once with high probability.
+
+Thus all initial carriers can change within O((ln n)²) while the collective record survives. The empty start also permits domination at every fixed age by stationary independent upper edges, so mean degree stays below four. The spin rule has bounded expected participation, with no hard degree cutoff.
+
+§ 56   Appendix B / Flux through the population   /   Renewal at a positive rate
+
+The aggregate activity also remains extensive during the long memory interval. Conditional on any spins at stationarity, the edge count b is a sum of independent indicators of total mean below 2n. Exponential Markov at parameter ln(3/2) gives
+
+    \Pr(b>3n)\leq\exp[-n(3\ln(3/2)-1)] .
+
+The coefficient exceeds 0.216. The previous flux argument therefore keeps b at most 3n throughout the interval with high probability. On this event the total rate of contact births is at least
+
+    (c/n)\left[\binom{n}{2}-3n\right].
+
+The large connected majority requires more than 0.6n−1 edges, each with deletion rate at least z. The sum of favorable degrees is at most 6n, so convexity gives
+
+    \sum_i z^{a_i}\geq n z^6 .
+
+Thus each of the three kinds of accepted changes has rate at least δn for a fixed positive δ at large n. To convert this to realized counts, split off a constant rate δn for each kind until the first failure of the bounds. Keep the comparison Poisson clocks running afterward. On paths without failure all their rings count. With probability tending to one each count exceeds δnT/2 by time T. This argument pays for failures by a union bound. It implies extensive turnover across the same interval that protects one sign, without any net stationary current.
+
+§ 57   Appendix B / The opposite affinity   /   Why the control forgets
+
+With τ = −1 the unfolded count weights are unimodal about n/2. For an arbitrary spin observable g let u(k) be its mean on the count slice. Neighboring slice averages are coupled by flipping a uniform negative spin on the smaller count slice. The new word is uniform on the next slice, and the Metropolis probability depends only on the two counts. Jensen and the interval proof give
+
+    {\rm Var}(u)\leq n(n+1)D_m(g).
+
+For the variance within a slice, apply an independent uniform permutation to a uniform word. The result is an independent uniform word on that slice. Decompose the permutation into at most n transpositions. Conditional on this decomposition every intermediate word remains uniform. Telescoping and Cauchy–Schwarz bound the slice variance by n/2 times the sum over all transpositions of their mean squared changes.
+
+Each exchange of unequal spins can be implemented by two flips. Ratios of neighboring word weights are bounded by exp(2Jₙ), and auxiliary flip rates are bounded below by exp(−2Jₙ). After averaging the slice bounds, each flip is charged at most O(n) times inside the transposition sum, by choosing the other index and reversing the first flip as necessary. Thus the full spin variance is O(n²) times Dₘ. The earlier comparison gives the same inverse polynomial gap order for the joint control without restricting observables.
+
+§ 58   Appendix B / What this establishes   /   Which mechanism was supplied?
+
+The smallest stationary probability of the negative control has negative logarithm O(n² ln n), directly from the joint weights. Square-norm relaxation therefore gives polynomial mixing from every initial state. The control has the same vacancy preparation, rate alphabet, contact opportunities and available moves. It changes which pairs locally stabilize each other. On a bipartite set of possible encounters the two laws are actually conjugate by reversing spins on one part. All pairs allow odd cycles, so that change of variables cannot remove the difference.
+
+The positive persistence result even tolerates extra reversible moves preserving π and the two symmetries if their total rate is subexponential and they flip o(n) spins per jump. They add nonnegative Dirichlet form, the rare-event flux estimate survives, and the sign cannot jump across the excluded middle. The separate carrier turnover bound was proved for the original law. A global inversion at unit rate could reverse the sign immediately.
+
+This model supplies favorable local kinetics, a common binary comparison, variable incident sets, random proposals and a special empty graph. Its stationary law carries no absolute time direction. This model does not fix the thermodynamic cost of sustaining those opportunities. The enduring sign is selected during formation. No claim is made that it equals the initial majority or preserves the complete input. The numerical companion checks finite detailed balance, the projection comparison, folded flows and the large-deviation constants.
+
+§ 59   Distinctions / Recursion LXI / Supplement   /   When a Return Misses
+
+Can ordinary encounters among occupied spins keep their population connected at the very dates when a reversible control takes every contact apart? Here the comparison uses two fixed Hamiltonians with identical single-channel strengths. They differ in the angle between two operations incident on the same body.
+
+In the commuting control every link disappears at each positive multiple of π/2. For perpendicular spin axes the entire population is connected with probability at least 1−exp(−cN) at every specified time from 1 to N^(1/4), for sufficiently large N. This covers a diverging number of control returns.
+
+There is also a direct test of the correlations. At half the desired observation time, rotate each spin by π around a third axis. Both the complete contact marginal and the complete spin marginal are unchanged at the intervention. Under the same subsequent Hamiltonian this produces perfect separation at the observation time. Without the rotation the population is overwhelmingly likely to be connected.
+
+Physical price
+
+Every pair has contact qubits. Their register is quadratic in population size and initially vacant. The spins start independently maximally mixed. No occupied spin is withheld from the interaction. The proof exploits commuting contact momenta. It does not derive bounded valence, a preferred spatial dimension or immunity to the exact inverse.
+
+31 December 2026 · Research draft. The echo is a diagnostic comparison. Neither the control nor the unperturbed gas receives a timed pulse during its ordinary evolution.
+
+§ 60   Material / Equal opportunity   /   Two conflicting operations per body
+
+Take three independent copies of the following layer on the same N bodies. A layer has a spin at each body and two binary contacts for each unordered pair. Initially each spin is I/2 and each contact is in its +1 eigenstate of Z. The initial factors are independent. A measured pair is linked when any of its six contact bits has Z equal to −1. All probabilities below refer to one observation. They do not assume a monitored trajectory.
+
+Write X,Y,Z for Pauli matrices. Choose spin operators P₁ = X and P₂ = cos(α)X + sin(α)Z. Let X on a contact flip its occupation. The stationary layer Hamiltonian is
+
+    H_\alpha=\sum_{i<j}\sum_{a=1}^2 X_{ij,a}(P_{i,a}+P_{j,a}).
+
+The full Hamiltonian sums the layers. Creation and removal amplitudes are identical. Endpoint contributions can cancel on opposite eigenvalues. In particular the sum on one contact has spectrum −2,0,2. Each endpoint term acts with unit norm, with (P₁ ± P₂)² = 2(1 ± cos α)I on one spin. The coincident and opposite axes α = 0, π commute. Then each endpoint exponential at π/2 is its Pauli product times −i, so every contact flips twice. All multiples return the empty graph. The perpendicular case uses α = π/2.
+
+Units
+
+Every pair is eligible at unit coupling. Dividing the Hamiltonian by √N multiplies all quoted times by √N. No external sequence generates the growth. A common spin rotation exchanges the axes.
+
+§ 61   Dynamics / Exact reduction   /   A test for an empty cut
+
+In the simultaneous eigenbasis of the contact X operators write the signs as s. Initial vacancy gives equal amplitudes for every sign string. In this basis the conditional motion is a product of spin rotations. In the perpendicular case put
+
+    m_i(s)=\left(\sum_{j\ne i}s_{ij,1},\ \sum_{j\ne i}s_{ij,2}\right),
+
+    U_i(s)=\exp[-it(m_{i,1}X+m_{i,2}Z)].
+
+For any list of contact bits, resample only the signs on that list to form s′. Other signs stay common. The probability that every listed bit is vacant in one layer is
+
+    \mathbb{E}_{s,s'}\prod_i f_i,\qquad
+
+    f_i=\frac{1}{2}\mathrm{Tr}\left(U_i(s)^\dagger U_i(s')\right)=u(m_i(s))\cdot u(m_i(s')),
+
+    u(m)=(\cos(t|m|),\ \widehat{m}\sin(t|m|)).
+
+At zero use u = (1,0,0). Indeed the vacancy projector on a listed bit has all entries 1/2 in the sign basis. The identity on the remaining bits enforces equal signs. Tracing the initially mixed spins gives the product formula.
+
+Take all bits crossing a chosen cut. Bound the expectation by the mean absolute value. Every independent sign variable occurs at most twice. Integrate one variable at a time by Cauchy–Schwarz on the two factors that use it, replacing each by the square root of its conditional second moment. Iteration bounds the probability by the product over i of (E fᵢ²)^(1/2). Independence cubes the bound for three layers.
+
+§ 62   Dynamics / A local estimate   /   How resampling changes a rotation
+
+Suppose at least k incident partners cross the cut at i. Conditional on the common signs, the two vectors u,u′ are independent copies. The conditional mean of fᵢ² is the trace of the square of E[uuᵀ given common signs]. Revealing further signs increases the average squared matrix norm by convexity. In this upper bound keep only k first-channel signs independently resampled and share all remaining signs at this vertex.
+
+We now compare rotations with input vectors m₀+B e₁ and m₀+B′ e₁. The background m₀ consists of independent sums of N−1−k and N−1 fair signs. B,B′ independently sum k signs. For k fixed, on the event |m₀| ≥ N^(3/8), the unit vectors differ by Oₖ(1/|m₀|). The difference of radii equals (B−B′) cos θ + Oₖ(1/|m₀|), with θ the background angle. Hence for 1 ≤ t ≤ N^(1/4),
+
+    \mathbb{E} f_i^2\leq\frac{1+\mathbb{E}_\theta\cos^{2k}(2t\cos\theta)}{2}+o(1).
+
+Here θ is uniform on the circle and the error is uniform in the specified times and cuts. The formula follows from averaging the squared cosine of the phase difference over B and B′. With only one factor of fᵢ, the analogous upper bound is Eθ cos^(2k)(t cos θ) + o(1), using convexity of the squared conditional mean of u. The next page justifies the angular substitution.
+
+Single-bit check. Inserting a contact Z flips its sign instead of resampling it. Each endpoint overlap averages to Eθ cos(2t cos θ) + o(1) = J₀(2t) + o(1). Their remaining signs are independent. The occupation probability thus approaches (1−J₀(2t)²)/2, or 0.453718 at t = π/2.
+
+§ 63   Dynamics / The angular bound   /   Uniform control through many returns
+
+The probability of the excluded disk tends to zero since each lattice point of m₀ has mass Oₖ(1/N). By Stirling’s formula each coordinate can be coupled to a centered Gaussian of variance N rounded to the appropriate parity lattice, with mismatch probability o(1). On any fixed multiple of the standard deviation the mass ratios tend uniformly to one, and Chebyshev controls the remaining tails as that multiple increases. Rounding perturbs the angle by O(N^(−3/8)) outside the disk, enough even for the fastest phases tested.
+
+For k = 1 the variable x = cos θ has density 1/(π√(1−x²)). Thus E sin²(2tx) is at least (1−sin(4t)/(4t))/π ≥ 3/(4π). Every vertex with one crossing partner satisfies E fᵢ² ≤ 0.89 for large N.
+
+A convenient constant
+
+Take k = 4096. The tail |x| > 0.99 costs less than 0.091 probability. Elsewhere the density is at most 2.26. The period mean of cos^(2k) is at most 1/√(πk), by bounding cos y by exp(−y²/2) around its maximum on a period. Cover the integration interval by complete periods and at most one extra period in total length. For t ≥ 1,
+
+    \mathbb{E}_\theta \cos^{2k}(2t\cos\theta)\leq 0.091+2.26(2+\pi/2)/\sqrt{\pi k}<0.17 .
+
+It follows that E fᵢ² ≤ 0.60 for large N. The integer 4096 is merely a sufficient proof constant.
+
+§ 64   Connectivity / A cut count   /   The cost of a missed reversal
+
+On cuts with at least 4096 vertices on each side, every vertex qualifies for the stronger estimate. For smaller sides there are only polynomially many cuts. The probability of any disconnected cut in the three-layer gas is at most
+
+    2^N(0.60)^{3N/2}+2\sum_{j=1}^{4095}\binom{N}{j}(0.89)^{3N/2}.
+
+Since 2(0.60)^(3/2) < 1, this proves exponential suppression uniformly at each test date. No assertion that three layers are minimal is needed.
+
+How rigid is the angle?
+
+For general α the background vector is a sum along two unit axes with inner product cos α. On a compact subset of (0,π) the Gaussian limit has covariance with eigenvalues uniformly bounded above and below after scaling. The angular density relative to the uniform circle therefore has positive lower and finite upper bounds, by integrating the Gaussian density along rays. The lattice argument uses the same bounded invertible change of coordinates.
+
+For k = 1 the lower density bound gives a uniform positive gap below one. For sufficiently large fixed k, first shrink the discarded angular tail and then use the period estimate with the upper density bound. This restores the 0.60 estimate with a possibly larger k. Thus the phenomenon survives an open set of constant changes to the spin axes. Arbitrary changes to the generator remain untested.
+
+The window includes repeated returns of the control. The perpendicular gas retains its ordinary dynamics throughout.
+
+§ 65   Intervention / Exact echo   /   Which correlations matter?
+
+Conjugation by Y changes the signs of both P₁ and P₂. Let R apply Y to every spin, physically a π rotation up to a phase. It acts nowhere on the contact bits. The contact marginal stays unchanged. The joint spin marginal is maximally mixed at every time, because tracing contacts gives a mixture of conditional unitaries on a maximally mixed input. That marginal also stays unchanged.
+
+Yet R conjugates the entire generator to its negative. At any chosen t,
+
+    e^{-itH/2}R e^{-itH/2}=R.
+
+The operation therefore returns all contacts to vacancy. For example at t = π/2 an operation at π/4 preserving both complete marginals changes the final probability of connectivity from tending to one to exactly zero. The only input difference to the second half is in the joint correlations. No new material is supplied to store their contents.
+
+A partial echo
+
+Choose a fixed set of bodies in advance and rotate their spins in all layers at t/2. Group H into endpoint contributions Hᵢ. Different Hᵢ commute, since their shared contacts carry only X and their spins are distinct. Thus the net evolution is exactly that from the untouched endpoints for time t, followed by the rotation on the selected bodies. This uses the same original H before and after the pulse. It is an intervention to diagnose the uninterrupted gas, with timing and chosen sites charged to the test.
+
+For an arbitrary collective adversary even a single such spin pulse is allowed. The protection concerns autonomous dynamics. A designed reversal remains possible.
+
+§ 66   Intervention / Residual resistance   /   Leave even a few endpoints untouched
+
+Take perpendicular axes and let m bodies remain untouched. The induced graph on these m bodies obeys the cut proof with m replacing N in the number of cuts and factors. Each rotation still sees N−1 neighbors, since contacts to echoed bodies retain the contribution of the untouched endpoint. The estimates are uniform in the chosen subset. Each echoed body fails to meet any untouched body with probability at most (0.89)^(3m/2) by applying the one-sign bound to the m untouched endpoints. Thus m ≥ 10 ln N suffices for full connectivity with probability tending to one.
+
+If 1 ≤ m < 10 ln N, pick one untouched body. Complete vacancy requires all its links to the echoed set to be vacant. Only its own rotation differs when those signs are resampled. The first-moment estimate on the fourth page of this supplement bounds that probability by Eθ cos^(2k)(t cos θ) + o(1) for every fixed k. The period estimate with period at most π makes this vanish by taking k large after N. Thus even one missed body prevents perfect separation with high probability in this family of pulse tests.
+
+Scope and verification
+
+The initial contact vacancy, all-pairs stock, spin axes, three layers and conventional quantum dynamics are supplied. Contact X operators are conserved, providing the solvable sign representation. This concerns connected membership rather than retention of any named edge. Individual marginals can hide consequential correlations without supplying a reader of permanent history. The accompanying dense.py checks the small exact motion, cut overlaps, partial echoes and a large-N single-contact limit independently. No Lean certification is claimed.

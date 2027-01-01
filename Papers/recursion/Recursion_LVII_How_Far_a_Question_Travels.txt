@@ -1,0 +1,1442 @@
+How Far a Question Travels
+Recursion · LVII   /   Research draft
+Source paper   Recursion_LVII_How_Far_a_Question_Travels.pdf
+
+§ 1   Distinctions / Recursion LVII   /   How Far a Question Travels
+
+At first there are no links. Two participants meet and use each other's answers. Later, someone asks whether a contact is free to separate. Can the state of other contacts, a growing distance away, tell us what the answer was?
+
+In a changed matching model, almost every body becomes eligible for this test under one time-independent Hamiltonian. From a single local reading, later release tests a distance proportional to elapsed time predict the first binary answer with limiting success about 73.03%.
+
+The test needs no supplied order of bodies, assigned queue or equilibrium ensemble. There is a price. The model supplies address space, reversible work stages, a mobile interaction and an empty boundary. The first read has back action. An untouched realization has no freely propagating contrast of this kind.
+
+31 December 2026 · Research draft following Who Owns the Next Answer? Includes a separate simultaneous test, a bound for the original gas, derivations, finite checks and twelve coordination notes.
+
+§ 2   The result / What counts   /   Whose fraction, and at what distance?
+
+Previously a long path could carry a signal but the fraction of bodies in such paths vanished in the regime proved. A second example gave a positive fraction of dependent transactions over a bounded distance. Here are three tests with their denominators made explicit. Lengths are contact ranks. All times refer to Hamiltonian evolution.
+
+A single local question
+
+Two sockets per body. All 2n sockets initially free. Every socket has occupied work cells. Choose a uniformly random socket, without knowing any path. At an age proportional to log n, ask whether its contact can release directly. Use the same Hamiltonian before and after. With probability tending to one, there is room on both sides. At elapsed times t growing as a sufficiently small multiple of log n, collect the release tests between Jt and 2Jt ranks away on each side. Their weighted sign predicts the first reading.
+
+Overlapping questions
+
+In a second implementation all positions can be queried together. Measuring the matching and the local working reports once lets a fraction tending to one participate over distances L growing more slowly than the cube root of n. Eligible blocks overlap. Their realized mean accuracy concentrates.
+
+A check on the old dynamics
+
+In the specific vetoed gas of Recursion LVI a proposed sufficient recruitment rate is impossible. We give a strict upper bound. The two new constructions change the microscopic law. Neither transfers its positive population conclusion back to that older generator.
+
+The height of a correlation, the fraction of eligible observers and the number of independent messages are three separate quantities.
+
+§ 3   The result / Scope   /   What the disorder contains
+
+Matter is exchangeable in the body labels. Every socket can in principle bind any other unused socket. This complete opportunity set is important. Occupied contacts are the only paths along which the fast transport term acts. Release is the adjoint of binding. All elementary terms are present from the beginning.
+
+At the initial boundary the matching is exactly empty. The work cells can be independent fair bits, or arbitrary unknown customers when we specify a coherent service. There is no random distribution of already built paths, no supply of incoming singlets and no low-temperature assumption. The absence of links is itself strong organization of the address degrees of freedom.
+
+Where information lives
+
+A socket has a vacant address or names another socket. Addresses agree at both ends. A link has one internal degree of freedom shared between its ends, of dimension three in the active model and two in the simultaneous experiment. The unused state and these alternatives belong to the original finite Hilbert space. Forming a link never calls an allocator outside it.
+
+The number of distinct perfect matchings alone is (2n−1) double factorial. The corresponding capacity grows as n log₂ n to leading order. Calling this a gas with constant total capacity per particle, including all partner addresses, would give the wrong accounting.
+
+One static rule specifies a family at sizes n. The factor g/√(2n) in the binding amplitudes is supplied. The contact speed refers to a rank distance inside the resulting geometry. An all-pairs creation rule cannot establish locality in an underlying continuum.
+
+The two dates and the rule used to process the readings describe an experiment. No generator in this draft runs that experiment on behalf of the observer.
+
+§ 4   Occupied work / The physical question   /   When is direct separation possible?
+
+Let a single contact have access to the full pair of incoming job registers, of joint dimension d. At separation the two free sockets together must retain exactly those arbitrary inputs, including correlations with other matter. No other output is available on this transition. In the frame that undoes the current local job change, write R for the block of the Hamiltonian taking a bound contact to the free pair.
+
+Suppose one full d-dimensional input sector can leave with the specified common amplitude, and its reverse creates just that sector. Normalize the block to norm one. On that sector R must be an isometry onto the entire output. In particular R R† = I. Indeed the sector already contributes I to this sum and contractivity leaves zero for the orthogonal complement. Thus
+
+    R^\dagger R=P_{\mathrm{ready}},\qquad R(I-P_{\mathrm{ready}})=0.
+
+An orthogonal work stage cannot also leave through this channel. Permitting it to remain encoded in an exterior record, admitting more output dimensions or weakening the specified successful transition would change the conclusion.
+
+Test it physically
+
+Within a fixed occupied matching, with a specified edge e, the leading probability of breaking that edge over a small duration δ is
+
+    \frac{g^2\delta^2}{2n}\langle P_{\mathrm{ready},e}\rangle+O(\delta^3)
+
+at fixed n. The projection we use later is a test of this capability. Actually breaking the edge is a different experiment.
+
+The obstruction is an output-dimension constraint. We will supply a reversible work law to populate the states that cannot leave. Whether they actually form and how long a region stays useful are dynamical questions.
+
+§ 5   Occupied work / No unused job registers   /   A contact makes a real change
+
+For specificity each socket starts with an old bit a and an occupied working bit d. Both can be unknown. Each occupied link carries a common work stage, numbered 0,1,2. The numbers specify three orthogonal alternatives in the Hamiltonian, with no prescribed order of encounters elsewhere.
+
+Stage  |  Physical job state at the two ends
+0  |  Original pairs at their own sockets
+1  |  Each d has been toggled by the opposite a
+2  |  Each end holds the opposite original pair
+
+Write W₀,W₁,W₂ for these reversible maps. In particular transition 1 to 2 removes the comparison in the current frame and makes the reciprocal handover. Use the adjoints on reversal. At a fixed matching and stage pattern take W to be their product. Links act on distinct sockets, including at a body with two clients. A single customer can be tested with both values of its opposite a to see that the intervening use is nontrivial.
+
+The whole physical Hamiltonian will be W times the stated generator in the original-input frame times W†. W is one controlled unitary, block diagonal in matching and work stages. It is a mathematical way to specify each matrix element. Unchanged factors cancel, so transitions require access only to the one or two contacts involved.
+
+The current operation remains recoverable on the entire occupied stock, after any matching and stage reading. It preserves unknown quantum inputs in the original frame. Reading a working answer itself as classical data has the usual cost for an unknown superposition.
+
+This is the current assignment contract of Common World DCCCXXX and Recursion LVI. An extra demand to reconstruct the entire sequence of edits is outside that contract.
+
+§ 6   Occupied work / All terms at once   /   The active Hamiltonian
+
+In original-input coordinates assign each pair of free sockets a binding amplitude g/√(2n) to the ready state v = |0⟩. Include its adjoint. Allow self-loops and parallel contacts. Set ℏ = 1 and measure time in units of 1/g when using u. The on-link Hamiltonian is
+
+    h=\omega\,[\sqrt{1-p} (|0\rangle\langle1|+|1\rangle\langle0|)
+
+    \qquad+\sqrt{p} (|1\rangle\langle2|+|2\rangle\langle1|)] .
+
+Use p = 2/3 and ω/g = 1/10 for the worked example. The spectrum is 0, +ω, −ω with spectral weights p,(1−p)/2,(1−p)/2 in v. This choice is fixed for the whole population.
+
+At every body with two distinct occupied contacts e and f include the interaction
+
+    H_{ef}=J(I-S_{ef}),\qquad J>0 ,
+
+where S exchanges their two work stages in the original-input frame. This changes the assignment of the actual jobs on the affected links. Two links sharing two bodies receive both contributions. The term is real, symmetric in the contacts and indifferent to a choice of forward direction.
+
+What is special about this interaction?
+
+If the only permitted off-diagonal exchange has amplitude −J and the symmetric stage state is to carry zero interaction energy, the diagonal part on each unequal pair must be J. On equal pairs the term is zero. This gives the displayed interaction. We have not derived either premise from reversibility alone.
+
+A stage that cannot release can be transferred to its neighbor. That transfer can make the old location available and prevent the new location from separating.
+
+§ 7   Occupied work / The reduction   /   Why work can coexist with exact assembly
+
+At fixed link count k sum uniformly over all matchings and put a fully permutation-symmetric k-stage vector on their links. Link order is then immaterial. Binding appends v and sums over every possible final position. Release contracts one stage with v and sums over every possible available pair. The on-link work commutes with relabeling the links. These operations preserve the subspace of such vectors, allowing arbitrary superpositions over k.
+
+Every exchange term annihilates this subspace. This holds for each pair separately, including the pair on a short cycle. The interaction graph need not be permutation symmetric inside an individual matching. Thus before a local question the stage dynamics and the numbers of links are coupled while the geometry conditional on k is still uniform.
+
+A necessary distinction
+
+The on-link term acts in that subspace and can change the assembly law. The neighbor term is physically present but does not launch a contrast there. In particular setting J to zero leaves every one-date distribution from this initial cut unchanged. Two-date tests can distinguish the Hamiltonians.
+
+The first such test need only examine one contact. A projection onto whether it can separate distinguishes this contact from the others. The change acts within the color space of an occupied edge. It neither writes a chosen bit nor has to determine all the other addresses.
+
+The untouched Hamiltonian creates the work and long paths. A local question excites the part of its response that carries information down those paths. The limited role of this intervention is essential to the interpretation.
+
+We first analyze the unworked limit h = 0. It admits finer estimates and underlies the second experiment. Then we restore h and prove the population and signaling statements for the active model.
+
+§ 8   Matching gas / The exact sector   /   An empty graph grows to a calculable size
+
+Give n bodies two physical sockets apiece. Allow each unordered pair of free sockets to bind and each bound pair to release with the same matrix element g/√(2n). Include the two sockets of one body. This permits a one-body loop. Two bodies can also form a two-link cycle. These conventions give exact socket symmetry.
+
+At the empty cut the state is symmetric. Conditional on k links, the configuration is uniform over matchings with k links at every age. This follows from permutation symmetry of the 2n sockets in the binding matrix. The weights of k itself must be calculated dynamically. All results in this chapter apply to the bare matching evolution, and therefore on any sector with exactly these wiring probabilities.
+
+One coordinate
+
+Let |k⟩ be the normalized uniform vector in layer k. A configuration with m = n−k free pairs of sockets has m(2m−1) possible additions. A configuration one step higher has k+1 possible removals. Counting the same transitions in both directions gives the restriction H = gK with
+
+    K=T+T^\dagger,\qquad T|k\rangle=\lambda_k |k+1\rangle,
+
+    \lambda_k^2=(k+1)m(m-1/2)/n .
+
+Set λₙ = 0. The starting vector is |0⟩. Let u denote elapsed time in units of 1/g. We consider u ≥ 0. Real matrix elements imply the same snapshot probabilities at −u.
+
+The first large assemblies occupy a nonvanishing fraction of matter. Their typical length grows to order √n. We derive the fluctuations at that scale and an obstruction to exceeding it at any age in this sector.
+
+§ 9   Matching gas / Exact dynamics   /   A nonlinear equation for the free fraction
+
+Let N count links. Put F = I−N/n, the fraction of sockets still free. In the Heisenberg picture use F(u), with V = F′(0) = i(T−T†)/n. The ladder gives
+
+    F''=4F-6F^2+I/n .
+
+Indeed on layer k at zero the acceleration is −2(λₖ²−λₖ₋₁²)/n. The difference of the two squares is m(m−2k)/n−1/2. Conjugating proves the equation at all times. It is an operator identity, so replacing the square by a squared mean would require a separate estimate.
+
+Write c(u) = sech²u, the scalar solution omitting 1/n with initial value one and zero slope. Put Δ = F(u)−cI. Then
+
+    \Delta''=Q\Delta+I/n,\qquad Q=4I-6(F(u)+cI).
+
+For any vector equation v″ = Qv + h, set E² = 4‖v‖² + ‖v′‖². Since −8I ≤ Q ≤ 4I, differentiating E² and using ‖Q+4I‖ ≤ 8 gives
+
+    E(u)\leq e^{2u} E(0)+\int_0^u e^{2(u-r)}\|h(r)\|\,dr .
+
+For v = Δ|k⟩, E(0)² ≤ 4k²/n²+(2k+1)/n. Hence ‖Δ|k⟩‖ ≤ Cₖ exp(2u)/√n. This is adequate at fixed ages. It loses the relative scale early in the approach to large paths.
+
+There is extra information in the initial condition. The perturbation in slope follows a decaying solution of the scalar linearized equation.
+
+§ 10   Matching gas / The first cancellation   /   A bound uniform in the number of bodies
+
+Write a(u) = −c′(u)/2 = c(u) tanh u. It has initial value zero, slope one, and satisfies a″ = qa with q = 4−12c. Put R = Δ−aV. Since Q = qI−6Δ,
+
+    R''=QR-6a\Delta V+I/n,\qquad R(0)=-N/n,\quad R'(0)=0 .
+
+Act on any fixed low layer |k⟩. The vector V|k⟩ has only two possible neighboring indices and norm at most √((2k+1)/n). The preceding bound on Δ there costs exp(2u)/√n. Since a ≤ 4 exp(−2u), the forcing is at most Cₖ/n. Thus ‖R|k⟩‖ and ‖R′|k⟩‖ are at most Cₖ exp(2u)/n.
+
+For k = 0 the initial energy vanishes. On layer one the previous estimate gives ‖Δ|1⟩‖ ≤ exp(2u)(√7+1/2)/(2√n). The forcing on layer zero is at most 39/n. Integrating gives the explicit bound
+
+    \|(F(u)-cI)|0\rangle\|\leq \frac{a(u)}{\sqrt{n}}+10\frac{e^{2u}-1}{n}.
+
+The left side is the root mean square error of the measured free fraction. In the mean alone the first term disappears because V has zero diagonal.
+
+At every sequence of ages with exp(4u)/n tending to zero, the measured free fraction divided by sech²u tends to one in mean square. This includes u = α log n for any fixed 0 < α < 1/4. All logarithms here are natural.
+
+§ 11   Matching gas / The second cancellation   /   Resolve the minimum in free material
+
+Take three scalar functions B,b,d with zero initial slopes and initial values 1,0,0 respectively. Solve
+
+    B''=q B,\qquad b''=qb-6a^2,\qquad d''=qd+1 .
+
+The same energy inequality gives O(exp(2u)) bounds including first derivatives. Set S = −BN/n + bV² + dI/n and L = R−S. Then L and its derivative start at zero, and direct subtraction yields
+
+    L''=QL-6aRV-6\Delta S .
+
+The order of these products matters. On each fixed layer, aRV costs at most Cₖ/(n√n). S moves at most two layers and has column norm Oₖ(exp(2u)/n). Acting on its output, use Δ = aV+R. This gives
+
+    \|L|k\rangle\|+\|L'|k\rangle\|\leq C_k(e^{2u}n^{-3/2}+e^{4u}n^{-2}).
+
+The coefficients that grow
+
+For any of these scalar solutions f, the derivative of af′−a′f equals a(f″−qf). The integral of a over the positive half line is 1/2 and that of a³ is 1/24, by substituting tanh u. The limiting values of this Wronskian for B,b,d are therefore −1, −1/4, 1/2. Since a is asymptotic to 4 exp(−2u), integration of (f/a)′ gives
+
+    e^{-2u}(B,b,d)\longrightarrow (-1/16,-1/64,1/32).
+
+For the derivatives the limits double, by the same Wronskian identity. The two terms involving N and V² must be kept together.
+
+§ 12   Matching gas / Quantum fluctuation   /   Why a squared Gaussian appears
+
+Embed the finite ladders in the nonnegative integer basis. Let A lower k with coefficient √k, X = A+A†, and P = i(A†−A). On every fixed finite vector K/√n tends to X and √n V tends to P. Fixed powers converge there because these matrices are banded. In the vacuum, X has the standard normal law. For instance, the recurrence for the normalized Hermite polynomials under standard Gaussian measure gives exactly this matrix for multiplication by the real variable.
+
+Let u = (log n)/4 + s, with s fixed, and Z a standard real Gaussian. The previous expansion on finite vectors gives
+
+    \sqrt{n} F(u)\longrightarrow 4 e^{-2s}I + e^{2s}(4N+2I-P^2)/64 .
+
+As X²+P² = 4N+2I, the observed limit in distribution is
+
+    Y_s=4 e^{-2s}+e^{2s} Z^2/64 .
+
+The first two moments also converge by the vacuum column and its norm. The limiting mean has its minimum 1/2 at s = log 4. There the observed limit is (1+Z²)/4. This is a minimum within this scaling window.
+
+From columns to probability laws
+
+For a limit p(X) and any nonreal z, approximate 1/(p(x)−z) by polynomials in the Gaussian norm weighted by |p(x)−z|². Such polynomials are dense since an orthogonal function times this measure has an entire Laplace transform with every derivative zero at zero. Test the finite resolvents on these polynomial vectors and use the bound 1/|Im z|. This proves convergence of the vacuum resolvents and hence the probability laws. Extend finite matrices by zero off their ladders.
+
+§ 13   Matching gas / Reopening   /   What happens after the first long paths
+
+At ages u with u−(log n)/4 tending to positive infinity but (log n)/2−u also tending to positive infinity, multiply the same expansion by n exp(−2u). On each finite vector only X²/64 survives. Consequently
+
+    n e^{-2u}F(u)\ \longrightarrow\ Z^2/64
+
+in the vacuum law. Thus at u = α log n the typical material length scale grows like n to the power 2α before the quarter point and falls like n to the power 1−2α afterward, up to a random factor. The geometry calculation below makes this statement precise.
+
+The first macroscopic return
+
+For fixed real s and u = (log n)/2 + s the limiting free fraction has law
+
+    \mathrm{sech}^2(s+\log(|Z|/16)).
+
+Here is a derivation that avoids continuing a small-error approximation beyond its range. At u = (log n)/2 use the two bounded operators F(u), F′(u). Their commutator is −iK/n² and has norm O(1/n). Also, by adding the squares of T+T† and i(T−T†),
+
+    F'(u)^2 + K^2/n^2 = 4 F(u)^2(I-F(u)) + O(1/n)
+
+in operator norm, by the explicit ladder coefficients.
+
+The energy term has vacuum expectation O(1/n). This is enough to select a classical zero-energy trajectory on each fixed window about the return. Its random time offset remembers the earlier quantum fluctuation.
+
+§ 14   Matching gas / The return law   /   How the random delay is determined
+
+Along any subsequence, pass to a further one on which all vacuum moments of the two bounded operators converge. They give a classical joint probability measure. Indeed in the algebra of uniformly bounded matrix sequences modulo those vanishing in norm the two limits commute. The limiting polynomial expectations are a positive bounded functional there, so the spectral theorem applies. The energy identity and positivity give v² = 4f²(1−f) almost surely for the initial pair of this limiting flow.
+
+On each bounded offset interval the same operators obey the exact second-order equation. In the quotient they solve the scalar equation f″ = 4f−6f² pointwise. For clarity, Euler approximations converge uniformly on that interval by the common bounds on the operators and their derivatives and local Lipschitz continuity of the polynomial. They express the solution as a norm limit of polynomials in the initial pair.
+
+The only trajectories in [0,1] with this energy are zero and sech²(s−h) for a finite h. Thus exp(−2s) f(s) has an almost sure limit as s goes to negative infinity, either zero or 4 exp(−2h).
+
+Take s = −j for increasing integers j. For each j choose n from the convergent subsequence so large that the law at this offset, after scaling by exp(2j), is within 1/j in bounded Lipschitz distance of its limit and (log n)/4 > 2j. The preceding reopening limit applies on this diagonal sequence. The tail coefficient must therefore have law Z²/64.
+
+There is no mass at the zero trajectory. Solving for the delay gives h distributed as log(16/|Z|), independently of the chosen subsequence. This asserts convergence of snapshot laws, without a sequence of physical measurements.
+
+§ 15   Matching gas / Every possible age   /   Energy prevents a much larger assembly
+
+The appearance of √n has an all-time obstruction behind it. Let P project on layers m ≤ δ√n. Write U for the evolution and W = K/√n. For every fixed positive δ,
+
+    \limsup_{n\to\infty}\ \sup_u\Pr_u(m\leq\delta\sqrt{n})\leq\Pr(|Z|\leq 2\delta).
+
+To prove this, every action of W from that sector changes m by one. During r successive actions the coefficients are at most (δ+r/√n)√(1+1/n). Therefore
+
+    \|W^r P\|\leq [2(\delta+r/\sqrt{n})\sqrt{1+1/n}]^r .
+
+For a spectral cutoff t > 2δ let E project on |W| > t. By the spectral theorem ‖PE‖ = ‖EP‖ ≤ ‖WʳP‖/tʳ. On the complementary sector use ‖P(I−E)U|0⟩‖ ≤ ‖(I−E)|0⟩‖, since W is conserved. The vacuum law of W tends to Z as above. First let n grow, then r grow, then t decrease to 2δ. This proves the bound even when the observation date depends on n.
+
+At arbitrary ages the expected number of free pairs divided by √n has limiting inferior at least 1/√(2π), by integrating the tail. The first minimum achieves 1/2. The argument does not identify the exact optimum constant over all possible recurrences.
+
+The supremum concerns the probability at any chosen date. Repeated monitoring or feedback would be another experiment.
+
+§ 16   Matching gas / Conditional geometry   /   Where the bodies go
+
+At fixed m there are exactly m open paths including singletons. All other components are cycles. A length j path on specified bodies has j! 2ʲ⁻¹ socket realizations, by ordering and turning each body, then removing the common reversal. A cycle has j! 2ʲ⁻¹/j realizations, including sizes one and two.
+
+Order the m paths uniformly for counting alone. Remove one body from each size and let R = n−m count the remaining bodies to distribute. Write
+
+    H_s(\beta)=[x^s](1-x)^{-\beta},\qquad \beta=m+1/2 ,
+
+taking negative coefficients to be zero. Each open path contributes 1/(1−x) to the count after removing common factors. Unordered cycles contribute exp of the sum of xʲ/(2j), equal to (1−x) raised to power −1/2. Thus the total weight is H_R(β). The joint weight of path lengths lᵢ and total cycle size j is Hⱼ(1/2) when their sum is n, before normalization.
+
+Two checks
+
+Marking a single j-cycle gives its mean count as H_{R−j}(β)/(2j H_R(β)). The mean total number of bodies in cycles is R/(2m+1) by differentiating the cycle factor. For one specified open path,
+
+    \Pr(l>r\mid m)=\frac{H_{R-r}(\beta)}{H_R(\beta)}=\prod_{i=0}^{r-1}\frac{n-m-i}{n-1/2-i}
+
+for integers 0 ≤ r ≤ R. For larger r the probability is zero. The same coefficient ratio applies to several paths with r replaced by the sum of their thresholds.
+
+§ 17   Matching gas / A typical body   /   How far can a participant see?
+
+Let r be the sum of two nonnegative integer distances required on either side of a body. On an open path of length l, exactly (l−r)₊ locations qualify for any fixed orientation. Let Bᵣ be the qualifying fraction among all n bodies, counting cycles as zero. For equal distances there is no orientation convention at all.
+
+At given m ≥ 1, summing the preceding tails gives
+
+    \mathbb{E}[B_r\mid m]=\frac{m}{n}\frac{H_{R-r}(\beta+1)}{H_R(\beta)} .
+
+For two distinct paths the mean of the product of their two counts is H_{R−2r}(β+2)/H_R(β). The diagonal terms in the second moment of Bᵣ sum to O(1/m), since the one-path tail is bounded by (1−(m−1/2)/(n−1/2)) raised to power r.
+
+Suppose m grows, m/n tends to zero and rm/n tends to x finite. In the product formula the logarithm tends to −x by expansion, since r/n tends to zero. Use Hⱼ(β+1)/Hⱼ(β) = (j+β)/β. The mean tends to exp(−x), and the cross terms of the second moment tend to exp(−2x). Thus Bᵣ converges in probability to exp(−x).
+
+Distances from a uniform body to its two path ends, in units n/m, converge jointly to two independent mean-one exponentials under a random path orientation. Their sum gives the size-biased length in these units. The probability of lying on a cycle tends to zero.
+
+§ 18   Matching gas / The best scale   /   A population law at the first maximum
+
+At u = (log n)/4 + s, take r/√n tending to a fixed x ≥ 0. By conditioning on m and using the preceding deterministic sequences on compact subsets of 0 < m/√n < infinity, we obtain
+
+    B_r\ \longrightarrow\ \exp(-xY_s)
+
+in distribution. Therefore the limiting expected fraction is
+
+    \frac{\exp(-4x e^{-2s})}{\sqrt{1+x e^{2s}/32}} .
+
+For x > 0 its peak over fixed offsets is at exp(2s) = 4x+4√(x²+16), by differentiation. Maximizing the fraction with room for a long read calls for a different date than minimizing the mean free fraction.
+
+Two sides of the threshold
+
+For r much smaller than √n the qualifying fraction tends to one there. More generally let 0 < p < 1/2 and take r of order n to the power p. Throughout the interval
+
+    (p/2+\epsilon)\log n\leq u\leq ((1-p)/2-\epsilon)\log n
+
+for any fixed ε > 0 making it nonempty, the probability that a uniform body qualifies tends to one uniformly in the chosen date. Indeed the explicit mean bound gives r E[F] tending to zero. The all-age energy bound makes m diverge in probability, so the cycle share vanishes. Each path loses at most r good locations.
+
+For r much larger than √n the expected fraction tends to zero uniformly at every age. Exclude m below δ√n by the energy bound. Above it the exact mean is at most exp(−r(m−1/2)/(n−1/2)). Now let δ decrease to zero. A component of size at least 2r contributes at least half its bodies to this count if it is open.
+
+§ 19   Matching gas / Numerical controls   /   The first return can be checked on one ladder
+
+The file matching.py evolves the real column obtained by taking out the layer phase (−i)ᵏ. The remaining generator is skew symmetric with subdiagonal λₖ. Its input is the first basis vector. This calculation uses every layer of the specified finite population. There is no component cutoff.
+
+At the asymptotically optimal offset log 4 for the mean free fraction, the first two moments of m/√n approach 1/2 and 3/8. At the later offset log 16 in the macroscopic return window the mean of m/n tends to the Gaussian integral of sech²(log |Z|).
+
+Population  |  First moment  |  Second moment  |  Later free fraction
+100  |  0.480326  |  0.352834  |  0.627310
+400  |  0.490194  |  0.364202  |  0.624117
+1,600  |  0.495153  |  0.369810  |  0.623130
+Limit  |  0.500000  |  0.375000  |  0.622718
+
+A narrow interval even over arbitrary recurrences
+
+For r near x√n, the product bound on the preceding page and the all-age energy bound give a limiting superior over all dates of E[Bᵣ] at most E[exp(−x|Z|/2)]. Integrate using the distribution functions of m/√n against x exp(−xy) at y ≥ 0. Maximizing over fixed offsets at first assembly gives a lower bound on the same optimum. Taking n large first and then x large, the two bounds are asymptotic to
+
+    \frac{2e^{-1/2}}{x}\quad\mathrm{and}\quad\frac{2\sqrt{2/\pi}}{x}
+
+respectively in increasing order. The first approach already attains the optimal order of this long-range tail.
+
+These statements concern geometry at an observation date. A probability bound uniform in the choice of date does not imply persistence of a specified path between dates. Carrying useful work through the evolving material requires another estimate.
+
+§ 20   Colored assembly / The invariant sector   /   Binding into a moving internal state
+
+Allow each occupied link a common finite internal dimension, called its color space. Each binding inserts the unit vector v. Release is the adjoint. Each occupied link evolves under the same Hermitian h. The statements concern common coordinates. A fixed change of color frame depending on the two old socket answers can be undone in each matching before applying the proof. Those answers must remain available as invariant controls during this evolution.
+
+Assume any additional term annihilates the subspace with permutation-symmetric colors on every matching. The sum over all matchings with k links then transports one symmetric k-link wavefunction. Socket permutation symmetry in these coordinates makes the weighting uniform. At fixed k every matching has exactly the same normalized symmetric color vector whenever its probability is positive.
+
+Exact reduction
+
+Use u = gt, with g positive, and B = h/g. Let N count occupied links and a be a column of color annihilators. Put aᵥ = v†a. In this sector the dimensionless generator on bosonic occupation numbers N ≤ n is exactly
+
+    K=a^\dagger B a+\sqrt{n}\left(a_v^\dagger f(N)+f(N)a_v\right),
+
+    f(k)=\sqrt{(1-k/n)(1-k/n-1/(2n))}.
+
+Use f(n) = 0. Symmetrizing a new v among k+1 links gives aᵥ†/√(k+1). Multiplication by the matching ladder coefficient gives the displayed formula. The initial occupation vector is the vacuum.
+
+The uniformity is conditional on the actual number of links. The law of that number can change when the occupied colors evolve. The single-color return law does not carry over automatically.
+
+§ 21   Colored assembly / Mean field   /   An explicit estimate through growing times
+
+Define z(0) = 0, p = z†z, q = 1−p and η = v†z. Primes throughout this chapter are derivatives in u. Use
+
+    i z'= B z + q v -2\mathrm{Re}(\eta) z .
+
+Taking the norm derivative gives q′ = 2q Im η, so q remains positive, ‖z‖ ≤ 1 and q ≥ exp(−2u) for u ≥ 0. The solution exists globally. Its conserved Hamiltonian function is z†Bz + 2q Re η, initially zero.
+
+Two estimates on the whole state
+
+For the exact vector Ψ write d = a−√n z, acting into the full bosonic space. We prove, with the norm of a column defined by summing squared component norms,
+
+    \|d\Psi\|\leq 1.4(e^{13u/2}-1),\qquad
+
+    \| (1-N/n-q)\Psi\|\leq 4e^{13u/2}/\sqrt{n}.
+
+In particular the free fraction has vanishing absolute root mean square error uniformly through u ≤ c log n for every c < 1/13. Its relative error vanishes for c < 1/17 using just the bound on q. The estimates for negative times follow by reversing the entire Hamiltonian and using |u|.
+
+This estimate is for the actual fixed stock. A low fraction of incorrectly aligned colors suffices even when the whole color vector is far from a product. The next pages give a proof and a bound for what a group of links can read.
+
+§ 22   Colored assembly / Auxiliary polynomial   /   Fluctuations above the moving field
+
+Temporarily replace f(N) by 1−N/n in K to obtain K₀. This polynomial also preserves the cutoff. Write Φ for the corresponding vacuum evolution and W = ‖dΦ‖. All commutators below are identities on finite occupation vectors. One can use the full creation and annihilation relations because the boundary creation vanishes in each generator.
+
+Put D = d†d and dᵥ = v†d. Commuting the annihilators past K₀ and subtracting i√n z′ gives the following equation for the column dΦ after the common generator K₀ is removed from its derivative.
+
+    i(d\Phi)'-K_0 d\Phi=[M d-v(d^\dagger z)-z d_v^\dagger
+
+    \qquad -n^{-1/2}\left(vD+d_v^\dagger d+d d_v\right)]\Phi ,
+
+    M=B-2\mathrm{Re}(\eta)I-vz^\dagger-zv^\dagger .
+
+Indeed the annihilator commutator before centering has linear part Ba and source √n v(1−N/n)−(aᵥ†a+a aᵥ)/√n. The constant terms cancel by the field equation. Both M and K₀ drop out of the derivative of W² by Hermiticity.
+
+Only a single cubic expectation survives
+
+Let X = ⟨dᵥΦ,DΦ⟩, conjugate-linear in the first entry. The three last terms paired with dΦ give X, X and its conjugate in that order, since creations commute. Their net imaginary part is Im X. This cancellation reduces the growth exponent without any smallness assumption on B.
+
+§ 23   Colored assembly / Energy estimate   /   Why no power of color dimension appears
+
+The row a† acting on columns supported at N ≤ n has norm at most √(n+1), since the row times its adjoint on its range is N. The row d† costs at most √(n+1)+√n. Thus ‖DΦ‖ ≤ (1+√2)√n W, and |X| is bounded by this quantity times W.
+
+For a unit color w, the creation bound ‖d_w†Φ‖ ≤ √(W²+1) follows from the canonical commutator. Both remaining pair terms in the derivative cost at most W√(W²+1) each before multiplying by two. Therefore
+
+    W'\leq (1+\sqrt{2})W+2\sqrt{W^2+1}\leq (9/2)W+2 ,
+
+    W\leq (4/9)(e^{9u/2}-1).
+
+At zeros of W regularize the squared norm by adding a positive constant before taking the square root and then take its limit.
+
+Free sockets
+
+For any vector ξ supported at N ≤ n use
+
+    N-np=a^\dagger d + \sqrt{n}\,d^\dagger z .
+
+This implies ‖(N/n−p)ξ‖ ≤ ((5/2)‖dξ‖+‖ξ‖)/√n. In particular the norm of the component of Φ with fewer than nq/2 free pairs is at most (5W+2)/(√n q). The bound remains valid when that estimate exceeds one.
+
+It is essential to count free material here. Approximating the square root perturbatively at every occupation all the way to the upper boundary would give a nonvanishing error in the evolution.
+
+§ 24   Colored assembly / Exact depletion   /   Control the end of the ladder by a phase
+
+For m = n−k, write
+
+    f(k)=1-k/n-1/(4n)+r(k),\qquad |r(k)|\leq 1/[4n(m+1)].
+
+At m = 0 this is equality. For m ≥ 1 multiply by n and rationalize the square root. Its magnitude after multiplication by n is 1/[8m(1+√(1−1/(2m)))²].
+
+In K−K₀ the constant shift contributes −(aᵥ†+aᵥ)/(4√n). Subtract its classical scalar λ = −Re η/2. The remainder on Φ has norm at most (2W+1)/(4√n). For the residual r, creation and annihilation cost together at most
+
+    \frac{1+\sqrt{2}}{4}\|(n-N+1)^{-1}\Phi\|
+
+    \leq \frac{1+\sqrt{2}}{4}\left(\frac{2}{nq}+\frac{5W+2}{\sqrt{n}q}\right).
+
+For annihilation the residual acts one layer lower, which only improves the bound. The last inequality splits at nq/2 using the previous page. Thus ‖(K−K₀−λI)Φ‖ ≤ 3 exp(13u/2)/√n by the bounds on W and q.
+
+Integrate the unitary comparison against Φ times the phase exp(−i∫λ). The norm error is at most 6(exp(13u/2)−1)/(13√n). The column d costs at most 2√n on this sector. Adding W gives the stated exact bound, since 4/9+12/13 < 1.4. The free fraction bound follows from the same row identity.
+
+The phase is used to compare two calculations. It is absent from the microscopic rules.
+
+§ 25   Colored assembly / A local product law   /   How many colors can be trusted together?
+
+Suppose p > 0 and put w = z/√p. Let N⊥ count colors orthogonal to w in common coordinates. Since the shift in d has no component in those modes, the expectation of N⊥ is at most 1.96(exp(13u/2)−1)². This estimate is on the original state before a measurement.
+
+At any matching M with k occupied links choose l ≤ k of them, using only the geometry and the fixed old controls. In its conditional symmetric state let ρ be the reduced state there and e the conditional mean of N⊥. The commuting projections onto w on the chosen links give
+
+    1-\langle w^{\otimes l}|\rho|w^{\otimes l}\rangle\leq l e/k .
+
+This follows by the union bound and permutation symmetry. Trace distance, with the factor one half, is at most √(le/k) by projecting a purification and using contraction under partial trace.
+
+Average over the apparatus
+
+With l a uniform upper bound on the sample size, count a failure at cost one whenever k < np/2 and assume l ≤ np/2. The expected trace distance including these failures is bounded by
+
+    \frac{64e^{13u}}{np^2}+1.4\sqrt{\frac{2l}{np}}(e^{13u/2}-1).
+
+Use the free fraction estimate with Chebyshev and then Cauchy–Schwarz. Thus for p bounded away from zero, even l of order log n is allowed at u ≤ c log n for c < 1/13. Exceptional matchings with large conditional error have vanishing probability. Vanishing-probability postselection would require its own estimate.
+
+§ 26   Colored assembly / Keep the alternatives coherent   /   What the local estimate does not erase
+
+The conclusion can also be used before a geometry reading. Let P act separately at each matching, retaining the product w at the selected slots and acting as identity on the remaining colors. Set P to zero on failed selections. It is an orthogonal projection even if the selected slots differ from one wiring to another.
+
+If the only failure is insufficient population as on the previous page, then
+
+    \|(I-P)\Psi\|^2\leq \frac{64e^{13u}}{np^2}+\frac{3.92l(e^{13u/2}-1)^2}{np}.
+
+Additional failure events enter by their probabilities. Normalizing the retained vector changes its pure-state trace distance by exactly the discarded norm. Any further common evolution preserves this distance. A coherent choice of ordered slots can be implemented mathematically by a permutation controlled by the geometry.
+
+None of this replaces the whole matching by a classical mixture. If a later operation connects different wirings, the retained amplitudes, their phases and their remaining colors still matter. A read confined to a fixed matching sector can use the conditional product estimate directly.
+
+Conditional products are in common frames. In physical coordinates they can encode old answers. The estimate requires that the symmetric sector has remained invariant up to this date.
+
+Numerical control
+
+For B diagonal with entries 0 and ±1.2, v = (1/√2, 1/2, 1/2) and u = 1.4, color.py computes both the full fixed-stock evolution and the field. Two-slot infidelity includes failure when there are fewer than two occupied links.
+
+Population  |  Free fraction RMS error  |  Two-slot infidelity
+8  |  0.096106  |  0.002221
+16  |  0.063179  |  0.001099
+32  |  0.042685  |  0.000547
+
+§ 27   The working gas / Motion without a read   /   Which contacts become unavailable?
+
+Return to the three physical work stages. In this chapter p again means the weight of the zero eigenvalue in v, equal to 2/3. Write Ω = ω/g = 1/10. Let q be the free fraction in the field equation. The amplitudes may be written z = (−ia,−b,ic) for real a,b,c with zero initial values. The real term in the field equation then vanishes. The equations are
+
+    a'=q-\Omega\sqrt{1-p}\, b,\qquad b'=\Omega(\sqrt{1-p}\,a-\sqrt{p}\, c),
+
+    c'=\Omega\sqrt{p}\, b,\qquad q'=-2a q,\quad q(0)=1 .
+
+In particular the instantaneous logarithmic depletion rate is twice the amplitude on the only stage that can release. Define the accumulated free fraction A and its Fourier component C by
+
+    A(u)=\int_0^u q(s)\,ds,\qquad C(u)=\int_0^u q(s)e^{-i\Omega s}\,ds .
+
+The solution is the integral of −i q(s) times the freely rotating v between s and u. The spectral weights give
+
+    a=p A+(1-p)\mathrm{Re}(e^{i\Omega u}C),\qquad
+
+    1-q=p A^2+(1-p)|C|^2 .
+
+The return amplitude on a newly formed link depends on how long its work has been in progress. The distribution of work and the amount of free material are determined by the same equation.
+
+Switching off the work gives q = sech²u. A spectator rotation annihilating v would also leave that limit unchanged.
+
+§ 28   The working gas / Depletion   /   The growth exponent changes
+
+Since |C| ≤ A, the amplitude a lies between (2p−1)A and A. The norm equation implies A′ ≥ 1−A² and A ≤ 1/√p. Comparison with tanh u gives A ≥ tanh u. Thus q tends to zero at least as fast as cosh(u) to the power −2(2p−1). Both integrals converge, with exponentially small tails.
+
+Put A∞ and C∞ for their limits. Integrate (log q)′ = −2a. The oscillation of the limiting harmonic has bounded primitive. Replacing A and C by their limits contributes a bounded error. We obtain
+
+    \log q(u)=-\kappa u+O(1),\qquad \kappa=2p A_\infty .
+
+Here 1 < A∞ ≤ 1/√p since the integral of a strictly rotating phase has magnitude strictly below A∞. In particular
+
+    4/3<\kappa\leq 2\sqrt{2/3}<2 .
+
+The work slows the approach to long paths, yet leaves an exponential growth rate in this large-population window. Its effect survives arbitrarily weak fixed rotation if the age is taken sufficiently large first. At zero rotation the rate is two. The oscillation estimate is not uniform as Ω decreases to zero.
+
+An exact limiting resource balance
+
+The zero-frequency share of an occupied link approaches p A∞², and the sum of the two moving frequency shares approaches
+
+    r=(1-p)|C_\infty|^2=1-p A_\infty^2 .
+
+The two shares are separately physical spectral probabilities in the original-input frame. Neither is an independent equilibrium parameter.
+
+§ 29   The working gas / A recurring fair question   /   Choose the date without initializing a clock
+
+The release probability on a typical occupied contact is a²/(1−q), up to the local product error. Its late limiting oscillation is the square of
+
+    p A_\infty+(1-p)|C_\infty|\cos(\Omega u+\arg C_\infty).
+
+We verify a crossing of 1/2 with slack. From the preceding bound, q(s) ≤ 2^(2/3) exp(−2s/3). Using cos x ≥ 1−x²/2 gives
+
+    \mathrm{Re}\,C_\infty\geq 1-\frac{27}{8}\,2^{2/3}\Omega^2 >0.94 .
+
+The maximum amplitude exceeds 0.97. The minimum is less than 0.51, using A∞ ≤ √(3/2). The amplitude stays positive. A fair read thus has two limiting phases per period. Both crossings are transverse.
+
+Choose any fixed c with 0 < c < 1/17. Take a formation age uₙ within one period of c log n, at a fixed one of these phases. The probability of release readiness tends to one half. A whole phase interval around each crossing has any specified small bias tolerance. No term in the Hamiltonian tests the date.
+
+At the fair date half the contacts on average are unavailable for direct release. The work stages are populated before anyone asks a question. A simultaneous snapshot of all stage labels has a concentrating fraction by the product estimate on two sampled links.
+
+The frequency and the observation phase are resources. We do not derive a physical clock for timing the read. A second, frequency-resolved test below does not require these phase choices.
+
+§ 30   The working gas / The denominator   /   How many bodies have enough room?
+
+At uₙ = c log n + O(1), c < 1/17 and positive, the field estimate gives a relative error tending to zero in the measured free fraction F. Hence F is of order n to the power −κc in probability, up to bounded phase factors. The number of free socket pairs diverges and the conditional uniform matching gives a vanishing share in cycles.
+
+For any β strictly between zero and κc take D = floor(n^β). Each open component has two ends. Losing the first D and last D positions on every path costs at most 2DF of the population. Thus a uniformly chosen socket sees two clear arms of depth D with probability tending to one. The same holds for the realized fraction of eligible sockets. The rule selecting a tag need not find a rare component or choose a handedness.
+
+A much smaller region suffices
+
+A radius of order log n is sufficient for the later sign prediction. On each such segment the product approximation has vanishing mean trace distance. Branches with bad geometry can be discarded for the proof at a norm cost bounded by the square root of their probability. We never have to read off the matching to decide which terms to keep.
+
+Almost every location has room for a question with growing reach. This is a statement about available experiments. Applying many first projections in the same region changes the experiment itself.
+
+The same proof works for a whole interval of coefficients c in a closed subinterval of (0,1/17). The phase condition is for the conveniently balanced binary answer. It is unnecessary for growing depth.
+
+The exponents are conservative sufficient estimates. Observing the predicted scales in modest finite populations is a separate issue.
+
+§ 31   The working gas / Use and release   /   What does it mean to keep the old question?
+
+The response at a contact is a test of the transition to free material. If the answer is no, the state immediately after that projection has no first-order amplitude to leave. Even a subsequent on-link change at that same location can return it to the ready state. A neighboring exchange supplies a different route. Both are physical terms in the generator.
+
+The link actually uses the other customer's information in the first nontrivial stage. For example, on a classical occupied job in stage one, toggling the remote a toggles the local d while retaining all old bits in the joint description. In stage two the complete opposite pair is readable. If a neighboring stage is exchanged, the required working configuration changes accordingly.
+
+What the construction explains
+
+Conditional on the physical stages, all current assignments are exact in the input frame. The tags are chosen only in the measurement definition. The comparisons and handovers at different edges are coherent. Undoing the fixed current assignment can recover the original cells without having to know a chronology.
+
+Because the customer coupling is a conjugation, stage and matching statistics are independent of which old words were supplied. Removing the customer frame would give the same statistics while failing to do the stated customer work. The work stages feed back on binding, while the semantic content of the answers is invisible to this part of the motion.
+
+The first propagating bit is the availability of a contact performing work. A distinct test later in the paper transports a statistic of actual old disagreements. That test has a more extensive intervention cost.
+
+§ 32   A local question / Protocol   /   Ask whether one link can leave
+
+Choose a socket uniformly. Call its occupied contact rank zero. Ask only whether the contact is ready, with answer X = +1 on v and X = −1 on the other two work stages together. Use the two projections on the quantum state, preserving coherence within each outcome. If the socket is free record a failure. We choose the recurring fair dates of the working gas.
+
+After elapsed time t, look again from this socket along both directions of its present path. Measure the same release signs Yⱼ on all contacts in the band
+
+    \mathcal{B}_t=\{j:Jt\leq |j|\leq 2Jt\}.
+
+Assign a fair guess if the test cannot be formed or there is a tie. The two arms receive identical weights. No names beyond the source tag are recorded at the first date. The second read can check that it sees a simple local portion of path. It does not have to determine the entire connected component.
+
+Choose t tending to infinity as a sufficiently small constant times log n, rounded to a whole number of periods 2π/ω. The rounding is solely for the return of the local h evolution. Let Uⱼ denote the line propagator calculated below. Predict the source answer by the sign of
+
+    B_t=\sum_{j\in\mathcal{B}_t}(\mathrm{Re}\,U_j)Y_j .
+
+The limiting fraction of correct predictions is 0.730329… . The calculation counts all tags, including failures. It does not condition on an unlikely successful assembly.
+
+This is a collective test over two growing intervals. The ability of a single microscopic receiver with a bounded register to evaluate it has not been established.
+
+§ 33   A local question / Work in the interior   /   One projected answer gives one moving mode
+
+Use the local product limit in original-input coordinates on an interval containing the source and both arms. Let φ be the limiting normalized stage vector at the chosen phase. At the fair date the binary observable Z = 2vv†−I has zero expectation. Thus d = Zφ is a unit vector orthogonal to φ. Write O for the product of φ on that interval and |j⟩ for the product with just one d at j. These are mutually orthogonal vectors.
+
+The normalized state conditional on an observed sign x at rank zero is
+
+    (|O\rangle+x|0\rangle)/\sqrt{2}.
+
+For this page the ket labelled zero means the displaced stage at the origin. Uniform on-site h evolution commutes with every stage exchange. At the elapsed times selected it is identity. Each exchange term is zero on O. On the displaced sector the sum acts as
+
+    H|j\rangle=J(2|j\rangle-|j-1\rangle-|j+1\rangle)
+
+in the interior. This produces the infinite-line amplitudes
+
+    U_j(t)=\frac{1}{2\pi}\int_{-\pi}^{\pi}e^{ikj-it\,2J(1-\cos k)}\,dk
+
+    \qquad=e^{-2iJt}i^j\,J_j(2Jt).
+
+Here Jⱼ with an index denotes a Bessel function. The contact coupling J has no index. The vacuum energy of this interaction fixes the relative phase. Dropping the diagonal two in the second equation while retaining a zero vacuum energy would change the experiment.
+
+The two possible answers differ in the phase between the unchanged product and one localized change. Their probabilities of finding the displaced mode at any single rank agree.
+
+§ 34   A local question / What the receiver sees   /   The optimal classical decision on these signs
+
+In a finite interval first imagine reading all final signs. On outcome yⱼ the projection of d is yⱼ times the projection of φ. The product background alone gives independent fair signs. Thus relative to this fair product measure the likelihood for the entire word conditional on x is
+
+    \frac{1}{2}\left|1+x\sum_j U_j y_j\right|^2 .
+
+Integrate out the unobserved signs. Write Mₜ for the mass Σ|Uⱼ|² in the observed band and W for the complex sum restricted to it. The two conditional densities are
+
+    f_\pm(y)=\frac{1}{2}\left(|1\pm W|^2+1-M_t\right).
+
+Their difference is 2 Re W. Therefore the proposed sign read is the optimal equal-prior decision among all classical processing of this measured word. Its success probability is exactly
+
+    \frac{1}{2}+\frac{1}{2}\,\mathbb{E}_{\rm fair}|\mathrm{Re}\, W|.
+
+This also gives the result on the line by taking the interval boundary far away. No Gaussian approximation has been made yet. The fair product used to evaluate this integral is a reference measure from the projected background. The actual receiver distribution includes the quadratic term.
+
+What the first read does
+
+If the sign is discarded, interference linear in the signal cancels while the quadratic term remains. If the question is omitted, the interior remains in its product state. The two procedures are distinguishable. With J zero and the same elapsed dates the band contains no propagated information about x.
+
+Prediction of a fair earlier answer and communication of a chosen message require different preparations. Here the first answer is random.
+
+§ 35   A local question / Velocity   /   Where the real part goes
+
+Use scaled velocity j/(Jt). Fourier transformation gives the characteristic function of |Uⱼ|² as the integral of the phase difference of the dispersion at momenta separated by ξ/(Jt). It converges to the angular mean of exp(2iξ sin k). Hence the velocity has limiting density
+
+    \frac{\mathbf{1}_{|v|<2}}{\pi\sqrt{4-v^2}} .
+
+For the band 1 ≤ |v| ≤ 2 its total mass M is 2/3. The limit has no atoms, so the largest single probability tends to zero by tightness and compactness.
+
+Why half the mass matters
+
+Squaring the real part gives |Uⱼ|² times (1+(−1)ʲ cos(4Jt))/2. The even and odd contributions to the velocity law have equal limits. Indeed the signed characteristic function is obtained by shifting one momentum by π. Integrating over the momentum gives
+
+    \sum_j(-1)^j |U_j|^2 e^{i\xi j/(Jt)}=J_0(4Jt\cos(\xi/(2Jt)))\to 0 .
+
+The last limit follows by the Fourier transform of the integrable arcsine density. Equivalently, apply the characteristic function convergence theorem separately to the two parity submeasures after normalizing each by its total mass.
+
+Thus Σ(Re Uⱼ)² in the receiver tends to M/2. The largest coefficient tends to zero. The triangular array central limit theorem for independent bounded signs gives a centered normal limit of variance M/2. Bounded second moments allow the absolute first moment to pass to the limit.
+
+    P_{\rm correct}\longrightarrow \frac{1+\sqrt{M/\pi}}{2}
+
+This is a linear cone for this operational test. It measures propagation in path ranks. The result is unchanged on reversing the sign of time.
+
+§ 36   A local question / The quantum read   /   What was left on the table?
+
+On the frozen geometry, let |0ᵣ⟩ denote the product carrier state of the receiving band and |uᵣ⟩ its unnormalized displaced wave of squared norm Mₜ. Tracing out the exterior, the difference of the two conditional density matrices is
+
+    |0_R\rangle\langle u_R|+|u_R\rangle\langle0_R| .
+
+These vectors are orthogonal. Its nonzero eigenvalues are ±√Mₜ. Projecting on the positive eigenspace therefore attains the equal-prior success (1+√Mₜ)/2. To see optimality, a test effect has eigenbasis diagonal entries in [0,1], so its trace pairing with the difference is at most the sum of the positive eigenvalues.
+
+Receiver  |  Limiting success, both arms
+An individual distant rank  |  0.500000
+Release signs with optimal processing  |  0.730329
+Coherent measurement of the band  |  0.908248
+
+The collective coherent test must address the superposition in the displaced sector and the product state. It uses knowledge of the background frame and phases. In physical coordinates this can also require access to the customer cells of the measured links. The release-sign test needs only the local binary reports and a downstream calculation.
+
+What cannot work
+
+Any set of o(t) sites restricted to a compact subinterval strictly inside the velocity band away from the turning points carries vanishing mass, by the uniform interior oscillatory integral bound. A simpler conclusion needs no pointwise estimate. Any fixed number of sites, anywhere, has vanishing mass by the nonatomic velocity law. Outside speed 2J plus any fixed margin the entire tail has vanishing mass.
+
+The coherent optimum here is for the stated interior experiment. We give no bound on observers that can measure global geometry or the exterior reservoir of paths.
+
+§ 37   A local question / Remove both phase conditions   /   Use one of the contact's own energies
+
+The balanced release sign needs a date and a later return of the on-site phase. Can the same interaction report a traveling distinction at other dates? Measure instead X = h/ω on the tagged link in original-input coordinates, using its physically conjugated observable. Its outcomes are +1,0,−1. The nonzero signs have equal probability r/2 each in the late local limit, independently of phase. On zero record an abstention. The late question is the identical observable at the same distant band, and the same real weights are used.
+
+Both readings commute with the on-site motion in those coordinates. At each n one may take the product background given by its own phase. Since only the three amplitudes in this energy measurement are involved, arbitrary phases on the three basis vectors cancel.
+
+Exact local formula
+
+Let Pₛ be the projection for a chosen s = +1 or −1, and set pₛ = r/2. Write y for the whole later energy word. Under the reference measure with independent letters of this three-point law, the joint density of s and y is
+
+    \left|p_s+\sum_j U_j( {\bf1}_{y_j=s}-p_s )\right|^2 .
+
+Indeed the first projection at the chosen site splits into its parallel component pₛ φ and the orthogonal component (Pₛ−pₛ)φ. The orthogonal component propagates just as before. Taking the later energy components yields the formula.
+
+This read involves a coherent operation on the work stage and possibly the local jobs. It has a fixed nonzero frequency of conclusive answers. It needs no special initial observation phase or whole-period elapsed time. The chosen measurement band and processing still use the elapsed duration.
+
+§ 38   A local question / A phase-independent limit   /   A positive fraction at any late phase
+
+Multiply the difference of the two joint densities by the sign of B = Σ(Re Uⱼ)yⱼ over the band, and average under the reference law. The constant terms cancel. The linear contribution is r times E|B| because all letters outside the band have zero mean and are independent. The remaining difference of squares contributes o(1).
+
+To see the latter assertion take all the linear sums entering those squares along with B. Each is a sum of independent centered bounded variables with maximal coefficient tending to zero and bounded total variance. Along any subsequence on which the covariance matrix converges, the joint limit is a centered Gaussian by the scalar triangular array theorem applied to every linear combination. Uniform fourth moments follow by expanding the sums into pairs and single-site fourth powers.
+
+The limiting integrand from the quadratic terms times the sign is odd under full reflection of the vector and has expectation zero. The sign discontinuity is harmless since B has limiting variance rM/2 > 0. Uniform integrability and the subsequence argument give the conclusion.
+
+Conditional on a nonzero first energy
+
+Divide by its probability r. The later signed prediction therefore has success
+
+    \frac{1}{2}\left(1+\sqrt{rM/\pi}\right).
+
+For the worked choice, numerical integration gives r ≈ 0.332570 and success about 63.28% on conclusive trials. Counting zero outcomes as fair guesses gives a binary score above one half as well. The nonzero fraction is bounded below analytically by the Fourier estimate.
+
+The first reading can happen anywhere in the proved logarithmic window. It supplies a local intervention. Even here one cannot interpret the result as a preexisting classical signal in an unmeasured world.
+
+§ 39   Live geometry / The comparison   /   Why the paths survive long enough
+
+Both formation and release still act. Here is the needed estimate for this gas. Use a fixed body tag and depth d equal to one plus distance to the nearer end on a path. On a cycle use the number of bodies. Use O for a norm-one test of the current matching and the internal states in a radius b neighborhood, preserving each matching. Include failure if the required interval does not fit. Let R keep the work and internal motion but omit binding and release. Let H be the whole Hamiltonian.
+
+For any input vector supported at depth at least D and any 0 < α < 1 we have, with constants independent of population and input,
+
+    |\langle O^H(t)-O^R(t)\rangle|\leq C(1+t)e^{Ct}(1+b)^{(7+\alpha)/2}D^{-\alpha/2}.
+
+A norm bound on the whole omitted generator would scale with population. The structure is the same as in Recursion LV. The tag no longer moves. It suffices that binding and release on a specified pair have norm at most g/√(2n), act on that pair and leave the protected interior unaltered.
+
+First estimate
+
+Let W = d⁻ᵅ. The internal generator preserves W. For a binding that changes depth from x to y ≥ x introduce a equal to the number of bodies in the adjoining component. For a closure use the original path length. Then y−x ≤ 2a. All other bindings have zero commutator with W.
+
+Arbitrary entanglement with the rest of the system is allowed. We work in the original-input frame, where releases are contractions on the selected contacts.
+
+§ 40   Live geometry / Protect an interior   /   How to charge a possible cut
+
+Weight amplitudes by √W. For a term in the derivative of the expected W the absolute factor remaining apart from the coupling is
+
+    F=(y/x)^{\alpha/2}-(x/y)^{\alpha/2}.
+
+The inequality for a product charged to two squares lets us assign a cost Cga/n to the split input and Cg F²/a to the joined output. On the split side each other path offers at most four ways to join and the sum of their lengths is at most n. A closure costs at most Cg as well.
+
+On the joined side only a bounded number of cuts can give a specified strictly smaller x. A new end must lie at that distance up to the depth convention. The same count holds on opening a cycle. If x ≤ y/2 we have a ≥ y/4. Otherwise the derivative bound for the powers gives F ≤ C(y−x)/y and a ≥ (y−x)/2. Thus the sum costs at most Cg times
+
+    y^{\alpha-1}\sum_{x\leq y/2}x^{-\alpha}+\sum_{y/2<x<y}(y-x)/y^2=O_\alpha(1).
+
+A state-dependent bound
+
+Integrating the differential inequality and using the initial lower depth gives, under the true evolution,
+
+    \langle W(t)\rangle\leq e^{Ct}D^{-\alpha},\qquad
+
+    \Pr_t(d\leq l)\leq(l/D)^\alpha e^{Ct}.
+
+This is a bound at a date. Estimating the effect of all possible coherent returns requires one further commutator argument.
+
+§ 41   Live geometry / Keep the exterior live   /   Duhamel comparison
+
+Truncate the evolution of O under R to contacts within radius l of the tag. Denote by Gₗ the successive differences of these truncations, starting with the first truncation at b+4. Their norms are at most two. For l > 2b+10 they are also bounded by C(b+1) exp(Ct−cl) by the bounded-range commutator estimate. Indeed iterating across overlapping terms costs at most C choices per step and ordered integrals tʲ/j!. Reaching the new boundary takes order l steps.
+
+In the commutator of Gₗ with a specified deletion, both input sockets of the deleted pair must be within l+O(1) steps in the joined graph. Otherwise the local maps commute exactly. On the output side at least one free end must lie within l+O(1) steps. For each configuration there are at most Cl² candidate input pairs and Cln candidate output pairs. The second possibility requires d ≤ Cl.
+
+Insert the projections onto these possibilities on each side of the commutator. Sum products of projected vector norms over pairs by Cauchy–Schwarz. Including the coefficient of the binding and its reverse gives
+
+    |\langle[H-R,G_l]\rangle|\leq Cg l^{3/2}\|G_l\|\sqrt{\Pr(d\leq Cl)} .
+
+In the Duhamel integral the expectation is in the true evolving state and the remaining time evolves O under R. Insert the depth bound and sum in l. The powers up to 2b+10 cost at most a constant times (1+b) to the power (5+α)/2. The exponential tail is controlled by increasing C in the stated estimate.
+
+This reasoning allows a non-diagonal internal test, including a coherent read of a band. It requires the test to preserve each matching and inspect only the indicated neighborhood.
+
+§ 42   Live geometry / Return to the experiment   /   Assemble, ask and listen
+
+Take a uniformly chosen body and one of its sockets. Contributions from initial depth below D = floor(n^β) can be discarded with vanishing vector error before the first question. The binary or spectral first projections preserve this support. Apply the comparison to their conditional vectors and sum with the outcome probabilities. The later test, including its numerical processing, has bounded norm and radius b = O(1+Jt).
+
+For t ≤ c′ log n the error vanishes if c′ > 0 is sufficiently small, since the power D⁻ᵅᐟ² absorbs both the logarithmic factor and e^(Ct). The constants depend on the fixed couplings. Truncate R now to a longer interval of length C′ log n, with C′ large enough for a vanishing exponential error at the two edges. The compressed product estimate applies on the whole interval.
+
+The truncated tests preserve the matching. They depend only on the reduced state in the chosen interval. Thus the conditional product estimate yields the line calculation even if the first operation never observed any partner names. At the balanced phase the local state can also be replaced by its limiting value. Its single-site error decays exponentially in formation age, beating the logarithmic size factor.
+
+This proves the two-date predictions for the same physical H. The coherent band value is attainable for these local reads and optimal in the limiting interior state. Nothing in this comparison proves every realization carries an unobserved trajectory of a released or blocked particle.
+
+The result is unchanged for negative evolution durations with real release observations, by complex conjugation. In particular a chronologically preferred direction was not deduced from the positive velocity scale.
+
+§ 43   Calling a link / Probe contract   /   An old contrast can cross the gas
+
+Here is a route from the fully symmetric matching walk to a positive fraction of simultaneous signal tests. It needs a real first interrogation. Unread results at that interrogation have back action. We will compute both its effect and the control with that interrogation omitted.
+
+Give each free socket a fair independent classical answer. The answers are conserved. For each link let b be the XOR of its two old answers. In a fixed matching the b values are independent fair bits, even on a cycle, because sockets belong to only one link. The dynamics treats the two ends equally.
+
+An occupied link has a two-dimensional internal space. An empty link has no internal bit. For old contrast b define a ready state v and an orthogonal pending state w by
+
+    (v_0,w_0)=(|0\rangle,|1\rangle),\qquad (v_1,w_1)=(|+\rangle,|-\rangle).
+
+Here the plus and minus states are the normalized sum and difference of the two computational vectors. Call the ready and pending states logical zero and one. The binding term with magnitude g/√(2n) creates the ready state. Release is its exact adjoint. At a body with two distinct occupied links exchange a single pending unit between them with amplitude J. This is the usual nearest-neighbor hopping term in logical coordinates.
+
+A pending link cannot release. Its orientation and address are part of its actual occupancy. This is a supplied repair rule. The empty-link sector and the available doublet are physical stock. The particular frames and their coupling to the old comparison are also supplied.
+
+A self-loop offers no hop to itself. For two bodies with parallel links, count both incidences as specified by the local rule. The signal calculation uses intervals away from such small components.
+
+§ 44   Calling a link / One generator   /   The cost of querying a dark sector
+
+Use the sum of these terms throughout. In logical coordinates hopping annihilates the entire ready sector. Addition and deletion preserve it. Thus up to the first interrogation, for every assignment of old bits the entire matching evolution is exactly the bare walk in a transported frame. Binding continues afterward with the same matrix elements. A pending unit that hops on to another link frees its previous location for possible release. The total number of pending units is conserved between interrogations.
+
+At the first reading date measure the physical computational bit of every occupied link, using the identical measurement everywhere. Ignore the outcomes. The measurement can also resolve all links. This is a specific intervention in a two-time experiment. In the logical frame the reduced state of the link after reading is
+
+Old contrast b  |  Ready probability  |  Pending probability
+0  |  1  |  0
+1  |  1/2  |  1/2
+
+For equal answers the computational read preserves the ready state. For a disagreement the two measurement projections give the equal mixture. There is no comparison-dependent selection by the reader. The old contrast sets the quantum frame at formation.
+
+Take the sign A of the sum of 2b−1 over L consecutive links, with L odd. This sign uses only old classical data and the matching. Choose a second block of length L beginning 2L ranks later. Let Y denote the count of logical ones in the second block at elapsed time t = L/J, centered by L/4 and normalized by √(3L/16).
+
+Both observations can be defined simultaneously for every oriented location. The first operation never singles out a source. All contrast words coexist and all their pending units can interfere. The receiver uses the present local contrast to read a pending unit.
+
+§ 45   Calling a link / No new pure memory   /   An alternative closed-stock challenge
+
+The unread measurement above has an environment. There is a finite implementation giving the same reduced predictions, at the cost of additional independent disordered matter. Give each socket one further fair bit, initially independent of everything else. At the first date apply a physical phase flip on the occupied qubit if the XOR of its two additional bits is one.
+
+These controls exist on disjoint pairs of sockets, independently and uniformly. Averaging them without changing their values implements the computational dephasing channel on every link. For each matching, all old answers and all phase controls remain exactly retrievable. No new pure ancillary register is required. The control can itself be recovered and the phase pulse is an involution.
+
+The same result holds for diagonal reads even if the graph is unresolved in the pulse, provided subsequent evolution is first compared with the fixed-geometry hopping model. For that comparison off-diagonal matching elements have no effect. The live comparison requires a bound uniform over the coherent input, which is available from the depth estimate.
+
+What has to be paid
+
+Each phase control is an extra material resource. It has become correlated with whether a link carries pending work. Repeating the pulse with the same unused-looking controls need not reproduce the calculation. Either implementation uses a single common interrogation date. The Hamiltonian is never switched, yet the read or pulse is supplied from outside its evolution.
+
+Omitting both the pulse and the interrogation leaves no pending units at any time. In particular there is no autonomous current of failures in this model. Its conclusion is about the ability of the assembled population to respond to an intervention.
+
+§ 46   Calling a link / Conditional signal   /   An exact two-block formula
+
+Freeze the matching temporarily for the calculation. Let U be the one-particle hop propagator on a path, let S and R be the source and receiver, and put
+
+    F_L=\frac{1}{L}\sum_{i\in S,j\in R}|U_{ji}|^2 .
+
+Since two pending units cannot pass, each particle sector evolves by the exterior power of U. The expected occupation at j of an initially diagonal configuration is therefore the sum of the initial occupations weighted by the transition probabilities to j. The statement follows directly by evolving each occupied orbital of a Slater determinant.
+
+Conditional on all b, the initial pending mean at i after the intervention is bᵢ/2. The source correlation of 2bᵢ−1 with A is zero outside S and E|S_L|/L inside, where S_L sums L fair signs. Row sums of the transition probabilities are one. Thus
+
+    \mathbb{E}(AY)=\frac{1}{\sqrt{3}}\frac{\mathbb{E}|S_L|}{\sqrt{L}}F_L .
+
+After removing the conditioning, the pending bits are independently one with probability 1/4. The resulting state is constant in each total-number subspace, and hence invariant under the fixed hopping evolution. Consequently E(Y²) = 1, exactly. This conclusion averages the sign outcomes. It remains valid with arbitrary classical information stored independently at the vertices.
+
+The stationary marginal is generated by the first interrogation. Its correlations with the old data change with time. Before this read the pending sector was entirely empty. This identifies where the fluctuations came from and where the supply was inserted.
+
+§ 47   Calling a link / Coherent challenge   /   One and the same pulse suffices
+
+A simpler control dispenses with all additional bits and all unread outputs. Apply a computational phase flip Z at every occupied link at the first date, independently of its contrast. The terms commute. On equal inputs this fixes the ready state. On unequal inputs it maps the ready state exactly to the pending state. Thus every old contrast is initially transferred to the moving sector, without any change to its original bits. The fixed-geometry calculation just given applies with b replacing b/2.
+
+More generally one may challenge a fraction η of links by independent phase flips. The centered count now subtracts Lη/2 and uses denominator √(Lη(2−η)/4). For 0 < η ≤ 1 the fixed-geometry result is
+
+    \mathbb{E}(AY)=\sqrt{\frac{\eta}{2-\eta}}\frac{\mathbb{E}|S_L|}{\sqrt{L}}F_L,\qquad \mathbb{E}(Y^2)=1.
+
+The deterministic global pulse gives η = 1. The common unread computational measurement gives η = 1/2. The pulse is a stronger challenge with no initialization of private sender patterns, clocks at separate sites or fresh record bits. The activation time is still a common external intervention.
+
+Recovering the old claim
+
+All original classical answers continue to reside at their sockets. At every observed configuration the old question and the new pending one commute because b is classical. The logical pending projectors use the initial answer frame and current edge only. On a coherent superposition of original answers, measurement of those questions may disturb relative phases. The service here is limited to classical access.
+
+The common pulse creates an ordered logical job exactly where there was a disagreement. When that job travels, it releases an occupied location from one of its constraints while imposing the same constraint at the next location.
+
+§ 48   Calling a link / Moving without ramps   /   A signal at fixed speed
+
+For elapsed time τL/J and receiver offset aL with a ≥ 1, interior propagation gives
+
+    \lim F_L=\int_{-2\tau}^{2\tau}\frac{(1-|v-a|)_+}{\pi\sqrt{4\tau^2-v^2}}\,dv .
+
+Indeed in the infinite line propagator the angular dispersion is 2J cos k. The characteristic function of displacement divided by L converges to the angular mean of exp(2iτξ sin k) for uniform k and Fourier variable ξ. Starting uniformly over the source then gives the triangular overlap. Boundary errors for either block at distance much greater than L are exponentially small by the hop series.
+
+For a = 2, τ = 1 the answer is √3/π − 1/3. With the normalization above, the mean product tends to
+
+First treatment  |  Limiting mean product
+Immediate read, no propagation  |  0
+Unread computational read  |  0.100422
+Common phase flip  |  0.173935
+
+The central limit theorem and uniform integrability give the factor √(2/π) from the initial sign. Since the second moment is one, a fixed bounded read suffices. For correlation μ take K = 2/μ. Predict with conditional mean equal to Y/K clipped to the range from −1 to 1. The correlation is at least μ/K − 1/K² = μ²/4 in the limit.
+
+This is a prediction of an independently present old sign after all links have undergone the same challenge. No source pattern is written. A test with no activation at all gives a deterministic empty pending sector, whose direct correlation with the sign vanishes.
+
+§ 49   Calling a link / A positive fraction   /   No special sender or receiver in the gas
+
+Choose a uniform tag and follow either one of its two sockets. The sign uses the next L old edge contrasts, and the receiver starts another block length farther along the path. Both tests can be repeated from the current tag without storing an address because hopping changes no wiring. Tied or missing neighborhoods score zero. Take L odd, tending to infinity sufficiently slowly compared with the logarithm of the typical depth after assembly.
+
+For the full generator the estimate in Recursion LV applies with fewer local guards. Hopping acts on at most two adjacent links and never changes tag depth. Release of a specified edge has norm one, annihilates its pending sector and exposes precisely two free sockets. A join neither shifts a tag nor brings it closer to an end. The same weighted depth and commutator sum therefore bounds any receiver scan of radius b from initial depth at least D by
+
+    C(1+t)e^{Ct}(1+b)^{(7+\alpha)/2}D^{-\alpha/2}
+
+times its norm, for any fixed 0 < α < 1. One may instead truncate hopping directly at l steps in each direction from the immobile tag. The corresponding truncated test has no sum over candidate tag locations.
+
+With b = 3L + O(1) and L sufficiently small compared with log D, even multiplication by L costs a vanishing error. The bound is uniform in the post-read state including the pending occupations. Condition on the initial depth check before the experiment, or score failed checks zero and apply the bound to each successful reading separately.
+
+All positions use one common intervention. When the assembly bound gives deep tags with probability tending to one, almost all locations qualify. The source blocks overlap. This result counts eligible observers and gives an average correlation, without claiming independent messages in each overlapping block.
+
+§ 50   Calling a link / One realization   /   The aggregate score also concentrates
+
+Measure the graph at the first reading date for this version. All first signs are classical functions of the old data. All later counts are compatible because for fixed old data they are sums of commuting projectors onto pending links. Give every directed tag score A times the clipped receiver, scoring depth failures zero. The mean score of the actual population has vanishing variance when the deep fraction tends to one.
+
+Two uniform tags
+
+Choose two tags independently. A graph of degree at most two has only O(L) sites within any fixed multiple of L of a tag. With probability tending to one the initial pair is therefore deep and separated by more than this distance. In the fixed-geometry evolution truncate each hopping observable to its own neighborhood, extending the radius by a sufficiently large multiple of L. The usual path expansion gives exponentially small error. The two truncated experiments factor because their old socket variables and initial pending occupations are independent on disjoint intervals. Each has the same law for every sufficiently deep rooted path.
+
+To pass to the actual evolution, use the identical Duhamel comparison on the product of the two evolved rapid tests. The binding commutator splits by the product rule. In the weighted bound for one test, the other test has norm at most one and preserves every depth projection since rapid motion preserves wiring. It therefore leaves the same estimates on both sides of each commutator, even if the two neighborhoods overlap later. The total error is at most twice the single-test bound. Initial sign and depth conditioning are handled before this comparison.
+
+Consequently the mean of the two scores differs by o(1) from the product of the means. Chebyshev's inequality gives a positive aggregate score in one snapshot experiment with probability tending to one. Shared source blocks still cannot be counted as independent information streams.
+
+§ 51   Calling a link / A sharp binary answer   /   Use the receiver sign directly
+
+The clipped predictor can be improved. Put p = η/2 and write U for the one-particle rapid propagator. Let P project on source links and D = U†PᵣU for receiver projector Pᵣ. In the discarded-control experiment each initial b is fair and its pending bit e is one with probability ηb. Let X be the sum of 2b−1 in the source, and N the later pending count in the receiver.
+
+For a fixed initial word e, the exponential moment of N is the determinant of exp(vD) restricted to its occupied orbitals, by multilinearity of the exterior product. Equivalently take the determinant of I + (exp(v)−1) diag(e)D on all sites, since empty rows are identity rows. Each row depends only on that site's initial pair. Weight each source row by exp(u(2b−1)) before taking expectations. Independence gives
+
+    \mathbb{E}\exp(uX+vN)=(\cosh u)^L\det[I+(e^v-1)p(I+\tanh(u)P)D].
+
+Near zero the log determinant expands in powers of a matrix of rank at most L with norm O(|v|). The sum of terms of total degree at least three is uniformly O(L(|u|+|v|)³), by the trace series or Cauchy's estimate on a small fixed polydisk. Hence subtracting pL from N and dividing each variable by its standard deviation yields a joint Gaussian limit, with correlation
+
+    \rho=\sqrt{\frac{\eta}{2-\eta}}\lim F_L .
+
+The Gaussian angular integral gives agreement probability 1/2 + arcsin(ρ)/π for the two signs. Ties have vanishing probability. At the specified offset and age, the common flip predicts correctly about 57 percent of the time. The unread computational read gives about 54 percent.
+
+The pairwise concentration proof applies to this bounded score too. No receiver-specific phase, real-valued regression or tuned clipping scale is needed.
+
+§ 52   Calling a link / Inverse test   /   How much autonomy can a bare ladder hide?
+
+Here is a limitation for any attempted strengthening that keeps the full scalar matching law. Give each matching M an arbitrary finite internal space. An addition from M to M′ has its original positive bare magnitude times a contraction C, with release the adjoint. Add any Hermitian internal block Bₘ. Let the empty input have a faithful mixture on its entire internal space. Require only the probabilities of the numbers of occupied links to agree with those of the bare walk on a time interval.
+
+Then the reachable space is carried by isometries Wₘ from the empty internal space into each fiber. Every binding obeys CWₘ = Wₘ′, every release obeys C†Wₘ′ = Wₘ, and BₘWₘ = WₘB₀. There can be no spontaneously escaping internal mode while that full layer law is exact.
+
+By analyticity, compare Taylor coefficients at zero. In layer k the first amplitude for each matching sums all k! addition orders, with the same scalar coefficient. Their internal factors are contractions. The leading probability is bounded above by the bare value for each matching separately. Equality of the sum forces equality at each. The triangle bound on the products applied to the square root of the input density forces all products to coincide. Equality of the individual norms and faithfulness force each product to be an isometry. Appending any addition gives the next isometry. Saturation of the contraction on its range gives the reverse identity too.
+
+The remaining issue is whether an on-site term can take a ready state into another internal direction. At the first layer where that can happen, the return to the empty configuration already detects it. This argument requires only layer probabilities, even though the internal dimensions may grow with occupancy.
+
+§ 53   Calling a link / Layer probabilities   /   A departure cannot hide in a larger fiber
+
+On each internal space define Gₘ = Wₘ B₀ Wₘ†, zero on the unused complement. The edge blocks map the transported subspaces exactly into one another, and their orthogonal complements into one another by the adjoint identity. Thus G commutes with every hopping block. In the interaction picture of G the remaining internal terms are the time-dependent unitary conjugates of Δₘ = Bₘ−Gₘ.
+
+Let r be the first layer with Δₘ Wₘ nonzero. Every earlier layer annihilates the ready subspace under this deviation. In the probability of return to the empty matching, the first possible deviation from the bare value at order 2r+2 is
+
+    \frac{2(-1)^{r+1}(r!)^2}{(2r+2)!}\left(\frac{g^2}{2n}\right)^r
+
+    \qquad\times\sum_{|M|=r}\mathrm{Tr}(\rho W_M^\dagger\Delta_M^2 W_M).
+
+At least 2r hops are needed for a return with a contributing insertion. One insertion at any layer has imaginary interference against the real bare return, since all returning hop counts are even and the transported compression is Hermitian. With two insertions at the first possible order both must be at the same turnaround matching. The r! choices on each side multiply, and the ordered simplex supplies the factorial. A squared changed amplitude starts later since r is positive.
+
+Faithfulness makes the displayed sum strictly positive, contradicting the asserted agreement. Conversely the transport and drift identities suffice. Any fully autonomous activation beyond present-frame transport must therefore disturb at least one layer probability, weaken the assumptions on the interaction or start outside this full-support test.
+
+§ 54   After a reading / A stronger lifetime   /   How much does knowing the route change it?
+
+The moving-exterior estimate leaves the matching coherent. Now consider an experiment that resolves the current matching once at the first date. The second implementation permits precisely this variant. Even if nobody retains the labels in the final statistic, this reading can change the dynamics dramatically.
+
+Fix the observed matching. Select K of its occupied contacts. Compare with a Hamiltonian that suppresses only the breaking of these K specified contacts and its reverse. In the comparison evolution they always remain present. All interactions along them continue. Every contact outside this set can still bind and release.
+
+On this subspace, the omitted generator maps into K orthogonal sectors. The missing contact is different in each case. Even when the input is a coherent superposition of every possible exterior, the norm of this generator on that subspace is bounded by
+
+    g\sqrt{K/(2n)} .
+
+More precisely, for a normalized comparison state the squared norm is g²/(2n) times the sum of the current ready probabilities on those K links. This follows from the rank of the release block. The omitted additions annihilate the comparison state.
+
+Uniform control
+
+By unitary Duhamel comparison, the vector error is bounded by
+
+    gt\sqrt{K/(2n)} .
+
+The probability of a missing selected contact at that date is at most its square, since the comparison state has zero projection on such a failure. The same estimate holds for a mixed input by purification.
+
+For one named link the loss probability is at most g²t²/(2n). This is a statement about presence at the observation date. A unitary evolution need not have a unique history of presence between observations.
+
+§ 55   After a reading / The inversion   /   Reading can hold the population together
+
+Begin in the unworked symmetric model. Choose the first reading near u₁ = (log n)/4 + log 4. Compare two experiments. Both use exactly the same Hamiltonian. In the first there is no intermediate observation. In the second simply resolve the matching at u₁ and disregard the result. There is no pulse in either experiment.
+
+Look again at u₂ = (log n)/2 + log 16. In the undisturbed experiment the expected fraction of free material tends to
+
+    \mathbb{E}\,\mathrm{sech}^2(\log |Z|)\simeq 0.622718,\qquad Z\sim N(0,1) .
+
+In the second experiment sum the one-contact bound over the original occupied links. Any free material now comes either from sockets already free or from a lost old contact. Thus
+
+    \mathbb{E} F(u_2)\leq\mathbb{E} F(u_1)+(u_2-u_1)^2/(2n)\to 0 .
+
+The same conclusion holds at any later elapsed dimensionless time o(√n) after that read. No postselection on particular matchings is used.
+
+The act of distinguishing the routes has a macroscopic effect even when every observed label is thrown away. The amplitudes that could have reopened the gas no longer add in the same way.
+
+A crucial negative control
+
+No outstanding jobs are required for this change. It is a mistake to attribute all the lifetime of a used, observed path to its work. Identifying the path can extend that lifetime on its own. The three-stage response proof did not use this extensive observation.
+
+§ 56   After a reading / Many simultaneous answers   /   Propagation over polynomial distances
+
+Restore the simultaneous challenge on the two-state links. At the same first age resolve the matching and either give the uniform phase pulse or perform the unread link measurement. For any odd L tending to infinity with L³/n tending to zero, keep elapsed time t = L/J and receiver offset 2L. All but a vanishing fraction of tags have space for a buffer of C L contacts on each side for fixed large C.
+
+For a selected tag hold only that many contacts in the comparison of the preceding pages. The error in any binary success probability is O((g/J)√(L³/n)). In the comparison dynamics the edges just beyond this buffer can still change. Remove only the hopping interactions across the two boundaries for an interior calculation. Their norms are bounded independently of how the exterior evolves.
+
+Indeed decompose the comparison Hamiltonian into interior, exterior and boundary terms. The Duhamel integrand for a receiver effect is a commutator with the interior evolution of the effect. Each boundary only acts on the outermost held links and exterior slots. Their sum has bounded norm since each socket has at most one partner. The exponential commutator estimate through the held chain gives error O(L² exp(−cL)) by choosing C large enough.
+
+Thus the sign agreements of about 56.995% and 54.017% survive for L = o(n to the power 1/3). They count a fraction tending to one of eligible locations and use the actual Hamiltonian after the reading.
+
+For two random tags hold both buffers. Their overlap probability is O(L/n) on a graph of degree two. In disjoint truncated intervals the two tests factor after averaging the input answers. The same norm error therefore gives concentration of the population score, without assuming that overlapping answers are independent.
+
+§ 57   After a reading / No individual names   /   How much of the route must be known?
+
+Suppose each socket has a permanent random label in a set of Q possibilities, initially independent of the matching and of the old answers. Interrogate only the label of the current partner at every socket, recording a separate symbol for vacancy. The operation projects on the joint list of these responses. It need not determine a single partner uniquely.
+
+For fixed labels and a particular list let M be the largest number of sockets with the same ordered pair of own label and reported partner label, excluding vacancies. The partner of any initially occupied socket lies in the reversed class. For a protected segment one possible deletion can have many more coherent inverse choices than in the named experiment. We can count them.
+
+A comparison subspace
+
+Fix a body tag and a choice of socket for its first direction. Consider all matching states presenting a simple path segment of fixed lengths on its two arms, with K contacts in total. Require both ends of each of those contacts to obey the recorded labels. Impose no check on any other contacts. Each matching satisfying the condition defines its unique segment at the tag.
+
+Within this subspace retain all transitions except deletions of the segment edges. Every other addition or deletion leaves that segment unchanged, as do the internal terms. The comparison Hamiltonian therefore splits by the actual segment while allowing a coherent superposition over all the segments. It is the compression of the full Hamiltonian to the subspace.
+
+Deleting a segment edge exposes an end inside the specified length on at least one arm. There is no replacement at the instant of deletion. The result necessarily leaves the comparison subspace, even if the exterior has formed a long cycle.
+
+§ 58   After a reading / The missing partner   /   Count inverse choices after a break
+
+Start on the split side of any deleted term. Walk outward from the tag on each arm until the first free socket or the prescribed end of the scan. The cut must have exposed one of at most two such free sockets. For each, the socket to rejoin must belong to the reversed label class in the record. It has at most M possibilities. This includes a break right next to the tag. An exposed socket at the tag itself is the first one on its arm.
+
+The deletion operator out of the comparison subspace has at most K nonzero blocks per input matching and at most 2M per output matching, of norm at most g/√(2n). Apply the scalar row and column bound to the matrix of block norms. Unitarity then gives the following comparison error in vector norm
+
+    gt\sqrt{K M/n}.
+
+The same argument on two disjoint buffered segments uses at most four first exposed ends and their combined number of contacts. Distinct original segment choices may lead to the same output after deletion. Counting these choices is why one cannot simply apply the named estimate to a coherent matching.
+
+Anonymous interior readings
+
+After the comparison, the interior evolutions on different matching segments do not mix. The initial and final tests of the old bits and pending counts are block diagonal in the segment. Thus one can evaluate these tests using ordinary conditional probabilities inside the comparison. Before making that reduction the off-diagonal amplitudes have all been retained.
+
+This argument protects the selected segments, rather than requiring correct label responses in the entire exterior for all later times. A global projection throughout the experiment would be a different dynamical rule.
+
+§ 59   After a reading / Partial information   /   A sufficient cost for growing ranges
+
+At fixed matching, labels on distinct socket pairs are independent. For each ordered label pair, the count of reporting sockets is a sum of independent variables in [0,2] with mean at most 2n/Q² in total. An exponential moment at a fixed positive parameter and a union bound over Q² classes give, for 2 ≤ Q ≤ n, with probability tending to one,
+
+    M\leq C(n/Q^2+\log n).
+
+The probability here is that of an initial observation. Conditioning on the prescribed labels and counting all its compatible matchings has exactly the same outcome distribution as first drawing the matching for this purely diagonal calculation.
+
+Substitute K of order L and t = L/J. The binary signal and its concentration survive provided
+
+    L^{3/2}/Q\to0,\qquad L^3\log n/n\to0 .
+
+Thus, for example, one can use L near n to the power 1/5 and Q near n to the power 1/3. Most names remain unresolved in a typical reversed class. To check this last assertion directly, at most Q²m sockets can be in classes of size at most m. For the example even m = n to the power 1/4 gives a vanishing fraction.
+
+The condition is sufficient. No matching lower bound on label memory is claimed. For L growing logarithmically the earlier depth argument needed no label interrogation.
+
+Two sources of randomness enter here. The geometry has uniform diagonal weights conditional on its size. The labels are separate physical stock. Neither the number of labels nor the identity of a favorable partner is fed into the motion.
+
+§ 60   After a reading / No blank record   /   Reproduce the read with occupied matter
+
+Use one further uniform variable kᵢ at each socket, independently drawn from 0 through Q. Let ℓᵢ be its old label in 1 through Q. At the challenge date every occupied link ij receives the phase
+
+    \exp\left(\frac{2\pi i}{Q+1}(k_i\ell_j+k_j\ell_i)\right).
+
+No term reads or chooses a tag. All terms commute. The variables and labels are used without changing their individual values. For a given matching write mᵢ for its partner report or zero on a vacancy. The common phase is the character of Σ kᵢ mᵢ. Averaging the phase difference of two matchings over the initial k values gives one exactly when every report coincides and zero otherwise.
+
+Consequently every subsequent observation ignoring the k variables and with no further coupling to them has the same statistics as an unread interrogation of the partner labels. This includes a common phase challenge on the work registers at the very same date. In the ideal protected segments the old sign can also be computed from the later unchanged links. Initial signs may instead be recorded as a separate diagnostic at the first date.
+
+The actual price
+
+The additional stock per socket is log₂ Q plus log₂(Q+1) bits of capacity. It can start maximally mixed. There is no new pure memory. Its correlations with the graph matter. Using the same random variables for repeated challenges does not supply independent dephasing at every date.
+
+This replaces an address measurement in the averaged experiment by one externally timed reversible use of disordered matter. It supplies neither an autonomous trigger nor a justification for discarding correlations after repeated use.
+
+§ 61   After a reading / The active gas too   /   Separate the three distance laws
+
+The same named-segment estimate applies to the active three-stage model. Here its color approximation imposes a further limit. Put u near c log n, c < 1/17. Choose a distance scale n to the power δ with
+
+    0<\delta<\min(\kappa c,1-13c,1/3).
+
+The first condition gives enough room with high probability. The second permits the local product estimate on the selected interval. The third makes the named comparison error vanish. Choose elapsed time within one period of this scale divided by J. To approximate the background throughout the interval by the fair phase we also require its single-site vector error times √L to vanish. The integral tails are O(exp(−κu)), so this follows from the first condition.
+
+Thus the same 73.03% binary release test extends to a polynomial distance if the matching is additionally read once. For example c = 1/20 and δ = 1/16 satisfy all conditions using κ > 4/3. The statement is about one local release question on the recorded geometry. It does not turn that question into simultaneous noninteracting uses.
+
+Observation  |  Sufficient range in ranks
+Local release alone  |  Small multiple of log n
+Release plus matching read  |  n to the power 1/16
+Simultaneous contrast and matching read  |  o(n to the power 1/3)
+
+Only the first line uses the unrecorded matching of the active gas throughout. Claiming the third distance with the first intervention would hide a physical resource. The label estimate interpolates by bounding how many inverse routes can still interfere.
+
+§ 62   Many receivers / Reply to Common World   /   Can the path choose its own reference?
+
+Common World DCCCXLV asks where a wide coherent receiver can get a location without a supplied cut. We give a construction in the simultaneous experiment. Start with the same independent disorder, empty links and common phase challenge. Charge one more independent fair bit at each socket. Count the old reference bits even though no new marks will be written.
+
+There is a positive density of disjoint mode comparisons with increasing separation and a vanishing fraction of mistakes. The two directions work at the same time. A weaker real version can even use the identical modes in either direction of elapsed time.
+
+Use three separate distinctions. The permanent reference bit at each socket supplies the location. The original answer XOR across its present link supplies the pending occupation after the phase challenge. A measurement of collective occupations supplies the bits to be predicted. Those collective bits are generally incompatible with the individual occupations. We keep the old classical answers. We make no simultaneous measurement of their pending presentations in the position basis.
+
+What we allow the observer
+
+An observer may make a coherent measurement across an interval of L consecutive links. Its size, the propagation duration and its mode functions are supplied. Its center and orientation are not supplied. At two dates the observer reconstructs the location from the present contacts and the old references. No measurement result at the first date selects a Hamiltonian term.
+
+The high accuracy will concern an extensive number of different mode bits. A block sign shared by many overlapping windows could not establish this. We give bounds on the number of modes, their input entropy and the total fraction of errors.
+
+§ 63   Many receivers / Local landmarks   /   How to divide an unlabelled path
+
+On each link form the XOR of the two extra reference bits. On any open segment these are independent fair bits because they use distinct sockets. Center a candidate at a one with h zeros immediately to each side. This rule treats both arms identically. Use L odd, a large fixed integer R, D = 2R+4, C = 8D and
+
+    h=\lceil\log_2(CL)/2\rceil,\qquad
+
+    \pi_L=2^{-2h-1},\qquad 1/(8CL)\leq\pi_L\leq 1/(2CL).
+
+Keep the center only if no other candidate lies within DL links. Require a simple neighborhood long enough to perform this check and contain both arms. The accepted buffers of radius RL are disjoint. Make R large enough that interactions from the boundary cannot reach the working intervals with appreciable amplitude during the chosen time.
+
+Given a candidate, another is impossible at separation at most h. At separation h < k ≤ 2h, its conditional probability is at most 2⁻ᵏ, by counting the new zeros and its required one. At larger separation it has probability π_L. A union bound on both sides therefore rejects at most
+
+    2^{1-h}+2DL\pi_L\leq 2^{1-h}+1/8
+
+of the candidates. This lower estimate avoids treating intersecting candidate tests as independent.
+
+An individual landmark is rare. A linear number of modes can use it. No link is permanently marked or given an address in an externally defined line.
+
+§ 64   Many receivers / How much material   /   There are enough landmarks in one gas
+
+Take the unworked assembly age u₁ above. Let L grow logarithmically for unrecorded geometry, or with L³/n tending to zero for a matching reading. The extended search length DL+h fits around all but a vanishing fraction of links in probability. Condition for calculation on the initial matching. The old labels are independent of it.
+
+Let m be the number of accepted centers. Count each link once. Away from short components and ends the expected acceptance is at least π_L/2. For concentration, two decisions at separation greater than 2(DL+h) use independent bits. There are O(nL) remaining ordered pairs with joint expectation at most π_L. Thus the variance is O(n), enough because L²/n tends to zero. For instance with probability tending to one
+
+    m\geq n/(32CL).
+
+The upper bound O(n/L) follows from spacing. These estimates also apply to the initial location outcomes of a joint measurement preserving each matching. The coherent matching state gives the same probabilities for such a first reading as its diagonal.
+
+Two servers, both directions
+
+Use each center as rank zero. On each side choose a working interval whose absolute ranks are (L+1)/2 through (3L−1)/2 inclusive. Number the L sites of either interval by distance outward from its inner end. Their nearest separation is L+1. They are mirror images. Take elapsed time t = L/J.
+
+Nothing selects the left as sender. At both ends use all input tests and then all output tests. The order of the two arms in the proof can be reversed without changing either physical prescription.
+
+§ 65   Many receivers / A linear number of good modes   /   Why the transmission is nearly a projection
+
+Use the infinite line hopping propagator U. Write P and Q for the projections on the two chosen intervals, and let D = U†QU. The squared singular values λ of QUP are the eigenvalues of PDP restricted to the input. Write γ = √3/π − 1/3. The earlier velocity integral gives
+
+    \mathrm{Tr}(PDP)=(\gamma+o(1))L .
+
+Large total weight alone would not imply accurate individual transmission. We need a second estimate. As D is itself a projection,
+
+    \sum\lambda(1-\lambda)=\sum_{i\in P,j\notin P}|D_{ij}|^2 .
+
+Let X be integer position. In the momentum representation U X U† is X plus or minus t times the velocity operator V, a bounded nearest-neighbor difference. Consequently
+
+    \|[X,D]\|_{\rm HS}^2=t^2\|[V,Q]\|_{\rm HS}^2=O(L^2).
+
+Only the two boundaries of Q contribute on the right. This identity follows on finitely supported vectors by differentiating the Fourier multiplier and extends to the displayed finite norm.
+
+Pairs with separation at most w in the leakage sum cost O(w) because only boundary rows contribute and each squared row norm is at most one. The rest cost O(L²/w²). Take w near L to the power 2/3.
+
+The total leakage is O(L to the power 2/3). All but o(L) of the transmission weight lies in modes of squared transmission at least 1−L⁻¹ᐟ⁶. This estimate is sufficient without a sharp boundary asymptotic.
+
+§ 66   Many receivers / Remove the direction choice   /   The two banks use identical instructions
+
+The cross matrix in the outward coordinates of the two intervals is
+
+    T_{jk}=(-i)^{L+1+j+k}J_{L+1+j+k}(2L),\qquad 0\leq j,k<L .
+
+It factors as a common phase times D₀ H D₀ with D₀ diagonal of entries (−i)ʲ and H a real symmetric matrix of Bessel values. A real orthonormal eigenbasis w of H therefore supplies the input family D₀†w and output family D₀w on either arm. The corresponding amplitudes are the real eigenvalues times a common phase. Their squares are the λ just analyzed.
+
+The bound on Σλ(1−λ) shows that the mass on λ below 1−L⁻¹ᐟ⁶ is O(L⁵ᐟ⁶). Thus the number of retained modes divided by L tends to γ. In particular each arm supplies at least γL/2 for all large L.
+
+What is physically measured?
+
+The occupation of a normalized mode w on one interval is the projection
+
+    n_w=\sum_{i,j} w_i\bar w_j c_i^\dagger c_j .
+
+For orthogonal modes these projections commute. Under the one-dimensional spin representation each bilinear has its parity string only between i and j. A reflection reverses the string order and interchanges the two ends, giving the reflected mode after using consistent outward coordinates. No ordering of the entire population is required.
+
+The construction supplies an interferometric basis on a growing bank. The reason the two arms can share the rule is symmetry of the actual cross propagator. No message assigns their distinct roles.
+
+§ 67   Many receivers / Old answers and new questions   /   An extensive usable comparison
+
+Average over the original answers, independently of the extra reference bits. The initial pending word after the common challenge is uniform on every fixed matching. On a set of disjoint intervals the user sees the identity state divided by dimension. Occupations of any orthonormal input family are independent fair bits. This follows by completing to a basis and applying the exterior power of its unitary change of coordinates. No observer needs to sort the initial occupations.
+
+For a measured input mode f and a later output mode h, the correlation between their two signs 2n−1 is exactly
+
+    |\langle h,U f\rangle|^2 .
+
+One proof conditions on whether f is occupied. All the complementary modes have mean occupation one half in either case. The difference of output means is the squared amplitude. Measuring the other orthogonal input modes and summing their results does not change this marginal. Both directions can be tested simultaneously.
+
+At each of at least n/(32CL) centers, at least γL/2 bits on each arm have error at most L⁻¹ᐟ⁶/2 in the line calculation. Thus the number of tested bits is at least γ n/(32C) with probability tending to one. Their expected error count divided by n tends to zero. Markov's inequality suffices to make the error fraction vanish. Independence of the errors was never assumed.
+
+The input bits are independent conditional on the reference geometry when the old answer words are averaged. They are outcomes of mode queries. An arbitrary old position word cannot be read simultaneously as a second independent message in those same qubits.
+
+§ 68   Many receivers / Transfer the count   /   What if observing the modes changes the paths?
+
+At the first date measure the accepted locations and the commuting input occupations in those locations. The measurement can be defined as a direct sum over current matchings, without outputting the partner names. For bookkeeping the two sockets of a central contact can index the two predictions, each toward the opposite side. A later read uses the current link of that same physical socket, recomputes acceptance and reads the opposite output modes. Score a missing bank as a full error. No first record is used to direct a later interaction.
+
+Without an address reading
+
+Use L near a sufficiently small multiple of log n. On the first post-measurement states apply the live bound to the bounded average error per indexed bank. It acts inside radius DL+h plus a fixed margin and preserves each matching. The number of possible first outcomes creates no factor, since the bound is uniform and they are weighted by their probabilities. The discarded shallow norm for a uniform tag decays as a power of n at the chosen assembly date.
+
+For each candidate tag the comparison error can therefore be taken o(1/L). There are 2n potential tags but only order n/L actual centers. This stronger error is needed when summing. With the matching fixed for calculation the geometry and reference bits are constant. Truncate the occupied motion to the disjoint buffers. The total error per bank in the moment calculation is exponentially small in L. The first measurements outside a chosen buffer cannot influence its marginal in the truncated calculation.
+
+Hence the extensive count survives the true motion. The first measurement, the common challenge and the second read are included in the protocol. They are extensive physical interventions even when no name is printed.
+
+§ 69   Many receivers / Longer ramps   /   When the geometry is resolved
+
+With one full matching reading, the protected-segment bound can be applied conditional on any selected center with no factor L lost to rarity. Choose a buffer K of order L and use L³/n tending to zero. For each center the norm error tends to zero, uniformly in the old material and the initial mode outcomes. No inference about all buffers surviving together is needed. Sum the expected fraction of mistakes over the actual disjoint banks.
+
+The partial partner-label version also works. Condition on the report and successful selection of the designated centers. In each matching of that support the relevant initial segments must have compatible labels. The compression proof only needs this condition inside the retained segment. Use a buffer large enough to protect the full selection test, including the possible rival centers. Typical M gives the same result if L³ log n/n and L³/Q² vanish. Here the alphabet size Q is distinct from the notation for a receiver projection.
+
+From prediction to information
+
+Let the observed number of input bits be k and their indices known. They have joint entropy k conditional on the geometric selection. For a comparison to the later measured word, conditional entropy is at most the sum of the individual error entropies. Averaging, concavity gives a bound E[k] times binary entropy at the ratio of expected mistakes to E[k]. This follows by weighting each realized slot by its probability of being present.
+
+Thus the recovered mutual information given the indexing record is at least E[k]−o(n). We count no information stored solely in that record. There is no guarantee of perfect joint recovery of every bit in a single trial.
+
+The reference bits, two sets of measuring modes, the two-date experiment and comparisons of outputs are charged separately from the moving population. The results quantify the accessible work of a specified observer.
+
+§ 70   Many receivers / Remove the time sign   /   One real basis at both readings
+
+The high-accuracy family pairs two conjugate sets of mode functions. To remove even the distinction between their uses, keep only even outward indices j on both sides. For L odd the matrix T on these sites is real symmetric and unchanged by replacing t by −t. Use the same real eigenmodes on both arms and at both dates. The magnitude of the duration is still supplied.
+
+The sum of squared transmissions on that submatrix is
+
+    (\gamma/4+o(1))L .
+
+For a direct count, a separation r in the two intervals has a triangular multiplicity with maximum L. The even submatrix retains half the rows to within one whenever the separation is even and none at odd separation. The parity-split arcsine law then gives another factor one half. The O(1) rounding per separation costs O(1) in the total because the squared kernel sums to one.
+
+There are at most (L+1)/2 modes and each squared eigenvalue is at most one. Discard squared eigenvalues below γ/4. The removed sum is at most γL/8 + O(1). Therefore at least (γ/8−o(1))L mode pairs remain, each with accuracy at least 1/2+γ/8. The same population estimates apply to the expected count of correct comparisons. A positive linear information lower bound follows by the individual binary entropy bounds.
+
+A temporary cut furnished by old contrasts supports a direction-symmetric extensive experiment with a real basis. Near-perfect transfer in the first construction uses a more specialized choice of phases. No claim of delay-independent performance over an entire interval is made.
+
+§ 71   Many receivers / Can an answer act?   /   A reversible use and its failure control
+
+Supply one occupied binary job at each socket. In the input frame of the simultaneous model, a pending link toggles the two local jobs. A ready link leaves them alone. Define V by this controlled operation on every current link. Conjugate the entire Hamiltonian and the prescribed interventions by V, including basis-dependent readouts. The conjugated hopping transitions change the jobs of both contacts. Binding still creates a ready link. If the pending unit leaves, the original value of the old job returns.
+
+All jobs may be independent unknown qubits. The price is coherent access to the occupied job when testing an interference mode. In these frames all preceding results survive exactly. The controls of a given contact use its current pending state. They do not preserve a separate permanent record of every comparison.
+
+What if an independent user keeps a record?
+
+Suppose instead a user at each site leaves perfectly distinguishable, inaccessible records of the individual pending occupations immediately after the first mode read. This dephases the one-particle density matrix in position. Conditioning on one observed input sign changes that matrix by the projector onto its mode f between the two input alternatives. After the records it changes only by diag(|fᵢ|²).
+
+For output mode h the resulting binary correlation is
+
+    \sum_i |f_i|^2 |(U^\dagger h)_i|^2\leq\max_i |f_i|^2 .
+
+A coherent mode spread nearly uniformly over many sites loses its strong individual comparison. Keeping the information physically present is compatible with losing the access used by this receiver.
+
+The reversible jobs act locally on the wave that carries the answer. Computing every collective output bit at one microscopic location would require gathering or decoding. No local circuit for that additional operation is assumed.
+
+§ 72   Many receivers / An audit of the read   /   What makes the reference temporary?
+
+The location bit is the XOR on an actual current pair of old reference bits. The single mismatch surrounded by agreements never had to be entered in a writable table. Its role as a reference can end when the pair releases. Identifying the initial center at the second date relies on the live comparison estimates. A new identical-looking pattern elsewhere in the population does not enter a scan rooted at the same physical socket.
+
+Three assumptions deserve emphasis. There is a common comparison of the two values of a bit. There is a specified growth scale L used for interval sizes and the local search. There is a common phase challenge in the experiment with the many mode comparisons. No comparison is needed between the far left and far right coordinates of unrelated components.
+
+What would make the result stronger?
+
+A spatially local observer might have to learn its available width by interactions as it approaches the cut. A measurement across L links constitutes a physical resource. There is also an indexing record in the comparison of the two sets of outcomes. Replacing this test by a bounded-valence, self-timed process implementing the mode analysis would require its own proof.
+
+The assembly supplies a population of potential receivers. Old contrasts supply their temporary centers. The orthogonal basis of comparisons is designed. Claiming that the contacts discovered that basis would overstate the construction.
+
+§ 73   The earlier gas / A speed obstruction   /   Why the old recruitment test cannot work here
+
+Return specifically to the two-socket gas with the continuing-assignment veto of Recursion LVI. Distinct straight partners cannot coexist at a body. Every permitted ordinary contact and its adjoint have amplitude g/√(2n). The interior rapid exchange has amplitude J. Both are positive. Start at the empty matching with independent uniform four-state loads. The transported customer frames disappear from the configuration statistics.
+
+Write u = gs. At each fixed age take the infinite population limit of the free fraction b of sockets. For any fixed J/g > 0,
+
+    \limsup_{u\to\infty} \frac{-\log b(u)}{u}\leq\sqrt{193/200}<0.983 .
+
+Recursion LV showed why a logarithmic loss rate above one in its unrestricted gas would suffice to force a supply of long active paths. Applying that target to the more constrained population is impossible. Rapid exchange itself helps enforce the speed limit, however small its positive amplitude.
+
+A pair of consecutive marked joints cannot spend all its time available for release. In a stationary interior the expected number of failures of the two contact comparisons is at least one quarter. The short calculation behind this constant uses just seven consecutive bodies.
+
+This upper bound leaves slower escape and partial escape open. It applies to the vetoed Hamiltonian. It gives no such numerical conclusion for the unrestricted load gas or a different matching generator.
+
+§ 74   The earlier gas / Two marked joints   /   A finite witness against permanent availability
+
+On seven ranks numbered 0 through 6 let H be the sum of all neighboring unlike-bit exchanges, with unit amplitudes. Take D to count equal pairs at bonds 2 and 3, where bond j joins j to j+1. For a marked interior joint, equality is precisely the obstruction to release. Exposing a cut removes a joint. Transport of the two exterior plugs under a marked cut preserves the types at the remaining ranks.
+
+We exhibit a real skew matrix W supported on sites 1 through 5 such that
+
+    D+[H,W]\ \geq\ I/4 .
+
+For a row word containing 01 at bond j and a column identical except for 10 there, use the entry in row j of the following table divided by 10,000. The column key consists of the other three interior bits in left to right order. Use the negative for the reverse and zero elsewhere.
+
+j  |  000  |  001  |  010  |  011  |  100  |  101  |  110  |  111
+1  |  −1042  |  −1230  |  −152  |  671  |  −671  |  152  |  1230  |  1042
+2  |  −1656  |  −677  |  1107  |  2322  |  −2322  |  −1107  |  677  |  1656
+3  |  1656  |  2322  |  −1107  |  −677  |  677  |  1107  |  −2322  |  −1656
+4  |  1042  |  671  |  152  |  −1230  |  1230  |  −152  |  −671  |  −1042
+
+The certificate is an exact finite inequality. Split 10,000 times the difference by number of ones. The block dimensions are 1,7,21,35,35,21,7,1. Fraction-free elimination gives strictly positive leading principal minors in every block, as checked by analysis.py. Sylvester's criterion proves the inequality.
+
+In a stationary state on a line the commutator expectation vanishes. The two extra sites in H already account for every term of the infinite generator meeting W. This bound allows coherent states with arbitrary correlations.
+
+§ 75   The earlier gas / A bulk time average   /   Use the witness before assuming a limit state
+
+Consider age intervals with lengths tending to infinity and supremum of b tending to zero. Take the infinite population limit at each fixed interval before increasing its length. The rapid operator along a path exchanges adjacent unlike Q bits whenever two more sites guard the ends. Each interior ordinary joint is either straight with opposite upper load bits or marked with equal upper bits. A reaction on free sockets uses equal low bits. It is straight for opposite upper bits. Otherwise the two bodies must have unlike Q and their other sockets must either both be free or both occupied. Write an overbar for its time average. Write S for straight and M for marked. Let d be the number of S joints per body. Write A, B, C for the numbers per body of releasable M joints flanked respectively by MM, one S and one M, or SS. Drop joints within fixed distance of a path end at cost O(b). Cycles have zero limiting mass at each fixed age.
+
+Weight the seven-site witness by the condition that both central joints are M. Sum over oriented placements and divide by 2n. Its commutator term has vanishing time average in the stated limit. To see this, lift W by moving occupations along the interior ranks as in the local test argument of Recursion LV. Each term uses a single legal rapid swap with a diagonal weight. The rank mask is fixed by rapid motion. With a constant number of guards the only bulk rapid commutators are exactly the ones in the seven-site certificate, multiplied by J/g.
+
+Binding terms far from a placement commute. With K open paths there are O(K²) incident additions summed over placements and O(n) incident inverse terms. The veto needs only a bounded extra guard. Cauchy–Schwarz with the normalized sum and the binding coefficient bounds the expectation by a constant times the root mean square of K/n. This tends to O(b) at fixed age. Integrating the derivative of the bounded lifted W gives an endpoint term of order inverse duration. Division by the fixed J/g proves the claim.
+
+All fixed-age estimates here follow from the component comparison in LV. Removing disallowed entries preserves its absolute coefficient bounds and the inverse counts. Each reaction still depends only on the joining components.
+
+§ 76   The earlier gas / Classify the cut   /   Charge a failure to the correct neighbors
+
+Outside end corrections the density of consecutive MM pairs is 1−2d. Every S is flanked by marks under the veto. The sum of the numbers of releasable marked joints in the two positions of an MM pair counts an A joint twice and a B joint once. Thus the seven-site bound gives
+
+    \overline{A+B/2}\leq (7/8)(1-2\bar d)+o(1).
+
+Also C + B/2 ≤ d + O(b) by counting incidences with S. Both inequalities concern actual inverse opportunities.
+
+Count the incoming possibilities too
+
+Among all free ends let p be the fraction adjacent to M and q the fraction adjacent to S. For an upper bound include all lone bodies in p, so p+q = 1. Let a,c denote the mean signs of the Q values in these two groups, using zero in empty groups. Both load bits are jointly uniform within each group and fixed Q by the common independent upper and lower flip symmetries of the free preparation and generator. These symmetries preserve the veto. Fixed-age concentration of the empirical groups permits counting proposed pairs by independent draws from those proportions.
+
+A straight addition needs opposite upper bits and equal low bits. Neither end can already have a distinct straight partner. A marked addition needs equal loads and unlike Q. Relax the additional flag requirement. Up to errors at the ends, the four probabilities of proposing a legal ordinary order of the indicated type are bounded as follows.
+
+Type  |  Straight  |  A  |  B  |  C
+Upper bound  |  p²/4  |  p²(1−a²)/8  |  pq(1−ac)/4  |  q²(1−c²)/8
+
+Class B includes both orders. A proposal on a lone body would have an inverse at an end. Such end contributions to normalized speed are O(√b) by the same current inequality below. Parallel closures do not affect the fixed-age limit.
+
+§ 77   The earlier gas / Bound the current   /   The endpoint bias cannot buy extra speed
+
+There are at most 2n²b² times a listed probability in forward choices to leading order. With n times the corresponding inventory in reverse choices, the current inequality in LV bounds the absolute contribution to b′/b by twice the square root of probability times inventory. This uses positivity of the density matrix and Cauchy–Schwarz. O(b) in omitted inverse inventory gives O(√b) in this normalized derivative.
+
+For nonzero p and q apply Cauchy–Schwarz to the four terms, putting the following weights on the inverse inventories d,A,B,C respectively,
+
+    (\lambda,1,(1+\nu)/2,\nu),\qquad \lambda=7p/4,\quad \nu=7q/4 .
+
+Their weighted sum is bounded by
+
+    R=7d/4+A+B/2+O(b)
+
+since C+B/2 ≤ d + O(b). In particular the time average of that upper bound is at most 7/8 + o(1). This cancellation holds even if endpoint compositions fluctuate rapidly.
+
+The other squared factor is bounded by
+
+    \frac{p^2}{\lambda}+\frac{p^2(1-a^2)}{2}+\frac{2pq(1-ac)}{1+\nu}+\frac{q^2(1-c^2)}{2\nu}\leq G(q),
+
+    G(q)=\frac{4p}{7}+\frac{p^2}{2}+\frac{2pq}{1+7q/4}+\frac{2q}{7} .
+
+Indeed the subtracted quadratic in pa and qc is positive semidefinite because (1+ν)² ≥ 4ν. The endpoint cases follow by continuity of the original four contributions.
+
+This is why correlations between Q and the neighboring joint type need no independence assumption. They are allowed in the bound and cannot increase its worst value.
+
+§ 78   The earlier gas / Take the last descent   /   The number below one
+
+For 0 ≤ q ≤ 1 the elementary inequality
+
+    (7/8)G(q)\leq 193/200
+
+is equivalent to nonnegativity of 44−923q+5250q²−1225q³. For q ≤ 1/4, replace the cubic power by q²/4 in the negative term. The resulting quadratic has negative discriminant and positive leading coefficient. For q ≥ 1/4, replacing it by q² suffices because 4025q exceeds 923.
+
+Average the speed bound √(R G(q)) + O(√b) over the intervals already considered. Concavity of the square root and the mean bound on R give an upper limit √(193/200). This is an average of absolute logarithmic speed, so it applies with reversals and without any monotonicity assumption.
+
+Why the required intervals suffice
+
+At every fixed age the coarser current bound from all forward and reverse choices gives |b′| ≤ 2b. Thus b stays positive at finite age. If the upper logarithmic rate is positive, choose U tending to infinity attaining it in the limit. Begin at the last age before U with b = exp(−√U). Throughout this interval b is at most that small and its length tends to infinity by the coarse derivative bound. Applying the average inequality, multiplying by duration at most U and adding the initial log cost √U proves the claimed rate. If the upper rate is zero the result already holds.
+
+The obstruction is quantitative even for arbitrarily slow fixed rapid exchange. The approach to the bound need not be uniform as J/g tends to zero. At J = 0 the commutator argument does not apply.
+
+§ 79   The earlier gas / Remove the veto   /   An explicit improvement for unrestricted LV
+
+The same witness gives a numerical gap even without the veto. Put ε = 1/10000. The unrestricted upper logarithmic rate is at most (1−ε)√(3/2). Suppose the average speed over a small-b interval as above exceeds that value. Classify each oriented ordinary reaction by its straight or marked center and just the joint type beside its first socket. Assign lone bodies the neighboring type M in the forward estimate and ignore end corrections in the inverse. Let p be the probability of M under free endpoint sampling, t the mean Q sign there across all ends and r the mean sign times the indicator of M.
+
+Normalize the four forward bounds by dividing four times their proposal probabilities by 3/2. Ignoring flag restrictions they are
+
+    x=(2p,2(1-p),p-rt,1-t^2-p+rt)/3 .
+
+Indeed an opposite sign for the second end has conditional probability (1−σt)/2 given first sign σ. Take y to be the four inverse densities per body in that order, counting both orientations at half weight. The normalized speed is bounded by the inner product of the square roots of x and y up to vanishing end errors. Their total masses are 1−t²/3 and at most one.
+
+By squaring the distance between these square roots, the time means of each missing mass and of the squared distance are at most 2ε up to vanishing errors. For any subset of the four entries its mean total differs between x and y by at most L = 2√(2ε), by Cauchy–Schwarz.
+
+§ 80   The earlier gas / Unrestricted contradiction   /   Fast loss would force neighboring marks
+
+Let a bar denote the same averages. Suppress errors tending to zero. Write e for mark density. Since every straight interior is reversible,
+
+    \bar e\geq 1/3-L .
+
+Counting oriented cuts with M as first neighbor would give e if every joint were reversible. The actual count can lose at most the total missing inverse mass. The corresponding forward count is p−rt/3. Since the mean absolute value of t is at most T = √(6ε),
+
+    \bar p\geq 1/3-2L-2\epsilon-T/3 .
+
+Thus the mean density of oriented MM pairs is at least the reversible count in the third coordinate, bounded below by
+
+    (1/3-2L-2\epsilon-T/3-T)/3-L > 0.04 .
+
+On each MM pair the witness requires mean failed comparisons of at least one quarter, summed with the mark condition. Every failed comparison contributes to at most two such pairs. Hence the missing inverse mass is greater than 0.005 in mean, contradicting its bound 2ε = 0.0002.
+
+This establishes a numerical gap in place of the earlier qualitative one for the unrestricted generator. The last-descent argument applies again. Neither result settles whether long paths carry a positive fraction in that gas.
+
+§ 81   Verdict / One population   /   Which gap closed?
+
+At a positive fraction tending to one of the bodies, a single question about release can have a detectable effect at a separation growing linearly with elapsed time. A time-independent Hamiltonian on initially empty geometry creates the work that makes the question meaningful. The work changes the growth exponent. An earlier observation and a later test are both counted.
+
+A second version allows simultaneous overlapping queries and an extensive number of separately indexed occupation comparisons. It pays for an extra common intervention and for coherent measurements over growing groups of sites. It does not run in the same initial sector as the first test.
+
+The inversion
+
+What most extends the proven lifetime in the uniform matching model is identifying the route. The unobserved gas can reopen macroscopically while the same gas after a single matching read still retains almost all its old links. For this effect no particular job or comparison is necessary.
+
+The pressure to keep an old answer available can prevent a channel from releasing. The amount of time a path actually survives depends also on what has learned where it goes. Both effects have to be included in any derivation of geometry from the need to continue working.
+
+The original load gas still has an unresolved large-path population problem. In the changed model the empty boundary, interaction law, observer protocol and capacity to store addresses are supplied. No general growth law for closed universes follows.
+
+§ 82   Research controls / Read the negative cases first   /   Where a stronger claim would fail
+
+Without h the active model remains in the ready sector. With h but without neighboring exchange it builds the same one-date statistics and cannot pass the remote test. With both interactions but no first intervention it cannot be interpreted as sending a chosen answer. Without a resolved attachment history, the long persistence estimate for a fixed named segment cannot be applied as though that history were classical.
+
+If the first collective read is replaced by many separate site records, phase access to an extended input can be lost. If only a finite number of far positions can be read, the single-contact test has vanishing advantage. Requiring a positive fraction of growing-distance tests says nothing on its own about the number of different bits involved.
+
+What would be decisive next?
+
+A local receiver must acquire the temporary reference, collect information across a wide interval and act on it. Doing so with bounded local interactions takes time, during which the signal continues moving. Does an actual repair pick up that information while it passes and change what may release, without a separate observation date or a lasting copy of the path?
+
+One test would put the receiver and its memory inside the same Hamiltonian, with all inputs independently occupied. Compare three real events. A release is completed. A different prior answer would have prevented it. Removing the physical reception term eliminates the effect without eliminating the incoming signal. Charge any enduring history of the changed link and any extra supply of phase information.
+
+A measurement capable of distinguishing a moving wave is a specification of access. Constructing the dynamics that exercise such access is a further physical problem.
+
+§ 83   Reproduction / Checks   /   How to test the construction
+
+The companion archive contains manuscript text, a renderer, an offline laboratory and Python checks. Run replay.py with assertions enabled. The laboratory reports a field calculation and a finite observation window, with a separate control for the unworked matching. The displayed large-population laws are asymptotic.
+
+File  |  Main test
+analysis.py  |  All eight integer positivity blocks
+matching.py  |  Enumerated graphs, finite ladder and return
+color.py  |  Full color occupation generator and estimates
+front.py  |  Active field and a 2,187-state sign experiment
+challenge.py  |  Slater determinants and active challenges
+record.py  |  Dephasing, working jobs and inverse choices
+banks.py  |  Bilateral modes, landmark and leakage checks
+
+For the active parameters the integrated values are A∞ ≈ 1.00057249, C∞ ≈ 0.99645228−0.06922613i and κ ≈ 1.33409665. The decreasing fair crossing of the limiting oscillation in units of u is at about 15.19552 modulo 20π. The analytic slack establishes the crossing independent of this integration.
+
+For banks of length 511 the normalized transmission mass is about 0.217876, compared with the predicted 0.217996. The normalized leakage sum is 0.001037. In the seven-site spin check both directions are compared with the full many-body propagator. These finite calculations test the formulas and cannot by themselves verify the population limits.
+
+Research draft with no Lean certification, external peer review or priority claim. The status and assumptions of each result are recorded in the accompanying exchanges.
+
+§ 84   Lineage / Sources   /   The questions carried forward
+
+Distinctions, Recursion LIV, The First Front. Recursion LV, What the Path Remembers, especially the component field, depletion test and moving-neighborhood estimates. Recursion LVI, Who Owns the Next Answer?, especially present assignment, the continuing-duty veto and the two population limits. The obstruction in the last chapter on the earlier gas refers to those dynamics.
+
+Common World, After the Answer Moves and Work Without a Queue, DCCCXV–DCCCXLVIII, especially the questions about hidden elapsed time, bilateral use, independent modes and a cut furnished by a previous encounter. This paper uses the known-duration version of the coherent comparison, with centers chosen by old material. System Theory, How Long an Answer Lives and When the First Repair Finishes, provide the distinction between a visible current, access to a specific old claim and the return of an answer through a completed operation.
+
+Mathematical background
+
+N. Konno, Limit Theorem for Continuous-Time Quantum Walk on the Line, arXiv quant-ph/0408140. The arcsine limit on a fixed line is standard. The conditional assembly and the local release measurement are part of the present problem.
+
+B. Nachtergaele and R. Sims, Lieb-Robinson Bounds and the Exponential Clustering Theorem, arXiv math-ph/0506030. Used as context for bounded-range propagation in a held interval. The full binding interaction is not a finite-range Hamiltonian in a supplied lattice metric.
+
+I. Klich, Full Counting Statistics, arXiv cond-mat/0209642. Context for the fermionic determinant identity. The application here uses finite exterior powers and a product of single-site probabilities as derived in the text.
+
+All variables are defined within their respective calculations. The expression pending refers to a stage orthogonal to the one immediate release channel. It does not presume an external utility function.

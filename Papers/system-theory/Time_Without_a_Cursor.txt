@@ -1,0 +1,485 @@
+Time Without a Cursor
+System Theory   /   Research draft
+Source paper   Time_Without_a_Cursor.pdf
+
+Can a population get its next instruction, its neighbors and a sense of elapsed time from the repairs it still owes?
+
+The two kinds of corner are both active. Each has its own local matrix element in the same static Hamiltonian. No object selects a corner or moves between them.
+
+What the construction achieves
+
+A pair of failed answers can be enough to trigger an encounter. Each encounter repairs the pair, leaves two readable accounts and exposes two more answers to damage. Independent repairs can coexist. The history has an order even though it has no unique sequence.
+
+The count of completed repairs is an exact statistical clock. The partners an observer meets depend on the corrections actually made. In a typical large snapshot, a growing group of old participants have each met every other member many times.
+
+The surprise is where the sign lives. All ordinary records have identical statistics at opposite times. At the unfinished edge, disjoint groups of local current measurements can agree on a sign with vanishing error. A symmetric mixture preserves their agreement and gives neither sign a preference.
+
+§ 1   OVERVIEW   /   What would count as an answer?
+
+The previous construction could follow one line of descent. A successful line could leave its siblings waiting forever. This time the test concerns everyone.
+
+Three different tests
+
+Service. At a single late reading, every given finite set of eligible tasks should have been completed with probability tending to one. A stronger test lets the target grow with elapsed time. We prove both. This is a statement about one-time quantum probabilities. It makes no assumption that a completed task stays completed under subsequent evolution.
+
+Geometry. Which events are prerequisites for others? Which observers actually meet? Can changing an early repair change the list of possible later events? These questions have different answers. We give a conditional classification for the first, a random encounter process for the second and a separate branching construction for the third.
+
+Time. Can the distinction between two durations be read from the work? Can different parts of the population agree on orientation? Can the dynamical law prefer one orientation? The last question has a negative answer in the specified symmetric setting.
+
+Reading guide
+
+Pages 3–6 construct the Hamiltonian and solve it. Pages 7–10 give observer ages, contacts and the cost of retaining evidence. Pages 11–14 locate the sign of time. Pages 15–17 test how the work reacts to an early fault and to a systematic energy cost. Pages 18–20 ask how much geometry the clock requirement determines. Pages 21–22 change the set of possible tasks itself. Pages 23–26 make the orientation test local and compare it with two controls.
+
+Throughout, $s=Jt/\hbar$ is signed, $T=|s|$, and $J>0$ is the local coupling. Logarithms for information are base two. The parameter $t$ in the Schrödinger equation is supplied. We derive internal ways of telling duration.
+
+§ 2   THE ENCOUNTER   /   A failed answer is the enabling condition
+
+There is no separate bit announcing a turn. In the active sector every participant has exactly one wrong answer.
+
+A participant owes a pair of classical answers $F=(f_1,f_2)$. A ready four-cell tile has labels $a,b$ and values $(a,a,b,b)$. Two masks travel with it. The actual incident state is
+
+    ((a⊕ e,a,b,b⊕(1-e)),\ (f_1⊕ a,f_2⊕ b)).
+
+Here $e=1$ damages the left outer cell and $e=0$ damages the right. Using the two outer cells with the masks gives one wrong answer. The inner cells determine the correction. The two disagreement bits are $(e,1-e)$. A vacant link has all bits zero and fails that test. Damage is restricted to this format. Arbitrary unknown faults could defeat the code.
+
+One encounter
+
+One participant enters from the west and one from the south. The contact requires the fault pattern on both links, the local waiting stock and vacant east and north links. Repair both answers. Save the two correction bits $(x,y)$ on each of two initially blank receipt tracks. Define $d=x⊕ y$. For $d=0$ the west participant leaves east and the south participant leaves north. For $d=1$ they turn and exchange exits.
+
+Two fresh local bits supply the outgoing $e$ values. The answers move under new masks on the outgoing tiles. Their incident masks can be recovered by reversing the route and using the old tile labels. The new damage is generated as part of this same matrix element.
+
+Every encounter preserves two inherited answer pairs. Observer identity here means continuity of this transported information. No infinite integer identifier is stored in any link. The construction supplies the memory code and its physical interpretation.
+
+§ 3   THE ENCOUNTER   /   When a record leaves to do more work
+
+Call the two restored tiles $A,B$. The local stock holds three ready tiles $C,P,Q$ and a three-bit word $Y$. On each side of $A,B,C$, represent a bit by disagreement of that side's pair of cells. Keep the outer labels fixed. The raw parity word on both sides is $Z=dY$, with $Y$ retained when $d=0$ and transferred into the encoding otherwise.
+
+Set $h=\mathrm{maj}(Z)$, $u=Z_1⊕ Z_2$, $v=Z_2⊕ Z_3$. Apply the local reversible recoding from the earlier return problem. On these inputs its left and right words are
+
+    (L,R)=\begin{cases} ((u,u,0),(v,v,0)) & h=1,\\ ((u,1-u,v),(u,1-u,v)) & h=0 . \end{cases}
+
+Lemma 1. Each side reads $h$ and the three pairwise ORs of $Z$ even after the high branch releases $C$. Together the two sides recover $Z$.
+
+Proof. Equal first entries identify the high branch, where all ORs are one. The low side retains $u,v$ and the high sides together retain them. Recover $Z_2=h⊕ (u\land v)$ and the other two by the differences. □
+
+Send $Q$ north. Send $C$ east on high and $P$ east on low. Keep the unused tile. On high, $C$ is ready with its original labels before the next damage. To reverse, recover both emitted tiles, their answers and their fault bits. The retained parity pairs specify which tile went east. Undo the recoding and the masks. Restore local stock, incoming damaged links and blank receipts. This injection on the valid sector defines the partial isometry directly.
+
+With fair $d,Y$, release occurs with probability $1/4$. A previously marked third tile is released with probability $3/16$. Its left answer is damaged on emission with joint probability $3/32$.
+
+§ 4   THE HAMILTONIAN   /   All available repairs can act
+
+Use potential event sites $(i,j)\in\mathbb N_0^2$ with one register per neighboring link. Initially only the west and south boundary links have participants. Each axis site beyond the origin has one waiting participant and lacks its second. There are no occupied internal links. The origin is the only enabled contact. Each site has one supply of the local stock.
+
+Let $V_p$ be the partial map on a site's stock, receipts and four links defined on pages 3–4. Its adjoint is the inverse on the image. Use
+
+    H=J\sum_p(V_p+V_p^\dagger).
+
+Each term has norm $J$ and fixed range and dimension. One complete encounter is one many-body matrix element. Breaking it into a succession of gates could change the answer. The generator is real, time independent and conserves its own energy.
+
+Proposition 2. For fixed initial classical data the reachable component is exactly the graph of finite downward-closed sets of events, with one legal addition or removal per edge.
+
+Proof. In a set $I$ an internal link carries a damaged pair of answers precisely if its producer belongs to $I$ and its consumer does not. The boundary gives the analogous incoming condition. Thus the forward moves are the minimal missing events. Only a maximal completed event has both of its outputs available for reversal. Induction gives closure.
+
+Incomparable contacts have disjoint supports. Any two legal addition orders differ by swaps of adjacent incomparable events, obtained by moving the desired first event to the front and repeating. Their physical outputs coincide, including all payloads. Distinct sets have distinct occupied boundaries. Undoing a maximal event inverts an order ending there. □
+
+No transition chooses a global agenda. The unresolved links still encode a distributed boundary. This is the precise clock structure that remains.
+
+§ 5   THE HAMILTONIAN   /   A quantum clock made of completed work
+
+Write $U$ for addition summed over all available corners and $D=U^\dagger$. In each component $H/J=U+D$. At size $n$ the degree is $O(n+1)$. The block norms obey the same bound. Powers on a vector supported through rank $m$ grow at most as $C^k(m+k)!/m!$ times its norm. Finite vectors are analytic, so the operator has a unique self-adjoint closure.
+
+Proposition 3, the Young lattice walk. With source $\Omega$ the empty history and $f^I$ the number of legal addition orders, the exact solution is
+
+    \psi(s)=e^{-s^2/2}\sum_{n\ge0}\frac{(-is)^n}{n!}U^n\Omega , \qquad \Prb_s(I)=e^{-s^2}\frac{s^{2|I|}(f^I)^2}{(|I|!)^2}.
+
+Proof. In $DU-UD$, different additions and removals cancel in commuting squares. A staircase has one more addable than removable corner. Thus $[D,U]=1$, $DU^n\Omega=nU^{n-1}\Omega$ and $\|U^n\Omega\|^2=n!$. Termwise differentiation verifies the normalized solution. □
+
+This is the known Poissonized Plancherel walk used by Gosset, Terhal and Vershynina. The present work identifies a component generated by actual reversible damage and repair with that walk. In particular
+
+    N=|I|\sim{\rm Poisson}(T^2),\qquad \mathbb{P}(I\mid N=n)=(f^I)^2/n!.
+
+For $T>0$ the Fisher information of the count is $4$ in units of $T$. The pure-state quantum value is also $4$, since the initial energy variance is $J^2$. The estimation error $\sqrt N-T$ converges in distribution to a centered normal with standard deviation $1/2$. The count is sufficient for duration among configuration readings. It contains zero information about the sign.
+
+§ 6   SERVICE   /   How fast does an observer age?
+
+Let $B$ be the largest occupied square side, the number of diagonal cells in the history. The entire square is filled because the history is downward closed. Pages 11–12 give a direct proof of $B/T\to 2/\pi$ in probability, including an exponential lower-tail bound for every smaller fixed speed.
+
+Theorem 4. For every $a<2/\pi$ with $a>0$, all events with $0\le i,j<\lfloor aT\rfloor$ are simultaneously complete except with probability $O(e^{-c_aT})$. In particular every fixed finite request list is served at a late reading with probability tending to one. For $a>2/\pi$ the square fails with probability tending to one.
+
+Name the entering west participants $W_j$ and the southern ones $S_i$ by their boundary ports. At layer $r=i+j$ write $\xi=i-j$. Every participant advances one layer per encounter. Either set of receipts lets a reader trace the route. Define $L_p$ to be the number of completed encounters on the path of participant $p$.
+
+Give each emission independent fair damage sides and independent fair $Y$, sampled in the initial stock. All boundary sides are zero except the fair west input at the origin. Each $d$ uses at least one new fair bit and different sites use disjoint bits. The decisions are therefore independent fair coins. They affect the answers' routes, while the shape probabilities are the same in every sector.
+
+Corollary. For any fixed participant $p$, $L_p/T\to4/\pi$ in probability.
+
+Proof. Its successive $\xi$ steps are independent fair signs. Thus $\xi/r\to0$ almost surely along the potential path. At layer $(4/\pi-\epsilon)T$ both coordinates lie inside the filled square with high probability. At $(4/\pi+\epsilon)T$ both exceed its side, which excludes that event. Earlier encounters are prerequisites. The fixed birth layer contributes $O(1)$. □
+
+§ 7   SERVICE   /   The neighbors are made by the repairs
+
+The grid is a geometry of possible events. A participant does not follow a fixed grid line. Its next partner depends on who was hurt and how.
+
+Layer increases upward. Three routes are highlighted in each completed triangle. Every diagram uses the same prerequisites. The two control patterns are deliberate choices of incident faults.
+
+Two controls
+
+If all corrections match, $W_j$ meets $S_i$ once, at $(i,j)$. The infinite contact graph is complete bipartite. If all corrections differ, each path alternates direction. The pair at $\xi=0$ is always $W_0,S_0$. At $\xi=k>0$ it is $S_{k-1},S_k$ and at $\xi=-k$ it is $W_{k-1},W_k$. This follows by induction along successive layers. The contact graph is a line.
+
+For general fixed data, flip a single incident fault and hold every later emission bit fixed. The two outgoing routes exchange. All later switches are unchanged, so the two observer identities trade their entire remaining itineraries. Their inherited answers go with them.
+
+What each reader knows
+
+The two receipt tracks independently specify the switches and the resulting partial history from the boundary ports. Neither can assign a unique ordering to unrelated repairs. Recording that ordering in extra degrees of freedom could distinguish otherwise interfering paths and spoil the solution on page 6. Agreement here is reconstruction within the model, conditional on the integrity of its input sector.
+
+§ 8   SERVICE   /   When everyone has met everyone
+
+For two participants at layer $r$ let $h=|\Delta\xi|/2$. Until they meet they use distinct fair switches. Their half-gap is a lazy walk with step probabilities $(1/4,1/2,1/4)$ at $(-1,0,1)$. Write $\tau_h$ for its first hitting time of zero in layer steps.
+
+    \mathbb{P}(\tau_h>n)=4^{-n}\sum_{k=1-h}^{h}\binom{2n}{n+k} \ \sim\ \frac{2h}{\sqrt{\pi n}} (h\ge1\text{ fixed}).
+
+Proof. The free displacement has the centered binomial law by pairing ordinary steps. For a positive endpoint subtract paths reflected at their first zero, equivalently paths from $-h$. Summing over endpoints gives the formula. Stirling gives the tail. □
+
+After each meeting one layer splits the pair to gap one. By independence of future layers and the strong Markov property, the delay to meeting number $m$ has law
+
+    (m-1)+\tau_{h+m-1}.
+
+Indeed a walk from $h+m-1$ must independently descend $m-1$ additional levels. Thus every fixed pair meets infinitely often in the potential routing, simultaneously for all countably many pairs almost surely. Even the mean delay to a second meeting diverges.
+
+Theorem 5. In one late quantum snapshot take all $W_j,S_j$ with $0\le j<K$. Every pair has met at least $m$ times with probability tending to one if
+
+    K^2(K+m)=o(\sqrt T).
+
+Proof. At layer $K$ all have entered with gap at most $K$. Use only the next $\lfloor T/2\rfloor$ layers, contained in the served square with exponentially high probability. The maximum centered binomial mass is $O(T^{-1/2})$. Apply the formula and a union bound. For example $K=m=\lfloor T^{1/7}\rfloor$ works. No optimal exponent is asserted. □
+
+§ 9   SERVICE   /   How much past survives?
+
+An observer can use its own service count as a clock. Reading that count requires access to its route. A finite register alone could never display arbitrarily many distinct ages.
+
+Counting the two archives
+
+Use blank versus filled receipt slots as a local reading of completion. This means a filled receipt of value zero has its own physical state. Such slots are part of the supplied stock. Let $A_L$ consist of the shape, both incoming correction sides at each completed site and its left parity word. On a released tile the third digit is known to be zero. Define $A_R$ similarly. These variables exclude unrelated tile labels and unused stock.
+
+Let $b(I)$ count occupied sites on the axes, counting the origin once. Given $I$, the correction bits contain $2N-b(I)$ independent fair bits. Given the corrections, a site with $d=0$ contributes no further uncertainty. At $d=1$ either side has six symbols with multiplicities $1,1,1,1,2,2$ out of eight. The entropy is $5/2$ bits. Jointly the two words give all three bits. Hence
+
+    \begin{aligned} H(A_L)=H(A_R)&=H(I)+\tfrac{13}4T^2-\E b(I),\\ H(A_L,A_R)&=H(I)+\tfrac72 T^2-\E b(I),\\ I(A_L:A_R)&=H(I)+3T^2-\E b(I). \end{aligned}
+
+Here $H(I)=O(T+\log(2+T))$ by the partition count $p(n)\le e^{C\sqrt n}$ and the geometric entropy bound at fixed mean for $N$. The expected axis length is $O(1+T)$ by the row bound on page 14.
+
+The two archives share about three bits per completed event under this ensemble. Their correlation rules out treating them as independent statistical trials. These are Shannon entropies of chosen readouts. Global unitary entropy is conserved. No heat current follows from the count.
+
+§ 10   ORIENTATION   /   The moving edge as a chain of particles
+
+For a history with row lengths $\lambda_1\ge\lambda_2\ge\cdots$ put particles at the distinct integers $x_k=\lambda_k-k$. The empty history fills $x<0$. Adding cell $(i,j)$ moves the particle of row $j+1$ from $c-1$ to $c$, where $c=i-j$. The move is possible precisely if the new site is vacant. Thus the boundary evolution is the free fermion lift of
+
+    h=\sum_{x\in\mathbb Z}(\ket{x+1}\bra x+\ket x\bra{x+1}).
+
+This is a change of representation. No physical particle chain has been installed. In an $L$ by $L$ square the map is a bijection to $L$ particles on $[-L,L-1]$. Adjacent hops have positive sign in the ordered wedge basis. The finite chains converge at fixed time by convergence on the finite-history core and essential self-adjointness. Local one-particle kernels converge by the power series for bounded $h$.
+
+Two formulas used below
+
+Write $P$ for the initial negative half-line projection and $C_s=e^{-ish}Pe^{ish}$. In finite volume the time-evolved orbitals form a matrix $F$ of orthonormal columns with $C_s=FF^\dagger$. For a one-particle observable $a$ and its sum over particles $\mathrm d\Gamma(a)$, the wedge inner product gives
+
+    \E_s e^{z\mathrm d\Gamma(a)} =\det(F^\dagger e^{za}F) =\det[1+C_s(e^{za}-1)] .
+
+For a finite set of sites this uses only the restricted kernel. For a number measurement in that set it factors into Bernoulli generating functions, one per eigenvalue of the compression. The result extends to a half-line with finite expected count by monotone truncation. The number on $x\ge0$ is exactly $B$, the square side. For fixed $s$ its mean is finite by the rapidly decaying hopping tails.
+
+§ 11   ORIENTATION   /   Where the sign of time survives
+
+At one physical star define $j_p=i(V_p^\dagger-V_p)$. Its possible readings are $-1,0,1$. On the component, summing over sites with $i-j=c$ gives the lift of
+
+    a_c=i(\ket{c-1}\bra c-\ket c\bra{c-1}).
+
+It is the instantaneous current into $[c,\infty)$ per unit of $s$. The sum over all diagonals has mean $2s$, the derivative of the mean work. At opposite times all configuration probabilities coincide, yet currents change sign.
+
+Lemma 6. Uniformly on compact intervals of $c/T$ inside $(-2,2)$, at positive time
+
+    \E_T j_{c}^{\rm sum}=\frac{\sqrt{4-(c/T)^2}}{\pi}+o(1).
+
+Proof. Put $b_n=J_n(2T)$, with $J_n$ the Bessel function. Fourier transformation gives propagator $(-i)^{x-y}b_{x-y}$. Summing occupied orbitals and using the Bessel recurrence gives the exact current
+
+    2\sum_{n\ge c} b_n b_{n+1} =\sum_{n\ge c}(n/T)b_n^2-b_c b_{c-1}.
+
+The probability masses $b_n^2$ at $n/T$ have characteristic function $J_0(4T\sin(k/(2T)))$ by Fourier orthogonality. They converge to the arcsine density $1/(\pi\sqrt{4-x^2})$ on $(-2,2)$. The second moment is $2$, so the first moments are uniformly integrable. The limiting law is continuous, hence maximal atoms vanish and truncated first moments converge uniformly by splitting at zero and using monotonicity. Integration gives the formula. □
+
+At $c=0$ integrate the current to obtain $\E B/T\to 2/\pi$. The Bernoulli product from page 11 gives exponential tails for fixed fractional deviations by Chernoff's bound. This proves Theorem 4.
+
+§ 12   ORIENTATION   /   Many separate readers can agree
+
+Choose $L$ distinct even diagonals with $|c|\le T$. Their physical stars are disjoint. Measure the local currents and add the results to get $X$. Count a tie as failure.
+
+Theorem 7. For sufficiently large $T$, $\Prb_s(\sg(s) X\le0)\le e^{-L/20}$. In particular $\Theta(T/\log T)$ disjoint groups can all report the same correct orientation with probability tending to one.
+
+Proof. At $s=T$ write $a=\sum a_c$. Then $\|a\|=1$, $\Tr a^2=2L$, and $\E X\ge L/2$ by Lemma 6. For $\theta>0$ the determinant formula, $\log y\le y-1$ on positive eigenvalues of the orbital compression, and Taylor's inequality imply
+
+    \log\E e^{-\theta X}\le\Tr C_T(e^{-\theta a}-1) \le-\theta L/2+\theta^2 e^\theta L .
+
+Use $\theta=1/5$ and Markov's inequality. Complex conjugation gives the other sign. Take $L=\lceil60\ln T\rceil$ per group and use the union bound. There is no assumption of independent outcomes. □
+
+At $T=100$ the curves use the Bessel formula. Histograms use 610 sites and $c=-16,-14,\ldots,14$. The positive-time probability of a tie or wrong sign is about $0.0006701$. These are coherent current measurements. Reading the entire configuration first destroys this signal.
+
+§ 13   ORIENTATION   /   How local are the readers?
+
+Finding the active stars
+
+The diagonal sum on page 13 is a sum of commuting local measurements. In each configuration there is at most one flippable star on a given diagonal, by the exclusion representation. The completion slots at odd stars commute with all even-star currents. Reading those slots first locates possible even moves. The parents must be complete and both children incomplete. These tests leave at most one candidate on each even diagonal. They require no advance specification of a reading time.
+
+To restrict to a finite device, measure within a box of side $\lceil4T\rceil+2$. The omitted terms vanish except on the tail where width or height exceeds $4T$. Indeed, given area $n$, the Robinson--Schensted correspondence gives the shape of a uniform permutation. The probability of a row of length at least $l$ is at most $\binom nl/l!$ by counting increasing subsequences. Averaging over $n$ gives $T^{2l}/(l!)^2\le(eT/l)^{2l}$. Apply transposition for height. The error for omitting any active terms is exponentially small since all the local currents commute within the chosen parity and their squared supports are diagonal.
+
+What cannot read the sign
+
+For any fixed finite physical region, choose a square containing all contributing sites and their neighbors. When it is served, the region has a fixed basis state for the chosen input data, independent of the rest of the history. Its reduced state is within trace distance $\sqrt{\epsilon}$ of that basis state if the failure probability is $\epsilon$. By convexity and Theorem 4 the two time signs become exponentially indistinguishable there.
+
+In the equal mixture of the two signs, the chance of agreement still tends to one. The comparison of two signs is even under time reversal. Each signed reading requires a phase convention and a measurement of an imaginary observable. A real, diagonal archive cannot do this. The construction does not automate those measurements or their aggregation.
+
+§ 14   FEEDBACK   /   Can an old fault set the rate?
+
+The uniform grid has a serious limitation. Repair outcomes change the participants' futures, yet the distribution of completed shapes ignores the damage. Here is a controlled way to break that independence.
+
+Let the first fault comparison choose a response $g\in\{g_0,g_1\}$, $0<g_0,g_1\le1$. Give every event on the main diagonal amplitude $gJ$ and keep all other amplitudes $J$. The origin uses its incoming comparison to set the amplitude of its own transition. The rule works on all initial classical sectors at once.
+
+A local implementation
+
+Send the comparison bit with both outgoing claims. An interior contact requires consistency of the inherited bits. For the axis contacts use the bit from the one internal predecessor. Retain inputs in receipts for the inverse. No external parameter changes as the state evolves.
+
+A three-valued tag on those same claims suffices to recognize the diagonal. At the origin set it to zero. On the positive horizontal and vertical axes set it to $+1$ and $-1$ respectively. At an interior event set it to $+1$ if the western tag is nonnegative, $-1$ if the southern tag is nonpositive, and zero otherwise. Induction gives $\sg(i-j)$. Blank boundary ports have distinguishable external types in this version. All tags fit in fixed local memory.
+
+What the comparison changes
+
+In the particle representation all modified transitions cross one bond, from $-1$ to $0$. Thus this is a line with one weak hopping. A response chosen by a failed answer at the source changes the long-run growth of the square and the age of every fixed participant. Equal-strength contacts are recovered at $g=1$.
+
+This modification transmits one inherited trait. It does not solve the problem of an arbitrary rate determined independently at every repair. In particular the constant commutator of page 6 need no longer hold.
+
+§ 15   FEEDBACK   /   An exact speed for inherited damage
+
+Theorem 8. For $0<g<1$, in probability $B/T\to v(g)$ and $L_p/T\to2v(g)$ for every fixed participant, where
+
+    v(g)=\frac1{2\pi}\int_{-2}^{2} \frac{g^2(4-E^2)}{(1+g^2)^2-g^2E^2}\dd E>0 .
+
+Proof. Fold the two half-lines about the modified bond. In symmetric and antisymmetric coordinates the half-line hopping matrices $h_\pm$ have endpoint potentials $\pm g$. The initial one-particle projection has all four parity blocks equal to $1/2$ times the identity. Write $a_\pm(u)=\bra0 e^{-iuh_\pm}\ket0$ and $A(u)=\bra0 e^{-iuh_+}e^{iuh_-}\ket0$. Direct differentiation and the bond current give
+
+    A'=-2ig a_+\overline{a_-},\qquad \frac{d}{du}\E B=-g \mathrm{Im} A(u).
+
+For the unperturbed half-line the endpoint resolvent obeys $m=1/(z-m)$ with $m\sim1/z$. The perturbed ones are $m/(1\mp gm)$. Their spectral densities, at $E=2\cos k$ for $0<k<\pi$, are
+
+    \rho_\pm(E)=\frac{\sin k}{\pi(1+g^2\mp2g\cos k)}.
+
+There are no poles outside the band for $g<1$ since $|m|\le1$ there. These densities are square integrable. Using $A(0)=1$ and Fourier Plancherel, the limiting current is $2\pi g^2\int\rho_+\rho_-\dd E$, the displayed formula. Integrate and apply the Bernoulli bound as on page 12. Conditional on the first comparison, later turns are still fair, so the path argument on page 7 applies. □
+
+At $g=1$ use Lemma 6 directly. At $g=0$ the first event cannot occur. For $g=1/2$ the speed is approximately $0.3218905$, about half the homogeneous value $0.6366198$.
+
+§ 16   FEEDBACK   /   A small cost that stops the clock
+
+Consider a different perturbation of the uniform model. Make a completed receipt cost an extra energy $\Delta$ per event. Completion is locally readable, so $\Delta N$ is a sum of bounded on-site terms. Every original transition is still present.
+
+    H_\Delta=J(U+D)+\Delta N.
+
+Proposition 9. For $\Delta\ne0$ the area is Poisson with mean
+
+    \mu(t)=\left(\frac{2J}{\Delta}\right)^2 \sin^2\!\left(\frac{\Delta t}{2\hbar}\right).
+
+Proof. In the basis $U^n\Omega/\sqrt{n!}$ the problem is a driven harmonic oscillator. Substitute the normalized coefficients $e^{-|\alpha|^2/2}\alpha^n/\sqrt{n!}$ times a common phase. Matching terms proportional to $n$ gives $i\hbar\dot\alpha=J+\Delta\alpha$, $\alpha(0)=0$. The constant term fixes only the phase. Thus $\alpha=J(e^{-i\Delta t/\hbar}-1)/\Delta$. □
+
+Left, the leading number of services per old participant for different hopping strengths. Right, mean completed work under a uniform energy gap. The zero-gap parabola continues above the chart. These are separate perturbations.
+
+Every $2\pi\hbar/|\Delta|$ the source returns with certainty. Time independence, bounded terms, continued availability of work and infinitely many sites therefore do not guarantee sustained growth. An energy penalty without a compensating mechanism can undo every record.
+
+§ 17   GEOMETRY   /   How much geometry does a clock require?
+
+Start over with no coordinates. Use an infinite partial order of events with a single minimum, finite pasts and bounded cover degree. States are finite downward-closed sets. Each legal move has the same real positive amplitude and the inverse amplitude. There are no diagonal terms. As before $U$ adds and $D$ removes.
+
+Duration test. Given the number of completed events, learning which ones are complete must supply no further information about $T$ in some interval immediately above zero. Equivalently all ratios of probabilities within a rank are constant there. This is a statistical sufficiency requirement. It does not specify a clock distribution.
+
+    G(I)=\#\{\text{available additions}\}-\#\{\text{available removals}\}.
+
+Theorem 10. The duration test holds if and only if $G$ is constant within each rank.
+
+Proof. The diamond cancellation gives $[D,U]=\mathrm{diag}(G)$. Set $v_n=U^n\Omega$. If $G=c_j$ on each rank $j<n$, then $DU^k\Omega=(\sum_{j<k}c_j)v_{k-1}$ for $k\le n$. The amplitude at rank $n$ starts with $(-is)^n v_n/n!$. Apart from its Taylor factor, the next coefficient, containing one deletion, is
+
+    \sum_{k=1}^{n+1} U^{n+1-k}D U^k\Omega =C_n v_n+\mathrm{diag}(G)v_n .
+
+The last summand on the left contributes the only possibly nonconstant multiple. Since all entries of $v_n$ are positive, the ratio for histories $I,K$ of that rank equals
+
+    \left(\frac{f^I}{f^K}\right)^2 \left[1-\frac{2(G(I)-G(K))T^2}{(n+1)(n+2)}+O(T^4)\right].
+
+This proves necessity by induction. Conversely the span of the $v_n$ is invariant under both moves. The convergent series near zero lies in its closure and has only one direction per rank. □
+
+§ 18   GEOMETRY   /   A conditional derivation of the quadrant
+
+Theorem 11. Suppose each event has at most two immediate consumers. The root releases two, $x,y$. Work can continue to arbitrary size while $x$ is withheld, and there is a possible event above both $x,y$. Under the duration test the order is the coordinatewise quadrant, up to relabeling.
+
+Proof. Write $b(I)$ for the number of events whose strict past is exactly $I$, and $R(I)$ for its maximal elements. Counting all events whose strict past is contained in $I$ gives
+
+    b(I)=n+|R(I)|+c_n-\sum_{K\subsetneq I,\ K\ {\rm ideal}} b(K).
+
+The smaller strict pasts already determine which ideals of size $n$ exist. Thus, compared to a candidate agreeing through the earlier stages, $b(I)$ can differ only by the same integer at every ideal of size $n$.
+
+Here $c_0=c_1=1$. At rank two $b(\{\mathrm{root},x\})=b(\{\mathrm{root},y\})=c_2$. The withholding assumption and the two slots give $c_2=1$ or $2$.
+
+If it is one, compare with the quadrant. At size three the joint ideal already uses the last slot of each child in the candidate. A positive discrepancy is impossible. A negative one gives $c_3\le0$. Yet on the straight arm through $y$ there must still be $x$ and another available move, since the unique size-three ideal omitting $x$ can grow. Hence $c_3\ge1$. At size $n\ge4$ take the root, $x$ and a straight arm of length $n-2$ starting at $y$. No new event can have this strict past since $x$ is maximal and both its slots are used by earlier stages. This fixes the discrepancy at zero at every rank.
+
+If $c_2=2$, compare with a root followed by two disjoint quadrants. Both slots of $x$ are used already. The same witness works starting at size three and forces the split order, contrary to a common future. □
+
+§ 19   GEOMETRY   /   The cost of breaking the condition
+
+The quadrant has intrinsic graph distance $|\Delta i|+|\Delta j|$. Set $r=i+j$ and $\xi=i-j$. Then prerequisites are characterized by
+
+    p\le q \Longleftrightarrow r_q-r_p\ge|\xi_q-\xi_p|.
+
+Exchanging the two initial children reverses $\xi$. These are integer order coordinates with a parity constraint. The result selects a causal order of service events. It does not reconstruct a background metric of the universe.
+
+A single extra task
+
+Insert one new event between the root and the first horizontal neighbor, leaving all other cover relations as induced by that subdivision. This still permits indefinite work on the other arm and a common consequence. At rank three the two straight histories have one legal order each and $G=1$. The fork has two orders and $G=0$. Its probability relative to either straight history becomes
+
+    4(1+T^2/10+O(T^4)).
+
+Even at equal work, the pattern now tells time. At the first nonconstant rank $n$ the extra Fisher information contributed by that rank is, to leading order,
+
+    \frac{16\|v_n\|^2\operatorname{Var}_{(f^I)^2}(G)} {((n+2)!)^2} T^{2n+2}.
+
+This follows by differentiating the normalized conditional probabilities on page 18 and weighting by the rank probability. The variance uses normalized weights. Here it is $2/9$, giving $T^8/675$.
+
+A second route to the same constraint
+
+The supplement Rigidity.md compares actual work with the spread determined by the source return amplitude via Gram--Schmidt. Saturating that bound forces the same rank condition. It also gives a local tolerance theorem for unequal amplitudes. These are additional physical criteria. Viability by itself imposes neither optimality nor sufficiency.
+
+§ 20   CHANGING THE GRAPH   /   When a repair creates new possible work
+
+Changing the partners in a fixed set of encounters leaves open a stronger challenge. Can the repair change which encounters can ever occur?
+
+Here is a second model. It uses a standing line of relay obligations. At each relay a high parity word releases a ready tile to found a whole quadrant of dependent work. An unlaunched quadrant has no dynamics. The founding tile is the first client. The relay also passes on its own standing obligation. The incidence pattern now depends on actual evidence.
+
+Each allowed move and its adjoint enter a single static Hamiltonian for this model. No sweep or queue services the quadrants. The standing line does introduce a serial dependency. This example addresses a different part of the problem from the symmetric grid.
+
+Two supply rules
+
+With high-only launch, the independent marks have probability $1/4$. Almost surely every fixed relay has a launch at finite distance ahead of it. There need be no uniform gap bound.
+
+Alternatively permit one deferral. After a missed launch the next relay must found a quadrant, using a reserve tile if needed. Gaps are then one with probability $1/4$ and two otherwise. The launch density is $4/7$. This deadline and reserve are supplied. For launch marks $m_i$ the number of eligible sites within graph distance $R$ is
+
+    (R+1)+\sum_{i=0}^{R-1}m_i\binom{R-i+1}{2} \sim \frac{2}{21}R^3 .
+
+The renewal law and partial summation give the limit. A possible substrate in three dimensions is supplied. The activated graph varies, and even the fourth moment of the source energy in units of $J$ changes from $2$ to $3$ if the first relay founds a quadrant.
+
+§ 21   CHANGING THE GRAPH   /   Why a new population can help its founder
+
+Theorem 12, proved in Branches.md. If every relay has a descendant launch at finite distance, each fixed finite list of eligible jobs is served simultaneously with probability tending to one. Uniformly bounded distances give an exponentially reliable region of radius $aT$ for some $a>0$. On the relay line with one deferral, total completed work is $\Theta(T^3)$ both in expectation and with high probability.
+
+The spectral argument
+
+Before a relay acts, all its descendants wait. Afterwards the subsystem rooted at its child and any newly launched quadrant act in separate factors. Let $B$ now denote the sum of those generators, $o$ their common waiting state, and $\Omega$ the parent waiting state. The two sectors give the exact dimensionless block matrix and resolvent
+
+    H_v=\begin{pmatrix}0&\bra o\\\ket o&B\end{pmatrix},\qquad \bra\Omega(z-H_v)^{-1}\ket\Omega= \frac1{z-\bra o(z-B)^{-1}\ket o}.
+
+A quadrant has Gaussian source spectral law. A founder therefore sees a Gaussian convolution of the other child's spectral law, strictly positive on the whole real line. The denominator stays away from zero on compact real intervals. The supplement controls its analytic continuation and propagates exponential decay of the waiting amplitude back through each finite gap.
+
+If $a_v(s)$ is that amplitude, the descendant component is exactly
+
+    -i\int_0^T a_v(s)e^{-i(T-s)B}o\dd s .
+
+Integrability passes service to every fixed descendant. A uniform bound controls the growing region. This argument retains interference between all release times. No bath, repeated observation or stochastic choice of release time has been inserted.
+
+A finite truncation recurs. The ability of the descendants to keep accepting work is a physical resource in this mechanism.
+
+§ 22   LOCALITY   /   Readers the size of a small patch
+
+An entire diagonal is long. A sharper result confines all the needed measurements to patches of logarithmic diameter.
+
+Let $H_c$ be the number of completed cells on diagonal $c$. In the chain it is the particle count on $[c,\infty)$ minus its initial count. For $|c|\le T+2$,
+
+    \operatorname{Var} H_c\le C\log(2+T).
+
+Proof. As $C_s$ is a projection, the variance is $\sum_{x<c\le y}|C_s(x,y)|^2$. At positive time the kernel, up to phases, is $\sum_{k\ge1} b_{x+k}b_{y+k}$ with $b$ from page 12. Telescope the Bessel recurrence to obtain for $x\ne y$
+
+    |C_s(x,y)|=\frac{T}{|x-y|} |b_x b_{y+1}-b_{x+1}b_y|.
+
+At separations greater than $T/3$, the sum of squares is bounded by a constant since $\sum b_n^2=1$. At smaller separations all indices are in $[-1.5T,1.5T]$ for large $T$. The Fourier integral for $b_n$ has two uniformly nondegenerate stationary points there, giving $|b_n|=O(T^{-1/2})$ by stationary phase. For distance $d$ at most $d$ pairs straddle the cut. Summing $O(d/d^2)$ proves the claim. □
+
+The Bernoulli formula and Bernstein's inequality now put every such height within $C'\log T$ of its mean with high probability, simultaneously, by a union bound. Adjacent heights differ by at most one. On diagonal $c$ only the last completed or first missing cell can flip. A block of $O(\log T)$ adjacent even diagonals can therefore read the required current in a patch of diameter $O(\log T)$ about its mean boundary. Use a small guard gap between blocks for disjoint patches. The error for missing an active star tends to zero even after summing over the blocks.
+
+§ 23   LOCALITY   /   Locating the readers without a timer
+
+The previous patch statement allows a designer to predict the mean boundary at time $T$. Alternatively the unfinished work itself gives a scale. Measure the completion slots on odd stars as on page 14. Let $M=H_1$ be the count on diagonal one. Since $|H_1-B|\le1$, with probability tending to one
+
+    T/2<M<3T/4 .
+
+Use even diagonals with $|c|\le M$, grouped in consecutive blocks of $\lceil100\ln(2+M)\rceil$ even diagonals, discarding the last incomplete block. Odd neighbors locate the possible measurement on each chosen diagonal. Along a given group, the actual staircase moves by at most one cell in either coordinate per diagonal. Only the vicinity of that staircase needs current measurements.
+
+Corollary 13. The probability that any full group misreads the sign or ties tends to zero, with $\Theta(T/\log T)$ groups and no $T$ in the rule.
+
+Proof. The odd observations commute with the entire even test. Consider the joint experiment measuring all even currents and subsequently using only those selected. For a fixed candidate value $m$ of $M$ in the interval, Theorem 7 bounds the unconditional error for each candidate block by $(2+m)^{-5}$. Sum over $O(T)$ possible values and $O(T)$ blocks per value. The bad-scale event costs $o(1)$. This avoids conditioning the determinant formula on a correlated outcome. □
+
+Scope of this protocol. Reading $M$ and distributing a grouping rule are external operations on a snapshot. No such operations drive the dynamics. The fixed-patch version avoids coordination at readout if detectors can be located in advance. Neither theorem constructs the detectors from the obligations alone.
+
+§ 24   COMPARISON   /   An orientation with no preferred sign
+
+Take $m$ disjoint blocks of $L$ even diagonals as on page 13. Write $P_k^+$ and $P_k^-$ for the strictly positive and negative spectral projections of the summed current on block $k$. Reject a zero outcome. The following effect asks only for agreement
+
+    Q=\prod_{k=1}^m P_k^+ + \prod_{k=1}^m P_k^- .
+
+Since conjugation exchanges the products, $Q$ is a real projector. Equivalently compare neighboring pairs with the real projectors $P_k^+P_{k+1}^+ + P_k^-P_{k+1}^-$. Their product is $Q$ for $m\ge2$. The comparisons commute.
+
+Theorem 14. In the equal mixture of the two time signs, $\mathbb{P}(Q)\ge 1-me^{-L/20}$. Two controls obey $\mathbb{P}(Q)\le2^{1-m}$.
+
+Control A. Replace the joint state on the blocks by the tensor product of its reductions. This preserves the complete state of every individual block. Each marginal is real, so its two sign probabilities are equal and at most $1/2$. Independence gives the bound.
+
+Control B. Delete off-diagonal entries in the full physical configuration basis. This preserves the entire classical history distribution, including every correlation among the records. Conditional on any basis configuration, the disjoint blocks are in a product of real states. Apply the same bound and average. In fact the bound holds for every mixture of products of real block states. The positive claim is the union bound of Theorem 7. □
+
+The agreement test distinguishes a property of the live state that even an exact classical copy of the entire history misses. This is a witness against those two controls. Other coherent preparations can pass, so the test does not authenticate a unique beginning.
+
+§ 25   COMPARISON   /   What two patches actually see
+
+Use a finite chain with 305 filled sites on the left and 305 empty sites on the right at $T=96$. One group reads the even diagonals $-2L$ through $-2$. The other reads $0$ through $2L-2$. Positive and negative times are mixed equally. The values below are numerical single-snapshot probabilities of strict nonzero agreement.
+
+Diagonals each | Shared state | Product of reductions
+
+1 | 0.497629 | 0.246292
+
+2 | 0.678499 | 0.363625
+
+4 | 0.859535 | 0.446243
+
+8 | 0.972634 | 0.490274
+
+16 | 0.998938 | 0.499641
+
+With $a,b$ denoting the two one-particle current matrices, evaluate the page 11 determinant for $i(\theta a+\phi b)$. Each outcome is an integer between $-L$ and $L$. The two-dimensional Fourier transform on a $(2L+1)$ by $(2L+1)$ grid therefore gives the full distribution without binning. The offline experiment Current_Agreement.html displays these tables and both time signs.
+
+Can a physical pointer retain that comparison?
+
+For a finite block pair let $Q_{12}$ be the real agreement projector. A ready two-state pointer and a real coupling $\gamma Q_{12}\otimes X$ for duration $\pi\hbar/(2\gamma)$ reversibly write the result, where $X$ exchanges the pointer states. This is a separate readout experiment. On a purification of an input passing with probability $1-\epsilon$, the overlap magnitude with undisturbed input and flipped pointer is $1-\epsilon$. The trace distance is at most $\sqrt{2\epsilon}$.
+
+This bound concerns a single coherent test of an almost certain relation. The ready pointer, collection of a block, isolation and duration of the coupling are explicit. Adding such a term permanently to the original Hamiltonian changes the transport calculation.
+
+§ 26   LIMITS   /   What is still supplied?
+
+A substrate
+
+On $n$ identical tensor factors, define the possible interaction graph by joining two sites whenever a joint term of the canonical traceless-support expansion acts on both. If the generator is invariant under all site permutations this graph is empty or complete, by transitivity on pairs. Thus a fixed, bounded-degree, nontrivial possible interaction graph cannot be obtained from that symmetry alone as $n$ grows. Dynamical adjacency, relational subsystems and sectors with symmetry breaking are other possibilities. The argument concerns the fixed support graph only.
+
+A state
+
+The initial condition has no internal work completed, supplied broken claims on the axes, ready stock, blank receipts and a localized first encounter. It is highly structured even with random individual labels. The identity state in every finite volume is stationary. Equal microscopic weight cannot by itself make these histories typical. Infinite resources keep the service front supplied. A finite closed machine returns arbitrarily near its initial state.
+
+A convention for comparison
+
+For complex conjugation $K$ in the physical basis, $KHK=H$ and $K\rho_0K=\rho_0$, so $\rho(-t)=K\rho(t)K$. Any measurement with real effects has identical probabilities at both times. Current signs are exchanged by $K$. Their agreement is preserved. None of these facts selects a global positive time. The preserved answer pairs are classical. They have a common damage alphabet and the two tracks share one source.
+
+A useful distinction for the program is between an orientation relative to ongoing change and an orientation authenticated by old records. The first is redundantly accessible here. The second is impossible from this preparation using configuration data alone. The model establishes no general second law or universal heat production.
+
+§ 27   DOCUMENTATION   /   Sources, checks and the open problem
+
+Where established mathematics enters
+
+The walk. D. Gosset, B. M. Terhal and A. Vershynina, Universal adiabatic quantum computation via the space-time circuit-to-Hamiltonian construction, equation (7) and supplement. The Young lattice solution and area law are prior work. For the discrete Bessel kernel see A. Borodin, A. Okounkov and G. Olshanski, Asymptotics of Plancherel measures for symmetric groups.
+
+Geometry. R. P. Stanley, Differential Posets, Proposition 5.5, gives the classical distributive differential-lattice classification. Pages 18–19 include the argument from a statistical requirement, without assuming a constant commutator.
+
+Transport. For domain-wall dynamics see Exact large deviation function of spin current for the one dimensional XX spin chain with domain wall initial condition. See also Full counting statistics for noninteracting fermions and Domain wall melting across a defect. The latter uses a different defect. We compute the simple hopping modification explicitly.
+
+Proof status
+
+Cursorless.lean checks finite coding, reversal, routing, independent decoding and discrete walk identities. The Hamiltonian, statistical classification, large-system estimates and spectral arguments are written proofs for independent review. The computational suite includes all $2^{21}$ local inputs, route checks, finite many-body amplitudes, diagram enumeration and browser tests. No priority claim is made.
+
+The next obstruction
+
+Can the same interaction use relative current signs to leave durable, independently accessible evidence of agreement, while retaining coherent propagation? The sign comparison is real even when each signed observable is imaginary. Local versions would have to preserve interference around every pair of interchangeable encounters, or replace the solvable walk by a different one.

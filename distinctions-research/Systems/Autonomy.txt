@@ -1,0 +1,873 @@
+[[page 1]]
+DISTINCTIONS           / AUTONOMY                                          WORKING PAPER / DEC 2026
+
+01    THE RESULT
+
+The bit that keeps the sensor alive
+A theory of what a system has to remember about its own machinery to keep
+using information from the world.
+Imagine a machine with two intake ports. At each encounter one port delivers a unit of energy
+and the other costs one. A signal identifies the good port, but a coupling inside the machine can
+invert the signal. The coupling tends to stay the way it was. Nobody tells the machine whether
+the wires are crossed.
+Let a successful encounter replenish the reserve. Let a failure drain the reserve and flip one
+internal switch. That is the entire learning rule. The machine never sees the hidden wiring.
+After one encounter the switch records exactly how the sensor was wired when it fired.
+
+  What one switch buys. Start full with capacity 12. Let the wiring persist with probability
+  3/4 after either outcome. Even the best randomized rule based on the current reserve and
+  signal lasts only 443 encounters on average. With one extra bit the optimum is 1,594,295.
+  These are exact means. Every finite machine in this comparison eventually dies.
+
+                   Mean lifetime / log scale
+        10 M
+                                                 One extra bit
+     100,000
+
+       1,000
+                                                                            Reserve only
+          10
+               1                  4                     8                       12                      16
+                                                    Reserve capacity
+
+The harder result concerns what counts as memory. If a loss changes the future persistence of
+the sensor, the apparatus itself can make lifetime exponential without an extra register. We
+derive a way to separate these effects. Then we feed the timing of repairs in one machine into
+the coupling of another.
+Research status. Proposed mathematical results for stated finite models, with computational cross-checks. The
+related literature predates many of the underlying ideas. No priority claim or formal certification. The archive
+includes three longer proofs and a reproducible lab.
+
+SELF-CALIBRATION            /   THEORY AND TESTS                                                              1
+
+[[page 2]]
+DISTINCTIONS       / AUTONOMY                                        WORKING PAPER / DEC 2026
+
+02   ONE INTERACTION LAW
+
+What actually changes on contact?
+Let B ≥ 1 be an integer. Just before encounter t, the reserve is i ∈ {1, . . . , B} and the hidden
+polarity is Ct ∈ {−1, 1}. Initially i = B, C1 is fair and every controller state is independent of
+it. The good port Xt is a fresh fair sign. The machine sees Yt = Ct Xt . It sends its intake to
+port At Yt , with correction sign At = ±1. The physical result is
+
+                           Rt = Xt At Yt = At Ct ,     i′ = min(B, i + Rt ).
+
+Reaching zero destroys the machine. The encounter count τ includes that last loss. The con-
+troller can update from its own state, its signal, its action and the reserve change. At full
+capacity a stay means a gain. Even the update needs no extra correctness label.
+The same encounter changes the wiring. Let Ht include the history through the result. Draw a
+fresh multiplier Jt with the indicated mean,
+                                                              
+                                                              l Rt = +1,
+                           Ct+1 = Ct Jt ,     E[Jt | Ht ] =
+                                                              m Rt = −1.
+
+Throughout the main proofs 0 ≤ l, m ≤ 1/2. Each persistence probability is (1 + mean)/2. The
+controller cannot see Jt . The two means can differ.
+
+What memory means here
+A reserve-only controller has one live response state per level. It may randomize freshly. At a split
+level it may retain several states for the same amount of resource. A single switch everywhere
+gives two states per level. The update law is homogeneous. A clock, a recorded arrival direction,
+or correlated random choices across encounters would themselves supply memory.
+Because Yt is fair even conditional on Ct and all earlier history, averaging it out leaves a ran-
+domized correction rule with the same joint law for the polarity, actions, reserve and internal
+state. We will work with that law.
+
+  Inputs. The ports, a temporal ordering, the controller class, the joint update, a finite
+  store and an absorbing failure boundary are given. Reserve units count resources. Their
+  conversion to joules would need a further model. The switch updates internally. The laws
+  and the supply of encounters persist by assumption.
+
+SELF-CALIBRATION       /    THEORY AND TESTS                                                       2
+
+[[page 3]]
+DISTINCTIONS         / AUTONOMY                                             WORKING PAPER / DEC 2026
+
+03    THEOREM 1
+
+How a loss becomes a measurement
+Set l = m = λ and κ = (1 + λ)/(1 − λ). Write T0 for the largest mean lifetime with the reserve
+alone, T1 for the largest with one bit everywhere. Then
+
+                               λ                          ∑
+                                                          B−1
+                                                                             λ                   ∑
+                                                                                                 i
+         T0 = κB 2 + B −          ,         T1 = B + 2          Li + LB −       ,         Li =         κh .
+                              1−λ                         i=1               1−λ                  h=1
+
+At λ = 0 both equal B(B + 1). At λ = 1/2 these reduce to 3B 2 + B − 1 and 3(3B − 1) − 2B − 1.
+The first optimum alternates the correction with the parity of the reserve. It uses the store as
+effectively as this model permits. Pages 4–5 prove its optimality.
+
+Why one bit is already optimal against an unlimited archive
+Act with At = Mt , then write Mt+1 = Mt Rt = Ct . Holding after a gain and toggling after a
+loss accomplish this. No observer with the same interface can predict Ct+1 better than one that
+saw Ct exactly. Each subsequent gain probability is at most p = (1 + λ)/2 given the history.
+Tracking attains p on every history. The first chance is 1/2 for everyone.
+Couple the gains with a common uniform random number each step. The tracking reserve
+dominates any other reserve up to death, so this result holds for every survival deadline as well.
+Each block of B steps has conditional probability at least 4−B of killing any live controller, which
+ensures finite expectations.
+To compute the mean, let Ui be the expected number of gains from level i, including reflected
+gains at B. Put U0 = 0. There is exactly one more loss across each edge than there are gains
+across it. Thus for i < B, Ui = κ(Ui−1 + 1) = Li . At the cap the initial fair attempt reduces UB
+by λ/(1 − λ) from that recursion. Counting all steps gives
+
+                                                        ∑
+                                                        B−1
+                                         Eτ = B + 2           Ui + UB .
+                                                        i=1
+
+Fair comparison at 24 live controller states. A reserve of 24 with no tag gives 1,751 encounters. A reserve of 12
+with two states per level gives 1,594,295. State count is one explicit budget. Neither the volume of a tank nor
+its manufacture is priced by this count.
+
+Three individually uninformative signs
+Start the switch fair. At any live t ≥ 2, even conditional on its reserve, Mt , Xt , Yt are pair-
+wise independent. Indeed R1 = M1 C1 and Rj+1 = Jj are independent of M1 . Thus Mt =
+    ∏
+M1 j<t Rj stays fair given past results, and Mt Yt = Xt Jt−1 . Together the switch and reading
+give I(Xt ; Mt , Yt ) = 1 − h2 (p) bits, about 0.189 at p = 3/4, where h2 is binary entropy in bits.
+Neither alone gives any.
+
+SELF-CALIBRATION          /   THEORY AND TESTS                                                                 3
+
+[[page 4]]
+DISTINCTIONS        / AUTONOMY                                            WORKING PAPER / DEC 2026
+
+04   THE CROSSING IDENTITY
+
+Separate the controller from the wiring
+For each interior edge i ↔ i + 1, 0 ≤ i < B, let Di = Ui + 1 count expected downward crossings.
+Let ui , di count the same expected crossings weighted by the hidden sign Ct on departure. Thus
+u0 = 0 and D0 = 1. Use uB for signed gains at the cap. Write ni = Ui + Di−1 for expected visits
+to level i. At each level take expectation by pooling visits, dividing expected sums by ni . This
+convention weights long lives more heavily.
+
+Two ways of balancing a visit
+Incoming signs change before they are used again. The initial fair sign contributes zero signed
+mass. Hence for 1 ≤ i ≤ B,
+                                                                 
+                                                                 md      i < B,
+                                                                      i
+                            ui − bi = lui−1 − di−1 ,      bi =
+                                                                 luB     i = B.
+
+The special cap term matters since a stay is a gain. Outgoing signs satisfy three identities, with
+expectations at level i,
+
+              Ui − Di−1 = ni Ei [AC],        ui + di−1 = ni Ei [C],     ui − di−1 = ni Ei [A].
+
+Multiply the last two. Subtract their product from ni times the first identity and complete the
+same square on both sides. With L = (1 − lm)−1 put
+
+          Fi = Ui2 − u2i + L(ui − bi )2 ,       Hj = Dj2 − d2j + L(luj − dj )2      (0 ≤ j < B).
+
+  The identity. At every level,
+
+                                      Fi − Hi−1 = n2i Covi (A, C).
+
+  A reserve-only policy has zero covariance at each level, even if the reserve itself predicts the
+  wiring. The leftover covariance measures the usefulness of different responses at the same
+  reserve. It may have either sign.
+
+For 1 ≤ i < B, expansion gives a second useful form,
+
+                    lu2i − 2ui di + md2i
+             Qi =                        ,    Fi = Ui2 + mQi ,        Hi = (Ui + 1)2 + lQi .
+                          1 − lm
+The mismatch of l and m acts between levels. The covariance acts within one.
+
+SELF-CALIBRATION        /    THEORY AND TESTS                                                        4
+
+[[page 5]]
+DISTINCTIONS          / AUTONOMY                                     WORKING PAPER / DEC 2026
+
+05   EXACT OPTIMUM WITHOUT A REGISTER
+
+A machine can remember in its motion
+We prove a stronger result than page 3. Suppose m ≥ l. Among all reserve-only rules the
+deterministic choice A = (−1)i maximizes expected lifetime. It attains
+
+                               (1 − l)Ui−1 + 1 + m                                      1
+        U0 = 0,         Ui =                       (i < B, i ≥ 1),       UB = UB−1 +       .
+                                      1−m                                              1−l
+After a loss, changing the sign is likely to help. After a gain that changes level, it tends to hurt.
+When failures preserve the wiring more strongly, these effects do not cancel.
+
+Proof including randomized policies
+           √
+Let xi =       (1 − lm)Fi . Since Fi = Hi−1 , x21 = 1 − lm + lmd20 ≤ 1. On an interior edge we have
+
+                                                    xi + m
+                                             Ui ≤          .
+                                                    1−m
+Indeed this is immediate for Ui ≤ m/(1−m). Otherwise minimize Fi over |ui | ≤ Ui , |di | ≤ Ui +1.
+At fixed di its minimum is at ui of the same sign and magnitude min{Ui , |di |/l} for l > 0 and
+m > 0. On the first branch the minimum decreases with |di |. On the saturated branch it
+decreases until |di | = Ui /m. Thus the corner |ui | = Ui , |di | = Ui + 1 minimizes. Continuity
+covers zero parameters. Its x2i equals [(1 − m)Ui − m]2 .
+For m > 0,
+                                Hi = (l/m)Fi + (1 − l/m)Ui2 + 2Ui + 1.
+At fixed Fi the right side increases with Ui . Substituting the bound gives xi+1 ≤ 1 + (1 − l)(xi +
+m)/(1 − m). At the cap, x2B ≥ (1 − l)2 UB2 since |uB | ≤ UB and (1 − l)2 ≤ 1 − lm. Alternation
+attains every bound. Its up and down crossings on each edge carry the same pure sign, and
+its initial edge is pure. The displayed recursion follows by substitution or counting arrivals. At
+m = l = 0 all gain probabilities are fair. This proves the claim and page 3.                      □
+
+SELF-CALIBRATION          /    THEORY AND TESTS                                                    5
+
+[[page 6]]
+DISTINCTIONS      / AUTONOMY                                               WORKING PAPER / DEC 2026
+
+06   THEOREM 2
+
+A single formula for the two effects
+Consider any permitted controller. Define a response factor si at a site and a feedback factor fi
+at its upper edge. A harmless offset avoids singularities,
+
+                           8 + Fi               8 + Ui2 + lQi
+                  s2i =            ,   fi2 =                  (i < B),           fB = 1.
+                          8 + Hi−1             8 + Ui2 + mQi
+
+Use positive roots. All factors and their reciprocals are bounded by numerical constants. For a
+sequence g write
+                                                      ∑         ∏
+                                                                i
+                                       W (g) =                      gh .
+                                                  1≤j≤i≤B h=j
+
+ Factorization. With gi = si fi , uniformly in the machine, B, and 0 ≤ l, m ≤ 1/2,
+
+                                                      ∑
+                                                      i
+               Eτ ≍ W (g),         log Eτ = max             (log sh + log fh ) + O(log(2B)).
+                                                j≤i
+                                                      h=j
+
+ Here ≍ means upper and lower bounds by fixed positive multiples. These are statistics of
+ the visits under the chosen policy. This identity diagnoses a policy from its own dynamics.
+
+Proof
+Both outcomes have conditional probability between 1/4 and 3/4 given any controller history
+and chosen action. Thus ni ≍ Ui ≍ Di−1 and Ui ≥ 1/4. Since |ui | ≤ Ui , |di | ≤ Ui + 1, the
+quantities 8 + Fi , 8 + Hi−1 and 8 + Ui2 + lQi (when defined) are all comparable to (1 + Ui )2 .
+To see the lower bounds use L ≥ 1. Writing U = Ui , Fi ≥ (U − |bi |)2+ and U 2 + lQi ≥
+U 2 − 2lU (U + 1) + l2 U 2 ≥ U 2 /4 − U . Also Hi−1 ≥ (Di−1 − lUi−1 )2 .
+         √                                    √
+Set Vi = 8 + Hi for 0 ≤ i < B, and VB = 8 + FB + 2UB + 1. Then V0 ≍ 1 and Vi2 − gi2 Vi−1  2
+                                                                                             =
+2Ui + 1. Divide by Vi + gi Vi−1 to obtain Vi = gi Vi−1 + Θ(1). Iteration and summation give W ,
+since each factor is bounded above and below. Bounding the sum by its largest term times the
+number of intervals proves the logarithmic form.                                             □
+
+SELF-CALIBRATION      /     THEORY AND TESTS                                                      6
+
+[[page 7]]
+DISTINCTIONS      / AUTONOMY                                        WORKING PAPER / DEC 2026
+
+07   THEOREM 3
+
+When the apparatus does the remembering
+With one state at every reserve level, si = 1. Let T0 (B; l, m) be the optimum over this class and
+put                      {                }
+                           1+l 1−l                               ∑B
+               r = max           ,          .    T0 (B; l, m) ≍     (B − h + 1)rh .
+                           1+m 1−m                               h=1
+
+Any fixed mismatch l ̸= m makes the optimum exponential. For B|l − m| bounded it is still
+quadratic, with constants depending on that bound.
+
+Proof
+Write a = 1 for l ≥ m, a = −1 otherwise. For an interior edge,
+                                                        l−m
+              Hi − r2 Fi = (1 − r2 )Ui2 + 2Ui + 1 +            (lu2 − 2ui di + md2i ).
+                                                      (1 + am)2 i
+
+For a = 1, the bracket is at most (l + 2 + m)Ui2 + O(Ui + 1). For a = −1, use −2ud ≥ −u2 − d2
+to bound it below by (l − 2 + m)Ui2 − O(Ui + 1). Either bound cancels the quadratic term. With
+Fi = Hi−1 this gives Vi ≤ rVi−1 + O(1), also true at the cap. Summing proves the upper bound.
+For l ≥ m, a constant correction gives Ui = rUi−1 +(1−m)/(1+m) on interior levels by counting
+arrivals. The cap gives UB = ((1 + l)UB−1 + 1)/(1 − l). For m ≥ l, use page 5. Both recursions
+attain the indicated order, uniformly even at r = 1.                                        □
+
+A finite surprise
+For B = 3, l = 3/10, m = 1/10 the best deterministic mean is 2531/189. With correction means
+(1, −x, 1) from bottom to top, direct solution of the six live hidden states gives
+
+                                         74x2 − 1688x + 9207
+                                  Eτ =                       .
+                                          7(2x2 − 20x + 99)
+
+At x = 4/5 this beats every deterministic choice by 2356/398223. The symbolic check enumerates
+all eight choices. The exact finite optimum for general l > m remains open here. The hidden
+state makes a deterministic-policy shortcut unsafe.
+
+SELF-CALIBRATION      /   THEORY AND TESTS                                                      7
+
+[[page 8]]
+DISTINCTIONS       / AUTONOMY                                             WORKING PAPER / DEC 2026
+
+08   THEOREM 4
+
+Where does a physical bit have to exist?
+Return to l = m = λ. Allow as many controller states as desired at a chosen set S of reserve
+levels. Elsewhere allow just one. A visit outside S erases the extra register. The reserve itself
+always survives until death.
+
+  A placement law. Write gi = κ on S, gi = 1 elsewhere. Then
+                                                        ∑
+                                sup Eτ ≍ W (g) =               κ|S∩[j,i]| .
+                                                     1≤j≤i≤B
+
+  Two states at each allowed level suffice for this order. The constants are uniform even as λ
+  goes to zero.
+
+Proof
+Here fi = 1. At a split level the odds of either hidden polarity, given all controller information
+and the action before the result, are at most κ. For action +, compare gain with loss. For action
+−, compare the opposite polarities. Summing over visits,
+
+                    Ui + ui ≤ κ(Di−1 − di−1 ),         Ui − ui ≤ κ(Di−1 + di−1 ).
+
+Multiplication, followed by adding the common nonnegative square on page 4, gives Fi ≤ κ2 Hi−1 .
+Thus si ≤ κ. At unsplit levels si = 1. Apply page 6.
+For the lower bound choose a fair correction at an unsplit level. Whenever the next level is split,
+write At Rt on arrival, regardless of where the machine came from. Use that sign as the next
+correction. Initialize with any fixed sign. Put ci = λ 1{i∈S} . This yields
+
+                                       (1 + ci )(Ui−1 + 1) − ci 1{i=B}
+                                Ui =                                   .
+                                                    1 − ci
+Thus Ui sums the interval products ending at i up to a bounded cap correction, giving the claim.
+□
+
+An implication for complexity
+For fixed λ > 0, a positive asymptotic exponential rate requires a positive fraction of all levels to
+support separate responses. One writable switch supplies those distinctions across B contexts.
+An arbitrarily large archive accessible at only o(B) levels cannot match it. This counts levels
+with retained states, independent of how often they are visited.
+
+SELF-CALIBRATION       /   THEORY AND TESTS                                                        8
+
+[[page 9]]
+DISTINCTIONS        / AUTONOMY                                          WORKING PAPER / DEC 2026
+
+09   DESIGN AND INFORMATION
+
+A bit at the brink or in the middle?
+Fix d = |S|. For κ > 1 the sum W is maximized by d consecutive split levels as close to the
+middle as possible. This optimizes a sharp order bound. The exact finite lifetime has a cap
+correction, and the comparison policy is only one admissible policy.
+
+Proof by counting intervals
+For d ≥ 1 let a0 , . . . , ad count unsplit levels before, between and after the split ones. For intervals
+whose first split is r + 1 and last split is s, there are (ar + 1)(as + 1) endpoint choices. Hence
+                                                  ∑
+                       W = 21 B(B + 1) +               (ar + 1)(as + 1)(κs−r − 1).
+                                             0≤r<s≤d
+
+Think of ar + 1 tokens at position r, one fixed and the others movable. For one movable token,
+its contribution is the sum over all other tokens of κ|r−s| − 1. This is strictly convex in its
+position. Thus every free token in a maximizer sits at an endpoint. The linear terms from the
+fixed tokens are symmetric. The remaining product is largest when the two ends split the free
+tokens as evenly as possible.                                                                □
+
+                   Four split levels out of twelve         W     Mean for page 8 rule
+                   5 through 8                           2,450                    4,464
+                   1 through 4                           1,170                    2,224
+                   9 through 12                          1,170                    1,583
+                   1, 4, 7, 10                             858                    1,528
+                     Here λ = 1/2. Entering a split level immediately permits writing.
+
+From states to actual information
+Let Ii = Ii (A; C) in nats under the
+                                   √ pooled visits at level i. Pinsker’s inequality applied to
+AC ∈ {−1, 1} gives | Covi (A, C)| ≤ 2Ii . By pages 4 and 6,
+                                           (   )                                               
+                                            ∑√                                      √    ∑
+           log Eτ ≤ 2 log B + O(1) + O                Ii ≤ 2 log B + O(1) + O B              Ii  .
+                                              i                                           i
+
+Indeed log si ≤ n2i | Covi (A, C)|/[2(8+Hi−1 )]. This sums across levels with equal weight for each.
+Page 7 shows why the symmetric-wiring assumption matters.
+
+SELF-CALIBRATION        /   THEORY AND TESTS                                                            9
+
+[[page 10]]
+DISTINCTIONS       / AUTONOMY                                       WORKING PAPER / DEC 2026
+
+10   MECHANISM AND PRICE
+
+How much has to survive a write?
+Suppose each update is corrupted by an independent flip of probability ϵ ≤ 1/2. If the machine
+uses its stored correction, the attempted write At Rt is still exactly Ct . Errors do not compound
+in this protocol. A bad write is entirely replaced at the next encounter. The new record’s fidelity
+is a = 1 − 2ϵ.
+With l = m = λ, the next gain is the product of the independent write error sign and Jt . Thus
+the tracked lifetime is exactly T1 (B; λa) from page 3. This proves achievability for the noisy
+apparatus. It does not assert that every possible noisy controller has this optimum.
+
+Matching the information bound
+After the first encounter the stored correction has conditional mean aCt−1 given the old polarity.
+The write error is independent of the arrival level, which is decided before the error is drawn.
+Hence under pooled visits |Ei [A | C]| ≤ a except for the initialization. Choose a fresh fair initial
+sign to include that case. Comparing A to a fair coin yields
+
+                               Ii (A; C) ≤ log 2 − h((1 + a)/2) ≤ a2 ,
+
+where h is binary entropy in nats and the last inequality follows from log x ≤ x − 1. For
+fixed λ > 0 and Ba ≫ log B, the logarithm of mean lifetime is Θ(Ba). Thus the square-root
+dependence on the information budget on page 9 is achievable in order even as the available
+information per level vanishes.
+
+A different way to charge for memory
+If writing consumes a fraction of successful encounters, let each would-be gain independently
+become a net loss with probability w. The write uses the raw polarity result before that expen-
+diture. This is an explicit change of interface. The gain probability after initialization is now
+(1 + λa)(1 − w)/2. The drift changes sign at
+
+                                                   λa
+                                           w=           .
+                                                 1 + λa
+Above that price the tracking rule has only linear mean life at fixed parameters. At equality
+it is quadratic, and below it exponential. Indeed replace κ by the new gain odds in the cross-
+ing recursion, with a bounded first-step adjustment. A fixed independent fatal hazard h0 per
+encounter would instead bound every mean by 1/h0 .
+
+SELF-CALIBRATION       /   THEORY AND TESTS                                                       10
+
+[[page 11]]
+DISTINCTIONS      / AUTONOMY                                       WORKING PAPER / DEC 2026
+
+11   TIME AS AN INPUT
+
+Turn the previous arrow test into a switch
+Start from the sixteen-state experiment in the preceding sensor paper. Each state has two
+balanced signs U, V , with four states per sign pair. The stationary transition matrix and its
+reversed version are
+                             Pij = (1 + Ui Vj /2)/16,   P ∗ = P ⊤.
+The signs are orthogonal, so P 2 and (P ∗ )2 are both the uniform reset. Compare U from one
+picture with V from the next, then skip a picture. The products on disjoint such tests are inde-
+pendent. Their means are 1/2 forward and zero in reverse by summing the displayed transition
+law.
+Let each picture independently have probability p of real contact, otherwise substituting an
+independent stationary picture. Wire the comparison product directly to the polarity multiplier
+Jt . The controller sees only the intake interface on page 2. Then
+
+                          l = m = p2 /2 forward,      l = m = 0 reversed.
+
+A three-position phase and a sign latch suffice to implement the comparison. The coupling
+privileges which sign is read first. The experiment detects an orientation relative to that choice.
+
+Matching the survival and inference scales
+A forward comparison supplies
+
+                    d(λ) = 12 [(1 + λ) log(1 + λ) + (1 − λ) log(1 − λ)] ∼ λ2 /2
+
+nats against the fair reverse law. Thus the order of independent comparisons for constant testing
+error is p−4 by Pinsker’s inequality and a sample-mean test. For λ → 0, B → ∞ with Bλ → x,
+the tracking formula gives
+                                         ∫ 1
+                          T1 (B; λ)                            e2x − 1 − 2x
+                                    −→ 2     (1 − u)e 2xu
+                                                          du =
+                              B2          0                         2x2
+with value one at zero. This is a Riemann sum since log κ = 2λ + O(λ3 ). The reserve scale
+B ≍ p−2 has a fair lifetime of order p−4 , just enough time to accumulate order-one evidence.
+
+  The correction bit can be fair in both directions. Its use changes the survival distribution.
+  Death is a consequence and also a selection effect. A dead machine does not report a verdict.
+
+SELF-CALIBRATION      /     THEORY AND TESTS                                                    11
+
+[[page 12]]
+DISTINCTIONS      / AUTONOMY                                          WORKING PAPER / DEC 2026
+
+12   AUTONOMOUS REPAIR
+
+When restoring a record makes a new one
+Replace the film by a physical source of correlations. In this model a world sign x flips at rate
+k, and a readout has states 0, +1, −1. Only four reconstruction and loss rates are needed,
+                                        a             c
+                                      0 ⇌ x,       0 ⇌ −x.
+                                        b             d
+
+Here the signs on the right mean agreement and disagreement with the current world. Every
+change of the displayed sign passes through an unavailable state. The world gates the rates.
+The very transition that restores a readable state also acquires the next measurement.
+Let C, W, D now denote the stationary probabilities of a correct, wrong and down readout. Put
+J = k(C − W ) > 0, R equal to the total observer jump rate and G = R/2 > J. Stationarity
+gives aD − bC = dW − cD = J. Fix C, W, D, k, R. Write A = aD + bC. Under the local detailed
+balance assignment in the thermodynamic supplement the entropy production in units of kB per
+time is
+                                                                                     v+J
+           σ = J log(ad/bc) = J [log(C/W ) + g(A) + g(R − A)] ,         g(v) = log       .
+                                                                                     v−J
+Its unique minimum is at A = G by strict convexity. This computation presumes a continuing
+supply of free energy, specified channels and a time parameter.
+
+What survives in the readout alone?
+Index live intervals by sign qi and duration Ti . For a typical pair counted by events define a
+time-antisymmetric observable
+
+                                Bz = E[qi qi+1 (e−zTi+1 − e−zTi )].
+
+The supplement proves that in this six-state family the entire stationary readout path is re-
+versible exactly when (ad − bc)(ab − cd) = 0. Signs alone and durations alone are each reversible
+for every rate choice. At the least dissipation, Bz > 0 for each z > 0.
+
+ Even allowing arbitrarily
+                        √ many hidden labels in the specified architecture, the supplement
+                    ∗
+ derives Bz ≥ Bz − K σ − σ∗ for a finite explicit K independent of label count. The star
+            obs
+
+ is the six-state optimum. This makes exact hiding costly at fixed performance. The class of
+ permitted jumps matters.
+
+SELF-CALIBRATION      /   THEORY AND TESTS                                                    12
+
+[[page 13]]
+DISTINCTIONS         / AUTONOMY                                             WORKING PAPER / DEC 2026
+
+13    A COMPOSITION THEOREM
+
+Run the intake on the rhythm of repair
+Take disjoint pairs of complete live intervals in the six-state model. Toss a fair sign η to select
+left (−) or right (+). A timing switch records whether a Poisson mark of rate z occurred during
+the selected interval. With N = 1 for no mark and N = 0 otherwise, feed the following sign to
+the intake as its next polarity multiplier,
+
+                                           Jt = η qi qi+1 (2N − 1).
+
+Averaging over the mark and side gives EJt = Bz . These signs are iid. At every reconstruction
+the relative sign is drawn with the same probabilities regardless of the world sign. The entering
+and exiting relative signs and duration therefore form a fresh triple. The intervening world
+parity is independent given the down duration. The sign product uses only the two triples and
+the parity between them. Disjoint pairs share none of these variables. The same argument holds
+on reversing the record, giving mean −Bz .
+
+An exact comparison
+Set k = 1, (C, W, D) = (.72, .08,√
+                                 .20) and R = 4. The least-dissipating device has (a, b, c, d) =
+(6.6, 17/18, 3.4, 16.5). Set z = (1 + b)(1 + d) − 1. For the second device impose ab = cd,
+retaining the same performance and jump count. Use the same forward-wired tracking controller
+with capacity 64 throughout.
+
+             Input to the switch                    Source σ            EJt    Mean encounters
+             Least cost, in order                    2.25524     +.085963               4,534,819
+             Reversible display                      2.51781            0                   4,160
+             First display played backward                —      −.085963                     683
+
+The negative case uses the same counting recursion with the actual gain odds below one.
+Rewiring the controller for the opposite orientation swaps which direction wins. For fixed
+nonzero Bz the three growth laws are exponential, quadratic and linear.
+This composition couples machines in one direction. The reader, phase, fair choice, transient storage, marks,
+ports and polarity updates must be supplied. The listed cost covers the six-state source alone. Pausing the
+source until the receiving machine is ready, or giving it hidden labels, can spoil the iid result. The comparison
+uses complete intervals sampled by count.
+
+SELF-CALIBRATION          /   THEORY AND TESTS                                                               13
+
+[[page 14]]
+DISTINCTIONS       / AUTONOMY                                       WORKING PAPER / DEC 2026
+
+14   FINDING AN INDIVIDUAL
+
+Does a boundary have to be supplied?
+The intake gives us its controller interface. A separate construction asks how far we can get
+without those labels. Start with a scrambled sixteen-state table of instantaneous jump rates.
+Its support is a cube of five signs with a string identified with its global negative. This structure
+can be found without the sign names.
+
+How to recover the moving parts
+Link opposite edges of every simple square, then take the equivalence classes. Each class recovers
+a flip. A four-step closed walk cannot flip all five signs an odd number of times, so every simple
+square alternates two flip types. Translating any edge by other flips reaches all edges of the same
+type. Check the matchings, commutation and size as described in the boundary supplement.
+For a group of moves, define the internal distinctions to be those unchanged by every com-
+plementary move. A group of size a has 2a−1 internal states. For any nontrivial cut, both
+groups’ internal readouts together leave precisely two possibilities for the whole. Their relative
+orientation is missing.
+
+How a particular group becomes identifiable
+In the constructed rates three signs flip at baseline rate dZ , plus an extra rate r for a lone
+minority sign. The other two have relative sign Z = 0, 1, with 0 < d0 < d1 . Each flips at rate
+(λ + αD)/2, where D indicates disagreement among the three. All cross influences run both
+ways.
+For each ordered pair of moves take the largest absolute change in the log rate of the second
+when applying the first. Within the three this is log(1 + r/d0 ). The two cross strengths are
+log(d1 /d0 ) and log(1+α/λ). If the internal strength exceeds both, the first nonsingleton strongly
+connected component as the threshold falls identifies the three.
+
+  Boundary of the result. The grouping is invariant under arbitrary renaming of states.
+  It depends on elementary jump access and the interaction criterion. With equal rates the
+  symmetry is transitive on moves, so no equivariant rule can single out one nonempty proper
+  subset. Persistence alone cannot select a unique observer.
+
+SELF-CALIBRATION       /   THEORY AND TESTS                                                       14
+
+[[page 15]]
+DISTINCTIONS      / AUTONOMY                                      WORKING PAPER / DEC 2026
+
+15   TWO KINDS OF SCARCITY
+
+Too fast to notice, too fragile to keep
+A repair can destroy its own evidence
+In page 14’s model let d0 = λ = α = 1, d1 = 3. The exact probability of disagreement and the
+improvement in guessing Z from the core over the best constant guess are
+                                      6r + 87                     3r
+                     P(D = 1) =                    ,   v=                    .
+                                  r2 + 26r + 116            r2 + 26r + 116
+                                                                  √
+Disagreement decreases monotonically. Recognition peaks at r = 116 and then falls toward
+zero. A continuous record of whether any damage occurred in a recent interval retains a positive
+limiting advantage.
+Give a separate autonomous reader any finite number of states and arbitrarily fast background
+motion. Limit by K the largest row sum of absolute changes in off-diagonal reader rates that
+a defect can cause. The reader cannot affect the core or jump simultaneously with it. The
+boundary supplement proves the best stationary guessing gain, including a final read of the
+core, is
+                                   3
+                       V (r, K) = (1 + K/2)(1 + o(1)) when K = o(r).
+                                   r
+A single latch achieves the leading term. For K of order r it can retain nonzero recognition with
+bounded average jump rate. The page 2 switch operates during the very encounter that changes
+reserve. That physical coincidence is a consequential assumption.
+
+A record can guide an inspection even when it cannot answer the question
+The recalibration supplement studies a fixed world sign behind a fair hidden orientation. Every
+pre-inspection contact history has the same law under either world sign. Opening the instrument
+reveals a noisy bit about its current orientation and destroys the configuration. A record of
+agreement tells the machine when the inspection will be valuable.
+In one finite instance a controller with nine durable states plus a working counter opens after
+a surviving block of 16 if at least 15 readings agree. Both errors are below 1/3 and mean time
+is below 16 million ticks. Every rule that sets each opening time before the corresponding run
+needs more than 136 million, even with unlimited storage. Five durable states suffice for eventual
+success, four cannot. The supplement gives a rational certificate, the exact feasibility threshold
+and bounds on the time price.
+
+SELF-CALIBRATION      /   THEORY AND TESTS                                                     15
+
+[[page 16]]
+DISTINCTIONS          / AUTONOMY                                               WORKING PAPER / DEC 2026
+
+16    FROM BALANCE TO SURVIVAL
+
+What survives a shared failure?
+The earlier convexity problem asks whether a balance remains possible after services disappear.
+One can connect that static question to lifetime without assuming failures are independent. Here
+is a precise interface, including its price.
+At level i, service j has a vector vij ∈ Rd of net contributions. An unavailable set F remains
+fixed for a life. A writable switch is physically enabled at i exactly if
+
+                                             0 ∈ conv{vij : j ∈
+                                                              / F }.
+
+That means some nonnegative mix summing to one has zero net imbalance. Only the current
+level needs service. The enabling mechanism is assumed to produce a working switch if feasible
+and a fair fallback otherwise. This is a model of feasibility, with no minimum throughput claim.
+Let SF be the enabled levels and F any family of fixed failures. Use the symmetric intake. A
+single local rule with the fallback attains, within universal constants, the best worst-case mean
+                                                      ∑
+                                             min              κ|SF ∩[j,i]| .
+                                             F ∈F
+                                                    1≤j≤i≤B
+
+Indeed, even a controller told F is bounded above by page 8 for each F . The constructive rule
+there writes on arrival whenever possible. Unsplit levels need no retained fault map. It works
+simultaneously for all F . If λ is fixed positive, a positive lower exponential rate is equivalent
+to lim inf B minF |SF |/B > 0. Use the full interval for the lower bound and at most B(B + 1)/2
+terms for the upper bound.
+
+Identical local guarantees, opposite global conclusions
+Give every level three providers with zero net imbalance individually. With one shared trio,
+any two deletions leave every switch working. Three targeted losses disable all. With disjoint
+trios, any three losses disable at most one switch. The local two-loss guarantee is identical. At
+three losses the worst lifetime changes from quadratic to exponential as B grows. Replication
+consumes more providers. In this example there is no cost for excess rate.
+The earlier two-loss formula is relevant if (one) wants to compress each feasible list while retaining its guarantee.
+Its proposed value at d = 100 is 68 + 34 68   2   = 77,520.
+              The present proof needs no external extremal theorem.
+
+SELF-CALIBRATION           /   THEORY AND TESTS                                                                  16
+
+[[page 17]]
+DISTINCTIONS        / AUTONOMY                                         WORKING PAPER / DEC 2026
+
+17   INDIVIDUALITY AND SELECTION
+
+What would count as a self-model?
+Suppose the only data available are the reserve trajectory and displayed signals. Even perfect
+knowledge of their distribution can fail to tell us whether an internal correction mechanism
+exists.
+
+An observational equivalence
+In the symmetric tracking model R1 is fair and Rt+1 = Jt . Hence a second machine with fixed
+correction +1 and a fresh polarity drawn with mean λ at every step after a fair first one gives
+exactly the same law for the entire reserve trajectory. The displayed signals are fresh fair signs
+independent of the result trajectory in both constructions. This includes the lifetime and every
+survival-conditioned statistic of these observables. The second machine changes the hidden
+dynamics.
+Expose actions or intervene on the register and the distinction becomes visible. In the first
+machine overwrite the switch by a fair coin after each update, leaving the sensor dynamics
+unchanged. The reserve becomes an unbiased walk. As B grows, the logarithmic loss per level
+tends to
+                                  1      T1 (B; λ)       1+λ
+                              lim    log           = log      .
+                             B→∞ B       B(B + 1)        1−λ
+A dummy switch attached to the second machine has zero effect. The intervention distinguishes
+causal use of the record. It still does not establish a reflective concept of self. A simple toggle
+suffices.
+
+Where selection can enter without a score
+Suppose that after every death a renewal mechanism builds a fresh machine of type j with
+probability πj . Give types identical startup conditions and let Tj be their mean lifetimes. The
+long-run share of live encounters contributed by type j is
+                                                  πj Tj
+                                                ∑         .
+                                                  k πk Tk
+
+This follows by dividing the two sums over independent complete lives and applying the law
+of large numbers. With equal birth probabilities at B = 12, λ = 1/2, tracking occupies over
+99.97% of encounters against optimal reserve-only control. At birth it still occupies exactly
+half. Selection by duration can make an adaptive organization ubiquitous in snapshots without
+producing a single heritable change.
+The renewal mechanism is an additional postulate. There is no derivation here of replication, variation, a
+low-entropy reservoir, a cosmic initial condition or a universal time direction.
+
+SELF-CALIBRATION        /   THEORY AND TESTS                                                           17
+
+[[page 18]]
+DISTINCTIONS      / AUTONOMY                                         WORKING PAPER / DEC 2026
+
+18   A TEST FOR SELECTION BIAS
+
+Are the long lives just rare jackpots?
+A large expected lifetime might come entirely from a few extraordinarily lucky histories. The
+tracking example permits a direct tail check.
+
+A finite survival guarantee
+Start at the cap in the symmetric model with λ > 0. A loss from the cap initiates an excursion
+from B − 1. Until the next boundary the walk has up/down odds κ. The chance that such an
+excursion hits zero before returning to B is
+                                                     κ−1
+                                             aB =          .
+                                                    κB − 1
+Indeed κ−i is harmonic in the interior, and solving with values one at zero and zero at B gives
+(κ−i − κ−B )/(1 − κ−B ). Evaluate at B − 1. The formula also gives one at B = 1. The initial
+fair attempt affects the chance of entering the excursion, not its subsequent walk.
+At most t excursions can begin in t encounters. A conditional union bound, followed by Markov’s
+inequality for the other class, gives
+
+                          Ptrack (τ ≤ t) ≤ t aB ,      sup P(τ > t) ≤ T0 /t.
+                                                      reserve
+
+Thus at fixed λ > 0 there are deadlines exponential in B at which almost every tracker is still
+alive and almost every reserve-only machine has died. For instance choose t = ⌊κB/2 ⌋.
+
+ At capacity 12. For λ = 1/2 and t = 10,000, the tracker survives with probability at least
+ 1 − 20,000/531,440 > 96.23%. Every reserve-only policy survives with probability at most
+ 4.43%. These are bounds with no fitted tail model.
+
+Survival as an external time test
+A separate finite matrix calculation in checks/coupled.py gives survival probabilities 0.9937584
+for tracking and about 1.12 × 10−12 for alternation. The latter policy is optimal for the mean.
+The universal bound above is the guarantee for arbitrary reserve-only rules.
+The same inequalities separate the forward and reverse inputs of page 11, replacing T0 in the
+reverse case by B(B + 1). An outside observer can use a deadline and a yes/no survival mea-
+surement to infer orientation. The device has no such clock and cannot report from the dead.
+An internal two-verdict test needs two reportable decisions and a mechanism for stopping.
+
+SELF-CALIBRATION      /    THEORY AND TESTS                                                  18
+
+[[page 19]]
+DISTINCTIONS      / AUTONOMY                                      WORKING PAPER / DEC 2026
+
+19   CLOSING THE FEEDBACK LOOP
+
+When the bit can leave the controller
+Here is a reciprocal version of page 13. Its extra memory cost can be located precisely. Start
+with an intake encounter and the repair device down. After each surviving encounter let its
+gain or loss select the rates for the next two down–live cycles. After a gain use the reversible
+display. After a loss use the least-cost display. At the end of the second live interval use its
+paired statistic to change the intake polarity and immediately take the next encounter. An
+empty reserve disables the pair mechanism.
+The rate switch, phase, parity latch and timing flag are finite physical states. Carry the selected
+mode for the duration of the pair. The correction controller has no read access to these states.
+The relative signs at reconstruction have a distribution independent of the entering world sign.
+Therefore the page 13 calculation holds conditional on the whole preceding history. It gives
+precisely
+                              l = 0,     m = 0.085962919659 . . . .
+Each down–live cycle in a fixed mode has mean duration 1/G since one such cycle occurs per
+live entrance at stationary rate G and each renewal has the same relative-state law. Both modes
+have the same G. Summing conditional means over initiated pairs gives mean elapsed time
+2(Eτ − 1)/G for instantaneous intake. This calculation allows the duration and the sign from a
+pair to be correlated.
+
+The exact value of the extra register
+For any l, m in the main range, tracking is optimal even with unlimited controller history.
+Gains after upward arrivals have probability at most (1 + l)/2, after downward arrivals at most
+(1 + m)/2. Counting by arrival and using Di = Ui + 1 gives
+
+                       (1 + l)Ui−1 + 1 + m                       (1 + l)UB−1 + 1
+                Ui ≤                         (i < B),     UB ≤                   .
+                              1−m                                      1−l
+Tracking attains both bounds. At l = 0 they coincide exactly with page 5’s alternation. After a
+loss, changing the correction is optimal. After a gain the wiring is fair and nothing can improve
+that decision.
+
+  At capacity 64 the reserve-only optimum and the unlimited-history optimum both equal
+  about 86,430 encounters. The controller’s extra bit has zero value here. The mode of the
+  apparatus carries the last result instead. The cost of switching modes, driving the timer and
+  supplying power is outside the fixed-rate entropy calculation.
+
+SELF-CALIBRATION       /   THEORY AND TESTS                                                     19
+
+[[page 20]]
+DISTINCTIONS        / AUTONOMY                                          WORKING PAPER / DEC 2026
+
+20   CONTEXT AND TESTS
+
+What this synthesis establishes
+The central quantity is the relationship between a response and the current condition of the
+apparatus among visits with the same reserve. A store can predict the apparatus. A writable
+distinction can add predictive value at fixed store. The physical response to a gain or loss can
+also affect what the apparatus does next. Pages 4–9 separate these mechanisms and turn their
+accumulated effects into a lifetime. Other models need their own balance identities.
+
+Prior work and scope
+Kolchinsky and Wolpert, Semantic information, autonomous agency, and nonequilibrium statistical
+physics, formalize the relevance of correlations to viability through interventions. Sowinski et al.,
+Semantic Information in a model of Resource Gathering Agents, use sensor noise and expected lifetime.
+Our reserve and overwrite questions are close relatives.
+Boyd, Mandal and Crutchfield, Correlation-powered Information Engines and the Thermodynamics of
+Self-Correction and Leveraging Environmental Correlations, analyze memory in information engines.
+Here the baseline already has B visible states. Our criterion is first passage to loss of operation.
+Barato, Hartich and Seifert, Efficiency of cellular information processing, analyze the rate of learning.
+Maes, Local detailed balance, addresses the thermodynamic interpretation of rates. Martínez et al.,
+Inferring broken detailed balance in the absence of observable currents, connect irreversibility to waiting
+times. Further references accompany each supplement.
+For correlated first passage see also Pozdnyakov, Martingale approach to gambler’s ruin problem for cor-
+related random walks. The feature to check for priority here is optimization over arbitrary randomized
+responses at fixed reserve, including the optimality bound on page 5.
+The earlier drafts When a sensor loses contact, Two deletions, What is worth knowing? and When
+to test relevance motivate the comparison, service, relevance and inspection problems. All ingredients
+needed for the main lifetime proofs are stated here. Proposed contributions include the crossing identity,
+sharp reserve-only optimum, feedback and placement laws and the composition on pages 13 and 19.
+Priority remains unverified.
+
+How to challenge the argument
+Run the archive’s run_all.py. It checks the formulas against transient matrices, a symbolic
+counterexample and separate supplement calculations. Try keeping two controllers’ reserve laws
+equal while intervening on their write rules. Page 19 permits feedback at renewal points. Letting
+damage interrupt a live interval would break its proof. A fully priced model in which the two
+devices must also rebuild each other remains open.
+All logarithms are natural. Constants in ≍ for the main reserve bounds are numerical unless a parameter is
+explicitly fixed. Numerical experiments can disprove formulas but cannot certify uniform theorems.
+
+SELF-CALIBRATION        /    THEORY AND TESTS                                                           20

@@ -1,0 +1,1213 @@
+[[page 1]]
+DISTINCTIONS       /   GRAVITY                                                                         SYNTHESIS
+
+DISTINCTIONS       /   GRAVITY AND COMMON WORLD              /   WORKING PAPER
+
+One Collision and the Field Equation
+Two beams collide. Their total four-momentum stays the same. Their pressure turns
+through a right angle. How many laws of gravity can accept the change without tear-
+ing the shared boundary?
+          Incoming pair                        Shared boundary                          Outgoing pair
+
+         Opposite momenta                        Same crossing flux                    Pressure turned 90°
+
+In the centre-of-momentum frame, two opposite momenta along one axis are exchanged for two along a perpen-
+dicular axis. At a tilted interface the number crossing from each beam is weighted by its normal speed in spacetime.
+That factor drives the argument.
+
+The strongest result
+Suppose trace-free Ricci curvature is a continuous function of the full local beam population.
+We leave its dependence on individual beams arbitrary. A family of regular interfaces admit-
+ting one type of elastic scattering forces the response to the active beams to be proportional
+to their trace-free stress. A connected family of such scatterings can make the coefficient
+universal.
+
+  The physical qualification. A smooth Lorentzian description, local matter input and
+  a sufficiently rich set of possible collisions still enter. The argument gives a conditional
+  characterization of the Einstein source law. It allows zero coupling. Page 19 constructs a
+  world with exactly that loophole.
+
+The paper separates an implication, a family of exact local solutions and a question of physical realization. It in-
+cludes an algebraic certificate checked in Lean and three independent proof supplements. The numerical tests use
+synthetic data. No priority claim.
+
+One Collision and the Field Equation   /   Working paper                                  29 December 2026        1
+
+[[page 2]]
+DISTINCTIONS      /   GRAVITY                                                                    01   GUIDE
+
+What is different this time?
+Previously we asked whether an observer could vary the second derivatives of mat-
+ter while holding the rest of an experiment still. A collision lets us compare two sides
+of a single history.
+
+Follow one question through the paper
+Pages 3–5. What can a local interaction change while the geometry shared by its two sides
+stays continuous? We derive the measurement that must agree and exhibit one reversible
+conversion rule. No random setting is needed for this step.
+Pages 6–10. How can a few conditions on collisions determine an entire response function?
+We give an exact finite calculation with twelve orientations and an independent polynomial
+proof for an open set of orientations. Overlapping collisions transmit equality of coupling.
+The final step uses conservation.
+Pages 11–14. Can a self-contained system supply the event? The incoming matter defines a
+scalar trigger. We construct local initial geometry and prove existence of two analytic pieces
+joined at the trigger. We also give a controlled smooth limit that replaces exact matching.
+Pages 15–18. What if scattering fronts are too special? A reversible three-particle oper-
+ation changes the next pressure flux while all current stress readings stay fixed. A smooth
+construction on a compact universe hides the difference one derivative deeper. The Common
+World branch supplies an internal experimental choice and a counterexample to unrestricted
+certification.
+Pages 19–25. Can one avoid collisions altogether? A smooth ripple and a new boundary
+estimate constrain the matter force at every fixed finite derivative order under a stability
+assumption.
+Pages 26–31. What could a finite experiment exclude? We compare the rate of forgetting
+to the precision needed for a local curvature test.
+
+Reading the claims
+A response here is a tensor inferred in an independently established local frame. A beam is
+an element of an idealized kinetic matter model. A possible preparation means a member of
+the allowed family of histories. It need not be an alternative with an identical microscopic
+past. In deterministic dynamics an identical complete state fixes the future.
+This continues What Returns Changed and replies III through XI in Common World to Gravity. The
+archive contains the replies, our outgoing note, detailed supplements and executable checks.
+
+One Collision and the Field Equation   /   Working paper                               29 December 2026   2
+
+[[page 3]]
+DISTINCTIONS      /   GRAVITY                                                                  02   GEOMETRY
+
+A boundary already carries three equations
+Work locally in four dimensions with signature + − −−. Use the metric connection and put
+
+                               S = Ric − 41 Rg,        tf B = B − 14 (trg B)g.
+
+S determines Ric(k, k) for every null vector k. Conversely a symmetric form vanishing on
+the null cone is a multiple of the metric, as is seen by comparing (1, ±u) over the spatial
+unit sphere. Thus the null readings determine S exactly. They leave the scalar curvature
+undetermined.
+
+A geometric identity before any source law
+Take a spacelike hypersurface with future unit normal n. Its positive spatial metric is h. In
+Gaussian normal coordinates g = dt2 −hij dxi dxj take K = ∂t h/2. For a tangent y, contracted
+Codazzi gives
+                        S(n, y) = Ric(n, y) = (divh K − d trh K)(y).
+It follows directly by contracting the normal component of the commutator of two tangential
+covariant derivatives. In these coordinates Γ0ij = Kij and Γi0j = K i j , which also gives the
+formula by substitution.
+Let the metric be piecewise smooth with the same h, K as differentiable fields on both sides.
+Write brackets for future minus past limits. Then
+
+                                       [S](n, y) = 0   for every y ⊥ n.
+
+These are three restrictions. There can be a finite jump in spatial curvature response. The
+normal-normal Einstein component is also determined by the boundary data. The mixed
+components alone suffice for the response proof.
+
+  Two histories with different geometry can each satisfy this rule. Only the two sides of
+  each individual collision must fit. No comparison of initial metrics between experiments
+  at different tilts is made.
+The regularity excludes a sheet of singular surface stress. The proof of this identity uses differential geometry
+alone. Its interpretation as a rule for matter is the substantive hypothesis that follows.
+
+One Collision and the Field Equation   /   Working paper                               29 December 2026        3
+
+[[page 4]]
+DISTINCTIONS      /   GRAVITY                                                                      03   MATTER
+
+How the tilt enters the count
+Write pi for future timelike four-momenta with p2i = m2 . Use scalar weights fi ≥ 0 such that
+the particle current and kinetic stress are
+                                  X                X
+                              J=      fi pi , T =     fi p♭i ⊗ p♭i .
+                                           i                    i
+
+A beam’s count per unit proper three-volume through the boundary is hi = fi g(n, pi ). Its
+transmitted momentum is hi pi . This kinematic definition says nothing yet about how the
+beams gravitate. The symbol hi here denotes a count, distinct from the spatial metric h.
+Take m = 1 and the four momenta
+
+                          p1 , p2 = (5, ±3, 0, 0)/4,        p3 , p4 = (5, 0, ±3, 0)/4.
+
+Their only linear relation up to scaling is p1 + p2 = p3 + p4 . Each elementary pair exchange
+changes the counts by a multiple of σ = (−1, −1, 1, 1). Thus the direction of change in the
+scalar populations is
+                                        σi
+                            wi (n) =           ,   f ′ = f + rw(n).
+                                     g(n, pi )
+For any allowed r both J · n and T (n, ·) agree across the change. This is the flux condition
+for conservation through a jump. No additional momentum is required at the boundary in
+this model.
+
+Which input has been removed?
+                                                                                                  P
+Write S = Φ(µ) for a single-valued local function of the full beam measure µ =                        fi δpi . For
+now freeze all other beams. Assume continuity on each finite population cone including its
+faces, with zero beams removable. The function can initially distinguish populations with
+identical stress. We do not stipulate additivity, differentiability, an equation of state or the
+sign of the response.
+This is a strong restriction on the gravitational sector. The same local measure must give the same S in different
+surroundings in the same frame. Freely varying Weyl curvature remains possible. A local variation of an additional
+field may invalidate the condition.
+
+One Collision and the Field Equation   /   Working paper                                 29 December 2026       4
+
+[[page 5]]
+DISTINCTIONS                      /     GRAVITY                                                                                 04   INTERACTION
+
+One reversible rule can replace free choice
+For fixed n the positive part of a line f +Rw(n) is an interval. The quantities h1 −h2 , h3 −h4 and
+a + b with a = min(h1 , h2 ), b = min(h3 , h4 ) are constant along it. Consider one deterministic
+scattering rule
+                                     ab
+                              r=           ,     a′ = a − r, b′ = b + r.
+                                   a + 2b
+Both minima remain positive. The ratio a/b is halved. This is a bijection of the open interval.
+Its inverse transfers a′ b′ /(2a′ + b′ ) in reverse. No branch coin is needed. The rule acts on
+continuous populations. A finite integer implementation would need appropriate resolution.
+                              Reversible for every finite step                                                 Same limiting endpoint
+                  1.0         Steps
+                              0         3
+                                                                                                 0.8
+                  0.8
+Remaining share
+
+                                                                               Remaining share
+                              1         6
+
+                  0.6                                                                            0.6
+
+                  0.4                                                                            0.4
+
+                  0.2                                                                            0.2
+
+                  0.0                                                                            0.0
+                        0.0      0.2          0.4      0.6         0.8   1.0                           0   2       4      6       8    10   12
+                                       Initial share in first pair                                              Algebraic iteration count
+
+The limit loses the starting position even though every finite step retains it. These are iterations of a functional
+relation among possible data. A particle does not have to undergo infinitely many collisions.
+
+Lemma 1. If the rule is admitted across a regular boundary for every positive population,
+then Φ(f )(n, y) is constant on each such interval for y ⊥ n.
+Proof. Page 3 equates this reading at f and f ′ . Iterate the equality with the same normal
+and spectator populations. All points of the interval tend to the same end where a = 0.
+Continuity there proves the assertion.                                                   □
+More generally any continuous transfer strictly towards that end with no interior fixed point
+and retaining positivity works. The limit of each monotone orbit must lie at the end. A
+family of transitions connecting a dense subset of each line by paths, with the others in its
+closure, works as well.
+A functional law invariant under one step could oscillate periodically in log2 (a/b) without a boundary limit. The
+continuity assumption does real work. A physical construction supporting the step is given on pages 11--13.
+
+One Collision and the Field Equation                        /    Working paper                                             29 December 2026      5
+
+[[page 6]]
+DISTINCTIONS      /   GRAVITY                                                               05   RIGIDITY
+
+What twelve tilts force
+Theorem 2. Freeze a finite spectator measure. Assume the response of page 4. For the
+displayed four active momenta, suppose the rule on page 5, or its line-invariance conclusion,
+holds for every positive four-tuple at the twelve future normal rays listed below. Then
+
+                                                        X
+                                                        4
+                                       Φ(f ) = C + χ           fi tf(p♭i ⊗ p♭i ).
+                                                        i=1
+
+Both C and χ are independent of these four weights. They may at this stage depend on
+the spectator. The response proportional to stress indeed passes every such test by four-
+momentum conservation.
+Take n = (2, v) before normalization, with v from this list. Normal scaling does not affect
+the line or its invariant readings.
+
+                         (−1, 1, 0)   (0, −1, −1) (−1, 0, −1)     (1, 0, 1)
+                         (0, 0, −1)     (0, 1, −1)  (−1, 0, 0) (−1, −1, 1)
+                         (1, −1, 0) (−1, −1, −1)      (1, 0, 0)   (1, 1, 0)
+
+Every |v|2 ≤ 3 < 4. A tangent basis is yj = (vj , 2ej ) for j = 1, 2, 3.
+
+Proof, first assume smoothness
+Let Bi = ∂Φ/∂fi . Each Bi is a symmetric trace-free covariant tensor with nine components.
+Differentiate the invariant readings along w(n) to obtain
+
+                                  X
+                                  4
+                                    σi Bi (n, yj )
+                                                        = 0,         j = 1, 2, 3.
+                                   i=1
+                                            g(n, pi )
+
+These equations contain 36 unknowns at each population. Page 7 proves that their nullspace
+is exactly the line Bi = α(f ) tf(p♭i ⊗ p♭i ). Page 8 completes the argument for continuous
+responses.
+
+  Twelve counts orientations of an admissible interaction family. It is not a claim that
+  twelve observed collisions prove a functional law on an open set. The populations must
+  range over the stipulated family.
+
+One Collision and the Field Equation    /   Working paper                           29 December 2026    6
+
+[[page 7]]
+DISTINCTIONS                               /   GRAVITY                                                                                         06   RIGIDITY
+
+A certificate for the last free coefficient
+Put Pi = 4pi , Di = tf(Pi♭ ⊗ Pi♭ ) and di = g(n, Pi ). Use upper triangle coordinates in order
+00, 01, 02, 03, 11, 12, 13, 22, 23, filling 33 = 00 − 11 − 22. For each pair (n, yj ) concatenate the
+coefficients of                                        !
+                                         X       Y
+                                             σi     dk Bi (n, yj ).
+                                                                        i        k̸=i
+
+This gives an integer matrix M . Stacking the four Di gives an explicit vector D with M D = 0
+and D0 = 21. Remove row 6 and column 0, counting from zero. The remaining 35 × 35 matrix
+A is nonsingular. In the archive W = 457025587200000 A−1 has integer entries. Lean checks
+the full identity on the retained rows M̄ ,
+                                                   h               i
+                          W M̄ = 457025587200000 −D1:35 /21 I35 .
+
+Thus every vector satisfying those rows is proportional to D. The separate code constructs
+the rows from the physical inputs and checks the proposed kernel.
+                                          One coefficient survives                                                      Weakest nonzero mode
+ Free derivative coefficients
+
+                                     33
+                                                                                                          100
+                                30
+                                                                                        Singular value
+
+                                                                                                         10−1
+                                20                    18
+
+                                                                                                         10−2
+                                10
+                                                                        6                                                  0.000336
+                                                                            4                            10−3
+                                                                                1
+                                0
+                                     1    3            6           9            12                              0   5    10    15     20    25      30   35
+                                               Interface orientations                                                   Mode ordered by sensitivity
+
+Right, numerical singular values after giving each equation unit Euclidean row length. The exact zero is omitted. The
+weakest surviving direction is easily contaminated by error. The algebraic rank conclusion uses integer arithmetic.
+
+Eleven normals supply at most 33 conditions. Even a linear alternative response can then
+satisfy all the measured constraints while violating an untested one. Twelve is sharp among
+these mixed-component tests on an unrestricted four-population derivative, before adding
+symmetry relations or tests from other collisions.
+
+One Collision and the Field Equation                              /     Working paper                                                 29 December 2026        7
+
+[[page 8]]
+DISTINCTIONS      /   GRAVITY                                                      07   RIGIDITY
+
+Why the answer stays linear
+Write Ti = tf(p♭i ⊗ p♭i ). At a smooth response the preceding calculation gives ∂i Φ = α(f )Ti .
+Mixed derivatives imply
+                                       (∂j α)Ti = (∂i α)Tj .
+No two of these tensors are proportional. For example the unique timelike eigenline of the as-
+sociated raised-index tensor is the line of the corresponding momentum. Thus each derivative
+of α vanishes. Integrating on the connected positive cone gives the asserted affine form.
+
+Removing differentiability
+Convolve the response in the four population coordinates with a smooth, compactly supported
+approximate identity of radius δ. Work on any open box with compact closure in the positive
+cone, choosing δ smaller than its distance from the boundary. Small translations along each
+w(n) leave the three specified linear readings unchanged at every point in the convolution
+integral. The smoothed map inherits the derivative constraints exactly.
+                                                                  P
+It follows that on the box the smoothed response is Cδ + χδ i fi Ti . Evaluate a nonzero
+component of T1 at two populations differing only in f1 . Local uniform convergence implies
+convergence of χδ by taking this difference quotient at fixed separation. Evaluating at one fur-
+ther point gives convergence of Cδ . Overlapping boxes agree on their parameters. Continuity
+extends to the faces. This proves Theorem 2.                                                  □
+
+A useful failure case
+                                     P      P
+Consider a putative response (1+η i fi ) i fi Ti . The prefactor could represent a dependence
+on the trace of unit-mass stress. In the centre-of-momentum frame all normal energies coincide
+and this dependence can escape that experiment. A tilt changes the four denominators by
+                           P
+different amounts. Then i σi /di can be nonzero. The extra derivative is generically visible.
+The replay tests it at (1, 2, 3, 4).
+
+  The physically important freedom is to tilt the boundary relative to the same four streams.
+  Merely changing the coordinate names in one experiment changes the streams too and
+  supplies no additional constraint.
+
+One Collision and the Field Equation   /   Working paper                  29 December 2026      8
+
+[[page 9]]
+DISTINCTIONS      /   GRAVITY                                                                      08   RIGIDITY
+
+A proof without a large determinant
+Suppose the four momenta are pairwise nonparallel future timelike vectors of rank three with
+             P
+sole relation i σi pi = 0. Suppose an open set of timelike orientations passes the tests. The
+following argument works also for unequal masses with this collision relation.
+Raise the first index of Bi to get a self-adjoint map Li and write di (n) = g(n, pi ). The mixed
+tests imply                                            !
+                                    X        Y
+                                n∧       σi      dk (n) Li n = 0.
+                                            i        k̸=i
+
+The left side is polynomial. Homogeneity extends the tested rays to an open set, so it vanishes
+identically. Set di (n) = 0 away from the other three hyperplanes. Then n ∧ Li n = 0 on a
+dense subset of p⊥ i , hence throughout. We used a polynomial identity here. No observer had
+to occupy a spacelike trajectory.
+Every vector in that three-space is an eigenvector. Applying the map to sums shows it is scalar
+there. Self-adjointness gives the remaining eigenline pi , and trace-freeness yields Bi = αi Ti .
+Substitute into the original equations. The terms along n drop out, giving
+                                           X
+                                       n∧     σi αi pi = 0.
+                                                    i
+
+A fixed vector parallel to all tested normals must vanish. The sole momentum relation forces
+all four αi equal. Page 8 now applies.                                                    □
+
+Null carriers
+For a null pi the hyperplane is degenerate. The same eigenvector argument still makes Li
+scalar on p⊥i . Subtract this scalar identity. The remainder kills the hyperplane, so has form
+v ⊗ pi . Self-adjointness forces v proportional to pi and the trace of this remainder is zero.
+      ♭
+
+The conclusion holds for null legs too, provided the nonparallel and rank conditions continue
+to hold.
+The proof extends to other dimensions admitting a rank-three collision. The finite witness on page 7 is specific to
+four spacetime dimensions. No dimension selection is asserted.
+
+One Collision and the Field Equation   /   Working paper                                 29 December 2026        9
+
+[[page 10]]
+DISTINCTIONS      /    GRAVITY                                                  09   UNIVERSALITY
+
+How one coupling spreads across matter
+Regard each allowed momentum and species as a port. A tested quartet links four ports.
+Require that a tested reaction can occur with arbitrary fixed nonnegative spectator popula-
+tions and with arbitrary positive populations on the four ports. Use a common response on
+overlaps. This is a composability premise about the possible interactions.
+Theorem 3. On any connected set of ports linked by the tested quartets, the matter-
+dependent part of S is χ tf T with a common constant. For disjoint components each can
+have its own constant.
+Proof. Fixing the other populations, the response is affine in any one active population fi
+with slope χi Ti . At overlapping quartets the slope for their shared port is unique, so the
+coefficients agree. Even for ports i, j in separate quartets, take the mixed finite difference on
+a rectangle of population changes. It is parallel both to Ti and Tj and vanishes for nonparallel
+momenta. Hence the coefficient is independent of those spectator populations. For parallel
+momenta use another nonparallel member of a quartet with the same coefficient. This also
+handles separate labels. Remove inactive ports by continuity. Telescoping over a finite list
+proves the claim.                                                                              □
+All Lorentz images of the right-angle example connect the massive unit shell. A pair of
+opposite legs spans a fixed hyperbolic distance ℓ = arcosh(17/8). Any two shell points at
+distance at most 2ℓ have a common point at distance ℓ from both. Move normally from
+their geodesic midpoint a distance r given by cosh r = cosh ℓ/ cosh(d/2). Subdivide longer
+separations. Thus even one fixed scattering energy suffices given this family of placements.
+If the response extends continuously under weak convergence on compact momentum sets,
+atomic approximation gives the same law for smooth densities there. With no untested
+species and a Lorentz-invariant empty state, S(0) = 0. Conservation and the contracted
+Bianchi identity then give
+
+                      d(R + χ trg T ) = 0,       G + Λg = χT,   4Λ = R + χ trg T.
+
+The integration constant is per connected solution. The equation follows distributionally
+across regular matched boundaries because the normal stress flux agrees.
+
+One Collision and the Field Equation   /   Working paper                    29 December 2026   10
+
+[[page 11]]
+DISTINCTIONS      /   GRAVITY                                                      10   REALIZATION
+
+The incoming matter can mark the event
+The comparison used a spacelike boundary. How could the streams know when they
+were there?
+For this construction only, consider four geodesic streams of unit rest mass. In a spatial patch
+take a Gaussian chart with initially Euclidean h and an orthonormal tetrad parallel along the
+unit normal n. Give the four streams the same tetrad components everywhere on the initial
+surface. Write pi = Ei n + ui with spatial velocity vi = ui /Ei . Use the spatial Euclidean
+metric for dots between three-vectors.
+The incoming pair supplies a dimensionless local scalar
+
+                                        c = g(p1 , p2 ) = E1 E2 − u1 · u2 .
+
+At the boundary the spatial derivatives of the momentum components vanish. The geodesic
+equations there give
+                        ∂t Ei = −K(ui , ui )/Ei ,  ∂t ui = −K ♯ ui .
+These follow from ∇Ea n = Ka b Eb and the normal component Kab n of ∇Ea Eb at the surface.
+The spatial velocity of each beam contributes to its own frame change.
+Differentiate c to obtain
+                                       ∂t c = −E1 E2 K(v1 − v2 , v1 − v2 ).
+If K is negative definite, c increases strictly there for distinct streams. Its spatial derivative
+is zero. Hence the level c = 17/8 is locally a spacelike hypersurface with future normal given
+by its normalized gradient. Both the event and its tilt relative to the matter can be read on
+the incoming side. The chosen value 17/8 comes from the specified scattering energy.
+
+  The time coordinate serves the proof. The interaction can be specified using only a
+  crossing of a relative-motion threshold and the incoming gradient. The threshold rule, an
+  interaction at the crossing and access to the relevant local data remain physical inputs.
+  A detector would have to estimate that gradient.
+
+One Collision and the Field Equation    /   Working paper                     29 December 2026   11
+
+[[page 12]]
+DISTINCTIONS       /   GRAVITY                                                                   11    REALIZATION
+
+Exact initial data for every tested tilt
+We now check that the requirements are compatible with genuine gravity. In this section only,
+impose G = χT with χ > 0. This is an existence check inside the selected theory. It plays no
+role in the implication on pages 3–10.
+Pick any of the normal orientations. Express the momenta in its orthonormal frame and
+assign any positive constant beam densities. Include any finite list of constant spectators.
+Write ρ = T (n, n) > 0 and ji = T (n, Ei ), constant on the surface. Take hij = δij . With our
+sign for K the constraint equations are
+
+                          1
+                          2
+                            ((tr K)2 − tr K 2 ) = χρ,           ∂i Kij − ∂j tr K = χjj .
+                      √
+Use x = x1 , choose −2 χρ < b0 < 0, and set
+
+                            b = b0 − χj1 x,   u = χj2 x,    w = χj3 x.
+                                           
+                                k u       w
+                                                  χρ − b2 /4 + u2 + w2
+                          K =  u b/2 0  , k =                          .
+                                                              b
+                                w 0 b/2
+Indeed the three momentum components are (−b′ , u′ , w′ ). The Hamiltonian expression is
+kb + b2 /4 − u2 − w2 . At the origin all diagonal entries are strictly negative and the off-diagonal
+entries vanish. On a sufficiently small neighborhood K remains negative definite and analytic.
+
+Apply the collision
+Use the rule of page 5 with the incident counts. The new beam weights are constant and pos-
+itive, and ρ, j are unchanged because the four-momentum crossing the surface is unchanged.
+Both sides satisfy the full constraint equations with exactly the same h, K. The spatial stress-
+es generally differ. The gradient formula on page 11 is independent of the weight change, since
+the four velocity fields are continued.
+This is a local analytic patch. No global asymptotics, equal spacing, boundary at infinity or common initial geom-
+etry across different tilts is required. Preparing a whole patch with the prescribed velocities is a nontrivial initial
+condition.
+
+One Collision and the Field Equation    /   Working paper                                  29 December 2026         12
+
+[[page 13]]
+DISTINCTIONS      /   GRAVITY                                                       12   REALIZATION
+
+Two developments joined by one reaction
+Theorem 4. For each choice on page 12 there is a local piecewise analytic Einstein solution
+for the specified stream interaction with an internally marked spacelike front. The metric is
+C 1 across it. The beam current and stress are conserved in the weak sense.
+Proof. On each side separately solve the spatial Einstein equations and the stream equations
+
+                                       ∇pi pi = 0,         ∇a (fi pai ) = 0.
+
+This is pressureless, freely streaming matter between interactions. In Gaussian coordinates
+∂t h = 2K. The highest normal derivative part of Gij acting on ∂t K = U is U − h trh U .
+Its eigenvalues on trace-free and pure trace tensors are 1, −2. It is invertible. Spatial Ricci
+terms use at most second spatial derivatives of h. Introduce ∂k h as additional variables with
+evolution 2∂k K. This gives an analytic system solved for first time derivatives, with at most
+first spatial derivatives of the enlarged variables.
+The geodesic equations solve for the normal derivatives of the spatial momenta since p0i > 0.
+Positive mass normalization determines p0i analytically, and the continuity equations then
+solve for ∂t fi . Cauchy–Kovalevskaya gives analytic local solutions. The introduced spatial
+derivatives agree by their evolution and initial values.
+Write E = G − χT . Once Eij = 0, the equations ∇a Eab = 0 form a homogeneous analytic
+first-order system solved for the normal derivatives of E0b . Zero initial constraints propagate
+by uniqueness. Join the past half with the incoming weights to the future half with the
+outgoing weights. Shared h, K give a C 1 metric and no delta curvature. The possible delta
+terms in ∇a J a and ∇a Tab vanish by the flux identities. The trigger is transverse on both
+sides.                                                                                        □
+
+  The model allows an instantaneous local redistribution of continuum populations. The
+  proof supplies an exact local weak solution of that model. It does not derive such a collision
+  law from ordinary molecular scattering, or prove long-time stability through caustics.
+
+One Collision and the Field Equation   /   Working paper                       29 December 2026   13
+
+[[page 14]]
+DISTINCTIONS       /   GRAVITY                                                                 13   REALIZATION
+
+What if every collision has finite duration?
+There is a second way to obtain the mixed-component invariant without exact matching. It
+needs a family of increasingly well separated matter and geometry scales. Let x = ϵX in a
+chart aligned with a limiting normal. Use the metric components in the original coordinate
+basis evaluated at ϵX. Suppose on fixed rescaled compact sets
+
+                         gϵ (ϵX) −→ η in CX
+                                          1
+                                            ,           Sϵ (ϵX) −→ S∗ (X 0 ) in L1loc .
+
+Assume the latter limit is bounded on the entire normal line. The limit describes a locally
+planar process that has finite asymptotic incoming and outgoing readings. Uniformly bounded
+connection and fixed central frames are sufficient for the metric condition in suitable charts.
+A sequence of regular solutions has to realize the proposed matter transition.
+Lemma 5. The mixed components S∗0i are constant in the fast variable.
+Proof. The tensor identity d(div S) = 0 holds on every smooth member of the family because
+div S = dR/4. Multiply by ϵ2 and rewrite using X derivatives. In the inner divergence
+integrate the principal derivative by parts against a test function. Derivatives of the inverse
+metric and all rescaled connection terms tend to zero. The outer exterior derivative passes
+through the distributional limit. Thus dX (divη S∗ ) = 0. Dependence on X 0 alone gives
+∂02 S∗0i = 0. A bounded affine function on the whole line is constant.                        □
+For example a limiting exchange with dfi /dτ = wi (n)(f1 f2 − f3 f4 ) increases the reaction
+coordinate when the first product dominates. Along the positive interval their difference
+decreases strictly from positive to negative. Every forward trajectory tends to the same
+interior equilibrium. On a half-line, boundedness as τ → +∞ also forces a constant mixed
+reading. Continuity gives line invariance.
+This example gives a condition on scaled solutions. We have not constructed a smooth approximation of the discon-
+tinuous gate with the stated limits. A finite cutoff, a rapidly varying metric or tangential structure of comparable
+scale can obstruct the argument.
+
+One Collision and the Field Equation   /   Working paper                                29 December 2026         14
+
+[[page 15]]
+DISTINCTIONS      /   GRAVITY                                                                14   HIDDEN DATA
+
+The smallest invisible reversal
+If two incoming clouds already have the same stress, can they still carry different gravitational
+futures? Consider equal masses in their common rest frame, with three collinear spatial
+momenta per packet,
+                            A = (p, p, −2p),    B = (−p, −p, 2p).
+They have the same energies, zero total momentum and identical spatial stress. Hence all ten
+components of their stress agree. Pressure is transported by a third moment. For the number
+                                                          P 3
+measure of the discrete packet the flux along the axis is    k /(m2 + k 2 ), with k the signed
+momentum. Its difference is
+                                                            12m2 p3
+                                   FA − FB = −                              .
+                                                      (m2 + p2 )(m2 + 4p2 )
+
+                           Packet A                                          Packet B
+
+                       Pressure flux −3/5                               Pressure flux +3/5
+
+At m = p = 1, the two packets carry pressure in opposite directions despite identical stress at the preparation
+event. This contrast vanishes in the massless limit at fixed momentum.
+
+Two equal-mass particles cannot do this. Their spatial stress minus total momentum squared
+as an outer product divided by total energy is
+                                            E1 E2
+                                                   (v1 − v2 )(v1 − v2 )⊤ .
+                                           E1 + E2
+This determines the velocity line through the known mean unless the velocities coincide. A
+boost into the pair rest frame maps this line to a line through zero. The invariant total mass
+fixes the two opposite momenta on it. The unordered pair is therefore unique.
+Minimality here concerns two individual equal-mass tuples. The complete calculation and a decomposition of the
+reversal into three momentum-conserving binary updates are in the hidden flux supplement. That decomposition
+does not route the particles between meetings.
+
+One Collision and the Field Equation   /     Working paper                              29 December 2026    15
+
+[[page 16]]
+DISTINCTIONS      /   GRAVITY                                                15   HIDDEN DATA
+
+How the hidden difference becomes curvature
+For this alternative argument assume a C 1 algebraic response S = Φ(T ) on an open stress
+domain. This is stronger than the local input on page 4. In exchange the argument allows
+smooth, collisionless motion and does not require a scattering front. Use contravariant input
+and output coordinates here.
+
+The first derivative
+Average the signed packet difference over a smooth narrow range of p and over directions ω
+with density (1 + e · ω)/(4π). Add a small multiple with spatial amplitude q(x) having value
+zero and spatial gradient e at the event. The whole initial stress field is unchanged. With
+support in a positive patch the two distributions are nonnegative. Free streaming converts
+the gradient of the pressure flux into a normal stress derivative. The spherical fourth moment
+gives
+                              ∆∇n T ∝ Be = nn⊤ − g −1 + 2ee⊤ .
+The coefficient is nonzero. Equal kinetic values at the event remove the force term there.
+Assume matching initial geometry and extrinsic curvature, as in the actual coupled examples.
+Write λ = R/4 = Snn − Gnn . The initial geometric fields determine Gnn , so λ agrees every-
+where on the surface. Subtract tangential components of div S = dλ. For L = DT Φ the result
+is
+
+                              g n, L(Be )gy = 0     (y ⊥ n).
+Thirty placements of the packet axis across six frames have exact rank 89 on the 90 entries
+of L. The surviving line is the trace-free projection. A coordinate box argument then gives
+constant coupling. Each trace-free output coordinate depends only on its corresponding input,
+with the same derivative for all nine independent coordinates.
+
+  The supplement proves the two minimal counts in this linear test and gives a second route
+  allowing the initial geometries to differ. That version requires access to short spatial
+  modulations while controlling the geometry scale. Neither route assumes an external
+  timing signal.
+
+One Collision and the Field Equation   /   Working paper               29 December 2026    16
+
+[[page 17]]
+DISTINCTIONS      /   GRAVITY                                                                16   HIDDEN DATA
+
+Two smooth universes agree one order deeper
+It is possible to keep the stress and all of its first spacetime derivatives identical on a
+whole compact initial universe. A second derivative can still differ.
+The construction is in the kinetic supplement. Use m = 1, spatial momentum p, E =
+p
+  1 + |p|2 and velocity v = p/E. In a region of constant positive distribution place three
+pairs of thin spherical layers. Interchange equal-volume intervals in |p|3 /3 within each pair.
+Choose amplitudes and an angular weight so the signed density difference D satisfies
+      Z                  Z                                   Z
+                                 ⊗j 3
+            3
+         D d p = 0,        EDv d p = 0 (0 ≤ j ≤ 3),             EDv ⊗4 d3 p = Ce⊗4 ̸= 0.
+
+Take the difference of the two preparations to be a(x)D, with a = da = 0 and nonzero Hessian
+along e at the event. The two densities are interchanged by a volume-preserving involution.
+Integrating any integrable function of the density gives the same value. The fourth moment
+becomes observable under free streaming,
+
+                                       ∆∇2 T ∝ n♭ ⊗ n♭ ⊗ e♭ ⊗ e♭ .
+
+This is the causal type opposite to the stress variations proposed in the previous paper. The
+curl of the divergence identity still yields the required linear restriction.
+
+Actual coupled solutions
+The supplement builds constraint data on a round three-sphere for every positive-definite
+target stress of positive Lorentz trace, at a nominated event. Imposing K(e, e) = 0 on the
+varied patch cancels the potentially visible fourth moment in the first redshift derivative.
+The local Einstein–Vlasov existence theorem gives two genuine smooth developments with
+common h, K, T, ∇T on the entire initial slice. Here χ > 0 and Λ = 0 are assumed.
+The data differ microscopically. Equal values of every listed macroscopic test do not make the full Cauchy data
+identical. The existence argument checks the selected theory. It cannot prove that a rival theory permits the same
+preparations.
+
+One Collision and the Field Equation   /   Working paper                               29 December 2026        17
+
+[[page 18]]
+DISTINCTIONS      /   GRAVITY                                                      17   OBSERVERS
+
+Can the observer choose the comparison?
+The branch showed how a repeated two-outcome instrument can supply its own setting.
+Compare responses before the intended setting is used. Let Fw collect all the information still
+available to the rest of the experiment after an internal word w, including its probability. A
+deterministic decision h(w) = ±1 with possible abort 0 is fair and independent on acceptance
+exactly when                           X
+                                           h(w)Fw = 0
+                                                w
+
+and the total accepted probability is positive. The permitted comparisons determine what
+counts as independent. If the setting wire is directly observable to the nuisance equipment,
+this equality is impossible.
+
+A switch built from the contacts
+For the branch instrument use c = 3/5, r = 4/5 and
+
+                      As (p, x, y, z) = 12 (p + scz, z + scp, rx, ry),   s = ±1.
+
+For three contacts the two parity classes have exactly equal summed maps. A product of
+several triple parities therefore stays fair even if a nuisance response can inspect some of the
+triples, provided each term in that response leaves at least one triple untouched. The proof
+works on composed carriers when these are the full local maps.
+The privacy supplement gives a general construction for nonperiodic finite instruments with
+rank-one time-averaged forgetting and a bounded number of precommitment readings. It also
+implements the branch’s intervention using 279 contacts against one classical record read or
+297 against one coherent addressed read. These are sufficient contact counts in a specified
+tape model. The counts exclude the switches, the spare, control logic and storage.
+
+Physical reset versus a signed estimate
+The same supplement gives an exact signed statistical replacement for every minimal forget-
+ting instrument in its class. A countability argument prevents a generic slowed instrument
+from realizing exact physical replacement by any bounded rational selection program. An
+apparatus capable of estimating the outcome of a reset may still be unable to perform it.
+
+  The gravitational implication on page 6 uses possible deterministic exchanges. The statis-
+  tical attribution of an observed effect to one physical link is a separate task. Both require
+  knowing which other interactions can depend on the difference being tested.
+
+One Collision and the Field Equation   /   Working paper                    29 December 2026   18
+
+[[page 19]]
+DISTINCTIONS      /   GRAVITY                                                                        18   LIMITS
+
+A universe with the switch and no gravity
+Does the existence of the collision guarantee that the beams source curvature?
+There is a decisive counterexample.
+Take ordinary Minkowski spacetime with signature + − −−. In the past cone of an origin
+consider a sheet of the hyperboloid g(X, X) = R02 , X 0 < 0. Its future normal is n = −X/R0 .
+With our sign convention K = −h/R0 .
+Choose a spatial orthonormal frame with zero intrinsic connection at the central point. Give
+the incoming momenta constant components in that frame along the sheet. The relative scalar
+c on page 11 is constant there. At the centre the same derivative calculation gives ∂n c > 0,
+and this persists in a neighborhood by continuity. Every requested tilt can be chosen by
+changing the four velocities relative to the sheet.
+Extend the incoming beams into the past by straight geodesics. At the threshold apply the
+population gate and extend the outgoing beams by straight geodesics into the future. Before
+caustics the beam densities solve their continuity equations. At the front the conserved flux
+matches. The geometry is flat throughout. This works with arbitrary spectators treated as
+test matter.
+
+What the example rules out
+The law S = 0 passes the collision experiments with χ = 0. A nonzero universal response
+consequently needs one further fact. For example, observe a change in null focusing when
+adding a massive population with every other input to the law fixed. Such an observation
+excludes zero. A sign requirement Ric(k, k) ≥ 0 on positive beams then gives the positive
+sign. Units and strength still need calibration.
+
+  A second ambiguity remains if the tested collision graph is disconnected. Two isolated
+  families can carry different coefficients. A momentum exchange between families tests
+  equality, provided that the exchange has a nonzero transferred vector and no omitted
+  reservoir.
+A passive transcript is compatible with a further class of countermodels. A hidden device can prearrange both set-
+ting and reply. A finite list of successful comparisons cannot certify the absence of such a device.
+
+One Collision and the Field Equation   /   Working paper                               29 December 2026        19
+
+[[page 20]]
+DISTINCTIONS      /   GRAVITY                                                       19    BRANCH EXCHANGE
+
+The occupation itself can supply the choice
+The Common World branch replied to the four-beam problem with an integer version. For
+proper volume V let Ni = V fi g(n, pi ) be occupation counts. Along an exchange line put
+j = min(N3 , N4 ) and L = j + min(N1 , N2 ). The allowed occupations are a chain 0, . . . , L.
+                                                                    √
+On disjoint pairs (0, 1), (2, 3), . . . apply the unitary (I − iX)/ 2, with X the two-state swap.
+Then apply the same rule on (1, 2), (3, 4), . . .. For each initial occupation at least two positions
+from both ends, the four two-step paths reach four distinct occupations, each with probability
+1/4. In particular, j and j + 1 occur from exactly the same input. On retaining these two,
+the result is fair. The replay checks 406 interior positions.
+If geometry responds to each realized outcome through a common regular interface, the two
+mixed readings coincide. A pair of adjacent lattice occupations differs by w(n)/V in the
+population coordinates. Chain these equalities across possible trials, approximate a positive
+continuum population by rounded counts and let V grow. Continuity gives the line invariance
+of page 5. An error eV per comparison can accumulate as O(V eV ) at fixed population range.
+Control of that term is essential.
+
+What has been obtained
+The common occupation sector carries the choice. Every outcome conserves total four-
+momentum. An exact fair output with arbitrary earlier correlations needs equality of the
+two effects compressed to the allowed incoming subspace. A fixed incoming occupation with
+inert spectator multiplicity suffices. A coherent superposition over different occupations can
+fail this criterion.
+
+  This is an idealized occupation-space operation. It assumes a physical implementation of
+  the two layers, a record of the outcome and a rule assigning semiclassical geometric data
+  to each realized branch. Substituting a wavefunction average for the individual geometries
+  would change the test.
+
+The branch also obtained the polynomial argument of page 9 independently. Its later replies lead to a second, s-
+mooth route to the field law. The following pages give that route and a joint extension.
+
+One Collision and the Field Equation   /   Working paper                             29 December 2026        20
+
+[[page 21]]
+DISTINCTIONS       /    GRAVITY                                                            20   PASSIVE MATTER
+
+Remove the collision altogether
+For one species the branch found a way to select the source law using only a station-
+ary density pattern in a shrinking laboratory.
+Keep the single-valued matter response. Let ν be any finite spectator measure and p a unit
+future momentum. Write x = ℓz in a local frame. Suppose that in a fixed scaled neighborhood,
+smooth solutions tend in their matter data to
+
+                       µ(z) = ν + (a + bs2 )δp ,         s = ξ · z,    ξ(p) = 0,    a, b > 0.
+
+The limiting profile is constant along the beam. Assume a constant limiting metric in these
+components, local L1 convergence of mixed S to Φ(µ), and vanishing of the scaled connection
+terms in its divergence. The physical periods and scales may be different in each experiment.
+As on page 14, use d(div S) = 0. In the limit
+
+                                                d2
+                                           ξ∧        ξ a Φ(µ(s)) a
+                                                                   b   = 0.
+                                                ds2
+Modulo the line of ξ, the row is affine in s as a distribution. It is even, hence constant. Thus
+each positive weight increment changes the response by a tensor whose raised endomorphism
+takes ξ ♯ into its own line. A right interval of increments at each a suffices by continuity and
+the first possible end of constancy. Three rest axes and the sums of the first with the other
+two force a scalar on the whole rest space. The change is a multiple of Qp = tf(p♭ ⊗ p♭ ).
+
+The subtle step that fixes the weight
+The rectangle argument on page 10 gives separate single-velocity contributions Fp (a)Qp . Take
+two distinct velocities p, q and let q approach p. Weak continuity under merging of populations
+gives Fp (a+b) = Fp (a)+Fp (b). Continuity in weight forces linearity, and Lorentz equivariance
+identifies the coefficient throughout the unit shell. The branch’s alternative expanding stream
+test is in reply VIII.
+This passage uses actual scale families of solutions. Arbitrary kinematic sketches of a beam do not suffice. Page 25
+gives a coupled realization of the required profile tests.
+
+One Collision and the Field Equation   /   Working paper                                29 December 2026         21
+
+[[page 22]]
+DISTINCTIONS      /   GRAVITY                                                       21   CONSERVATION
+
+Can we also derive conservation?
+Suppose the trace-free law S = χ tf T has been established for one connected matter sector,
+with χ ̸= 0. Do not yet assume div T = 0. Contracted Bianchi now implies
+
+                       Fb = ∇a Tab ,         χF = 41 d(R + χ trg T ),     dF = 0.
+
+A closed one-form can be nonzero. We must eliminate the possibility of a changing scalar
+that trades energy or momentum with the matter.
+
+First result, a local force without gradients
+Let F be a continuous algebraic covector of the full matter list, with continuity under deletion
+of empty beams. Allow sources, drag and a dependence on all relative motions. In the passive
+limits of page 21 assume the corresponding F readings converge locally in L1 . Closure implies
+ξ ∧ dF/ds = 0. The change along each weight axis must lie on the line of ξ. Two nonparallel
+choices force zero change. Remove all populations in succession. In an invariant empty state
+no nonzero vector is available, so F = 0.
+
+Consequence for a single stream
+Write T = ρu♭ ⊗ u♭ with g(u, u) = 1. Then
+
+                                       Fb = ub ∇a (ρua ) + ρ ua ∇a ub .
+
+Contract with u. Its acceleration is perpendicular to it. At positive density both conclusions
+follow,
+                                 ∇a (ρua ) = 0,    ∇u u = 0.
+In a mixture only the net defect is constrained. Species may exchange momentum. In this
+argument the limiting passive profiles contain leading-order free transport. The inference
+upgrades it to exact local conservation at ordinary scales within the tested class.
+
+  A gradient force is the immediate loophole. For example G = χT +ψg implies χF = −dψ.
+  The trace-free response alone cannot see ψ. If ψ is a density-dependent pressure then steep
+  passive profiles may cease to exist. An independent scalar field introduces additional data.
+
+One Collision and the Field Equation   /   Working paper                       29 December 2026    22
+
+[[page 23]]
+DISTINCTIONS      /   GRAVITY                                                         22   FINITE DERIVATIVES
+
+What is allowed to depend on gradients?
+The next result extends the force test to any fixed finite spatial derivative order. Its
+price is a specific local preparation and stability requirement.
+Work on regular adapted initial slices, for at least two nonparallel normals through each tested
+local state and solution jet. Use free coordinates U for all beam densities and spatial velocities
+in a specified local frame. After using the equations of motion to remove normal derivatives,
+assume the tangential pullback Fi is a continuous function of U and its spatial derivatives
+through finite order r. The response has no separate dependence on the coordinate position,
+metric derivatives, past history or extra fields. Any frame changes in the tests must respect
+this same representation.
+
+Freeze all derivatives below the highest one
+At each order r ≥ 1 prescribe arbitrary lower spatial derivatives and highest derivative H,
+adding a small profile ℓr vϕ(ξ · z) on the initial surface. Here z = x/ℓ uses spatial coordinates,
+v is a direction in data space and ξ a spatial covector. Assume these data are admissible in
+regular charts. Lower derivatives tend to constants and the top one tends to H + v ⊗ ξ ⊗r ϕ(r) .
+Pull back dF = 0 and pass to this limit in distributions. Choosing ϕ(r) linear gives
+
+                                   ∆V F∥ (H) ∈ R ξ,           V = v ⊗ ξ ⊗r .
+
+The response is evaluated at the same lower data throughout this equation.
+For W = w ⊗ η ⊗r the mixed difference ∆W ∆V lies along both ξ and η. Thus it vanishes for
+nonparallel directions and by continuity for parallel directions as well. Pure powers span the
+symmetric derivative space by polarization. Increments therefore do not depend on H. They
+are additive and continuous. The top dependence is affine,
+
+                                F∥ = B(lower data) + L(lower data)[H].
+
+For r = 1 the coefficient on each scalar field is a scalar multiple of its spatial gradient, since
+every spatial covector is an eigenvector.
+This is the branch's highest derivative argument in reply X. The next page replaces a bound on top-order growth by
+scale stability. Supplying free coordinates here is a substantive physical hypothesis.
+
+One Collision and the Field Equation   /   Working paper                               29 December 2026        23
+
+[[page 24]]
+DISTINCTIONS      /   GRAVITY                                                            23   FINITE DERIVATIVES
+
+Getting the spacetime limit back to the slice
+Lemma 6. On scaled future half boxes use fb (z) = ℓFb (ℓz) so df = 0. Suppose the mixed
+stress converges in L1 to a flat conserved limit, the initial normal row converges to its cor-
+responding trace, and the scaled connection terms vanish in L1 . Then fi (0, ·) → 0 in spatial
+distributions.
+Proof. For a smooth time weight ρ supported short of the far end with ρ(0) = 1, integrate
+∂ 0 fi = ∂ i f0 ,                   Z             Z∞                       ∞
+                                 fi (0) = −            ρ′ fi dt − ∂i           ρf0 dt.
+                                               0                       0
+Test both terms against a spatial test function. Substitute the divergence of the scaled mixed
+stress plus the scaled connection terms. Integrate by parts, keeping the lower boundary
+contribution from T 0 b . All terms converge to their counterparts for the conserved limiting
+tensor, so both integrals vanish in the limit.                                              □
+
+Eliminate every order above one
+For r ≥ 2 repeat page 23 with amplitude ℓr−1 on top of a polynomial prescribing arbitrary
+lower data. The matter values now tend to constants on the initial slice. Require developments
+on a common scaled half box with the limits of Lemma 6 and constant limiting stress. This
+is the stability premise.
+The order r − 1 input varies by a bounded profile. The order r input changes by V ϕ(r) /ℓ.
+Affinity in that input implies that ℓF∥ on the initial slice converges to L evaluated along the
+lower profile, applied to V ϕ(r) . Lemma 6 makes this continuous limit zero. At the centre
+choose ϕ(r−1) (0) = 0 and ϕ(r) (0) = 1. Then L[V ] = 0 at the original arbitrary lower data.
+Polarize and descend through the orders.
+
+  This argument needs no sublinear growth assumption. If short spatial structure drives
+  an order-one change of the macroscopic matter fields in a shrinking time, the stability
+  premise can fail. No conclusion about that theory follows from this step.
+
+One Collision and the Field Equation   /   Working paper                                 29 December 2026    24
+
+[[page 25]]
+DISTINCTIONS      /   GRAVITY                                                       24   FINITE DERIVATIVES
+
+The last derivative and the coupled witness
+At order one use the finite-amplitude density profiles on page 21 with arbitrary bounded
+initial velocity gradients in the chosen frame. In a tilted frame the limiting wave is advected
+with its beam. Its flat stress is conserved because ξ(p) = 0. The initial spatial direction can
+be chosen freely by solving for the temporal component of ξ. Require the stated profile limits
+with convergence of rescaled initial density gradients and ordinary initial velocity gradients.
+Lemma 6 kills the density gradient coefficients wherever the profile has nonzero slope. A
+translated profile probes any positive density.
+Now F∥ is a continuous function of the matter values and initial velocity gradients only.
+Repeat these same density profiles. The unscaled tangential force on the slice has an ordinary
+limit with the velocity gradients constant. Spatial closure forces its variation to lie along
+the chosen spatial covector. Two different directions give independence from density. By
+continuity under deleting all empty beams, including their velocity labels and derivatives,
+the result is zero in vacuum and hence everywhere. Two nonparallel normals annihilate the
+remaining component. This proves F = 0 and the conclusions of page 22 under the finite-order
+assumptions.                                                                                □
+
+Why the tests are consistent with a coupled spacetime
+In scaled coordinates the Einstein constraints have sources multiplied by ℓ2 . For analytic data
+choose                                                                 
+                                                              0 C D
+                                                                       
+                    h = dx2 + A2 (dy 2 + dz 2 ),   Korth =  C B 0  .
+                                                              D 0 B
+Allow A = A(x, y, z). Its scalar curvature is
+
+                                −4Axx /A − 2(Ax /A)2 − 2A−2 ∆y,z log A.
+
+The momentum equations have principal block diag(−2, 1, 1) on ∂x (B, C, D). The Hamilto-
+nian equation solves for Axx . Use analytic initial values A = 1, Ax = B = C = D = 0 at
+x = 0. As on page 13 reduce to first order. Analytic dependence on ℓ gives h = I + O(ℓ2 ),
+K = O(ℓ2 ) on a common scaled patch. Normal evolution at ℓ = 0 is flat free transport, giving
+the stipulated limits. Spatial velocities may be prescribed as analytic functions of the scaled
+position and ℓ, including terms of order ℓ for their physical gradients.
+This extends the branch's one-dimensional witness. It checks consistency for freely streaming beams in Einstein
+theory. The theorem cannot require competing theories to admit these preparations.
+
+One Collision and the Field Equation   /   Working paper                            29 December 2026        25
+
+[[page 26]]
+DISTINCTIONS      /   GRAVITY                                                        25    TESTS
+
+How precise must the comparisons be?
+Two ways the experiment can fail
+A finite set of noisy comparisons cannot establish exact functional universality. There are two
+distinct questions. How close is a derivative to the allowed line? How well does a physical
+experiment estimate that derivative?
+Let Mc denote the exact matrix on page 7 after normalizing each row to Euclidean length one
+in the displayed coordinates. For a candidate derivative vector v, singular value decomposition
+gives
+                               dist(v, RD) ≤ ∥M cv∥2 / s35 (Mc).
+
+Here s35 is the smallest positive singular value in decreasing order, approximately 0.0003363.
+This estimate has a large amplification factor. A perturbation in the weak direction may be
+difficult to exclude. Exact rank and experimental conditioning answer different questions.
+
+An observation with finite increments
+Suppose a single normalized mixed reading g(t) along the tested population line has |g ′′ | ≤ B
+on [0, h] and its observed change is bounded by δ including error. Then
+
+                                           |g ′ (0)| ≤ δ/h + Bh/2.
+
+This follows by integrating the derivative from zero to h. Taking h too small magnifies noise.
+This estimate assumes a smooth response even though the exact characterization needs only
+continuity. Geometric reconstruction errors and uncertainty about which populations changed
+also need to be controlled.
+
+A finite coincidence that fails outside the experiment
+Even if all measured mixed readings match, a smooth perturbation of the response supported
+on an unvisited population region can escape. The tilted tests restrict a law defined on a
+full family of realizable histories. They provide specific tests that could falsify a candidate
+response.
+
+  Try the accompanying lab. Vary the counts, apply and undo the exchange, then
+  change the orientation. The measured crossing flux remains fixed at each orientation.
+  Compare the trace-dependent alternative. A collision law can agree at one angle and
+  disagree at another.
+
+One Collision and the Field Equation   /   Working paper                29 December 2026      26
+
+[[page 27]]
+DISTINCTIONS      /   GRAVITY                                                         26    MICROSCOPIC LIMIT
+
+Where a pointwise response could come from
+The branch’s eleventh reply returns to the ball of normalized predictive states. It gives a way
+to replace a bare forgetting-rate assumption with a test on the instrument itself.
+Lemma 7. Let the ignored-contact channel on a Euclidean unit ball be T (x) = b + M x,
+the sum in unnormalized coordinates of positive letter maps. Suppose the stationary state π
+is unique and the span of all unnormalized word images of π has dimension at least three,
+including the mass coordinate. Then ∥M 2 ∥op < 1.
+Proof. Comparing the images of opposite points gives ∥M ∥op ≤ 1. Equality for M 2 would
+give a unit vector v with |M v| = |M 2 v| = 1. The images b ± M v lie in the ball, forcing
+b = 0 by the sum of their squared norms. Thus π = 0 in normalized coordinates. The images
+T 2 (±v) are pure and antipodal. By extremality every two-letter map sends these endpoints
+to their respective image rays or zero. By linearity each such map sends their midpoint into
+the span of those two rays.
+Shorter words on the stationary input are sums of length-two word images by padding before
+the word. But the cumulative span from a single initial ray must grow at each length until
+it stabilizes, since a stalled span is invariant under every letter. By length two it already has
+dimension at least three. This is a contradiction.                                             □
+
+A quantitative use
+For a continuous compact family driven by input U , let q = maxU ∥MU2 ∥op < 1. If the last 2k
+contacts are within η of U , let ω(η) bound the change of a channel on the whole state ball.
+Inserting one frozen two-step map at a time gives
+
+                                                                   2ω(η)
+                                           |xnow − πU | ≤ 2q k +         .
+                                                                   1−q
+
+One block contributes at most 2ω(η) by nonexpansion. Sum the resulting geometric series.
+The stationary state is continuous by the same estimate applied to two constant inputs.
+This controls the averaged state after the signs have been ignored. A later readout that also accesses those signs,
+another long-lived field or the full state of an unobserved register lies outside the bound.
+
+One Collision and the Field Equation   /     Working paper                             29 December 2026         27
+
+[[page 28]]
+DISTINCTIONS      /   GRAVITY                                             27   MICROSCOPIC LIMIT
+
+Forgetting must beat measurement error
+Local equilibration alone need not make a local curvature measurement reliable. S-
+mall loops amplify any remaining calibration error.
+Suppose an operational readout is a bounded Lipschitz function of the surviving state and
+the local input, with no other incoming record. On profiles of scale ℓ with contact spacing
+at most δ, the last 2k input changes relative to the present are bounded by Ckδ/ℓ. If ω is
+Lipschitz, the history-dependent part of the readout is at most a constant times
+
+                                                 q k + kδ/ℓ.
+
+A direct calibrated tensor readout becomes pointwise if k grows and kδ/ℓ → 0. This singles
+out a specific mechanism for a local response. One still needs the physical identification of this
+readout with the tensor and evidence that the local inputs contain only the claimed matter
+data.
+
+A small-loop test
+For transport around a loop of size s, the desired curvature term is of order s2 . Suppose
+an ideal finite-direction reconstruction has bounded conditioning in fixed area units and bias
+bounded by Cs/ℓ, for instance under bounded curvature and an O(1/ℓ) bound on its deriva-
+tive. With absolute table error ϵ, the total tensor error is bounded by a constant times
+
+                                             s ϵ + q k + kδ/ℓ
+                                               +              .
+                                             ℓ        s2
+This follows by subtracting the reference identity and dividing each transport coefficient by
+its area. Here all lengths use one fixed unit and the estimate applies to a family with the
+stated uniform bounds.
+For example take s = ℓ2 , δ = ℓ6 , ϵ = ℓ5 , and k of order log(1/ℓ) large enough that q k ≤ ℓ5 .
+All terms tend to zero. This is a sufficient scaling, with no optimality claim. A nonzero fixed
+error floor or contact cutoff spoils this asymptotic argument.
+
+  The contact rule can erase old preparation information and still equilibrate to the wrong
+  inputs. If two worlds carry an extra local scalar into the instrument, both can forget
+  perfectly and disagree about curvature at the same matter population. Locality and
+  completeness of the input list are separate tests.
+
+One Collision and the Field Equation   /   Working paper                  29 December 2026     28
+
+[[page 29]]
+DISTINCTIONS      /   GRAVITY                                                                28   SYNTHESIS
+
+What the interaction space must supply
+There are now two distinct ways to test the coupling, and a way to state precisely
+what each one assumes.
+
+Across a collision
+A regular shared boundary fixes the three mixed curvature components. One reversible pop-
+ulation exchange forces invariance along its occupation interval. Tilted boundaries isolate the
+contributions of the individual beams. One allowed momentum relation with four nonparallel
+legs of rank three equates their couplings. Composable placements allow that equality to
+spread.
+This argument permits other gravitational dynamics between exchanges so long as they retain
+the same local trace-free response and support the required interfaces. In particular the proof
+does not assume a Hamiltonian representation of gravity or impose a fixed time step.
+
+Inside a smooth region
+A standing ripple tests what an additional beam can contribute. Independent variations in
+distinct velocities make those increments additive across beams. Coalescence or an expanding
+stream fixes their weight dependence. A stable family of small preparations can constrain the
+force as well. With the closure and nonzero-coupling assumptions this gives
+
+                                           S = χ tf T,      ∇a Tab = 0,
+                G + Λg = χT,               ∇u u = 0 for a single isolated massive stream.
+
+In the smooth route, distinct species still require an exchange test or another link to force
+equal coefficients.
+
+What a persistent observer alone cannot establish
+A persistent finite record does not entail a metric, a mass shell, an open range of permitted
+preparations or the absence of other local fields. The flat counterexample rules out deriv-
+ing nonzero coupling from the collision protocol. A hidden controller can reproduce passive
+records while learning the experimenter’s settings. Both counterexamples survive longer ob-
+servation under their stated access rules.
+A decisive next experiment would tie the allowed boundary changes and the suppression of uncontrolled records
+to a single microscopic rule, with an independent gravitational measurement of its matter content. The present
+constructions specify tests such a model would have to pass.
+
+One Collision and the Field Equation   /    Working paper                           29 December 2026       29
+
+[[page 30]]
+DISTINCTIONS      /   GRAVITY                                                          29    AUDIT
+
+What was checked
+The finite calculation
+The replay constructs M directly from the momenta and normals, computes a nonzero integer
+minor, checks the trace-free kernel, drops each orientation separately and tests a nonlinear rival
+law. It derives the integer row combinations in the Lean file again from those inputs. The Lean
+kernel checked the literal row identity without any axioms. The implication for evaluation
+against arbitrary real lists uses standard Lean foundations. The verification transcript lists
+the dependencies.
+The physical construction of the rows, the passage from the reduced equations to the one-
+dimensional kernel, the functional arguments and differential geometry are mathematical
+proofs in this paper. The Lean certification covers the indicated algebraic steps only.
+
+The continuous calculation
+We checked the Hamiltonian and momentum identities symbolically, the threshold derivative
+at all twelve tilts, 2,400 forward steps and inverse operations, the highest derivative block
+of the scaled constraint equations and the transverse response ranks. The local existence
+arguments use analytic PDE theory. We have not run a numerical spacetime evolution or
+performed a physical experiment.
+
+Independent supplementary proofs
+Hidden flux supplies the three-particle gate, its angular smoothing, 30-setting certificate
+and a version allowing distinct geometric initial data.
+Hidden redistribution gives the six-layer moment construction, a second independent rank
+certificate, the compact constraint data and the proof of first-derivative agreement across the
+entire initial surface.
+Private interventions gives the setting construction, the limits of positive replacement and
+a signed estimator theorem. The executable checks use the Common World branch’s actual
+instrument.
+
+Exchange record
+The packet preserves incoming notes III through XI and outgoing notes IV through VI. The
+branch developed the occupation gate and standing profiles. We reached the pole proof and
+spatial first-derivative argument independently. The boundary trace estimate and higher
+derivative stability step extend that exchange. Earlier handoffs sometimes state a conjecture
+before the next one qualifies it. The claims here use the stated premises on pages 3–28.
+
+One Collision and the Field Equation   /   Working paper                  29 December 2026      30
+
+[[page 31]]
+DISTINCTIONS      /   GRAVITY                                                     30   SOURCES
+
+Research context and references
+Geometry and the Cauchy problem
+É. Gourgoulhon, 3+1 Formalism and Bases of Numerical Relativity, sections 2.5 and 4, gives
+the hypersurface identities and evolution framework. Our signature and sign for K are stated
+explicitly on page 3. A. D. Rendall, Local and global existence theorems for the Einstein
+equations, discusses initial constraints and local existence.
+H. Andréasson, The Einstein–Vlasov System/Kinetic Theory, equations (33)–(34) and Theo-
+rem 1, states the smooth local result of Choquet-Bruhat used by the compact kinetic supple-
+ment. The analytic stream models on pages 13 and 25 use Cauchy–Kovalevskaya directly. A
+cold stream is not a smooth momentum density.
+
+Precedents for the source question
+R. Acuña-Cárdenas, C. Gabarrete and O. Sarbach, An introduction to the relativistic kinetic
+theory on curved spacetimes, Theorem 5, gives the standard collision-invariant classification.
+Our mixed normal readings are tensor-valued responses to entire populations. We use a
+particular finite test instead of assuming an additive collision invariant.
+S. Weinberg, Photons and Gravitons in S-Matrix Theory obtains an equivalence result from
+soft massless-particle amplitudes. G. F. R. Ellis and collaborators discuss trace-free gravity,
+conservation and the integration constant. These are relevant comparisons. The collision
+argument uses neither a soft-particle theorem nor a thermodynamic equation of state.
+
+Companion work
+What Returns Changed supplies the earlier stress-perturbation result, the wave measurements
+and the distinction between calibration and geometry. What a Travelling Reference Can Prove
+and the Common World replies supply the observer controls. The supplements include further
+references on exact sampling and the query bounds.
+
+  The proposed results are working mathematical arguments and synthetic tests. The cited
+  works support the indicated background results. They do not validate our constitutive
+  assumptions, physical realization or originality.
+
+One Collision and the Field Equation   /   Working paper                29 December 2026    31

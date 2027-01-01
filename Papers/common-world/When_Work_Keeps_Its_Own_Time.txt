@@ -1,0 +1,651 @@
+When Work Keeps Its Own Time
+Common World · MLXXXI–MC
+Source paper   When_Work_Keeps_Its_Own_Time.pdf
+
+§ 1   THE RESULT   /   The work prevents its own delays
+
+Two customers use a record in turn. Each time they meet, they must tell whether the next item belongs to the same job. A wrong answer can send somebody else's records down the wrong route.
+
+Scatter the records in an arbitrary order. Permit a meeting only when both customers can answer their questions. Let any such meeting happen next. Do nothing else to organize the population.
+
+If each customer can inspect two more positions behind its incoming record, service continues forever exactly when each direction has more than one third of the records. In that range, every possible continuing order clears all runs longer than two. Every customer keeps getting turns.
+
+A calculation can involve nearly every initial display. Its last two participants recognize completion and use the answer while other jobs cross theirs. The rule reads neither the population size nor an elapsed time. The same local test that protects a customer against acting too soon prevents a long gap from forming.
+
+Where the force comes from
+
+This is a conditional result about shared work. It takes an incidence order, a right that changes hands, finite observation and a duty to distinguish adjacent jobs. A stronger restoration requirement selects equal traffic. Bare recoverability implies none of those demands.
+
+Motion means progress in completed encounters. Nothing here puts a lower bound on encounters per second. And an arbitrary disordered order cannot be permanently compressed by a closed finite permutation. These two limits survive the construction.
+
+§ 2   ORIENTATION   /   Three ways to read the argument
+
+For the mechanism
+
+Pages 3–8 give the local job, its information requirement and the exact transition. Pages 9–12 show why a blocked population would have to contain too many carriers of one kind. Nobody tests the density during service.
+
+For the geometry
+
+Pages 13–20 derive equal traffic, a metric on differences in completed work, an exact worst wait, and layers of mutually compatible events. The layer order reconstructs a previously clocked model of shared records. There is no instruction to update one entire layer at once.
+
+For the customer
+
+Pages 21–25 follow an actual computation. Its extent is set by changes in existing task information. A corner identity gives the answer. A family of size $N$ makes $N-1$ original displays individually relevant to a single local switch. Then we run the rule in the earlier packet implementation.
+
+Pages 26 onward examine what the proof spends. Three independent studies test different physical completions.
+
+Distinguish a job boundary, a recurring phase and a dated historical event. A customer can recognize the first without being able to count the others.
+
+Page 38 removes the separate attributes for a data-dependent task.
+
+The predecessor is When the Encounter Is Enough, W501–504. Its finite file needed a restriction on spacing or trains with controlled headways. Here the operative demand is made at every meeting.
+
+§ 3   OLD DUTIES   /   Where the ring comes from
+
+Take a connected collection of displays. An old answer is the binary difference across a pair. A nontrivial handover of two answers changes just their shared display. Every other answer must stay where it was.
+
+A third protected comparison through the same display would also change. So a site permitting every such handover must have degree two. A site of degree one has no pair to exchange. Accordingly, when every member of a finite simple connected component owes repeated handovers, it is a cycle. This is the incidence argument from W501. Junctions with a larger editing authority can escape it.
+
+Number the displays $s_i$ for the proof. Bond $i$ joins $i$ to $i+1$. Its current answer is
+
+    d_i=s_i\xor s_{i+1}.
+
+Indices are modulo $N$. One full lap of answers has XOR zero. Conversely any such list is possible, with either value for the first display. Thus the sole linear constraint on the answers is the lap relation.
+
+What is already available
+
+The pair duties give incidence and an order up to reflection. They supply neither lengths nor coordinates usable by a participant. Each incidence also needs a physical way to present a record to one of its ends. We charge that separately. The theorem uses a simple component with $N\ge 2k+2$, where $k$ is the number of additional positions visible on each side. The small degenerate rings are unnecessary.
+
+§ 4   CUSTODY   /   One presentation, two claimants
+
+A bond has one live presentation. Its two ends owe alternating uses. Once one end has used the record, it must release it to the other before it can use the bond again. A local transaction serves both incident records together. No independent transfer of priority is permitted.
+
+Write $1$ for a presentation to the right endpoint and $0$ for one to the left. These names depend on an arbitrary orientation in the proof. At $i$ both presentations are present exactly when
+
+    (w_{i-1},w_i)=(1,0).
+
+Returning them to their other ends gives $(0,1)$. Two equal presentations cannot serve the same site. Reflection reverses the word and interchanges the two names, preserving this rule.
+
+What actually moves
+
+Under the handover duty the old answer from the left must emerge on the right and conversely. A right-going answer therefore advances by one bond, the other retreats by one. No answers of the same kind overtake each other. The orders of both streams survive indefinitely.
+
+This spends a real binary distinction per bond if the two possible presentations are independently selectable. It can be the position of an existing operand. If the two sides could both use a copy, or if a bond could silently reassign its turn, the alternating claim would no longer follow. An indefinitely quiet, fully reversible store is a counterexample to deriving traffic from preservation alone.
+
+§ 5   THE TRANSFER   /   Only one display can change
+
+Let the consecutive displays at a meeting be $L,M,R$. The incoming answers are $A=L\xor M$ and $B=M\xor R$. The old duties require
+
+    L\xor M'=B,\qquad M'\xor R=A .
+
+Both equations force exactly the same response,
+
+    \boxed{M'=L\xor M\xor R=M\xor A\xor B.}
+
+The transfer is self-inverse given the meeting. It can leave the display unchanged when the two answers agree. Both presentations still change hands. All other comparisons retain their values. The operation needs no standard zero for $M$.
+
+Two kinds of information
+
+Each answer also carries an arbitrary immutable binary job attribute. This might say which of two existing processes the record serves. The attribute travels with its answer. The two bits are allowed to vary independently, subject only to the lap relation on the answers. They need no initial agreement, unique marker, periodic pattern or particular proportion.
+
+Changes of attribute along one stream separate consecutive blocks of work. Equal attributes at distant positions do not identify a global group. A constant circular stream has no endpoint and makes no finite block request. This is important when testing perfectly uniform inputs.
+
+A local customer additionally owns two occupied registers. We will give a precise condition for switching them. Their contents need never start equal, different or blank.
+
+§ 6   THE TASK   /   When has this job ended?
+
+At every transaction each side separately owes its customer an answer. Is the current item the last one before the attribute changes in the incoming sequence? For the right-going item, inspect the next right-going one behind it. For the left-going item, inspect the next left-going one in the other direction.
+
+The parties can inspect the two items meeting now and the $k$ other bond positions on each incoming side. There is no cache of unseen attributes, no copied boundary labels and no claim about their statistics. The action must work uniformly over the admitted inputs.
+
+A safe meeting needs another $1$ among the $k$ positions on the left and another $0$ among the $k$ positions on the right. This condition is sufficient. In the stated model it is necessary.
+
+For sufficiency read the nearest qualifying item each way and compare. For necessity change just the next unseen attribute on a missing side. The entire permitted view is unchanged. That customer's correct answer flips. No procedure on this view can be correct in both cases. A random choice cannot give certainty either.
+
+We use streams with at least two items apiece and access limited to the corresponding incoming side for this test. A known singleton, more distant observations, a stored prediction, or a promise relating the labels changes the argument. The separate answers matter. If only their conjunction were owed, one negative answer could sometimes suffice.
+
+§ 7   THE INVERSION   /   A reading error and a gap coincide
+
+A violation is a particular window of $k+1$ consecutive bonds that all point the same way. The initial word may have many such windows. Consider the act of changing $10$ to $01$. Windows containing both changed positions are mixed before and after.
+
+Only two other windows can become violations. The one ending at the newly written $0$ fails exactly when all $k$ earlier positions are $0$. The one beginning at the newly written $1$ fails exactly when all $k$ following positions are $1$. These are precisely the two failures of the observation test.
+
+    \boxed{\text{Both next items visible}\iff
+    \text{no new violation at this meeting}.}
+
+Consequently, if $V$ is the set of bad windows by location,
+
+    V_{\rm after}\subseteq V_{\rm before}.
+
+Why this implication matters
+
+A device implementing the read cannot safely perform a transfer that would open a long gap. We have supplied a need for a correct customer response. We have supplied no objective for a desired density, no detector for the largest gap and no motion dedicated to closing it.
+
+The equivalence characterizes the largest set of safe local opportunities under the observation contract. A more cautious device can refuse some of them. All subsequent bounds on completed work hold for every sequence that does proceed. The claim that a legal opportunity exists concerns the full set.
+
+§ 8   ONE LAW   /   A complete local transaction
+
+For $k=2$ write the six bonds presented to a site as $a,b,x,y,c,d$. Each symbol here denotes a direction and each bond also carries its own answer and attribute.
+
+Read | Require $xy=10$, at least one $1$ in $ab$ and at least one $0$ in $cd$.
+Recognize | Compare the current attributes to those of the nearest incoming follower on each side. Keep the two Boolean results within the transaction.
+Transfer | Return both presentations. Exchange the attributes. Set $M'=L\xor M\xor R$ to carry both old answers.
+Use | If both items are last, switch the local customer's two registers when $M'=1$.
+
+The flags can be controls on the operation. They need no persistent record. A reverse transaction at a known site reconstructs the pre-contact directions and attributes, reads the same flags, undoes the switch using the still available $M'$ and undoes the display change.
+
+No part of this rule reads history counters or follows a table of dates. We assume atomic local completion and consider maximal sequences of these transactions. A sequence is maximal if it continues indefinitely or stops with no opportunity. Endless idling in the presence of an opportunity is outside that definition. We assume no preference among available sites.
+
+§ 9   THE DENSITY THEOREM   /   Which populations can keep going?
+
+Write $m$ for the number of right-going records, $n=N-m$ for the others. Transfers conserve both. For $k\ge2$, all initial permutations have infinite maximal service precisely in the open interval
+
+    \boxed{\frac{1}{k+1}<\frac{m}{N}<\frac{k}{k+1}.}
+
+First prove that no word in this interval can jam. Write a mixed cyclic word as a sequence of runs $0^{a_j}1^{b_j}$ with positive lengths. The descent from $b_j$ into $a_{j+1}$ can fail for just two reasons,
+
+    \begin{aligned}
+    L_j &: \quad b_j=1,\quad a_j\ge k,\\
+    R_j &: \quad a_{j+1}=1,\quad b_{j+1}\ge k.
+    \end{aligned}
+
+If every descent fails and some $L_j$ holds, $R_{j-1}$ is impossible. Thus $L_{j-1}$ holds. Going around forces every $L$, so $n\ge km$. If there is no $L$, every $R$ holds, so $m\ge kn$. Both alternatives contradict the open interval.
+
+The proof works from a completely segregated word and from a word with many isolated gaps. The only information it needs for the prediction is the mix. A member of the population never makes that prediction.
+
+The reverse implication uses the fact that a bad window cannot stay put through enough work. This gives a finite formation bound as well.
+
+§ 10   FORMATION   /   An uncleared gap pins a cut
+
+Suppose a particular bad window remains at the end of a sequence. It has survived from the beginning by inclusion of the bad sets. A site between two bonds inside it cannot have served. Cut the circle there. In this open word every service removes exactly one inversion, a $1$ earlier than a $0$.
+
+At most $mn$ inversions could have existed. Thus after $mn+1$ completed services there are no bad windows. Even without an initial defect, any particular site can be omitted for at most $mn$ services by exactly this cut argument. It applies on any interval.
+
+    mn+1\le \lfloor N^2/4\rfloor+1.
+
+Inside the strict density interval the preceding page guarantees that the work can continue this far and forever. Hence every window is repaired and every site recurs. The arbitrary order of service cannot starve one site by attending to the others.
+
+Outside the interval
+
+A word with no violations has $n\le km$ and $m\le kn$ by counting gaps after members of each kind. Outside the closed interval such a word is impossible. At equality every gap of the more abundant kind has length $k$ and the minority is isolated. All descents are blocked. Thus even at equality every maximal sequence stops, either earlier or upon reaching that order.
+
+No use of probability or fairness enters this bound.
+
+§ 11   WHAT MOVES   /   Spacing measured by encounters
+
+Once formed, the number of bonds from an item to its next same-kind follower is between $1$ and $k+1$. This is an order distance. For $k=2$, a gap of length three has two intervening items of the other stream.
+
+At $k=1$, safety forces the local word $1100$ and changes it to $1010$. No new length-two violation can be made. An infinite sequence would have to reach strict alternation by the cut argument. There no transfer is legal. Two further observations per side are the minimum symmetric reach for sustained service in this model.
+
+The customers really travel
+
+At any fixed site the successive right arrivals are exactly the right-going carriers initially behind it in nearest-first circular order, repeated. No overtaking and indefinite service prove this, since the nearest cannot be skipped. Left arrivals obey the reflected statement. In $m$ local visits each right-going carrier passes this site once. In $n$ each left-going carrier does.
+
+Let $F_i$ count services during an interval of $T$ total services. A shared bond changes hands alternately, so $|F_i-F_{i+1}|\le1$. Summing along arcs and using $\sum_i F_i=T$ gives
+
+    \frac{F_i}{T}\longrightarrow\frac1N,\qquad
+    \frac{\text{advances of a given right-going carrier}}{T}
+    \longrightarrow\frac1m .
+
+The second result follows by summing over sites. This fixes long-run relative motion, with no unit of duration.
+
+§ 12   CONCURRENCY   /   No arbiter has to choose correctly
+
+Two currently admitted sites cannot be adjacent. Their pairs of bonds are disjoint. Their display writes are also disjoint. At separation two, they may share a display as an unchanged input.
+
+A follower needed by one site can move while another site works. Its identity cannot change by overtaking. If it moves at all, it approaches the waiting contact and remains within view. Its job attribute stays intact. Thus each site stays admitted until served. Each computes the same local answers in either order. The final state of all displays, presentations, attributes and customer registers agrees exactly.
+
+The argument includes the customer operation. Commutation of a direction word alone would leave open whether some other part of the population got a different answer.
+
+This gives a direct implementation as local transactions. Independent ones may finish in either order. If parallel completions are allowed, any set initially enabled can be serialized. A physical implementation must still ensure the local atomicity and stable reads used here.
+
+A stronger order-independence
+
+Two legal finite histories from the same state with the same count at every site produce the same material state. Take the first transaction of one. It occurs in the other, where it was admitted from the start. Commute it left across all earlier transactions using persistence and the pairwise result. Remove that common first step and repeat.
+
+This reasoning includes the transient from disorder. It does not require that the population know which two histories are being compared.
+
+§ 13   RESTORATION   /   The customer selects the balance
+
+A stationary customer lends its display while the arriving records are being processed. It must get the original value back at the end of the first pass, before either incoming stream reuses a carrier there. There is no extra restoration step. Require this for every assignment of the original display bits, from any cut through a live history.
+
+Suppose $m\le n$. After $m$ visits the customer has processed the set $P$ consisting of all right-going answers and exactly $m$ of the left-going ones. Its display has changed by
+
+    \bigoplus_{e\in P}d_e .
+
+If $m=n$, this is the lap relation and vanishes. If $m<n$, choose one included edge and one omitted edge to have value one, all others zero. This is an admissible answer list. It changes the borrowed display. Reflection covers $m>n$.
+
+Restoration at the first reuse for arbitrary data holds exactly at equal population. The restored value need never have been copied, named or tested.
+
+The deadline here is precise. We require the value back at the reuse boundary. An incidental equality several visits earlier is insufficient. The proof does not require the site to detect the first lap. The identity holds over every interval of $m$ successive local visits in a balanced ring.
+
+The restoring duty is stronger than reversible transport. Six right-going and eight left-going inputs can keep circulating at reach two and fail the restoring duty. The law conserves the mix. It cannot rebalance a defective population by itself.
+
+§ 14   HIDDEN COORDINATES   /   A height made of obligations
+
+Assume $N=2m$. From any direction word integrate
+
+    H_{i+1}-H_i=1-2w_i .
+
+Balance is exactly what makes the integer $H$ single-valued around the ring. A change of common origin is immaterial. The heights exist in the proof only. A meeting raises $H_i$ by two and leaves all other heights alone.
+
+Once all violations are cleared, sums of $k+1$ consecutive slopes have magnitude at most $k-1$. Thus the admissible cuts are exactly the integer profiles of alternating parity obeying
+
+    |H_{i+1}-H_i|\le1,\qquad
+    |H_{i+k+1}-H_i|\le k-1.
+
+Indeed the first condition with parity forces unit slopes. The second excludes just the two monochrome words. An increment of two is authorized precisely when the result still satisfies the inequalities.
+
+An induced graph
+
+Give the nearest edges length one and edges spanning $k+1$ positions length $k-1$. Write $d(i,j)$ for the shortest path cost. It is the tight extension of the bounds above. The longer edges summarize an inspection constraint. They do not give a physical channel to send data across the intervening sites.
+
+For $k=2$ every edge has length one. A site can serve exactly when it is below all four vertices at offsets $\pm1,\pm3$. The last two comparisons are already made by testing the two followers.
+
+§ 15   WHICH CUTS OCCUR?   /   An exact extension criterion
+
+Let $H$ be a present admissible profile and $K$ another with the same vertex parities. Precisely the following targets can be reached without going backwards,
+
+    K_i\ge H_i\quad\text{for every }i .
+
+Necessity follows from the increments. For sufficiency choose a vertex of smallest current height among those still deficient. If a neighbor $j$ of edge cost $c$ prevents a raise, then
+
+    H_i+2>H_j+c,\qquad H_i=H_j+c .
+
+The second statement follows from parity and current admissibility. But then $K_j\ge K_i-c\ge H_j+2$, so that neighbor is also deficient and is strictly lower. This contradicts the choice of $i$. Raise it and continue. The sum of remaining increments decreases at every step.
+
+Given any nonnegative vector of proposed service counts $F$, it is realizable exactly when $H+2F$ obeys the same inequalities.
+
+The construction using a minimum is a proof of existence. No site needs it as a policy. Every continuing local order has the guarantees below.
+
+This proves communication of all capped balanced direction words. Align parities and add a sufficiently large even constant to a proposed target before applying the criterion. A common shift by two returns the entire direction word after one service per vertex. The records can have changed in the process.
+
+§ 16   A MEASURE OF SEPARATION   /   Distance is maximal disagreement
+
+Let $F_i,F_j$ count services in a common segment of a history after formation. Both the beginning and ending profile obey the distance bounds, so
+
+    |F_i-F_j|\le d(i,j).
+
+Conversely fix $j$. The two profiles $H_i=-d(j,i)$ and $K_i=d(j,i)$ are admissible. Distances have the required parities since every edge cost has the same parity as its displacement and the circumference is even. The triangle inequality gives all required edge bounds. The extension criterion realizes exactly $F_i=d(j,i)$ with $F_j=0$. Hence
+
+    \boxed{d(i,j)=\max_{\rm intervals}|F_i-F_j|.}
+
+This is a measurement in terms of how far ahead one customer's work can get. It is exact without a spatial calibration. It depends on the incidence and the task that defines an admissible meeting.
+
+An example at reach two
+
+For shortest ordinary arc length $r$, a jump can cover one or three positions. Thus
+
+    d=\lfloor r/3\rfloor+(r\bmod3).
+
+The expression is attained by jumps of three followed by unit jumps. It is the least number of the parity of $r$ at least $r/3$, so no longer winding can improve it. At displacements $1,2,3,4,5,6$ the distances are $1,2,1,2,3,2$. An inspection constraint can make work three sites apart more tightly linked than work two sites apart.
+
+§ 17   EXACT DEADLINES   /   The longest wait, at every horizon
+
+Write $W=\sum_i d(j,i)$, independent of $j$. Summing the discrepancy gives $|T-NF_j|\le W$ for $T$ completed services. Across admitted starts and all orders the exact minimum is
+
+    \boxed{\min F_j(T)=\max\{0,\lceil(T-W)/N\rceil\}.}
+
+From $-d(j,\cdot)$ raise the whole profile by $2p$, then go to $d(j,\cdot)+2p$. This gives $W+pN$ moves with exactly $p$ at $j$. Taking a prefix for the least suitable $p$ proves sharpness. A call at $j$ can immediately precede the lower profile or follow the upper one. Indeed changing the center alone outward by two in the corresponding reverse or forward direction still obeys every edge inequality.
+
+$N$ | 12 | 24 | 48 | 96
+$W$ at reach two | 20 | 64 | 224 | 832
+$W$ at reach three | 26 | 90 | 324 | 1,224
+$W$ at reach four | 30 | 104 | 384 | 1,458
+
+At reach two, $W=N^2/12+O(N)$. A farther view admits looser spacing. That added freedom can increase the worst wait. On the 24-site ring every 65 consecutive moves must include every customer. In 1,000 moves each gets at least 39. Both bounds are attained for a chosen customer.
+
+These numbers count completed operations. Several can take place concurrently. A move count is neither elapsed time nor the length of a causal chain.
+
+§ 18   OVERLAPPING REQUESTS   /   How soon could everyone finish?
+
+One vertex receiving $p$ calls forces at least $(p-d(i,j))_+$ calls at every other vertex, where $x_+=\max(0,x)$. This lower bound is simultaneous. Start at $H_i=d(j,i)$ and reach
+
+    K_i=\max\{H_i,2p-d(j,i)\}.
+
+The maximum preserves parity and all distance bounds. The shortest interval containing $p$ calls at $j$ therefore has exactly $\sum_i(p-d(i,j))_+$ moves.
+
+A fixed start and many customers
+
+Suppose now that sites $a$ in a nonempty set $Q$ need at least $r_a$ visits each, beginning at a specified $H$. The earliest joint solution by total work has final profile
+
+    Z_i=\max\left\{H_i,\ \max_{a\in Q}
+    \big(H_a+2r_a-d(a,i)\big)\right\}.
+
+Every solution dominates $Z$. The displayed maximum is feasible, so the exact work is $\sum_i(Z_i-H_i)/2$. Dually, under upper quotas $p_a$ on calls, the longest admissible interval ends at
+
+    U_i=\min_{a\in Q}\big(H_a+2p_a+d(a,i)\big).
+
+This profile dominates the start and respects every quota. These formulas follow from the same extension argument. Joint demand is measured by the maximum of overlapping requirements. Adding their separate costs would count some compulsory work twice.
+
+§ 19   EVENTS   /   Where the alternating layers went
+
+Take $k=2$ after formation. Name the event raising $H_i$ from $t-1$ to $t+1$ by $(i,t)$. Each incident neighbor in the induced graph must first have reached $t$. Equivalently its event at $t-1$ must already have happened, possibly before the chosen cut. It cannot advance farther while waiting for $i$.
+
+Conversely, those predecessors enable this event once the previous event of $i$ is done. Consecutive events of $i$ are already ordered through any neighbor. Thus legal histories are precisely the orders respecting these prerequisites, starting above the given cut. Events at equal $t$ are on alternating sites and commute. At the next $t$ the complementary sites occur.
+
+The population does not ask what layer it is in. The layers are a way to read the common dependencies of all possible orders of work.
+
+To obtain a full layer description from a ragged cut, choose a higher profile taking two consecutive values on the two parities. It is reachable by page 15. An actual history can pass through without ever having that exact simultaneous state. Every required finite prefix nonetheless occurs as a set of events by recurrence. The commutation proof lets us evaluate this cut consistently.
+
+A prerequisite path can cross three ranks in one layer. Transport of the comparison itself moves only one. The dependency bound and the speed of a particular carried answer are different measurements.
+
+§ 20   SHARED PAST   /   Recovering an earlier clocked rule
+
+Consider the four-bit displays of When a Repair Sets the Clock, pp. 2–5. Let $E=L\xor R$, componentwise. At each contact that model uses $M'=M\xor f(E)$ where $f(E)=E$ for odd parity or for $1100,1010,1001$, and zero otherwise. Adopt that routing demand here on a four-bit display. In the no-exchange cases the two incident answers have the same parity. The projected parity answers therefore always exchange.
+
+All the preceding conclusions about direction and the display bit apply to that projection. The entire four-bit update is an involution at a specified site. Simultaneous eligible sites still commute because the only written display is the center. The alternating evaluation on page 19 gives exactly the two successive sublattice updates of the other model on a layer cut. No external even–odd signal is required to perform the local transactions.
+
+What transfers
+
+The nonlinear content can change which full answer emerges on a side. A job attribute belongs here to the always-transmitted parity stream. An obligation to carry it with a reflected full word would require a separate proof. Nor does the return of a parity projection guarantee return of the other three bits. Use an additional always-exchanging lane if that is required.
+
+Statistical dating of a shared past asks for a reference distribution, observable correlations and a way to sample them. Reconstructing causal layers supplies no such preparation. It also selects neither an absolute first layer nor a sign of thermodynamic time.
+
+§ 21   RETURN   /   Where do the same partners meet?
+
+In balanced traffic write an encounter as $(i,t)$ using the height convention. After it, the right-going answer meets its next opponent at $(i+1,t+1)$. The left-going answer does so at $(i-1,t+1)$. This follows directly from the unit slope and the alternating right on each shared edge. It holds even during formation, independently of the extra prerequisites.
+
+Following both paths, the first positive step count $r$ at which the partners can meet satisfies $2r=0\bmod 2m$. The answer is $r=m$. They meet at the opposite site. Another $m$ advances return them to the original site. These are local advances of the two records. Arbitrary unrelated events can interleave.
+
+A closed use and return
+
+After formation, raising a whole cut by $2m$ is feasible. It gives $m$ services per vertex. All directions return. Each carrier crosses each vertex once. The attributes return with their carriers. All displays return by page 13. Thus the next such interval repeats the identical controlling operations at each site.
+
+With no intervening customer changes, two such intervals restore both registers everywhere. The customer has held an actual routing result in between whenever its two values differ and the accumulated control is one. A physical consumer can use the routed input during that interval. Revising it changes what comes back.
+
+No counter or global inspection marks the end of the interval. The exact recurrence is a relation between cuts through the causal history. A real asynchronous run need never present a whole equal-advance cut all at once.
+
+§ 22   THE COMPUTATION   /   A rectangle of meetings
+
+Unwrap the two streams and follow a block of $p$ consecutive right-going items and a block of $q$ consecutive left-going ones. Use maximal runs of constant attribute in each stream, numbered in order of arrival. Every member of one block crosses every member of the other on the chosen pass. Assume we follow a whole such job, including its opening.
+
+Write $A_1,\ldots,A_p$ and $B_1,\ldots,B_q$ for their carried answers. Let $S_{uv}$ be the display immediately before contact between items $u$ and $v$. Along the right-going item the next center is the current right exterior display. It is $S_{uv}\xor B_v$. The intervening bond prevents that next center from changing in between. The reflected statement gives
+
+    \begin{aligned}
+    S_{u,v+1}&=S_{uv}\xor B_v,\\
+    S_{u+1,v}&=S_{uv}\xor A_u .
+    \end{aligned}
+
+At the last contact include its own update. The display used by the switch is exactly
+
+    \boxed{S'_{pq}=S_{11}\xor
+    \bigoplus_{u=1}^p A_u\xor\bigoplus_{v=1}^q B_v.}
+
+The original opening value is part of the specified computation. It is an arbitrary occupied input. The final switch would not in general reveal the unmasked XOR of answers alone. No route is taken on the fiction that the opening display was blank.
+
+§ 23   THE DECISION   /   How the last two know
+
+Each contact in the rectangle has an immediate successor along each stream unless on that stream's last row or column. The row and column indices can be used in this proof. Neither is read by the parties. A customer detects a final row from the change in its own incoming attribute, and a final column by the other test.
+
+Only at the last corner do both conditions hold. Every other contact in the rectangle is its causal predecessor through a chain of successive crossings. The two end checks therefore jointly certify completion of $pq$ contacts including the current one.
+
+A pair can recognize that it has just completed an arbitrarily large job using two further positions per side. It need not know either length, the number already served or even which encounter started the job.
+
+If the opening is at $(i,t)$, the close is at $(i+q-p,t+p+q-2)$. A square job closes at the same site. Unequal lengths require no special case. The customer is the one at the actual closing site. A demand to return the answer to a separately named requester would be additional work.
+
+Starting in the middle
+
+Corner recognition and safety of both end tests hold from the very first transaction. A job already partly traversed at launch cannot be certified as having a particular unknown past. The formula on page 22 refers to whole rectangles in the execution, or to inputs supplied as consistent cuts of such a history. Every finite pair of nonconstant blocks has complete future occurrences.
+
+§ 24   A LARGE ANSWER   /   All but one original display
+
+Take $N=4q$ and the alternating direction word, starting with $1$ on bond zero. Choose the first $q$ arriving items from each side at site one to have one attribute and the remaining $q$ of each to have the other. This is an example of a long request. All $4q$ initial displays and all customer registers are free.
+
+The job starting at site one closes there after $q$ visits. Its incoming right answers use bonds $0,-2,\ldots,-2(q-1)$. The left ones use $1,3,\ldots,2q-1$. In the XOR of their endpoints every display occurs once except site one and the opposite site $1+2q$, which occur evenly. The opening value adds site one back.
+
+    S'_{qq}=\bigoplus_{i\ne 1+2q}s_i(0).
+
+Hold the two customer entries unequal. Flipping any of $4q-1$ input displays reverses the customer's decision. There are $q^2$ crossings in this one job. The symbolic replay at $q=256$ gives 65,536 required crossings and 1,023 individually effective inputs.
+
+The cost of a long question
+
+The law needs no selected attribute pattern to function. A particular long contiguous job does require corresponding records. With independent fair attributes, the probability that a specified $q$-item segment is constant is $2^{1-q}$. Long jobs are not typical at that distribution. The example proves capacity and nonlocal sensitivity, without claiming frequent spontaneous global synchronization.
+
+§ 25   THE INHERITED MATERIAL   /   A switch on occupied records
+
+The main replay also uses the earlier five-report packet implementation. It assigns five binary choices per position, one each for presentation, display and attribute, and two for the local customer. A choice is the selected outer work coordinate in a ten-packet motif. Its paired flip preserves the earlier outer XOR. An accompanying front operation changes an actual old approval.
+
+Write $x$ for the string of choices and $u$ for the material in the convention that removes their dressing. The inherited operations give
+
+    \operatorname{split}(\operatorname{join}(x,u))=(x,u).
+
+A transaction changes $x$ by the local rule and keeps $u$. The old approval at port $j$ is its base approval XOR $x_j$. Hence an effective edit is visible in the material. The protected older responses are those decoded in the inherited convention. A customer demanding an unchanged raw port while that very port is used as the output would be incompatible.
+
+What was run
+
+Eight positions use 400 packets. Start with four right presentations and then four left. In 96 transactions there were 376 front changes, 24 jointly recognized endings and six changes of unequal customer contents. Each step checked the split, every approval and legality of the earlier file. Applying the inverse in recorded reverse order restored the entire input.
+
+This is one implementation test. It uses the previous legal motifs and a specified allocation of ports. Its log is for verification. No log is read to make a forward decision. The replay does not prove an autonomous device capable of retaining an unlimited inverse history.
+
+§ 26   THE FIRST REPAIR   /   Which work is unavoidable?
+
+Return to a balanced but arbitrarily disordered starting word. Its heights $H$ satisfy the unit-slope relation, possibly violating many longer bounds. The distance derived from steady service gives the exact least admissible profile above that word,
+
+    \boxed{K_i=\max_j\{H_j-d(i,j)\},\qquad
+    R_i=(K_i-H_i)/2.}
+
+Every later repaired cut dominates $K$. It follows that every formation must serve $i$ at least $R_i$ times. The maximum preserves the correct parities and obeys all edge bounds by the triangle inequality.
+
+A local path to equality
+
+At an intermediate profile $h$, choose a lowest vertex still below $K$. If the service is blocked, then on some incident edge of cost $c$ one has $h_i+2>h_j+c$. This test remains valid during disorder. Unit edges require the two presentations. The two longer bounds forbid precisely the newly created bad windows on page 7. Earlier violations elsewhere are irrelevant.
+
+Parity now gives $h_i\ge h_j+c$, including in the presence of an old violation. From $K_j\ge K_i-c$ it follows that $j$ is also deficient and strictly lower. This is impossible. Hence $\sum_i R_i$ is the exact minimum work for formation.
+
+A population may do extra work first. All successful histories contain those particular first $R_i$ uses of each site. By commutation they can be placed first as a common causal prefix. No participant needs a detector for global completion of formation.
+
+§ 27   DISORDER   /   A finite example and a general cost
+
+For a completely segregated balanced word choose the highest vertex as zero. Then $H_i=-r_i$ where $r_i$ is ordinary circular distance from that vertex. The least repaired profile is $-d(0,i)$. Indeed the cone from the origin gives the lower bound. This cone already dominates the start, since $d(0,i)\le r_i$.
+
+    \min T_{\rm repair}
+    =\tfrac12\big(N^2/4-W\big).
+
+At reach two this is $N^2/12+O(N)$. At $N=24$ the minimum is 40 moves and every continuing order succeeds within 145. The latter is a general bound with no claim of sharpness.
+
+$N$ | Balanced words | Already capped | Largest minimum
+8 | 70 | 30 | 3
+10 | 252 | 72 | 5
+12 | 924 | 174 | 8
+14 | 3,432 | 422 | 12
+16 | 12,870 | 1,038 | 16
+
+The table is exhaustive at reach two. The segregated example attains each listed maximum. The general formula above is for that example.
+
+Independent fair presentations almost surely lie in the live interval in the large-size limit, since their fraction has variance $1/(4N)$. Exact balance has probability $\binom{N}{N/2}2^{-N}$ and becomes rare. The restoration result is a selection condition, with a real price if offered random independent material.
+
+§ 28   A REVERSIBILITY LIMIT   /   Where did the old disorder go?
+
+Consider a closed finite system with a bijective update and a permanent decoding of its direction word. Every orbit is periodic. If its word remains capped from some time on, the word at the start was capped too. This proof still applies with arbitrary finite additional internal states.
+
+Thus no closed permutation has the entire transient proved on page 10 as a permanently attracting regime for previously uncapped starts. An invertible individual handover is compatible with this obstruction. It is the demand for a single invertible autonomous history on the entire state space that changes the problem.
+
+Even a single common deadline has a cost
+
+Let $B$ and $C$ count balanced and capped balanced words. At a fixed deadline take all $B$ words with the same number of independent material states apiece. If an injective device must output only the $C$ words while keeping at most that same material capacity per word, the extra distinguishing capacity must have at least $\lceil B/C\rceil$ states. At $N=16$ this requires at least 13 alternatives.
+
+At reach two the length-$N$ linear words with no triples number $2F_{N+1}$, since their run lengths compose $N$ from ones and twos. The cyclic balanced count is smaller. With $\phi=(1+\sqrt5)/2$, the missing capacity is at least
+
+    N(1-\log_2\phi)-O(\log N)\quad\text{bits}.
+
+This charges recovery of the original presentation order as a further duty. If that history is disposable, the reversible demand on formation has changed.
+
+§ 29   MAINTENANCE   /   What can be done without a reset
+
+There is a substantial sector in which the formation issue does not arise. If two successive bonds in each of a partition into pairs have opposite outstanding presentations, arbitrary choices within those pairs give $2^{N/2}$ distinct balanced capped words. Pairing is one possible preparation. Subsequent service needs no knowledge of the partition and need not preserve it.
+
+Every eligible exchange within the capped sector is reversible as a specified event, and every admitted cut has a periodic extension in the sense of page 21. The cut need not be a perfectly alternating launch. This is reversible maintenance of the material along a causal history. It supplies no reversible autonomous rule that selects a unique next event from a state with multiple opportunities.
+
+An autonomous dissipative realization
+
+Alternatively assign any finite positive local transition rates to the events on page 8. On functions $g$ of the state $z$ write
+
+    (\mathcal Lg)(z)=\sum_{i\ {\rm admitted}}r_i(z)
+    \big[g(T_i z)-g(z)\big].
+
+Here $T_i$ performs the indicated transaction. A finite live component has no absorbing state. A finite table of positive rates on enabled local configurations gives bounded total rate and no explosion. With probability one the process continues indefinitely and all sequence bounds hold. The rates can differ and can depend on local material.
+
+The rates provide physical kinetics, with no shared pulse or regulating agent. The construction makes no claim of microscopic reversibility of this process. Giving every rate a common smaller factor leaves the order law unchanged and increases all physical waits.
+
+§ 30   DIFFERENT POPULATIONS   /   The answer beyond equal traffic
+
+The independent derivation in Tilt allows $a$ places behind a right-going input and $b$ behind a left-going one. Take $N\ge a+b+2$ and positive reaches other than $(1,1)$. Write $\rho=m/N$. The exact open interval and the mean height slope are
+
+    \frac1{a+1}<\rho<\frac b{b+1},\qquad
+    \lambda=1-2\rho .
+
+The jam proof uses the same runs. A left failure and the preceding right failure cannot coexist unless both reaches equal one.
+
+On the lifted integer line use $u_i=H_i-\lambda i$ to remove the winding. These adjusted heights are periodic. Use directed steps $\ell$ of cost $c_\ell-\lambda\ell$ given by
+
+    \begin{array}{c|rrrr}
+    \ell&1&-1&a+1&-(b+1)\\ \hline
+    c_\ell&1&1&a-1&b-1 .
+    \end{array}
+
+Each adjusted cost is strictly positive in the live interval. Thus a blocking predecessor of a deficient vertex lies strictly below it in adjusted height. The parity argument applies to the lifted heights before adjustment. This recovers the extension proof.
+
+The directed distance gives the same service minimum with $W=\sum_i d(j,i)$, using the lower profile $-d(i,j)$ and the upper $d(j,i)$. The symmetric distance in the burst formula becomes $[d(i,j)+d(j,i)]/2$. In the 24-site example with $(a,b)=(3,2)$, ten right-going items give $W=74$ and fourteen give $54$. Neither mix restores every borrowed display by the first reuse.
+
+§ 31   PHYSICAL SPACING   /   A test in moving material
+
+In the independent packet construction, each carrier is already a group of five five-report packets. Its middle packet has exactly one success, with offset $u_i\in\{-2,-1,0,1,2\}$ relative to that packet's center. Take the success as the point of contact. In report positions the next one is at distance
+
+    25+u_{i+1}-u_i\in[21,29].
+
+The original legal states impose this bound. It survives movement of success between report positions.
+
+Two such files pass in opposite directions with velocities $\pm v$. At contact each party may have an old front repair that moves its success one place. Perform both repairs when their proposed nonzero displacements agree. Then the outgoing contact points coincide and the inverse repairs agree on reversal. No third point can intervene during the unit transfer. A given carrier's next meeting obeys
+
+    21\le 2v\,\Delta t\le29.
+
+The proof uses the offset just after its previous meeting and the offset of the next opponent just before contact. Other repairs may have changed that opponent.
+
+The replay gives 491 joint front repairs, 616 active verdicts and 118 actual cargo changes across 2,400 contacts. It reverses every register. A stationary ensemble with arbitrary phases is described in Kin. In that construction the older groups also determine task boundaries.
+
+The construction spends a common pitch in report positions and persistent relative translation. It ties a spacing bound to real older work. It does not derive a mechanical drive from the order theorem.
+
+§ 32   A CONTINUOUS CHECK   /   The same inequality in crossing times
+
+The companion Confluence studies two ordered families of paths, each opposite pair crossing once on the lift. Index each family in increasing spatial order. Let $T_{ij}$ be the time right-going $i$ meets left-going $j$, in general position. For the earlier first and last contact tests to work on every finite contiguous cut, the exact order restrictions are
+
+    T_{i-1,j-k}<T_{ij},\qquad
+    T_{i+k,j+1}<T_{ij}.
+
+For example, if the first inequality fails, $k$ left-going carriers can hide the next right-going carrier on the left. Cropping the hidden carrier away makes a true ending with the same visible data. Shifting indices gives the opening tests. This is the continuous counterpart of the missing follower.
+
+With rigidly translated trains each single spacing must be smaller than every sum of $k$ successive opposite spacings. Arbitrarily small isolated gaps can survive this test. If a worker needs time $\tau$ before reuse, the companion gives a sharp period infimum $(\max(m,n)+k-1)\tau$ for its repeated finite-pass construction with guard gaps, $2\le k<\min(m,n)$.
+
+An alternative with feedback
+
+A distinct model uses speed $f_i=\min(v_i,\alpha g_i)$ for forward gap $g_i$. With a unique slowest cruise speed $v_*$ and enough circumference, every gap approaches $v_*/\alpha$ except a single surplus gap. The proof and counterexample with tied slowest workers are included. This alternative pays for a speed response and permits premature readings during formation. The discrete customer proof uses neither.
+
+§ 33   CLOSED USE   /   Completion and a dated operation
+
+The independent Dating study keeps the earlier open file with $m$ carriers per stream. It selects a path of $d=m^2+1$ orders. The only customer interaction is at its certified end, of strength $g$ times an involution $G$. With the specified path couplings the joint propagator satisfies
+
+    U(\pi d/(2g))=(-i)^{2d-1}I_{\rm order}\otimes G.
+
+Reverse the layout of a second copy of the path and join both terminal sites. The resulting $2d$-site line is the symmetric spin flip chain. Reflection gives the formula on both eigenvalues of $G$. It works over any interval of the indicated length. The fastest version spends rank-dependent strengths and a restricted order path. A moving marker gives a slower approximate version with fixed alphabet.
+
+A continuing record has a different limit
+
+In the companion's stationary tracial experiment, a balanced recording channel with unital background dynamics has mean event rate $\lambda$. At an independently selected time,
+
+    \Prb(\text{no recorded event over duration }t)
+    \ \ge\ e^{-\lambda t}.
+
+The proof bounds the logarithmic determinant of the unnormalized surviving state, then applies arithmetic versus geometric mean. A detector with a state-changing reset need not satisfy these hypotheses.
+
+A bounded wait in number of services, a unitary effect accumulated over a fixed duration and a dated irreversible event are three distinct guarantees. Interchanging them would turn the answer to this problem into a claim that its hypotheses cannot support.
+
+§ 34   HOW MUCH GETS USED?   /   A frequency without a schedule
+
+Let $b_R,b_L$ count the attribute changes around the two circular streams. Each right-going item meets successive left-going ones in circular order. Over a long interval, that right-going item advances a fraction $1/m$ of all services and meets each specific opponent a fraction $1/n$ of its own contacts. Consequently
+
+    \lim_{T\to\infty}
+    \frac{\#\text{joint endings}}{T}
+    =\frac{b_R b_L}{mn}.
+
+The right side can vanish. A homogeneous stream has no boundaries. This law needs no mixing estimate or uniform choice of next site. At balance it is exact over a whole rise of $2m$, when every pair meets twice.
+
+Arbitrary occupied material
+
+Fix a balanced capped word. Give each stream independent fair attributes, every display a fair initial bit, and every customer's two entries independent fair bits, all independently. The expected fraction of endings is $1/4$. Evaluate a whole rise in a fixed compatible order. The display operations are invertible and independent of attributes, so at each ending the control is fair. Prior swaps preserve whether the customer entries differ. Thus the expected fraction of all encounters that actually change those entries is $1/16$. The full-cut count is unchanged by reordering independent events.
+
+In 200 two-return trials there were 82,560 services, 21,024 endings and 5,264 effective customer swaps. Every register returned after the second interval. These are repeated computations on finite stock. Their frequency is no estimate of the production of independent historical records.
+
+§ 35   PRECEDENT AND SCOPE   /   A known mechanism inside the result
+
+Once the balanced reach-two state is formed, orient every induced graph edge toward its lower endpoint. A permitted site is a sink. Its rise reverses all incident edges, leaving the others unchanged. This is the classical scheduling by edge reversal mechanism on a particular class of height-induced orientations.
+
+See V. C. Barbosa and E. Gafni, Concurrency in Heavily Loaded Neighborhood-Constrained Systems, ACM Transactions on Programming Languages and Systems (1989). For the scheduling connection see also Resource-sharing system scheduling and circular chromatic number.
+
+What had to be shown here
+
+The argument starts with the answer that a worker could get wrong. It derives the restriction on longer windows, its emergence from unrestricted initial permutations in the live range, the effective constraints on service counts, and their connection to the physical customer calculation. No historical priority is claimed for graph scheduling or shortest-path bounds.
+
+What would defeat necessity
+
+An extra cache of the next attribute, permission to look through an unbounded number of records, permission to be wrong, or a duty only to emit one combined bit can enlarge the safe move set. A regulator could enforce stronger spacing. A supplied reversible scheduler could select particular histories. None of these are used in the local rule.
+
+There is no claim that usability alone selects this contract uniquely. The starting obligations describe the mistakes that matter.
+
+§ 36   RELATED RESULTS   /   Which conclusions can travel?
+
+Recursion LXVII
+
+When the Return Does the Work uses a live comparison to operate an arbitrary job repeatedly. Its independent verification bank records a current condition. Here the work itself identifies a last crossing, and a continuing stream of such crossings can operate arbitrary registers. Both permit return and reuse without a permanent cycle number. These are different generators. The ring proof does not establish an active surface during the entire single-vacancy formation run.
+
+System Theory and Shared Past
+
+The four-bit comparison gate admits an asynchronous implementation on the causal cuts of page 20. The flat-cut statistics can be tested there after specifying a preparation. Sampling an arbitrary physical instant may bias the cuts. A statistical time estimate would have to control that sampling rule.
+
+Gravity
+
+The operational distance on page 16 has an exact extremal interpretation. Its edges of span three encode a customer's possible error. If another process need preserve only nearest custody, it has a different discrepancy metric. A unique common propagation geometry would require a reason that all protected tasks see the same constraints.
+
+Lean
+
+The included source proves local Boolean and integer facts. The global formation theorem needs cyclic runs and a pinned-cut inversion measure. A second natural formal target is the monotone extension theorem. Combined with a finite shortest-path construction it would yield all the service bounds without probabilistic infrastructure.
+
+§ 37   REPRODUCTION   /   Checks and their limits
+
+Exact and sampled tests
+
+The main order check enumerates all words for each reach $k=2,3,4$ from $N=2k+2$ through 14. It checks jam exclusions, every available move and every simultaneously available pair. The asymmetric extension independently tests 57,856 words and 8,522 horizon cases. The formation program checks balanced words through 16.
+
+The labelled service audit records 146,544 repeated partner meetings, 146,479 commuting comparisons and 33,328 full rectangles. It follows the actual carrier identities only for verification. Local transactions have no access to those identity labels. The four-bit local comparison test covers 4,096 inputs. The largest sensitivity calculation uses symbolic bit supports.
+
+Formal scope
+
+Lean 4.19.0 checks 22 theorems on the local model. These include the reading test, the absence of newly bad triples, strict minima, the height increment, discrepancy arithmetic, propagation of a deficient target, and the unique comparison update. The source uses no proof holes. The axiom log is included.
+
+The ring, liveness, sharpness, customer, asymptotic and physical arguments remain written proofs. The finite tests are independent checks on those arguments. They cannot turn a finite trace into an infinite-time proof.
+
+§ 38   ONE LESS REGISTER   /   Let the old answers form the jobs
+
+There is a version with no independent attribute on a carrier. Each side must tell whether the next answer to arrive differs from its own. A block is now a maximal run of one answer in the corresponding stream. The protected answer itself determines where work ends.
+
+For this version the two readers have their respective incoming views as on page 6. Allow the shared incident pair and its displays as well. If the follower is invisible, change its contrast and one other unobserved contrast. The inspected set of bonds is a connected arc of at most $k+2$ bonds. At least two bonds remain outside for $N\ge 2k+2$ and $k\ge2$. The paired change respects the lap relation. Fix a display of the visible arc. Integrating the altered contrasts leaves the entire visible arc unchanged. The correct customer answer flips.
+
+Thus the same guard is forced. The next follower's answer is carried intact through any intervening transaction. The proofs of formation, balance, motion and corner recognition go through. Physical evaluation of the last visible contrast uses its two endpoint displays. This reach is charged in the choice of bond observations.
+
+The independent attribute bought freedom to vary the data without changing the problem. Without it, changing a display can change which job is being executed.
+
+The untagged check covers all centered legal moves on balanced words and all display inputs at $N=6,8,10$. It tests 51,008 moves and 61,184 comparisons of two eligible orders. The fixed-job sensitivity claim on page 24 uses the independent attribute version.
+
+§ 39   CONCLUSION   /   What staying usable can force
+
+A customer who cannot see its successor cannot safely decide whether its job has ended. On a handed-over pair, that exact failure of knowledge is also the condition for opening a new long gap. This is the part of the argument that connects the informational duty to an actual restriction on movement.
+
+If enough of each kind are present, a complete blockage is impossible. Every uncleared gap pins a cut, and only a finite amount of work can happen without crossing that cut. Together these facts give continuing repair, motion and local recognition without an assigned pace.
+
+The old display can then place almost the entire population's input into a switch at the last encounter. Requiring each customer to get its original display back at first reuse selects the balanced case. The largest possible lead of one customer over another is exactly a shortest-path distance derived from the reading requirement.
+
+The population has a way to say “now” by finishing a job. It has no general way to say how many seconds elapsed, which recurrence this is, or where an arbitrary lost initial order went.
+
+The remaining physical problem
+
+Can the lost information in a transient be carried by later useful distinctions on the same material for a growing, explicitly bounded epoch? A convincing positive result would track the entire input, use the same undriven local law during formation and service, and charge the records that keep different beginnings apart. A finite closed model cannot postpone that accounting forever.

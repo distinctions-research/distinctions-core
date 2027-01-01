@@ -1,0 +1,1433 @@
+[[page 1]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                                   QUESTION
+
+DISTINCTIONS     /   THEORY AND REPRODUCIBLE CALCULATIONS
+
+The Laws of Forgetting
+Which equations survive the removal of inaccessible distinctions? Where does a di-
+rection of time first enter those equations?
+
+  Imagine running a closed system forward and backward while keeping only the obser-
+  vations an apparatus can make. Three experiments are possible. Hide the rest of the
+  system. Physically reset it after every observation. Or keep it intact and lose track of the
+  clock. These can produce three different laws from the same microscopic motion.
+
+The main findings
+Closure and loss. A single omitted component controls the failure of an effective evolution
+law, the missing part of a correlation and, under additional conditions, a thermodynamic loss.
+A record can recover that component later.
+A finite universe. A stationary Markov record of length n + 1 can be reproduced exactly by
+a finite deterministic time-reversal symmetric rule. For mixing chains with reciprocal support,
+the necessary microscopic randomness and time asymmetry can be attained together up to
+O(log n) nats. They are independent resources.
+A thermal signature of influence. In a full finite quantum system, the order of the first
+possible signal through an intervening region determines the first nonzero term of a static
+conditional entropy combination. The coefficient is explicit. A mediator of dimension d ≥ 2
+can delay the first response to order d + 1, and no later unless it blocks the response forever.
+A test for the gravity branch. The same second derivative can generate both a wave
+equation and a diffusion. Their compatibility is testable. Reciprocal response can supply a
+missing local scale under stated coupling assumptions.
+Status
+Research draft. Established results, deductions and proposed tests are distinguished in the
+text. Priority is unverified. The proofs are on paper. The verification guide describes the
+finite checks. Natural logarithms are used throughout. Set ℏ = 1 for dynamics and kB = 1
+for entropy unless restored.
+
+The Laws of Forgetting /   Working paper                                  28 December 2026       1
+
+[[page 2]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                             01   PRIMITIVES
+
+Before a choice of time direction
+Start with possible interactions. Which additional choices are necessary before for-
+getting has a mathematical meaning?
+Let X be possible configurations and T the available partial transformations. For a report
+map o, declare x ∼ y if every allowed finite continuation gives the same report from each,
+including whether the continuation is possible. Include the empty word. An outcome can be
+represented by its own branch, or by a full probability law if probabilities have been supplied.
+The coarsest exact autonomous description
+Every transformation descends to the classes because a test after that transformation is a
+longer test. Conversely any quotient predicting the reports and admitting the transformations
+must separate inequivalent configurations. In a finite deterministic system successively split
+present classes by successor classes. A strict split increases the count, so the process stops.
+This is ordinary behavioral equivalence.
+The observer can be internal. For example take all candidate report partitions on the tran-
+sition system and retain only those copied by specified interactions and available to a later
+control. Such a search need not succeed. A single configuration with the identity transfor-
+mation supports no nonconstant record. Choosing which interactions can be performed and
+which physical copies count as reports is already substantive.
+Three obstructions to unconditional emergence
+No probabilities from possibility. A three-site ring allowing both directions supports an
+unbiased walk and a biased one. Both have a uniform stationary law. Only the biased one
+has a steady current. Their allowed histories coincide.
+No universal orientation. Reversing all arrows of an undirected description preserves the
+data. A rule invariant under this symmetry cannot select one preferred temporal orientation.
+A preparation, current, oriented intervention, or other asymmetry is needed to choose it.
+No exact many-to-one factor of a finite permutation. If oU = f o with U a permutation
+and o onto a finite report set, f is onto and hence bijective. Even a deterministic irreversible
+law valid for all microscopic states is excluded in this setting.
+
+  The interesting regime lies between full microscopic access and exact closure for all time.
+  A preparation selects a subset, a report selects a quotient, and a physical controller can
+  change which histories matter. Each has a different cost.
+
+The Laws of Forgetting /   Working paper                                  28 December 2026      2
+
+[[page 3]]
+DISTINCTIONS      /   EFFECTIVE LAWS                                              02   EFFECTIVE DYNAMICS
+
+The same missing term in three equations
+Take a Hilbert space of square-integrable observables with an orthogonal projection P onto
+retained variables. For a report partition use conditional expectation. Write Q = I − P , let
+Ut be a unitary evolution, and let Kt = P Ut P act on the retained space. The compression
+algebra also works for a general semigroup.
+Composition
+
+                                       Kt+s − Kt Ks = P Ut QUs P.                                          (1)
+This is the difference between an uninterrupted history and one with a projection inserted.
+It vanishes exactly when the particular omitted part cannot return in that test. With a
+reversible group one can set t = −s and obtain
+
+                                     I − Ks∗ Ks = (QUs P )∗ (QUs P ).
+
+Thus full two-sided closure of a unitary compression requires that the retained subspace never
+leak. A contractive forward semigroup need not admit this two-sided closure.
+Eliminate the inaccessible variables
+For a finite skew-adjoint generator in retained and omitted blocks write
+
+                                              A −B ∗
+                                      G=               .
+                                              B D
+
+For initial data (x0 , y0 ) solve the second equation and substitute. The first becomes
+                    Z t
+   ẋ(t) = Ax(t) −        M (t − u)x(u) du + η(t), M (v) = B ∗ evD B, η(t) = −B ∗ etD y0 .                 (2)
+                        0
+
+This is the linear Mori–Zwanzig equation. It supplies a history term and a dependence on
+the initial invisible conditions.
+Fluctuations
+If y0 has zero mean and covariance θI then E[η(t)η(s)∗ ] = θM (t−s), since D∗ = −D. This is a
+fluctuation–dissipation relation under the stated ensemble. No Gaussian law is needed for this
+covariance identity. Only an independent energy calibration identifies θ with a temperature.
+Compare Chorin, Hald and Kupferman on prediction with memory. Equation (2) has no irreversible friction approx-
+imation. The kernel can oscillate and return every unit of the departed signal.
+
+The Laws of Forgetting /    Working paper                                              28 December 2026      3
+
+[[page 4]]
+DISTINCTIONS      /    EFFECTIVE LAWS                                                    03    EXACT BALANCE
+
+Which entropy can actually increase?
+Consider a finite permutation U preserving a reference probability π > 0. Let pt = U∗t p0 , Y
+a report, p̄t = Y∗ pt , π̄ = Y∗ π. Define the canonical replacement Rp by preserving the report
+and drawing the remaining configuration from π(· | Y ). Put
+
+                                    Vt = D(p̄t kπ̄),      Lt = D(pt kRpt ).
+
+  Exact bookkeeping. The relative-entropy chain rule and invertibility give
+
+                               Vt + Lt = D(p0 kπ),          V s − V t = Lt − L s .                       (3)
+
+  The entire apparent decrease in distinguishability has gone into the conditional configu-
+  rations of the same system.
+
+For uniform π and fiber sizes gy the quantity log |X| − Vt equals
+                                           X
+                      Sobs (t) = H(p̄t ) +   p̄t (y) log gy = H(pt ) + Lt .
+                                                    y
+
+Thus a conditionally equilibrated preparation p0 = Rp0 has Sobs (t) ≥ Sobs (0) in both time
+directions. At intermediate times the sign of the change is unrestricted. Every finite permu-
+tation recurs.
+The local geometry of the same identity
+For a small perturbation p0 = π(1 + ϵf ) with P f = f , Eπ f = 0, write Ut for transport of
+densities. Expanding (1 + z) log(1 + z) gives
+
+                      Lt = 12 ϵ2 kQUt P f k2 + O(ϵ3 ) = 21 ϵ2 hf, (I − Kt∗ Kt )f i + O(ϵ3 ).
+
+The coefficient of the entropy gain is the exact lost squared amplitude in a return experiment.
+The nonperturbative identity is (3).
+A small counterexample
+Swap a visible biased bit with a hidden fair bit. With independent inputs the visible entropy
+first rises to log 2 and then returns. A physically refreshed supply of fair bits instead keeps
+the visible bit fair. Merely ignoring the original hidden bit never made it fresh.
+For a maximally mixed quantum reference the identical entropy decomposition holds for trace-preserving condi-
+tional expectations onto matrix subalgebras. It follows from tr ρ log P ρ = tr P ρ log P ρ on the relevant sup-
+port.
+
+The Laws of Forgetting /      Working paper                                            28 December 2026        4
+
+[[page 5]]
+DISTINCTIONS      /   EFFECTIVE LAWS                                                              04   ARROW
+
+What makes the increase monotone?
+A short trajectory of a closed system can look exactly like a process that keeps re-
+ceiving new environments. Their intervention laws can differ.
+
+An exact law when the conditional state is refreshed
+Let T be a π-preserving stochastic channel, including a deterministic permutation. Use pj+1 =
+RT pj with Rp0 = p0 . Then
+
+                           D(pj kπ) − D(pj+1 kπ) = D(pj kπ) − D(T pj kπ)
+                                                                                                            (4)
+                                                         + D(T pj kRT pj ) ≥ 0.
+
+The first difference is data processing. The second is the chain rule. The first difference
+vanishes for a permutation. Summing (4) proves a monotone law and identifies what the
+replacement removed. The report evolves by a stochastic kernel with stationary law π̄. Re-
+freshing after each step requires a mechanism that implements this conditional randomization.
+When data certify closure without doing the reset
+For stationary Markov dynamics acting on functions let T = T ∗ in L2 (π), i.e. ordinary
+detailed balance with all variables even. Put Kn = P T n P . Then
+
+                                   ∗                           n
+               K2 − K1 = (QT P ) QT P,
+                       2
+                                              kKn − K1 k ≤
+                                                       n
+                                                                  kK2 − K12 k.
+                                                               2
+
+The first identity follows by inserting I = P +Q. For the second put Fn = QT n P . Its recursion
+Fn+1 = QT P Kn + QT QFn gives kFn k ≤ nkQT P k. Now sum Kn+1 − K1 Kn = P T QFn . A
+zero two-step discrepancy makes all next-report probabilities constant within each present
+fiber. This proves Markov closure for every initial distribution.
+
+  Why test the reversal rule? A stationary deterministic shift through the circular
+  binary string 00010111 produces all length-three binary words equally. The first two
+  kernels are fair resets and the eighth is identity. A finite reversible map in the sense of an
+  inverse need not be a self-adjoint transition kernel.
+
+The lag bound and this counterexample are inherited from Where Distinctions Travel, pp. 22 and 31. The
+projection in (1) acts on functions. The replacement in (4) acts on distributions. They correspond via densities
+relative to the same reference.
+
+The Laws of Forgetting /    Working paper                                             28 December 2026        5
+
+[[page 6]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                                  05   TIME REVERSAL
+
+Three meanings of an arrow of time
+A distribution is relaxing
+For a Markov kernel K with invariant π, D(pKkπ) ≤ D(pkπ). This compares two one-time
+distributions. It can be strict for a process with no stationary time asymmetry.
+A film gives evidence for its own direction
+For a path law P and an involution R on paths, let P R = R∗ P and s(ω) = log[P (ω)/P R (ω)].
+Under reciprocal support,
+
+              EP e−s = 1,     EP s = D(P kP R ) ≥ 0,       PP (s ≤ −a) ≤ e−a      (a ≥ 0).
+
+The first is normalization, the second Jensen and the third Markov’s inequality. Pairing
+each path with its reverse gives P(s = a) = ea P(s = −a). A report of the path commuting
+with reversal can only reduce the divergence. The difference is the mean conditional relative
+entropy of omitted histories.
+A closed apparatus has a time-oriented preparation
+Let a finite universe have a permutation U , an involution J with JU J = U −1 , and stationary
+preparation µ. Suppose oJ = o and Pn is the law of (o(x), . . . , o(U n x)). Then JU n produces
+the reversed film. Consequently
+
+                                       D(Pn kPnR ) ≤ D(µkJ∗ µ).                                        (5)
+
+If µ is J-symmetric, every such observed film is exactly reversible, however much is forgot-
+ten. Stationarity matters. Without it the comparator is J∗ U∗n µ, which depends on the final
+ensemble. A directional report, an externally oriented sampling protocol or conditioning on
+a record changes the experiment.
+
+  A biased stationary ring walk has unchanged one-time entropy and positive movie diver-
+  gence. Relaxation from a localized preparation on an unbiased ring can decrease one-time
+  relative entropy while the stationary film remains reversible. These arrows can be sepa-
+  rated experimentally.
+
+Compare Roldán and Parrondo on trajectory divergence and Parrondo, Van den Broeck and Kawai on the arrow of
+time. Fluctuation identities alone provide no conversion from nats to heat.
+
+The Laws of Forgetting /   Working paper                                           28 December 2026      6
+
+[[page 7]]
+DISTINCTIONS      /   EFFECTIVE LAWS                                                          06    RESOURCES
+
+How much thermodynamics follows?
+Free energy comes from a choice of reference
+Supply energy levels Ei and a bath reference πi = e−βEi /Z, β > 0. Then
+
+                      D(pkπ) = β(Fβ (p) − Fβ (π)),          Fβ (p) = hEip − β −1 H(p).
+
+Thus every Gibbs-preserving step decreases this free energy weakly. Conversely any strictly
+positive reference distribution admits the formal representation Ei = −β −1 log πi + constant
+for any β. This algebra alone cannot identify a physical Hamiltonian or thermometer.
+Heat requires physical accounting
+Let a finite system and bath start in ρS ⊗ τB , τB = e−βHB /ZB . A joint unitary gives ρ′SB ,
+with heat QB = tr HB (ρ′B − τB ) into the bath. Unitary invariance of entropy gives the exact
+Landauer balance
+
+                           βQB = S(ρS ) − S(ρ′S ) + I(S : B)ρ′ + D(ρ′B kτB ).                                (6)
+
+Expand the last divergence as βQB −∆SB , then use ∆SS +∆SB = I(S : B)ρ′ . For a correlated
+initial state with the same bath marginal subtract its initial mutual information on the right.
+A reduction of one unbiased bit in the independent case requires at least β −1 log 2 of bath
+heat. Any work and interaction energy must be accounted for separately.
+The stationary Markov version
+With πi Kij > 0 iff πj Kji > 0, all states even, the path divergence per step is
+                                               X                  πi Kij
+                                         σ=          πi Kij log          .
+                                                ij
+                                                                  πj Kji
+
+The stationary mean of the log π ratio vanishes. To call the rest entropy delivered to reservoirs
+requires a physically appropriate local detailed-balance relation, resolved transition channel-
+s and the correct reverse protocol. Several reservoirs can be hidden by a single observed
+transition.
+Equation (6) is the finite-bath equality of Reeb and Wolf. Compare Seifert on stochastic thermodynamics. Conser-
+vation of energy, local detailed balance and a low-entropy preparation are additional physical inputs. Nothing so
+far selects a direction of cosmological time.
+
+The Laws of Forgetting /    Working paper                                              28 December 2026        7
+
+[[page 8]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                      07   FINITE UNIVERSES
+
+How long can a closed world look open?
+Suppose a scientist has measured an entire stationary Markov path law up to horizon
+n. Can one explain every one of those probabilities with a deterministic reversible
+universe?
+Finite-horizon theorem. Let K be a fixed primitive stochastic matrix on a finite alphabet
+                                                                      P
+with reciprocal support and stationary distribution π. Write h = − πi Kij log Kij and let σ
+be as on the preceding page. For every n there exists a finite stationary permutation model
+(U, J, µ, o) as on page 6 giving the exact n-transition film, simultaneously satisfying
+
+                       H(π) + nh ≤ H(µ) ≤ H(π) + nh + OK (log(n + 2)),
+                                                                                            (7)
+                                nσ ≤ D(µkJ∗ µ) ≤ nσ + OK (log(n + 2)).
+
+The lower bounds hold for every such model. Here primitive means some power is strictly
+positive. The upper bounds refer to the same preparation. Its Shannon entropy need not
+equal the logarithm of its state count. The microscopic law may depend on the horizon.
+Proof of necessity
+A deterministic film has entropy at most that of its seed. The Markov chain rule gives the
+first lower bound. Stationarity and the path probability ratio give D(Pn kPnR ) = nσ. Apply
+(5). Therefore for h, σ > 0 the largest possible duration obeys
+
+                                       H(µ) − H(π) D(µkJ∗ µ)
+                            n ≤ min                  ,            .
+                                             h             σ
+
+Keep only the relevant term when one rate vanishes.
+A model that saturates both bounds
+Take position on a ring of length at least three and a circular tape of n independent signs
+with positive-sign probability 0 < p < 1. Start with uniform independent position. Each tick
+adds the first sign to position and rotates the tape left. Reverse by leaving position intact
+and reversing and negating the tape. This involution conjugates the tick to its inverse and
+preserves the position report. The initial preparation is stationary.
+
+  At any horizon m, the entropy beyond initial position is min(m, n)H2 (p), in nats, and
+  movie divergence is min(m, n)(2p − 1) log(p/(1 − p)). Position differences recover exactly
+  that many independent signs. The current can persist long after fresh evidence for its
+  direction runs out.
+
+The Laws of Forgetting /   Working paper                                 28 December 2026      8
+
+[[page 9]]
+DISTINCTIONS      /   EFFECTIVE LAWS                                                   08   FINITE UNIVERSES
+
+Build an exact film from closed walks
+For a stationary word law p on words of length n + 1, form the graph of n-letter words with
+one directed edge per allowed window, from its prefix to its suffix. Equality of the two n-word
+marginals is precisely flow conservation. Word reversal maps edges to reversed edges with
+reversed endpoints.
+A general construction
+A nonnegative circulation splits into simple directed cycles. Follow positive flow until a vertex
+repeats and remove the smallest edge weight on that cycle. Each step removes an edge. A
+cycle of length l and weight a can be realized by l phase states, each of mass a, with the step
+rotating to the next edge. Report the first letter. Overlaps give the correct n + 1 symbols,
+even on short cycles.
+Let Θ match an edge to its reversed edge on the reversed cycle. Choose phases so that Θ2 = 1
+and ΘU Θ = U −1 . On a self-reversed simple cycle the reversed edge is unique, which gives the
+same identities. Put J = ΘU −n . It is an involution conjugating U to U −1 and preserves the
+first letter. The J image has the weight of the reverse orbit.
+Exact finite optimization
+If p has reciprocal support, the least orientation divergence is
+                              X                            X
+                        min       |C|aC log(aC /aC R ),        aC = p e .                                    (8)
+                             a≥0
+                                    C                                C∋e
+
+Here cycles are identified up to cyclic shift. The construction proves sufficiency. Conversely
+a permutation splits into orbits of constant mass per phase. Split each closed edge walk into
+simple cycles, making the reversed choices on its partner. For a self-paired orbit, average a
+splitting with its reverse. This preserves weights and costs before merging identical cycles.
+Merging can only reduce divergence by log-sum. Compactness and lower semicontinuity give
+a minimum.
+Equality with the visible divergence holds exactly when each level set of pe /peR , weighted
+by pe , is itself a circulation. Indeed equality in log-sum forces a common ratio on every
+contributing orbit and hence every cycle. Conversely split each level into cycles and match
+the reciprocal level by reversal and scaling. Symmetrize the unit-ratio level.
+For a three-state ring with forward edge masses (2, 3, 4)/15 and opposite masses (1, 2, 3)/15, visible divergence
+is 2 log 2/15. The triangle weights in units 1/15 must be y + 1, y with 0 < y ≤ 1. Two-cycles cost zero.
+Minimizing 3 log(1 + 1/y)/15 gives 3 log 2/15, a 50 per cent excess.
+
+The Laws of Forgetting /    Working paper                                              28 December 2026        9
+
+[[page 10]]
+DISTINCTIONS     /    EFFECTIVE LAWS                                            09     FINITE UNIVERSES
+
+An asymptotically optimal construction
+An approximate cyclic film is easy to build. The important step is to repair every rare
+path probability without paying an extensive extra cost.
+
+Step one     A long loop
+Take m = n + k. Give every rooted cyclic string (x0 , . . . , xm−1 ) probability
+                                  Qm−1
+                                         Kx x
+                          ν(x) = i=0 mi i+1 ,             x m = x0 .
+                                      tr K
+Rotate the root and reverse the loop about the root. The window law q on n transitions obeys
+
+                                       q(x0 , . . . , xn )   (K k )xn x0
+                                                           =             .
+                                       p(x0 , . . . , xn )   πx0 tr K m
+
+Primitivity gives uniform exponential convergence to stationary rows in a fixed finite chain.
+Choose k = OK (log(n + 2)) large enough to put the ratio in [1 − ϵ, 1 + ϵ], ϵ = (n + 2)−2 . The
+one-edge marginal has the same relative accuracy. Taking logarithms of loop weights gives
+
+                     H(ν) = mh + OK (mϵ + 1),              D(νkJ∗ ν) = mσ + OK (mϵ).
+
+For the second identity the loop normalization cancels. The stationary contribution of the
+endpoint log π ratio is zero.
+Step two     Exact repair
+The residual b = [p − (1 − 2ϵ)q]/(2ϵ) is a stationary circulation with p/2 ≤ b ≤ 3p/2. Every
+nonzero path probability is at least exp[−OK (n + 1)]. Choose 0 < η < 1/4 exponentially
+small, with | log η| = OK (n + 1), such that
+
+                                               (1 − η)b − ηbR
+                                        b′ =                  ≥ 0.
+                                                   1 − 2η
+
+Then b′ is a probability circulation. Split it into at most as many simple cycles as edges. Run
+this model with weight 1 − η and its reverse copy with weight η, exchanging the copies under
+reversal. This gives exactly b. Its log state count and orientation divergence are OK (n + 1),
+the latter bounded by log(1/η).
+Step three     A single universe
+Mix the two disjoint systems with weights 1 − 2ϵ, 2ϵ. The sector label costs at most log 2 in
+entropy and zero orientation divergence. The film is exactly p. The weighted overhead proves
+(7).                                                                                       □
+
+The Laws of Forgetting /   Working paper                                       28 December 2026      10
+
+[[page 11]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                         10   INTERVENTIONS
+
+The cost of being asked again
+Simulating the evolution of a single prepared system and providing a reliable opera-
+tion to a sequence of observers can require exponentially different numbers of hid-
+den states.
+Let f : X → X be deterministic on a finite set. Require a fixed permutation on X ×E starting
+from any of R designated ready states in E. Write S = X \ f (X) and c = maxy |f −1 (y)|.
+Only invertibility is required here.
+One autonomous trajectory, all starting points
+Exact count. For the first n steps the smallest possible |E| is
+                             (                                    )
+                                            X
+                                            n−1
+                     R max |(f n )−1 (y)| +     |S ∩ (f t )−1 (y)| .                         (9)
+                                y
+                                                 t=0
+
+Proof. Count all final configurations and all earlier visits by trajectories starting at sources
+S. There can be no collision at equal times by injectivity. A collision at unequal times would,
+by inverting the shorter segment, place a source in f (X). For sufficiency select one incoming
+edge at each nonsource. These edges make cycles and disjoint paths beginning at sources.
+Keep cycles, extend each path by n true f steps, then close the extended path into a cycle
+of distinct copies. Its first n positions are the source visits. The remaining positions are the
+n-step endpoints of its original vertices. Use separate copies for each ready state. Assign
+initial representatives the prescribed labels and fix all unused cells.                       □
+A fresh arbitrary input before each tick
+Now require each output to equal f of the fresh input while the same environment continues.
+Exactly Rcn environment states suffice and are necessary. Feed a word of preimages of one
+maximally degenerate output. All outputs agree. The final environment must distinguish
+each word and ready state because the step can be inverted given each output. Conversely
+store the input’s preimage index in a fresh zero slot of a circular tape with n slots of alphabet
+size c. The fresh-slot map is injective and extends to a permutation. Rotate after each step.
+Keep the ready label unchanged.
+
+  For a constant reset on d symbols, the counts are R[1 + n(d − 1)] and Rdn . A finite
+  controller that can repeat a comparison has acquired a physical burden. These counts
+  specify capacity, not the heat to restore it.
+
+The Laws of Forgetting /   Working paper                                  28 December 2026    11
+
+[[page 12]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                                           11   HIDDEN ARROWS
+
+Can a direction stand in for dissipation?
+Return to the reversible film from the prior atlas. Instead of granting arbitrary hidden
+time reversal or forbidding it entirely, charge for how often it acts.
+Between visits to visible leaves the film shows a common symbol ∗. The leaf subsequence
+is a stationary reversible Markov chain with symmetric consecutive pair law H. Randomize
+starting parity. Use finite stationary hidden Markov lifts with a label-preserving involution
+Θ preserving stationary weights π. Price one hidden step by
+
+                           ΣΘ = D(QkQΘ ),             Qij = πi Kij ,        QΘ
+                                                                             ij = QΘj,Θi .
+
+This model differs from (5). Here the stationary distribution is reversal symmetric but micro-
+scopic transition fluxes can break reversal. In (5) the deterministic rule has reversal symmetry
+but the stationary distribution can break it.
+A tradeoff with an exact optimization
+For a symmetric nonnegative subprobability matrix A define the homogeneous all-even cost
+                                                          X        D(al kbl ) + D(bl kal )
+                            E(A) =        ∑inf                wl
+                                     A=               ⊤
+                                           l w l b l al   l
+                                                                              2
+
+using probability vectors and nonnegative weights. With P(ΘX 6= X | ∗) ≤ b, the exact
+infimum is
+                           Eb (H) =       inf ∑    E(H − O).                     (10)
+                                           0≤O=O⊤ ≤H,              Oij ≤b
+
+Inequalities on entries are pointwise. Proof. Conditional on a hidden center l, the previous
+and next leaves are independent with laws bl , al . Set wl = 2πl . For fixed centers, group each
+orientation of the incident edge flux by center and visible leaf. Log-sum gives the displayed
+half-Jeffreys cost. Contributions from the remaining centers together are nonnegative. Aver-
+age the fixed part with its transpose, exchanging al , bl on copies. Its cost is unchanged. The
+symmetric residual has mass at most b.
+Conversely use singleton leaf states with masses ri /2, where r = H1 on active leaves. Set
+K(i, l) = wl bl (i)/ri and K(l, i) = al (i). Use fixed states for H − O and a center for each
+ordered entry of O with deterministic previous and next leaves, exchanged with the opposite
+entry by Θ. These pairs have zero cost. Stationarity and the full leaf law follow by summing
+over centers.                                                                              □
+
+The Laws of Forgetting /   Working paper                                                     28 December 2026   12
+
+[[page 13]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                                  12   HIDDEN ARROWS
+
+The exact price of a reversing variable
+Take a symmetric, nonnegative, loop-free weight matrix W with triangle-free support and
+positive degrees. Put D = diag(W 1) and
+
+                              αD + W                         α
+                      H=                 ,    d = tr H =        ,         0 < α < 1.
+                            (1 + α) tr D                    1+α
+
+  Occupation law. The least conditional occupation of moved centers giving zero cost is
+  b0 = 1 − 2d. Below it
+                                                      r
+                                                             2d
+                     Eb (H) = (1 − b) 2x atanh x, x= 1−          .
+                                                            1−b
+  Above it zero cost remains possible.
+
+Proof. A fixed finite-cost center has equal forward and backward supports. That support
+must be a clique and hence has at most two vertices. Let M = 11⊤ − 2A with A un-
+weighted support adjacency. On each such clique M is positive semidefinite. For a com-
+ponent vu⊤ on that clique, writing m = (v + u)/2 and z = (v − u)/2 gives          √ v ⊤ M u√=
+m⊤ M m − z ⊤ M z ≥ − TV(v, u)2 . Half Jeffreys is at least ϕ(TV2 ), ϕ(t) = 2 t atanh t,
+               P
+by Jensen on 2 i mi (zi /mi ) atanh(zi /mi ). Convexity follows by the positive power series.
+For a retained part of mass a ≥ 1 − b and diagonal mass at most d, Jensen gives cost at
+least aϕ([1 − 2d/a]+ ). This increases with a. To attain it, remove mass b proportionally from
+the off-diagonals. For each oriented edge ij with relative weight Wij / tr D, take opposite bias
+laws (p, 1 − p) and (1 − p, p) on its endpoints, p = (1 + x)/2. Their collision probability
+2p(1 − p) = d/(1 − b) gives the required diagonal. Pay for the removed mass with reversing
+pairs as in (10). At b0 stop removing mass.                                                   □
+A five-place film
+At α = 0.9, the five-cycle film of the atlas needs 0.10717048 nats per frame for all-even lifts.
+Its minimum becomes zero if just 1/19 of the central occupation can reverse. At all these
+costs the visible movie is identical, including all higher history probabilities.
+The prior five-cycle problem is discussed in Petkov, Appendices I--J. The additional resource constraint here
+changes the admissible realization problem.
+
+The Laws of Forgetting /   Working paper                                           28 December 2026       13
+
+[[page 14]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                         13   HIDDEN ARROWS
+
+One pair or many rarely occupied pairs?
+Let W be the unweighted odd cycle of length n ≥ 5, α = cos(π/n). Now bound the number
+of transposed pairs of central states. A pair is two states exchanged by Θ.
+
+  One pair can reach zero cost, but needs conditional occupation at least 2/[n(1 + α)].
+  Minimum occupation (1 − α)/(1 + α) requires at least (n + 1)/2 pairs. The ratio of the
+  two occupations is asymptotic to 4n/π 2 .
+
+Proof
+At zero cost a fixed center contributes a nonnegative outer square. A moved pair contributes
+a symmetrized product of two nonnegative vectors. Its support lies in the cycle plus loops.
+Any two disjoint edges in its off-diagonal support would force crossed edges of a four-cycle.
+Thus its off-diagonal part is a star, since pairwise incident edges on a triangle-free graph share
+a vertex.
+Write the retained, fixed-center matrix as A and use the original diagonal by putting back
+moved diagonal entries as fixed singletons. Work in units multiplying H by n(1 + α). Then
+A has diagonal 2α. The matrix with the same diagonal and negated off-diagonal entries must
+be positive semidefinite. Each outer square on an edge gives an outer square after changing
+one endpoint sign.
+With one star, delete its hub. The remaining comparison matrix is 2αI minus the adjacency
+of an (n − 1)-vertex path. It has the positive null vector vj = sin(jπ/n). Extending v by zero
+at the hub gives zero quadratic form, hence a null vector of the full comparison matrix. Both
+incident retained weights must vanish. Conversely the path is realizable by a square on each
+edge ij with squared endpoint entries vj /vi , vi /vj . The null equation supplies the diagonal.
+Add a singleton at the hub. One reversed pair realizes the removed star using a point mass
+at the hub and a uniform neighbor law.
+At minimum occupation the retained off-diagonal sum equals the diagonal sum. The com-
+parison matrix annihilates 1. Removed edge weights then satisfy ri−1 + ri = 2(1 − α) around
+the cycle, forcing ri = 1 − α by oddness. Every edge needs a star. A minimum vertex cover
+has (n + 1)/2 vertices, and assigning each removed edge to an incident cover vertex suffices.
+Each star uses one pair. The remaining edges are equal-weight symmetric squares.          □
+
+The Laws of Forgetting /   Working paper                                  28 December 2026     14
+
+[[page 15]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                             14   QUANTUM MECHANICS
+
+Can a static state reveal a causal route?
+Remove region C from an equilibrium description of ABC . How much of what A could
+learn from BC has been lost? Independently ask how soon an intervention on A can
+affect C .
+Use a finite tensor product with Hermitian Hamiltonian H and ρβ = e−βH / tr e−βH . All of
+the system is included. For a region S, let ES replace its operator factor by normalized trace
+times identity. Use τ = I/ dim(ABC) and kY k2τ = tr(τ Y ∗ Y ). Define
+
+            F = EA H,      X = H − F,         Wj = (I − EC ) adFj−1 X,         adF Z = [F, Z].
+
+Let r be the first j ≥ 1 with Wj 6= 0, or infinity. For finite r put W = Wr . Take independent
+Haar unitaries UA , VC at the endpoints. Define
+
+                           S(t) = Ek[eitH UA e−itH , VC ]k2τ ,
+                             Iβ = S(AB) + S(BC) − S(B) − S(ABC).
+
+All entropies use natural logs and the same thermal state. Iβ = I(A : C | B) is the loss of
+mutual information under discarding C.
+
+  First influence theorem. For finite r, the two independently defined experiments give
+
+                                             4kW k2τ 2r
+                                  S(t) =             t + O(t2r+1 ),
+                                              (r!)2                                                 (11)
+                                      Iβ = cr kW k2τ β 2r + O(β 2r+1 ),
+
+  with strictly positive universal numbers
+                                        Z ∞                          2
+                                                         r   1
+                                 cr =         (1 + s) [z ]               ds.
+                                         0                 s + ez
+
+  For r = ∞ both functions vanish identically.
+
+Here [z r ] denotes a Taylor coefficient. The first possible signal in the unsquared commutator
+has order r. Exchanging source and receiver reverses t up to unitary conjugation, leaving
+the order unchanged. These statements concern Taylor orders in fixed dimension. They do
+not assert a nonzero waiting time or an experimentally resolvable signal at arbitrarily high
+temperature.
+
+The Laws of Forgetting /   Working paper                                             28 December 2026   15
+
+[[page 16]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                          15   FIRST INFLUENCE
+
+The mediator limits how late a signal starts
+The dynamical part of (11)
+In the nested commutator adjH UA , expand H = F + X and commute each adF through
+brackets by the derivation rule. Since [F, UA ] = 0, all surviving terms are nested actions of
+                                   P
+Xk = adkF X, with total degree (k + 1) = j. The unique term with one such factor is
+[Xj−1 , UA ]. Through order r, all terms with at least two factors act only on AB. Thus the
+first possible contribution to the double commutator is [[W, UA ], VC ](it)r /r!.
+A one-site Haar average obeys Ek[Y, UA ]k2τ = 2k(I − EA )Y k2τ by twirling. Each Xk has zero
+A average. W also has zero C average. Apply the identity at both ends to prove the first line
+of (11). This detects every nonzero W . With no such W analyticity gives exact absence at
+every time.
+Sharp upper bound for a finite delay
+Mediator bound. Put d = dim B. If r is finite, r ≤ d + 1. For d ≥ 2 this is attained.
+Proof. If W1 = 0, write F = MB + YBC where M = EC F , EC Y = 0, and X acts on AB.
+Expand X, Y in independent traceless Hermitian endpoint bases with coefficients P, Q on B.
+Until the first crossing, adjF X = adjM X. The first crossing is therefore r = m + 2, where
+                                            M P ] 6= 0. Indeed the new Y bracket has zero C
+m is the least integer for which some [Q, adm
+average and the endpoint basis products are independent.
+For m > 0 fix a witnessing pair. Through order m − 1 the iterates of P commute with Q.
+Write M = M0 + M1 in block-diagonal and off-block parts for the eigenspaces of Q. Those
+iterates equal adjM0 P , since the off-block part of each earlier update must vanish. At step m
+some off-block entry of [M1 , et adM0 P ] first occurs at order m−1. In eigenbases of M0 in the two
+blocks of sizes p, q, this entry is a sum of at most p + q − 1 exponentials. The two frequency
+lists each include zero before dropping zero coefficients. Vandermonde independence gives
+m − 1 ≤ p + q − 2 ≤ d − 2. The case m = 0 is immediate.                                           □
+
+The Laws of Forgetting /   Working paper                                   28 December 2026     16
+
+[[page 17]]
+DISTINCTIONS     /    EFFECTIVE LAWS                                                   16     FIRST INFLUENCE
+
+An entropy loss is a squared residual
+This step uses the relative modular operator. It is a positive linear operator on the
+space of matrices and requires no additional physical clock.
+Set ρ = ρβ , σ = IA /dA ⊗ ρBC and denote their AB marginals by ρ0 , σ0 . Use ordinary Hilbert–
+Schmidt inner products. On full and reduced matrix spaces put
+                                                                    √                   √
+                     ∆Y = σY ρ−1 ,    ∆0 Y = σ0 Y ρ−1
+                                                   0 ,       V (Y       ρ0 ) = (Y ⊗ IC ) ρ.
+            √      √                                                                  √
+With ψ = ρ, ψ0 = ρ0 , one has V ψ0 = ψ, V ∗ V = I, V ∗ ∆V = ∆0 . Test between Y ρ0 and
+  √
+Z ρ0 and use the two partial traces to see these identities. All density operators are faithful
+at finite β.
+A resolvent identity
+The relative entropies satisfy
+
+                                       Iβ = D(ρkσ) − D(ρ0 kσ0 ).
+
+Also D(ρkσ) = −hψ, log ∆ ψi because left and right multiplications commute. For s ≥ 0
+define
+                        Rs = (∆ + sI)−1 ψ − V (∆0 + sI)−1 ψ0 .
+Then the squared-resolvent formula is
+                                            Z ∞
+                                     Iβ =         k(∆ + sI)1/2 Rs k22 ds.                                (12)
+                                            0
+
+Indeed expand the square and use the compression identities. The result is the difference of
+the two scalar resolvents in the vectors ψ, ψ0 . Integrate the elementary formula for − log.
+This is the compression identity used in Carlen and Vershynina, Lemma 2.1.
+The obstacle
+A naive expansion of the four entropies must cancel many lower orders. Equation (12) lets us
+locate the first residual before squaring. The projection V V ∗ itself depends on temperature.
+Freezing it too early would produce spurious terms. The proof below uses its exact range at
+each temperature.
+
+The Laws of Forgetting /    Working paper                                            28 December 2026      17
+
+[[page 18]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                             17   FIRST INFLUENCE
+
+Locate the first term that escapes
+Put Πβ = V V ∗ and Qβ = I − Πβ . For integer n ≥ 0, cancellation of the normalization gives
+                                                            √
+                                     ∆n ψ = (EA e−βH )n enβH ρ.
+
+Power lemma. For each fixed n and finite r,
+
+                                               (−1)r−1 (nβ)r √
+                           ∆n ψ − V ∆n0 ψ0 =                W τ + O(β r+1 ).                      (13)
+                                                    r!
+
+First project outside the retained subspace
+Set U (u) = euF e−uH , D = EA U (β) and D−k = e−kβ adF D. Multiplication gives the exact
+identity
+                         (EA e−βH )n enβH = D−1 · · · D−n U (−nβ).
+The differential equation U ′ (u) = −(eu adF X)U (u) shows that its degree j coefficient is a linear
+                                              P
+combination of words in Xk = adkF X with (k + 1) = j. Each one-factor term has zero A
+average. Thus every nonconstant term in each D−k contains at least two factors inside an
+EA . Conjugation commutes with this average and acts by the derivation rule, preserving the
+degree count.
+Through degree r, words with at least two factors only use Xk with k < r − 1. All act on
+                                                       R0
+AB, even after EA . The one-factor term of U (−nβ) is −nβ eu adF X du. Its first component
+                                                                  √
+outside AB is exactly the coefficient in (13) times W in place of W τ . Now Qβ kills every
+                      √                                       √        √
+AB multiplier times ρ. On the first escaping term use Q0 W τ = W τ and analyticity.
+This proves (13) after projection by Qβ .
+Then project back
+Writing bn = V ∗ ∆n ψ gives bn+1 = ∆0 bn + V ∗ (∆ − I)Qβ ∆n ψ. The second term is O(β r+1 )
+since ∆ = I + O(β). Induction starting at b0 = ψ0 finishes (13).                        □
+
+The Laws of Forgetting /    Working paper                                      28 December 2026     18
+
+[[page 19]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                            18    FIRST INFLUENCE
+
+Why the exponent doubles
+From powers to resolvents
+For any polynomial p, (13) gives the leading coefficient of the vector residual as
+                                                √
+                                       (−1)r−1 W τ [z r ]p(ez ).
+
+Use the degree-r Taylor polynomial of ps (x) = 1/(x + s) about x = 1. In either matrix
+argument the omitted part is bounded by C|β|r+1 (1 + s)−r−2 by the finite geometric series,
+for β small. The constant term cancels exactly. Every retained nonconstant power of x − 1
+has coefficient bounded by (1 + s)−2 . Hence
+                                       √
+                     Rs = (−1)r−1 β r W τ [z r ](s + ez )−1 + O |β|r+1 (1 + s)−2 .
+
+The remainder is uniform in s. In (12) the integrable majorant after squaring and dividing by
+β 2r is C(1 + s)−3 . Using ∆ = I + O(β) proves (11), including its remainder. The coefficient
+is positive because the highest pole at s = −1 has nonzero coefficient.
+If r = ∞ the same argument eliminates every Taylor coefficient. The conditional information
+is analytic for all finite real β in fixed dimension and so vanishes identically. A structural
+proof appears on page 21.
+Universal constants
+With w = (1 + s)−1 and Stirling numbers of the second kind S(r, k), expand w/[1 + w(ez − 1)].
+The result is                                                  !2
+                                 Z 1   X r
+                             1
+                     cr =            w     (−1)k k! S(r, k)wk−1 dw.
+                           (r!)2 0     k=1
+
+                First response r           1     2       3          4           5
+                First thermal power 2           4     6       8       10
+                cr                  1/2        1/24 1/360 23/120960 1/67200
+
+  The ratio of leading thermal to leading squared dynamical coefficients is cr (r!)2 /4. It
+  is independent of the interaction strengths, the endpoint dimensions and the number of
+  microscopic paths contributing to the first signal. The order itself can change when paths
+  cancel.
+
+The Laws of Forgetting /   Working paper                                     28 December 2026     19
+
+[[page 20]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                       19   FIRST INFLUENCE
+
+A two-state bridge can cost six powers
+Take qubits A, B, C. Pauli matrices carry subscripts. The middle site can transfer informa-
+tion, suppress it entirely, or require an intervening local rotation.
+A direct route through noncommutativity
+Let H = XA XB + ZB ZC . Now r = 2 and kW k√2τ = 4.√The leading conditional information is
+β 4 /6. To check independently, put a = tanh( 2β)/ 2 and h(x) = H2 ((1 + x)/2), with H2
+the binary entropy in nats. The two Pauli strings anticommute. Direct diagonalization gives
+                                               √
+                                Iβ = 2h(a) − h( 2a) − log 2.
+
+An ordinary test for direct A–C Hamiltonian terms misses this route.
+A delayed route
+Let H = XA XB + ZB + XB ZC . The two coupling terms commute. The field ZB rotates the
+operator on the bridge before it can reach C. We get r = 3, kW k2τ = 16, and
+                                                   2 6
+                                           Iβ =      β + O(β 7 ).
+                                                  45
+Removing the field makes the first response disappear at every order. The underlying graph
+of interacting pairs is unchanged.
+The sharp family for arbitrary delay
+Use qubit endpoints and a d-level mediator, d ≥ 2. On the mediator let M be the adjacency
+matrix of the path from 1 to d. Put
+
+                              H = ZA ⊗ |1ih1|B + MB + |dihd|B ⊗ ZC ,
+
+with identities on omitted factors. The first commutator of |dihd| with adjM |1ih1| occurs at
+j = d − 1. Shorter walks cannot reach the other endpoint. At degree d − 1 the two opposite
+endpoint matrix entries have magnitude one, since the shortest walk is unique. Consequently
+r = d + 1 and kW k2τ = 2/d. This attains the mediator bound.
+
+  If a full thermal experiment establishes first power 2r, every finite tensor realization of
+  that form needs at least r − 1 intermediate levels. The exponent gives a resource bound
+  even when the energy scale is unknown. It is difficult to infer exact vanishing from noisy
+  data.
+
+The Laws of Forgetting /   Working paper                                28 December 2026    20
+
+[[page 21]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                              20   EXACT SHIELDING
+
+When influence is absent forever
+Exact equivalence. For the full Gibbs model, at any one finite β 6= 0,
+
+             Iβ (A : C | B) = 0      ⇐⇒    [eitH OA e−itH , OC ] = 0   for all OA , OC , t.
+
+In particular vanishing at one such temperature implies vanishing at all. At infinite temper-
+ature every conditional information is zero, so that case is excluded.
+Proof from the form of a quantum Markov state
+By Hayden, Jozsa, Petz and Winter, equality in strong subadditivity is equivalent to a de-
+composition              M                        M
+                   HB =     HlL ⊗ HlR ,      ρ=      pl ρA,lL ⊗ ρlR,C .
+                                 l                        l
+
+Taking the logarithm gives H as a sum of commuting left and right Hamiltonians within each
+block, with a possible scalar per block. Evolving an A observable cannot reach C.
+Conversely let M be the unital star algebra generated by all time translates of the full A
+algebra. It is invariant under time translation. Under the no-influence hypothesis it lies in
+the AB algebra. Taking matrix entries with the A matrix units shows M = B(HA ) ⊗ DB .
+A finite-dimensional star algebra decomposes as a direct sum of full matrix algebras with
+multiplicities. This gives the splitting above for DB with summands B(HlL ) ⊗ IlR .
+Continuous automorphisms fix the finitely many central block projections. In each full factor
+the generator of an automorphism group is an inner derivation. Subtract its implementing
+Hamiltonian on A, lL from H on that block. The difference commutes with the factor and
+therefore acts only on lR, C. Exponentiation gives the stated Markov form.                 □
+Why the approximate converse needs a restriction
+Let B be a classical flag. Give the maximally mixed AC state weight 1 − ϵ on flag zero and
+a fixed faithful correlated ωAC weight ϵ on flag one. Conditional information is ϵI(A : C)ω .
+For H = − log ρ, a commutator on flag one retains its full operator norm as ϵ → 0. A small
+average need not bound influence in every prepared sector.
+
+The Laws of Forgetting /   Working paper                                       28 December 2026    21
+
+[[page 22]]
+DISTINCTIONS      /   EFFECTIVE LAWS                                               21   GEOMETRY FROM TESTS
+
+Which distance does an intervention see?
+                                                                                  P
+Assume a finite array with a specified factorization into sites. Decompose H = S HS by
+                     Q            Q
+exact support, using i∈S (I − Ei ) i∈S/ Ei . Each HS is separately traceless at every site of
+S. Set hS = kHS kτ .
+        2         2
+
+An interaction graph from entropies
+For each pair of sites i, j and any subset B of the others, use entropies of the reduced Gibbs
+state. Then                                                 X
+                         gij (B) = ∂β2 Iβ (i : j | B) β=0 =          h2S .
+                                                                 {i,j}⊆S⊆{i,j}∪B
+                                                               P
+Indeed for any region R its entropy is log dR − 12 β         2 2        3
+                                                       ∅̸=S⊆R hS + O(β ) by tracing the linear
+perturbation and expanding entropy at identity. Orthogonality kills all cross terms. Inclusion
+and exclusion over B recover each h2S of order at least two. Join i, j whenever gij (rest) > 0.
+With free, independently chosen on-site rotations
+Controlled order. The least number of successive commutator actions by independently
+locally conjugated copies of H needed for a nonzero endpoint commutator is exactly graph
+distance. This is the mixed derivative with respect to independently varied short interaction
+durations, in the frame of the control pulses.
+Proof. Local conjugations cannot enlarge support. Each commutator can extend support only
+through an overlapping interaction, proving necessity. For sufficiency the linear span of the
+local conjugation orbit contains each product of traceless matrices on every active support.
+Indeed averaging on any site implements Ei in that span, isolating each support. Under
+independent unitaries the traceless matrix space at a site is irreducible over C by simplicity
+of the traceless Lie algebra. Their external tensor product is irreducible. Thus the orbit of a
+nonzero term spans that component.
+Choose one active support per hop on a shortest path. Nonconsecutive supports are disjoint,
+since an intersection would shorten the path. On consecutive intersections choose noncom-
+muting factors at one connecting site and identical traceless factors with nonzero square at all
+other shared sites. Choose the initial and terminal tests to fail to commute with the endpoint
+factors. The nested bracket survives at each stage. By multilinearity at least one tuple of
+actual conjugations works.                                                                    □
+This distance counts orders of local interaction. It does not fix a common physical velocity. Passive order may be
+infinite at controlled distance two.
+
+The Laws of Forgetting /     Working paper                                              28 December 2026       22
+
+[[page 23]]
+DISTINCTIONS     /    EFFECTIVE LAWS                                                        22   MARGINALS
+
+What if some of the universe is missing?
+The thermal signature of a reduced state measures the generator of its own density
+matrix. Tracing out an extra system can change the apparent distance.
+A simple failure is a classical Ising chain with H = ZA ZD + ZD ZC . All-time direct influence
+from A to C is absent. If D is discarded, A, C have correlation tanh2 β and mutual information
+β 4 /2 + O(β 6 ). Using (11) to infer an actual second-order path from that marginal would be
+wrong.
+An analytic extension of the calculation
+Let ρ(u) be analytic and faithful near zero, with ρ(0) = τ . Put G(u) = − log ρ(u) after
+subtracting a scalar so that G(0) = 0. Set F = EA G, X = G − F , and
+
+                     r = min ordu=0 (I − EC ) adkF X,       Wk = [ur ](I − EC ) adkF X.
+                         k≥0
+
+For finite r, the first conditional information term is u2r times the positive number
+                               Z ∞            X
+                                              r−1                           2
+                                                                     1
+                                     (1 + s)     (−1)k Wk [z k+1 ]              ds.                      (14)
+                               0             k=0
+                                                                   s + ez
+                                                                            τ
+
+Proof. Repeat the power lemma with an auxiliary evolution parameter v in evF e−vG , evaluated
+at v = 1 instead of β. Every Xk = adkF X is O(uk+1 ) and its part outside AB is O(ur ). A
+product of at least two factors therefore stays on AB through degree r, even with the A
+averages. The one-factor integral to −n now produces the sum of (−1)k nk+1 Wk /(k + 1)!. The
+same resolvent argument gives (14). The coefficient functions have distinct pole orders at
+s = −1, hence are linearly independent. The squared norm cannot integrate to zero.         □
+
+  The derivative test on the previous page survives tracing other sites at second order. To
+  infer higher orders of physical propagation one needs the full relevant system, a trusted
+  reduction, or independent dynamical tests.
+
+The Laws of Forgetting /    Working paper                                             28 December 2026     23
+
+[[page 24]]
+DISTINCTIONS      /   EFFECTIVE LAWS                                                23    FROM WAVES TO HEAT
+
+Three ways of losing a phase
+Suppose a closed apparatus can excite and read a set of real amplitudes. Can two
+observers, using different timing conventions, infer a wave equation and a diffusion
+from the same motion?
+Let G∗ = −G on a finite real Hilbert space and Π be the orthogonal projection onto the
+accessible amplitudes. Assume ΠGΠ = 0, meaning no first-order drift inside those amplitudes.
+This follows if an orthogonal involution reversing G fixes the retained space pointwise. Put
+
+                           C(t) = ΠetG Π,         L = −C ′′ (0) = (GΠ)∗ GΠ   0
+
+on that space. Let A = −G2 . The following are equivalent:
+
+   1. C (4) (0) = L2 .
+   2. A preserves the accessible subspace.
+                  √
+   3. C(t) = cos(t L) for all t.
+                                                                   √
+   4. For one fixed s > 0, the Gaussian-averaged response Ds = E[C( 2s Z)], Z standard
+      normal, obeys D2s = Ds2 .
+
+Proof. The defect in the first test is ΠA(I − Π)AΠ, the squared leakage of A. If it vanishes,
+the even powers compress exactly and the odd powers vanish by ΠGΠ = 0. Conversely differ-
+entiate the cosine four times. For the last test Ds = Πe−sA Π by the Gaussian characteristic
+function. Its doubling defect is the squared leakage of e−sA . Invariance under that self-adjoint
+matrix implies invariance under its logarithm by the finite spectral theorem.                  □
+Independent resets give another heat experiment
+Whether or not the tests pass,
+                                                    p
+                                          lim [C(    2s/n)]n = e−sL ,
+                                         n→∞
+
+by C(t) = I − t2 L/2 + O(t3 ). With no resets Ds − e−sL = s2 (C (4) (0) − L2 )/2 + O(s3 ). This
+separates dephasing a clock from repeatedly projecting a state.
+                                                                                      √
+Here s has units of time squared. The reset protocol uses elapsed microscopic duration 2sn and may require
+external work. Neither a Gaussian clock nor this sequence of interventions follows from loss of access alone.
+
+The Laws of Forgetting /     Working paper                                               28 December 2026       24
+
+[[page 25]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                   24    FROM WAVES TO HEAT
+
+When the averaging really is diffusion
+Use real report coordinates with inner product weighted by masses mi > 0. To transport
+probabilities require L1 = 0 and Lij ≤ 0 for i 6= j. These conditions are necessary by
+differentiating a Markov semigroup at zero. They are sufficient since I − ϵL is stochastic for
+all small ϵ > 0 and powers converge to the exponential. Positive semidefiniteness alone does
+not suffice.
+An exact second law and reciprocal response
+Self-adjointness gives symmetric nonnegative conductances cij = −mi Lij off the diagonal.
+With normalized masses and density f relative to m, the equation ∂s f = −Lf preserves
+probability and
+                                      X
+                    −∂s D(mf km) = 12   cij (fi − fj )(log fi − log fj ) ≥ 0.
+                                           i̸=j
+
+Differentiate, use mass conservation and symmetrize. The formula holds for positive densities
+and extends by limits. The current along a link is cij (fi − fj ). On a connected graph the
+masses are determined up to a constant by the ratios mi /mj = Lji /Lij . Consistency around
+each loop is necessary and sufficient. Equal interaction strengths in opposite coordinates must
+not be assumed in advance.
+A microscopic example without a prescribed spatial graph
+Take a finite quantum system with a preferred family of mutually exclusive basis outcomes.
+Dephase in that basis after each short unitary step generated by H. The transition probabil-
+ities are
+                           |(e−itH )ij |2 = t2 |Hij |2 + O(t3 ) (i 6= j).
+Thus the reset limit above gives −Lij = 2|Hij |2 . The graph and its conductances follow from
+the second derivatives. The preferred readout and the dephasing are inputs. Passive quantum
+transition probabilities generally fail the fourth-derivative test.
+
+  When that test does pass, the very same operator gives the reversible law ü = −Lu and
+  the irreversible law ∂s f = −Lf . The latter obeys detailed balance, produces no stationary
+  movie arrow, and increases the appropriate entropy away from equilibrium. A monotone
+  entropy does not by itself indicate stationary dissipation.
+
+The Laws of Forgetting /   Working paper                                   28 December 2026   25
+
+[[page 26]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                                  25   GRAVITY BRIDGE
+
+Where the missing volume can be measured
+A propagation cone fixes a conformal class. Measurements that include the first
+derivatives of the wave amplitude can sometimes supply what the cone omits. This
+is an inverse problem.
+Suppose experiments have identified a scalar differential operator in a smooth chart of dimen-
+sion D > 2,
+                                  P ϕ = aµν ∂µ ∂ν ϕ + bν ∂ν ϕ,
+where a is symmetric, invertible and of fixed signature. Allow multiplication of P by any
+positive function. Assume sufficient differentiability. No metric is prescribed, but the chart,
+amplitude convention, locality and second-order limit are substantial inputs.
+
+  Volume test. Define
+                                       ωλ = (a−1 )λν (bν − ∂µ aµν ).
+  The operator is a positive multiple of the massless minimally coupled scalar wave or
+  Laplace operator of a metric precisely when ω = d log m for a positive density m in this
+  chart. The candidate metric is
+
+                                             p
+                                  gµν = (m    | det a|)2/(D−2) (a−1 )µν .                           (15)
+
+Proof.
+p       The first-order condition
+                           p        is exactly P = m−1 ∂µ (maµν ∂ν ). Put g = e2λ a−1 . Then
+  | det g|g −1 = e(D−2)λ a/ | det a| = ma by (15). Hence P = e2λ □g . Conversely comparing
+principal and first-order terms of any such multiple gives that same density equation.    □
+Locally test dω = 0 on a contractible chart. Globally require zero periods in a common
+density trivialization. A connected component leaves a single constant scale free. If P 7→ f P
+then ω 7→ ω − d log f and m 7→ m/f . Formula (15) is unchanged. Under coordinate changes
+m transforms as a density, making g a tensor. For D = 2 the exponent degenerates and the
+ordinary conformal ambiguity remains.
+This is the divergence-form inversion behind effective metrics. Compare Visser on acoustic geometry and Much
+and Oeckl on weighted spatial operators. The inversion determines a geometry compatible with a response. It
+does not prove that geometry is dynamical.
+
+The Laws of Forgetting /   Working paper                                          28 December 2026       26
+
+[[page 27]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                        26   GRAVITY BRIDGE
+
+A thermal test of the calibration
+Static specialization
+For g = −N 2 dt2 + hij dxi dxj in d > 1 spatial dimensions, normalize the wave equation to
+∂t2 u = −Lu. Direct substitution gives
+                                                                √
+                L = −m−1 ∂i (maij ∂j ),    aij = N 2 hij ,  m = det h/N.
+
+The optical metric γ = a−1 = h/N 2 controls arrival times. In coordinates calibrated for
+the same scalar amplitude, a reciprocal heat or wave response supplies m up to constant.
+Therefore
+                                m
+                              √       = N d−1 ,   h = N 2 γ.
+                                det γ
+A discrete stationary weight is mass per cell. Estimating a density requires a base cell measure
+or taking ratios to optical cell volumes on the same mesh. A new calibration cannot be
+obtained by silently counting unequal cells as equal.
+An exact material ambiguity
+Ap
+ positive coupling Z(x) multiplying the kinetic action changes the divergence density to
+Z | det g|g −1 . This equals the canonical density of
+
+                                           ge = Z 2/(D−2) g.
+
+Thus perfect scalar wave data can give the wrong gravitational metric with zero internal
+residual. Independent materials can test whether they give the same candidate metric up to
+constants. Even exact agreement leaves an undetectable common Z. If a trusted massive
+probe has the same kinetic and mass prefactor and known mass M , its additional normalized
+potential is N 2 M 2 in the static chart. This supplies a distinct test.
+What could pass back to the parent branch
+Use controlled local probes with the same source normalization to estimate both a and b. Fit
+the antisymmetric derivative dω before imposing the model. Compare reconstructed volume
+with an independent microscopic count and repeat after changing probe species. For a time-
+dependent background use (15) on spacetime jets. A forward-only retarded Green function
+need not be symmetric. Its reciprocal comparison involves the adjoint, advanced experiment.
+
+  A constant rescaling of g leaves the lower-index Einstein tensor unchanged. An unknown
+  varying Z generally changes it. Agreement of wave cones is therefore a weaker test than
+  agreement of the inferred gravitational response.
+
+The Laws of Forgetting /   Working paper                                 28 December 2026    27
+
+[[page 28]]
+DISTINCTIONS                          /     EFFECTIVE LAWS                                           27       NUMERICAL TEST
+
+A controlled four-dimensional example
+Use known synthetic fields to check that the inversion can recover the lower-index
+Einstein tensor, and deliberately supply a field for which the physical interpretation
+fails.
+Construct a smooth time-dependent Lorentzian metric on a coordinate patch with nonzero
+shift and mixed spatial terms. The supplied response has a = ew T diag(−1, eu , ev , e−u−v )T ⊤
+with smooth trigonometric entries and a unit triangular shear T . Use m = e2f −w and bν =
+m−1 ∂µ (maµν ), generated using complex-step derivatives. The target is g = e2f +w a−1 . The
+functions, amplitudes and seed are in geometry.py.
+At 64 fixed points use centered differences on the operator coefficients to infer the connection
+from dλ = (ω + 21 d log | det a|)/(D − 2). Differentiate that connection to form the Einstein
+tensor. The reference uses refined differences of the target metric itself with Richardson
+extrapolation. The score is the ratio of Euclidean norms over points and tensor components
+in the specified coordinates.
+
+                           10−1
+   Relative tensor error
+
+                           10−3
+
+                           10−5           Recovered scale
+                                          Scale omitted
+                                          Unknown coupling
+                           10−7
+                                  0                1          2         3            4          5         6          7
+                                                                   Number of spacing halvings
+
+Starting spacing 0.08. At 0.000625 the recovered relative error is 3.02 × 10−7 . Omitting the conformal correc-
+tion gives 0.980. Multiplying the kinetic density by an unknown smooth Z gives 0.260 against the target, but only
+2.86 × 10−7 against the apparent metric. The two reference refinements agree within 2.4 × 10−10 relatively.
+
+  This checks an inversion on manufactured data. It does not simulate an emergent s-
+  pacetime, test the parent network numerically or measure agreement with Einstein’s field
+  equations. Curvature can be computed for metrics that satisfy no proposed matter equa-
+  tion.
+
+The Laws of Forgetting /                           Working paper                                    28 December 2026      28
+
+[[page 29]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                           28   PARENT BRANCH
+
+The extra term in the gravity experiment
+The companion manuscript When Interactions Make Spacetime has an especially direct
+point of contact with thermodynamics. It is its return coefficient, before any field
+equation is imposed.
+                        p
+Write A = g −1 , J = | det g|, and let µ be the chosen positive capacity density. Define
+f = log(J/µ) and ∆g = J −1 ∂i (JAij ∂j ). Equation (3) of that manuscript, under its own
+lattice regularity and duration hypotheses, contains
+                                                             p
+                            Rg 1           1 ij      Rg ∆g µ/J
+                       P=       + ∆ g f − A fi fj =    − p        .                  (16)
+                             6    2        4         6       µ/J
+
+Here Rg is scalar curvature. The last equality is direct differentiation.
+An exact thermodynamic interpretation in positive signature
+                                                                                    R
+On a connected compact Riemannian domain without boundary, let j = J/                   J and m =
+  R
+µ/ µ. Evolve a probability density ps from j by the reversible diffusion
+
+                                      ∂s p = ∂i mAij ∂j (p/m) .
+                                          R
+Integration by parts gives −∂s D(ps km) = ps |d log(ps /m)|2A . The mean of ∆g f against j
+vanishes. Therefore
+                          Z
+                                Rg          1 d
+                            j       −P =−         D(ps km)        .                   (17)
+                                 6          4 ds              s=0
+
+Both sides vanish exactly when µ is proportional to J. This also follows from the maximum
+principle applied to the positive square root in (16) for pointwise equality. The diffusion is
+an auxiliary experiment. Its initial law uses the geometric volume and must be supplied or
+measured independently.
+
+  Equation (17) does not identify the Lorentzian Einstein action with entropy production.
+  The parent calculation concerns an oscillatory unitary return. The positive-signature
+  comparison can test a calibration principle, but analytic continuation of an equality does
+  not continue a positivity inequality.
+
+The Laws of Forgetting /   Working paper                                    28 December 2026   29
+
+[[page 30]]
+DISTINCTIONS      /   EFFECTIVE LAWS                                                      29   PARENT BRANCH
+
+What a null probe can miss
+The sharp failure of the entropy argument
+On a flat Lorentzian coordinate patch put f (x) = F (t − x1 ) for any smooth nonconstant F .
+Then ∆g f = 0 and Aij fi fj = 0. The full correction in (16) vanishes pointwise with µ = Je−f
+varying arbitrarily along
+                       p a null direction. This may also be made periodic as a local operator
+test. More generally µ/J can be any positive solution of the wave equation when only this
+scalar correction is tested.
+How to reject false calibrations
+Allow a family of smooth metric perturbations about a constant invertible A0 , and assume
+the capacity is a positive smooth function only of A at the same point. Test the integrated
+discrepancy in (16) for all A = A0 + ϵB cos(k · x) on a periodic chart. Its coefficient of ϵ2 after
+normalization is
+                                1 ⊤
+                                  (k A0 k) [d log(J/µ)A0 (B)]2 .
+                                8
+The divergence integrates to zero exactly. If this coefficient vanishes for one non-null k and
+every symmetric B at each background in a connected open sector, then d log(J/µ) = 0
+throughout that sector. Thus µ = cJ there. A null family alone cannot establish this. The
+conclusion requires independent variations and excludes derivative-dependent capacity rules.
+Alternatively run a positive auxiliary diffusion with a separately specified positive definite
+tensor B ij in place of Aij . Its relative-entropy decay at j vanishes only at correct calibration.
+Choosing B adds a probe. In particular no fixed positive form is invariant under every Lorentz
+boost.
+Check against the new manuscript
+The parent paper’s §19 reports a relative mixed-response discrepancy of 2.87×10−6 at duration
+256 with calibrated capacity and 0.467 with fixed capacity. For null tests both errors are below
+4 × 10−6 . These are the parent’s calculations. The preceding variation explains why the null
+comparison can miss the failure.
+The independently manufactured test on page 28 checks a different operator. The parent paper's §34 makes the s-
+calar equations exact with a free boundary while leaving the coupled gravitational inverse problem open. Equations
+(15)--(17) do not provide that inverse.
+
+The Laws of Forgetting /     Working paper                                             28 December 2026        30
+
+[[page 31]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                        30   PARENT BRANCH
+
+Forgetting the phase can erase signature
+There is a more basic limit to what a thermal or probability-only observer can infer
+about spacetime, even with noiseless measurements at every comparison duration.
+Take a product of finite rings. On axis j let Lj be the real symmetric one-axis graph Laplacian
+acting on that factor, with identity on all others. Choose aj > 0 and independent signs
+ϵj = ±1. Set                                   X
+                                        Hϵ =      ϵ j aj L j .
+                                              j
+
+These are constant diagonal examples of signed contact operators with unit capacity. Their
+small-wavenumber forms have coefficients ϵj aj in graph units. All-positive and one-negative
+signatures both occur. But
+                                        2
+                                           Y                         2
+                           hy|e−itHϵ |xi =      hyj |e−itaj Lj |xj i
+                                               j
+
+is independent of every sign. The terms commute on different factors and changing a sign
+complex conjugates a factor. This holds even for repeated basis readout with arbitrary clas-
+sical choices of the next durations conditional on earlier outcomes, since every conditional
+transition kernel agrees.
+Which information remains?
+The second derivatives of these classical transition probabilities reveal squared hopping
+strengths. Even the entire family of such probabilities fails to select signature. An inter-
+ference measurement with a phase reference can access ∂t hy|e−itHϵ |xi|0 = −i(Hϵ )yx . The
+comparison apparatus and its phase convention matter. An arbitrary common scalar shift in
+energy is invisible to unreferenced probabilities too.
+What follows for our thermal theorem
+The tensor factors of this example are coordinate registers. For those registers the Hamiltonian
+is a sum of single-factor generators, so a thermal mutual information test across axes gives
+zero for every sign. The contact graph of basis locations is a different object. Section 21
+of this paper requires a specified tensor factorization. It recovers coupling norms on that
+factorization. A choice of elementary sites is a physical input.
+
+  The parent branch keeps a coherent return against an idle copy and, in one version, sub-
+  tracts a frozen local replay. Replacing those amplitudes with transition probabilities is an
+  experimentally consequential change. No observation downstream of the indistinguishable
+  probability kernels can repair it.
+
+The Laws of Forgetting /   Working paper                                 28 December 2026    31
+
+[[page 32]]
+DISTINCTIONS       /   EFFECTIVE LAWS                                                                   31   EXPERIMENTS
+
+What a finite observer can distinguish
+           A   Six signs, reused                                              B   Five-place film
+       6                          Direction
+                                                                       0.10
+
+                                                        Nats / frame
+                                                                       0.08
+       4
+Nats
+
+                                  Randomness                           0.06
+
+                                                                       0.04
+       2
+                                                                       0.02
+
+       0                                                               0.00
+           0        3        6           9         12                         0     1        2       3        4      5
+                     Observed transitions                                               Reversing occupation (%)
+
+A. The ring position is read after each rotation of a six-sign tape with bias p = 0.81. Direction is path reversal
+divergence. Randomness is path entropy beyond initial position. B. The minimum hidden flux divergence in the five-
+cycle film depends on how often the center may be moved by reversal. Both use nats, but A measures cumulative
+evidence and B measures cost per step.
+
+The verification archive
+Classical. experiments.py enumerates 320 initial microstates through 13 horizons. The
+two plateaus are 2.91734 and 5.39404 nats. It repairs cyclic approximants for a nonuniform
+three-state chain at horizons 1, 3, 5 and 7 using exact rational arithmetic. The last case
+checks 384 windows individually. It tests the parity factorizations on five odd cycles and the
+fourth-derivative identity with and without closure. controls.py checks (9) for 20,478 map
+and horizon combinations.
+Quantum. quantum.py forms the Taylor series of the density numerators and the four
+entropies by exact rational matrix arithmetic. It uses
+                                               X
+                    (I + Y ) log(I + Y ) = Y +     (−1)m Y m /[m(m − 1)].
+                                                               m≥2
+
+Normalization contributes a common analytic factor equal to one at zero. A separate calcula-
+tion evaluates nested commutators and averages over endpoint Pauli operators. All coefficients
+through the first nonzero term agree with (11), including the seven-level path with r = 8 and
+thermal coefficient 10441/3487131648000 at power 16.
+Geometry. geometry.py generates the inversion data and checks the curvature conventions
+independently against an analytic conformally flat metric. experiments.py also checks 64
+complete 256 × 256 transition matrices for the signature counterexample and a periodic test
+of (17). The two positive-signature calculations give 0.0559375. The maximum null residual
+is below 10−12 .
+These are examples and implementation checks. They do not establish the general theorems, the physical selection
+of a Gibbs preparation or the existence of exact gravitational equilibria.
+
+The Laws of Forgetting /     Working paper                                                        28 December 2026       32
+
+[[page 33]]
+DISTINCTIONS     /   EFFECTIVE LAWS                                         32   INTERPRETATION
+
+What an observer contributes to time
+Suppose the observer is made from the system. Its present record is an event in the
+full microscopic ensemble. Demanding that the record be usable can change the en-
+semble selected for analysis.
+
+The selection cost of a record
+Start with a stationary J-invariant preparation µ. Select a present condition by a nonnegative
+weight w with Eµ w = 1. The conditioned preparation is ν = wµ. Consider a two-sided
+window −n, . . . , n around the selection event, with an even observation. Reversing this film
+corresponds exactly to applying J to the central state. Thus
+
+                                                               w(x)
+                            D(Pν kPνR ) ≤ D(νkJ∗ ν) = Eν log         .                       (18)
+                                                               w(Jx)
+
+This follows by data processing and includes infinite costs for disjoint selection conditions. It
+needs no stationarity of ν. If the selected present property is even, its two-sided film remains
+reversible. A low-entropy condition even under reversal can give two arrows pointing away
+from a minimum.
+For a binary tag exchanged by reversal, with initial unbiased tag probabilities and a selection
+depending only on that tag giving posterior p, the right side equals (2p − 1) log[p/(1 − p)].
+No further processing of that selected central state can yield greater expected time-direction
+evidence. A tag that carries an orientation is itself a resource.
+Why persistent records matter
+A state containing a reliable memory of an earlier event can be used to compare a proposed
+past against a proposed future. Defining the condition as a successful write from an earlier
+blank already specifies a direction. A time-symmetric ensemble contains the reversed correla-
+tions too. The physical reasons that one type of preparation or boundary condition dominates
+remain to be found.
+
+  A permanent thermodynamic arrow cannot come from projection alone in a finite sta-
+  tionary reversal-symmetric universe with an even readout. It can arise in an effective
+  law through a special preparation, fresh environments, a time-oriented protocol, an irre-
+  versible limit, or an asymmetry of the underlying dynamics. Each proposal must identify
+  its source.
+
+The Laws of Forgetting /   Working paper                                  28 December 2026     33
+
+[[page 34]]
+DISTINCTIONS      /   EFFECTIVE LAWS                                     33   RESEARCH AGENDA
+
+Three tests that could change the theory
+I     Can the memory supply its own fresh environment?
+Replace the constructed loop universe by a fixed local reversible dynamics with spatially
+homogeneous initial data and an internal register that can inspect its own records. Require
+the same early Markov statistics after a prespecified family of interventions. Use (7) to bound
+the needed initial entropy and direction information, and (9) to price reuse. Count incoming
+fresh degrees of freedom through the boundary of the region the register can reach.
+A useful obstruction. If a deterministic local rule makes every recorded word a function
+of Mn initial cells, each with alphabet q, then H(Pn ) ≤ Mn log q. If the recorded history is
+retained in a register of only m cells and must be decoded with block error ϵ, Fano gives
+m log q ≥ H(Pn ) − H2 (ϵ) − ϵ log(| supp Pn | − 1) for nontrivial support. The two requirements
+bill different parts of the apparatus.
+II     Does a thermal signal give a useful distance?
+The order law is exact but has no general stability guarantee. Tiny direct coupling can reduce
+the order to one. Fix a noise floor, a local interaction budget and a temperature window. Seek
+upper and lower bounds on the time to achieve detectable response using the first coefficient
+plus a controlled Taylor tail. Test chains with a bypass interaction that vanishes with size.
+Check the limits in both orders. Compare the graph from local controls to passive signal
+propagation.
+III     Can capacity be selected by the same interactions?
+In the signed contact model, find an independent positive operational experiment on the same
+slots whose stationary density and geometric response can both be measured without using
+frozen replays. Compare its candidate equilibrium to J in non-null perturbations. Require
+agreement for at least two probes with separately constrained amplitude normalization. The
+phase counterexample and the unknown coupling in §26 are controls that must fail.
+
+     An additional thermodynamic principle could explain why a geometric calibration is sta-
+     ble. This would leave the parent’s exact coupled inverse problem and the physical justi-
+     fication of its interaction rule as distinct tasks.
+
+The Laws of Forgetting /   Working paper                                 28 December 2026   34
+
+[[page 35]]
+DISTINCTIONS       /   EFFECTIVE LAWS                                                          34   PROVENANCE
+
+What is inherited and what to review
+Earlier Distinctions results
+What Must Survive Replacement, Theorem 1, supplied the block response defect. The Physics
+of Forgetting, Theorems 2–3, distinguishes two erasers in a theory with a hidden composition
+sector. Actual physical erasure and loss of access are kept separate here. Where Distinctions
+Travel, pp. 4–7 and 22–24, supplied the all-even alternating film and reversible lag calculation.
+The Cost of Using a Memory, §§18A–G, prices the request for an action, a different resource
+from a hidden state count.
+What Gravity Must Remember, §§8–13, requires energy reporting and continued recoverability
+on the same encoding. When Interactions Make Spacetime, §§5–9, 17–20 and 34, supplies the
+signed contact experiment, the calibration coefficient (16), and the parent benchmark. These
+are working manuscripts. The present calculations do not turn their conditional continuum
+arguments into a quantum theory of gravity.
+Literature boundaries
+The text links prior work where used. For deterministic dilations see Gregoratti. For the
+relation of hidden and observable dissipation see Skinner and Dunkel. For the Markov
+decomposition and relative-entropy tools see Hayden et al., Brown and Poulin and Carlen
+and Vershynina. For local control see Bremner, Bacon and Nielsen. Recent work on high-
+temperature Markov approximation and thermal conditional correlations studies decay with
+spatial separation. Here the first coefficient is taken at fixed finite system size. A uniform
+thermodynamic limit would require another argument.
+Priority for independent scrutiny
+The claims most worth checking are the simultaneous near-optimal finite film (7), the oc-
+cupation and number constraints in §§11–13, the all-orders coefficient in (11), the mediator
+bound, the analytic marginal extension (14), and the direct use of the parent’s calibration
+term in (17). The exact identities from projection, relative entropy, Gibbs free energy and
+scalar divergence form have substantial prior histories. No exhaustive novelty search has been
+performed.
+All numerical statements in this paper refer to synthetic models or explicitly attributed parent results. No experi-
+mental spacetime or device data were used.
+
+The Laws of Forgetting /     Working paper                                              28 December 2026         35

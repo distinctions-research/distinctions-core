@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>While the Surface Forms · Recursion LXVIII</title>
+<style>
+*{box-sizing:border-box}body{--ink:#102f40;--jade:#006c63;--rust:#aa431e;--line:#ccd7d5;background:#f6f4ec;color:var(--ink);font:16px/1.54 system-ui,sans-serif;margin:0}main,header>div{max-width:1090px;margin:auto;padding:30px 32px}header{background:#102f40;color:white;border-bottom:5px solid #dbab69}header p{max-width:800px;color:#d7ede9;font:19px/1.48 Georgia,serif}.chap{font:bold 12px/1.4 system-ui,sans-serif;color:var(--rust);letter-spacing:.12em;text-transform:uppercase}header .chap{color:#9de4d6}h1,h2,h3{font:normal 31px/1.13 Georgia,serif;margin:10px 0 16px}h1{font-size:clamp(33px,5.5vw,59px)}h3{font-size:23px;margin:0 0 10px}p{margin:10px 0}section{border-top:1px solid var(--line);padding:28px 0 32px}section:first-child{border:none;padding-top:4px}.pair{display:grid;grid-template-columns:1.05fr 1fr;gap:18px;margin:20px 0}article{min-width:0;background:white;border:1px solid #d4deda;padding:22px;border-radius:9px}small,.hint{font-size:14px;color:#455965}label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:600}label span{color:var(--jade)}input[type=range]{width:100%;margin:10px 0 18px;accent-color:var(--jade);cursor:pointer}input[type=checkbox]{accent-color:var(--jade);width:19px;height:19px}button{font:inherit;background:var(--jade);border:0;border-radius:6px;padding:10px 15px;cursor:pointer;color:white}button:focus-visible,input:focus-visible{outline:3px solid #d98c22;outline-offset:3px}button:hover{background:#11514f}.read{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}.read div{padding:13px 14px;background:#e3efe9;border-left:3px solid var(--jade)}.read span{font:bold 25px/1.4 Georgia,serif;display:block;color:var(--jade);font-variant-numeric:tabular-nums}.read div:nth-child(2){background:#fcf0e2;border-color:var(--rust)}.read div:nth-child(2) span,.rust{color:var(--rust)}.green{color:var(--jade)}.read small{display:block}svg{width:100%;display:block}#junction{max-height:236px}strong{color:var(--jade)}.caption{border-bottom:1px solid var(--line);padding:0 0 10px 0;margin-bottom:16px}.l{display:flex;flex-wrap:wrap;justify-content:space-between;font-size:14px;gap:5px}.rule{padding:14px 16px;background:#102f40;color:white;margin:16px 0;border-radius:5px}footer{font-size:14px;color:#455965;border-top:1px solid var(--line);padding:18px 0}details{font-size:14px}summary{cursor:pointer;font-weight:bold;color:var(--jade)}
+@media(max-width:820px){.pair{grid-template-columns:1fr}main,header>div{padding:22px 16px}article{padding:16px}.read div{padding:10px}.read span{font-size:22px}}
+@media(max-width:540px){.read{grid-template-columns:1fr}.read div{display:flex;gap:12px;align-items:center;justify-content:space-between}h2{font-size:26px}.read span{font-size:20px}body{font-size:15px}article{padding:12px}}
+header h1{max-width:910px}select{height:40px;min-width:99px;font:16px Arial,sans-serif;line-height:24px;border:1px solid #9ebeba;border-radius:5px;padding:6px;color:#113641;background:white}canvas{display:block;width:100%;max-width:330px;margin:0 auto;background:#102f40}button{margin:4px 0}#map{max-height:300px}b{color:var(--jade)}.controls{display:flex;gap:6px;flex-wrap:wrap} @media(max-width:540px){.read small{width:55%}}
+</style></head><body>
+<header><div><div class="chap">Distinctions &nbsp; / &nbsp; Recursion LXVIII &nbsp; / &nbsp; Interactive notebook</div>
+<h1>While the Surface Forms</h1>
+<p>How can the same local work be compatible with a new surface in one population and keep another population trapped on its old contacts?</p></div></header>
+<main>
+<section><div class="chap">01 &nbsp; / &nbsp; Read the resident records</div>
+<h2>Two comparisons share one input</h2>
+<p>Select which white occupations changed between two readings. Each old comparison changes by the XOR of the two white changes it sees. A second identical pattern restores both.</p>
+<div class="pair"><article><svg viewBox="0 0 400 180" role="img" aria-label="The middle white input touches both comparisons">
+<path d="M56 43L128 136 200 43 272 136 344 43" stroke="#a0b7b3" fill="none" stroke-width="4"/>
+<g fill="#006c63"><circle id="c0" cx="56" cy="43" r="28"/><circle id="c1" cx="200" cy="43" r="28"/><circle id="c2" cx="344" cy="43" r="28"/><circle id="c3" cx="128" cy="136" r="36"/><circle id="c4" cx="272" cy="136" r="36"/></g>
+<g text-anchor="middle" font-family="system-ui" font-weight="bold" fill="white" font-size="17"><text x="56" y="49">Left</text><text x="200" y="49">Center</text><text x="344" y="49">Right</text><text x="128" y="142">Job</text><text x="272" y="142">Receipt</text></g></svg>
+<div class="l"><label>Left<input id="w0" type="checkbox"></label><label>Center<input id="w1" type="checkbox" checked></label><label>Right<input id="w2" type="checkbox"></label></div>
+<p class="hint">Orange means changed. Dark blue means unchanged.</p></article>
+<article aria-live="polite"><h3 id="pattern"></h3><div class="rule" id="pair"></div><p id="why"></p><button id="other">Invert all three</button><p class="hint">The same two outputs survive a full inversion. A shared receipt alone cannot identify which input moved.</p></article></div>
+<div class="read"><div><small>Pairs per test during formation</small><span>≥ N/100</span></div><div><small>Pairs per test on growing charts</small><span>≥ N/40</span></div><div><small>Of those, central only both times</small><span>≥ N/250</span></div></div>
+<p class="hint">Large-N bounds with probability approaching one. N counts cells. The first schedule reads only occupations and permanent records every π/6 work units. After formation, the full checks are separated by 0.995 to 1.005 work units. The lower bounds count distinct register pairs, which may share white inputs.</p></section>
+<section><div class="chap">02 &nbsp; / &nbsp; Explore the energy barrier</div><h2>Can the new contacts carry the old energy?</h2>
+<p>Hold one charge per cell. Supply the mixed states of page 21 with a = 1/8. Vary the polarization c and the fraction d/N of duplicate claims in a proposed region. The chart compares large-N energy per cell in units of h.</p>
+<div class="pair"><article>
+<label for="pol">Polarization c <span id="polV"></span></label><input type="range" id="pol" min="0" max="990" step="1" value="975">
+<label for="dup">Duplicate fraction <span id="dupV"></span></label><input type="range" id="dup" min="0" max="40" value="10">
+<button id="reset">Paper values</button><p class="hint">The launch mean uses the least favorable allowed input word. The kinetic correction vanishes when κ/(hN) tends to zero.</p></article>
+<article aria-live="polite"><div class="l"><b>Launch lower bound</b><b id="mean"></b></div><svg viewBox="0 0 380 36"><rect width="380" height="26" y="5" fill="#edf3f1"/><rect y="5" height="26" id="a" fill="#006c63"/></svg>
+<div class="l"><b class="rust">Work ceiling</b><b class="rust" id="cap"></b></div><svg viewBox="0 0 380 36"><rect width="380" height="26" y="5" fill="#edf3f1"/><rect y="5" height="26" id="b" fill="#aa431e"/></svg>
+<div class="rule" id="energy"></div><small>Both bars span 0 to 2. A positive gap needs concentration and a barrier of many edits for exponential exclusion. A missing gap leaves the test inconclusive.</small></article></div></section>
+<section><div class="chap">03 &nbsp; / &nbsp; How much monitoring can the proof afford?</div><h2>Pay for each inspection</h2>
+<div class="pair"><article><label for="rate">Rate exponent β <span id="rateV"></span></label><input type="range" min="80" max="105" id="rate" value="96">
+<label for="window">Window exponent γ <span id="windowV"></span></label><input type="range" min="1" max="45" id="window" value="18">
+<label>Check during formation <input type="checkbox" id="on" checked></label>
+<p class="hint">T = N<sup>1.04</sup>, λ = N<sup>−β</sup> and m grows like N<sup>γ</sup>. The number of checks grows like λT when that quantity diverges. Change the exponents to see where this particular argument runs out.</p></article>
+<article aria-live="polite"><h3>Exponents in the shift bound</h3>
+<div class="read"><div><small>Endpoints</small><span id="e0"></span></div><div><small>Force</small><span id="e1"></span></div><div><small>Remainder</small><span id="e2"></span></div></div>
+<div class="rule" id="pass"></div><small>All three powers must be strictly negative to beat the logarithms. Only formation and available work time are tested here. Failure of the estimate leaves the dynamics undecided.</small></article></div></section>
+<section><div class="chap">04 &nbsp; / &nbsp; Finite numerical control</div><h2>One charge across a moving table</h2>
+<div class="controls"><label>Cells <select id="size"><option>48</option><option>96</option><option selected>144</option></select></label><label>Rate h/κ <select id="ratio"><option value="0">1</option><option selected value="0.5">1/√N</option><option value="1">1/N</option></select></label></div>
+<div class="read" aria-live="polite"><div><small>Nominal cycles</small><span id="cycles"></span></div><div><small>Final overlap squared</small><span id="over"></span></div><div><small>White with radius-three patch</small><span id="white"></span></div></div>
+<p id="dates"></p><p class="hint">Nine saved rows from numeric/strip.csv. Each propagates a half-width sine packet from the launch with κ = 0.4. The last column uses the preceding outward extremum. These are separate endpoint probabilities, with no intervening audit. The full-density theorem uses different rates and inputs.</p></section>
+<footer>Distinctions &nbsp; / &nbsp; Recursion LXVIII &nbsp; / &nbsp; Research draft • 31 December 2026. All calculations are local. For proofs see the paper, During.md and the accompanying source notes.</footer></main>
+<script>
+const $=k=>document.getElementById(k), put=(k,v)=>$(k).textContent=v;
+const rows=[[48.0, 0.0, 0.4, 99.0, 259.181393921, 2.159844949, 0.735005819, 0.243066058, 2.6621e-05, 0.464679853, 0.537546866, 0.094550873, 0.201590739, 0.040638826, 1.263652848], [48.0, 0.5, 0.057735027, 14.0, 253.931910993, 2.116099258, 0.845999172, 0.317087292, 3.119e-06, 0.829542723, 0.183674795, 0.29682403, 0.84384117, 0.712067921, 0.55885388], [48.0, 1.0, 0.008333333, 2.0, 251.327412287, 2.094395102, 0.846387995, 0.319051317, 6.64e-07, 0.996095669, 0.009777661, 0.186702004, 0.991712117, 0.983492922, 0.12874691], [96.0, 0.0, 0.4, 228.0, 596.902604182, 2.487094184, 0.749165138, 0.354465571, 0.046005049, 0.469127851, 0.53264646, 0.139792658, 0.11922849, 0.014215433, 1.327231336], [96.0, 0.5, 0.040824829, 23.0, 589.972921874, 2.458220508, 0.868256057, 0.464665415, 0.080622268, 0.901339481, 0.104678089, 0.430924159, 0.927645342, 0.86052588, 0.380406777], [96.0, 1.0, 0.004166667, 2.0, 502.654824574, 2.094395102, 0.84671029, 0.394009561, 0.000150852, 0.999402218, 0.001336557, 0.197517627, 0.998612741, 0.997227407, 0.052673688], [144.0, 0.0, 0.4, 372.0, 973.893722613, 2.705260341, 0.756706319, 0.398808117, 0.079720138, 0.459868863, 0.539155375, 0.15819481, 0.074270386, 0.00551609, 1.360683368], [144.0, 0.5, 0.033333333, 31.0, 973.893722613, 2.705260341, 0.880534678, 0.530922581, 0.144891265, 0.93214876, 0.07121456, 0.527359647, 0.953730826, 0.909602489, 0.304201162], [144.0, 1.0, 0.002777778, 3.0, 1130.973355292, 3.141592654, 0.898312035, 0.574557697, 0.272461441, 0.999071454, 0.001796079, 0.579055826, 0.998330454, 0.996663694, 0.057784885]];
+function update(){
+ const w=[0,1,2].map(i=>Number($('w'+i).checked)),j=w[0]^w[1],r=w[1]^w[2];
+ [...w,j,r].forEach((e,i)=>$('c'+i).setAttribute('fill',e?'#aa431e':'#102f40'));
+ put('pattern','White changes '+w.join(''));
+ put('pair','Job '+(j?'changes':'holds')+'  ·  Receipt '+(r?'changes':'holds'));
+ put('why',j&&r?(w[1]?'Only the center input changed.':'The two outer inputs changed together.'):j||r?'The two comparisons respond differently.':'Neither comparison detects a net change.');
+ const c=$('pol').value/1000,d=$('dup').value/100,mean=c**3*(2-4/256),cap=Math.sqrt(3+2*d);
+ put('polV',c.toFixed(3));put('dupV',(d*100).toFixed(0)+'%');put('mean',mean.toFixed(4));put('cap',cap.toFixed(4));
+ $('a').setAttribute('width',190*mean);$('b').setAttribute('width',190*cap);
+ put('energy',mean>cap?'A gap of '+(mean-cap).toFixed(4)+' separates the launch bound and the work ceiling.':'This energy bound leaves room for the initial load.');
+ const x=+$('rate').value,y=+$('window').value;
+ put('rateV',(x/100).toFixed(2));put('windowV',(y/100).toFixed(2));
+ const E=[50+y-x+($('on').checked?Math.max(0,104-x):0),104-x-y/2,154-2*x+2*y];
+ E.forEach((v,i)=>put('e'+i,(v/100).toFixed(3)));
+ put('pass',Math.max(...E)>=0?'At least one error term fails to vanish in this bound.':x>=104?'The powers decay, but the available work time stays bounded.':'The shift bound vanishes while available work time grows.');
+ let a=rows.find(a=>a[0]==$('size').value&&a[1]==$('ratio').value);
+ put('cycles',a[3]);put('over',a[13].toFixed(6));put('white',a[11].toFixed(6));put('dates','Outward reading at '+(a[4]-Math.PI/(6*a[2])).toFixed(3)+' and terminal comparison at '+a[4].toFixed(3)+' in physical time units.');
+}
+$('other').onclick=()=>{for(let i=0;i<3;i++)$('w'+i).checked=!$('w'+i).checked;update()};
+$('reset').onclick=()=>{$('pol').value=975;$('dup').value=10;update()};
+document.querySelectorAll('input, select').forEach(el=>el.addEventListener('input',update));update();
+</script></body></html>

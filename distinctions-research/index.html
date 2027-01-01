@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; img-src 'self' file:; media-src 'self' file:; base-uri 'none'">
+<title>Distinctions · Mathematics and physics of records</title>
+<link rel="stylesheet" href="Reader/style.css"><link rel="stylesheet" href="Reader/home.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the article</a>
+<div class="frame">
+<nav class="mast" aria-label="Collection"><a class="name" href="index.html">Distinctions</a>
+<a href="Read.html#THEORY.md">Theory</a><a href="#books">Books</a><a href="Read.html#Guide/README.md">Guide</a><a href="Read.html#maps/PROBLEMS.md">Problems</a><a href="Explore.html">Find a result</a></nav>
+<main id="main">
+<section class="meetings opening" aria-labelledby="start-title">
+<div><span class="flag">Distinctions &nbsp; / &nbsp; Matthew Houston</span>
+<h1 id="start-title">What survives when every part is replaced?</h1>
+<p>Two carriers learn that their signs agree. What can the population keep when those carriers die? Follow a shared reference from its first comparison to the work that pays for its upkeep.</p>
+<div class="startlinks"><a href="Read.html#THEORY.md">The theory in one page →</a><a href="Labs/index.html">Seven experiments</a><a href="Read.html#Guide/QuickCheck.md">Check a Lean proof</a><a href="Read.html#THEOREM_INDEX.md">Theorem index</a></div></div>
+<ol aria-label="Three starting papers">
+<li><a href="Systems/How_a_System_Forms.pdf">How a System Forms</a><span>When does agreement help a group survive?</span></li>
+<li><a href="Systems/What_Must_Survive_Replacement.pdf">What Must Survive Replacement</a><span>Who keeps the reference when its carriers die?</span></li>
+<li><a href="Systems/The_Price_of_a_First_Memory.pdf">The Price of a First Memory</a><span>Can two groups afford to disagree?</span></li>
+</ol></section>
+<section class="meetings" aria-labelledby="finite-test"><div>
+<span class="flag">A finite test &nbsp; / &nbsp; Reversible dynamics</span>
+<h2 id="finite-test">Could you tell a ring from an infinite line?</h2>
+<p>Choose a three-bit world. Now flip a coin to decide which way to look. You can make either recording match the line. Can you make both match with the same three bits?</p>
+<div class="startlinks"><a href="Labs/Twin.html">Play the experiment →</a><a href="Read.html#Guide/RingSize.md">Read the solution</a></div></div>
+<ol aria-label="Three more tests"><li><a href="Labs/index.html#coverage">Count the missing direction</a><span>What happens exactly at nine tenths?</span></li>
+<li><a href="Labs/Carriers_Lab.html">Change both owners</a><span>Read a sign after an unknown number of crossings.</span></li>
+<li><a href="Labs/Two_Directions_Lab.html">Reverse the records</a><span>Which end of the tape came first?</span></li></ol></section>
+<section class="lead">
+<div class="essay">
+<div class="flag">Memory &nbsp; / &nbsp; Geometry</div>
+<h2 class="shape">The shape <br>of a bit</h2>
+<p>A box can store either of two messages perfectly. Try to give it a third and it makes mistakes. How many ways can you prepare the box?</p>
+<p>Toss a coin to choose the message. Every bias gives a different preparation. Now require reversible recording on a second box, with some clue left on the first. Add the rules for operating the boxes together and separately. Only two shapes survive for a single memory, a line segment and a three-dimensional ball.</p>
+<a class="enter" href="Read.html#Guide/Memory.md">Why the disk drops out <span aria-hidden="true">→</span></a><br>
+<a class="enter" href="Reader/bit.html">Try the hidden bit <span aria-hidden="true">→</span></a>
+</div>
+<div class="figure">
+<div class="cap"><span>01 &nbsp; A sharp test</span><span>Unit sphere</span></div>
+<svg viewBox="0 0 520 398" role="img" aria-label="A state on a unit sphere. Its height along the test axis sets the probability of a yes." id="diagram">
+<defs>
+<radialGradient id="sea" cx="32%" cy="23%" r="81%"><stop stop-color="#fffef3"/><stop offset=".68" stop-color="#d1ece1"/><stop offset="1" stop-color="#91c6bb"/></radialGradient>
+</defs>
+<g transform="translate(229 198)">
+<circle r="160" fill="url(#sea)" stroke="#307b75" stroke-width="1.3"/>
+<g id="globe" stroke="#197770" fill="none" opacity=".52"></g>
+<path d="M0 167V-182M-5 -176 L0 -183L5 -176M-167 0H167" stroke="#102e35" fill="none" stroke-width="1.5"/>
+
+<path id="slice" d="M-138.56 -80H138.56" stroke="#c24c27" stroke-width="4"/>
+<path id="height" d="M138.56 -80H208" stroke="#9e4021" stroke-dasharray="4 4" stroke-width="1.5"/>
+<path d="M0 0 L138.56 -80" id="vector" stroke="#0b393c" stroke-width="2.4"/>
+<circle r="4" fill="#102e35"/>
+<circle id="state" cx="138.56" cy="-80" r="8" fill="#b4411b" stroke="#fff" stroke-width="3"/>
+<path d="M208 160V-160" stroke="#9baea9" stroke-width="7" stroke-linecap="round"/>
+<path id="level" d="M208 160V-80" stroke="#ab4224" stroke-width="7" stroke-linecap="round"/>
+<g font-size="15" fill="#173a3c"><text x="222" y="-155">100%</text><text x="222" y="5">50%</text><text x="222" y="165">0%</text><text x="-14" y="-174" text-anchor="end">Yes</text><text x="-14" y="183" text-anchor="end">No</text></g>
+</g></svg>
+<div class="values"><label for="angle">Angle <output id="theta" for="angle">60°</output></label><span>Chance of yes <output id="odds" for="angle">75%</output></span></div>
+<input type="range" id="angle" min="0" max="180" value="60" aria-describedby="explain">
+<div class="ticks"><button type="button" data-deg="0">0°</button><button type="button" data-deg="60">60°</button><button type="button" data-deg="90">90°</button><button type="button" data-deg="120">120°</button><button type="button" data-deg="180">180°</button></div>
+<p id="explain">Move the dot with the slider. Every point along the orange line gives the same chance of yes. The ruler measures height from the bottom of the ball.</p>
+<noscript>The figure shows a 60° angle. Turn on JavaScript to move the dot.</noscript>
+</div></section>
+
+<section class="film" id="film">
+<video controls playsinline preload="metadata" poster="Films/ball.png" aria-label="How often will it say yes? A silent film with on-screen text"><source src="Films/ball.mp4" type="video/mp4"><a href="Films/ball.mp4">Open the film</a></video>
+<div><span class="flag">Film &nbsp; / &nbsp; One minute</span>
+<h2>Now turn the test.</h2>
+<p>Leave the memory alone and rotate the measuring device. The very same state can give a yes three times out of four in one experiment and once in four in the next.</p>
+<a href="Read.html#Films/README.md">Transcript and calculation</a> · <a href="Read.html#distinctions-lean/Distinctions/Memory/RoundEffects.lean!L31">Lean proof</a></div></section>
+<section class="meetings" aria-labelledby="meeting-title">
+<div><span class="flag">Interactive proof &nbsp; / &nbsp; Motion</span>
+<h2 id="meeting-title">Five chances to meet</h2>
+<p>Every car trades jobs on time. Follow a single job and you can catch it meeting the same three partners over and over.</p>
+<a href="Reader/sweep.html">Play the crossings</a> · <a href="Read.html#Guide/Renewal.md">Read the proof</a> · <a href="Read.html#Guide/Frontier.md">Open problem</a></div>
+<a class="ranks" href="Reader/sweep.html#trace" aria-label="Follow the job through eight contacts. The first three core ranks all recur in the last five meetings.">
+<svg viewBox="0 0 440 184" role="img" aria-label="Core ranks from strokes 9 to 16. Negative fourteen, thirteen and twelve all repeat.">
+<path d="M165 12H430V146H165Z" fill="#f3dfcb"/>
+<g stroke="#b7c9c2"><path d="M48 33H424M48 77H424M48 121H424"/></g>
+<g fill="#102e35" font-size="13"><text x="9" y="38">−12</text><text x="9" y="82">−13</text><text x="9" y="126">−14</text></g>
+<path d="M52 121L98 77L144 33" fill="none" stroke="#00655e" stroke-width="3"/>
+<path d="M144 33H190L236 77L282 121H328L374 77" fill="none" stroke="#a33d22" stroke-width="3"/>
+<circle cx="52" cy="121" r="7" fill="#00655e"/><text x="52" y="165" font-size="13" text-anchor="middle" fill="#102e35">9</text>
+<circle cx="98" cy="77" r="7" fill="#00655e"/><text x="98" y="165" font-size="13" text-anchor="middle" fill="#102e35">10</text>
+<circle cx="144" cy="33" r="7" fill="#00655e"/><text x="144" y="165" font-size="13" text-anchor="middle" fill="#102e35">11</text>
+<circle cx="190" cy="33" r="7" fill="#a33d22"/><text x="190" y="165" font-size="13" text-anchor="middle" fill="#102e35">12</text>
+<circle cx="236" cy="77" r="7" fill="#a33d22"/><text x="236" y="165" font-size="13" text-anchor="middle" fill="#102e35">13</text>
+<circle cx="282" cy="121" r="7" fill="#a33d22"/><text x="282" y="165" font-size="13" text-anchor="middle" fill="#102e35">14</text>
+<circle cx="328" cy="121" r="7" fill="#a33d22"/><text x="328" y="165" font-size="13" text-anchor="middle" fill="#102e35">15</text>
+<circle cx="374" cy="77" r="7" fill="#a33d22"/><text x="374" y="165" font-size="13" text-anchor="middle" fill="#102e35">16</text>
+</svg><span>Three ranks &nbsp; / &nbsp; Five return visits →</span></a>
+</section>
+<section id="books">
+<div class="stripe"><h2>Two orders of reading</h2><a href="Read.html#Books/README.md">Compare chapters →</a></div>
+<div class="volumes">
+<div><a href="Read.html#Books/How_the_Question_Changed.md"><img width="230" height="307" alt="Read How the Question Changed" src="Reader/journey.png"></a><div>
+<span class="flag">Journey &nbsp; / &nbsp; 33 pages</span><h3>How the Question Changed</h3>
+<p>A machine gets sixty commands accepted in a row and loses every order. On a replay, someone changes one button press.</p>
+<a href="Read.html#Books/How_the_Question_Changed.md">Read the story</a> · <a href="Books/How_the_Question_Changed.pdf">PDF</a>
+</div></div>
+<div><a href="Read.html#Books/What_a_World_Must_Remember.md"><img width="230" height="307" alt="Read What a World Must Remember" src="Reader/monograph.png"></a><div>
+<span class="flag">Monograph &nbsp; / &nbsp; 93 pages</span><h3>What a World Must Remember</h3>
+<p>A lamp has two switches. From any starting setting, report whether the lamp is on and predict what flipping the first switch will do. How many signals do you need?</p>
+<a href="Read.html#Books/What_a_World_Must_Remember.md">Open the book</a> · <a href="Read.html#Guide/Lamp.md">Solve the puzzle</a> · <a href="Books/What_a_World_Must_Remember.pdf">PDF</a>
+</div></div>
+</div></section>
+
+<section>
+<div class="stripe"><h2>Three ways to test an argument</h2><a href="Read.html#maps/IMPACT.md">More results →</a></div>
+<div class="cases">
+<div><span class="flag">Counterexample</span><h3>64 probes or 65?</h3><p>Two 37-site tables match in rank at every degree. Checking that nobody shuffled the profiles takes one extra parity probe on the second table. That single probe rules out every formula for the exact price based on rank alone.</p><a href="Read.html#Books/What_a_World_Must_Remember.md!an-audit-with-one-passing-path">Read Chapter 3 →</a></div>
+<div><span class="flag">Experiment</span><h3>Never guess too early</h3><p>A machine carries out a fixed instruction on a day of your choosing. The output looks the same each day. What could you learn about the date by examining the whole apparatus?</p><a href="Books/Clock.html">Try the clock →</a></div>
+<div><span class="flag">Open problem</span><h3>Put a load on it</h3><p>Two machines give the same probability to every unloaded history. Under the same drive one responds four times as strongly. Which experiment could fix the missing coefficient?</p><a href="Read.html#Books/What_a_World_Must_Remember.md!two-machines-with-one-past">Read Chapter 11 →</a></div>
+</div></section>
+<section class="searchbox"><div><h2>Search the papers and proofs</h2><p>Search by topic, technique or Lean name. Follow a proof to its ingredients and see which later arguments use it.</p>
+<a href="Read.html#Guide/Search.md">Command line and JSON</a> · <a href="Read.html#Guide/Verification.md">Verify this copy</a></div>
+<form action="Explore.html"><label for="q" class="flag">Theorem finder</label><div><input type="search" id="q" name="q" placeholder="Try self-organization or memory"><button>Search</button></div></form></section>
+</main>
+<footer class="colophon"><span>Distinctions · Offline edition</span><a href="Read.html#Guide/README.md">All collections</a><a href="Read.html#CONTRIBUTING.md">Contribute</a><a href="Read.html#AGENTS.md">For agents</a></footer></div>
+<script src="Reader/home.js"></script>
+</body></html>

@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>The Cost of Measuring Geometry · Interactive lab</title>
+<style>
+:root{--ink:#152e47;--mute:#466276;--sea:#00665d;--mist:#e1f3ec;--rule:#cfdfdd;--paper:#f8f9f5;--rust:#aa4421;--sand:#fbecdf;--blue:#3f5291;--white:#fff;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.56 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}main,header>div{width:min(1160px,94%);margin:auto}
+header{background:var(--ink);color:#fff}header>div{min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;padding-block:12px}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}header a{text-decoration:none;color:#deefec;font-size:.85rem}header nav{display:flex;gap:20px;flex-wrap:wrap}
+.kicker,.sectionno,.mini,.tag{font-weight:750;font-size:.73rem;letter-spacing:.135em;text-transform:uppercase}
+.kicker{color:#c4e8de}.kicker span{color:white;padding-right:10px}
+.hero{padding:36px 0 24px;display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:center}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.04;letter-spacing:-.032em}h1{font-size:clamp(2.3rem,5vw,3.95rem);max-width:700px}
+h2{font-size:clamp(1.8rem,3.4vw,2.7rem)}h3{font-size:1.09rem;line-height:1.27}p+p{margin-top:.65em}.sub,.caption,.small{color:var(--mute)}.sub{font-size:1.03rem;line-height:1.57}.caption{font-size:.84rem;line-height:1.5}.small{font-size:.91rem}.mini,.sectionno{color:var(--sea)}.sectionno{margin:0 0 10px}
+.panel,.metrics{border:1px solid var(--rule);background:#fff;border-radius:13px;overflow:hidden;min-width:0}
+button,input,select{font:inherit;accent-color:var(--sea);cursor:pointer}button,select{line-height:1.2;border:1px solid #abc5c5;border-radius:6px;background:white;color:var(--ink);padding:9px 13px;font-size:.85rem;font-weight:650}
+button:hover,button[aria-pressed=true]{background:var(--mist);border-color:var(--sea);color:var(--sea)}
+:focus-visible{outline:3px solid #dc8d2c;outline-offset:4px}input[type=range]{display:block;width:100%;margin:10px 0 0;height:23px}input[type=checkbox]{width:19px;height:19px;flex-shrink:0;margin:2px 0}
+fieldset{border:0;margin:0;padding:0}
+.world{display:grid;grid-template-columns:34% 66%;align-items:stretch}
+.settings{padding:22px 23px 20px;background:#f0f6f3;border-right:1px solid var(--rule)}
+.line,.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.row{align-items:center}.row button{font-size:.8rem;padding:7px 10px}.controls{margin-top:19px}.line label{font-weight:650;font-size:.93rem}.line output{color:var(--sea);font-weight:750;font-size:1.1rem}
+.extrema{color:var(--mute);display:flex;justify-content:space-between;font-size:.74rem}
+.choices{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}.choices button{flex:1;padding:8px 6px}
+.check{display:flex;gap:10px;align-items:flex-start;border-top:1px solid #cbdcd6;margin-top:18px;padding-top:17px;font-size:.92rem;line-height:1.3;cursor:pointer}
+.check strong{display:block;margin-bottom:6px}.check .caption{display:block}.mainchart{padding:22px 24px}
+.tag{color:var(--rust);background:var(--sand);border-radius:20px;letter-spacing:.05em;font-size:.69rem;padding:6px 11px}.tag.in{background:var(--mist);color:var(--sea)}
+svg{width:100%;height:auto;display:block;overflow:visible;font-family:inherit}svg text{font-family:inherit;font-size:12px}svg .tiny{font-size:11px}svg .bold{font-weight:700}
+#sky{margin:12px auto 6px}#sky,#curve,#relay{touch-action:pan-y}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:16px}
+.meas{padding:16px 20px;border-right:1px solid var(--rule);min-width:0}.meas:last-child{border-right:0}
+.meas small,.meas span{display:block;color:var(--mute);font-size:.8rem;font-weight:550}.meas output,.bignum{display:block;letter-spacing:-.025em;line-height:1.25;font-weight:700;font-size:clamp(1.35rem,2.8vw,2rem);white-space:nowrap;overflow-wrap:normal}
+.meas strong,.teal{color:var(--sea)}.rust{color:var(--rust)}.meas span{font-weight:400}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:4px 0 17px}.tiles div{padding:12px 10px;border-top:2px solid var(--rule);font-size:.81rem;color:var(--mute)}.tiles b{display:block;color:var(--ink);font-size:1.12rem}
+.note{padding:15px 17px;background:var(--mist);font-size:.93rem;line-height:1.5;border-radius:8px}.note.warn{background:var(--sand)}.note strong{color:var(--sea)}.note.warn strong{color:var(--rust)}
+.grid{display:grid;grid-template-columns:1.53fr 1fr;gap:23px;align-items:center;padding:23px}.grid>*{min-width:0}
+.gap{margin-top:16px}.pad{padding:21px 23px}.block{margin-top:42px;scroll-margin-top:15px}.block>.sub{max-width:820px;margin-top:13px;margin-bottom:20px}.sep{border-top:1px solid var(--rule);padding-top:16px;margin-top:17px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.81rem;color:var(--mute);margin:11px 0 3px}.legend i{width:19px;display:inline-block;border-top:3px solid var(--sea);vertical-align:middle;margin-right:6px}.legend .dash{border-color:var(--blue);border-top-style:dashed}.legend .red{border-color:var(--rust)}
+.details{border-bottom:1px solid var(--rule);margin-top:10px;padding:0 0 8px}.details p,.details li{font-size:.91rem;max-width:900px}.details>div{padding:4px 0 13px}summary{cursor:pointer;padding:10px 0;font-size:.93rem;font-weight:650;color:var(--sea)}
+.math{font-family:var(--mono);font-size:.85rem;padding:13px 16px;color:#17374e;background:#eff4f2;overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.75;border-radius:5px;margin:10px 0}
+kbd{font:inherit;color:var(--sea);font-weight:700}.foot{font-size:.83rem;margin:30px 0;padding:20px 0;color:var(--mute);border-top:1px solid var(--rule)}
+.echo{display:grid;grid-template-columns:1.1fr 1fr;gap:25px}.echo .line{font-size:.88rem;border-bottom:1px solid var(--rule);padding:8px 0}.echo .line span{color:var(--mute)}.echo .line b{font-family:var(--mono);font-size:.9rem}
+#echoNum{font-size:2.3rem}.relayrow{display:flex;gap:20px;align-items:baseline;flex-wrap:wrap}.relayrow .bignum{font-size:1.56rem}.relayrow small{font-size:.8rem}
+@media(max-width:850px){.world{grid-template-columns:1fr}.settings{border-right:0;border-bottom:1px solid var(--rule)}.inputs{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 25px}.hero,.grid{grid-template-columns:1fr;gap:15px}.hero{padding-top:25px}.meas{padding:14px}.meas span{font-size:.73rem}}
+@media(max-width:620px){.metrics{grid-template-columns:1fr 1fr}.meas:nth-child(even){border-right:0}.meas:nth-child(-n+2){border-bottom:1px solid var(--rule)}.inputs,.echo{grid-template-columns:1fr;gap:7px}.controls{margin-top:12px}.mainchart,.pad,.grid,.settings{padding:16px}.hero{padding-bottom:18px}header>div{gap:7px}.tiles{gap:6px}.tiles div{padding:7px 0;font-size:.74rem}.tiles b{font-size:.94rem}.check{margin-top:11px}.sub{font-size:.96rem}.grid{gap:12px}.block{margin-top:32px}.meas output{font-size:1.58rem}.mainchart .row{gap:6px}}
+@media print{body,header{background:white;color:var(--ink)}nav,.choices,button,input,.extrema{display:none!important}.kicker,.kicker span{color:var(--ink)}.panel,.metrics{break-inside:avoid}.hero{padding-top:12px}}
+</style>
+<style>svg text{font-size:14px;fill:#466276}svg{margin-top:10px}.mini{color:var(--sea)}.block h2{margin-top:9px}.caption{font-size:.89rem}.sectionno{color:var(--sea);margin-bottom:12px}.meas output{margin:.22em 0}.controls p{font-size:.89rem}.settings h3{color:#152E47}#status{margin-top:13px}.mainchart,.settings{min-width:0} @media(max-width:480px){.meas output{font-size:1.35rem}svg text{font-size:17px}.mainchart{padding:12px}} </style>
+
+<style>
+:root{--sage:#d9eee7;--rule:#c8d9d8}
+h1{max-width:680px}h2{max-width:950px}.block>.sub{max-width:890px}
+summary{padding:13px 0}.kicker{letter-spacing:.115em}
+button{line-height:1.3}input,button{touch-action:manipulation}
+section{scroll-margin-top:12px}.mainchart svg,.settings svg{margin-bottom:4px}
+.indicators{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:17px 0 0}
+.indicators article{border:1px solid var(--rule);border-radius:9px;padding:13px 15px;background:white}
+.indicators h3{font-size:.95rem}.indicators output{font-size:1.13rem;font-weight:700;color:var(--sea)}
+.indicators svg{height:72px;margin:3px 0 8px}.indicators .caption{font-size:.8rem}
+svg .node{fill:var(--sea);stroke:#fff;stroke-width:2}
+svg .edge{fill:none;stroke:var(--ink);stroke-width:2.3;stroke-linecap:round}
+svg .alt{stroke:var(--rust);stroke-dasharray:4 4}
+.note{margin-top:15px}.caption+.note{margin-top:13px}.mainchart .note+.caption{margin-top:12px}
+table{border-collapse:collapse;text-align:right;width:100%;margin:12px 0;font-size:.92rem}
+th,td{padding:9px;border-bottom:1px solid var(--rule);vertical-align:middle}th:first-child{text-align:left;padding-left:0}thead{color:var(--mute)}tbody td:last-child{color:var(--sea);font-weight:750}
+.controls+.line{margin-top:14px}.settings .caption{margin-top:13px}.row+.small{margin-top:12px}
+.fine{font-family:var(--mono);font-size:.86rem}
+.formula{font-family:Georgia,serif;font-size:1.19rem;text-align:center;padding:8px 0;line-height:1.4}
+svg text{font-size:14px;fill:#405965}svg .focus{font-weight:750;fill:var(--ink)}
+#slopeRange{letter-spacing:-.015em;font-size:clamp(1.18rem,2.17vw,1.73rem)}.metrics{align-items:stretch}
+#priceHint,#splitHint{line-height:1.48}.block .legend{margin-top:0}
+.note p{margin-top:8px}.wide{max-width:850px}
+@media(max-width:690px){.indicators{grid-template-columns:1fr 1fr;gap:8px}.indicators article{padding:10px}th,td{font-size:.81rem;padding:7px 4px}.tag{font-size:.64rem}}
+@media(max-width:480px){svg text{font-size:17px}.meas output{font-size:1.3rem}#slopeRange{font-size:1.03rem}.meas{padding:12px}.meas small{font-size:.76rem}.indicators h3{font-size:.87em}.indicators .caption{font-size:.75rem}.indicators svg{height:63px}.choices{flex-wrap:wrap}.meas span{white-space:normal}.settings{padding:16px}.formula{font-size:1.04rem}th,td{font-size:.75rem}table{line-height:1.25}}
+@media print{.world{display:block}.settings{background:#f5f9f7}.block{break-before:page}.panel{break-inside:auto}.mainchart,.indicators,.metrics{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div><div class="kicker"><span>Distinctions</span> / Gravity lab</div><nav aria-label="Experiments"><a href="#order">Order</a><a href="#repair">Repair</a><a href="#response">Response</a></nav></div></header>
+<main>
+<noscript>Enable JavaScript to run these local calculations. No network access is necessary.</noscript>
+<section id="order">
+<div class="hero"><div><div class="sectionno">01 &nbsp;/&nbsp; Three events in a small causal interval</div><h1>Can a repair bill measure curvature?</h1></div>
+<p class="sub">Draw three events uniformly from the region between two clock ticks. Charge for a failed handoff and for each extra record at a fork. The cost generally depends on the clock’s direction through spacetime. Can those directional effects cancel?</p></div>
+<div class="metrics" aria-live="polite" aria-atomic="true">
+<div class="meas"><small>Spacetime dimensions</small><output id="dimOut"></output><span>One time direction</span></div>
+<div class="meas"><small>Flat mean cost</small><output id="baseCost"></output><span>Per group of three</span></div>
+<div class="meas"><small>Directional residual</small><output id="residual"></output><span>Zero gives cancellation</span></div>
+<div class="meas"><small>Scalar coefficient</small><output id="scalar" class="teal"></output><span>Multiplies ℓ²R</span></div></div>
+<div class="world panel">
+<div class="settings">
+<div class="row"><h3>Set the experiment</h3><button id="reset">Reset all</button></div>
+<div class="controls"><div class="line"><label for="dim">Dimension n</label><output id="dimVal" for="dim"></output></div>
+<input id="dim" type="range" min="3" max="9" step="1" value="4"><div class="extrema"><span>3</span><span>9</span></div></div>
+<div class="controls"><div class="line"><label for="weight">Relative fork price w</label><output id="wVal" for="weight"></output></div>
+<input id="weight" type="range" min="0.1" max="9" step="0.001" value="1"><div class="extrema"><span>0.1×</span><span>9×</span></div>
+<div class="choices"><button id="equal">Equal prices</button><button id="match">Cancel at this n</button></div></div>
+<div class="controls"><p id="priceHint" class="sub"></p></div>
+<div class="sep"><div class="mini">Expected cost</div><div class="formula">W = 1 − P + 6wQ</div>
+<p class="caption">P is the chance the chosen pair can exchange a causal signal in one direction. Q averages the chances a specified event precedes both others or follows both. Three choices and two time directions give six terms.</p></div>
+</div>
+<div class="mainchart"><div class="row"><h3>What survives a change of direction?</h3><span id="orderFlag" class="tag in"></span></div>
+<svg id="orderPlot" viewBox="0 0 600 278" role="img" aria-label="Signed residual for dimensions three through nine"></svg>
+<div class="caption">Each bar shows 1 − w rₙ, the coefficient of directional curvature relative to the handoff contribution alone. Above zero, handoffs dominate. Below zero, forks dominate. The dark outline marks your choice of n.</div>
+<div class="note" id="orderText" aria-live="polite"></div>
+</div></div>
+
+<div class="indicators" aria-label="Expected charge for each possible order">
+<article><h3>All incomparable</h3>
+<svg viewBox="0 0 140 80" role="img" aria-label="Three unrelated events"><circle class="node" cx="24" cy="26" r="7"/><circle class="node" cx="70" cy="52" r="7"/><circle class="node" cx="116" cy="37" r="7"/></svg>
+<output>1</output><div class="caption">The pair always fails.</div></article>
+<article><h3>One ordered pair</h3>
+<svg viewBox="0 0 140 80" role="img" aria-label="Two events connected and one unrelated"><path d="M38 68 L58 12" class="edge"/><circle class="node" cx="38" cy="68" r="7"/><circle class="node" cx="58" cy="12" r="7"/><circle class="node" cx="109" cy="42" r="7"/></svg>
+<output>2/3</output><div class="caption">Two of three pairs fail.</div></article>
+<article><h3>Fork or merge</h3>
+<svg viewBox="0 0 140 80" role="img" aria-label="One event preceding two others"><path d="M27 12 L70 68 L113 12" class="edge"/><circle class="node" cx="27" cy="12" r="7"/><circle class="node" cx="70" cy="68" r="7"/><circle class="node" cx="113" cy="12" r="7"/></svg>
+<output id="forkCost"></output><div class="caption">One fork and 1/3 failure.</div></article>
+<article><h3>Ordered chain</h3>
+<svg viewBox="0 0 140 80" role="img" aria-label="Chain of three events with a transitive relation from start to end"><path d="M65 68 L46 40 L65 12" class="edge"/><path d="M65 68 Q122 40 65 12" class="edge alt"/><circle class="node" cx="65" cy="68" r="7"/><circle class="node" cx="46" cy="40" r="7"/><circle class="node" cx="65" cy="12" r="7"/></svg>
+<output id="chainCost"></output><div class="caption">Both ends pay for an extra record.</div></article>
+</div>
+<p class="caption gap">Time runs upward. The numbers average over the three possible primary pairs. Each event has one incoming and one outgoing slot. A second claim on either costs w. The dashed relation is counted even though the middle event also links the endpoints. This choice of accounting matters.</p>
+<details class="details"><summary>Inspect the small-interval calculation</summary><div>
+<p>Let ℓ be the proper duration between tips and u the unit timelike axis. Let R denote scalar curvature and U = Ric(u,u). To second order the bill is</p>
+<div class="math">W = W₀ + ℓ² (s R + b U) + higher orders
+W₀ = 1 − P₀ + 6wQ₀
+s = −P₀a<sub>P</sub> + 6wQ₀a<sub>Q</sub>
+b = −P₀b<sub>P</sub> (1 − w rₙ)</div>
+<div class="echo"><div class="line"><span>Flat pair chance P₀</span><b id="p0"></b></div><div class="line"><span>Flat fork count 6Q₀</span><b id="q0"></b></div><div class="line"><span>Ratio rₙ</span><b id="ratio"></b></div><div class="line"><span>Coefficient b of U</span><b id="dirCoeff"></b></div></div>
+<div class="math">P₀ = Γ(n+1) Γ(n/2) / [2 Γ(3n/2)]
+Q₀ = Γ(n) Γ(n+1) / [3 Γ(2n)]
+b<sub>P</sub> = −n² / [12(n+1)(3n+2)]
+b<sub>Q</sub> = −3n² / [32(n+1)(2n+1)]
+a<sub>P</sub> = −2b<sub>P</sub> / (n+2)
+a<sub>Q</sub> = −(5n+4)b<sub>Q</sub> / [(n+2)(3n+2)]
+rₙ = 6Q₀ b<sub>Q</sub> / (P₀ b<sub>P</sub>)</div>
+<p>Equal prices select four dimensions for cancellation under this order rule. Adjusting the price can cancel the directional term in any dimension shown. Higher-order effects can retain a preferred direction even at n = 4. This calculation assumes a smooth Lorentzian interval and uniform event sampling.</p>
+</div></details>
+</section>
+
+<section id="repair" class="block">
+<div class="sectionno">02 &nbsp;/&nbsp; A shared repair crew</div>
+<h2>What makes two records cost the same?</h2>
+<p class="sub">Use the flat event rates from the first experiment. A thermal leak damages records even when the crew is idle. The crew has one error budget and one limit on the total number of active flips. Allocate its spare capacity between failed handoffs and forks.</p>
+<div class="metrics" aria-live="polite">
+<div class="meas"><small>Net defects</small><output id="leak"></output><span>Per unit time</span></div>
+<div class="meas"><small>Activity cap</small><output id="cap"></output><span>Active flips per time</span></div>
+<div class="meas"><small>Minimum power</small><output id="pmin" class="teal"></output><span>Thermal units per time</span></div>
+<div class="meas"><small>Your extra power</small><output id="extra"></output><span>Above the optimum</span></div>
+</div>
+<div class="world panel">
+<div class="settings">
+<div class="row"><h3>Repair conditions</h3><button id="balance">Optimize split</button></div>
+<div class="controls"><div class="line"><label for="error">Mean error limit</label><output id="errVal" for="error"></output></div>
+<input id="error" type="range" min="1" max="35" step="1" value="8"><div class="extrema"><span>1%</span><span>35%</span></div></div>
+<div class="controls"><div class="line"><label for="pressure">Defects / activity cap</label><output id="loadVal" for="pressure"></output></div>
+<input id="pressure" type="range" min="5" max="97" step="1" value="55"><div class="extrema"><span>Spare capacity</span><span>Near saturation</span></div></div>
+<div class="controls"><div class="line"><label for="split">Fork priority</label><output id="priority" for="split"></output></div>
+<input id="split" type="range" min="-6" max="6" step=".05" value="2"><div class="extrema"><span>1/64×</span><span>Equal</span><span>64×</span></div>
+<p class="caption">This multiplies the spare activity per fork defect relative to one handoff defect. Both classes already have their minimum net service. The trial keeps the two error targets equal.</p></div>
+<div class="controls"><p id="splitHint" class="sub"></p></div>
+</div>
+<div class="mainchart">
+<div class="row"><h3>Extra power from uneven service</h3><span id="poolFlag" class="tag"></span></div>
+<svg id="poolPlot" viewBox="0 0 600 245" role="img" aria-label="Excess repair power as a percentage of the minimum versus fork priority"></svg>
+<p class="caption">The graph uses a logarithmic priority axis. At 1×, every net defect receives the same spare activity. Moving the priority reallocates a fixed total activity cap.</p>
+<table><thead><tr><th scope="col">Event class</th><th scope="col">Rate</th><th scope="col">Active flips</th><th scope="col">Marginal energy</th></tr></thead>
+<tbody><tr><th scope="row">Handoffs</th><td id="hRate"></td><td id="hAlloc"></td><td id="hPrice"></td></tr>
+<tr><th scope="row">Forks</th><td id="fRate"></td><td id="fAlloc"></td><td id="fPrice"></td></tr></tbody></table>
+<p class="caption">Active flips show your allocation per time. Marginal energy is evaluated at the optimum with the cap held fixed. Changing the dimension, price, error or load control recalculates that cap.</p>
+<p class="note" id="poolText"></p>
+</div></div>
+<details class="details"><summary>Inspect the repair calculation and assumptions</summary><div>
+<p>Use 100 trials per time unit. A failed handoff occupies one unit of record exposure. A fork occupies w units, so relative exposure supplies the price in experiment 1. Take the dimensionless bare coupling j = 0.25 and measure energy in thermal units kBT. The passive error is about 37.75%. The pooled optimum assigns every record the same target error p.</p>
+<div class="math">Λ = 100 [(1 − P₀) + 6wQ₀]
+L = Λ [exp(−j) − 2 cosh(j) p]
+δ = ½ log((1−p)/p) − j
+A = L / y
+Pmin = 2L [δ + atanh(y)]</div>
+<p>L is the net passive defect rate, A counts both directions of active repair flips, and y is the selected usage ratio. Each class pays the same formula with its own L and assigned A. At the optimum an extra unit of exposure costs the following energy, keeping A fixed.</p>
+<div class="math">dPmin/dΛ = 2 (L/Λ) [δ + atanh(y) + y/(1−y²)]</div>
+<p>The calculation assumes identical record hardware, stationary rates, additive exposure and balanced geometry transitions. The optimization covers record repair only. Fabrication, first writes, routing, clock calibration and geometry drive are separate charges.</p>
+</div></details>
+</section>
+
+
+<section class="panel grid gap" aria-label="Stored reserve example">
+<div>
+<div class="mini">Optional design · Stored energy</div>
+<h3 class="gap">A bill per second and a stock of fuel are different things.</h3>
+<p class="caption gap">Suppose an occupied slot takes one time unit per primary miss, and w units per extra receipt. Charge for building that many slots and stockpile enough energy to run the optimum repair policy for an average duration. The example uses unit conversion efficiency and counts only these two charges.</p>
+<div class="tiles gap"><div>Capital<b id="capital"></b></div><div>Repair fuel<b id="fuel"></b></div><div>Stored total<b id="inventory"></b></div></div>
+<p class="caption" id="reserveText"></p>
+</div>
+<div>
+<div class="line"><label for="costSlot">Build cost per slot</label><output id="ebVal" for="costSlot"></output></div>
+<input id="costSlot" type="range" min="0" max="10" step=".1" value="1">
+<div class="extrema"><span>0</span><span>10 kBT</span></div>
+<div class="controls"><div class="line"><label for="reserve">Fuel horizon</label><output id="tauVal" for="reserve"></output></div>
+<input id="reserve" type="range" min="0" max="10" step=".1" value="2">
+<div class="extrema"><span>No reserve</span><span>10 time units</span></div></div>
+<div class="note">This compares two inventory designs. A physical interaction still has to convert that energy difference into a force.</div>
+</div></section>
+<section id="response" class="block">
+<div class="sectionno">03 &nbsp;/&nbsp; Backreaction of an extra load</div>
+<h2>Can the same bill hide different responses?</h2>
+<p class="sub">Let g = ±1 select two optical profiles. A bit records which one is present. Each change of g can take one of two routes. The routes charge different rates for carrying a new payload during the transition. At zero payload, every choice of the hidden barrier gives the same state, work and heat histories in distribution.</p>
+<div class="metrics" aria-live="polite">
+<div class="meas"><small>Drive cost at zero load</small><output id="driveCost"></output><span>Per geometry flip, in kBT</span></div>
+<div class="meas"><small>Possible initial slopes</small><output id="slopeRange"></output><span>Mean g per unit of z</span></div>
+<div class="meas"><small>Selected initial slope</small><output id="slope" class="teal"></output><span>At zero payload</span></div>
+<div class="meas"><small>Largest / smallest</small><output id="slopeRatio" class="rust"></output><span>Ratio of possible slopes</span></div></div>
+<div class="panel world"><div class="settings">
+<div class="row"><h3>Probe the machine</h3><button id="passive">No drive</button></div>
+<div class="controls"><div class="line"><label for="drive">Geometry drive b</label><output id="bVal" for="drive"></output></div>
+<input id="drive" type="range" min="0" max="2.5" step=".01" value="1"><div class="extrema"><span>0</span><span>2.5</span></div></div>
+<div class="controls"><div class="line"><label for="barrier">Barrier assignment α</label><output id="aVal" for="barrier"></output></div>
+<input id="barrier" type="range" min="-1" max="1" step=".01" value=".75"><div class="extrema"><span>−1</span><span>+1</span></div>
+<div class="choices"><button id="lower">Lowest slope</button><button id="upper">Highest slope</button></div></div>
+<div class="controls"><div class="line"><label for="payload">Payload z</label><output id="zVal" for="payload"></output></div>
+<input id="payload" type="range" min="0" max="1" step=".01" value=".25"><div class="extrema"><span>Unloaded</span><span>1</span></div>
+<div class="choices"><button id="zero">Remove load</button><button id="apply">Test at z = 0.25</button></div></div>
+<p class="caption">Change only α and compare the drive cost with the slope. The hidden parameter moves the conversion factor at each intermediate state within the range of the two well values.</p></div>
+<div class="mainchart"><div class="row"><h3>Mean geometry label under load</h3><span id="rangeFlag" class="tag"></span></div>
+<svg id="responsePlot" viewBox="0 0 600 262" role="img" aria-label="Mean geometry label as a function of the load, with possible responses shaded"></svg>
+<div class="legend"><span><i></i>Selected machine</span><span><i class="dash"></i>Extreme barriers</span></div>
+<p class="caption">Horizontal axis, scaled load z. Vertical axis, average of the geometry sign. The shaded region compares machines with identical unloaded histories at the chosen drive.</p>
+<div class="tiles gap"><div>Mean g<b id="geometryMean"></b></div><div>Mean recorded bit<b id="recordMean"></b></div><div>Route + chance<b id="routeProb"></b></div></div>
+<p class="caption">The bit uses the optimum error in experiment 2. The route probability refers to a geometry flip starting from g = +1. The channel counts can be compared without timestamps.</p>
+<p id="probeText" class="note"></p></div></div>
+<details class="details"><summary>Inspect the response and the cost of probing it</summary><div>
+<p>Write N₀ − νg for the cost multiplier on a payload with energy E, with N₀ greater than ν and ν positive. A transition via channel c = ±1 has multiplier N₀ − ναc at its barrier. Use z = νE/(kBT). The stationary response and the conditional choice between routes follow from the charged jump model in the repair supplement.</p>
+<div class="math">H(z) = z + ½ log[cosh(b + αz) / cosh(b − αz)]
+⟨g⟩ = tanh H(z)
+⟨record⟩ = (1 − 2p) ⟨g⟩
+d⟨g⟩/dz at 0 = 1 + α tanh b
+Drive work per geometry flip at 0 = 2b tanh b</div>
+<p>The conditional log odds of route + against route − starting at g = +1 equal −2b + 2αz. Each route observation at that starting state gives Fisher information z² / cosh²(b − αz) about α. The nonzero load that makes this informative must itself be supplied.</p>
+</div></details>
+</section>
+<div class="note gap"><strong>What remains open</strong><p class="wide">The first calculation extracts a scalar-curvature term in a short-interval expansion. The second gives an operating cost under explicit hardware assumptions. The third shows why unperturbed operating costs need not fix a new load’s effect. Identifying a physical action and deriving the response of geometry require a separate argument.</p></div>
+<footer class="foot">The Cost of Measuring Geometry · §§2–12 and 15–16 · Distinctions · 29 December 2026. All calculations run locally. See the mathematical paper and the repair supplement for proofs and scope.</footer>
+</main>
+<script>
+'use strict';
+const {exp,cosh,tanh,atanh,log,abs,PI,sqrt}=Math;
+function gamma(x){
+ if(x===1)return 1;
+ if(x===.5)return sqrt(PI);
+ if(x<.5||x*2%1)throw Error('Positive integer or half integer needed');
+ return (x-1)*gamma(x-1);
+}
+function ratio(n){
+ if(n===3)return 99/64;
+ if(n===4)return 1;
+ const m=n-2;
+ return ratio(m)*3*(3*m+4)*(3*m+8)/(16*(2*m+3)*(2*m+5));
+}
+function order(n,w){
+ const P=gamma(n+1)*gamma(n/2)/(2*gamma(3*n/2)),Q=gamma(n)*gamma(n+1)/(3*gamma(2*n));
+ const bp=-n*n/(12*(n+1)*(3*n+2)),bq=-3*n*n/(32*(n+1)*(2*n+1));
+ const ap=-2*bp/(n+2),aq=-(5*n+4)*bq/((n+2)*(3*n+2));
+ const r=ratio(n),res=1-w*r;
+ return {n,w,P,Q,bp,bq,r,res,C:1-P+6*w*Q,s:-P*ap+6*w*Q*aq,b:-P*bp*res};
+}
+function pool(o,p,y){
+ const j=.25,h=100*(1-o.P),f=600*o.Q,lambda=h+o.w*f;
+ const l=exp(-j)-2*cosh(j)*p,d=.5*log((1-p)/p)-j;
+ const M=h*l,F=f*o.w*l,L=M+F,A=L/y,Pmin=2*L*(d+atanh(y));
+ const price=2*l*(d+atanh(y)+y/(1-y*y));
+ function allocate(q){
+  const mult=2**q;
+  const x=(A-L)/(M+mult*F),Ah=M*(1+x),Af=F*(1+mult*x);
+  const P=2*(L*d+M*atanh(M/Ah)+F*atanh(F/Af));
+  return {Ah,Af,P,extra:q===0?0:Math.max(0,100*(P/Pmin-1))};
+ }
+ return {h,f,lambda,l,d,M,F,L,A,Pmin,price,allocate};
+}
+function inventory(m,slot,time){
+ const capital=m.lambda*slot,fuel=m.Pmin*time;
+ return {capital,fuel,total:capital+fuel,slope:slot+time*m.price};
+}
+function response(b,a,z){
+ const mean=tanh(z+.5*log(cosh(b+a*z)/cosh(b-a*z)));
+ const t=tanh(b);
+ return {mean,slope:1+a*tanh(b),min:1-t,max:1+t,ratio:exp(2*b),cost:2*b*t,
+         prob:1/(1+exp(2*(b-a*z))),information:(z/cosh(b-a*z))**2};
+}
+</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),v=id=>Number($(id).value),show=(id,s)=>$(id).textContent=s;
+const teal='#00665D',rust='#AA4421',muted='#607B8F',ink='#152E47',blue='#3f5291';
+const fixed=(x,n=3)=>(abs(x)<.5*10**(-n)?0:x).toFixed(n).replace('-','−');
+const smart=x=>x===0?'0':abs(x)<.001?x.toExponential(2).replace('-','−'):fixed(x,abs(x)<.1?5:3);
+const signed=(x,n=3)=>(x>=.5*10**(-n)?'+':'')+fixed(x,n);
+function flag(id,s,ok){show(id,s);$(id).className='tag'+(ok?' in':'')}
+function line(x,y,a,b,col,dash=''){return '<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+col+'" stroke-width="1.3" stroke-dasharray="'+dash+'"/>'}
+function label(x,y,t,anchor='middle',cl=''){return '<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" class="'+cl+'">'+t+'</text>'}
+function dot(x,y,c){return '<circle cx="'+x+'" cy="'+y+'" r="6.5" fill="'+c+'" stroke="white" stroke-width="2.3"/>'}
+function orderPlot(o){
+ const values=Array.from({length:7},(_,i)=>order(i+3,o.w).res);
+ const low=Math.min(-.5,Math.floor(Math.min(...values)*2)/2);
+ const X=i=>99+i*76,Y=x=>226-207*(x-low)/(1-low);
+ let t='';
+ const levels=[low,0,1];
+ if(low < -1)levels.push(low/2);
+ for(const d of levels){
+  const y=Y(d);
+  t+=line(62,y,570,y,d===0?ink:'#d6e3e2')+label(52,y+5,fixed(d,d%1===0?0:2),'end');
+ }
+ values.forEach((value,i)=>{
+  const sel=i+3===o.n,x=X(i),a=Y(value),b=Y(0);
+  if(sel)t+='<rect x="'+(x-30)+'" y="9" width="60" height="252" rx="8" fill="none" stroke="'+ink+'" stroke-width="1.6"/>';
+  if(abs(value)<1e-12)t+=dot(x,b,ink);
+  else t+='<rect x="'+(x-19)+'" y="'+Math.min(a,b)+'" width="38" height="'+Math.max(1,abs(a-b))+'" rx="3" fill="'+(value>0?teal:rust)+'" opacity="'+(sel?1:.72)+'"/>';
+  t+=label(x,251,i+3,'middle',sel?'focus':'');
+ });
+ $('orderPlot').innerHTML=t+line(62,Y(0),570,Y(0),ink);
+}
+function chart(id,fn,left,right,ymax,marker,labels,band){
+ const height=band?262:245, X=x=>79+490*(x-left)/(right-left),Y=x=>height-40-(height-56)*x/ymax;
+ let a='';
+ for(let j=0;j<5;j++){
+  const v=j*ymax/4,y=Y(v);
+  a+=line(79,y,569,y,j?'#d4e5e3':muted)+label(70,y+5,band?fixed(v,2):fixed(v,ymax>=100?0:ymax>=2?1:ymax>=.15?2:3)+'%','end');
+  a+=label(79+490*j/4,height-12,labels[j]);
+ }
+ function points(f,rev){
+  let p=[];
+  for(let i=0;i<=320;i++){
+   const x=left+(right-left)*(rev?320-i:i)/320;
+   p.push(X(x)+','+Y(f(x)));
+  }
+  return p.join(' L');
+ }
+ if(band){
+  const a1=points(band[0],false),a2=points(band[1],true);
+  a+='<path d="M'+a1+' L'+a2+' Z" fill="#e3e8f6"/>';
+  for(const p of [a1,a2])a+='<path d="M'+p+'" fill="none" stroke="'+blue+'" stroke-width="1.8" stroke-dasharray="6 5"/>';
+ }
+ const col=band?teal:rust;
+ a+=line(X(marker),16,X(marker),height-40,muted,'2 4');
+ a+='<path d="M'+points(fn,false)+'" fill="none" stroke="'+col+'" stroke-width="3" stroke-linejoin="round"/>';
+ a+=dot(X(marker),Y(fn(marker)),col);
+ $(id).innerHTML=a;
+}
+let exactPrice=null;
+function render(){
+ const n=v('dim'),w=exactPrice===null?v('weight'):exactPrice,o=order(n,w),ok=abs(o.res)<1.e-12;
+ show('dimOut',n+'D');show('dimVal',n);show('wVal',fixed(w,5)+'×');
+ show('baseCost',fixed(o.C,5));show('residual',ok?'0':signed(o.res,5));show('scalar',smart(o.s));
+ $('residual').style.color=ok?teal:rust;
+ show('forkCost',fixed(1/3+w));show('chainCost',fixed(2*w));
+ show('priceHint','At n = '+n+', the cancelling price is '+fixed(1/o.r,6)+'×. The button uses the unrounded value.');
+ show('p0',fixed(o.P,7));show('q0',fixed(6*o.Q,7));show('dirCoeff',ok?'0':smart(o.b));show('ratio',fixed(o.r,7));
+ flag('orderFlag',ok?'Direction cancels':'Direction remains',ok);
+ const special=n===4&&ok;
+ show('orderText',special?'Four dimensions and equal prices leave W = 67/70 − ℓ²R/11025 to second order. Try changing n and then adjusting the fork price.':ok?'Cancellation works here because the price has been adjusted. The chosen order rule no longer selects four dimensions once the relative charge can vary.':'The coefficient of Ric(u,u) is '+smart(o.b)+'. The leading curvature reading can depend on the interval’s timelike direction u. Try cancelling it, then restoring equal prices.');
+ $('orderText').className=ok?'note':'note warn';
+ orderPlot(o);repair(o);
+}
+function repair(o){
+ const p=v('error')/100,y=v('pressure')/100,q=v('split'),m=pool(o,p,y),t=m.allocate(q);
+ show('errVal',v('error')+'%');show('loadVal',v('pressure')+'%');
+ show('priority',fixed(2**q,2**q<.1?3:2)+'×');
+ show('leak',fixed(m.L,2));show('cap',fixed(m.A,2));show('pmin',fixed(m.Pmin,2));
+ show('extra',smart(t.extra)+'%');$('extra').style.color=q===0?teal:rust;
+ show('splitHint','Forks receive '+fixed(100*t.Af/m.A,2)+'% of all active flips. The optimal share is '+fixed(100*m.F/m.L,2)+'%.');
+ flag('poolFlag',q===0?'At optimum':'Excess power',q===0);
+ const fn=q=>m.allocate(q).extra,top=Math.max(fn(-6),fn(6))*1.04;
+ chart('poolPlot',fn,-6,6,top,q,['1/64×','1/8×','1×','8×','64×'],null);
+ for(const [id,b] of Object.entries({hRate:m.h,hAlloc:t.Ah,hPrice:m.price,fRate:m.f,fAlloc:t.Af,fPrice:m.price*o.w}))show(id,smart(b));
+ show('poolText',o.w===1?'Equal exposures make marginal energies equal, even when the two event rates differ. Near saturation, an extra event is expensive for either class.':'A fork uses '+fixed(o.w,5)+'× as much hardware exposure per event. The optimum retains that same ratio of marginal energies. Select equal prices in the first experiment to remove it.');
+ const stock=inventory(m,v('costSlot'),v('reserve'));
+ show('capital',fixed(stock.capital,1));show('fuel',fixed(stock.fuel,1));show('inventory',fixed(stock.total,1));
+ show('ebVal',fixed(v('costSlot'),1)+' kBT');show('tauVal',fixed(v('reserve'),1));
+ show('reserveText','In thermal energy units, the extra stock required per additional unit of stationary exposure is '+fixed(stock.slope,3)+'. The activity cap stays fixed in this comparison.');
+ probe();
+}
+function probe(){
+ const p=v('error')/100,b=v('drive'),a=v('barrier'),z=v('payload'),m=response(b,a,z);
+ show('bVal',fixed(b,2));show('aVal',signed(a,2));show('zVal',fixed(z,2));show('driveCost',fixed(m.cost));
+ show('slopeRange',fixed(m.min)+' – '+fixed(m.max));show('slope',fixed(m.slope,4));show('slopeRatio',fixed(m.ratio,2)+'×');
+ show('geometryMean',fixed(m.mean,4));show('recordMean',fixed((1-2*p)*m.mean,4));show('routeProb',fixed(100*m.prob,2)+'%');
+ flag('rangeFlag',b===0?'One slope':'Slope varies',b===0);
+ const f=alpha=>x=>response(b,alpha,x).mean;
+ chart('responsePlot',f(a),0,1,1,z,['0','0.25','0.50','0.75','1'],[f(-1),f(1)]);
+ show('probeText',z===0?'At zero load both the state and channel counts hide α. Change α to see the predicted slope move when the drive is positive.':(b===0?'With no geometry drive the curves coincide. Channel counts still reveal the barrier at nonzero load. ':'The nonzero payload changes the relative channel counts. ')+'Conditional information per observed route choice is '+smart(m.information)+'.');
+}
+function choose(w){exactPrice=w;$('weight').value=w;render()}
+$('equal').onclick=()=>choose(1);
+$('match').onclick=()=>choose(1/ratio(v('dim')));
+$('dim').oninput=render;
+$('weight').oninput=()=>{exactPrice=null;render()};
+for(const id of ['error','pressure','split','costSlot','reserve'])$(id).oninput=render;
+$('balance').onclick=()=>{$('split').value=0;render()};
+for(const id of ['drive','barrier','payload'])$(id).oninput=probe;
+for(const [id,target,x] of [['passive','drive',0],['lower','barrier',-1],['upper','barrier',1],['zero','payload',0],['apply','payload',.25]]){
+ $(id).onclick=()=>{$(target).value=x;probe()};
+}
+$('reset').onclick=()=>{
+ for(const [id,x] of Object.entries({dim:4,error:8,pressure:55,split:2,costSlot:1,reserve:2,drive:1,barrier:.75,payload:.25}))$(id).value=x;
+ choose(1);
+};
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,941 @@
+What a Past Must Carry
+System Theory
+Source paper   What_a_Past_Must_Carry.pdf
+
+Two unordered collections of records can reveal a missing map, identify what moves, and predict the next outward change. The reader never sees paired transitions.
+
+One reconstruction from shuffled records at 13 sites. Left, local names and paired readings with no map. Center, the recovered comparison patterns. Right, the inferred neighborhood. The same data align the two choices at each site. Multiple independent samples at a common date are used.
+
+Where the necessity lies
+
+Recovery despite missing witnesses forces capacity at every intervening stage. In one reversible family the reader can go further. Given stable bit addresses and the family of laws, it can infer the full outward update from two ages of independent samples, even without being told which bits form a site.
+
+The distinction is between persistent capacity for influence and a persistent carrier. One of our examples permits no nonconstant finite local observation to travel unchanged, at any speed or period. It still has a recoverable past, an exact causal front and a shared statistical clock.
+
+§ 1   MAP   /   Reading guide
+
+I     A general transport test
+
+Always hide one answer's holder. Independently hide each other holder with fixed positive probability. Physical evolution is untouched. As reconstruction error decreases, the population must survive increasingly large simultaneous losses. We derive a transport requirement, an entropy account and a date test.
+
+II     A model with no traveling local answer
+
+A second-order reversible rule corrects an old answer and can route a new comparison. Its evidence disperses so thoroughly that every moving interval of sublinear width eventually has exactly zero information about a fixed original block. Yet observers with growing reach date the same past.
+
+III     Recovering the map
+
+An unknown graph and local naming conventions can be inferred from the strongest parity checks at a common unknown age.
+
+IV and V     One model for robust service and blind inference
+
+A five-bit rule allows recovery despite a positive density of additional losses. The same model permits reconstruction of its entire outward update from two unordered ensembles of loose bits.
+
+Two limits
+
+The weaker, one-loss test alone admits sublinear transport of the existing material's information. And a single anonymous sample generally cannot reveal an arbitrary graph. The robust model has explicit moving pairs. The dispersive model fails under three adjacent losses.
+
+Numerical checks and the finite Lean results have narrower scope than the probability and asymptotic theorems.
+
+§ 2   I NECESSITY   /   What must exist before asking for a past?
+
+Start with a finite set of distinguishable ports $V$ and a finite alphabet at each. Use a large family of such systems for growing-age statements, or an infinite product with finite dependence wherever a finite test is used. Each port contains at most $b$ bits. Every coordinate, including clocks or control bits in a proposed realization, belongs to some port.
+
+Microscopic law
+
+A fixed bijection $F$ takes the whole state to the next one. An integer $t$ counts applications. The inverse gives the other direction. Reversibility as a bijection does not imply a physical time reversal. Where that symmetry matters we supply the involution that conjugates $F$ to its inverse and preserves the reference ensemble.
+
+Independent distinctions
+
+Choose a binary duty at each tested port. At the reference slice these are independent fair bits, independent of all remaining contents, in local coordinates. They represent independent challenges the material could have received. The current local answers retain the old bits, possibly permuted among ports. For the transport proof it suffices that any selected old labels have specified current holders, not that those labels traveled as particles.
+
+What this rules out
+
+A single global bit reported by a million readers need not carry a million bits across a cut. Counting genuinely distinct questions avoids that error. The independence assumption can be relaxed by charging prior knowledge. We give the debit explicitly. For the most direct time test the local reading to be predicted is the same function at each date.
+
+There are ports and successive changes. There is no supplied notion of how far apart two ports are. Deriving the existence of distinctions or succession from nothing would be a different problem.
+
+§ 3   I NECESSITY   /   The stronger loss experiment
+
+At age $t$ call one port the target. The test hides its whole contents. Every other port is independently inaccessible with probability $q$, $0<q<1$. The reader knows the missing addresses. Require error at most $\epsilon_t$ for each target, averaged over the preparation and the independent test. No erased symbol, mask or fresh randomness enters the physical dynamics.
+
+Top, a randomly restricted reader. Bottom, an entire set of requested sites missing. A success guarantee in the first experiment implies one in the second because that particular event has positive probability.
+
+1. The blackout bound. For every prescribed set $S$ of $m$ ports, the exterior alone can answer any one of the covered questions with error at most
+
+    \delta_m(t)=\min\left\{\tfrac12,\epsilon_t q^{1-m}\right\}.
+
+Proof. Conditional on the target being absent, the other $m-1$ ports are absent with probability $q^{m-1}$. Nonnegativity bounds the error on that event by $\epsilon_t/q^{m-1}$. A reader given the entire exterior may ignore entries according to the remaining conditional mask law. The optimal deterministic decision does at least as well. Guessing gives the cap. □
+
+The use of all exterior data only strengthens the converse. When the original tests have finite reach, each resulting decision can use its original territory outside $S$. The chosen decoder can differ between questions.
+
+§ 4   I NECESSITY   /   Reliability supplies an observable scale
+
+Fix a tolerated individual error $\delta<1/2$. For $\epsilon_t\le\delta$ define the guaranteed number of missing ports as
+
+    m_\delta(t)=1+\left\lfloor
+    \frac{\ln(\delta/\epsilon_t)}{\ln(1/q)}
+    \right\rfloor .
+
+Use zero below threshold and truncate at the available population. This function is conservative. A particular architecture can survive more loss.
+
+Two consequences
+
+If $\epsilon_t\to0$, then $m_\delta(t)$ diverges on an unbounded system, even without a promised rate. If $\epsilon_t\le C e^{-\kappa t}$, the certified volume grows at least linearly, with leading coefficient $\kappa/\ln(1/q)$.
+
+If substantially all $m$ answers must be correct together, the failure probability is at most $m\epsilon_t q^{1-m}$ by summing individual errors. For $0<\alpha<1$ take
+
+    m=1+\lfloor \alpha\ln(1/\epsilon_t)/\ln(1/q)\rfloor .
+
+Then failure is at most $m\epsilon_t^{1-\alpha}\to0$. The decisions need no common random seed.
+
+Finite closed stock
+
+With $N$ ports, when all other ports are inaccessible the reader cannot beat a coin toss on a fair target. Thus $\epsilon_t\ge q^{N-1}/2$. A single fixed finite system cannot reach the asymptotic premise. This explicit floor is separate from recurrence.
+
+A single missing reading tests redundancy. Repeated success when the other readers may be absent tests how broadly the redundancy has actually become available. No survival deadline has been placed inside the dynamics.
+
+§ 5   I NECESSITY   /   The entropy cost of a readable exterior
+
+Write $X_S$ for the complete current contents of $S$ and $Y_S$ for the $m$ current binary answers. At the tested date suppose these are independent fair distinctions locally accessible in $S$. The observation outside $S$ is denoted by $X_{\bar S}$.
+
+2. Correlation and entropy. In bits,
+
+    I_t(X_S;X_{\bar S})\ge m[1-h_2(\delta_m)].
+
+For a finite closed reversible system,
+
+    \Delta H(S)+\Delta H(\bar S)
+    \ge m[1-h_2(\delta_m)]-I_0(X_S;X_{\bar S}).
+
+Proof. Each individual conditional entropy is at most $h_2(\delta_m)$ by conditioning on the error indicator of a binary estimate. Conditional subadditivity bounds the uncertainty of the whole list. Its prior entropy is $m$. Apply local data processing. Conservation of the joint entropy gives the second formula. □
+
+When the result is thermodynamic
+
+If the initial mutual information across this partition is $o(m)$ then a fixed $\delta<1/2$ forces a positive extensive gain of the sum of the two marginal entropies. This holds for any geometry. At exponential accuracy the gain is at least linear in age for suitable growing regions. Multiply by $k_{\rm B}\ln2$ for entropy units.
+
+Where accounting matters
+
+For correlated answers replace $m$ in the prior term by $H(Y_S)$. For a stock of advance correlations the subtraction is indispensable. Two parties can spend an old shared resource to acquire a new shared answer with no entropy gain. The supplement Causal.md gives an exact quantum example. The quantity here is spatial marginal entropy. Neither heat flow nor fundamental erasure has been inferred.
+
+§ 6   I NECESSITY   /   Discovering a causal geometry
+
+Declare port $u$ an input to port $v$ if there are two configurations differing only at $u$ for which $F$ gives different readings at $v$. Use full port contents in this definition. Draw the corresponding directed edge. Make an undirected graph $G$ by ignoring edge directions and including the same tests for $F^{-1}$. Let $d$ count shortest paths of unit edges.
+
+3. Least graph for exact one-step influence. Every graph on these ports compatible with radius-one implementation of both time directions contains $G$. Any change confined to $S$ leaves all readings more than $|t|$ graph units away unchanged at date $t$.
+
+Proof. An omitted edge contradicts its defining intervention. Conversely, changing nonessential inputs one at a time shows that outputs are functions of essential inputs alone. Induct along the dependency graph for either time direction. □
+
+On an infinite product assume finite dependence per output in both directions for this statement. It follows, for example, from continuity on a compact product of finite alphabets. Finite dependence of individual outputs need not bound the number of customers influenced by one input.
+
+How to measure it
+
+With full finite support and a finite possible input set, the minimal exact predictor of the next reading is unique. It contains precisely the essential inputs. Thus exact transition statistics also determine the graph. Replacing the time convention by its inverse leaves the union unchanged.
+
+This is a metric of possible influence relative to a specified family of physical observations and one update. It can be complete, disconnected or highly nonuniform. It is neither a claim of Euclidean geometry nor a guarantee that actual information fills each possible cone.
+
+§ 7   I NECESSITY   /   The answer must cross a distance
+
+Consider a ball $B(x,4r)$ in this operational graph with at most $m_\delta(t)$ ports. Suppose there is one current duty per port and $k=|B(x,r)|$ of these in its inner ball. The original port of each of those $k$ independent labels can be anywhere. Use fixed assignments or condition on a known assignment preserving the independent challenge law and the conditional service guarantee.
+
+4. Delivery without assumed trajectories. For some set of at least $k/2$ such labels, a reader separated from all their sources by at least $r$ can recover each label with error at most $\delta$.
+
+Proof. Divide the labels according to whether their initial holder lies in $B(x,2r)$. If at least half started outside that ball, the current inner ball already reads them exactly. The distance is greater than $r$. Otherwise at least half started inside. Hide $B(x,4r)$. By Theorem 1 the exterior reads those labels. Its distance from the sources is greater than $2r$. □
+
+Why this is transport
+
+The selected labels were fair independent challenges with no copies elsewhere at the reference date. If the reader's outputs had no dependence on a source, it could not improve on guessing that label. In fact the information delivered is at least
+
+    (k/2)[1-h_2(\delta)]\quad\text{bits}.
+
+The decision to split into these two cases is made in the proof. The dynamics need no routes, advance classification or region counter.
+
+Advice and motion
+
+If assignments depend on the very answers being tested, conditioning can leak them. One must debit the recipient's advance information or challenge on a fixed assignment. Demanding records that can be independently changed while still meeting service prevents a preassigned catalog of answers from satisfying this test for free.
+
+§ 8   I NECESSITY   /   What has to persist along the way
+
+Unfold the directed dependencies over successive dates, one vertex per port and date. Give an intermediate vertex capacity equal to its port's maximum bit content. The maximizing assignments for different edges need not coincide.
+
+5. Capacity at every intermediate stage. Every vertex cut separating the selected initial labels from their destination has total bit capacity at least the delivered information in Theorem 4. In particular this bound holds at every intermediate date within the intersection of the source and destination cones.
+
+Proof. Reveal all independent initial nuisance data to the analysis. They are independent of the selected labels. At fixed nuisance data the cut readings suffice to compute the receiver outputs. Otherwise an input dependence would have passed around the cut. By data processing and the entropy bound on the cut variables,
+
+    I(Y;\mathrm{output})\le I(Y;\mathrm{output},\mathrm{nuisance})
+    \le \sum_{v\in\mathrm{cut}}\log_2|\mathcal X_v|.
+
+Here $Y$ denotes the selected list. To apply this proof with mixed port coordinates the nuisance variables must permit initialization from the labels and be independent of them. Without such a factorization use the conditional-information version in Causal.md. □
+
+If all ports have capacity at most $b$, every cut contains at least $k[1-h_2(\delta)]/(2b)$ vertices. The vertex form of the finite maximum-flow minimum-cut theorem gives at least that many disjoint possible paths with integral rounding, counting endpoint capacities in the same convention.
+
+There is a continuing capacity requirement through the intervening dates. A path in the dependency graph is not a trajectory of an individual object. A coded mixture can carry the information and no small part need reveal it alone.
+
+§ 9   I NECESSITY   /   What sets the speed?
+
+Write $V_x(r)=|B(x,r)|$. Reliable transport is forced over every radius satisfying
+
+    V_x(4r)\le m_\delta(t).
+
+The exact upper bound on possible influences is $r\le |t|$ for the transmissions just proved. The lower bound depends on the measured growth of balls. For $\epsilon_t\le C e^{-\kappa t}$ the implications include
+
+Upper bound on ball volume | Guaranteed distance for some delivery
+$C_1(1+r)$ | At least order $t$
+$C_2(1+r)^d$ | At least order $t^{1/d}$
+$C_3 e^{cr}$ | At least order $\log t$
+Bounded diameter, arbitrary degree | No diverging distance follows
+
+Thus even the meaning of long-range delivery depends on the operational geometry. A common finite limiting speed for every type of signal has not been proved.
+
+On a line
+
+If the recovered graph is a line, $8r+1$ ports fit in $B(x,4r)$. In the exponential regime choose $r$ proportional to $t$. Both distance and number of delivered distinctions then scale linearly. Every time slice needs order $t$ vertices of capacity for the selected traffic, counted across its full spatial extent. The number of required paths over that time interval is extensive.
+
+With no specified rate
+
+If error simply tends to zero, then in a locally finite infinite connected graph every fixed radius eventually qualifies. This yields unbounded distances and unbounded capacity requirements. A fixed positive speed does not follow. The speed input in the first row is the achieved reliability exponent, not a velocity placed in an equation of motion.
+
+§ 10   I NECESSITY   /   A date test from the same missing answers
+
+The clock proof can drop the tracking of old labels entirely. At reference, the specified local answers in any test set are jointly fair and independent of its exterior. At later offsets, those same local functions can be predicted by other readers under the loss test. The later answers need not be independent.
+
+6. Comparing two dates. Suppose the true date is either $a$ or $b>a$. Set $d=b-a$. With access to the relevant territories, a test with sum of the two conditional errors at most
+
+    \beta_d=\min\left\{1,\ 2^{-m}+m\epsilon_d q^{1-m}\right\}
+
+exists for any admissible $m$. A different $m$ may be used for each $d$.
+
+Proof. Undo $a$ steps on the snapshot. This leaves either the reference law or its image at $d$. Select $m$ ports and predict all their answers from their joint exterior by Theorem 1. Vote for $b$ exactly when every answer matches. At reference the probability of this is exactly $2^{-m}$, since even after the predictions are fixed the answer vector is uniform. At $d$ a union bound gives the other error. A constant decision gives the cap. □
+
+For the alternatives $-t,+t$ apply the theorem at $d=2t$. The choice on page 5 makes the error tend to zero. Exponentially improving recovery makes it exponentially small. The underlying individual errors need not be independent.
+
+The clock detects the acquired ability to reconstruct a missing answer. No positions, moving labels, specified speeds, or likelihood model for a stream occur in this test. The rule and test coordinates are calibrated.
+
+§ 11   I NECESSITY   /   When nobody supplies an age
+
+Give a reader any finite list of candidate integer dates containing the truth. Compare every pair using Theorem 6. For each date $j$, let $L_j$ be its greatest separation from a rival that defeats it, with zero for no defeats. Choose a date with the smallest $L_j$.
+
+7. Uniform dating error. For every true date $t$ on the list and integer $R\ge1$,
+
+    \Prb_t(|\widehat t-t|\ge R)
+    \le 2\sum_{d\ge R}\beta_d.
+
+Proof. If the true date beats every rival at distance at least $R$, then $L_t<R$. Every such rival lost to $t$, so its own score is at least $R$. No distant rival can win. Sum over at most two rivals at each separation. □
+
+With summable $\beta_d$, the tail vanishes independently of the date range. With exponential decay, errors larger than $R$ fall exponentially in $R$. Nearby dates can still be confused. For $t\ne0$ take $R=|t|$ to control choosing a wrong branch or the center. With $J$ readers multiply the bound by $J$. Overlap is unnecessary if the individual tests can run in disjoint territories.
+
+The physical cost of using a clock
+
+Computing inverse trials needs the relevant dependence cones and the readers need enough material to compare them. The largest candidate age may dominate this cost. Uniform risk in the size of a list does not mean constant memory or an unbounded actual search on a finite patch. Here the snapshot for dating is intact. Part IV will allow missing readings too.
+
+All observers can learn the same direction of increasing distance from a low-redundancy slice. Reversing the entire experiment reverses the sign they report in the original convention.
+
+§ 12   I NECESSITY   /   How slow can a readable past be?
+
+In a reversible chain each site has a binary type. Each gap has a sign $X_j$. A user's answer is $D_j=X_{j-1}X_j$. In alternating bond layers the types exchange. On unlike types the answers pass one another. On equal types the answers stay put. The only permitted change to implement this exchange is
+
+    X'_j=X_{j-1}X_jX_{j+1}\quad\text{on unlike types}.
+
+This is an involution. The actual change reveals the comparison of the two users' answers. No information is deleted.
+
+What makes the information slow
+
+Users of the same type cannot pass each other. Their order is conserved. The number transferred across a fixed boundary is controlled by the imbalance of opposing type counts. These imbalances can be much smaller than the traffic volume.
+
+The supplement Slow.md constructs a full-support stationary ergodic preparation for which the error of recovering one missing display at an unlike encounter tends to zero on either branch. For any chosen $1/2<\alpha<1$, the gain of spatial entropy in a sufficiently wide linear window is $\Theta(t^\alpha)$. Existing information transferred across the cut is sublinear. A stream of existing positive entropy density cannot be recovered moving ballistically by a finite local change of coordinates.
+
+Limits of the counterexample
+
+The result conditions on an eligible encounter. The traffic labels themselves move ballistically and could transmit a deliberate intervention. Their entropy rate in this construction is zero. Their elaborate organization is an input. This example addresses the weaker service requirement. It leaves the exponential robust bound intact.
+
+§ 13   II DISPERSAL   /   A repair rule with no traveling packet
+
+Each site has two occupied binary readings $x_i,y_i$. For a specified undirected graph let $P$ have ones on the diagonal and on neighboring pairs. Arithmetic in this part is over $\bits$. Send the first reading to the second. Require the departing second answer to remain readable by comparing the new first reading to a question on the new second readings in its closed neighborhood.
+
+What fixes the question
+
+If changing any one argument must change the result in every context, walking along the edges of the binary cube fixes the question to parity up to a constant. Choose the parity convention. The conditions $y'=x$ and $x'+Py'=y$ then force
+
+    M\binom{x}{y}=\begin{pmatrix}P&I\\I&0\end{pmatrix}
+    \binom{x}{y}.
+
+The physical correction is $E_i=(Px)_i=x'_i+y_i$. Omitting a required change gives the wrong answer under the prescribed readout. This operational meaning of repair is an assumption about the task.
+
+The two signs of time
+
+Write $S(x,y)=(y,x)$ and $T(x,y)=(x+Py,y)$. Both are involutions. Since $M=TS$, either one conjugates the law to its inverse. At the reference slice take $x$ independent fair and $y$ independent with $\Prb(y_i=1)=p$, $0<p<1/2$, independent of $x$. The preparation is invariant under $T$. Every finite word occurs. No physical slot is guaranteed blank.
+
+The map is a second-order reversible cellular automaton on a regular line. The neighborhood is an input to the dynamics. Later we ask if it can be learned with no neighborhood given to the reader.
+
+§ 14   II DISPERSAL   /   A precise causal front survives
+
+On the infinite line, use $z$ for a unit shift and write $P=z^{-1}+1+z$. Define $F_0=0$, $F_1=1$, $F_{n+1}=PF_n+F_{n-1}$. The two-sided recurrence gives $F_{-n}=F_n$. Multiplication gives
+
+    M^t=\begin{pmatrix}F_{t+1}&F_t\\ F_t&F_{t-1}\end{pmatrix}.
+
+The outer coefficients of $F_n$ for $n>0$ occur at $\pm(n-1)$ and equal one. After $t>0$ steps toggling one $x$ flips both extreme first readings at distance $t$. No farther site can respond. The negative branch gives the same result in the second readings. The first possible response time measures the line distance exactly.
+
+Support of a single input in the first readings. Each row is the next response of the same law. A filled cell means toggling the source toggles that reading for every initial state. The holes are exact cancellations.
+
+Testing an earlier correction
+
+Inversion gives $y(t-1)=x(t)+Py(t)$. Thus $E(t-2)=P[x(t)+Py(t)]$. A missing $x_i(t)$ toggles the inferred correction at $i$ two steps earlier, since $P_{ii}=1$. Likewise a lost $y_i(t)$ toggles the inferred $E_i(t-1)$.
+
+§ 15   II DISPERSAL   /   No finite observable travels unchanged
+
+8. Absence of translating local observables. If a local real-valued function satisfies $f\circ M^k=\text{translate}_d(f)$ for some $k>0$ and any integer $d$, then it is constant. This includes stationary and periodically reconstituted readouts.
+
+Proof. Expand in the product characters $(-1)^{\sum a_ix_i+b_iy_i}$. Labels are pairs of Laurent polynomials. Pullback acts by $M$ since transposition and reflection preserve this matrix. Translation multiplies labels by a monomial. Both operations are injective. Equality permutes the finite Fourier support after compensating for the shift.
+
+A nonzero label would therefore satisfy $M^b w=z^c w$ for some $b>0$. Over an algebraic closure of $\bits(z)$ an eigenvalue $\lambda$ of $M$ then satisfies $\lambda^b=z^c$. Since $\det M=1$,
+
+    F_{b+1}+F_{b-1}=\Tr M^b=z^c+z^{-c}.
+
+The extreme exponents force $|c|=b$. Thus $\lambda=\zeta z^{\pm1}$ for a constant root of unity $\zeta$. But $\lambda+\lambda^{-1}$ then lacks the constant term in $P$. This contradiction excludes every nonzero label. □
+
+Changing what counts as a particle
+
+Indicators handle finite-valued observations. A fixed finite-valued question whose evolved support stayed in any moving bounded window would recur up to translation. Only finitely many functions of that width exist. Two repeated forms imply the forbidden identity by invertibility and shift symmetry.
+
+No fixed, finite-radius, translation-equivariant change of coordinates can reveal a freely translating register. A wider and wider collective record remains possible. This is a statement about functions of states, not the absence of specially prepared moving patterns.
+
+§ 16   II DISPERSAL   /   Even an approximate follower loses the past
+
+9. Exact independence. Take any initial interval of $\ell$ sites, any present interval of $w$ sites at any predetermined displacement, and $n=|t|$. If
+
+    n>w+1,\qquad 2n-w-3>\ell-1,
+
+the entire current interval is independent of the initial interval.
+
+Proof. A nonzero combination of the new readings has coefficient $G=aF_{t+1}+bF_t$ on initial fair $x$, up to translation, with $a,b$ supported in $[0,w-1]$. Work in Laurent series at infinity. The degree-one series
+
+    L=P+\sum_{j\ge1}P^{1-2^j}
+
+satisfies $L^2+PL=1$ by cancellation. It is irrational over $\bits(z)$. A reduced rational solution must have unit denominator by the monic equation, hence belong to the Laurent ring, as would its inverse $P+L$. But units there are monomials. Thus $(aL+b)(aL^{-1}+b)=a^2+Pab+b^2$ is nonzero of degree at least $-1$. Both factors have degree at most $w$, hence at least $-w-1$.
+
+Now $PF_j=L^j+L^{-j}$. In $PG$ the factors multiply $L^n,L^{-n}$ in some order. The first term strictly dominates. For $N=a^2+Pab+b^2$ the dominant factor has degree at least $\deg N-w$. Hence $\deg G\ge n+\deg N-w-1$. Reflect $a,b$ about their interval. Then $G$ becomes $z^{w-1}G(1/z)$ and $N$ becomes $z^{2w-2}N(1/z)$. Adding the two degree bounds and subtracting $w-1$ gives span at least $2n-w-3+\mathrm{span}(N)$.
+
+Every nonzero combination uses a fair mask outside the old interval. Conditional on the old interval and all old $y$, the entire new window is therefore uniform by full row rank. □
+
+This excludes even one bit of statistical advantage for a follower of sublinear width. Memories collected en route or an address correlated with the input are additional channels.
+
+§ 17   II DISPERSAL   /   Exactly where the missing entropy goes
+
+Write $r=\max(|t|,|t+1|)-1$. Thus $r=t$ for $t\ge0$, and $r=-t-1$ for $t<0$. The two display phases are one step apart. Let $H_k$ denote the entropy of $k$ consecutive original $y$'s, $D_k=k-H_k$, $D_0=0$. We can allow stationary correlated $y$ independent of the fair field.
+
+10. Complete window entropy. For $w$ consecutive sites and $k=(w-2r)_+$,
+
+    H_w^{\rm physical}(t)=2w-D_k,\qquad
+    \Delta H_w=D_w-D_k .
+
+Proof. A character eliminates the original $x$ masks when $aF_{t+1}+bF_t=0$. The determinant identity makes these two polynomials coprime. The solutions are $(a,b)=s(F_t,F_{t+1})$, including the cases with a zero coefficient. These are combinations of original $y$ readings by inversion. Extreme terms of products cannot cancel, so $s$ must fit in the window trimmed by $r$ at both ends. This condition is sufficient too.
+
+The resulting $k$ rows recover consecutive $y$'s. Extend them to a basis. The remaining $2w-k$ rows have independent fair mask contributions even given all old $y$. Add the entropies. □
+
+A concrete entropy law
+
+For independent biased $y$,
+
+    \Delta H_w=[1-h_2(p)]\min(w,2r).
+
+The entire window becomes exactly uniform when $w\le 2r$. Access then requires a wider territory. A reader following fixed small patches would see the disappearance of order precisely while broader readers are gaining a usable history.
+
+§ 18   II DISPERSAL   /   One lost reading and a growing population
+
+Changing the candidate value of one missing $x_i(t)$ complements the original $y$ readings selected by a translate of $F_t$. For $y_i(t)$ use $F_{t+1}$. Write $m$ for the number of selected coefficients, using a territory wide enough to evaluate them. A centered window of $4r+1$ sites suffices. For independent $y$ the optimal error is
+
+    e_m(p)=\Prb\{\mathrm{Bin}(m,p)>m/2\}
+    +\tfrac12\Prb\{\mathrm{Bin}(m,p)=m/2\}.
+
+All other likelihood factors cancel. The completion with fewer original ones wins. At $m=0$ the error is $1/2$.
+
+11. Every large date works. With $|F_n|$ counting coefficients,
+
+    |F_n|\ge 2^{\lfloor\lfloor\log_2 n\rfloor/2\rfloor},\qquad n\ge1 .
+
+Proof. Use $F_{2j}=PF_j^2$, $F_{2j+1}=(F_j+F_{j+1})^2$. Write $A=F_n,B=F_{n+1},A'=(1+z)A,B'=(1+z)B,C=A+B$. Separating even and odd exponents gives these sums of weights at index $j$.
+
+Index | $A$ | $B$ | $A'$ | $B'$ | $C$
+$2j$ | $A',A$ | $C$ | $A,A$ | $C,C$ | $A',B$
+$2j+1$ | $C$ | $B',B$ | $C,C$ | $B,B$ | $B',A$
+
+Every lone child is $C$, which always branches. Every weight at index one is positive. Two halvings at least double the number of terms. □
+
+Thus $e_m(p)\le e^{-m(1-2p)^2/2}$ vanishes. The same support counts essential current first readings for the exact old $y_i$. Full support makes every participating input necessary. This counts contributors to one duty.
+
+§ 19   II DISPERSAL   /   The three-reading obstruction
+
+Can the medium that defeated every small traveling reader also survive random losses? For this particular rule there is a decisive counterexample.
+
+12. A permanent error floor. At every $n=2^j$, when the central site is hidden and every other site independently missing with probability $q$, the optimal error for the central first reading is at least
+
+    q^2 e_3(p)=q^2(3p^2-2p^3).
+
+Proof. Condition on both neighboring sites also being hidden. Give the reader everything except those three first readings. Give it even their relative parities. The two remaining completions differ by a common flip, with mask $P$. They induce opposite central answers. The changed original biased readings have mask
+
+    P F_n=P^n=z^{-n}+1+z^n.
+
+The first equality follows by repeated doubling. The second uses characteristic two. All original first bits are fair, so the only likelihood change is from these three biased signs. The extra-informed reader has error exactly $e_3(p)$, averaged over the preparation. The conditioning event has probability $q^2$ and is independent of the data. □
+
+A wider class fails the same way
+
+The same proof works on translation lattices over binary bits for any fixed finite Laurent polynomial $P$ containing the center. At dyadic dates it gives the floor $q^{|P|-1}e_{|P|}(p)$, since raising to $2^j$ only dilates the support. A finite lattice must avoid wraparound in this argument.
+
+A large number of individual checks can be almost identical in what they say about a small joint change. Count responses to combinations of failures as well as responses to individual failures.
+
+§ 20   II DISPERSAL   /   A statistical clock without a particle
+
+Assume an intact window of $n+2R$ sites in the line model, known local coordinates, and true date $t\in[-R,R]$. For each trial $d$ apply $M^{-d}$ and inspect the $n$ central second readings. They equal
+
+    F_{t-d}x(0)+F_{t-d-1}y(0).
+
+At truth these are the old biased bits. At every wrong date the first polynomial is nonzero. Its translates are independent as linear forms, since a product of nonzero Laurent polynomials cannot vanish. Thus every wrong list is independent fair bits, even given all initial $y$.
+
+Independent agreement
+
+Select the date with fewest ones. Splitting at the midpoint of $p$ and $1/2$ and summing the individual Hoeffding bounds gives
+
+    \Prb(\widehat t\ne t)
+    \le (2R+1)e^{-n(1-2p)^2/8}.
+
+For $J$ separated readers multiply by $J$. No independence across dates or between readers is required. Theorem 10 says that a window of width at most $2|t|-2$ is exactly uniform on both sign alternatives. Small observers need contact with a wider population.
+
+Removing the specified bias
+
+For stationary ergodic $y$ of entropy rate $h<1$, score trial words by a universal binary code length $\ell_n$ with $\sum_w 2^{-\ell_n(w)}\le1$ and $\ell_n(y)/n\to h$ in probability. For $0<\epsilon<1-h$ the failure bound is
+
+    \Prb(\ell_n(y)>n(1-\epsilon))+2R\,2^{-n\epsilon}.
+
+Only $2^{n(1-\epsilon)}$ words can be that short. Stationarity gives $D_k\le k(1-h)$, so any observed finite-window entropy deficit certifies $h<1$. The reference law still needs organization.
+
+§ 21   II DISPERSAL   /   When the work changes who is consulted
+
+Give each site four physical bits $(x_i+u_i,u_i,y_i+v_i,v_i)$. Write $X=(x,u)$, $Y=(y,v)$ and use
+
+    D(X)=(Px,Pu+g(x)),\qquad
+    g_i(x)=\begin{cases}x_{i-1}&x_i=1,\\x_{i+1}&x_i=0.\end{cases}
+
+Demand $Y'=X$ and $X'+D(Y')=Y$. This forces $X'=Y+D(X)$ with inverse given by the demands themselves. A missed first correction can now route a later consultation to a different customer.
+
+Why the original tests survive
+
+Initially let $u,v$ be independent fair fields, also independent of $x,y$. Every physical bit is fair. The joint preparation has one entropy deficit of $1-h_2(p)$ per site. Conditional on the primary trajectory the residual update is the same invertible recurrence plus a known forcing. The residual fields stay uniform and independent of the primary fields.
+
+A single missing physical reading leaves exactly one of the primary bits unknown, with the observed partner supplying no extra clue. The loss and window results follow. For Theorem 9 condition on the primary trajectory first and apply the same mask argument to the residual fields.
+
+Why a hidden traveling packet still cannot appear
+
+Expand an observable in residual characters with primary-dependent coefficients. Under pullback their labels still transform by $M$. Coefficients are composed with a bijection and multiplied by a sign, so a nonzero coefficient stays nonzero. Theorem 8's finite permutation argument removes all nonzero residual labels, then applies to the primary function.
+
+Individual readings can all look unprepared. The useful resource survives as a relation among them. No empty symbol is supplied. The initial relations have an explicit entropy cost.
+
+§ 22   III RECONSTRUCTION   /   Take away the common map and the names
+
+Now give the reader $N$ pairs of bits, in an arbitrary order. At each site allow the two displays to be exchanged, and each bit to be complemented. The conventions remain fixed across independent samples at the same unknown date. No transitions, trajectories or initial values are shown.
+
+What is known
+
+The law belongs to the two-bit family on page 14. The graph is simple and undirected with a known degree bound $d$. Supply the paired partition, the preparation class, and an age range avoiding aliases. Begin with access to the distribution at one date. We will then count the samples needed.
+
+13. The strongest parities. Let $\eta=1-2p$. Among nonempty parities of the $2N$ readings, the largest absolute expectation of the sign $(-1)^{\rm parity}$ is $\eta$. Exactly $N$ attain it. Their supports are the rows of
+
+    [\,A\ \ B\,]=[\,F_t(P)\ \ F_{t+1}(P)\,]
+
+up to a common row permutation, a relabeling of sites and the unknown pair swaps.
+
+Proof. The invertible update acts bijectively on binary characters. In initial coordinates any parity using a fair $x$ has zero mean. One using $k$ distinct biased $y$ bits alone has mean $\eta^k$. The maxima are precisely the single original $y$ characters. Invert $M^t$ to express them at the current date. Complementing a display changes only signs. □
+
+These strongest relations are the evidence that the system retains about its original organization. They can reveal who was in contact even if every proper subset of a particular parity is uninformative about it in isolation.
+
+§ 23   III RECONSTRUCTION   /   The evidence aligns the local conventions
+
+Take the recovered rows in any common order. Write $a,b$ for the two raw binary matrices before correcting display swaps. Form
+
+    K=(a+b)^{\mathsf T}(a+b),\qquad Z=a^{\mathsf T}b.
+
+Neither object requires a map. In true coordinates $A,B$ before row permutations are commuting symmetric polynomials in $P$. In particular $C=A^{\mathsf T}B$ is symmetric, even after common row permutations.
+
+14. Relative orientation. If $s_i$ is the unknown swap at site $i$, then for every pair
+
+    Z_{ij}+Z_{ji}=K_{ij}(s_i+s_j).
+
+Consequently, when the graph of nonzero off-diagonal entries of $K$ is connected, the local choices are determined up to one global exchange. The matrix $C$ is then determined absolutely.
+
+Proof. Put $D=A+B=a+b$. Column $i$ has $a_i=A_i+s_i D_i$ and $b_i=B_i+s_iD_i$. Expand the two scalar products. Terms independent of $s$ cancel by symmetry of $C$. Quadratic terms occur twice. The linear terms give $(s_i+s_j)D_i^{\mathsf T}D_j$. Fixing a single root choice now propagates all other choices by addition along paths. A common exchange merely transposes $C$. □
+
+A consistency check available to a reader
+
+The sum of the measured relative swaps along every cycle of $K$ must vanish. Violations disqualify the inferred patterns. Passing the test is necessary and can be supplemented by direct reconstruction. On disconnected $K$ the equations alone leave one freedom per component. The alignment graph is computed from the evidence and can be different from the original contact graph.
+
+§ 24   III RECONSTRUCTION   /   Reconstructing who could touch whom
+
+The two remaining matrices $K,C$ are independent of the order in which the strongest checks were listed. They are also independent of the unresolved common exchange.
+
+15. Contact equation. Over binary arithmetic,
+
+    PC=I+K.
+
+When the relative alignment succeeds and the left kernel of $C$ has no nonzero word of weight at most $2d$, this equation determines the entire contact graph among possibilities of degree at most $d$.
+
+Proof. In native order $K=A^2+B^2$ and $C=AB$. The identity $A^2+B^2+PAB=I$ holds at $(0,I)$. Replacing $(A,B)$ by $(B,A+PB)$ preserves the left side by pairwise cancellation. This proves the identity in both directions. Relabeling sites conjugates the equation by a permutation.
+
+Since $P$ includes the diagonal, the neighbors of $i$ must satisfy
+
+    \bigoplus_{j\sim i} C_{j,*}=(I+K+C)_{i,*}.
+
+Two solutions would differ by a nonzero kernel word of weight at most $2d$. Enumerate candidate subsets if necessary, then check symmetry and recompute the observed checks. □
+
+What the kernel condition buys
+
+Ordinary inversion would require full rank. The argument only needs the absence of very short dependencies. Even that is a sufficient condition. Directly finding exactly one admissible subset per row certifies uniqueness without it.
+
+We recovered the one-step influence graph from statistics at a single age. The direction of inference matters. The microscopic interaction already has a graph. The reader learns it from surviving correlations alone.
+
+§ 25   III RECONSTRUCTION   /   Recovering the outward direction
+
+Let $r=\max(|t|,|t+1|)-1\ge1$. The two possibilities $t=r$ and $t=-r-1$ exchange the columns of every pair. With anonymous local names their distributions are indistinguishable after the common exchange.
+
+Which update goes outward?
+
+Suppose the recovered graph has tree neighborhoods to the relevant radius with two opposite branches and no distance shortcuts up to the tested diameters. For example use a cycle of length $N>4r$ or minimum degree at least two and girth greater than $4r+1$. Restrict all candidate ages accordingly. The two maximum graph diameters of row supports are
+
+    2r-2,\qquad 2r .
+
+Indeed $F_j$ is monic of degree $j-1$. The outer layer is reached by unique shortest paths and lower powers cannot contribute there. Opposite branches give the diameters. The larger diameter determines $r$. Put the shorter side first everywhere.
+
+16. Outward response. In that aligned order the physical update of differences going away from the central pair of phases is always $M$.
+
+Proof. For $t=r$ this is the original order. For $t=-r-1$ the alignment is $S$ and going farther out uses $M^{-1}$. Since $SM^{-1}S=M$, the two descriptions agree. Unknown bit complements cancel in response differences. □
+
+An observer can infer which changes lead toward more dispersed records even when the sign of the original coordinate time is unidentifiable. The unresolved exchange changes both the time convention and the local names together.
+
+At $r=0$ the initial biased readings can identify one side of each pair, but give no graph. The theorem makes no claim to determine unknown additive offsets of the microscopic law, or a preferred cosmological sign.
+
+§ 26   III RECONSTRUCTION   /   Where the map theorem applies
+
+Odd prime cycles
+
+On a cycle let $L=2r-1$, $r\ge1$, and take an odd prime $N>8L$. The polynomial $K=(F_r+F_{r+1})^2$ contains step $2r$, so its graph is connected. The polynomial $C=F_rF_{r+1}$ has radius $L$ and leading coefficient one. A nonzero vector supported on at most four vertices leaves a gap longer than $2L$ between consecutive marks. At distance $L$ into that gap only the preceding mark contributes. This rules out a short kernel vector. Theorems 13–16 recover the map and outward update.
+
+Branching graphs
+
+Take a connected nonbipartite graph with minimum degree three, maximum degree $d$, and girth greater than $16d(r+1)$. Every pair at distance $2r$ is linked by $K$, by the unique shortest path. For two neighbors of any vertex, follow a third branch from that vertex for $2r-1$ steps. Its endpoint is linked by $K$ to both. Thus every two-step walk connects its ends in $K$. An odd cycle allows walks between arbitrary vertices to be made even, proving connectivity.
+
+Now cluster any at most $2d$ marked vertices by joining marks at distances at most $2L$. Each cluster and its $L$-neighborhood lie inside a ball of radius $(2d-1)2L+L$ that is a tree under the girth bound. Take a leaf of the minimal subtree spanning the cluster and extend $L$ outward. Only that leaf contributes at the endpoint under $C$, whose leading power is $P^L$. Marks from other clusters are too far away. The singleton case uses any outward branch. This proves the sparse kernel condition.
+
+The bounds are deliberately sufficient. The experiments also use smaller graphs and test uniqueness directly. There is no fixed dimension in the algebra for $K$ and $C$.
+
+§ 27   III RECONSTRUCTION   /   A calculable failure of alignment
+
+Even on a ring, age and population size can conspire to disconnect a comparison graph.
+
+On an odd cycle of length $N>4(2r-1)$, $r\ge1$, the graph of $K$ is connected except at $r=3$ with $3\mid N$. This is a statement about the alignment equations alone.
+
+Proof. For $P=z^{-1}+1+z$ use $H_r=z^r(F_r+F_{r+1})$. Compute its first eight coefficients by adding the two coordinates of
+
+    \begin{pmatrix}1+z+z^2&z\\z&0\end{pmatrix}^{r}
+    \binom10\pmod{z^8}.
+
+Encode the coefficient of $z^i$ by bit $i$ in a byte. The outputs from $r=1$ to $11$ in hexadecimal are
+
+    \mathtt{05,\ 1f,\ 49,\ 83,\ ad,\ 4f,\ 59,\ b3,\ 7d,\ bf,\ c9}.
+
+States 4 and 12 are both $(\mathtt{55},\mathtt{d6})$, so the last eight repeat. This finite calculation is also checked in Lean.
+
+For even $r$ the offsets $0,1$ occur. For $r=1\bmod 4$ offsets $0,2$ occur and $r$ is odd. For $r=3\bmod 4$ with $r\ge7$ the offsets include $0,3$ and at least one of $4,7$. In each case subtracting $r$ from these offsets gives integers of gcd one. Squaring doubles them without cancellation. Since $N$ is odd, these steps generate the cycle.
+
+At $r=3$ the full polynomial before squaring is $z^{-3}+1+z^3$. Only steps $\pm6$ remain off the diagonal. They split the graph into three pieces precisely when three divides $N$. □
+
+This obstruction to one decoder need not obstruct all inference using the full distribution.
+
+§ 28   III RECONSTRUCTION   /   How much evidence does a map require?
+
+Let $w$ bound the weight of every strongest row. Search $L_w=\sum_{j=1}^w\binom{2N}{j}$ parities in $M_0$ independent samples. Keep the empirical absolute sign means above $(\eta+\eta^2)/2$. A wrong decision needs a deviation of at least $(\eta-\eta^2)/2$. Bounded-sum concentration gives
+
+    \Prb(\text{any support mistake})
+    \le 2L_w\exp[-M_0(\eta-\eta^2)^2/8].
+
+For fixed age, degree and bias, $w$ is bounded and order $\log N$ samples suffice when the structural conditions hold. Search time can be large.
+
+A matching obstruction in order
+
+Choose uniformly among the $(N-1)!/2$ undirected cycles on named ports. The entire observed array has at most $4^{NM_0}$ values. Each observation can credit at most one correct hypothesis in a deterministic decision. Averaging, even for randomized readers,
+
+    \Prb(\text{exact map})\le
+    \min\{1,\,4^{NM_0}/[(N-1)!/2]\}.
+
+Thus sublogarithmically many samples fail in this family as $N$ grows. This is an information constraint even with unlimited computing power.
+
+Reconstruction experiment
+
+At $N=13$, $r=2$, $p=0.15$, we examined 83,681 parities up to weight five in 4,096 samples per trial. All 20 trials recovered the exact shuffled graph, age and local outward order. The tests used both $+2$ and $-3$. In one run the smallest accepted magnitude was 0.681 and the largest rejected was 0.071. A further 180 tests supplied exact supports. The lab exposes this second, algebraic stage directly.
+
+§ 29   IV ROBUST EVIDENCE   /   Five occupied bits suffice
+
+The three-loss obstruction suggests changing how encounters write evidence. Use five bits on a line or a sufficiently long cycle. At each site there are two pairs, $A=(A_1,A_2)$ and $C=(C_1,C_2)$, and a stationary bit $b$. All mobile bits are initially independent fair. The $b$ bits are independent of them and one another, with probability $p$ of one. Set $\eta=1-2p>0$.
+
+One repeated reversible rule
+
+Toggle $b$ by $A_2 C_1$. Move $A$ one site right and $C$ one site left. Toggle $b$ by $A_1 C_2$. All toggles are XOR. Call this fixed map $U$. Swapping the two pairs conjugates $U$ to its inverse and preserves the preparation. Every word has positive probability for $0<p<1/2$. No clock reading or site-dependent parameter enters the update.
+
+In present coordinates after $t>0$ steps,
+
+    b_j=y_j+Q_j,\qquad
+    Q_j=\sum_{h=1}^t A_{2,j+h} C_{1,j-h}
+    +\sum_{h=0}^{t-1} A_{1,j+h} C_{2,j-h},
+
+where $y_j=b_j(0)$. This is the sum of all actual toggles. The same expressions apply on the other branch after exchanging $A,C$.
+
+What is protected
+
+Each of the four independent mobile answers affects real correction decisions. We ask to recover those controls when whole sites vanish from view. Once the controls and date are known across a cone, each individual toggle can be verified. The missing $b_j$'s original noise is private to $j$ and cannot be exactly inferred from outside. An erased stationary bit is not one of the four protected answers.
+
+§ 30   IV ROBUST EVIDENCE   /   Why a joint change is exposed
+
+To recover $A_{2,0}(0)$, now at site $t$, inspect rows $j=0,\ldots,t-1$. In initial mobile coordinates they use
+
+    Q_j=\sum_{k=0}^{t-1}\left(
+    A_{2,j-k} C_{1,j+k}+A_{1,j-k-1}C_{2,j+k+1}\right).
+
+Compare any proposed completion differing by fixed masks $\Delta A,\Delta C$ from the truth and changing the target. The difference $D_j$ of the two $Q_j$'s is affine in the true fair bits. Cross terms between the changes are constants.
+
+17. Many independent tests. The $t$ difference rows have linear rank at least $\lceil t/2\rceil$, regardless of the other changes.
+
+Proof. Restrict to coefficients of $C_1$. Let $i_j$ be the smallest changed initial $A_2$ index in $[j-t+1,j]$. This always exists since zero is included and changed. The largest $C_1$ index in row $j$ is
+
+    p_j=2j-i_j .
+
+The minimum $i_j$ cannot decrease as the interval slides. Thus $p_j$ rises by at most two per step. It starts at most at $t-1$ and ends at $2t-2$. The first row and successive strict record highs give at least $\lceil t/2\rceil$ independent rows, since each has a new last coefficient. □
+
+For $A_1$ use rows $1,\ldots,t$ and $C_2$ instead. Translating row indices by one shifts the last coefficient by two. Reflection with $A_1\leftrightarrow C_2$, $A_2\leftrightarrow C_1$ covers both left-going controls. A missing $b$ row costs at most one unit of rank.
+
+A fixed coordinated change must confront many fair inputs even if its other changes were chosen to help it. We next pay for trying all such choices.
+
+§ 31   IV ROBUST EVIDENCE   /   A positive density of additional losses
+
+Among assignments to invisible mobile bits choose one minimizing the number of ones inferred for visible $y_j$. Put
+
+    \alpha=\tfrac12+\sqrt{p(1-p)},\quad
+    \lambda=\sqrt\alpha(1+3q)^2[1+(16/\alpha-1)q].
+
+18. Whole-site recovery. With one target site absent and other sites independently hidden with probability $q$, each protected answer has error at most
+
+    \epsilon_t\le \min\{1/2,(16/\alpha)\lambda^{|t|}\}.
+
+The cap allows replacing the estimator by guessing when necessary.
+
+Proof. Fix the hidden positions. For a fixed change with $w$ visible disagreements the probability of matching or beating the true score is at most $[2\sqrt{p(1-p)}]^w$, by applying the exponential bound to a binomial upper tail at $w/2$. With $e$ invisible check rows, retain at least $t/2-e$ independent affine rows. Their disagreements are independent fair bits. Averaging over them bounds the probability by $\alpha^{t/2-e}$.
+
+For the $A_2$ test, present $A$ sites span $[0,2t-1]$, present $C$ sites $[-t,t-1]$, and $b$ sites $[0,t-1]$. These ranges shift by one for $A_1$. Each outer site hidden contributes a factor four for two unknown bits. Each inner site contributes $16/\alpha$ for four unknown bits and one lost row. Sum over relative changes, then average the independent mask. There are $2t$ outer and $t$ inner sites. Forcing the target absent costs at most an extra $16/\alpha$ relative to this average. This gives the displayed product. □
+
+Relative masks label the entire candidate set for every realization. The union bound covers data-dependent choices without treating the chosen change as independent of the true bits.
+
+§ 32   IV ROBUST EVIDENCE   /   How much can disappear?
+
+For $p=0.01$ and $q=0.003$ the calculated multiplier is $0.8490224$. Combining Theorems 1 and 18 gives the following conservative guarantees for an individual mobile answer at a known date.
+
+Horizontal axes are age in steps. Left, the analytical upper bound on error on a logarithmic scale. Right, the largest certified number of specified hidden ports for 1% individual error.
+
+Age | Random loss error bound | Specified ports at 1%
+64 | $7.54 10^{-4}$ | 1
+128 | $2.13 10^{-8}$ | 3
+256 | $1.70 10^{-17}$ | 6
+512 | $1.08 10^{-35}$ | 14
+
+What the simulations measure
+
+For 500 trials per age, using the forced target and independent extra losses, empirical mean errors at ages $2,4,8,16,32,64$ were $0.2930$, $0.1070$, $0.0080$, $0.0013$, $0$ and $0$. Ties receive fractional credit. No trial reached the enumeration cap. Zeros are finite observations. The proof supplies the small error bounds.
+
+At $p=q=0.01$ this proof gives $\lambda>1$ and no decay guarantee. We did not locate the optimal threshold. Exhaustive decoding can require exponential work.
+
+§ 33   IV ROBUST EVIDENCE   /   Dating the same damaged record
+
+Given candidate dates in $[-R,R]$, a reader uses $n$ central check sites within width $W=n+2R$. Suppose $k$ full sites in the window are hidden and $m$ central checks remain. For each trial and each assignment of the $4k$ hidden mobile bits, undo the trial check formula on visible rows. Maximize the sum of inferred initial signs.
+
+19. Jointly searching the date and completions. With $D$ candidate dates containing the truth, conditional on a value-independent mask,
+
+    \Prb(\widehat t\ne t)\le [1+(D-1)2^{4k}]e^{-9\eta^2m/128}.
+
+Proof. At truth the true completion has mean sign $\eta$. At a wrong date the residual for that completion is a check field at nonzero difference time. A fixed relative mask adds linear and constant terms. On any subset of $s$ rows the absolute product moment of inferred signs is at most $(\eta/4)^s$.
+
+Indeed averaging a binary bilinear sign of matrix rank $a$ with arbitrary affine terms over independent fair inputs gives magnitude at most $2^{-a}$ by averaging one side first. Each of the two component families supplies a triangular minor of size $s$. For rows $j$ take one endpoint column and one endpoint row at the respective maximal offsets on opposite sides. The diagonal terms occur once. Entries beyond that diagonal would exceed maximum separation. The two families are disjoint. The initial checks supply $\eta^s$.
+
+Expand the exponential moment of the sum using $e^{uX}=\cosh u+X\sinh u$ for signs and $u>0$. The product bound dominates it by the independent model of mean $\eta/4$. Split at $5\eta/8$ and apply bounded-sum concentration to both tails. Sum over wrong trials and relative masks. □
+
+Use the infinite line or a cycle with all trial cones embedded. Additional details and independent finite checks are in Boundary.md.
+
+§ 34   IV ROBUST EVIDENCE   /   One damaged snapshot does both jobs
+
+Take $p=0.01$, $q=0.003$, and $W=4R$ with $n=2R$. Allow any fixed, value-independent set of $s\le 0.02|t|$ compulsory lost sites, plus independent losses everywhere else. Suppose $1\le|t|\le R$ and $R=O(|t|)$. Use a territory large enough to contain the dating window and the cones of all desired tests.
+
+20. Simultaneous service. With probability $1-e^{-\Omega(|t|)}$ the reader determines the exact signed date in calibrated coordinates and all four mobile controls at every compulsory lost site.
+
+Proof. Write $\rho=0.02$. Except on two exponentially small binomial tails the number of hidden sites in the dating window is at most $[4(q+\epsilon)+\rho]R$, and the number of usable central checks is at least $[2(1-q-\epsilon)-\rho]R$ for any fixed small $\epsilon>0$. There is strict slack in
+
+    4\ln(2)(4q+\rho)<\frac{9\eta^2}{128}[2(1-q)-\rho].
+
+Thus Theorem 19 beats the $2R+1$ trials. For any one missing control, conditioning the loss test on the other compulsory sites costs at most $q^{1-s}$. At the true date the resulting error decays exponentially because
+
+    \lambda q^{-0.02}<1 .
+
+Sum over $4s$ controls and the date error. No independent clean patch or independence of the successes is required. □
+
+When $s=0$ only the date test is needed. The bound is uniform over the choice of any fixed set. It does not promise simultaneous success for every possible adversarial set selected after seeing the data. A polynomial number of readers with adequate territories may make the test separately.
+
+§ 35   IV ROBUST EVIDENCE   /   The entropy gain is positive at each step
+
+For this same model take a fixed window of width $W$. Write $H_W(t)$ for its full ensemble entropy in bits and $h=h_2(p)$. Let $t\ge0$, $W\ge 2(t+1)$.
+
+21. Entropy per outward step. On either branch, with $t$ denoting age,
+
+    2(1-2^{-t-1})(1-h)\ \le\
+    H_W(t+1)-H_W(t)\ \le\ 2(1-h).
+
+Proof. Condition on all present mobile bits inside the window. Their entropy is $4W$. The $W-2t$ interior checks contribute $h$ each. The two edge groups are conditionally independent. At the right edge write $j=W-t+\ell$, $0\le\ell<t$, and $c_{a,k}=C_{a,W-2t+k}$. The unknown exterior $A$ inputs at $W+r$, $r\ge0$, enter row $\ell$ with coefficients
+
+    A_2:\ \one_{r\le\ell}c_{1,2\ell-r},\qquad
+    A_1:\ \one_{r<\ell}c_{2,2\ell-r}.
+
+The matrix is nested in law as $t$ increases. For a fixed sum of rows with highest index $\ell$, the probability of the zero row is $2^{-(2\ell+1)}$. The highest-index variable in each equation is distinct within each component and all other terms in that equation have smaller index. Both component families are independent.
+
+There are $2^t$ possible dependencies of the new row on the first $t$. With probability at least $1-2^{-t-1}$ it adds an independent fair input and contributes one bit. Otherwise it still contributes at least $h$ from its private noise. It replaces an interior row of entropy $h$. Reflect for the other edge and average. □
+
+This gives a strictly positive marginal increment before the edges meet. The closed system's fine-grained entropy is constant.
+
+§ 36   V WITHOUT A MAP   /   Remove even the grouping into sites
+
+The same five-bit example permits a stronger inverse problem. Hand the reader $5N$ individual binary addresses in arbitrary order. Do not say which five belong together.
+
+The reader knows the family of laws, an odd cycle size $N$, stable bit addresses across preparations, and that $2\le t\le T$ with $N>8T$. It sees independent realizations at a common outward age. The bits can be individually complemented by unknown fixed conventions. The physical ring, orientation, type, motion and history of each bit are withheld.
+
+Two routes to the needed relations
+
+First suppose the exact probability law is available. Among all loose bits, precisely the $N$ stationary ones have nonzero sign means, all of magnitude $\mu=\eta 4^{-t}$. Indeed each $Q_j$ is a sum of $2t$ disjoint products of independent fair bits. Each product has mean sign $1/2$. All four mobile fields remain uniform.
+
+For a stationary bit $b_j$ and mobile bit $v$ use the ratio
+
+    \frac{\E[(-1)^{b_j+v}]}{\E[(-1)^{b_j}]} .
+
+It is zero for an unused bit by independence and one for a used bit in native names, since $\E(-1)^{XY+X}=1/2$ for fair $X,Y$. The sign of a nonzero ratio reveals any complement of $v$. The stationary mean signs give the remaining complements.
+
+Getting the pairs
+
+For two used mobile bits the analogous ratio with both added is $-1$ when paired, $+1$ otherwise, after correcting complements. This recovers every $Q_j$. The moments can be extremely small. The next page gives an alternative with better sample scaling and a potentially large computational cost.
+
+§ 37   V WITHOUT A MAP   /   The rarest quadratic questions
+
+22. Identifying the old stationary bits. For $0<p<1/16$, among all nonzero Boolean polynomials of degree at most two in the present readings, the ones least likely to equal one are exactly the $N$ questions $b_j+Q_j$. Their probability is $p$. Every other nonzero candidate has probability at least
+
+    \min\{1/16,2p(1-p)\}.
+
+Proof. Permutations and complements preserve the candidate class. In native names write $v$ for all mobiles and substitute $b_j=y_j+Q_j(v)$. Hold the entire initial $y$ fixed. A nonzero multilinear polynomial of degree at most $a$ on fair inputs has weight at least $2^{-a}$. Fix all variables outside a top monomial. Its coefficient remains one, forcing at least one nonzero value on the remaining cube.
+
+If the candidate contains $b_i b_j$ for $i\ne j$, the product of their two outer $A_2 C_1$ pairs yields a unique degree-four monomial. No cross pairing is possible. The oriented separations would both have to be between 2 and $2t$ modulo $N$, with sum $4t$ modulo $N$. Since $N>8t$, both must equal $2t$, forcing the original pairs. The centers are fixed by the endpoints. Thus weight is at least $1/16$ for every $y$.
+
+Without such terms, a $b_i v_k$ term yields a unique cubic by choosing a pair from the component family disjoint from $v_k$'s family. The two members of that family identify the pair and center. This gives weight at least $1/8$.
+
+Otherwise the result is a quadratic in $v$ plus an affine function of $y$. Nonconstant mobile dependence costs at least $1/4$. For $k$ original stationary bits alone, the lesser parity probability is $(1-\eta^k)/2$, minimized at one. The remaining constant-one case is harmless. □
+
+§ 38   V WITHOUT A MAP   /   Learning those questions from samples
+
+Each winning polynomial has $2t$ disjoint quadratic pairs, a linear term on the unique stationary address, and possible linear terms on their endpoints plus a constant due to the unknown complements. The linear coefficient on one endpoint of a pair gives the complement of its partner. Removing these offsets reveals the stationary complement from the constant.
+
+Counting candidate questions
+
+Search matchings of size at most $2T$, with a distinct stationary candidate and the permitted linear and constant terms. A crude upper bound on their count is
+
+    L\le 2(2T+1)(5N)^{4T+1}2^{4T}.
+
+The reader knows neither the grouping nor the map. For $\gamma=\min(1/16,2p(1-p))-p>0$, the probability that any empirical question frequency differs from truth by at least $\gamma/2$ in $M_0$ independent samples is at most
+
+    2L e^{-M_0\gamma^2/2}.
+
+Thus $O((T\log N+\log(1/\delta))/\gamma^2)$ samples suffice for failure at most $\delta$, by taking the $N$ lowest frequencies. This is a statistical bound. Exhaustive search over the matchings is expensive. No efficient version is claimed.
+
+Why these are evidence of a past
+
+In the recovered coordinates the rare questions are exactly the original $y_j$'s evaluated on the current word. Each is the discrepancy between the mobile encounter history and the visible stationary bit. Dropping a required toggle changes that discrepancy. The current word can therefore supply the very test that reveals its own organization.
+
+This inference uses the special interaction family and the specified preparation. It does not reject every possible alternative world with the same observations.
+
+§ 39   V WITHOUT A MAP   /   Space from the overlap of evidence
+
+Let $S_j$ be the set of mobile addresses entering $Q_j$. Each stationary bit now labels a vertex in an unknown network. No mobile bit has yet been assigned a location.
+
+23. Ring and age from one law. The outward age is $|S_j|/4$. If $t\ge2$, joining the distinct pairs with the largest intersection $|S_i\cap S_j|$ recovers the exact cycle on stationary addresses.
+
+Proof. In each of the four mobile fields, a row of $Q$ uses an interval of length $t$. The interval for another row is its translate by the separation of their centers. Therefore
+
+    |S_i\cap S_j|=4(t-d(i,j))_+
+
+for distinct centers with cycle distance $d(i,j)$. The maximum occurs exactly at distance one. □
+
+If five-bit sites are known
+
+For a mobile bit visible at site $k$, write its set of stationary customers as offsets relative to $k$ in either direction around the recovered ring. The four intervals are
+
+    \begin{array}{c|cccc}
+    & A_1&A_2&C_1&C_2\\\hline
+    \text{customers}&[1-t,0]&[-t,-1]&[1,t]&[0,t-1].
+    \end{array}
+
+They are distinct. This identifies all roles and the outward transport rule. Reflecting the chosen spatial direction exchanges $A_1,C_2$ and $A_2,C_1$ together. It describes the same update on the observed addresses.
+
+The sample check
+
+Across eight trials of 65,536 independent samples, 19 sites, $p=0.01$ and both signs at age two, the first two moments recovered the anonymous ring and complements. Given the site partition the recovered outward roles also reproduced all 9,961,472 initial stationary readings. This experiment used the moment method, not the expensive polynomial search.
+
+§ 40   V WITHOUT A MAP   /   Why one age cannot reveal motion
+
+Remove the last grouping. For analysis only, shift the names used for the second family of mobile bits. Set
+
+    R^1_j=A_{1,j},\quad L^1_j=C_{2,j},\qquad
+    R^2_j=A_{2,j+1},\quad L^2_j=C_{1,j-1}.
+
+On the negative branch first exchange $A,C$. In these coordinates the full outward rule shifts $R$ one place right and $L$ one place left, then toggles $b_j$ by the sum of the two incoming products at $j$. The evidence now has a symmetric form
+
+    Q_j(t)=\sum_{a=1}^2\sum_{h=0}^{t-1}
+    R^a_{j+h}L^a_{j-h}.
+
+This change is a fixed relabeling of bit addresses. No extra memory is used.
+
+24. A genuine ambiguity. For any single admissible age $t$, there are distinct update maps on the loose addresses giving exactly the same entire probability law at that age.
+
+Proof. In just the first family, exchange $R^1_k$ with $L^1_{k-t+1}$ for every $k$. Under that permutation each term indexed by $h$ becomes the one indexed by $t-1-h$. The checks are invariant. The initially uniform mobile law is also invariant. Thus the original law and its conjugate by this address permutation give identical distributions at age $t$. But conjugation reverses the mobile shift on that family only. The two updates disagree on interventions. □
+
+The obstruction persists with perfect knowledge of all correlations at a single age. The reader can recover a ring and every historical discrepancy while assigning the wrong direction of motion to half the mobile material.
+
+§ 41   V WITHOUT A MAP   /   Two unordered ages fix the outward rule
+
+Supply two batches from distinct ages $2\le t<u\le T$ on the same branch, in either order. Bit names are stable across batches. No realization in one batch has to continue any realization in the other.
+
+For one mobile address the customers occupy intervals of two different lengths. One end is fixed. The side on which the interval grows tells which way that bit moves in the outward update.
+
+25. Recovery of the one-step map. On an odd cycle with $N>8T$, the two distributions determine the full outward map on every individual bit address, including all effects of the naming conventions.
+
+Proof. Theorem 23 sorts the ages and finds the ring. Choose either spatial orientation. For one mobile bit list its customers at both ages. An $R_k$ has customers $[k-t+1,k]$ at the younger age. An $L_k$ has $[k,k+t-1]$. Only the moving end changes in the older batch. Thus the fixed end identifies $k$ and the direction of extension distinguishes $R$ from $L$. This leaves two indistinguishable candidates per direction and anchor.
+
+For each $j$ the terms of $Q_j$ at $h=0$ give a bijection between the two $R_j$ bits and the two $L_j$ bits. The terms at $h=1$ join $L_j$ to $R_{j+2}$ in $Q_{j+1}$. Composing the two matchings gives transport by two places in the same family. The remaining step is to recover transport by one.
+
+§ 42   V WITHOUT A MAP   /   From two places to one
+
+Call the inferred permutation on right-going ports $V$. In the hidden realization it takes $R_j^a$ to $R_{j+2}^a$. Since $N$ is odd,
+
+    V^{(N+1)/2}: R_j^a\longmapsto R_{j+1}^a .
+
+Use the inverse shift conjugated by the zero-offset pairing on the left-going ports. Toggle each stationary bit using the zero-offset products of the arriving readings. This determines the entire update in the corrected binary names. Undo the inferred bit complements to get the update in observed names. Reflecting the chosen cycle order exchanges both directions, giving precisely the same permutation and toggle function on the physical addresses. □
+
+What exactly was recovered
+
+The map includes responses on words never seen in the observations. From the map one can now reconstruct the graph of Theorem 3 directly by interventions. This gives causal neighborhoods and an integer unit of motion within the assumed rule family. Nothing requires choosing a privileged spatial origin or deciding which branch the original author called positive.
+
+What the proof spends
+
+One batch already sets the ring, age and interaction checks. The second breaks the symmetry in Theorem 24. Stable identities of the individual bits, a common mechanism, the same branch and unwrapped ages are essential inputs to this proof. The unknown grouping need not coincide with the anchor convention in the proof. The physical map is identifiable even when a unique grouping is not.
+
+This is stronger than tracking features between two photographs. The learner sees no before-and-after pairs of states. What it compares is which relationships are repeatably preserved across independent realizations.
+
+§ 43   V WITHOUT A MAP   /   An end-to-end blind test
+
+A reconstruction can pass its own internal checks while assigning a bit to the wrong customer. We therefore compared the inferred update to the generating machine on unseen input states.
+
+Observations
+
+On a 27-site ring at $p=0.01$, hide the entire grouping by permuting 135 bit addresses and independently complementing them. Draw 524,288 preparations at age two and the same number at age three. These batches are independent. Test both temporal branches in separate runs and change the order of the batches.
+
+The code in endtoend.py estimates the first, second and third sign moments. It selects the 27 largest absolute means, thresholds pair moments at half their median magnitude, and pairs used mobile bits by the third-moment sign. It then supplies the two recovered check collections to twodates.py. This is a low-degree moment test at small ages. Its cost in samples can grow exponentially with age.
+
+Exhaustive validation of the fitted function
+
+Both the actual and inferred maps are binary polynomials of degree at most two in observed coordinates. For any such function $f$, its constant is $f(0)$, linear coefficients are $f(e_i)+f(0)$ and quadratic coefficients are
+
+    f(e_i+e_j)+f(e_i)+f(e_j)+f(0).
+
+Thus testing all $1+135+\binom{135}{2}=9181$ words of weight at most two determines equality on every word. Both runs matched every output on every test. Paired transitions were used only for validation.
+
+A separate algebra test
+
+On four ring sizes, both time signs and both orders of presentation, 16 further tests started with exact polynomial checks. All 371,076 validation inputs agreed. These runs test the inverse algebra separately from statistical estimation.
+
+§ 44   V WITHOUT A MAP   /   An absolute drift is invisible at every age
+
+What if the stationary witnesses also travel? Write $D$ for a common spatial translation by one place of every bit, and consider the larger family $U_v=D^v U$ for integer $v$. Use the homogeneous law on a ring or the infinite line.
+
+26. Identical evidence, different motion. Even the complete set of single-date probability laws at all signed dates cannot distinguish any two values of the common drift.
+
+Proof. Translation commutes with the update, so
+
+    U_v^t=D^{vt}U^t .
+
+The reference law and all its time images are translation invariant. Thus every separate observation law is unchanged. Yet a toggle of a single stationary-bit input reappears on the witness at displacement $v$ after one update. The causal responses differ. These are reversible maps. For an ensemble-preserving reversing involution combine the original pair exchange with a spatial reflection that also interchanges $A_1,C_2$ and $A_2,C_1$. The reflection commutes with $U$ and inverts translation. □
+
+What survives
+
+In the frame moving with the witnesses the recovered rule is exact. All relative speeds, check overlaps, entropy increments and age comparisons remain the same. A controlled intervention with paired readings could distinguish the drift. Unpaired distributions cannot.
+
+A possible convention
+
+In the inferred ring metric let $d(v)$ be the distance of a translation from zero. If one charges every carried bit its traveled distance, the total per site is
+
+    2d(v+1)+2d(v-1)+d(v)\ge 4+d(v).
+
+This uses the triangle inequality and $N\ge5$. The zero drift uniquely minimizes this cost modulo the cycle. That gives a reproducible frame if the cost is desired. It is an additional selection criterion, not evidence about absolute motion.
+
+§ 45   VI SCOPE   /   What survives for a Hamiltonian?
+
+A reversible discrete rule still supplies a tick. The continuous-time counterpart in Causal.md starts from finite local quantum factors and the generator of the evolution. Split the Hamiltonian into terms $H_A$ with exact traceless support $A$, discarding the scalar. Set $\hbar=1$. Let $g_A$ bound the sum of absolute coefficients in a product decomposition into Hermitian contractions.
+
+One constraint on all improved readers
+
+Let $S$ be a source. For disjoint territories $T_a$ let $G_a$ be the positive improvement of their success probabilities over the best initial measurement on the entire complement of $S$. Set
+
+    M_{ij}=2\!\!\sum_{A\ni i,j,\ |A|\ge2}g_A,\qquad
+    \kappa_\ell=\max_i\sum_j M_{ij}e^{\ell_{ij}} .
+
+Charge each link any nonnegative symmetric length $\ell_{ij}$ with zero diagonal. Let $d_\ell$ be shortest cost. A commutator expansion gives
+
+    \sum_a G_a e^{d_\ell(S,T_a)}
+    \le |S|\exp\left(\int_0^\tau\kappa_\ell(s)\,\mathrm ds\right).
+
+The supplement proves the estimate by counting interaction walks with a common exponential weight. It also proves a capacity bound across moving separations using their integrated coupling and transferred systems.
+
+What this adds
+
+The generator constrains a family of causal distances without a chosen lattice spacing. A growing disjoint audience must fit inside the capacity for propagation. The audience and strengths control the resulting range. This analysis neither implements the five-bit rule with a static Hamiltonian nor forces an absolute velocity shared by all interactions.
+
+§ 46   VI SCOPE   /   Where the implication stops
+
+A continuing channel
+
+The capacity bound survives switching routes. A fixed carrier is unnecessary for single losses. Theorem 12 leaves necessity for robust random-loss service open.
+
+A causal geometry
+
+A minimal influence graph is forced relative to addressable parts and a step. Its shape, dimension and sparsity remain free. In the five-bit family the reader can recover the relative transport and outward time convention from unpaired observations. The interaction still possesses its own architecture. Identification of that architecture and spontaneous construction of it are distinct questions.
+
+A common arrow
+
+The date test needs a common reference law. The entropy increment is positive in wide territories of the five-bit model. Two populations centered at different dates can still have opposing arrows. Connecting their graphs by exchanging unrelated spectator registers leaves the disagreement intact.
+
+Why a boundary condition remains
+
+A uniform law is invariant under every permutation of a finite state space. Every date then has identical statistics. With a time-reversal invariant preparation and involution $T$, the two images at opposite dates are related by $T$. No reversal-invariant event favors one sign. A nonuniform resource supplies the contrast for dating. Full support rules out a guaranteed blank. It does not eliminate a low-entropy relation.
+
+The common direction recovered here is the direction in which existing records become available to more independent tests. Its origin remains open.
+
+§ 47   VI SCOPE   /   Relation to the preceding work
+
+What changed
+
+The earlier repair-clock construction tracked directed streams. Part I drops them from the necessity argument. Part II gives a model in which every sublinearly narrow follower fails. Part III recovers an unknown contact graph from parity checks. Parts IV and V use one separate, stronger model to tolerate simultaneous losses and recover the actual outward rule from two statistical ensembles.
+
+The moving-observer problem in How an Observer Travels motivates the distinction between a follower's territory and the full evidence. The surface construction in How One Vacancy Builds a Surface motivates asking which map can be recovered from service. This manuscript is a standalone continuation. It does not depend on their proofs.
+
+Relevant mathematical background
+
+Gütschow, Uphoff, Werner and Zimborás, Time Asymptotics and Entanglement Generation of Clifford Quantum Cellular Automata. Their classification distinguishes periodic, glider and fractal behavior. The Laurent-polynomial dynamics has precedents. The claims here concern explicit classical evidence tests, inverse problems and rates.
+
+Lieb and Robinson, The finite group velocity of quantum spin systems (1972). The continuous estimate uses the commutator-propagation method. Ryabko, Applications of Universal Source Coding to Statistical Analysis of Time Series, gives background for the stationary-source test.
+
+Proof and replay status
+
+The companion file Carry.lean has 31 theorem declarations concerning local gates, alignment, the polynomial invariant, a cycle calculation and sparse uniqueness. They do not formalize the main probability estimates or the two-batch theorem. No priority claim is made.

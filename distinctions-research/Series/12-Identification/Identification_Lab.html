@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How many experiments?</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#152f42;background:#f7f8f5}main{max-width:976px;margin:auto;padding:38px 24px 68px}h1,h2{font:normal 42px/1.12 Georgia,serif;margin:12px 0}h2{font-size:28px}h3{margin:0 0 4px;font-size:16px}p{max-width:770px;margin:10px 0}section{border-top:1px solid #bbc9c9;margin-top:28px;padding-top:21px}small,.tag{color:#006659;font-weight:700;letter-spacing:.09em;font-size:12px}.ctrl,.figs,.test{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0}label{display:block;font-weight:600}output{float:right;font-variant-numeric:tabular-nums;color:#006659}input{width:100%;accent-color:#006659;margin:12px 0 0}.figs>div,.card{background:white;border:1px solid #d2dcdb;padding:16px;border-radius:9px;min-width:0}.figs b{display:block;font-size:clamp(19px,2.4vw,26px);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;color:#006659}.figs span,.note{font-size:14px;color:#48606d}#plot{width:100%;display:block;max-height:300px}#result{background:#e1f1ed;color:#0d544f;padding:12px 16px;border-radius:5px}.test{grid-template-columns:1fr 1.1fr;align-items:center}button{padding:8px 13px;margin:4px 5px 4px 0;background:white;border:1px solid #94aaa9;color:#0b5854;cursor:pointer;border-radius:5px;font-size:14px}button:hover{background:#e1f1ed}.cost{background:#006659;height:10px;border-radius:4px;margin:7px 0 16px}.alt{background:#b14b26}#detail{min-height:72px}#costs b{float:right}.axis{font:13px system-ui;fill:#47616e}.num{font:bold 14px system-ui;fill:#173349}summary{cursor:pointer;font-weight:bold;color:#006659}details{margin-top:20px}@media(max-width:670px){.ctrl,.test{grid-template-columns:1fr}.figs{grid-template-columns:1fr;gap:6px}.figs>div{padding:10px}.figs b{font-size:22px}.ctrl{gap:8px}main{padding:20px 15px}h1{font-size:34px}}
+</style></head>
+<body><main>
+<div class="tag">DISTINCTIONS &nbsp; / &nbsp; IDENTIFICATION LAB</div>
+<h1>How many experiments?</h1>
+<p>Each of <i>m</i> names selects a row in a hidden table of <i>K</i> binary columns. A query returns the optimal public cost of a mixture. The goal is to determine every future price. A round lets you run many queries together, then use the replies to choose the next round.</p>
+<div class="ctrl">
+<label>Names, m <output id="nm"></output><input id="m" type="range" min="12" max="500" value="100"></label>
+<label>Columns, K <output id="nk"></output><input id="k" type="range" min="2" max="16" value="8"></label>
+<label>Rounds, r <output id="nr"></output><input id="r" type="range" min="1" max="8" value="2"></label>
+</div>
+<div class="figs"><div>Fixed panel <b id="panel"></b><span>necessary tests, rounded up</span></div>
+<div>Fully adaptive <b id="adapt"></b><span id="roundinfo"></span></div>
+<div>Order cap <b id="cap"></b><span>maximum names per test</span></div></div>
+<div class="card">
+<h3>How the growth exponent changes</h3>
+<p id="result" aria-live="polite"></p>
+<svg id="plot" role="img" aria-label="Exponent versus number of rounds"></svg>
+<div class="note">Each point gives the exponent α in Θ(m<sup>α</sup>) at fixed K and bounded order. The constants may depend on K and r. The two counts above are finite bounds at the endpoints of the chart.</div>
+</div>
+<details><summary>Show the formulas and assumptions</summary>
+<p>For deterministic identification, write d = 1 + floor(log₂ K). The minimum universal order t is d rounded up to even. The fixed panel needs at least choose(m,d) / choose(t,d) tests. Adaptive identification uses at most K(m−1) tests in at most K rounds.</p>
+<p>For r &lt; K choose the largest integer h with (r+1)2<sup>h−2</sup> ≤ K. Set v = 2<sup>r−1</sup>. The exponent is vh / (1+(v−1)h). For r ≥ K it equals one. The upper procedures tolerate less than a quarter bit of error per instance. The lower bounds allow exact replies.</p>
+</details>
+<section><small>A FOUR-NAME EXPERIMENT</small><h2>A price difference that needs every name</h2>
+<p>The two tables each contain four columns. On the four rows, one table has all even-parity sign patterns up to reversal. The other has all odd-parity patterns. Change how often each name occurs or remove one from the mixture.</p>
+<div class="test"><div id="weights"></div><div class="card" id="costs">
+<div>Even table <b id="pc"></b></div><div class="cost" id="pb"></div>
+<div>Odd table <b id="oc"></b></div><div class="cost alt" id="ob"></div>
+<div id="detail" aria-live="polite"></div></div></div>
+<button onclick="setW([1,1,1,1])">Equal weights</button><button onclick="setW([1,1,1,0])">Remove a name</button><button onclick="setW([4,1,1,1])">Make one name dominant</button>
+<p class="note">Prices are bits per instance across all four blocks. Bars show savings relative to 12 bits on a 0–2 bit scale. The two tables agree on every three-name test. Full support is necessary, and a badly unbalanced test can still miss the difference.</p>
+</section></main>
+<script>
+const el=id=>document.getElementById(id), fmt=n=>n.toLocaleString('en-US');
+function choose(n,d){let c=1;for(let i=1;i<=d;i++)c=c*(n-i+1)/i;return Math.round(c)}
+function exponent(k,r){if(r>=k)return [1,1];let h=2;while((r+1)*2**(h-1)<=k)h++;let v=2**(r-1);return [v*h,1+(v-1)*h]}
+function update(){
+ let m=+el('m').value,k=+el('k').value;el('r').max=k;let r=+el('r').value,d=1+Math.floor(Math.log2(k)),t=d+d%2;
+ for(let i of ['m','k','r'])el('n'+i).value=el(i).value;
+ el('panel').textContent='≥ '+fmt(Math.ceil(choose(m,d)/choose(t,d)));el('adapt').textContent='≤ '+fmt(k*(m-1));el('cap').textContent=t;
+ el('roundinfo').textContent='sufficient in at most '+k+' rounds';
+ let [a,b]=exponent(k,r);el('result').textContent='With '+r+' round'+(r==1?'':'s')+', the optimal exponent is '+(b==1?a:a+'/'+b+' ≈ '+(a/b).toFixed(4))+(a==b?'. Linear query count is attainable.':'.');
+ let w=Math.max(244,el('plot').getBoundingClientRect().width),x=i=>35+(w-65)*(i-1)/(k-1),y=v=>197-(v-1)*162/(d-1);
+ el('plot').setAttribute('viewBox','0 0 '+w+' 247');
+ let s='',pts=[];for(let j=1;j<=d;j++)s+='<path stroke="#d7e2e1" d="M 32 '+y(j)+' H '+(w-15)+'"/><text x="12" y="'+(y(j)+4)+'" class="axis">'+j+'</text>';
+ for(let i=1;i<=k;i++){let [p,q]=exponent(k,i);pts.push(x(i)+','+y(p/q))}
+ s+='<polyline fill="none" stroke="#006659" stroke-width="2.3" points="'+pts.join(' ')+'"/>';
+ for(let i=1;i<=k;i++){let [p,q]=exponent(k,i);s+='<circle cx="'+x(i)+'" cy="'+y(p/q)+'" r="'+(i==r?6:3.8)+'" fill="'+(i==r?'#b14b26':'#006659')+'"/>';
+ if(w>k*29||i==1||i==k||i==r)s+='<text x="'+x(i)+'" y="217" text-anchor="middle" class="axis">'+i+'</text>'}
+ s+='<text text-anchor="middle" x="'+(w/2)+'" y="241" class="axis">Rounds</text><text text-anchor="middle" x="'+x(r)+'" y="'+(y(a/b)-13)+'" class="num">'+(a/b).toFixed(3)+'</text>';el('plot').innerHTML=s}
+for(let i=0;i<4;i++)el('weights').insertAdjacentHTML('beforeend','<label>Name '+('ABCD'[i])+'<output id="o'+i+'"></output><input id="w'+i+'" type="range" min="0" max="8" value="1"></label>');
+function setW(ws){ws.forEach((x,i)=>el('w'+i).value=x);measure()}
+function measure(){let ws=Array.from({length:4},(_,i)=>+el('w'+i).value),n=ws.reduce((a,b)=>a+b),cost=[0,0];
+ ws.forEach((x,i)=>el('o'+i).value=x);
+ for(let j=0;j<8;j++){let a=0,b=0;for(let i=0;i<3;i++)if(j>>i&1){a+=ws[i+1];b++}cost[b%2]+=3*n-Math.min(a,n-a)}
+ for(let i=0;i<2;i++){let c=i?'o':'p';el(c+'c').textContent=n?(cost[i]/n).toFixed(3):'—';el(c+'b').style.width=(n?50*(12-cost[i]/n):0)+'%'}
+ el('detail').textContent=n?('Gap of '+(Math.abs(cost[0]-cost[1])/n).toFixed(3)+' bits per instance. '+(cost[0]===cost[1]?'These prices coincide.':'This workload distinguishes the tables.')):'Add at least one instance.'}
+document.querySelectorAll('input').forEach(z=>z.oninput=z.id.startsWith('w')?measure:update);window.onresize=update;update();measure();
+</script></body></html>

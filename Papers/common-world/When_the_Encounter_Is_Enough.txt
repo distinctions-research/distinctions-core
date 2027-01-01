@@ -1,0 +1,625 @@
+When the Encounter Is Enough
+Common World · MLXI–MLXXX   /   Research draft
+Source paper   When_the_Encounter_Is_Enough.pdf
+
+§ 1   MLXI / THE RESULT   /   The last encounter can do the work
+
+A busy file carries two kinds of records. Each record owes its earlier answer to whoever asks again. The encounters that preserve those answers can assemble a collective decision, recognize the contact at which it becomes usable and send two occupied payloads along the paths selected by that decision.
+
+Here is one version. Use a binary word for the two kinds. Require that no internal run of identical kinds be longer than two. The two outer runs can have any length. Exchange neighboring unlike records whenever the new word also respects this duty. Either direction is available.
+
+An encounter can recognize that it just completed a global separation by inspecting at most two more records on each side. A third is enough to check the legality of the move. No participant needs a census, a counter, a scheduled question or a comparison with an empty register.
+
+The collective answer is already at that very interface. A local reversible switch routes arbitrary payloads, including coherent inputs. Reversing the contact undoes the switch. A second model implements scattering in which the outgoing records depart and keep the result.
+
+There is a price. The information needed to tell a completed task from one still in progress must exist somewhere. We locate it in constraints on the orders, in the separation of approaching trajectories, or in a working relation available at launch. We quantify how much each buys.
+
+§ 2   MLXI / READING GUIDE   /   Four different demands on arrival
+
+Pages | What to look for
+
+3–10 | An arbitrary-order mechanism. Old comparisons force the update. A local pattern certifies completion. The switch acts on existing work.
+
+11–12 | A fully occupied coherent line can carry out an exact collective gate even if a premature use would be unsafe.
+
+13–19 | One stationary receiver. Remove destructive interference, keep the old payloads and attain an optimal fraction of time in completed service.
+
+20–21 | Why no device starting from every possible state can guarantee its first use at an assigned late date.
+
+22–29 | A reversible scattering realization. Sharp detection radius for comparable gaps and the failure law for disordered traffic.
+
+30 onward | Further physical constructions, branch connections, controls, reproducibility and unresolved assumptions.
+
+Read the guarantees separately
+
+Safety asks whether an action can be wrong whenever it occurs. Delivery asks whether it will occur. Availability asks whether its result can be used on a later visit. First use refers to an actual event history. A unitary state with amplitude on a completed branch has no unique record of its first crossing.
+
+The same comparison rule appears throughout. The laws governing when contacts occur differ. No construction here combines all of their advantages.
+
+§ 3   MLXII / MATERIAL   /   The earlier question fixes the encounter
+
+There are $M$ carriers and $M+1$ occupied binary displays $s_0,\ldots,s_M$. Carrier $j$ answers a question about the two displays it separates,
+
+    d_j=s_{j-1}⊕ s_j .
+
+Take the $s_j$ arbitrary, with no preparation of a reference zero. Two carriers trade places. The values $L,C,R$ are their left, middle and right displays. Only the middle one can change. The carriers must retain their own answers after they exchange.
+
+The left answer after the contact has to equal the old right answer. This says $L⊕ C'=C⊕ R$. The other answer then follows as well. Thus
+
+    \boxed{C'=L⊕ C⊕ R.}
+
+The change is its own inverse. The display flips exactly when the two incoming answers differ. Every future comparison between transported answers survives. In sign notation this is the three-sign product from When the Evidence Goes to Work, pp. 3–5. We use that derivation as a dependency.
+
+What information survives?
+
+The pair consisting of $s_0$ and the ordered list of $d$ values specifies every display. For a given order the presentation is a bijection. If two classes trade only across classes, the internal order of each class is invariant. Its answers are a quantum register in that ordered list. This is a proof coordinate. A contact reads just its three displays.
+
+Arbitrary payloads may accompany the carriers. They follow their respective carriers until an authorized change of destination.
+
+§ 4   MLXII / COLLECTIVE USE   /   A question that arrives at its own switch
+
+Write the two classes as 0 and 1. A job asks which route to take according to
+
+    b_0=s_0⊕\bigoplus_{\text{class }0}d_j .
+
+It also makes sense to ask the analogous question $b_1$ for the other order. These answers stay fixed as long as the exchanges preserve the carried contrasts and the outer displays. They can initially depend on the entire file.
+
+If all zeros precede all ones and there are $r$ zeros, telescoping gives $b_0=s_r$. In the reverse order $b_1$ appears at its interface. A local switch can read the required bit directly. It never runs the full-file calculation.
+
+A concrete operation
+
+Let $F$ interchange the two occupied payloads at the interface. On entry into a completed order perform $F^{s_r}$ after the usual exchange. On departure undo it before the exchange. If both conditions hold, apply both in the specified order. In a long file each completed order has only one adjacent unlike pair.
+
+The two payloads can be unknown, entangled or equal. In the last case the action may be invisible on that input. Testing arbitrary inputs distinguishes the two possible operations. The old contrasts and the payload information are preserved, including the possibility of reversal.
+
+For an alternating word of even length beginning with 1, the class-0 question uses $s_0$ and every disjoint pair $(s_1,s_2),(s_3,s_4),\ldots$. Changing any one initial display reverses the eventual choice.
+
+§ 5   MLXIII / GEOMETRY   /   Where an order comes from
+
+How much spatial structure was supplied? Begin more generally with a collection of binary displays and required pair comparisons. Represent a comparison by an edge between its two displays. We assume a simple graph. A contact exchanges two of the comparisons sharing a display by changing that display alone. Every other comparison must keep its answer.
+
+A nontrivial exchange has to flip the common display. This flips every incident comparison. Thus it is possible exactly at a vertex of degree two when the incident answers differ. At such a vertex the rule on page 3 suffices. At an equality the exchange of identities can be silent on the two answers.
+
+Consequently the connected sets of comparison edges along which these nontrivial single-display exchanges are possible form paths or cycles. In the graph whose vertices are comparison edges, each has at most one continuation through either end. A junction with more incident duties blocks the transfer. The component can end at a busy junction.
+
+The stronger rule matters
+
+For simultaneous flips on an arbitrary set of displays $S$, the changed comparisons are precisely its cut. Two answers can be exchanged with all others fixed by this method exactly when their two edges form such a cut and their answers differ. This permits additional arrangements. Multi-display edits change the conclusion.
+
+We derive the order available to the specified operations from which comparisons have to survive. We still supply pairwise access, the one-display edit restriction, and an open component for the following construction. A cycle has no intrinsic first carrier. The class labels and the routing duty are further physical inputs.
+
+§ 6   MLXIII / INHERITANCE   /   Recognizing a completed order
+
+Use an open word $w$ with both kinds present. A run is a maximal stretch of identical kinds. Require a finite service distance in the following sense. Every stretch bracketed by opposite work must fit in $h$ positions. A run touching a physical end is exempt. This condition is a restriction on the traffic. It is independent of every display value.
+
+Theorem 1 The encounter is a certificate
+
+For a legal word and a chosen 01 boundary, inspect up to $h$ other positions left of the 0 and $h$ right of the 1, stopping at a real end. If the left group consists only of zeros and the right group only of ones, the entire word is sorted.
+
+Indeed, a hidden 1 on the left would enclose at least $h+1$ zeros between ones. The corresponding hidden 0 on the right is excluded by the same argument. Necessity is immediate. The other orientation works by exchanging names.
+
+The radius is sharp in this rank-only model. With $k<h$ other positions on each side, the boundary in $1 0^{k+1}1^{k+1}$ has the same visible neighborhood as one inside a longer sorted file, with no end visible in either test. The extra 1 invalidates the decision. Arbitrary local displays can be matched too.
+
+A proposed swap can change the legality of a run touching an exchanged site. To detect an illegal interior run of length at least $h+1$, one needs both bracketing symbols. A newly overlong run extends an existing legal interior run or is cut from an exterior run. The next page checks which cases actually arise.
+
+§ 7   MLXIV / PROGRESS   /   The exchanges cannot strand the work
+
+Swapping $10$ into $01$ can extend the 0 run immediately to its left or the 1 run immediately to its right. An old exterior run on the far side that is shortened still touches its end. New long runs produced by extension either remain exterior or grow from length exactly $h$ to $h+1$. Both bracketing symbols then fit within $h+1$ other positions per side. The reverse test is identical.
+
+Theorem 2 Existence for every order
+
+For $h\ge2$ every unsorted legal word has a legal $10\to01$ move. Choose any descent. If blocked on the left, the 1 there was a singleton preceded by a full internal run of $h$ zeros. Consider the descent immediately before those zeros. It cannot be blocked on its right since at least two zeros follow its 1. If blocked on its left, continue strictly left. The finite word ends this search. A right block at the original choice is handled symmetrically.
+
+Every such move decreases the number of out-of-order pairs by one. The argument repeats until the sorted word appears. With both moves allowed, every two legal words of the same counts are connected through the sorted one. At $h=1$ the word 1010 already jams for forward work.
+
+There is no sort command in the symmetric version. Its transitions are both directions of every legal edge. Whatever order they occur in, a recognized completion is correct. Independent positive rates on those edges in a finite file make visits to both complete orders almost sure, repeatedly. With no condition at all on which enabled transitions occur, progress cannot be guaranteed.
+
+§ 8   MLXIV / CONCURRENT USE   /   Why earlier jobs survive every order
+
+Use coordinates consisting of the left display, the inherited contrasts in order within their kinds, and the payloads in those same orders. Fixing a word $w$ specifies a reversible map $J_w$ from these data to their physical presentation. Include in $J_w$ the requested switch only at completed words. The transition from $w$ to $w'$ is exactly
+
+    J_{w'}J_w^\dagger .
+
+To implement it, undo any exposed switch at departure, exchange the rows, change the middle display by page 3 and perform any newly enabled switch. All tests on the order are local. The product along any path telescopes. In particular a reversal cancels all of its earlier actions unless another customer has intervened.
+
+What is actually being delivered?
+
+A stopped presentation at the interface has the right payload on the chosen side. Immediate reversal will take it back. To let a customer use it, allow a further reversible operation on the available data there. On departure the inverse switch now carries back the changed result. In decoded coordinates such an operation $B$ becomes $J_w^\dagger B J_w$. Its consequences must be included in later jobs.
+
+For example, a local customer flips an occupied target by the left exposed payload bit. Running the switch backward restores both source bits. The target retains the XOR of its old value with the selected source. For a fixed job order the entire action is coherent, including on entangled old inputs. This operation is an additional physical coupling.
+
+Every reversible move preserves the earlier information. If a raw display must stay constant on its original support, its use as a changing display would violate that stronger duty.
+
+§ 9   MLXV / COST   /   How long until the answer is ready?
+
+Choose classes with $m$ of each kind, internal cap two and unit rate on each allowed exchange. Let $d$ count legal words. The opposite completed words are $A,B$. Write $H$ for the mean first passage time from $A$ to $B$. The two directions have identical means by reversal of the word.
+
+$m$ | $d$ | Forward moves | $H$ | $2H/d$
+
+2 | 6 | 4 | 9.00 | 3.000
+
+3 | 16 | 9 | 38.67 | 4.833
+
+4 | 42 | 16 | 124.73 | 5.940
+
+5 | 108 | 25 | 353.21 | 6.541
+
+6 | 278 | 36 | 947.92 | 6.819
+
+7 | 714 | 49 | 2479.37 | 6.945
+
+8 | 1836 | 64 | 6423.31 | 6.997
+
+For the graph Laplacian $\mathcal L$, the hit times $u$ to $B$ solve $\mathcal Lu=\mathbf1-d e_B$, with $u_B=0$, by first-step conditioning and zero column sums. Subtract the analogous equation targeting $A$. The voltage difference gives $2H=d R_{AB}$ with unit edge resistances. Each end has one edge, so $R_{AB}\ge2$ for $m\ge2$. A forward path gives $R_{AB}\le m^2$.
+
+Concatenating arbitrary blocks 01 and 10 gives $d\ge 2^m$. Hence even with fixed local memory the symmetric wait can be exponential. The balancing constraint also costs preparation. At fixed $h$ a uniformly random unrestricted file avoids each disjoint forbidden block $10^{h+1}1$ with probability $1-2^{-(h+3)}$. Legality is exponentially rare in that ensemble.
+
+§ 10   MLXV / THE OLD FILE   /   Implement it on already occupied packets
+
+Use the exact old construction from W497, pp. 4–10. In a centered five-report packet let the outer work bits be $l,r$. Preserve their witness $l⊕ r$ and use $n=l$ as a movable coordinate. A simultaneous outer flip $D$ changes $n$ while preserving the inner checks and the earlier parity. At the fourth packet in each selected ten-packet block, the permitted old front $W$ exchanges offsets 1 and 2 with neighboring offsets 1 and 2. Otherwise it is idle.
+
+Present the old work through $W^n$. Changing $n$ now requires $DW$. Both operations commute, and the actual adjacent permission on the useful motif changes with $n$. The arbitrary old value is recovered by the inverse presentation. Earlier compensated requests act on the other decoded coordinates. As before, raw calls that inspect the absolute outside bit need explicit treatment.
+
+Allocate $3M+1$ of these coordinates for the $M+1$ displays, $M$ kinds and $M$ payload bits. Each contact uses the local changes of pages 6–8. There is no all-zero array. We are using the existing freedom of a sufficiently large old file, with a specified grouping.
+
+Physical replay
+
+A four-carrier test on 130 five-report packets exercised 18 forward contacts and 51 actual old front changes. Both final choices occurred three times. Every decoded old state, exposed approval and full inverse passed. A separate 512-input test covered both orders of the independent middle moves between 1100 and 0011. The replay also enumerated 82,668 local candidate swaps on legal words through length 12 for $h=2,3,4$.
+
+These examples check the implementation. The coordinate proof supplies the general preservation claim.
+
+§ 11   MLXVI / A COHERENT CONTROL   /   A perfect operation without a ready test
+
+First remove the traffic labels altogether. Use $M=2m$ contrasts with arbitrary displays $s_0,\ldots,s_M$. Change the middle display of each triple exactly when the two outer ones disagree, coherently and simultaneously. At $j=m$ also apply a customer involution $F$ whenever the middle display changes. The Hamiltonian terms are
+
+    g_j \ind_{s_{j-1}\ne s_{j+1}} X_j F^{\ind_{j=m}}, \qquad g_j=\frac{\sqrt{j(M-j)}}m, 1\le j<M .
+
+The outer displays are never changed. Take $F$ to exchange two arbitrary payloads. Conjugating the uncoupled motion by $F^{s_m}$ gives exactly this switch. Thus what matters is the net change of $s_m$.
+
+In contrast coordinates this is the bounded mirror of W497. With $N=M-1$ let $T=\pi m/2$. The one-body line is the permutation-symmetric part of $N$ independent flips of strength $1/m$. Counting ways to increase the weight by one gives the stated coefficients. At $T$ each flip complements its bit with phase $-i$, so the line reflects with phase $(-i)^N$.
+
+With $k$ occupied contrasts the ordered exterior product has the same adjacent hopping matrix. A legal hop passes no other occupation. Reflection reverses the $k$ occupied slots, introducing $(-1)^{k(k-1)/2}$. This proves the many-body formula used next.
+
+§ 12   MLXVI / ENDPOINTS   /   Two distant answers route a local customer
+
+Set $p=s_0⊕ s_M$. This equals the parity of $k$. Since $N$ is odd, increasing $k$ by two leaves the total phase invariant,
+
+    (-i)^{Nk}(-1)^{k(k-1)/2}=(-i)^{Np}.
+
+Summing the reflected contrasts from the left boundary gives
+
+    s'_j=s_{M-j}⊕ p,\qquad 0\le j\le M .
+
+Thus at $T$ the middle display flips by $p$ and the customer sees $F^p$. All input amplitudes survive with the declared endpoint phase. No interior bits or customer payloads had to start clear. Four passages restore the whole state.
+
+An important failure
+
+Six contrasts, both endpoints equal, and a single 1 at display 2 give a probability about $0.199721$ of the exchanged customer branch at $T/10$ for distinguishable payloads. At $T$ the exchange has canceled completely. The physical question of whether the switch ever acted prematurely is more demanding still. In uninterrupted coherent motion no sequence of earlier outcomes has been defined.
+
+The replay verifies 2,720 input columns, including the two customer bits, on even lines through eight contrasts. It tests the two eigensectors of the switch independently. The speed profile and coherent partial exchanges are inputs here. This example gives a particularly economical remote gate. A client that must be safe whenever a switch occurs needs the next construction.
+
+§ 13   MLXVII / ONE RECEIVER   /   Let the work open its own channel
+
+Return to the $h=2$ order graph on $d$ words, with a fixed count of each kind. For definiteness allow the 01 completion $B$ to serve a request. It is recognized on the only unlike pair of the completed word. The other orientation can run an analogous service. Selecting one duty here is a choice of task.
+
+Let $H$ be the real adjacency matrix with unit coefficients. In the physical file its entries carry exactly the earlier comparison update and ordinary payload transport. In the coordinates of page 8, before exposing any terminal switch, this is $H\otimes I$. Let $P=|B\rangle\langle B|$. The projector is written globally in the proof. Its test is the sum of the mutually exclusive local tests of page 6 over candidate interfaces.
+
+Give every certified contact a channel of strength $\kappa>0$ applying the local route $G$, conditional on the present middle bit. For an actual recorded first use with jump operator $\sqrt\kappa P\otimes G$, the surviving order state obeys
+
+    \dot\rho=-i[H,\rho]-\tfrac{\kappa}{2}\{P,\rho\}.
+
+The first-use density is $\kappa\Tr(P\rho)$. The jump and any subsequent customer activity occur only in the correct order. A reservoir or register carrying the event is charged in this version. The same stationary channel can remain active. A second request is a second event.
+
+Safety does not imply delivery
+
+The part of a pure input orthogonal to the span of $B,HB,H^2B,\ldots$ never reaches this channel. Every other component eventually fires. To see this, any nondecaying eigenvector of $-iH-\kappa P/2$ has zero overlap with $B$ by its real part. It must then be an eigenvector of $H$ in the invisible subspace. The orthogonal complement has only decaying modes.
+
+§ 14   MLXVII / AN EXACT COUNTEREXAMPLE   /   The missing fraction is rational
+
+Take four of each kind, with the 42 legal orders of page 9. Start at the opposite completed word $A$. A unit-amplitude coherent interaction along every eligible edge leaves exactly
+
+    \boxed{\mathbb{P}(\text{no use ever})=\frac{54}{1483}}
+
+for every positive $\kappa$. The 42-dimensional calculation can be checked entirely with integers and fractions.
+
+Let $K$ project onto $\ker H$. Put $v=KA-KB\langle B,KA\rangle/\langle B,KB\rangle$, writing the letters for basis vectors. Then $Hv=0$ and $v$ is invisible to $B$. With $C=[B,HB,\ldots,H^{41}B]$, exact elimination gives
+
+    \begin{array}{c|c} \operatorname{rank} C &25\\ \operatorname{rank}[C,A]&26\\ \operatorname{rank}[C,A-v]&25\\ \langle A,v\rangle=\|v\|^2&54/1483 . \end{array}
+
+So $v$ accounts for all of the lost component. The program constructs the words rather than trusting a supplied matrix.
+
+Changing the generator to adjacency minus degree already removes the obstruction for this launch on these 42 states. Its receiving span has dimension 26 and contains $A$. This single calculation gives no general all-input guarantee. The next two arguments do.
+
+§ 15   MLXVIII / RESTORING DELIVERY   /   Disturb the order alone
+
+An independent local phase reversal $Z_j$ of the kind at each position, at rate $\gamma>0$, adds
+
+    \gamma\sum_j(Z_j\rho Z_j-\rho)
+
+to the survival equation. This open coupling touches the order only. All logical data in the carried frame are spectators until use. Coherences between different order words are affected.
+
+A surviving eigenoperator with zero real decay would have to commute with every $Z_j$ and have zero row and column at the receiver. Indeed, its real Hilbert--Schmidt pairing with the generator is the negative sum of $\gamma\|[Z_j,\rho]\|_2^2/2$ and $\kappa(\|P\rho\|_2^2+\|\rho P\|_2^2)/2$. It would therefore be diagonal. Its off-diagonal equation requires equality across every edge of the connected order graph. Vanishing at $B$ forces zero. Thus every input eventually acts.
+
+$\gamma$ | .001 | .01 | .1 | 1 | 5
+
+Mean time | 91.66 | 65.25 | 92.69 | 307.46 | 1300.91
+
+These are linear solves for four of each kind from $A$ at $\kappa=1$. The mean without the phase mechanism is infinite for that launch. From $B$ the mean is exactly $d/\kappa$ whenever decay is complete. The surviving generator applied to $I$ gives $-\kappa P$, so the integrated state from $P$ is $I/\kappa$.
+
+The nonmonotone times matter. An added rate cannot be assumed harmless. In particular the undamaged work must be defined in the carried frame. Any promise to preserve phases of the order itself would rule out this cure.
+
+§ 16   MLXVIII / STATIC ALTERNATIVE   /   Remove the continuing disturbance
+
+Theorem 3 Arbitrarily small fixed imperfections suffice
+
+On any finite connected graph of distinct binary words with positive edge amplitudes, add diagonal energy $\sum_j v_j w_j$ at word $w$. Outside a zero set of choices of the local fields, any designated word $B$ generates the full space by powers of the resulting Hamiltonian. The allowed field interval can be arbitrarily small and open.
+
+Proof. The determinant of the receiving matrix $C$ on page 14 is a polynomial in the fields. To prove it is nonzero somewhere, first fix diagonal energies $E_w=v\cdot w$ all distinct and multiply the edges by $t$. Near $t=0$ each eigenvalue and corresponding eigenvector continue from a single word $u$ by the implicit function theorem. Normalize its $u$ coordinate to one.
+
+At $B$ the first possible term has order $t^r$ where $r$ is graph distance from $u$. Its coefficient is the sum over shortest paths of the product of edge amplitudes divided by $\prod_{x\ne u}(E_u-E_x)$ along that path. This follows recursively from the eigenvector equation. It is a nonzero rational function. For this $u$, choose $v_j$ positive on its ones and negative on its zeros, with small generic variations. Then $E_u$ is uniquely largest and every term is positive.
+
+Avoid all finitely many zero sets at once. At small positive $t$ the spectrum is simple and every eigenvector has nonzero $B$ component. The Vandermonde determinant proves cyclicity. Rescaling by $1/t$ supplies one witness for the polynomial with the original edges. A nonzero polynomial cannot vanish on an open set and has Lebesgue-null zeros.
+
+The replay checks rank 42 with fields $(1,3,-2,5,-3,2,4,-6)$ scaled by $.01$ and $.0001$. Neither this proof nor the rank test promises rapid use.
+
+§ 17   MLXIX / CLOSED SERVICE   /   Let the answer keep working
+
+We now remove the output bath and the continuing dephasing. Work in one fixed count sector with the static cyclic $H$ of page 16. The device receives a request in the form of a relation. Two occupied $L$-valued records $a,b$ agree. The common value is arbitrary. Use coordinates $a,r=b-a\bmod L$. The request has $r=0$. The original pair can be recovered from $a$ and this duty. This costs $\log_2 L$ bits of excluded alternatives compared with two independent records.
+
+Keep this pair at the prospective interface, or equip all possible interfaces and charge for them. A fixed count sector always finishes in the same place. No computer supplies a date there. Let $J$ be a real symmetric chain on $0,\ldots,L-1$, with simple eigenvalues and no missing link. Consider
+
+    H_{\rm joint}=H\otimes I+\kappa P\otimes J .
+
+The relative position can change only when the current order is certified. Implement a desired gate $G$ on the first transition $0\to1$, and $G^\dagger$ on return. The other transitions leave the payload alone. More generally edge $i\to i+1$ can perform any authorized $G_i$, in the physical presentation at $B$.
+
+Let $V_0=I$ and $V_{i+1}=G_i V_i$ in the carried frame. Conjugate the displayed generator, extended by identity on payloads, by $\sum_i |i\rangle\langle i|\otimes V_i$. The order terms are unchanged in this frame. Every payload change occurs at the actual local interface. Conditional on any $r=i$, the entire payload has undergone $V_i$ on every branch, with its unknown spectators intact. The operation persists as the file moves away.
+
+§ 18   MLXIX / FRACTION OF TIME   /   An exact limit and its attainment
+
+Theorem 4 Uniform availability
+
+For $L\ge2$ there is a bounded static chain $J$ for which the time-averaged probability of each relation value is $1/L$ when launched at zero, for every order state. For the waiting value zero this holds even from every initial joint state. Thus a single gate is in force for a fraction $1-1/L$ in the sense of averaged probability. The result holds for arbitrarily entangled payloads.
+
+Construction. Give $L$ distinct points in $[-1,1]$ equal weight and orthogonalize $1,x,\ldots,x^{L-1}$. Multiplication by $x$ has norm at most one, is symmetric and tridiagonal by orthogonality, and has positive off-diagonals by leading coefficients. Its spectral weights at the first vector are all $1/L$.
+
+Proof. In an eigenstate $j$ of $J$ the order Hamiltonian is $H+\kappa\lambda_j P$. No two such blocks have a common eigenvalue. Each perturbation still has $B$ cyclic, by induction on its powers. For eigenvectors of two blocks at a common energy, subtraction of their matrix elements would force the product of their $B$ amplitudes to vanish.
+
+Time averaging therefore kills every cross term between distinct blocks. On initial relation zero the weight of block $j$ is $1/L$. The probability of any value $i$ averages to $\sum_j|\langle i|j\rangle|^2/L=1/L$, where $j$ labels the eigenvectors. Conversely the waiting projector has restriction $I/L$ inside each block. Conjugation by the payload presentation leaves all relation tests unchanged.
+
+For two successive noncommuting gates the full ordered result is available with averaged probability $1-2/L$. At $r=1$ only the first use has happened in the current presentation.
+
+§ 19   MLXX / CONVERSE   /   What a busy receiver must pay
+
+Let $P_0$ be the waiting subspace of rank $d_0$ inside total dimension $D$. Suppose every state in it is a legal launch. The waiting and completed subspaces must be operationally distinguishable. Consider any finite closed time-independent unitary evolution, including all charged auxiliary systems.
+
+Average the initial state $P_0/d_0$ over time. With $\Pi_\nu$ the distinct energy projections, put $R=\sum_\nu\Pi_\nu P_0\Pi_\nu$. Then
+
+    \overline{\mathbb{P}(\text{waiting})} =\Tr(P_0R)/d_0=\Tr(R^2)/d_0 \ \ge\ d_0/D .
+
+The inequality follows by Cauchy--Schwarz and $\Tr R=d_0$. Some launch must therefore have availability at most $1-d_0/D$. Theorem 4 attains this worst-launch limit for $D=Ld_0$. In particular the missing relation cannot be replaced by two completely independent, fully allocated records with every joint state interpreted as waiting.
+
+The delay is observable
+
+For the maximally mixed waiting input on the order, only one edge of the relative register carries current out of zero. Its order support has rank one. In the undressed picture the evolving density has norm $1/d$. The positive part of the current operator has trace $\kappa |J_{01}|$ on order and relation. Therefore the completed weight by time $t$ is at most $\kappa |J_{01}|t/d$. Its mean over $[0,T]$ is at most $\kappa |J_{01}|T/(2d)$. Unused data tensor through this argument.
+
+This lower bound on the waiting scale can be exponential in file length. A high late availability and prompt response are different requirements.
+
+§ 20   MLXX / PRACTICAL LIMITS   /   What the late fraction buys
+
+$L$ | One gate | Both gates | Simple uniform chain, one gate
+
+2 | 50.00% | 0.00% | 50.00%
+
+3 | 66.67% | 33.33% | 62.50%
+
+5 | 80.00% | 60.00% | 75.00%
+
+8 | 87.50% | 75.00% | 83.33%
+
+16 | 93.75% | 87.50% | 91.18%
+
+The last column follows from summing squares of the endpoint spectral weights $2\sin^2(j\pi/(L+1))/(L+1)$ of the open uniform chain. The sum is $3/[2(L+1)]$. A two-gate operation needs at least three values. The $L=2$ entry for both gates denotes impossibility in this construction.
+
+An interval average need not be close to its limit. For waiting, on an order and relation space of dimension $dL$ with minimum gap $\delta$ between different blocks, the norm error is at most $2\sqrt d/(T\delta)$. Indeed each off-block matrix element of the waiting projection acquires an averaged exponential of size at most $2/(T\delta)$. Its Hilbert--Schmidt norm is $\sqrt d$. The bound applies to any starting time. Small gaps can make it weak.
+
+The gate can be used when the relation reads positive. This requires access to the relative value and to the appropriate carried registers. A time average alone supplies no external observer with an alarm. The service acts inside the joint evolution. The relation can return to waiting. An independently accessible permanent record of each visit would add a new cost.
+
+§ 21   MLXXI / THE HARD WALL   /   An absolute first date is different
+
+Suppose every surviving state of a finite device counts as a fresh start. The device must first act in a prescribed interval $(T,T+w]$, with a well-defined record of whether it already acted. Let $K_t$ be its completely positive, trace-nonincreasing survival semigroup, including every internal memory and feedback variable. Assume continuous autonomous finite-dimensional dynamics.
+
+Theorem 5 Worst-start first use
+
+For $a=T/w>0$ the best possible guarantee is
+
+    \boxed{a^a/(1+a)^{1+a}.}
+
+At equal waiting and window lengths this is one quarter. In discrete encounters the sharp chance of first action exactly at encounter $N>1$ is $(N-1)^{N-1}/N^N$.
+
+Proof. There is a state $\sigma$ with $K_t\sigma=e^{-ct}\sigma$ for $c\ge0$. For sufficiently small $h$, normalization of $K_h$ gives a continuous map on the compact convex set of density operators. Its denominator is uniformly positive by continuity at zero. A fixed point $\sigma_h$ has $K_h\sigma_h=p_h\sigma_h$. Pass to a convergent subsequence as $h\to0$ and use $\lfloor t/h\rfloor$ steps. The finite generator bounds $-\ln(p_h)/h$, giving the claimed exponential limit.
+
+On that state success is $x^a(1-x)$ with $x=e^{-cw}$. Maximizing gives the bound. A memoryless trigger attains it. The discrete proof uses a normalized positive eigenstate of one step, obtained by adding a small strictly positive replacement component and taking its strength to zero. Maximize $p^{N-1}(1-p)$.
+
+A launch defined by an encounter can avoid this test. It excludes possible later states from the meaning of a fresh request.
+
+§ 22   MLXXI / MEMORY   /   The price of retaining the customer
+
+Let $r_t$ distinguishable input labels require their first use on encounter $t$ with their old identities readable at that use. In the finite autonomous instrument model of Dating, the minimum surviving dimension for exact service is
+
+    \boxed{D_{\min}=\sum_{j\ge1}\max_{t\ge j}r_t.}
+
+For joint success at least $p$, $D\ge pD_{\min}$. This bound permits dissipation.
+
+For each remaining delay $j$, choose a largest class with original delay $t\ge j$. Evolve each of its inputs through $t-j$ surviving steps. The resulting subnormalized state has norm at most one. Its effect for firing first after $j$ more steps with the correct old label must have trace at least $p$. All these effects for distinct remaining delays and labels sum to at most identity. Take traces.
+
+For attainment use cycles indexed by $i$ of length $\max\{t:r_t\ge i\}$. A class-$t$ input with index $i$ starts $t$ steps from the marked event of its cycle. At that event its index is available. This uses a specified cyclic law, an encounter count and prepared positions. The labels needing distinction at a common deadline are the indices. If the deadline itself must be independently recovered, include it in the label and change the problem accordingly.
+
+For $r$ unknown labels all due at $N$ the answer is $Nr$. The power to erase memory between uses does not remove the cost of distinguishing the remaining deadlines while keeping the old labels. The companion also derives spectral bounds for mixed launches and a continuous channel construction.
+
+§ 23   MLXXII / SCATTERING   /   Let the two outputs leave
+
+Use the moving boundaries of System Theory on a finite open trajectory, with no reflection during the scattering. There are $m$ rays $x_i+vt$ and $n$ rays $y_j-vt$, with $v>0$ and each list of intercepts increasing. These indices appear only in the proof. Assume distinct crossing times. Each ray carries a payload. The gap displays and comparisons are those of page 3.
+
+Every pair of opposite directions meets once. At any meeting the incoming order is right mover, left mover. Passage exchanges their order, corrects the middle display and keeps both original comparisons. Any two paths of the same direction retain their order. There are $mn$ contacts in the complete scattering, regardless of spacing.
+
+Two distinguished events
+
+The time of the meeting of $i,j$ is $(y_j-x_i)/(2v)$. Its minimum occurs at $i=m,j=1$, its maximum at $i=1,j=n$. The total duration between them is
+
+    \frac{x_m-x_1+y_n-y_1}{2v}.
+
+This is linear in population at bounded spacings. Many contacts occur concurrently in separated neighborhoods. No carrier receives the time, the count or these indices.
+
+A distant history can be identified by a short-range contact under a specific spacing condition. We next derive that condition and show what fails without it. This construction uses physical motion, two persistent velocities and an isolated finite population. Opening and closing are relative to that population. Another population outside it would change the claim.
+
+§ 24   MLXXII / RADIUS   /   How much must a contact inspect?
+
+At an approaching pair inspect $k$ other rays on each side, stopping at a real end. For a closing test require that every inspected ray to the left moves left and every one to the right moves right. For an opening test reverse both requirements. These are tests on the incoming order.
+
+Theorem 6 Sharp worst-case reach
+
+Suppose all gaps within either parallel family lie between $a>0$ and $b$. For $b>a$, the minimum radius for certain recognition on arbitrary sizes and arbitrary occupied displays is
+
+    k=\lceil b/a\rceil
+
+among tests using the instantaneous neighboring directions and freely specified local data. Exclude simultaneous crossings. The detector need only implement the count $k$. It has no length calibration.
+
+If a right mover is further left at the contact, the nearest such one is at distance at most $b$. To hide it, $k$ other left movers would have to fit strictly between it and the meeting. Those left movers and the meeting left mover span at least $ka$. This is impossible. Apply the reflected argument to the other side. Reversing the velocities proves the opening test.
+
+Conversely, if $ka<b$, take a final left mover and place a second-to-last right mover at the meeting with a trailing right mover more than $ka$ away. Hide the latter behind $k$ left movers with almost minimal gaps. Add enough forward right movers. A true last pair with identical observations is obtained by omitting the hidden ray. Perturb spacings to avoid ties. Reversibility permits matching all freely assigned local data. A test with stored independent past evidence is a different instrument.
+
+§ 25   MLXXIII / TIME REVERSAL   /   The same law works both ways
+
+Let $o,c$ denote the two indicators for opening and closing. Apply a swap $F$ on the two moving payloads with exponent
+
+    oC⊕ cC'
+
+at the same contact as the old correction. Thus a meeting at the start uses the incoming interface. The last one uses the newly exposed collective comparison. All intervening meetings just carry the records. The rule is symmetric under reversing velocities and retracing the scattering, since the two tests exchange roles, $C,C'$ exchange roles and the switch is an involution.
+
+At the close the selected payloads depart along opposite physical directions. They can be two arbitrary quantum inputs. The phase-coherent interpretation takes the kinematics as fixed classical data and applies the binary update and controlled swap as a permutation unitary. The result holds with any outside reference.
+
+A calculation at the interface
+
+For equal group sizes $m=n$, the last middle gap is the same rank as the first. The outgoing comparison is
+
+    s_m'=s_0⊕ s_m⊕ s_{2m}
+
+in terms of the incoming displays before the full scattering. The intervening corrections have automatically assembled the remote comparison at the point of use. Starting instead in a mixed interior order gives the general subset sum of page 4.
+
+For groups of size at least two the opening and closing pairs are distinct. No ray is tagged as their eventual recipient. Nothing in the mechanism retains an additional permanent bit saying the scattering is past. The departing assignment is its operational result.
+
+§ 26   MLXXIII / UNBOUNDED GAPS   /   What fools a local encounter?
+
+Take $n$ rays of each kind. Write $R_i=x_{i+1}-x_i$ and $L_j=y_{j+1}-y_j$ for the two lists of $n-1$ spacings. For this experiment all gaps are independent, exponentially distributed with mean one. The common scale cancels. A late impostor can be detected exactly without simulating all $n^2$ crossings.
+
+Consider the meeting between right mover $i+1$ and left mover $j$ where both have a potential trailing partner. Define
+
+    a=R_i, b=\sum_{r=1}^{k}R_{i+r}, \qquad d=L_j, c=\sum_{r=1}^{k}L_{j-r}.
+
+When the indicated sums exist, the meeting passes the closing test incorrectly exactly if
+
+    a>c,\qquad d>b .
+
+These are the two hidden gaps in the proof of Theorem 6. Insufficient intervening rays on either side make that deception impossible. There are $(n-1-k)^2$ such pairs for $1\le k<n$. Since $b,c$ are independent gamma sums, their individual deception probabilities multiply to $4^{-k}$.
+
+If just one trailing partner exists the condition is one gap exceeding a common end sum of $k$ gaps on the other side. The expected number of false closings is therefore
+
+    2(n-1)2^{-k}+(n-1-k)^2 4^{-k}.
+
+The probability of at least one false closing behaves differently. One exceptionally short end sum can allow many failures in one specimen.
+
+§ 27   MLXXIV / CRITICAL SCALE   /   Rare mistakes come in groups
+
+Theorem 7 Failure somewhere in a full scattering
+
+Take $n,k\to\infty$ such that
+
+    z=n2^{-k},\qquad \frac{z^2\ln k}{\sqrt k}\to s\in(0,\infty).
+
+Then the probability that there is no false closing tends to
+
+    \exp\left[-\frac{s}{2\sqrt\pi}\right].
+
+Requiring both the opening and closing tests to be correct gives $\exp[-s/\sqrt\pi]$. These are probabilities for complete experiments, with no conditioning on which ones finished well.
+
+The critical relation can be written
+
+    k=\log_2 n-\tfrac14\log_2 k +\tfrac12\log_2(\ln k)+O(1).
+
+In particular any fixed fractional increase over $\log_2 n$ drives the risk to zero and any fixed fractional decrease drives it to one. For larger $n$ at the same $k$, existing interior witnesses persist under extending the lists. Compare the interior test to critical subsequences with arbitrary fixed $s$ and use the first moment for the upper regime.
+
+Why the expected count is deceptive
+
+At this critical scale the mean number of false closings diverges, even though the chance of seeing none stays positive. A rare very effective gap can match many ordinary gaps. We will discard an event of vanishing probability before estimating the number of effective pairs. The discarded event cannot be ignored in a computation of the mean.
+
+§ 28   MLXXIV / PROOF   /   What remains after the rare gaps
+
+For either end the expected number from the one-sided condition need not be small. Its probability is at most
+
+    n e^{-0.8 k}+\mathbb{P}(\operatorname{Gamma}(k,1)<0.8 k)=o(1),
+
+since $\ln n/k\to\ln2$. Here the second gamma parameter is the rate. This compares the maximum gap to a single common sum.
+
+For an interior pair let $E$ be the event on page 25. Given $E$, the two sums $b,c$ are independent gamma variables with rate 2, because the success weights multiply their densities by $e^{-b-c}$. The overshoots $X=a-c,Y=d-b$ are independent unit exponentials independent of the sums.
+
+Keep events only with all four quantities $a,b,c,d$ between $k/3$ and $2k/3$. Conditional on $E$ the excluded probability is exponentially small by exponential moments. Its total effect vanishes even after multiplying by $z^2$.
+
+Also require $a-b,d-c\le H$, where
+
+    H=\ln z+\ln\ln\ln k.
+
+The chance of dropping any pair for this reason is bounded by $2n2^{-k}e^{-H}$, using the gap excess separately on each side. This tends to zero. For both orientations use twice this bound.
+
+Conditional on $E$ the remaining difference $c-b$ has to lie in $[Y-H,H-X]$. Its density within $O(\ln k)$ of zero is $(1+o(1))/\sqrt{\pi k}$. The expected positive interval length is $2H+O(1)$, asymptotic to $(\ln k)/2$. This gives mean retained count $s/(2\sqrt\pi)+o(1)$ per orientation.
+
+§ 29   MLXXV / PROOF   /   The overlap calculation
+
+For the density estimate, Fourier inversion gives the density of $c-b$ at $u$ as $(2\pi)^{-1}\int e^{-itu}(1+t^2/4)^{-k}\dd t$. Substitute $t=v/\sqrt k$. The integrand tends to $e^{-v^2/4}$ uniformly on bounded $v$ for $|u|=O(\ln k)$ and is dominated by $(1+v^2/4)^{-1}$. This proves the constant.
+
+Two retained events are independent outside neighborhoods where either pivot index is within $2k$. Their probability products summed over all neighboring pairs are $O(k/n)$ since each retained probability is $O(n^{-2})$.
+
+Fix one retained event. For a candidate sharing only the right neighborhood, condition on the entire right array. For its right gap and sum $a',b'$ the expected count of distant matching left pivots is at most
+
+    n e^{-b'}\mathbb{P}(\operatorname{Gamma}(k,1)<a') \le C z e^{a'-b'}/\sqrt k \le C z e^H/\sqrt k=o(1).
+
+Here one can drop candidates violating the retained cutoff. The middle inequality follows by writing the gamma density as $2^{-k}e^x$ times the rate-two density. The latter has maximum $O(k^{-1/2})$ by its explicit formula and Stirling's estimate.
+
+There are only two orientations at the same pivot. Each of the $O(k)$ other nearby pivots needs a new gap at least $k/3$. Given the retained event a gap outside the used sums is independent. Inside a sum it is a uniform-simplex coordinate times the sum, at most $2k/3$ in total. The chance of exceeding half that total is $2^{1-k}$. These factors absorb the $O(k)$ count. The opposite side has the same bound.
+
+§ 30   MLXXV / CHECKS   /   Why the two directions double the rate
+
+For candidates close on both sides there are $O(k^2)$ choices. A distinct pivot on either side still costs an exponentially rare gap. If both pivots coincide and the orientation is reversed, the opposite surrounding sum on either side is independent and must be at most $2k/3$. This too costs exponentially small probability. Thus the sum of neighboring joint probabilities is $o(1)$ for either one or both orientations.
+
+For completeness, enumerate events arbitrarily. In the recursion for avoiding the first $i$ events, replacing the contribution of event $i$ by its probability times the previous avoidance probability costs at most the sum of joint probabilities and products with earlier neighbors. Delete those neighbors before using independence and bound their restoration by the union bound. The errors add. The independent product tends to the exponential of minus the retained mean. This proves both limits.
+
+$n$ | $k$ | Trials | False close | Either false
+
+64 | 6 | 4000 | .707 | .879
+
+512 | 9 | 2000 | .646 | .842
+
+4096 | 10 | 500 | .974 | 1.000
+
+4096 | 12 | 500 | .548 | .796
+
+4096 | 14 | 500 | .174 | .312
+
+32768 | 15 | 130 | .531 | .777
+
+These are finite Monte Carlo proportions. At 130 trials the largest binomial standard error is about .044. The logarithmic corrections converge slowly. Independently, 1,296 direct scattering histories with 72,900 contacts matched the gap test, all comparison updates and complete reversal. The limit is a mathematical argument for review, separate from these numerical checks.
+
+§ 31   MLXXVI / AN OLD REQUEST   /   Let a failure pay for its own receipt
+
+Kin worked directly on the older five-report packets. A joining $F$ can turn seven central offsets $(1,1,1,0,1,1,1)$ into $(1,0,1,2,1,0,1)$ when its two witnesses agree, with overall sign conventions understood. The original operation fails on a disagreement.
+
+Use a 19-packet local pattern with two additional old permissions equal but individually unknown. On the failing branch one permission changes. Four ordinary front moves at distances $1,3,1,3$ on the selected flank return every success position while flipping a single offending witness. The joining can now take place. A pivot reverses the compact central group and the borrowed permission returns. The direct and repaired cases have one and eight moves respectively.
+
+The current state offers its incident moves in both directions. The completed pattern is recognizable by the old pivot and restored permission agreement on this admitted family. The repaired orientation refuses the old reverse join, so a real follow-up operation distinguishes the two histories. The final edge exchanges two occupied values under the control of existing trit verdicts.
+
+What pays for this?
+
+A repeated physical configuration cannot certify that this visit was new. The temporary permission mismatch keeps a repaired request distinct from an initially matching one. This admits a previously shared relation and specific window shapes. At 100 packets the uniform legal input model already looks ready at a given site with probability about $7.50\cdot10^{-7}$. The replay covers 384 paths, 20 origins and 81 joint states for two concurrent repairs. Kin gives the full local tables and the coherent alternative.
+
+§ 32   MLXXVI / ANOTHER TURN   /   Can a decision choose a second route?
+
+Confluence analyzes two occupied files whose locally distinguishable rows pass each other. Each contains three payload lanes. A transfer in either file can reverse the relative order of two distinguished rows on the same bond. In that case the encounter applies a prescribed reversible gate and a recrossing applies its inverse.
+
+On one row in each file the inversion indicator is $x>y$ in position coordinates. Conjugating two independent hopping generators by the gate controlled on this indicator produces exactly those local terms. With more rows, the order of crossings sharing a row is fixed on the corresponding directed inversion set. Incomparable exchanges act on disjoint payloads. The resulting ordered product gives the general change of coordinates in the companion proof.
+
+Two opposite instructions can therefore exchange lanes 0 and 1, then 1 and 2. The first input leaves in lane 2. Reversing the instructions puts it in lane 1. All three lanes may have been in use. The two-turn evolution on 1,344 basis states was checked against direct propagation.
+
+The impostor problem
+
+Mark a row when its $b$ control bits agree. With fair independent controls the probability is $p=2^{1-b}$. On $N$ links with the two opposing sources marked, both endpoint marks appear at the mirror date regardless of competitors. The intended pair actually arrives at those endpoints with probability $(1-p)^{2N}$. At $p\sim1/N$ this tends to $e^{-2}$. Matching two local displays alone can be very misleading.
+
+This construction proves coherent onward use given its starting sector and matched static profiles. The two files, the marking rule and the scarcity of competitors have their own costs.
+
+§ 33   MLXXVII / COHERENCE   /   Which old questions are still available?
+
+The meaningful objection to an autonomous switch is that it exports information. Suppose two old choices result in joint output states $u,v$ on the same new input. An observer confined to the old subsystem must still distinguish the plus and minus superpositions of those alternatives with error at most $\epsilon$ for either sign.
+
+Let $L$ be its signed test and $A$ a binary effect on the new subsystem with probabilities $p,q$ on $u,v$. Subtracting the sign expectations and applying Cauchy--Schwarz separately on $A$ and $I-A$ gives
+
+    1-2\epsilon\le\operatorname{Re}\langle u|L|v\rangle \le\sqrt{pq}+\sqrt{(1-p)(1-q)} .
+
+This is the comparison bound of W497, pp. 44–48. If one launch sends an unknown input left and the other right with certainty, a suitable input gives $p=1,q=0$. Then $\epsilon\ge1/2$.
+
+The exact contract in this paper
+
+The protected packet data factor out of the logical operations under the compensated presentation. The admitted displays, labels, payloads and their relative phases survive jointly in the reversible versions, with the requested changes applied. The observation of order on page 15 relaxes coherence of that order. A route deliberately exported to another customer cannot at the same time leave arbitrary comparisons of its controlling alternatives accessible from the old side alone.
+
+This is why the autonomous switch is controlled by the answer offered to the new job. It cannot secretly consult independent, perfectly insulated old data. If all old obligations include both duties for the very same distinction, that stronger request is inconsistent.
+
+§ 34   MLXXVII / BRANCH EXCHANGE   /   What these results let us join
+
+Recursion DCCCLXXV--DCCCLXXXVIII
+
+A new surface built from one vacancy uses a special connected order sector. The recurrence and echo tests of R1051--R1052 supply local recovery at selected dates. Here a different order sector allows a terminal contact to act whenever it becomes available. Identifying the two sectors would require new work. In particular the single-display proof on page 5 blocks branching in the transferable comparisons. A mobile junction with extra calls can evade its hypotheses.
+
+R1053--R1054 distinguish reversible memory from repeatedly exposing a record. The only phase disturbance used in our open remedy is on the traffic word. If that record is itself a protected quantum input, use the static alternative or retain the disturbance record. Noise on the payload is a different experiment.
+
+System Theory and Shared Past
+
+Their comparison-preserving update is exactly the display rule here. On a completely uniform collection of displays it still computes the collective answer. The presence of the switch does not establish a thermodynamic arrow. Time reversal exchanges the openings and closings. A direction can be legible from the physical motion in one experiment even where the stationary ensemble is symmetric.
+
+Lean and Gravity
+
+Direct finite targets include the swap guard and progress proof at $h=2$, the sector presentation, the 42-word rational obstruction, the full-rank polynomial witness and the time-average trace inequality. The edit geometry determines what can communicate. Physical distance, rank reach and the graph of legal order changes can have very different travel times. The manuscript has no proof-assistant certificate.
+
+§ 35   MLXXVIII / ASSUMPTION AUDIT   /   What has actually been removed?
+
+Wanted result | Conditions and limits
+
+Global readiness from a contact | No absolute date, population size or permanent receiver label. Binary classes and a bound on internal runs, or a bound on relative gaps.
+
+A visible choice on arbitrary data | No clear payload. Old information recovered through its specified presentation. Perfect hidden access to a controlling phase is excluded.
+
+A result that departs | Two velocities and isolated free scattering. Full encounters are reversible. The final result leaves before another recrossing.
+
+First use from arbitrary order | A finite legal connected sector and a specified output process. Eventual use with generic fields or phase noise on order only. No prescribed date.
+
+Closed availability | A launch relation with $L$ values, one admitted at launch. Cyclic coupling, and preparation or selection of a request. Time averages can converge slowly.
+
+An exact external deadline | Incompatible with treating every surviving state as a fresh start at arbitrarily high reliability.
+
+The high-availability version takes a local register of dimension $L$ at the prospective interface. It is a constant at fixed requested accuracy. Taking accuracy to one costs growing capacity. Generic fixed fields can be arbitrarily weak, but no uniform guarantee against adversarial field choices is claimed. The reversible eligibility mechanism has no analogous need for coherent amplitude calibration.
+
+§ 36   MLXXIX / PRECEDENTS   /   Where the ingredients come from
+
+The special claims here are about the stated service laws. The following earlier work supplies context for their physics. No claim of priority is made.
+
+• C. Albanese, M. Christandl, N. Datta and A. Ekert, Mirror Inversion of Quantum States in Linear Registers. Reflection in fixed excitation sectors.
+
+• H. Krovi and T. A. Brun, Quantum walks with infinite hitting times. Invisible subspaces and the role of degeneracy.
+
+• M. B. Plenio and S. F. Huelga, Dephasing assisted transport. Loss of interference can assist delivery. Here the protected data and the order felt by the noise are separate in the carried frame.
+
+Internal lineage
+
+When an Answer Can Act tested exact delayed use and the cost of undetected extensions. When Two Answers Meet supplied the order argument for exchanges. W489 and W493 specify the earlier packet service. W497 supplies the compensated implementation, the time uncertainty obstruction and the bound on steering.
+
+System Theory's When the Evidence Goes to Work and Recursion's How One Vacancy Builds a Surface are direct branch inputs. The included Kin, Dating and Confluence notes address different mathematical tests. Their numerical results should be read with their own hypotheses.
+
+§ 37   MLXXX / REPLAY   /   How to challenge the result
+
+Run python3 replay.py from the extracted archive. The script checks the manifest, invokes eleven program runs and compares their logs. The README gives dependencies, scope and optional browser checks.
+
+Source | What can fail
+
+order, real | Window logic, illegal words, delivery delays, old approvals, ordering and reversal.
+
+mirror | Endpoint phases, early action and the actual swap on arbitrary inputs.
+
+hit, static | Rational invisible component, alternative fields, survival equation and first-use means.
+
+availability | Block spectra, averaged operation and successive use of occupied data.
+
+sweep, gaps | Direct passage, local decisions and their reversals, rare mistakes under random spacing.
+
+Kin, Dating, Confluence | Microscopic origin, autonomous timing and two successive coherent turns.
+
+The remaining joint experiment
+
+The file with a hard local test can wait exponentially long. The linear-time version has persistent motion and controlled variation of gaps. The closed version at optimal availability pays a relation and can have small spectral separations. The sharp next test is whether the ordinary repair traffic can maintain the conditions for rapid, identifiable service as its population grows, without preparing those conditions for each request.
+
+The present work separates that dynamical question from the logical possibility of an encounter that recognizes and uses its own result.

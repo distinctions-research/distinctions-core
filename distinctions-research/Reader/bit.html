@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; base-uri 'none'">
+<title>Can eight readings miss a whole bit? · Distinctions</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="bit.css">
+<script src="bit.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the experiment</a>
+<div class="frame">
+<nav class="mast" aria-label="Collection"><a class="name" href="../index.html">Distinctions</a>
+<a href="../Read.html#Guide/FourQuestions.md">The argument</a>
+<a href="../Explore.html">Find a result</a></nav>
+<main id="main">
+<header>
+<div class="flag">Real quantum memory &nbsp; / &nbsp; Experiment</div>
+<h1>Can eight readings miss a whole bit?</h1>
+<p>Ask two yes-or-no questions of each memory. Check all four pairings too. Two states give identical probabilities on all eight tests. A different joint measurement tells them apart with certainty.</p>
+</header>
+<noscript>The two endpoints give opposite results on the joint test W. Enable JavaScript to inspect the intermediate states.</noscript>
+<section id="demo" hidden aria-label="Compare two real quantum memories">
+<div class="controls">
+<div class="slide">
+<label for="t">Input <i>t</i> <output id="value" for="t">+1.00</output></label>
+<input id="t" type="range" min="-1" max="1" step="0.02" value="1">
+</div>
+<div class="presets" role="group" aria-label="Choose an input">
+<button id="minus" type="button" aria-label="Input minus one">−1</button>
+<button id="middle" type="button" aria-label="Input zero">0</button>
+<button id="plus" type="button" aria-label="Input plus one">+1</button>
+</div>
+<label class="switch"><input type="checkbox" id="dephase" aria-describedby="switch-note">Dephase the second memory</label>
+</div>
+<div class="results">
+<section class="test">
+<div class="flag">The joint test &nbsp; / &nbsp; W</div>
+<h2 id="verdict" aria-live="polite">Certain to give +1</h2>
+<div class="meter" aria-label="Probabilities of the two outcomes">
+<div><strong id="pminus">0%</strong><span>chance of −1</span></div>
+<div><strong id="pplus">100%</strong><span>chance of +1</span></div>
+</div>
+<progress aria-label="Probability of minus one" id="bar" value="0" max="100"></progress>
+<p id="result"></p>
+</section>
+<section class="state">
+<div class="heading"><h2>State at the detector</h2><span id="formula">ρ = (I + W)/4</span></div>
+<table id="matrix" aria-label="Density matrix in the basis 00, 01, 10, 11"></table>
+<div class="key"><span>Positive</span><span>Negative</span><span>Zero</span></div>
+</section>
+<section class="list">
+<div class="heading"><h2>The eight readings</h2><span id="zeros">8 of 8 zero</span></div>
+<table id="means" aria-label="Mean products. Rows act on the first memory and columns on the second.">
+<thead><tr><th scope="col">First / Second</th><th scope="col">I</th><th scope="col">X</th><th scope="col">Z</th></tr></thead>
+<tbody id="outputs"></tbody>
+</table>
+<p>Each zero means equal chances of +1 and −1. The corner marked <i>I</i> on both sides measures the identity. Its mean is always 1.</p>
+</section>
+</div>
+<section class="change">
+<h2 id="action">Try the two ends</h2>
+<p id="switch-note"></p>
+<p id="calibration"></p>
+</section>
+</section>
+<article>
+<h2>What can the joint detector see?</h2>
+<p>Use real two-dimensional memories. The two local questions are <i>X</i> and <i>Z</i>. In the basis of the two possible bit values, <i>X</i> exchanges the values and <i>Z</i> reverses the sign on the second. Both matrices are symmetric.</p>
+<div class="equations" aria-label="Matrices X, Z and their ordered product Z X">
+<div>X = <span class="mat"><span>0</span><span>1</span><span>1</span><span>0</span></span></div>
+<div>Z = <span class="mat"><span>1</span><span>0</span><span>0</span><span>−1</span></span></div>
+<div>ZX = <span class="mat"><span>0</span><span>1</span><span>−1</span><span>0</span></span></div>
+</div>
+<p>The ordered product <i>ZX</i> changes sign when transposed. That rules it out as a real observable of one memory. Pair two copies and the signs cancel. The resulting matrix <i>W</i> = (ZX) ⊗ (ZX) is symmetric and squares to the identity. It defines a genuine two-outcome test of the pair.</p>
+<p>The input state is ρ<sub>t</sub> = (I + <i>t</i>W)/4. Its four eigenvalues are (1 + <i>t</i>)/4 and (1 − <i>t</i>)/4, each twice. They stay nonnegative throughout the slider range. The probability of +1 on the original state is (1 + <i>t</i>)/2.</p>
+<details>
+<summary>Why the table cannot see the bit</summary>
+<p>Choose a row for the first memory and a column for the second. A table entry is the trace of the state times the corresponding product observable. Each table observable has zero trace against <i>W</i>. The part of the state that changes with <i>t</i> makes no contribution.</p>
+<p>In a pair of local measurements the two individual means and their product mean all vanish. All four pairs of outcomes are therefore equally likely. Each test uses a fresh copy of the state.</p>
+</details>
+<details>
+<summary>What the switch changes</summary>
+<p>Write G for an operation on the first memory and L for one on the second. Dephasing averages the identity operation and conjugation by L<sub>Z</sub>. On a matrix <i>A</i> the map is (A + L<sub>Z</sub> A L<sub>Z</sub>)/2.</p>
+<p>This preserves G<sub>X</sub>, G<sub>Z</sub> and L<sub>Z</sub> on every input. It removes L<sub>X</sub> and <i>W</i>. The calibration state (I + L<sub>X</sub>)/4 makes the cost visible. In the slider family the L<sub>X</sub> mean was already zero.</p>
+</details>
+<a href="../Read.html#Guide/FourQuestions.md">Why retaining four questions matters →</a>
+</article>
+</main>
+<footer class="colophon"><span>Distinctions · Joint measurements</span><a href="../index.html">Collection</a><a href="../Explore.html">Find a result</a></footer>
+</div>
+</body>
+</html>

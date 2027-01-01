@@ -1,0 +1,857 @@
+The Reach of One Choice
+Common World · DCCCXLIX–DCCCLXVI   /   Research draft
+Source paper   The_Reach_of_One_Choice.pdf
+
+§ 1   DCCCXLIX / 01   /   Where is the observer?
+
+A repair takes place between two customers. Exactly one of their occupied records must change. Imagine trying to say which one, using the material of the population at an earlier time. How much of it would you need?
+
+In our main construction the answer is almost the entire region from which a signal could have arrived. Every earlier location well inside that region supports an allowed contact with a substantial effect on the later choice. Yet the actual repair needs only its neighbors. No participant finds a center, chooses a radius, stores an encounter date or collects the records in one place.
+
+Three different achievements
+
+An action. Which record is changed is fixed by the inherited recovery requirement together with a new loss duty. The law works at every location at once. This is the sense in which a present encounter can be its own reference.
+
+A growing dependence. The two alternatives of the action define a distinction on earlier material. We calculate how well each earlier region can resolve it, even granting that region an arbitrary quantum measurement. This is an operational meaning of assembly. The material need not gather into a persistent new body.
+
+A remembered origin. Answering a question about a particular earlier meeting after dispersion with no time label is harder. We prove a failure for the single isolated choice and calculate how many accompanying comparisons restore access in a specified experiment.
+
+There is a positive construction for an observer defined by what it uses and changes. We have no autonomous device here that recognizes every previous origin or that decodes an arbitrarily chosen extensive message. Keeping those claims separate leads to a testable difference.
+
+Guide
+
+Pages 2–8 derive the contact. Pages 9–20 measure its reach and the effect of an earlier intervention. Pages 21–25 remove the time label. The last part compares three independent approaches, including two with actual classical histories. The arguments in this draft are accompanied by finite numerical checks.
+
+§ 2   DCCCXLIX / 02   /   The choice in five occupied bits
+
+Three shared bits $L,S,R$ alternate with two physical records $p,q$. Each record carries an old answer. The two old answers are
+
+    x=p⊕ LS,\qquad y=q⊕ SR .
+
+Here $⊕$ is addition modulo two. A public answer replaces AND by OR in the same formulas. It is correct when the two adjoining shared bits agree.
+
+Before the meeting the right public answer is correct. Flipping the center repairs the left one and leaves the right one wrong. To keep the old left answer equal to one, the left record has to change from one to zero. The right record has to stay put. Reverse the two exterior bits and the duty changes sides.
+
+Remove the middle reading
+
+Assume the XOR of all the old answers on the ring vanishes. If the shared bit $S$ is missing, the two possible fillings give different total parities, since $L⊕ R=1$. The old bank identifies the correct filling. If $L=R$, both fillings give the same parity. This distinction is already exactly what decides whether there is work to do.
+
+The same local relation decides whether an encounter can act and whether the shared input of that encounter can be lost without ambiguity. The same law which pays for the loss selects the record the encounter changes.
+
+§ 3   DCCCL / 03   /   What is inherited and what is new?
+
+Use the one-loss bank of Work Without a Queue. It owes $N-1$ independent bits through $N$ binary linear evaluations $x_i$ with $\bigoplus_i x_i=0$. Every deletion leaves a basis. Each minimal nonzero response invariant under a common flip of the underlying binary modes uses two of them. Regard it as an edge. Even degree at every used mode follows from the sum. A cycle already gives a dependence, so the entire used graph is a single cycle. The neighboring reports meet at their shared mode. There is no distinguished location or direction.
+
+A changed representation
+
+Use one physical record $r_i$ per report and one occupied shared reading $s_j$ per meeting position. Report $i$ touches $s_{i-1},s_i$. There are also the previous three occupied customer bits per report. We require both the old evaluation and its public presentation to be readable from the record and its two shared readings. The two ends are interchangeable and either reading of the record must remain distinguishable at fixed ends. Write
+
+    x_i=r_i⊕ f(s_{i-1},s_i),\qquad v_i=r_i⊕ h(s_{i-1},s_i).
+
+This form follows from bijectivity in one binary argument. The two symmetric truth tables are unknown. The correctness relation is required to vary.
+
+Two additional demands
+
+First, whenever exactly one adjoining public answer is correct, a contact must trade their correctness by changing the shared reading, preserving the old answers. This is the previous minimal bilateral repair duty applied at every eligible offer.
+
+Second, if this shared reading alone is unavailable at such a contact, the remaining present material must determine it. There is no independent check on the occupied customer inputs. They are completely arbitrary and cannot disambiguate a filling.
+
+The new assumption is a shared local representation and a stronger loss duty at a live contact. It gives a reason for redistributing the same physical capacity. It is not a consequence of the abstract one-loss code alone.
+
+§ 4   DCCCL / 04   /   Why AND and OR appear
+
+Theorem 1 Classification of the local records
+
+Up to common binary conventions, the only symmetric responses satisfying page 3 are
+
+    f(l,s)=ls,\qquad h(l,s)=l\lor s .
+
+There are eight pairs before convention choices. All give the same moving rule after a possible complement of the shared bits and the convention for correctness.
+
+Proof. Put $d=f⊕ h$. Its three entries correspond to $00,01,11$. At exterior values 0 and 1 the two errors read $(d_{00},d_{01})$ or $(d_{01},d_{11})$ according to the middle bit. If either pair disagrees, flipping the middle must give the opposite pair. Some pair disagrees by nonconstancy. Hence $d_{00}=d_{11}\ne d_{01}$. Choose agreement of the shared bits as the successful state.
+
+For a missing middle, changing the candidate filling at exterior values 0 and 1 changes the total old parity by
+
+    (f_{00}⊕ f_{01})⊕(f_{01}⊕ f_{11}) = f_{00}⊕ f_{11}.
+
+It must equal one. Otherwise both candidates meet every condition. Each affords an admissible old answer list and an inverse for every occupied customer presentation. Conversely this parity difference ensures unique recovery. The four symmetric functions with $f_{00}\ne f_{11}$ are AND, OR and their complements. There are two choices for $d$. This proves the result.
+
+The forced action
+
+Choose the convention above. Put $L=s_{j-1}, R=s_{j+1}$. For $L\ne R$ the only legal central repair is
+
+    s_j\gets 1-s_j, r_j\gets r_j⊕ L, r_{j+1}\gets r_{j+1}⊕ R.
+
+It is an involution. The truth table ensures exactly one record changes. No coin, arrow or chosen output port selects it.
+
+§ 5   DCCCLI / 05   /   What the representation costs
+
+The extra information is a change of allocation
+
+The old records and shared readings together have $2N-1$ independent binary coordinates. The shared string can be any of $2^N$ possibilities, independently of the $N-1$ old answers. The raw records are then determined. The three occupied customer bits at each site bring the total to $5N-1$.
+
+Let $w_i=x_i⊕ v_i=s_{i-1}⊕ s_i$ be the public error. The errors now obey one global parity condition. For any allowed error string there are two choices of the entire shared string, related by complementation. Their relative choice is precisely the bit needed to distinguish the two possible sides of an active encounter. The previous freely variable public parity has been exchanged for it.
+
+A necessary warning about identity
+
+The public errors alone do not determine the physical choice. Complement all $s$, changing the records so the same old answers survive. All old answers and public readings now agree between the two worlds, yet at every live contact the record required to change is opposite. This cannot be achieved by a relabeling that preserves every previous public pattern.
+
+The old $x$ bank pays for loss of any one record $r_i$ by solving for $x_i$ from the others. A shared reading at a live position is recoverable by the same parity check. At a blocked position, losing it always leaves two fillings. Customer bit loss, simultaneous losses, or restoration by a bounded local process are outside this guarantee. Eligibility is local. The single-loss decoder can require the whole bank.
+
+No fresh cell, initialized target, orientation, or special initial place was added. A public parity sector was restricted. The twofold choice of shared material is physically consequential and must be counted.
+
+Disorder
+
+Choose any old bank, every $s$ independently fair and every raw customer triple independently fair. Each meeting is live with probability $1/2$. Neither sign is favored. We use this stationary distribution unless stated otherwise.
+
+§ 6   DCCCLI / 06   /   All earlier customers still have work
+
+An old logical triple consists of a pair and an occupied working bit $d_i$. If the public reading is wrong, the triple is presented literally. If correct, exchange the two inputs of the pair when $x_i=1$ and call the resulting pair $a_i,b_i$. Retaining $a_i$ in the working bit, exposing the comparison with $d_i$ and preserving triple parity fixes
+
+    (a_i,b_i,d_i)\mapsto (a_i⊕ d_i,\ b_i⊕ a_i,\ a_i).
+
+For every adjoining pair of correct sites, add either site's delivered working bit into the other site's second output. Both directions are owed, and these additions commute. Denote the resulting presentation by $W_{x,s}$.
+
+Exact recovery at every cut
+
+Undo the neighbor additions. At an active site the third bit supplies $a_i$. Its XOR with the first and second bits gives $d_i$ and $b_i$. Undo the input exchange. This recovers all customer inputs with the present $x,s$ alone, even after many overlapping repairs.
+
+A contact taking $s$ to $s'$ must act on the customers by
+
+    W_{x,s'}W_{x,s}^\dagger .
+
+All more distant operations cancel. Only the two central triples and their two exterior neighbors can change. Every closed path in the full shared string acts identically on the customer inputs. Along with the record change on page 4 this is the complete update. Equal errors are blocked.
+
+Do we actually change somebody's input?
+
+In the example on page 2 the newly correct customer selects its second operand because $x=1$. Give it pair $(0,1)$ and working bit zero. Its new working bit is one. A correct exterior neighbor receives that one in its own second output. Changing the selected operand would change that neighbor's result. The side of the record correction, the transfer of correctness and the selected customer comparison are distinct physical observables.
+
+The computational checks exercise 167,424 live losses, 23,808 basis inversions with customers and a 24,000-offer history followed by its exact reverse.
+
+§ 7   DCCCLII / 07   /   Let all encounters act at once
+
+Write $Z_i|s_i\rangle=(-1)^{s_i}|s_i\rangle$, and let $X_i$ flip $s_i$. In the coordinates of old inputs and shared readings define
+
+    P_j=\frac{I-Z_{j-1}Z_{j+1}}2,\qquad h_j=P_j X_j,\qquad H=g\sum_j h_j, g>0.
+
+The physical Hamiltonian is this sum in the presentation of pages 4–6. Each term flips the required record and changes the customer frames whenever its shared bit turns. No observer computes a global basis transformation. There is no schedule or interim measurement. Time is in units with $\hbar=1$.
+
+Theorem 2 Static implementation
+
+In the decoded frame the Hamiltonian acts only on the shared bits. This follows term by term, since the intervening frames cancel. Arbitrary old quantum inputs can remain entangled with external references under this encoding. The assignment of the shared material and logical inputs to physical records is a reversible circuit on the full register space, with the old parity restriction applied to its input. It has bounded locality radius in both directions. Region estimates in decoded coordinates therefore transfer to raw physical regions up to a bounded number of sites on each side, with old inputs independent of the choice.
+
+Real equal amplitudes and absence of further drift remain assumptions. The legal move and its physical action were forced. Its strength and coherence were chosen. A real symmetric Hamiltonian gives equal probabilities on reversing the two endpoints of a classical transition. Uniformity on the moving register is stationary.
+
+The choice the customer actually uses
+
+Define
+
+    A_j=(Z_{j-1}-Z_{j+1})/2,\qquad A_j^2=P_j .
+
+The value $+1$ means the record on the right must change, $-1$ the other, zero that no repair is possible. Reflection exchanges the signs. The operator commutes with the central move, and it decomposes its physical action into the two different record edits. The signs name a relative choice. No bit in the law stores left or right.
+
+§ 8   DCCCLII / 08   /   Two questions about a single choice
+
+Let $U_t=e^{-itH}$ and $A_j(t)=U_t^\dagger A_j U_t$. Use $\tau$ for normalized trace on the shared bits and $\rho$ for a density relative to it, so $\tau\rho=1$.
+
+What earlier material could tell the difference?
+
+The two normalized alternatives of the live choice are
+
+    \rho_\pm(t)=2\left(P_j(t)\pm A_j(t)\right).
+
+These are the earlier ensembles associated with the two possible signs at a later cut of a stationary population. They are also the forward dispersal of a local earlier sign with the opposite convention of time. The Hamiltonian is real, so either sign of time gives the same distinguishability. Conditioning on a specified sign at a particular location costs two bits of selection from the uniform state.
+
+For an interval $I$, let $E_I$ be normalized partial trace over everything outside it, with identity inserted back on discarded sites. The best equal-prior success probability with arbitrary access to $I$ is $(1+D_I)/2$, where
+
+    D_I=\tfrac12\tau|E_I(\rho_+-\rho_-)|=2\tau|E_I A_j(t)|.
+
+Indeed the positive spectral subspace of the difference maximizes the probability advantage. Equivalently, this tests prediction of the future choice when an initial measurement is made on the uniform state and we retain the live cases. This formula supplies no physical measuring apparatus.
+
+Does an earlier meeting affect the choice?
+
+A second test performs or suppresses an earlier allowed encounter at $i$ and compares the two later choice observables on the earlier live subspace. It requires no inference about a unique unmeasured trajectory. Pages 18–20 give a nonvanishing effect over an expanding interval.
+
+The dynamics uses the sign by changing an occupied record. An auditor may try to predict or reconstruct that sign. These are different tasks. A successful retrodictive test alone would not establish causation.
+
+§ 9   DCCCLIII / 09   /   Turn a local sign into a moving product
+
+We compute on an open segment $s_0,\ldots,s_L$ and act at the internal positions. The open ends serve only for calculation. Send both to infinity at fixed time, before considering large times. In the ring of page 3 every position can act.
+
+Why open calculations apply
+
+For bounded local terms a change to a distant bond has vanishing effect at fixed time as distance grows. Here is a useful direct estimate. For a fixed distant operator $B$ let $C_X(t)$ be the supremum of the norm of its commutator with an evolved unit operator initially supported in $X$. Separate terms touching $X$ in the derivative and use the Jacobi identity. The commutator's own homogeneous evolution is norm preserving. Variation of constants leaves
+
+    C_X(t)\le C_X(0)+2g\sum_{Y:Y\cap X\ne\varnothing}\int_0^{|t|}C_Y(u) \dd u
+
+with $Y$ the three-site supports. After the first step at most five choices continue each chain. To cover distance $d$ needs at least $(d-O(1))/2$ terms. The resulting exponential-series tail vanishes. Integrating such commutators for the deleted bonds compares either geometry. These estimates apply to the decoded dynamics and to normalized partial traces by contractivity.
+
+A change of coordinates
+
+Keep $s_0$ and write $w_k=s_{k-1}⊕ s_k$ for $1\le k\le L$. A live contact at $j$ exchanges $w_j,w_{j+1}$. In this calculation $s_0$ is a spectator and
+
+    Z_l=Z_0\prod_{k=1}^l Z^w_k .
+
+The symbol $Z^w$ is the usual sign of a binary occupation. Errors move by the nearest-neighbor exchange. The choice depends on a product of their signs. This is why analyzing only individual transferred errors would miss the answer.
+
+No contact needs the product, the numbering or the spectator. The shared bits themselves carry the answer, and the record update uses them literally.
+
+§ 10   DCCCLIII / 10   /   Two real copies of one propagation
+
+Use $X^w,Y^w,Z^w$ for the three Pauli matrices of each error mode. Define the Hermitian Majorana operators
+
+    u_k=\Big(\prod_{i<k}Z^w_i\Big)X^w_k,\qquad v_k=\Big(\prod_{i<k}Z^w_i\Big)Y^w_k .
+
+Each squares to identity, distinct ones anticommute and $Z^w_k=-iu_kv_k$. Ordered products, with immaterial unit phases, are an orthonormal operator basis under $\tau(A^\dagger B)$, since each corresponds to a different Pauli string.
+
+Write $c_k=(u_k+iv_k)/2$. Direct multiplication gives the exchange $c_j^\dagger c_{j+1}+c_{j+1}^\dagger c_j$. Its commutator with $c_k$ gives minus the neighboring annihilation operator when $k$ is one endpoint. Thus the evolution of the column of $c$'s is the single-particle matrix
+
+    S=e^{-igtB},\qquad B_{ij}=\ind_{\{|i-j|=1\}} .
+
+Multiplying the coordinates by successive powers of $i$ makes this matrix real orthogonal. In the real Majorana description that change simply exchanges the two types up to signs at each odd position. In this new convention the two types evolve separately by identical orthogonal matrices.
+
+A useful probability distribution
+
+Put $Q_l=S^\dagger \Pi_{1:l} S$, where $\Pi$ is a coordinate projection. Expand $Z_l(t)$ as a product of $2l$ moved Majoranas times $Z_0$. Its coefficients are minors of the two real transformations by antisymmetry. The squared coefficients therefore have the law of two independent size-$l$ subsets, one for each type, with probabilities
+
+    \mathbb{P}(J)=|\det S_{1:l,J}|^2 .
+
+This is a calculation of operator weights, with no physical measurement of the two sets. Multiplying rows or columns by phase factors leaves the probabilities unchanged.
+
+§ 11   DCCCLIV / 11   /   An exact formula for any interval
+
+For disjoint index lists $F,B'$ put
+
+    M_l(F,B')=\det\begin{pmatrix} (Q_l)_{FF}&(Q_l)_{FB'}\\ -(Q_l)_{B'F}&I-(Q_l)_{B'B'} \end{pmatrix}.
+
+It is the probability of including $F$ and avoiding $B'$ in one of the subsets on page 10. Indeed the determinant of the propagated row Gram matrix with diagonal column weights generates the distribution by expansion in minors. Expanding around unit weights gives inclusion probabilities $\det(Q_l)_{F,F}$. Inclusion and exclusion on $B'$ gives the displayed block determinant.
+
+Which Majoranas survive the partial trace?
+
+For a retained physical interval $I=[a,b]\subset[0,L]$, apply these constraints to the original types.
+
+• Both types are required at $k<a$. Require $u_a$ if $a\ge1$.
+
+• Both types are forbidden at $k>b+1$. Forbid $v_{b+1}$ if $b<L$.
+
+Exchange the type names at odd positions. For each new type $c=0,1$ let $F_c,B_c$ be the resulting required and forbidden sets. Define
+
+    q_l(I)=\sqrt{M_l(F_0,B_0) M_l(F_1,B_1)}.
+
+Verification. Write $u_k,v_k$ momentarily for the inclusion bits and $p_k=u_k⊕ v_k$. The Pauli string in wall coordinates has flip bit $p_k$ and sign bit $v_k⊕\bigoplus_{h>k}p_h$. A wall flip flips the physical suffix starting at $k$. A wall sign contributes signs at $k-1,k$. The additional $Z_0$ contributes one sign at zero. Absence of outside flips forces $p=0$ before $a$ and after $b+1$ since total flip parity is even. Absence of outside signs requires the wall sign to be one through $a$ and zero after $b$. At the left edge that sign equals $u_a$ and at the right edge $v_{b+1}$. This proves the stated rules including the two half constraints.
+
+§ 12   DCCCLIV / 12   /   From squared weight to actual readability
+
+Theorem 3 Exact optimal access
+
+For every such interval, $1\le j<L$,
+
+    \boxed{D_I=\max(q_{j-1}(I),q_{j+1}(I)).} \qquad 2\tau[(E_I A_j(t))^2]=\frac{q_{j-1}^2+q_{j+1}^2}{2}.
+
+The second identity follows from the surviving weights on page 11. Different Majorana degrees are orthogonal. For the first identity we need the spectrum, not just the squared weight.
+
+Proof by nested subspaces
+
+A product of orthogonal unit Majoranas represents a simple exterior product. Requiring specific coordinates in it contracts with the corresponding basis vectors, removes those directions, then wedges the required coordinates back on. Forbidding coordinates projects the remaining factors onto their orthogonal complement. A nonzero result is still simple. More explicitly, the new subspace is the required span plus the projection onto the free coordinates of the original space intersected with the orthogonal complement of the required span. This follows by choosing an orthonormal basis for that intersection, then expanding along the required rows. The scalar magnitude is the norm $q_l$ already computed.
+
+The starting subspaces for $l=j-1,j+1$ are nested. Intersection and projection preserve inclusion, so the nonzero resulting subspaces are also nested and differ by four dimensions. After removing $q_l$ the two projected signs are Hermitian involutions, each given by $Z_0$ times an even Majorana product. They commute by nesting. Their product is traceless by the degree difference. Thus on half the space their signs agree and on half they disagree. The trace norm of their weighted difference in normalized trace is
+
+    \tfrac12(|q_{j-1}-q_{j+1}|+q_{j-1}+q_{j+1}) =\max(q_{j-1},q_{j+1}).
+
+This remains true if either projection vanishes. Page 8 now gives the result.
+
+We checked this formula against direct partial traces for 2,856 physical intervals and choices on open populations of four through nine shared bits.
+
+§ 13   DCCCLV / 13   /   A sharp radius for one decision
+
+Put $z=2g|t|$. On the infinite line let $I=[j-r,j+r]$ and write $D_r(z)$ for $D_I$. The Fourier multiplier of the one-particle walk is $e^{-iz\cos\theta}$ for positive time. Its coefficients are $(-i)^d J_d(z)$. The phase can be removed in determinants here by diagonal conjugation. Index positions relative to $l$. In this convention
+
+    Q(a,b)=\sum_{k\ge0}J_{a+k}(z)J_{b+k}(z).
+
+The two sides are related by particle-hole reflection, since $J_{-k}=(-1)^kJ_k$ and the whole matrix of translates is orthogonal. Thus the hole kernel on the left is the particle kernel at $1-a,1-b$ up to signs.
+
+Theorem 4 The transition
+
+Let $b_z=(z/2)^{1/3}$. For a sequence of integer radii with $(r-z)/b_z\to u$,
+
+    \boxed{\lim D_r(z)=F(u)^2.}
+
+Here $F(u)=\det(I-K_u)$ on $[u,\infty)$, with
+
+    K_u(x,y)=\int_0^\infty\Ai(x+v)\Ai(y+v) \dd v.
+
+The Airy function and approximations needed to evaluate it are given on page 15. In particular $D_r\to0$ for $r\le(1-\epsilon)z$ and $D_r\to1$ for $r\ge(1+\epsilon)z$, for every fixed $0<\epsilon<1$. The same limits apply to physical access with all records and customers in that region, by page 7.
+
+One local choice can require almost the entire region of earlier inputs on both sides. For the mode comparisons in our previous work the required window width was of order $\sqrt z$. The task here is different. It asks which of two records a specific live meeting changes.
+
+§ 14   DCCCLV / 14   /   Why a smaller region fails
+
+For one of the two subsets from page 10, require no occupied mode beyond the right edge. Up to shifts by bounded integers its mean number there is
+
+    \mu_r=\sum_{d>r}(d-r)J_d(z)^2.
+
+The probability of zero is at most $\exp(-\mu_r)$ by applying $1-x\le e^{-x}$ to the eigenvalues of the restricted projection. The left edge has the identical test for holes. Dropping either side gives an upper bound on access.
+
+The velocity law
+
+The probability weights $J_d(z)^2$ on $d/z$ have characteristic function
+
+    \sum_d J_d(z)^2 e^{id\theta/z} =J_0(2z\sin(\theta/(2z)))\ \longrightarrow\ J_0(\theta).
+
+Multiply the Fourier multiplier by its shifted conjugate and integrate to obtain the identity. The limit is the law of the sine of a uniform angle. For $r\le(1-\epsilon)z$, a positive fraction of mass lies beyond $(1-\epsilon/2)z$. Therefore $\mu_r$ is at least a positive multiple of $z$. Access is exponentially small even when the other side is fully available.
+
+For $r\ge(1+\epsilon)z$, use the integral
+
+    J_d(z)=\frac1{2\pi}\int_{-\pi}^{\pi}e^{i(d\theta-z\sin\theta)} \dd\theta .
+
+Moving the contour up by a small fixed $a>0$ gives $|J_d|\le\exp(-ad+z\sinh a)$. Choose $\sinh(a)/a<1+\epsilon/2$. The weighted tail is exponentially small. By the union bound both extreme constraints then hold with probability tending to one. This proves the two coarse limits on page 13.
+
+A one-sided observer
+
+Access to an arbitrarily long interval on only one side of the encounter cannot compensate for cutting the other side short by a fixed fraction of $z$. This conclusion concerns a chosen physical region. It need not apply to a carefully selected nonlocal algebra.
+
+§ 15   DCCCLVI / 15   /   The width of the transition
+
+At $d=z+b_z x$ move the integral on page 14 up by $1/b_z$ and use $w=b_z\theta$ on the shifted contour. Uniformly for $x$ in compact sets,
+
+    b_z J_d(z)\to \Ai(x) =\frac1{2\pi}\int_{\mathbb R+i}e^{i(xw+w^3/3)} \dd w.
+
+Indeed the linear part of the scaled phase is $xw$ and the cubic coefficient is $z/(6b_z^3)=1/3$. The integrand in absolute value is bounded by
+
+    C e^{-x-c(\operatorname{Re} w)^2}.
+
+To see this use $z(\sinh(1/b_z)-1/b_z)=O(1)$ and $1-\cos\theta\ge2\theta^2/\pi^2$ on the real period. This proves convergence by domination and gives an exponential tail uniform up to all larger orders. Integer rounding changes $x$ by $o(1)$.
+
+One end
+
+For the right restriction write $Q=G G^\dagger$ where $G(a,k)=J_{a+k}(z)$, $k\ge0$, $a$ beyond that edge. Identify the rows with mesh $1/b_z$ at $x=(a-z)/b_z$ and columns at $v=k/b_z$. With normalized step functions the corresponding kernel has value $b_z J_{a+k}(z)$. The preceding bound gives convergence in squared integral to $\Ai(x+v)$ on $[u,\infty)\times[0,\infty)$. Shifting the edge by a bounded number of sites has no effect.
+
+Consequently the Gram operators converge in trace norm. Indeed the trace norm of $G G^\dagger-H H^\dagger$ is at most the Hilbert--Schmidt norm of $G-H$ times the sum of the two Hilbert--Schmidt norms. The determinants of identity minus these positive contractions converge by convergence of their eigenvalues and traces. Thus the right gap probability tends to $F(u)$. Reflection gives the same answer for no left holes.
+
+The cube root comes from the vanishing quadratic term of the propagation phase at the fastest velocity. It is a width around a linearly growing radius.
+
+§ 16   DCCCLVI / 16   /   Why the answer is a square
+
+The left and right events belong to one subset. Their asymptotic independence still needs proof. For $a\ne b$ use the recurrence $2dJ_d=z(J_{d-1}+J_{d+1})$ in the sum for $Q$ and telescope. This gives
+
+    Q(a,b)=\frac{z}{2(a-b)} (J_{a-1}J_b-J_aJ_{b-1}).
+
+If $a$ lies in the left test and $b$ in the right, $z/|a-b|$ stays bounded. On each tail the sum of the relevant Bessel squares is $O(1/b_z)$ by page 15. The squared Hilbert--Schmidt norm of the connecting block is therefore $O(1/b_z^2)$.
+
+Factor the joint probability
+
+The determinant on page 11, ordered by left holes and right particles to be avoided, has diagonal blocks $I-K_L,I-K_R$ and off-diagonal blocks $C,-C^\dagger$ with $\|C\|_{\HS}\to0$. If $F(u)>0$, both diagonal inverses have bounded norm since their determinants stay positive and their eigenvalues are in $[0,1]$. In the Schur complement the trace norm of the correction is at most $\|(I-K_L)^{-1}\|\|C\|_{\HS}^2$. Hence the determinant tends to $F(u)^2$. If $F(u)=0$, the event is contained in either individual gap event and the same conclusion follows. The proof holds first on finite tails, then for infinite tails by the finite trace bounds.
+
+There are two independent Majorana types, each giving that joint probability. The squared weight of one projected sign tends to $F(u)^4$. Taking a trace distance square roots this weight by the nested-product argument. The maximum of the two signs has the same limit. This proves Theorem 4.
+
+Endpoints
+
+The right-edge trace is $\int_u^\infty(x-u)\Ai(x)^2 \dd x$. It vanishes as $u$ grows by the contour bound, and diverges as $u\to-\infty$ by restriction to a fixed interval with nonzero mass. Thus the limiting curve goes from zero to one. Monotonicity follows by enlarging the observed region.
+
+§ 17   DCCCLVII / 17   /   How large in actual sites?
+
+The first table gives trace distances, with optimal probability of getting the side right equal to one half plus half the entry. The chosen propagation scales have integer cube-root widths. The infinite-line determinant uses both edge constraints including the half sites of page 11.
+
+$u$ | $z=54$ | 432 | 3,456 | 27,648 | Limit
+
+$-3$ | .01078 | .00887 | .00769 | .00707 | .00645
+
+$-2$ | .21174 | .19683 | .18495 | .17811 | .17075
+
+$-1$ | .68972 | .68009 | .66830 | .66057 | .65159
+
+0 | .94664 | .94645 | .94403 | .94211 | .93968
+
+1 | .99538 | .99562 | .99545 | .99527 | .99502
+
+2 | .99978 | .99977 | .99977 | .99977 | .99978
+
+Least radius to reach a success target
+
+$z$ | 75 percent | 90 percent | 99 percent
+
+8 | 6 | 7 | 9
+
+32 | 29 | 31 | 34
+
+128 | 123 | 126 | 130
+
+512 | 504 | 508 | 515
+
+2,048 | 2,035 | 2,042 | 2,053
+
+For example, at $z=512$ the best decoded-interval test first reaches 90 percent at radius 508, or 1,017 shared bits including the center. The meeting itself still accesses three shared bits, the two records and the nearby customer triples. It has no numerical target to meet.
+
+The replay uses a finite Bessel tail beyond the turning region. It checks 108 interval values against a separate 122-wall propagator and the limiting determinants with two quadrature orders. The numbers are floating-point evaluations. The asymptotic statements use the analytic bounds.
+
+A local action can resolve a distinction whose earlier support was very large. This says nothing yet about how much an ordinary reader of the earlier bit values can infer.
+
+§ 18   DCCCLVII / 18   /   Did the earlier encounter matter?
+
+We compare a real allowed update at $i$ with its omission on the subspace where it can act. Use the same Hamiltonian for the subsequent interval in both cases. The diagnostic inserts one encounter, with its full customer update, only at the start. Let
+
+    \Delta_i(O)=P_i O P_i-h_i O h_i,\qquad B_{ij}(t)=2\tau\!\left(\Delta_i(A_j(t))^2\right).
+
+The factor two normalizes to the live subspace. This is a mean squared operator difference. It would be zero if the two histories gave identical expectations for every earlier live input. It is not the probability that a classical bit flips.
+
+Theorem 5 Live intervention
+
+Compress $I-2Q_l$ to the two wall positions $i,i+1$ and call the resulting matrix $M_l$. Then
+
+    \boxed{ B_{ij}(t)=\tfrac14\sum_{l=j-1,j+1}(1-\det M_l)^2. }
+
+Proof. In the two error modes let $C$ be their parity, $P_i=(I-C)/2$, and let $H_1$ be the single-particle exchange matrix, zero outside the two modes. The many-body generator $h_i$ is the number-preserving quadratic operator with coefficient $H_1$. On the odd subspace of those modes it is the ordinary two-dimensional exchange.
+
+Conjugation by $O=Z_l(t)$ acts on annihilation operators by the reflection $I-2Q_l$, since initially a sign product changes the signs of exactly its own modes. The parity overlap $\tau(COCO)$ is $|\det M_l|^2$ by moving the two-mode product and taking its original coefficient as in page 10. Hence
+
+    \tau(P_i O P_i O)=(1+|\det M_l|^2)/4 .
+
+The two linear parity terms vanish. It remains to subtract the overlap with the actual allowed exchange.
+
+§ 19   DCCCLVIII / 19   /   The effect reaches every interior speed
+
+For quadratic number operators with coefficients $V,W$, the normalized trace of their product is $(\Tr V\Tr W+\Tr(VW))/4$. Expand in creation and annihilation operators with independent fair occupations. Here both coefficient traces vanish. On the two modes the off-diagonal of $M_l$ is purely imaginary by the alternating phase convention on page 10. Thus $X M_l X$ is the adjugate of $M_l$, with $X$ the exchange matrix. It follows that
+
+    \tau(h_i O h_i O)=\tfrac12\det M_l .
+
+Twice the difference of overlaps yields $\tau(\Delta_i(O)^2)=(1-\det M_l)^2/2$.
+
+The cross term for the two choices of $l$ vanishes. On the two-mode operator algebra $\Delta_i$ is twice orthogonal projection onto the two odd-sector Pauli directions anticommuting with exchange, extended by zero on the even sector. They are the occupation difference and the imaginary hopping operator, both pure Majorana degree two. The map kills odd local Majorana degree. It preserves total degree on surviving products, since it is even and commutes through the outside factors. The inputs have different degrees. This proves Theorem 5.
+
+The limiting profile
+
+Write $u=(i-j)/z$. At any fixed $|u|<1$, both diagonal entries of $Q_l$ tend to $\arccos(u)/\pi$ by page 14. The magnitude of the neighboring entry tends to $\sqrt{1-u^2}/\pi$. Indeed the telescoped formula on page 16 gives, in the real gauge, $z(J_d^2-J_{d-1}J_{d+1})/2$. At $d/z$ away from the endpoints, stationary phase in the integral on page 14 gives amplitude $\sqrt{2/(\pi z\sqrt{1-u^2})}$ times a cosine with adjacent phase increments tending to $-\arccos u$. The combination cancels the oscillation. For detail see the uniform two-point expansion in the preceding paper, p. 15.
+
+Consequently
+
+    B_{ij}\ \to\ \tfrac12\left[1-\frac4{\pi^2} \left(\arcsin^2 u-(1-u^2)\right)\right]^2 .
+
+Outside the front at fixed $|u|>1$ the reflection compression tends to $\pm I$ and the effect vanishes.
+
+§ 20   DCCCLVIII / 20   /   What a large difference means
+
+At half the propagation distance the squared effect tends to about $0.71145$. At the center it tends to about $0.98741$. These numbers refer to comparisons of observables. With an unconditioned uniform input both histories still have the same stationary one-time distribution. Even the uniform ensemble conditioned only on eligibility at the first meeting is invariant under its own exchange.
+
+$|i-j|/z$ | $z=32$ | 256 | 2,048 | Limit
+
+0 | .99307 | .98518 | .98764 | .98741
+
+.25 | .89973 | .91873 | .91658 | .91676
+
+.50 | .69969 | .71262 | .71147 | .71145
+
+.75 | .39069 | .39247 | .39232 | .39235
+
+1.25 | .00000 | .00000 | .00000 | 0
+
+An operational consequence
+
+On the live subspace every eigenvalue of $\Delta_i(A_j(t))$ is between $-2$ and 2. For any $b^2<B_{ij}$, at least the fraction
+
+    \frac{B_{ij}-b^2}{4-b^2}
+
+of the eigenvectors have an absolute expectation difference exceeding $b$. On such an input the two later three-outcome choice distributions differ in total variation by at least $b/2$. This uses the eigenbasis of the difference as an input test, which can require coherent preparation. It does not assign these effects to typical classical input strings. Direct calculations on the full spin space verify 556 live intervention values.
+
+Every earlier location strictly inside the front can matter to this one physical choice. By symmetry an earlier encounter has such influence on a growing number of possible later choices. The tests need not share a single optimal input. An entire line of independent messages has not been recovered.
+
+Which object grew?
+
+The presently acting contact has bounded size. What grows with the separation of the cuts is the set of earlier material whose distinctions it can use. This describes a collective operation without an assembled register bank at its center.
+
+§ 21   DCCCLIX / 21   /   Read every earlier bit separately
+
+Give a classical examiner the complete configuration of shared bits at the earlier cut. They can also have all old inputs. Does this let them anticipate which side of a future live contact will be charged?
+
+Theorem 6 Even a complete pattern can fail
+
+With uniform shared material the advantage over guessing, conditional on the future contact being live, decays exponentially in $z$ on the infinite line. Here the examiner first reads in the ordinary bit basis. They may do any classical computation afterward.
+
+Proof. Let $\mathcal D$ be diagonal projection in the shared bit basis, also diagonal projection in the wall coordinates with $s_0$. A term in the expansion of $Z_l(t)$ survives precisely when both Majorana subsets coincide. Thus
+
+    \tau[(\mathcal D Z_l(t))^2] =\sum_J p_l(J)^2\le\max_J p_l(J), p_l(J)=|\det S_{1:l,J}|^2.
+
+On the bulk interval $|d|\le z/2$ the occupation probabilities in either subset stay between fixed positive bounds away from zero and one, by the velocity law and monotonicity. Any specified pattern has either a linear number of occupied places there or a linear number of unoccupied ones. Its probability is bounded by the determinant for including those places, or for including the holes. Hadamard's inequality bounds either by the product of the diagonal entries, at most $e^{-cz}$. Apply this to either sign and use $\tau|B|\le\sqrt{\tau B^2}$. The old inputs were independent and their presentations are invertible at fixed shared bits.
+
+Why this matters
+
+A guaranteed large effect on suitable coherent inputs is consistent with almost no ability to anticipate the side from the entire classical configuration. Interference is doing part of the work. The two-cut test is a question about the physical choice operator. An arbitrary solution of a classical inference problem would be a stronger claim.
+
+The old parity and missing-reading tests on pages 3–6 are classical. The spatial access result on pages 12–17 depends on coherent evolution and coherent access. Classical histories are examined separately in the companions.
+
+§ 22   DCCCLIX / 22   /   The memory of the date
+
+Use signed scaled time $s=2gt$ on this page and the next three. Write $A(s)$ for one choice at a fixed site, and $C(s)$ for its blocking sign $Z_{j-1}Z_{j+1}$ evolved to that time. Write $u$ for a difference of signed scaled times.
+
+Two exact return laws
+
+    \begin{split} 2\tau(A(u) A(0)) &= a(u)=e^{-u^2/4},\\ \tau(C(u) C(0)) &= k(u)=(J_0(u)^2+J_1(u)^2)^2 . \end{split}
+
+Mixed terms vanish by the common spin-flip symmetry. The second identity is the squared two-mode minor for return of the two adjacent wall positions. For the first use the orthogonal degrees on page 10. The required coefficient of each evolved sign is the squared return amplitude of a fully occupied half line beside an empty half line. These are auxiliary subsets in the operator expansion.
+
+A short derivation. On configurations differing finitely from this step, let $R$ sum all legal unit steps to the right and $L=R^\dagger$. In $LR-RL$ distinct opposite steps cancel. Overlapping opposite moves either undo one another or are forbidden in both orders. The excess of available right steps over left steps is one by telescoping the occupation differences. Thus $[L,R]=I$ and $L$ kills the initial vector $e$. Consequently $L R^n e=n R^{n-1}e$ and $\|R^n e\|^2=n!$. The vectors for different $n$ are orthogonal by total displacement.
+
+The normalized solution of $i\partial_v\psi=(L+R)\psi$ is
+
+    e^{-v^2/2}\sum_{n\ge0}(-iv)^n R^n e/n!.
+
+Differentiate directly. Convergence and the finite-line limit follow also by counting paths in squared norm. The norm squared of $(L+R)^n e$ is the number of length $2n$ returns, $(2n-1)!!$ by commuting $L$ to the right. Finite-line paths are a subset and each fixed order stabilizes. At $v=u/2$ the return probability is the claimed Gaussian.
+
+§ 23   DCCCLX / 23   /   When no one knows how long it has been
+
+The distinction now belongs to a specified earlier encounter. The examiner knows where to look but has no elapsed-time label. Average the two full states $\rho_\pm(s)=I-C(s)\pm2A(s)$ over an independent uniform interval of scaled times of length $Z$. By page 22 and Cauchy--Schwarz their trace distance satisfies
+
+    D\le\sqrt{2\E_{s,t}a(s-t)} \le\sqrt{\frac{4\sqrt\pi}{Z}} .
+
+This bound already grants access to the whole population. It applies to forward or reversed dispersion. An unknown delay can erase the ability to retrieve the earlier sign without damaging any microscopic information.
+
+Can other encounters supply the missing reference?
+
+Consider $m$ pairs of additional meeting places at the same past cut. With each pair we are given just one relation. The two contacts were both live or both blocked, or exactly one was live. No individual sign is given. A specified relation $\epsilon=\pm1$ has relative density
+
+    R_\epsilon(s)=I+\epsilon C_1(s)C_2(s) .
+
+The two contacts in this formula and all other contacts are on independent copies, or widely separated regions in the infinite-separation limit at each fixed $Z,m$. The same unknown time applies to all. Page 9 justifies this limit by local truncation. The pair assignments and their relation values are known in this test. They are a resource.
+
+Theorem 7 The price of a date
+
+For $Z\to\infty$, let $D_m$ be the optimal global trace distance for the two choices with this additional evidence. For growing $m$,
+
+    \frac{2^m}{Z\sqrt m}\to0\ \Longrightarrow\ D_m\to0,\qquad \frac{2^m}{Z\sqrt m}\to\infty\ \Longrightarrow\ D_m\to1 .
+
+The threshold is $\log_2 Z+\tfrac12\log_2\log_2 Z$ up to a bounded transition scale. A diverging offset suffices on either side. No critical-window limit is asserted.
+
+§ 24   DCCCLX / 24   /   How the reference works
+
+Write $\sigma_{\pm,s}$ for the product of $\rho_\pm(s)$ and the $m$ comparison states and $\sigma_\pm$ for the corresponding time averages. At time difference $u$ each comparison contributes trace overlap $1+k(u)^2$, independently of its relation value. Thus
+
+    \begin{split} D_m^2&\le 2\E_{s,t} a(s-t)(1+k(s-t)^2)^m,\\ \tau(\sigma_+\sigma_-)&= \E_{s,t} (1+k(s-t)-2a(s-t))(1+k(s-t)^2)^m . \end{split}
+
+The first line follows by the squared normalized Hilbert--Schmidt bound. The second is the opposite-sign overlap. These estimates involve only two-time functions.
+
+Control of the two integrals
+
+At zero,
+
+    k(u)=1-u^2/2+O(u^4), 1+k(u)-2a(u)=O(u^4).
+
+For any $u\ne0$, $k(u)<1$. Otherwise a nonzero finite Fourier polynomial would remain finitely supported after multiplication by the propagation exponential. The essential singularity at zero in the Laurent variable precludes this. Moreover $k(u)=O(|u|^{-2})$ at infinity from the fixed-order stationary-phase bound.
+
+Near zero use $(1+k^2)^m\le2^m e^{-cmu^2}$ and the difference density at most $1/Z$. Off a fixed neighborhood, $1+k^2\le2-\delta$ and $(1+k^2)^m-1\le m k^2(2-\delta)^{m-1}$. Both $k^2$ and $a$ are integrable. Splitting the integrals this way gives uniformly for $m\ge1$, $Z\ge1$,
+
+    D_m^2\le C_0\frac{2^m}{Z\sqrt m},\qquad \tau(\sigma_+\sigma_-)\le C_1\left(1+\frac{2^m}{Z m^{5/2}}\right).
+
+This proves the low side of Theorem 7. The extra powers of $m$ in the second bound control false positives when the dates are nearly the same.
+
+§ 25   DCCCLXI / 25   /   A decoder that never sees the time
+
+Suppose $h=Z\sqrt m/2^m\to0$. Approximate the possible ages by grid points of spacing $\epsilon/\sqrt m$. Let $P$ be the span projection of the positive-choice states at those dates. Each fixed-date density is a constant $2^{m+2}$ on its support. Thus
+
+    \tau P\le C h/\epsilon,\qquad \tau((I-P)\sigma_+)\le C'\epsilon^2 .
+
+For the second inequality, project onto just the nearest grid support. Its acceptance on the true positive state at offset $u$ is
+
+    \frac{1+k(u)+2a(u)}4 \left(\frac{1+k(u)^2}{2}\right)^m \ge 1-C”(m+1)u^2 .
+
+No grid point must be communicated to the decoder.
+
+Control the spectral test
+
+Put $r=C h/\epsilon$, $b=C_1(1+1/(h m^2))$. Accept the positive sign in the spectral subspace of $\sigma_+$ above $\lambda$. The false-negative probability is at most $C'\epsilon^2+\lambda r$. Indeed the top $\tau P$ fraction of eigenvectors has at least as much positive mass as $P$, and its elements below threshold cost at most $\lambda r$. The false-positive probability is at most $b/\lambda$ by page 24. Choose $\lambda=\sqrt{b/r}$ and $\epsilon=\sqrt{h+m^{-2}}$. Both errors vanish. These finite-dimensional bounds are uniform for sufficiently large separated populations, taking their limit first. This completes the proof.
+
+The clock in this test consists of shared evidence about one occasion. Each extra relation costs one bit of conditioning. Averaging over unknown, undisclosed relations gives an identity state and loses the benefit. This global spectral measurement is a capability bound. We have not derived a device inside the population which prepares or reads that reference.
+
+Two kinds of action
+
+A present repair acts without knowing a duration. An attempt to recover one specified past sign from dispersed material confronts the unknown duration. The second task has a resource threshold even though the first never asks for a time.
+
+§ 26   DCCCLXII / 26   /   Could a classical reader pool weak clues?
+
+The previous paper left open a loophole. A sum of individual information scores can miss information encoded in relations among all outputs. For a six-mode Fourier transformation, for instance, the sum is $0.72472$ bits and the joint information is $2.59544$ bits. The companion joint/Joint.md closes the loophole for the leading growth rate.
+
+Theorem 8 Joint occupation criterion
+
+Take a number-preserving free propagation at infinite temperature. Read all occupations in an orthonormal input list and later in an orthonormal output list. These two lists of bits are $X,Y$. Let $C$ be the one-particle matrix between the lists, a contraction. Define
+
+    T=\sum_{ji}|C_{ji}|^2,\qquad D_4=\sum_{ji}|C_{ji}|^4.
+
+For any growing scale $L$ with $T=O(L)$,
+
+    I(X;Y)=o(L) \Longleftrightarrow D_4=o(L).
+
+This is a statement about the full joint information of the two classical patterns. No limitation is imposed on classical postprocessing.
+
+Why fourth powers
+
+Each list separately has independent fair entries. Subadditivity of conditional entropy twice gives $I(X;Y)\ge\sum_{ij} I(X_i;Y_j)$. A binary pair has correlation $|C_{ji}|^2$, giving at least $|C_{ji}|^4/(2\ln2)$ bits by expansion of the binary entropy. This proves one direction.
+
+For the other, write $a,b$ for diagonal matrices of the observed signs. Against independent lists the joint likelihood ratio is
+
+    \det(I+M),\qquad M=bCaC^\dagger .
+
+Indeed the expectation of a product of signs on input and output subsets of equal size is the corresponding squared minor. It vanishes for unequal sizes. This follows by expanding occupation inclusions as on page 11 and averaging the omitted input columns. Summing the sign expansion gives the determinant. One must bound its logarithm under the actual joint law.
+
+§ 27   DCCCLXII / 27   /   Where coherent concentration is needed
+
+Here are the steps of the converse. Remove input columns containing an entry of magnitude above $\delta$. Each costs at most one bit, at most $D_4/\delta^4$ in all. Averaging those occupations gives exactly the smaller experiment.
+
+For the remaining matrix the companion proves that for every fixed $k$,
+
+    |\E\Tr M^k|\le k^{4k+2}\delta^2 T .
+
+In the cyclic trace expansion, classify the row and column positions by coincidence of labels. Signs occurring an even number of times disappear. For the odd occurrences expand the squared minor as two permutations. This leaves a connected graph whose degrees are multiples of four. Removing the distinct-label conditions by inclusion and exclusion preserves that degree property.
+
+Where the small factors come from
+
+Follow an Euler tour, fixing its first label. Carry a label from its first to its last use. A step with unconstrained endpoints is a matrix contraction. With one endpoint fixed it uses a row or column. With both already retained across the step it costs an individual entry. The first repeat in the tour and the first repeat in the reversed tour supply two distinct such entries by the degree bound. Starting and ending row norms give the factor $T$ after summation. Section 1 of the companion spells out the index maps and coefficients.
+
+The eigenvalues satisfy $|\lambda|\le1$ and $\sum|\lambda|\le T$ by the trace norm product inequality. For $0<r<1$ use
+
+    \ln|1+\lambda|\le\ln|1+r\lambda|+(1-r)|\lambda|.
+
+Truncate the convergent series on the right at $K$. The total remainder is at most $T r^{K+1}/((K+1)(1-r))$, where $T r^{K+1}$ means $T$ times $r^{K+1}$. Divide by $L$. Choose $r$ near one, then $K$ large, then $\delta$ small, and finally let $L$ grow. The column cost is negligible for fixed $\delta$. This proves the converse.
+
+Joint processing can improve constants by a large factor. It cannot keep an extensive amount in this measurement class once the fourth-power weight becomes sublinear.
+
+§ 28   DCCCLXIII / 28   /   Even a permanent marker can fail
+
+Across one boundary
+
+In the free walk of page 10 a cross-boundary matrix between orthonormal windows has $T=O(z)$ by the velocity law. In the central range $|d|\le(1-\epsilon)z$ every site amplitude is $O_\epsilon(z^{-1/2})$. A window of at most $b$ sites on each side increases the bound by at most $b$. The outer contribution to squared weight divided by $z$ vanishes as $\epsilon\downarrow0$ by page 14 and the second moment $z^2/2$. It follows that $D_4=o(z)$ for $b=o(\sqrt z)$. Theorem 8 upgrades the earlier pairwise result to joint information. The matched windows in the earlier study give the converse at every fixed positive multiple of $\sqrt z$.
+
+The same obstruction extends to fixed statistically translation-invariant orthonormal families of normalizable modes independent of the material, by truncating and controlling the density of poor approximations. Telling both readers which of $O(z)$ sites was the reference adds at most $O(\log z)$ bits to a fixed joint record. It cannot repair the loss by recentering it.
+
+Build a permanent reference for free
+
+The companion also allows an arbitrary fixed finite, number-preserving quadratic device between two identical free leads. Resolving the device gives a smooth transmission multiplier and finitely many localized contributions of bounded squared weight. The interior stationary-phase and outer-velocity arguments still apply. A single marker of unit potential with unit half-bandwidth, for example, has $T/z\to0.11993$ and joint short-window information $o(z)$.
+
+Changing the motion
+
+If a complete adaptive process intervenes on a total of $m$ fermionic modes counted with multiplicity, its branch operators after free propagation have degree at most $2m$. They can only connect output occupation patterns within Hamming distance $2m$. For $n$ measured modes this costs at most
+
+$\log_2\sum_{a\le\min(2m,n)}\binom na$ additional bits. The companion proves this by coupling the two outcome laws. For $m=o(z),n=O(z)$ the cost is sublinear. Any side record must be paid separately. The sign product on page 9 is outside a bounded fermionic degree assumption.
+
+§ 29   DCCCLXIII / 29   /   An encounter that knows how far
+
+A different population gives a strictly classical test of the central idea. Here we can follow actual meetings and ask what was done at an earlier one. It uses the same old $x$ bank and customer obligations, with extra occupied ports. The complete argument is in reference/Reference.md.
+
+A rule for passing the answer
+
+Give each report two ports, each publicly trying to present its old answer. Match a port $a$ at site $i$ with port $a⊕ f_{ij}$ at an adjacent site $j$, where
+
+    f_{ij}=x_i x_j.
+
+Each matched pair is offered independently at unit rate. Exchange its successes if unequal. One can use port zero as the previous public answer and spend one additional occupied bit per site. To conserve also the previous scalar success total separately, keep the old scalar as a third port and exchange the two scalar statuses whenever a matched auxiliary transfer occurs. That version spends two additional occupied bits. In either case the original triple updates by the same present-frame rule.
+
+A symmetric binary matching has the form $a_0⊕ b_0(x_i⊕ x_j)⊕ c_0 x_ix_j$. The first two terms accumulated along a path see only length parity and endpoints. Dependence on interior answers forces $c_0=1$. We choose $a_0=b_0=0$. The duty to use interior evidence and this port implementation are additional inputs.
+
+The reference is an actual use
+
+Follow a transferred success until it next trades with a failure. An arrival at port zero that changes a real customer working bit counts as a reference. Its location is never recorded. If that arrival was at $u$ and the success is now at $i$, its current port is
+
+    F(u,i)=\bigoplus_{k=\min(u,i)}^{\max(u,i)-1} x_k x_{k+1}.
+
+Every intervening trade contributes its port interchange, and every backtrack cancels. This formula works for every such past arrival of the success on the line. It does not choose which arrival the contact must remember.
+
+§ 30   DCCCLXIV / 30   /   A local verdict about two past meetings
+
+At a proposal suppose each endpoint has exactly one successful port. Let those ports be $a,b$ and let earlier working encounters of the two successes have been at $u,v$. The ordinary permission to exchange on either proposed matching is the bit
+
+    D=a⊕ b⊕ f_{ij}=F(u,v).
+
+For $D=0$ the two successful ports are already matched and neither offered pair can act. For $D=1$ both possible offers give a real transfer. No separate gate reads the interval. This is a comparison of older material through present action.
+
+Theorem 9 Distinguishing nearby from dispersed
+
+Take the stationary line with independent fair old answers, ports and customer inputs. A finite even-parity cycle gives the same asymptotics for $T=o(N)$. For each chain use its first actual working reference after the start of a lookback window of duration $T$. The probability of a missing reference tends to zero. Conditional on one successful port on each side the two verdicts are equally likely. Their earlier separation $L_T$ obeys
+
+    \begin{array}{rl} D=0:& L_T=O_{\mathbb{P}}(1),\\ D=1:& T^{-1/4} L_T\ \Longrightarrow\ |G|,\qquad G\sim{\cal N}(0,4/\sqrt\pi). \end{array}
+
+Here boundedness in probability means that an arbitrarily high fraction fits within some fixed distance for all sufficiently large $T$. The second parameter of the Gaussian is variance.
+
+For every threshold $b_T$ tending to infinity with $b_T/T^{1/4}\to0$, the local verdict agrees with $\ind_{\{L_T>b_T\}}$ with probability tending to one. A missing reference counts against it. Mutual information tends to one bit. Neither elapsed time nor the threshold is present in the operation.
+
+The strict event of this enabled comparison and a visible original working-bit change has probability $13/256$ per proposal with one extra bit or $3/64$ with two. The law of opportunities is supplied. This is a different construction from the Hamiltonian.
+
+§ 31   DCCCLXIV / 31   /   How the two histories separate
+
+On the line, reassign the port names successively so that matching always preserves the name. This is a mathematical change of coordinates. It reveals two independent exclusion processes. Successes move into failed positions. Successes on the same line of motion cannot pass.
+
+If the verdict is blocked, the two successes were neighbors in order on one such line. Their earlier separation remains tight by stationarity as seen from a typical success. The finite conditioning of the present verdict costs a bounded factor. An enabled verdict places the successes on different lines. Their backward displacements then have independent leading fluctuations.
+
+Where a fourth root comes from
+
+For the proof only, interchange labels on every proposed edge. The number $K$ of labels that started on the left and ended on the right has mean asymptotic to $\sqrt{T/\pi}$ from the single-label random walk. It has variance at most its mean, by the nonpositive covariance calculation for initially deterministic occupations in the companion. There are equally many labels going the other way. Conditional on this stirring, the net number of successful crossings is a difference of two independent binomial counts of size $K$. At density $1/2$ it fluctuates on scale $T^{1/4}$.
+
+The actual tagged success cannot pass its peers. Its position is determined up to lower order by that current divided by density. Two independent tags give the variance on page 30. The tag at a given time alone would still leave a problem. There must have been an actual earlier use of its answer.
+
+No planted witness
+
+From almost every environment viewed at a success a finite sequence of ordinary transfers can reach a port-zero departure in reverse with a real customer change. Thus the chance of this happening in the next unit is positive almost surely. Stationarity makes the waiting time tight without needing a uniform lower bound. Replacing the two positions at the start of the window by those first working encounters changes their separation by a tight amount. Sections 4–5 of the companion prove these estimates.
+
+Along a typical dispersed interval about half its interior old evaluations individually affect the parity function. Changing the data can also change which histories meet. The companion treats the fixed-location intervention separately.
+
+§ 32   DCCCLXV / 32   /   One encounter can organize many uses
+
+The last construction returns to the four-valued bilateral encounters in Work Without a Queue. It supplies actual independent reads under one causal reference. The price is growing report memory. Its proof is in collective/Collective.md.
+
+There are $m$ participants. Work in the four-element field with $\omega^2=1+\omega$. Let $X=CB$ be $m$ through-readings of $m-1$ old clients. The columns of $C$ span the sum-zero subspace. The old orders are $V=DQ$ with $D$ invertible. On every meeting apply the involution
+
+    S(x,y)=(x+\omega(x+y),y+\omega(x+y))
+
+to the through-readings and their two rows. On a through-disagreement also apply it to the orders and their rows. All prior inputs remain recoverable by solving the present systems. The old authorization is itself unchanged by its contact.
+
+An extra physical duty
+
+Present the orders as $Y_i=V_i+f(X_i)$. Require every authorized use to change at least one physical order for every old input. On disagreement the two old and two new through-symbols exhaust the field. Thus the change in the physical order sum is $\sum_x f(x)$. If this vanishes the two displacements are equal and can both be canceled by a suitable $V_i+V_j$. A nonzero sum suffices and is necessary.
+
+Let $\bar x=x^2$, $N(x)=x\bar x$, zero at zero and one elsewhere. Every function on the four symbols whose sum vanishes is binary affine. Up to that freedom and a common rescaling this forces
+
+    Y_i=V_i+\omega N(X_i),\qquad \partial(Y_i+Y_j)=\omega N(X_i+X_j).
+
+The symbol $\partial$ means change under an actual contact. The comparison physically changes an occupied pair. The chart also updates its answer to joint variations of earlier inputs. The companion gives a representation that survives the loss of one whole packet including its two reports under a specified initial chart.
+
+§ 33   DCCCLXV / 33   /   The same cause at many later locations
+
+Consider an actual authorized encounter at $u,v$ with contrast $\xi=X_u+X_v$. Let $e=e_u+e_v$ in packet coordinates. For analysis omit it in a second history with identical later offers. If $P$ is the product of subsequent through-operations, put $\Delta=Pe$. The through-readings differ by $\omega\xi\Delta$. For any later pair let $a=\Delta_i+\Delta_j$ and $L=X_i+X_j$. Then
+
+    L_{\rm real}+L_{\rm omit}=\omega\xi a .
+
+The actual through-reports already encode the direction. If $C_* g=e$ immediately before the seed, then $(C_i+C_j)g=a$. No subsequent contact looks up $u$ or $v$.
+
+What gets written
+
+Pad each old row $C_i$ with a final zero, denoting it $C_i^0$. Store the order-report row as $F_i=D_i+X_i\overline{C_i^0}$. Under the true local operations the physical pair satisfies
+
+    \partial(F_i+F_j)=L \overline{C_i^0+C_j^0}.
+
+Indeed the two cross terms from simultaneous changes cancel and $\omega+\omega^2=1$. Testing the jump on the conjugate direction $\bar g$ with the padded coordinate ignored gives $J=L\bar a$. Hence
+
+    J_{\rm real}+J_{\rm omit}=\omega\xi N(a).
+
+Every responsive pair has the same causal displacement in that direction. The full row updates even though nobody specifies which contrast is of interest.
+
+What this does not say
+
+An actual recipient sees only one history. The counterfactual identifies a cause, without furnishing a label or a copy of what would have happened otherwise. Knowing the present readings generally cannot identify which previous encounter was taken as the reference.
+
+There are $m(m-1)+m^2$ occupied four-symbol report coefficients. Every contact has access to two rows, of growing length. This way of achieving many independent uses is expensive even though it needs no fresh cell per contact.
+
+§ 34   DCCCLXV / 34   /   Count independent actions, then cascades
+
+Offer unordered pairs at rate $1/(m-1)$ each. Observe a window of length $u>0$ after a delay $2\ln m$ in units of mean participation. The probe window and delay belong to the analysis. The population takes neither as input.
+
+Theorem 10 Many independent comparisons
+
+For uniform old inputs conditional on a fixed nonzero seed contrast, let $M$ count pairs that meet only each other once in this window and have $a\ne0$. Then
+
+    M/m\ \longrightarrow\ (3u/8)e^{-2u} \text{in probability}.
+
+With high probability over the offers, these $M$ two-bit controls are jointly uniform and independent conditional on the offers and the seed contrast. Almost all of them individually need $(3/4+o(1))m$ earlier through-values for exact prediction from those coordinates, even with the seed contrast known.
+
+Reason. The four frequencies of $\Delta$ converge to $1/4$ each. The same spreading applies to any fixed pair pulled back through the transpose. A form on the sum-zero subspace has minimum support $m$ minus its largest coefficient multiplicity. The seed equation can save at most two more coordinates. At the window start, the only two constraints on the through-values are their zero sum and $\Delta^{\mathsf T}X=\xi$. Disjoint responsive pair rows are independent modulo both constraints when a vertex is uncovered. Isolation counts concentrate by a second-moment calculation. Sections 6–7 supply the stopping estimates and proof.
+
+An actual changed answer reaches a third party
+
+Also count isolated triples with offers $(i,j)$ then $(i,k)$. Require that both physical orders change at each use, that omitting the seed disables both, and that suppressing the first use disables the second. A sufficient pattern has limiting count per site
+
+    3u^2 e^{-3u}/2048 .
+
+At $u=2/3$ this is about 88 per million. Two populations of 131,072 gave 19 such triples together and 17,202 responsive isolated pairs. The large runs simulate the projected process, with the full reports checked separately in small cases. Independent inputs were already present. The original meeting did not generate that entropy.
+
+§ 35   DCCCLXVI / 35   /   When the meeting really is the origin
+
+Recursion LVII, R901, constructs temporary centers using contrasts in additional reference material. Can the work itself supply the contrast? In the shared-bit model take one stationary cut. At every position the ordinary permission to repair is
+
+    P_j=s_{j-1}⊕ s_{j+1}=w_j⊕ w_{j+1}
+
+on classical configurations. Call $j$ isolated to radius $R$ if $P_j=1$ and the next $R$ contacts on each side are blocked. No rule checks this condition. The meeting is already the only active one there.
+
+Theorem 11 Origins of all sizes
+
+At a specified location in the stationary line the probability is exactly $2^{-2R-1}$. In a growing ring the largest such radius divided by $\log_4 N$ tends in probability to one. At every $R\to\infty$ below $(1-\epsilon)\log_4 N$ the number of centers divided by $N 2^{-2R-1}$ tends to one.
+
+Proof. Every finite permission string on the line has four local preimages. Set its first two shared bits and solve successively for the rest. Thus the permissions are independent fair bits. The same is true on small arcs of the ring and on unions of two such arcs leaving a gap of at least two sites. To see this cut the ring inside that gap. Each required XOR edge then belongs to a forest. Two candidate centers at separation at most $R$ exclude one another. At separations from $R+1$ to $2R$ their joint probability is at most $2^{-3R-2}$ by counting the union. Farther apart they are independent. Hence the variance is $O(N 4^{-R})$ for these radii. The upper threshold uses a union bound and the lower threshold uses this variance estimate.
+
+The price
+
+A single isolated meeting is a typical feature somewhere on a large ring at logarithmic scales. It is exponentially rare at a specified location at large radius. At one such meeting the wall configuration is a step. The whole left interval agrees internally, the whole right interval agrees internally and the two values differ. The law does not plant that step, find a maximum or wait for its appearance.
+
+§ 36   DCCCLXVI / 36   /   How many real repairs can it start?
+
+For one such center examine the inner region within $\lfloor z\rfloor$ sites at $z=2g|t|\to\infty$, with $2z\le(1-\epsilon)R$ and fixed $\epsilon>0$. Take the large ring limit before the growing scales, or $R=O(\log N)$ below the threshold on page 35. Observe only the initial and final cuts.
+
+Theorem 12 Growth from a single permission
+
+In probability, conditional on that initial event, the following counts divided by $z$ tend to
+
+    \begin{array}{lr} \text{Previously wrong answers now correct} &1/\pi\\ \text{Of those, also changing the working bit} &1/(2\pi)\\ \text{Currently enabled meetings on the two sides together} &32/(3\pi^2). \end{array}
+
+Erase just the central coupling from the Hamiltonian for this interval and the probability of any new correct answer in the inner region tends to zero. This last experiment disables one bond throughout. It does not identify a particular first jump in a coherent history.
+
+Proof. Orient coordinates for the calculation so the initially correct half is on the left. The occupied success modes form a step. A specified initial basis state evolves by exterior powers. Hence inclusion probabilities at the second cut are minors of the step kernel $Q$ of page 13, with an immaterial conjugation. If the initial state outside the step is arbitrary in the bit basis, its effect on each interior kernel entry is exponentially small by Cauchy--Schwarz and the contour bound on page 14. The nearest omitted source is farther than $R-z-O(1)>(1+c_\epsilon)z$. This remains true on the ring by taking the remote cut in the calculation of page 9. Removing the central edge leaves a constant initial value on each half up to distance $R$. The open half-line propagator is the difference of a free kernel and its mirror image across the missing bond's exterior endpoint, by odd extension. The same tail bound and a union bound give the suppression claim.
+
+New successes on the right have mean $\sum_{d\ge1}\min(d,\lfloor z\rfloor)J_d^2+O(1)+o(1)$. The velocity law gives $z/\pi+o(z)$. The sum has variance at most its mean by the two-site minors. Each such new success changes the working bit independently with probability $1/2$ on the uniform customer inputs.
+
+§ 37   DCCCLXVI / 37   /   The offspring can act again
+
+A meeting is live when exactly one neighboring success is present. If the local diagonal weights are $p_i,p_{i+1}$, its probability is
+
+    p_i+p_{i+1}-2p_i p_{i+1}+2|Q(i,i+1)|^2 .
+
+At $i/z\to u\in(-1,1)$ relative to the original meeting this tends to
+
+    2p(u)(1-p(u))+\frac{2(1-u^2)}{\pi^2}, \qquad p(u)=\arccos(u)/\pi.
+
+Use pages 14 and 19. Integrating over $[-1,1]$ gives $8/\pi^2+8/(3\pi^2)$, by substituting $u=\cos\theta$. The value above one for the integral counts both sides of a growing interval of length about $2z$.
+
+For concentration, write the indicator of unequal occupations as $n_i+n_{i+1}-2n_i n_{i+1}$. In the covariance of two disjoint such tests, terms in the minors that never connect the two pairs cancel. Every remaining determinant product contains at least two cross entries. Bound their product by half the sum of their squared magnitudes and all other factors by one. The number of terms is absolutely bounded. The variance of the sum is therefore $O(z)$ by $\sum_k |Q(i,k)|^2=Q(i,i)\le1$, including $O(z)$ overlapping pairs. This proves the third limit on page 36.
+
+$z$ | New correct per $z$ | Eligible per $z$
+
+8 | .314718 | 1.081894
+
+128 | .318079 | 1.080082
+
+2,048 | .318295 | 1.080706
+
+Limit | .318310 | 1.080759
+
+The same eligibility deficit that isolates an encounter gives it room to generate successors. In a large disordered population the number of isolated centers can grow while their fraction goes to zero. These calculations establish a collective response to a particular origin. They do not establish that each successor can name that origin.
+
+§ 38   DCCCLXVI / 38   /   How the branches fit together
+
+System Theory / How Long an Answer Lives
+
+That study distinguishes an ordinary recoverable obligation, a circulation that can be copied and a relative sign requiring all live links. Its receivers can lose the last while retaining the other two. Here there is a comparable separation inside a uniform population. The old records have a present decoder. The physical permission to act is an even two-wall observable. Which record must change is a difference of two much longer sign products. Liveness has a squared two-mode return. The side has a Gaussian return. The equal-time sharing rules and the energy regimes differ. We do not transfer the other study's time or cost exponents.
+
+Recursion LVII and the return seam
+
+R901--R903 give an additional comparison per socket, a common scale and coherent mode projections. Pages 35–37 give the isolation cost using only the old activity. System Theory's When the First Repair Finishes supplies a geometry for reuniting all shares. Our isolated center generates new repairs without an imposed seam. It does not certify reunion of the original relative phase.
+
+Recursion LVI / Who Owns the Next Answer?
+
+The present customer frame still telescopes. A closed route of the entire shared string changes no old customer. A return of just the public errors can miss the global complement, which selects the opposite side. The example gives a specific charge for making a previously invisible choice physical. It does not bypass the cost of recording an arbitrary permutation of owners. Recursion's early two-transfer witnesses and our classical cascades use different hardware and time assumptions.
+
+Lean / Finite targets
+
+The first useful target has only eight pairs of tables. Show that live repair plus single-pivot recovery forces exactly one of the two records to change. Then formalize the subspace intersections of page 12, or the four-symbol identity on page 33. The replay checks these as mathematics and executable calculations. There is no new proof-assistant certificate here.
+
+The common feature is a distinction whose local use can be cheaper than an independent observer's attempt to recover it. Any comparison between models must keep the promised answer, observation time, material and allowed access fixed.
+
+§ 39   DCCCLXVI / 39   /   What has actually assembled?
+
+The strongest simultaneous result
+
+In a representation of the previous size, loss resistance at a shared input forces an encounter to choose between two real record changes. Every encounter can serve as the origin of the same analysis. The nearest-neighbor dynamics makes that present choice sensitive to earlier live interventions throughout a growing interval. Its optimal coherent access curve has a linearly moving radius and a cube-root transition width. The law contains neither a clock nor a receiver centered on one selected encounter.
+
+What the other constructions add
+
+The classical two-port system can use the comparison of two earlier actual working encounters to decide whether a present exchange takes place. A third construction supplies many independent current controls whose actions are affected by one earlier contact. Each uses a separate additional resource. No multiplication of these guarantees is justified.
+
+What remains to be derived
+
+A label for an old meeting, an arbitrary chosen past bit and a comparison acting at the present contact are different obligations. In particular, the known same-occasion relations on page 23 are still supplied to a collective decoder. A finite landmark in an otherwise free channel does not by itself give a linear rate. A local action sensitive to many past inputs need not store which past event mattered.
+
+The next test is to make the age reference with the repairs themselves. Can a family of encounters that cannot name one another leave enough evidence of belonging to the same occasion to make an earlier choice usable again? Charge every relation to the existing material. Require the eventual decoder to be another allowed encounter.
+
+The research packet includes the three independent mathematical companions, the direct spin and interval checks, the scaling and timing calculations and an offline lab. All numerical results are tests of the proposed laws. No claim is made that preservation alone chooses those laws, that an irreversible direction follows, or that this supplies a general-purpose collective receiver.

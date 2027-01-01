@@ -1,0 +1,575 @@
+When Two Answers Meet
+Common World · DCCCLXVII–DCCCLXXX   /   Research draft
+Source paper   When_Two_Answers_Meet.pdf
+
+§ 1   DCCCLXVII / 01   /   How can two arrivals know?
+
+One encounter sends two answers apart. Each changes other answers while away. At a later meeting, neither arrival brings the name, location or date of the first encounter. What entitles them to act on each other's evidence?
+
+There are two ways for a wrong match to be excluded. A population can arrange that every allowed crossing has a common predecessor on the two histories. Or it can allow unrelated arrivals and distinguish them by what lies between them. Both are possible. They give different strengths of memory.
+
+A result inside the previous repair law
+
+On the line, when a success and a failure cross for the second time, they cross at the very same bond. They arrive with exactly the pair of answers that left the first encounter. Both statements hold through arbitrarily many overlapping trades, even with certain noncommuting operations on the answers. In stationary random traffic, almost surely every live meeting has such a predecessor and a successor. The mean wait for a particular pair is infinite.
+
+The old choice of record already returns. A stronger experiment makes the answer genuinely joint. With one extra occupied three-valued reading and one occupied work bit per site, an earlier choice can require an unbounded number of current readings to reconstruct. At reunion just two do it, and their comparison moves a working bit.
+
+A different customer gets repaired
+
+We also construct a meeting which takes the original choice away from the old population. Reverse the choice and everything left behind is identical. When the two descendants find each other again, a different old customer gets repaired. This costs a different local rule and four extra occupied bits per position.
+
+The recoverable occasion is defined by the arrivals themselves. A request for the seventeenth meeting after a specified beginning is a different question. Even the entire present population can fail that test.
+
+§ 2   DCCCLXVII / 02   /   A case you can follow by hand
+
+Write a failure as $\PP$ and a success as $\HH$. A live contact trades unlike statuses. To follow the calculation, put a trit on each. A failure carries its trit unchanged. A success adds or subtracts the passing failure's trit. The sign alternates on a repeated crossing because the old shared bit flips.
+
+Squares are failures, circles successes. Arithmetic is modulo three. Take shared bits $0,0,1,0,1$ across these reports. The first contact uses the circle and its right neighbor. The answer one changes the work bit on the side whose old record changes. The circle moves right again. Its new companion has changed its evidence.
+
+At this middle cut, the first answer equals the circle's one, plus the second square's two, plus the first square's one. Omit any of these three readings and the answer becomes completely uncertain under the fair input law. On crossing the second square back, the circle carries zero again. At the next meeting the old choice one follows from two arrivals.
+
+No gate knows which row of this diagram it occupies. The steps show a possible history. The rule and the proofs below apply to all allowed histories.
+
+§ 3   DCCCLXVIII / 03   /   Keep every old customer
+
+Use the undirected cycle of the earlier one-loss bank. On a line we mean its local limit. Indices throughout belong to the proof. There are $N-1$ independent old bits represented by $N$ evaluations $x_i$ with even total parity. Each missing evaluation is the sum of the others modulo two. A record $r_i$ sits between shared bits $s_{i-1},s_i$. The old answer, its public reading and its error are
+
+    x_i=r_i⊕ s_{i-1}s_i,\qquad v_i=r_i⊕(s_{i-1}\lor s_i), \qquad w_i=x_i⊕ v_i=s_{i-1}⊕ s_i .
+
+The old bank and $s$ determine the records. Write $\PP$ for $w=1$, $\HH$ for $w=0$. At bond $j$, put $(L,S,R)=(s_{j-1},s_j,s_{j+1})$. A repair is live precisely when $L\ne R$. It flips $S$ and adds $L,R$ to the respective records. This trades the two statuses. The record with exterior bit one must change. Losing one record or one live central shared bit is correctable. For the latter, the two fillings differ in total old parity by $L⊕ R$.
+
+The working operations
+
+Each report also owes a pair of operands and a working bit $d$. On failure show the original triple. On success exchange the operands when $x_i=1$, call them $a,b$, and display
+
+    (a⊕ d,\ b⊕ a,\ a).
+
+Between adjacent successes, add each displayed working bit into the other's second cell. Undo these commuting additions, then recover $a,d,b$ in that order and undo the operand exchange. Denote this reversible presentation by $W_{x,s}$.
+
+Every change $s\to s'$ below acts by $W_{x,s'}W_{x,s}^{-1}$ on those customers. Unaffected factors cancel, so the basic move uses at most four triples. Overlaps telescope. No original client, comparison, or single-loss obligation is retired.
+
+§ 4   DCCCLXVIII / 04   /   Where the participants come from
+
+Track the transfer of failure to the newly failing report and of success to the newly successful report. Do nothing at equal statuses. Two failures never pass one another. Two successes never pass one another. We can therefore speak of their ranks in a proof without storing ranks anywhere.
+
+Theorem 1 The pair determines its meeting place
+
+If the same $\PP$ and $\HH$ meet repeatedly on a line, every meeting occurs on the same bond. Their order at consecutive trades reverses. The record that has to change is always on the same physical side.
+
+Proof. On a finite open interval, number both species independently from one. When $\PP_a$ and $\HH_b$ meet, exactly $a-1$ failures and $b-1$ successes precede the pair. The meeting starts at position $a+b-1$. Their order changes only when they cross each other. The same count by differences proves the assertion on the infinite line.
+
+Read the shared bit immediately to the left of a failure. When that failure moves, its enclosing pair of shared bits moves with it unchanged. For instance $(L,1-L,1-L)$ becomes $(L,L,1-L)$ as a failure moves right. When another failure moves, it cannot change either of those enclosing bits. Thus the failure carries its own left value $L$, and at either orientation of a meeting the exteriors are $L,1-L$. The original side follows. The sign convention reverses with reflection.
+
+The old sign is already recoverable at the next crossing. This alone is a weak memory result. One failure carries its side information even if its partner never returns. We will require a second answer for which either arrival by itself leaves complete uncertainty.
+
+Scope of the count
+
+Use a line, or the part of a cycle history lifted without ambiguity to a line. On a ring the same material pair can wind into another meeting. The later finite-ring construction protects identity even in that case.
+
+§ 5   DCCCLXIX / 05   /   A cancellation without a schedule
+
+Give each status a finite occupied register. At a trade, allow an arbitrary reversible map on those two registers, following their statuses to the new places. A crossing in the opposite order applies the inverse. The forward map can depend on the pair, provided the same pair always has the same rule. Pair dependence here is a mathematical allowance. Our implementation uses only the shared bit.
+
+Theorem 2 Exact return of both outgoing registers
+
+Between any consecutive crossings of a particular pair, the intervening operations return their two departing registers exactly. At reunion the new crossing undoes their earlier joint operation. This holds even for unitary maps on entangled inputs. It requires no commutation of successive maps on a shared participant.
+
+Proof by induction on the intervening word. Take two consecutive crossings of $A,B$. Between them $A$ is on the same side of $B$ and returns to its previous departure place. It ends with exactly the same members of the opposite species on each side, by order preservation. Every intervening crossing of $A$ with $C$ must therefore be paired with another crossing of $A$ with that $C$.
+
+Take the first such crossing. Its next occurrence lies strictly inside the interval. By induction, the intervening subword acts as identity on $A,C$ tensored with an operation on everyone else. The two $A,C$ operations cancel across it. Remove this block from the list of effects on $A$ and repeat. This leaves identity on $A$. Apply the same argument independently to $B$. An operator that acts trivially on each of two factors in this sense acts trivially on both together. The empty interval starts the induction.
+
+The proof pairs events for the analyst. The physical system never pairs them in a list. Order prevents an unrelated crossing from leaving an uncompensated change on a returning participant.
+
+§ 6   DCCCLXIX / 06   /   Why all histories agree at a cut
+
+There is another proof which also controls interference. Hold the endpoint shared values fixed on an open chain. Order the failure positions $p_1<\cdots<p_k$ and put $b_a=p_a-a$. These nondecreasing integers count the successes before each failure.
+
+The square calculation
+
+A legal step changes one $b_a$ by one, subject to the same bounds and weak order. If two different decreases are simultaneously possible, they can occur in either order. The corresponding contacts are disjoint. Even at distance two, they share at most a read-only exterior bit in the base law. The customer frames cancel. The pair maps on different arrivals commute.
+
+Every path of decreases reaches the all-zero vector. By induction on $\sum b_a$, all decreasing paths to zero implement the same map. For two distinct first steps use the common two-step square, then the induction hypothesis on the smaller shapes. For the same first step apply induction immediately.
+
+Let $F_b$ be the inverse of that canonical descent. For every edge $b\to c$ the actual register operation is therefore
+
+    F_c F_b^\dagger .
+
+Products telescope on any path, including paths that leave the interval between their two endpoint shapes. All closed paths act as identity.
+
+What is necessary
+
+For reversible maps on this configuration graph, identity on every elementary square is necessary and sufficient for complete path independence, by the same proof. A nontrivial square gives two routes with different results. This equivalence is for the complete registers. Some selected questions can still be insensitive to a particular difference.
+
+There is no physical sorting step. The sorted word is a proof reference, removable from every comparison. It gives neither an initial state nor a direction to the dynamics.
+
+§ 7   DCCCLXX / 07   /   Make an answer from both sides
+
+Give each report one occupied trit and one occupied bit $u_i$. The trit travels with the status. The bit stays at the report. They can start in any state. The old service runs unchanged at every live encounter.
+
+Call the arriving failure and success readings $p,h\in\Z/3\Z$. Set $e=(-1)^S$ from the actual shared bit. In addition to trading the statuses, perform
+
+    p'=p,\qquad h'=h+ep,\qquad q=h-ep.
+
+Use $q$ immediately. At zero do nothing to the extra work bits. At one flip $u$ at the report whose old record must change. At two flip $u$ at the other report. The sign used for addition distinguishes whether the failing or the successful side owes the record change. No orientation of the line appears.
+
+Theorem 3 A joint decision repeats exactly
+
+The contact is a local involution. Whenever these two arrivals meet again they compute exactly their previous $q$ and implement exactly the previous choice of work operation.
+
+Proof. Crossing flips $S$. The opposite crossing subtracts the previous increment, and
+
+    h'-(-e)p'=h+2ep=h-ep\pmod 3 .
+
+The selected physical side of the record stays fixed. Thus the same work bit flips twice on immediate reversal. For a delayed return, Theorem 2 restores the trits at the inputs of the opposite crossing. The intervening work at a site can change its $u$. The repeated action is on the current occupied bit.
+
+At fixed status and shape history, independently uniform trits remain uniform and independent. The work bits stay independent of them if independently fair at the start. Either trit alone leaves $q$ uniform. Both are required. Two thirds of live crossings do physical extra work, or one third of all fair proposals. The customer triples and old record change on their own terms.
+
+§ 8   DCCCLXX / 08   /   Why three values are enough
+
+Is the joint comparison simply installed in the interaction? Part of it is. Choose transport by addition on the success, leave the failure trit intact, and require an answer which is equally hard to predict from either share. Ask that the same answer govern both directions. These requirements select the comparison.
+
+Theorem 4 Small alphabet classification
+
+On a common alphabet of size $k$ take the transport $h\mapsto h+p$ in one direction and its inverse in the other. Require $k$ equiprobable answers independent of either individual uniform reading. At $k=2$ this is impossible. At $k=3$ the answer of page 7 is unique up to renaming its values.
+
+Proof. Write $Q(p,h)$ for the forward table. Every row and column must be a permutation, since every conditional answer has probability $1/k$. The reverse table is forced to be $Q(p,h-p)$ and must also have permutation columns. Rename output symbols so $Q(0,h)=h$.
+
+At order two row one must interchange the entries. Shifting it back aligns it with row zero, destroying the reverse columns. At order three the other rows must be the two fixed-point-free permutations. They are the shifts by $1$ and by $-1$. If row one shifts by $1$, reversing aligns it with row zero. The other choice gives $Q(p,h)=h-p$, which works. Of twelve unnormalized order-three tables exactly six survive.
+
+A real counterfactual
+
+Hold the entire status history fixed. Change one input trit at a specified crossing to change $q$ from one to two. The next crossing of this pair occurs at exactly the same opportunity. Its selected work site changes with certainty. Elsewhere, intervening work may differ. The stronger construction on pages 19–22 keeps even the intervening old material identical.
+
+The minimality statement concerns this transport and perfect individual uncertainty. There is no universal three-state lower bound on memory.
+
+§ 9   DCCCLXXI / 09   /   Exactly where the evidence goes
+
+Select one trade for analysis. Let $H$ be its success and $P_*$ its failure. Just before the trade write $h_0,p_*,e_*$ for the readings and sign, so $q_*=h_0-e_*p_*$. At a later cut list as $B$ the failures now on the opposite side of $H$ from their position at the initial cut.
+
+Theorem 5 Exact support at every cut
+
+Let $e_a$ be the sign of the first crossing of $H$ with $P_a$ since the initial cut. Conditional on the status history and shared lift, the earlier verdict is
+
+    q_*=h_{\rm now}-\sum_{a\in B}e_a p_a-e_*p_*.
+
+Its minimal support among all present trits has size
+
+    K=1+|B\cup\{*\}|.
+
+If any required trit is absent, even all remaining current data leave $q_*$ uniformly uncertain under fair independent initialization.
+
+Proof. Contributions on consecutive crossings with the same failure cancel, by the reversal of $S$. Exactly the failures in $B$ contribute once. If $P_*$ is among them its coefficient is $-2e_*$, which is still nonzero. Every displayed coefficient is invertible modulo three. At fixed status history the trit transformation is a permutation. Extra work bits are independently masked by their arbitrary fair starting values. Old customer operations are independent of the trits. This proves both sufficiency and necessity, including for adaptive inspections that stop with a required symbol unexamined.
+
+The order of failures never changes. The ones that have switched sides form a contiguous list of ranks. Every crossing of $H$ moves it one site. Consequently $|B|=|D|$, where $D$ is its signed displacement from just before the selected trade. Thus
+
+    |D|+1\ \le K\le\ |D|+2 .
+
+§ 10   DCCCLXXI / 10   /   Why this is an observer
+
+After the meeting on page 2, let the success pass $k-1$ further failures in the same direction. Its original answer now requires $k+1$ occupied trits. The next $k-1$ reverse encounters undo those additions. At the final reunion two trits determine the choice. There is no store of the intermediate comparisons and no switch from writing to reading.
+
+Colored cells carry necessary evidence. The circle is the moving success. Each row shows a different cut in a possible history.
+
+Working without the analyst's information
+
+The formula on page 9 grants an external reader the whole ancestry. It proves a lower bound even with that advantage. The local mechanism uses none of the formula's labels. Every other meeting makes the same computation for its own participants, changing their evidence while preserving the possibility of this return.
+
+The dispersed answer is a reversible function of occupied material. It is neither independent new entropy nor a retained archive of all verdicts. Given a fixed shape, one cannot extract more independent trits than the original trits. Many earlier encounters share the same answer. A return proves agreement with the last common crossing, without saying how many times that agreement has already occurred.
+
+§ 11   DCCCLXXII / 11   /   Will they actually meet again?
+
+Work on the infinite line. Give each neighboring pair rate-one independent random opportunities. On a finite ring this corresponds to uniform independent proposals with a random total count. The rule sees only the inputs. Random traffic is an assumption. The two-sided stationary process starts in local equilibrium at any chosen cut. Shared bits are independent fair, hence so are statuses on the line. Finite histories around any bond exist by the factorial bound on ordered chains of proposals of increasing length.
+
+Theorem 6 First meetings count a range
+
+At a fixed bond let $J(t)$ count rightward failure crossings minus leftward ones since zero. For $t\ge0$ set
+
+    R(t)=\max_{0\le s\le t}J(s)-\min_{0\le s\le t}J(s).
+
+The number of distinct pairs crossing this bond during the interval is exactly $R(t)$.
+
+Proof. Knowing $J$ fixes the change in the last failure rank on the left and in the last success rank there. Every upward step across the integer edge $(k,k+1)$ uses the last failure to the left and first success to the right at level $k$. A downward step uses the very same pair. Different levels give different pairs. A nearest-neighbor walk visits exactly as many different edges as its range. Theorem 1 prevents another bond from having served one of these pairs.
+
+Let $\tau$ be the wait to the next crossing of the same pair under the law at a typical live crossing. This law, written $\Prb_*$, takes a fair live pattern, trades it, and runs fresh opportunities. Count the last occurrence of each pair before $t$. Stationarity and live intensity $1/2$ give the exact identity
+
+    \E R(t)=\tfrac12\int_0^t \Prb_*(\tau>u) \dd u .
+
+No independence of successive waiting times is required. An identical identity counts meetings missing a predecessor since a finite start.
+
+§ 12   DCCCLXXII / 12   /   A calculation from random trades
+
+For this proof alone swap fictitious labels on every proposal, including proposals between equal statuses. Transport the initial fair statuses with those labels. This gives the right status field and current. It does not give the physical genealogies on page 4.
+
+Let $M_t$ count labels starting to the left of the bond and ending to the right. The reverse count is equal. A label moves as a symmetric continuous-time walk $X_t$ of rate one each way. Thus
+
+    \E M_t=\sum_{d\ge1}\mathbb{P}(X_t\ge d)=\E X_t^+ \sim \sqrt{t/\pi}.
+
+Indeed $X_t$ is the difference of two independent rate-one Poisson counts, with variance $2t$. Its scaled characteristic function gives the normal limit, and the second moment bounds the tails of the first.
+
+Why this count concentrates
+
+Color all initially left labels one and others zero. Let $u_i(t)$ be the expected color. It solves the nearest-neighbor heat equation. For a set $A$ of $r$ distinct sites the expected product of colors solves the $r$-particle exclusion equation, by applying the exchanges to its arguments.
+
+The product $\prod_{i\in A}u_i$ is a supersolution. The moves to an unoccupied site in this equation cancel against the corresponding single-site terms. Each neighboring pair $i,j\in A$ leaves the nonnegative remainder
+
+    (u_i-u_j)^2\prod_{\ell\in A\setminus\{i,j\}}u_\ell .
+
+The initial values agree. Integrating the remainder against the positive exclusion evolution proves domination. Summing over distinct sites on the right shows
+
+    \E[M_t(M_t-1)\cdots(M_t-r+1)]\le(\E M_t)^r .
+
+In particular $\Var M_t\le\E M_t$. One can first truncate all sums and take their monotone limits. We will also use these bounds for higher moments.
+
+§ 13   DCCCLXXIII / 13   /   The quarter-power law
+
+Conditional on the fictitious exchanges, $J(t)$ is the sum of $2M_t$ independent centered fair bits with coefficients $+1$ or $-1$. Their variance is $1/4$ each. The difference of two coefficient vectors at $s,t$ has squared length twice the analogous crossing count for that interval. Its distribution uses only $|t-s|$.
+
+A short functional limit proof
+
+Put $\sigma^2=1/(2\sqrt\pi)$. On $0\le u\le1$,
+
+    T^{-1/4}J(Tu)\ \Longrightarrow\ \sigma B(u),\qquad \E B(u)B(v)=\tfrac12(\sqrt u+\sqrt v-\sqrt{|u-v|}),
+
+where $B$ is a centered continuous Gaussian process.
+
+For any finite list of times, concentration on page 12 and polarization give convergence of every scaled conditional covariance to the formula. In any fixed linear combination the maximum scaled coefficient is $O(T^{-1/4})$. Expanding the product of cosine characteristic functions, the fourth-order error is bounded by a constant times the largest coefficient squared times their sum of squares. This proves the Gaussian assertion.
+
+For increments of length $v\ge1$, expanding an eighth moment leaves only indices used at least twice. The conditional bound is $C(M_v+M_v^4)$ in expectation over exchange histories, giving $C'v^2$ by page 12. After rescaling and linear interpolation on the unit-time grid this gives $C”|u-v|^2$ for the eighth moment, also inside one mesh cell by linearity. At dyadic level $k$ the eighth norm of the largest increment is at most $C2^{-k/8}$. Summing these norms proves tightness and uniform integrability of the maxima. The largest number of bond proposals in a unit cell has eighth norm $O(T^{1/8})$ by summing eighth moments. The rescaled interpolation error therefore vanishes.
+
+Thus $\E R(T)\sim\kappa T^{1/4}$ where $\kappa=\sigma \E[\max B-\min B]$ is finite and strictly positive.
+
+§ 14   DCCCLXXIII / 14   /   Certain return, infinite mean
+
+Theorem 7 Waiting time of a typical crossing
+
+For the same pair, in equilibrium with the specified random opportunities,
+
+    \boxed{\Prb_*(\tau>T)\sim\tfrac{\kappa}{2}T^{-3/4}.}
+
+To prove it, the integrand on page 11 is decreasing. The difference quotients of $\E R$ on $[T,(1+\delta)T]$ and $[(1-\delta)T,T]$ bound $\Prb_*(\tau>T)/2$ from below and above. Divide by $T^{-3/4}$ and take $T\to\infty$, then $\delta\downarrow0$. Both quotients give $\kappa/4$ after scaling.
+
+The tail vanishes, but its integral diverges. Every positive moment below order $3/4$ is finite and all at or above that order diverge. Reversibility gives the same conclusion backward. The expected number of exceptions at any fixed bond in a bounded interval is zero. By countable exhaustion, almost surely every live trade on the whole line has a finite previous and next crossing of its pair.
+
+Remove the assumption of a long recorded past
+
+Initialize the population from fair disorder at zero. In a duration $T$, the expected fraction in pooled counts that lack an earlier crossing since this start is
+
+    \frac{\E R(T)}{T/2}\sim 2\kappa T^{-3/4}.
+
+This is a ratio of expectations. The gate is never told to wait for the error to fall. If one demands zero mistakes about an arbitrary recent beginning, the task changes.
+
+Meetings are frequent in aggregate even though the mean wait of a particular pair is infinite. The same distinction separates having a reliable question to answer now from being able to promise when a specified question will return.
+
+§ 15   DCCCLXXIV / 15   /   How many arrivals are necessary?
+
+Under the law of a typical crossing, follow its success $H$. Let $D(t)$ measure displacement from just before that crossing. Let $K(t)$ count the necessary present trits for the earlier answer as on page 9.
+
+    \frac{K(t)}{t^{1/4}}\Longrightarrow |G|,\qquad G\sim {\cal N}(0, 2/\sqrt\pi).
+
+This is an ordinary randomly chosen later cut. It does not condition the pair to have remained apart the entire time.
+
+Proof
+
+Place a cut immediately after the departing success in space. Future status evolution starts from fixed values at two sites and independent fair values elsewhere. Under the fictitious exchanges this differs from a fair realization in at most two labels. The current changes by at most two and all interval counts by at most two. Reflection allows either orientation of the departure.
+
+The net rightward success current $C$ across this fixed cut is the negative of the failure current. If $C>0$ the tagged success is the $C$th success to the right. If $C\le0$ it is success number $1-C$ looking left from the cut, including the departure site. This follows directly from preservation of order.
+
+Uniformly over intervals of length at most $A t^{1/4}$ from the cut, success counts differ from half the length by $o_{\mathbb{P}}(t^{1/4})$. For the fair field this follows by the maximal inequality for sums of independent centered bits, or by a finite mesh followed by monotonicity. Two exceptional labels do not affect it. Tightness of $C/t^{1/4}$ allows $A$ arbitrarily large. Hence $D=2C+o_{\mathbb{P}}(t^{1/4})$. Apply page 13 and $K=|D|+O(1)$.
+
+For every fixed inspection budget the chance of covering the necessary trits at an arbitrary late cut tends to zero, even with the entire itinerary supplied. At a reunion the same population uses exactly two.
+
+§ 16   DCCCLXXIV / 16   /   What the population cannot certify
+
+A fresh start and a previous meeting can look identical
+
+Take any live present configuration in the finite model. One possible past starts in exactly this configuration, with no intervening offer at the pair. Another starts in its image under the live involution and makes that contact once. The entire present configuration is identical. Idle offers away from the pair can fill the same observation window. With full-support initialization both possibilities have positive probability under finite random traffic.
+
+No function of the current material can always distinguish the two. Even with a marked analysis cut, one can insert an immediate contact and its inverse. The number of previous meetings changes by two. Recovering the unique previous ordinal or an arbitrary event after a chosen date requires more information.
+
+What if the order constraint is relaxed?
+
+Give one success two identical-looking failure neighbors. After crossing one of them, let the two adjacent failures exchange their payloads and their material identities. Their statuses are unchanged. The next opposite crossing can use another failure. If their trits differ, the verdict can change. If they agree, a false identification is possible despite equality of the verdict.
+
+For example use order $\PP_b,\HH,\PP_a$. Trade the last two to get $\PP_b,\PP_a,\HH$. Permit the two failures to exchange identities and trits. The next trade across the same bond uses $b$. Set the central bit initially to zero and $(h,p_a,p_b)=(2,1,2)$. Then $q$ changes from one to two.
+
+§ 17   DCCCLXXV / 17   /   Allow all contacts at once
+
+On an open chain let $B_j$ vanish on blocked inputs and implement the full permutation on live ones. Its matrix is real symmetric. Take
+
+    H=g\sum_j B_j,\qquad g>0 .
+
+No scheduler or measurement appears in this law. Equal real amplitudes, a quantum state space and the new payload coupling are inputs.
+
+Theorem 8 A coherent implementation
+
+By page 6, in a fixed particle-number and boundary sector write the map on each occupied configuration edge as $F_cF_b^\dagger$. Include the old customer frames and work bits. The latter flip on a site of the crossing itself and obey all the squares. Thus, with $V=\sum_b |b\rangle\langle b|\otimes F_b$,
+
+    H=V(H_{\rm hop}\otimes I)V^\dagger,\qquad H_{\rm hop}=g\sum_j (|10\rangle\langle01|+|01\rangle\langle10|)_{j,j+1}.
+
+Consequently the amplitude from any shape $b$ to $c$ acts on the payloads by precisely $F_cF_b^\dagger$ times the scalar hopping amplitude. There is no sum of inconsistent verdicts from different routes to the same shape.
+
+Fix the input shape immediately after the parent trade. In every final shape where these ranks are adjacent in that same order, their input trits for the reverse trade are exactly the departing trits. To see it, hold the adjacent pair fixed and rearrange the two exterior words independently. Their counts on each side are fixed by the ranks. That path realizes the same register map as every path. Thus the local term on that bond couples the correct work bit coherently throughout the entire eligible subspace.
+
+The theorem is about amplitudes and an actual term of a static Hamiltonian. It does not assign a first return time to an unmeasured quantum history.
+
+§ 18   DCCCLXXV / 18   /   The weight of a coherent reunion
+
+Take the post-contact pattern $01$ at the middle, all other statuses independently fair. A final basis read would find the same ranks ready for reversal precisely if the pattern is $01$ and the net change $J$ in failure count on the right is zero. Only the analyst uses this count. Take open ends to infinity first and write $z=2g|t|$.
+
+Theorem 9 Late availability
+
+    \mathbb{P}(01\text{ finally}, J=0\mid01\text{ initially}) \ \sim\ \frac1{4\sqrt z}.
+
+This is the weight of a specified return sector. Its average over a uniform delay in $[0,Z]$ is asymptotic to $1/(2\sqrt Z)$. It is small. Exact action when the constituents are present offers no guarantee of on-demand access to a specified parent.
+
+$z$ | Sites | Weight | $\sqrt z$ times weight
+
+4 | 76 | 0.174994 | 0.34999
+
+16 | 104 | 0.065365 | 0.26146
+
+32 | 152 | 0.045924 | 0.25979
+
+64 | 236 | 0.031758 | 0.25406
+
+128 | 388 | 0.021892 | 0.24767
+
+These are finite open-chain determinants. The replay also compares twelve small cases with sums over complete initial and final configurations. The asymptotic proof is on pages 23–24.
+
+Two notions of useful return
+
+In classical traffic every live encounter can use its own prior verdict. In a coherent evolution different parents can contribute at the same place. The amplitude calculation describes exactly what is implemented when the specified ranks are together. A classical declaration about which history occurred would require another operation.
+
+§ 19   DCCCLXXVI / 19   /   Carry away the original choice
+
+The original side on page 4 was already attached to a single failure. Can we remove it from the old material, hide it from either descendant alone, and let its later recovery change which old customer gets repaired? The following separate construction does that on the ring. The complete proof and separation estimates are in Kin.md.
+
+Add four arbitrary occupied bits $(U,V,p,q)$ at each shared position. Write $H$ if $U=0$, and $F,B$ if $U=1$ and $V=0,1$ respectively. These letters are independent of the previous statuses. $H$ retains all its other data. Offer the following three operations at every position at equal rates.
+
+• Exchange complete four-bit words of neighbors with unlike $U$.
+
+• Perform the old basic live trade as before.
+
+• Offer a joint trade at a center fitting one of the patterns
+
+    F F H F F\ \longleftrightarrow\ F B H B F .
+
+Use the inner two carriers' ordered comparisons
+
+    y_L=p_L⊕ q_R,\qquad y_R=p_R⊕ q_L.
+
+Require them to be opposite. Require the old five shared bits to be $(a,b,c,1-b,a)$ with arbitrary $a,b,c$. Do the following in a single move.
+
+    \begin{aligned} (a,b,c,1-b,a)&\longmapsto(a,y_L,1-c,y_R,a),\\ (p_L,p_R)&\longmapsto(b⊕ q_R,(1-b)⊕ q_L). \end{aligned}
+
+Toggle both inner stage bits, retaining the $q$ values. Re-encode the records and customers on page 3. The old ordered exterior pair and the two cross comparisons have traded places. This is an involution.
+
+§ 20   DCCCLXXVI / 20   /   How a false match is excluded
+
+When $y_L=b$, just the center flips and the two inner statuses trade. Otherwise three consecutive bits flip and just the two outer statuses change. They are opposite precisely because the outside bits $a$ agree. Requiring both alternatives at the same receiver while conserving the number of failures forces that equality for this exchange.
+
+The three flips have a legal realization in the old moves. When $c\ne a$, perform both exterior flips before the central flip. Otherwise use the central flip first. The exterior flips are live together whenever the middle differs from $a$. The joint rule uses one table and needs no substep signal.
+
+Theorem 10 A local certificate for a common origin
+
+In cyclic order delete $H$ for analysis. The first kind of move preserves the order that remains. Each opening replaces four consecutive $F$ by $FBBF$. Neither guard can become a $B$ while adjacent to a $B$ in that order. Each of the two inner carriers therefore has exactly one possible closing partner. The two shares may separate spatially and travel around the ring. No opening, closing or guard role can consume just one of them.
+
+Without the guards two adjacent openings could allow a closing across the middle. With the guards, consider instead
+
+    H F B B F B B F H .
+
+The two $B$ flanking the central $F$ can have the correct separation and even pass the cross comparison. They belong to different transactions. The center refuses them. With the old test and all three opposed comparisons, the probability of this particular negative example per specified center is $2^{-21}$ under fair disorder. The letters cost $2^{-16}$, the old test $1/4$, and the three independent differences along a four-carrier path cost $1/8$.
+
+The same two end readings at the same separation can be genuine or unrelated. What intervenes is physically decisive.
+
+§ 21   DCCCLXXVII / 21   /   An intervention at the first meeting
+
+Take an actual opening. Reverse the old pair $b,1-b$ while holding the rest of the incoming shared readings, old answers, decoded customers and all extra bits fixed. Re-encode $r$ and the customer presentation. Both inputs meet every requirement.
+
+Immediately after opening
+
+In each experiment the shared material is $(a,y_L,1-c,y_R,a)$. The old answers and customer inputs coincide. Consequently all old physical records and customer presentations coincide as well. The only differences anywhere are the two transported $p$ bits. The two arrivals carry
+
+    (b⊕ q_R,q_L), ((1-b)⊕ q_L,q_R).
+
+Under the fair law even conditioning on the incoming comparisons leaves the two original $q$ bits independent and fair. Either entire carrier alone is independent of $b$. Together the carriers reveal the earlier exterior pair exactly.
+
+Before and at closing
+
+Couple the two futures by the same random proposals. No successful intervening operation uses either share to control anything else. The exchanges simply transport them. A closing reads the two values together, and the test of opposition succeeds for both choices of $b$. The same closing occurs at the same place and step with the same old state.
+
+The two restored exterior pairs now differ. Exactly one experiment repairs an inner report. The other repairs an outer report. Both retain all the original logical customers. This is a difference in which of them actually succeeds.
+
+In the finite replay an opening and a disjoint closing are separated by a stage with fourteen intervening carriers of type $H$. Flipping only the earlier choice routes the later repair to site 17 or site 15. The site numbers appear only in the audit.
+
+The two-stage distinction is paid memory. It is a local property that many transactions share. It neither counts elapsed steps nor distinguishes one pair from another.
+
+§ 22   DCCCLXXVII / 22   /   Genuine origins in a random population
+
+Give each proposal type rate one per center. Each is an involution, so uniform disorder at fixed old inputs is stationary and reversible. Let $N\ge9$. An opening guarantees at least four carriers and a hole, and at least two failures and two successes. Transporting holes among neighboring gaps can always present the four consecutive carriers with gaps $0,1,0$. Independently, the old moves arrange opposite inner statuses and opposite outer ones. The comparison still passes. From every state of the open transaction a finite route to closing thus exists. In a finite random chain closure occurs almost surely.
+
+Reverse this argument from a closing in a stationary two-sided history. Almost surely there was a unique physical opening for the pair's current stage. No matching or specially clean initialization is imposed.
+
+How often and for how long?
+
+At a given center the opening and closing rates are each
+
+    (1/4)^4(1/2)(1/2)(1/4)=1/4096 .
+
+Half the closings change the newly successful customer's working bit. Counting all three proposal families gives one such event per $24{,}576$ offers on average.
+
+Let $P_K=\mathbb{P}(3\le{\rm Bin}(N-1,1/2)\le N-2)$ and $P_D$ be the probability of two through $N-2$ failures in a fair even word. The density of outstanding transactable pairs is $P_KP_D/64$. Count a first carrier, three more and one hole available, the word $FBBF$ and opposite shares. Divide by the opening rate to obtain mean duration $64P_KP_D$. At a fresh start, initially present pairs account for at most this mean divided by $T$ of pooled closings up to $T$.
+
+Large gaps are atypical. The probability an opening ever reaches $L\ge2$ holes is at most $128 2^{-L}$ by counting downward exits. In the rare sector with just four carriers, at least $1/13$ reach separation $N/8$ before closing. The finite flow proof is in the companion.
+
+§ 23   DCCCLXXVIII / 23   /   The counting determinant
+
+Here is the proof of page 18. On a finite open chain let $U$ be the one-particle hopping evolution and $R$ the projection on the right half. In an ordered $k$-particle basis the evolution is the $k$th exterior power of $U$. Indeed differentiating lets one coordinate hop at a time. Collisions vanish and nearest-neighbor steps never invert the order. For an initially uniform occupation word the characteristic function of $J$ is
+
+    \chi(\theta)=\det B, B=\tfrac12(I+e^{-i\theta R}U^\dagger e^{i\theta R}U).
+
+This follows by summing the traces of the exterior powers, which selects every principal minor once. The register unitaries drop out by page 17.
+
+One transmission at a time
+
+Let $T_i$ be the nonzero eigenvalues of $(I-R)U^\dagger R U(I-R)$ on the left. For the two projections $R,U^\dagger R U$, each eigenvector there with $0<T_i<1$ pairs with its normalized right image under the second projection. In the resulting plane the latter projection has diagonal $T_i,1-T_i$ and off-diagonal $\sqrt{T_i(1-T_i)}$. The equal ranks pair the exceptional fully transmitted spaces as well. The two-dimensional determinants give
+
+    \chi(\theta)=\prod_i(1-T_i\sin^2(\theta/2)), \Var J=\tfrac12\sum_iT_i .
+
+On the infinite line the hopping amplitudes at displacement $d$ have modulus $|J_d(z)|$ by Fourier expansion of $e^{-iz\cos k}$, with $J_d$ the Bessel function. Thus $\sum T_i=\sum_{d>0}dJ_d(z)^2$. At fixed $z$ the finite limits are justified by the exponential series, whose terms below distance $d$ vanish. The cross-cut blocks converge in squared matrix norm, hence their positive products converge in trace norm.
+
+§ 24   DCCCLXXVIII / 24   /   Keep both central readings fixed
+
+For an integer $D$ with probabilities $J_d(z)^2$, multiply the Fourier wave by its shifted conjugate and integrate. This gives
+
+    \E e^{ivD/z}=J_0(2z\sin(v/(2z)))\to J_0(v),\qquad \E D^2=z^2/2 .
+
+The limit is the characteristic function of the cosine of a uniform angle. Uniform integrability gives $\sum T_i\sim z/\pi$ by taking the positive part. Thus $\chi(u/\sqrt z)\to\exp(-u^2/(4\pi))$.
+
+To retain the two central readings at both cuts, put diagonal weights $X,Y$ on the two specified sites, identity elsewhere. Replace the unitary product in $B$ by $Xe^{-i\theta R}U^\dagger Ye^{i\theta R}U$. The coefficient selecting precisely $01$ twice gives the unnormalized characteristic function. It is a fixed combination of evaluations with the four variables zero or one.
+
+Each evaluation perturbs $B$ by rank at most four and bounded norm. Near zero $B^{-1}$ is uniformly bounded. After dividing by $\det B$, the determinant reduces to a matrix of size at most four by $\det(I+AB)=\det(I+BA)$. Its variation from $\theta=0$ is $O(|\theta|)$ uniformly, since all phase derivatives have bounded norm. At zero, initial and final selected modes become orthogonal as their cross overlaps are fixed-distance hopping amplitudes tending to zero. Their fair occupation probabilities therefore factor, giving coefficient $1/16$.
+
+For domination the perturbed matrix is a contraction. Its singular values after the first four are bounded by those of $B$ shifted by four places, by restricting to the kernel of the perturbation. Since $\sum_i(1-s_i(B)^2)=2\sin^2(\theta/2)\sum T_i$, its determinant is at most $\exp(2-\sin^2(\theta/2)\sum T_i)$ in modulus. Fourier inversion and dominated convergence give $1/(16\sqrt z)$ at zero current. Divide by initial probability $1/4$. This proves Theorem 9.
+
+§ 25   DCCCLXXIX / 25   /   When there is no line
+
+A separate calculation by the Confluence branch keeps the earlier four-symbol packets. All unordered pairs can meet, so order cannot certify parentage. The packets already owe responses to many old questions. Two current answers can overlap on precisely the two independent directions that entered their common encounter.
+
+The actual test
+
+Subtract the modal coefficient from each of the two through rows and two order rows, abstaining on a tie. Require exactly two common nonzero columns $k,l$ in the order rows. Match the two order rows to the two through rows by maximizing total overlaps, again abstaining on a tie. Form for each matched pair of histories the ratio in each service
+
+    J(f,g)=\frac{f_k g_l}{f_l g_k}.
+
+Require nonzero factors and the two admissible nontrivial field values. The bit is whether the two ratios differ. Row and column rescalings cancel. Exchanging the common questions inverts both ratios and leaves the bit unchanged. Testing both the present and the trial output rows keeps the controlled order transfer reversible.
+
+At a common first active encounter the through and order transfers have the same two possible orientations. Their ratios agree exactly when the orientations agree. To use this observation after many other transfers requires a reliability proof. The branch derives it by following sparse working ancestries and bounding collisions, cancellations, arm mismatches and reverse tests. See Confluence.md, including the complete loss decoder.
+
+The necessary reference is in aligned old questions with an initially sparse presentation. There are no event names or named pairs. A report has size linear in the packet count, and the rule can scan the two reports. This is a different price for dispensing with the line.
+
+§ 26   DCCCLXXIX / 26   /   A window for shared history
+
+Let $m$ be the number of packets. Each unordered pair has opportunity rate $1/(m-1)$. A through disagreement has probability $\rho=3/4$. At time $T_s=(\tfrac12\log m+s)/\rho$ for bounded $s$, consider two incoming active histories. Call them clean when precisely one working encounter is shared.
+
+In this calibration the probability of a clean pair tends to
+
+    A(s)=\E\left[\frac{c}{4}e^{-c/2}\right],\qquad c=e^{2s}W_1W_2,\qquad W_i\text{ independent unit exponentials}.
+
+The probability of any discrepancy with correct recognition and abstention is $O(m^{-1/16})$ in the branch bound. The asymptotic fraction of offers which read a real one and thereby change both physical orders is $3A(s)/16$. Averaged over $|s|\le1/4$ this is about $1.56$ percent. The same contact rule runs throughout. The window is where the estimate applies.
+
+Packets | Reports | Wrong reports | Both orders redirected
+
+128 | 332 | 35 | 77
+
+512 | 715 | 64 | 226
+
+2048 | 1292 | 109 | 259
+
+8192 | 1610 | 57 | 374
+
+The independent replay uses different numbers of realizations at the different sizes. The last row contains 27,324 proposals.
+
+Why this result has a window
+
+Early meetings have little shared history. Much later, many different histories overlap. The test uses a particular intermediate sparsity. Starting with uniform random calibration instead removes the information about the list of offers because each specified update is a permutation. Even incorrect identifications preserve the duties of the report bank.
+
+§ 27   DCCCLXXIX / 27   /   What if the members are unknown?
+
+Return to the previous coherent sign problem. A specified contact has a positive or negative side. Its age is uniform over an interval of scaled length $Z$. Without references the best whole-population trace distance is at most $\sqrt{4\sqrt\pi/Z}$. A different experiment asks whether an unknown subset of companion flags can restore the distinction. This is a capability bound for a global measurement.
+
+The anonymous test
+
+Use $n$ independent eligibility flags, or first take a large separation limit for each fixed experiment. Choose a hidden set of $m$ flags uniformly before selection. At the parent cut require these $m$ to agree. Hide both their membership and their common sign. Each flag separately remains fair. At $K$ positives the relative density over fair words is
+
+    f_m(K)=2^{m-1}\frac{\binom K m+\binom{n-K}m}{\binom n m}.
+
+This costs an event of probability $2^{1-m}$ for a proposed set. Picking any agreeing set after seeing the flags gives a different law.
+
+The Dating branch obtains, with $r=\sqrt{2\ln Z}$, $n/r^4\to\infty$ and $m/\sqrt n-r\to c$,
+
+    D_{\rm side}\to\Phi(c),\qquad D_{\rm common}\to\Phi(c).
+
+Here $\Phi$ is the standard normal distribution function. The first distance tests the target side. The second compares a common age to independent ages of two prescribed positive fractions of the same collection. Equal-prior success tends to $(1+\Phi(c))/2$. At $c=0$ it is three quarters. At finite $c$ each proper fixed fraction alone looks like equilibrium after age averaging.
+
+Common age can survive the loss of all individual names. It does not certify a common cause. The selected comparison and the design of a collective test are paid resources. See Dating.md for the full proof.
+
+§ 28   DCCCLXXIX / 28   /   The cost of a common occasion
+
+The coherent inputs from The Reach of One Choice are the normalized sign and eligibility overlaps at scaled lag $d$,
+
+    a(d)=e^{-d^2/4},\qquad k(d)=(J_0(d)^2+J_1(d)^2)^2 .
+
+For any selection density $0\le f\le M$ of mean one on independent fair flags, the two-date overlap is $\sum_S\widehat f(S)^2 k^{|S|}$ by expanding in products of signs. The one-bit norm inequality, iterated over flags, bounds this by $M^{2k/(1+k)}$. Near zero $1-k$ is quadratic in lag. The distant contribution is controlled by integrability. In particular
+
+    D_{\rm side}^2\le \frac{C M}{Z\sqrt{1+\ln M}} .
+
+Thus $M=o(Zr)$ fails, even with the best measurement. Conversely an aggregate fluctuation of absolute standardized sum just above $r$ works for $M/(Zr)$ diverging arbitrarily slowly with enough candidates. A spectral threshold on a single integral of trial projections suffices. The proof controls incompatible projections without measuring at many dates.
+
+Why the normal curve appears
+
+Under hidden agreement the absolute standardized sum has law
+
+    \left|\frac m{\sqrt n}+ \frac1{\sqrt n}\sum_{j=1}^{n-m}\xi_j\right|
+
+with independent fair signs $\xi_j$. Below $r$ by a vanishing but sufficiently wide margin the truncated density meets the impossibility bound. Above the margin the spectral test succeeds. The central limit theorem gives the stated transition.
+
+The design knows the window, the return law and the candidate registers. No local implementation of that measurement is inferred. The physical constructions on pages 7 and 19 instead choose a question tied to the participants. They incur no estimate of the age.
+
+§ 29   DCCCLXXX / 29   /   What survives the comparison?
+
+To Recursion and Shared Past
+
+The temporary reference in Recursion LVII, R901, has a counterpart here. Every live trade can be its own occasion. Even its receiver roles can be inferred from the present mismatch. The reference remains useful across unbounded gaps without marking a seam for the eventual return. What survives on the line is a pair-relative operation. The present evidence does not distinguish successive repetitions of the same operation.
+
+R902 and R903 ask how much can be used and at what disturbance. The square condition on page 6 is an exact compatibility test. A new customer action that changes a square can spoil path independence even when every individual action is reversible. Our trit rule uses this compatibility to place an unbounded amount of necessary evidence behind one decision. We do not conclude that a linear number of independent decisions is available to one contact.
+
+To System Theory and Gravity
+
+The signed transaction can close far from its origin with no appointed return seam. Its source can be changed experimentally while all surviving old material agrees until closing. This is a stronger test than seeing the same sign again. Typical splits in this particular mechanism are small.
+
+The line supplies single-file order, which the preceding bank justified under minimal incidence assumptions. The four-symbol construction replaces it with a calibrated chart of old questions. Neither argument derives single-file order in unrestricted mixing, or a common spatial geometry from bare persistence. The two mechanisms buy access with different physical resources.
+
+To Lean
+
+Finite targets include the reduction to squares, the two-symbol obstruction, the six order-three tables, and the invariance of a guarded pair in a cyclic word. The present archive supplies mathematical proofs and executable finite checks. It contains no new Lean certificate.
+
+§ 30   DCCCLXXX / 30   /   A distinction about the past
+
+What was actually proved
+
+If the population is asked for the previous encounter between the two arrivals it has now, the answer can be exact. At equilibrium it need not know when the experiment began. If it must decide whether the same encounter occurred within a specified age window, the present state alone can be insufficient.
+
+The portion of memory that survived was selected by the demands of a future use. A rank pair carries a relative answer. A guarded opening leaves two shares. A common working ancestor leaves relations among coefficients. These are different tests with different ways of failing. None requires an agent who already knows the identity of the earlier event.
+
+What is still assumed
+
+The main extension costs one trit and one work bit per site. The two-stage transaction costs four bits per shared position instead. Both have finite local space. They require new permitted couplings. An arbitrary old client remains recoverable in its original presentation. An arbitrary history of all added working bits is not an inherited obligation. All classical timing claims use random opportunities. The static Hamiltonian has a separate, amplitude-level guarantee.
+
+The next obstruction
+
+In both exact classical constructions, reversing a legal history is still legal. The comparison works in reverse, too. It gives an operational sense in which two arrivals share a past without orienting the law of time.
+
+Can one returned answer become the evidence that licenses the next, distinct encounter, while the first comparison is no longer individually accessible? A chain of such handovers would let us test whether the population can distinguish the order of its own occasions, even when it has no dates.
+
+The first audit should insert two extra inverse encounters, and then ask exactly which present obligation would detect their insertion. If every promised answer is unchanged, the proposed historical distinction has no physical witness in that population.

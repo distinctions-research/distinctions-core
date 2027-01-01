@@ -1,0 +1,397 @@
+[[page 1]]
+      DISTINCTIONS / RESEARCH NOTES                                                        01 / THE IDEA
+
+Recursive emergence from distinctions
+When can a group of answers be treated as one thing? Try changing its
+internal details. If exactly the same outside arrangements remain possible,
+those details are interchangeable at the boundary.
+
+Begin with four binary questions a, b, c, d. Allow every answer string except those in which
+both pairs disagree. The only data we keep are the twelve allowed strings. Hide the pairing
+and try to recover it.
+
+Two ways to cut the same world in half
+Fix two answers and list which answers can accompany them on the outside. The two tables
+below rearrange exactly the same sixteen possibilities.
+
+  ab | cd                              2 row types    ac | bd                               4 row types
+
+             00         01        10        11                   00        01         10        11
+
+   00       yes         yes      yes        yes        00       yes        yes       yes        no
+
+   01       yes         no        no        yes        01       yes        yes        no        yes
+
+   10       yes         no        no        yes        10       yes        no        yes        yes
+
+   11       yes         yes      yes        yes        11        no        yes       yes        yes
+
+        Inside runs down. Outside runs across.              Inside runs down. Outside runs across.
+
+On the left, 00 and 11 have the same exterior possibilities. So do 01 and 10. A single new
+question preserves every constraint across the boundary. Do the two answers agree?
+
+On the right, each row forbids a different outside answer. Compressing the pair to one bit
+would erase a real difference. The third possible pairing behaves like the right table.
+
+  THE RECURSIVE STEP
+  A new bit can itself take part in another compatibility table. The same comparison
+  can find a group of those bits, then a group of groups. The mathematical issue is
+  whether the answer depends on the order in which we compress.
+
+In the following pages AND means both answers are 1. XOR means the two answers differ. Each
+derived bit may be renamed by interchanging 0 and 1.
+Main results / Exact substitution on page 2. Hierarchy and proof on pages 3–4. Hidden constraints on
+page 5. Symmetry, time and discovery on pages 6–8. Scope and sources on page 9.
+
+18 DECEMBER 2026    /   FINITE SYSTEMS                                                               01 / 09
+
+[[page 2]]
+     DISTINCTIONS / RESEARCH NOTES                                         02 / CONSTRUCTION
+
+What the outside can distinguish
+Let D be a finite vocabulary of binary distinctions and R a nonempty set of allowed complete
+answer strings. A world is one row of R. For a block S of questions let s be an assignment
+that occurs in at least one row.
+
+                           Cₛ(s) = { u on D ∖ S | (s, u) ∈ R }
+
+Two local assignments are equivalent if their completion sets agree. Write r(S) for the
+number of distinct nonempty sets. We use only possibility, without frequencies or
+probabilities.
+
+Proposition 1 / The smallest exact description
+To decide whether s can be combined with any outside assignment u, an exact summary of s
+needs at least r(S) possible values. The completion class attains this bound. A fixed-length
+binary code therefore needs exactly ⌈log₂ r(S)⌉ bits.
+
+Proof. Different sets have a witness u admitted by just one. A shared code would give the
+same answer for both. Conversely, a class label specifies its set, so one membership check
+decides compatibility. This counts message length, without pricing the lookup table.
+
+Proposition 2 / Replacement composes
+Suppose S and T are disjoint. If s and s′ have the same class and t and t′ have the same
+class, then for every remaining context v,
+
+                   (s, t, v) ∈ R ⇔ (s′, t, v) ∈ R ⇔ (s′, t′, v) ∈ R.
+
+Each step substitutes a single equal row. The class of a compatible union is therefore a
+function of the two child classes. For three blocks either bracketing produces the class of
+the same union. This proves associativity on compatible tuples.
+
+In the new relation, replace s by its class label. For any larger block containing S, the rows
+on the remaining exterior are unchanged. For a disjoint block, equalities of exterior sets are
+preserved in both directions, since any witness using a class label can use any of its
+representatives. A later merge can safely ignore the internal assignments.
+
+  WHAT SURVIVES
+  If r(S) = 2, that label is a new binary distinction, unique up to reversal. Its two sides
+  are unions of old profiles. Each side is also an intersection of answers to new
+  questions, one per outside assignment u. Is u compatible with s?
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                   02 / 09
+
+[[page 3]]
+      DISTINCTIONS / RESEARCH NOTES                                                   03 / RECOVERY
+
+Can the table reveal its own parts?
+Any block can be summarized. The harder problem is finding the blocks without a supplied
+partition. Here is a family where two-class summaries pick out the entire hierarchy.
+
+Generate the example, then erase the construction
+Take a full binary tree with any finite number of leaves, at least two. Each leaf supplies a
+different bit. At the root use AND. Alternate XOR and AND down each path. A row is allowed
+exactly when the root evaluates to zero. Keep only the allowed leaf rows. No internal value,
+output column or tree is shown to the recovery procedure.
+
+     a             b           c            d             e          f            g               h
+
+          AND                       AND                       AND                      AND
+
+                        XOR                                               XOR
+
+                                                AND = 0
+
+An eight-question world. The final constraint leaves three possible combinations of the two top
+summaries. There is no ninth bit to predict.
+
+  RECOVERY THEOREM
+  For any nonempty proper set S of leaf questions, r(S) = 2 exactly when S is the full
+  set of leaves below some node. The definition recovers the unordered tree, including
+  trees of unequal branch lengths. The proof is on page 4.
+
+A procedure that only tries pairs
+Find pairs with exactly two distinct nonempty rows. Replace each such pair by its class bit.
+Repeat until two questions remain. In this family every qualifying pair consists of siblings, so
+ties can be merged simultaneously. The resulting table is the same type of tree with those
+sibling sets collapsed. Local bit labels may be flipped without changing any count.
+
+A complete tree of height h has 2ʰ original questions. There are h − 1 informative rounds
+before reaching two summaries. For the whole system the exterior is empty and r(D) = 1.
+The final global rule still matters even though there is no further exterior to distinguish.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                         03 / 09
+
+[[page 4]]
+      DISTINCTIONS / RESEARCH NOTES                                                    04 / PROOF
+
+Why no accidental block qualifies
+First count functions on the remaining leaves, then impose the final constraint. Every
+subtree can attain both bits. Each leaf matters since we can set siblings along its path to the
+neutral value, 1 for AND and 0 for XOR.
+
+Step 1 / A function before the root constraint
+Fix the answers on any nonempty set S in an alternating subtree. As the fixed answers vary,
+count the distinct functions of the remaining leaves. Call them residuals. There are at least
+two because each leaf matters. A proper S has a nonconstant residual, by keeping an
+unfixed leaf able to affect the output.
+
+Claim. There are exactly two residuals if and only if S is the leaf set of one subtree, possibly
+the whole current tree. We induct on size. The full set gives two constants. If S lies in one
+child, its residuals map injectively through the parent, since the other child can be set to its
+neutral value. This reduces the question to the child.
+
+Suppose S meets both children but is proper. Pick a partially fixed child. For an AND parent
+this child is XOR-rooted. It has two distinct nonconstant residuals. Indeed, if just one branch
+is touched, combine its two different residuals with the varying untouched branch. If both
+are touched, combine a nonconstant residual on a partial branch with two different
+residuals on the other. The variables are disjoint.
+
+Let A and B be the sets where these two functions equal 1. Both are nonempty and proper.
+On the other child take two distinct sets of ones C and E. Choose C nonempty. The AND
+parent has at least three distinct, proper sets of ones,
+
+                       A × C,                B × C,                  A × E.
+
+The first two differ in their first factor. The third has a different second factor or is empty.
+Now suppose the parent is XOR. The partial child is AND-rooted.
+
+If either child has three or more residuals, XOR with a fixed one from the other child
+preserves them. Otherwise induction puts the partial selection in one branch. Its two
+residuals both vanish when the untouched branch is zero, so they are not complements.
+Their four XOR pairings are distinct. Equality across disjoint variables would force the two
+changes to be the same constant, hence identical or complementary pairs.
+
+Step 2 / Keep only worlds where the root is zero
+A selection in one child keeps its residual count. The other child can be 0 to make every row
+live and 1 to distinguish unequal residuals. A selection crossing the root has the three
+rectangles above as forbidden sets. Their complements are distinct and nonempty. This
+proves the claim for the allowed rows alone.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                      04 / 09
+
+[[page 5]]
+      DISTINCTIONS / RESEARCH NOTES                                                  05 / EVIDENCE
+
+Every eleven answers are possible
+Every assignment on any eleven of the sixteen questions occurs. We can still
+recover the hierarchy.
+
+Use the complete alternating tree of height four. To force a forbidden row, both children at
+the root must be forced to 1. Independent branches let us count exactly how many answers
+that takes.
+
+The smallest certificate of impossibility
+At AND, forcing 0 needs one zero branch and forcing 1 needs both. At XOR, both branches
+must be fixed. Choose matching values for 0 and opposite values for 1.
+
+ Node, from leaves upward                                            Force 0                Force 1
+ One original distinction                                                    1                    1
+ XOR of two leaves                                                           2                    2
+ AND of two such results                                                     2                    4
+ XOR of two such results                                                     4                    6
+ Root AND                                                                    4                  12
+
+Hence the first impossible partial assignment has size twelve. Every smaller projection has
+full support. This is a statement about possibility. Frequencies can carry additional
+information. A scan of pairs still works because each pair is compared against all fourteen
+remaining answers together.
+
+Exhaustive check with scrambled columns and answer labels
+ Current questions                  Live rows             Qualifying pairs          Next questions
+ 16                                     56,320                   8 of 120                         8
+ 8                                        220                     4 of 28                         4
+ 4                                         12                       2 of 6                        2
+ 2                                          3                       0 of 1                     stop
+
+A separate pass checked every one of the 65,534 nonempty proper blocks in the initial
+table. Exactly 30 had two exterior classes. Sixteen were single questions and fourteen were
+composite groups. Both methods recovered exactly the planted groups.
+The count 56,320 can be checked by hand. At eight questions, each four-bit half has 6 of 16 patterns
+giving a 1 at its XOR. That leaves 256 − 36 = 220 rows. Replacing each bit by an XOR pair gives two
+realizations per bit, hence 220 × 256 rows.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                        05 / 09
+
+[[page 6]]
+      DISTINCTIONS / RESEARCH NOTES                                                 06 / SYMMETRY
+
+A hierarchy hiding in a ring
+The tree example deliberately builds in a hierarchy and asks if we can recover it. This
+second construction starts with a single scale. Here we group whole worlds under
+symmetries, rather than grouping questions by their exterior effects.
+
+Take sixteen worlds. Give each neighboring pair on a ring one distinction that separates that
+pair from the rest. Scramble the rows, the columns and the polarity of each answer. The
+smaller side of each cut recovers one edge, so we can reconstruct the ring without a starting
+point or an orientation.
+
+                            →                       →                       →
+
+           16 states                    8 states             4 states               2 states
+
+Identify opposite points, one example in amber. Adjacency between classes gives a smaller cycle until
+just two classes remain. The final two can be merged into a single trivial state.
+
+Why these levels are intrinsic
+Require a partition that every symmetry carries to itself as a family of blocks. A symmetry
+can move a block to another block. Temporarily number the n worlds modulo n. Rotations
+act by addition. If H is the class containing 0 and a belongs to H, translating H by a gives a
+block containing a. It must equal H. Thus H is a subgroup and every class is a translate of H.
+
+Each subgroup of a cyclic group consists of multiples of a divisor d of n. Its classes are
+residues modulo d, and reflections also preserve this partition. Conversely every such d
+works. For sixteen the only possibilities are 16, 8, 4, 2 and 1 classes. They form a single
+chain. For a prime number of worlds only the two trivial choices survive.
+
+  A NEW DISTINCTION
+  No original pair cut survives the first antipodal merge. The last two classes
+  distinguish alternating positions around the ring. This global bit is definable from the
+  original answers even though no individual question asked it.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                          06 / 09
+
+[[page 7]]
+      DISTINCTIONS / RESEARCH NOTES                                                       07 / TIME
+
+When a summary has a law of its own
+Compatibility specifies which answers can coexist. It supplies no clock. Add a deterministic
+action F on the allowed rows. Equivalently, add two copies of the questions, mark one as
+later and allow exactly the before-and-after pairs prescribed by F.
+
+The autonomy test
+Let q be a map onto a set of summary states. A deterministic law G on those states satisfies
+q(F(x)) = G(q(x)) exactly when
+
+                           q(x) = q(y)       ⇒     q(F(x)) = q(F(y)).
+
+Proof. The law immediately implies the test. In the other direction define G on a class using
+any representative. The test makes this choice immaterial. If two successive summary maps
+have this property for their respective laws, substituting the two equations proves it for their
+composition.
+
+A whole tower can evolve autonomously
+Choose a direction on the ring and advance one place per tick. On the d-class level this is
+addition by one modulo d. Every level keeps exact time at its own resolution. The hierarchy
+preceded the choice of direction.
+
+The complete binary trees also admit such an action. Index leaves by their paths, reading
+the first left/right choice as the least significant bit. Add one to each index modulo the
+number of leaves. At each depth this permutes subtrees, possibly exchanging children. AND
+and XOR ignore child order, so every summary level evolves exactly.
+
+The same static parts can fail under a different law
+In the four-bit example use q = (a XOR b, c XOR d). Interchange the allowed rows 0000 and
+1000, leaving all others fixed. Initially 0000 and 1100 both give 00. After one step their
+summaries are 10 and 00. No law on those two summary bits can predict both.
+
+  THE LEAST REPAIR
+  Keep two worlds together only when their q-values agree after every finite action
+  sequence, including doing nothing. The resulting classes refine q and are stable
+  because any next action can be prefixed to a test. Every stable refinement must
+  separate any pair with a distinguishing future. This gives the unique coarsest repair.
+
+For a finite system, repeatedly split a class whenever its members enter different classes under some
+action. Stop when no split is possible. This may restore every microscopic state.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                        07 / 09
+
+[[page 8]]
+      DISTINCTIONS / RESEARCH NOTES                                           08 / DISCOVERY
+
+A hidden hierarchy can be hard to see
+A missing answer in a sample may be possible. How much can that uncertainty cost when
+we try to discover a hierarchy?
+
+Two competing explanations
+Let f and g mark forbidden rows for two pairings. Zero means allowed.
+
+                   f = (a ⊕ b) ∧ (c ⊕ d)             g = (a ⊕ c) ∧ (b ⊕ d)
+
+Each forbids four rows. They disagree on four of the sixteen rows. Wrap each indicator in r
+identical stages, with fresh bits z and t at every stage. Each stage replaces the current
+indicator h by
+
+                                        h′ = (h ⊕ z) ∧ t.
+
+These trees remain recoverable. A difference survives exactly when t = 1. Three quarters of
+rows stay live because a free z balances the XOR and a free t halves its ones. Thus the
+supports differ on a fraction 1/(4 · 2ʳ) of all strings. Half lies on either side.
+
+What passive observation costs
+Assume equal prior odds and N independent uniform draws from the true allowed rows.
+Each draw rules out the rival with probability q = 1/(6 · 2ʳ). Otherwise both likelihoods are
+equal. The minimum average error is therefore exactly
+
+                                    P(error) = ½ (1 − q)ᴺ.
+
+ Stages                         Original questions                 Samples to reach 5% error
+ 0                                              4                                        13
+ 4                                             12                                       220
+ 8                                             20                                     3,536
+ 12                                            28                                    56,588
+ 16                                            36                                  905,413
+
+With a membership oracle, one question suffices. Choose abcd = 0101 and set every z to
+0 and every t to 1. The two systems disagree on whether that row is allowed. This
+comparison assumes the two candidates are known. It gives no one-query procedure for
+arbitrary systems.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                 08 / 09
+
+[[page 9]]
+      DISTINCTIONS / RESEARCH NOTES                                           09 / LIMITS AND SOURCES
+
+What the construction assumes
+A hierarchy need not exist or be unique
+Free bits. Every partial answer permits every outside assignment. Every block has a single
+completion class. There is no meaningful two-class grouping.
+
+Even parity. Require an even total number of ones. Every nonempty proper block has two
+classes, determined by its parity. Any binary tree can compute the constraint. No particular
+grouping is preferred by the table.
+
+Forgetting the vocabulary. If only the full Boolean algebra of a finite set remains, every
+permutation of its worlds is a symmetry. An invariant equivalence relation merging one
+distinct pair must merge every pair. A privileged vocabulary of primitive cuts can therefore
+carry structure lost when every derivable question is treated alike.
+
+What “from distinctions” means here
+We take a vocabulary and joint realizability as given. We use ordinary logic and a rule for
+what to preserve. Completion classes preserve compatibility. Symmetry-invariant partitions
+preserve a grouping under relabeling. Autonomy requires a specified evolution. These
+conditions answer different questions and need not select the same objects.
+
+The construction can repeat to any prescribed finite depth across a family of systems.
+Within one finite table, strict compression must eventually stop. Exact agreement is brittle.
+An approximate version will need a cost for a mistaken substitution and a bound on how
+those costs accumulate across levels.
+
+An object at one scale is determined by the intersection of answers about external
+compatibility at the scale below. Repetition can create a new vocabulary without creating
+new facts.
+
+Mathematical context and checks
+Comparing completion rows is related to interchangeability in constraint satisfaction and to
+counting distinct residual functions in Boolean circuit decomposition. The proofs here are
+self-contained. The note makes no priority claim. The links below open background reading.
+Freuder, 1991            Eliminating Interchangeable Values in Constraint Satisfaction Problems
+Curtis, 1962             A New Approach to the Design of Switching Circuits, decomposition chapter
+Damiani & Bertacco       The Disjunctive Decomposition of Logic Functions
+
+Run python3 emergence_check.py with Python 3.10 or later. It checks the sixteen-bit
+construction, all 625 ordered full tree shapes on two through eight leaves, the substitution tests for all
+255 nonempty three-bit relations, the ring calculations and both discovery models through six stages.
+The proofs are mathematical arguments. The program checks finite cases only.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                            09 / 09

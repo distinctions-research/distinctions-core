@@ -1,0 +1,1016 @@
+[[page 1]]
+DISTINCTIONS                        /      PHYSICS                                                                 RESEARCH PAPER
+
+DISTINCTIONS /                          OBSERVERS AND THEIR RECORDS
+
+What Must Survive Replacement
+A laboratory replaces one part with another that passes every test it can run alone. A
+later interaction changes the answer. What did the laboratory lose, and can it afford
+to rebuild it?
+The missing information can be measured by comparing actual experiments. We derive a minimum
+number of additional real coordinates for predicting future responses. With a reversible interacting
+memory, a Euclidean direction space other than three dimensions forces a detectable failure of com-
+position under specified local controls. Extra coordinates that never affect a later answer do not
+count.
+
+A physical mechanism
+In the smallest interacting extension of two disks, the missing coordinate is a relative sign. We
+construct a population in which the same packets that supply the resource budget teach the population
+how to recover that sign. No common orientation is supplied at startup. Every carrier dies at a fixed
+positive rate. Surviving relations determine which future packets the population can route.
+                      70%
+                                                                                         Shared frame
+                                No large         Shared frame                            Reserve grows
+                                 frame           Reserve falls
+   Chance of a gain
+
+                      60%
+
+                      50%
+
+                      40%
+                            0              0.5                       1.567         2                      3                      4
+                                                                 Usable encounters per carrier lifetime
+
+  At 80% packet availability, a macroscopic shared reference forms above 0.5 useful encounters per
+  carrier lifetime. Positive reserve drift requires more than 1.56685. At two useful encounters, the
+  population needs about 0.22088 units of initial reserve per carrier to survive formation with high
+  probability.
+
+Paper proofs with computational checks. The general statements concern observable responses. The numerical
+thresholds are exact limits in the specified population model. Prior dimension selection is a paper input with partial
+Lean verification. The new response algebra also has a Lean check. No claim of a full formal reconstruction or
+priority is made.
+
+What Must Survive Replacement                        /   Research note                                        28 December 2026       1
+
+[[page 2]]
+DISTINCTIONS     /   PHYSICS                                                     01   THE CONSTRAINT
+
+Which distinctions have to survive?
+A record is sufficient for an observer precisely when losing everything else cannot
+change any of the observer's future answers.
+Fix an interaction history h and a set of permitted continuations u. Let fu (h) be the distribution of
+public answers to continuation u. The coarsest deterministic predictive record identifies two histories
+exactly when all their fu agree. Indeed, every sufficient record must separate unequal distributions,
+and the entire response profile is sufficient. If the permitted continuations are closed under prepending
+operations, appending the same deterministic operation preserves equivalence.
+
+Four questions that are easy to confuse
+Prediction. Is the present record sufficient for every future test? For finite-dimensional linear
+response we can compute the dimension missing from it. This answer uses histories before a cut and
+experiments after it.
+Access. Can separate parties read the distinction without first coming together? A nonzero extra
+dimension can require a shared resource. We give a price in correlation bits under a precise access
+rule. The dimension alone has no universal conversion into bits.
+Formation. Where does that resource come from? Our example begins with independent parts. A
+failed attempt to use a packet can create the relation that makes a future attempt successful. The
+ledger is finite even though the history is unbounded.
+Persistence. Will the resource earn enough to keep the population alive? This is a second threshold.
+It depends on how the environment rewards the recovered distinction. Maintaining a shared sign also
+leaves open whether a superposition of alternatives survives.
+
+  We call a replacement sufficient for a specified use if every distinction that can affect that use
+  remains recoverable at the time it is needed. A later experiment that reads a lost distinction is
+  a certificate of failure. This condition can be tested even when the observer has no model of its
+  own internal coordinates.
+
+Logical dependencies
+Sections 2–4 assume a finite-dimensional operational model and use an earlier dimension lemma.
+Sections 5–7 explain a minimal disk realization and its price. Sections 8–17 derive a separate exact
+formation and maintenance theorem in a fully specified model. The last sections extend the model
+and mark the boundary with coherent quantum storage.
+
+What Must Survive Replacement   /   Research note                               28 December 2026      2
+
+[[page 3]]
+DISTINCTIONS       /   PHYSICS                                                                     02    RESPONSE
+
+Count only what can come back
+Let J be the finite-dimensional real span of joint preparations. Normalization is linear. The normalized
+body is compact and convex. Let P be the abstract span of independent products, i : P → J their
+embedding, and π : J → P the tensor matching all product-test statistics. Assume independent
+preparations and tests spanning the local spaces and their duals, nonsignalling and conditioning, so
+πi = IP . The decomposition
+                                   J = iP ⊕ ker π,        Q = IJ − iπ
+is linear. The image of a physical state under iπ can be unphysical.
+Let v, u range over a monoid of allowed joint operations with identity, with v performed first. Set
+K(v) = πvi. Define the block array
+
+                                   D(u, v) = K(uv) − K(u)K(v) = πuQvi.                                           (1)
+
+Entries are determined by experiments on independent preparations followed by product tests. Mul-
+tiplication of the fitted response matrices is a calculation.
+Theorem 1. Write r = rank D, the supremum of the ranks of finite block subarrays. The least
+dimension of a linear realization of every K(v) is dim P + r. The least number of additional real
+coordinates beyond the product record is r.
+Proof. Put R = span{viP } and Z = {z ∈ R : πuz = 0 for every u}. Both are invariant. The quotient
+R/Z realizes all responses. Its visible part is iP since Z ⊂ ker π . Its remaining part is (QR)/Z since
+Q preserves R. The columns of (1) span the image of QR under h 7→ (πuh)u , whose kernel there is
+Z . This gives dimension r. In any linear realization the identity word splits off P , and (1) factors
+through the remaining coordinates, proving minimality.                                               □
+
+Finite tests
+For a generating alphabet and m = dim J − dim P , histories and continuations of length at most
+m attain the rank. Grow the reachable columns and observable rows separately, starting at iP and
+the rows of π . Each strict increase adds at least one dimension. A stall is invariant under every
+generator. This bounds word length even for an infinite alphabet, without supplying a finite search
+over its elements.
+Lean verifies the linear splitting and the dimension of the full response table in Response.lean. The physical
+realization of the erasers, the minimality argument over alternative models and the word-length bound use the
+paper argument.
+This is the Schur complement of the identity block in a Hankel realization. Positivity, nonlinear encoding, precision
+and physical storage cost are separate questions.
+
+What Must Survive Replacement       /   Research note                                     28 December 2026         3
+
+[[page 4]]
+DISTINCTIONS     /   PHYSICS                                                        03   REPLACEMENT
+
+An experiment measures the defect
+In a laboratory with a discarded apparatus, two erasers can be identical on every iso-
+lated preparation and still have different consequences for a later encounter.
+On the left memory choose a linearly independent informationally complete measurement fj and dual
+                ∑
+vectors bj , so   j bj fj = I and each bj has mass one. Existence follows by using small random
+probabilities for a basis of tests modulo normalization and combining the other outcomes. Assume
+classical randomization, local discard and preparation. Choose an interior blank c and a sufficiently
+small ϵ > 0 so all (c − ϵbj )/(1 − ϵ) are states.
+With probability ϵ leave the left wire alone. Otherwise measure and replace it by the indicated state.
+Hide all outcomes. Call this eraser E . Call unconditional discard and replacement by c the eraser D.
+On isolated inputs both equal cumass .
+
+The physical comparison
+On iP these devices agree. On ker π any selected local effect gives zero conditional vector on the
+other side since all its local tests vanish. Thus every measure-and-prepare term vanishes there, as
+does unconditional replacement. Only the untouched term survives. Consequently
+
+                               E − D = ϵQ,       πu(E − D)vi = ϵ D(u, v).                           (2)
+
+Even when the signed projection itself is unavailable, the difference in (2) uses physical experiments.
+For a zero-mass output the maximum absolute probability difference over the specified tests gives an
+operational seminorm. Dividing by ϵ measures the corresponding defect exactly.
+
+  Corollary. r = 0 if and only if switching between these two erasers after any reachable history
+  changes no later product-test probability. Full local tomography would also test arbitrary joint
+  sources. A laboratory with inaccessible sectors can pass the present criterion while failing full
+  tomography.
+
+The same logic across time
+A record meant to outlast a particular physical carrier must be evaluated after its replacement and
+every relevant continuation. This explains why testing a memory only immediately before and imme-
+diately after a repair can miss the fault. Section 2 asks how many independent faults of this kind can
+occur. Section 3 supplies an experiment that exposes them.
+The eraser construction comes from The Physics of Forgetting, §§25--27. The new restriction to reachable
+histories and returning effects turns it into a test of the minimum predictive realization.
+
+What Must Survive Replacement    /   Research note                              28 December 2026      4
+
+[[page 5]]
+DISTINCTIONS      /   PHYSICS                                                                   04   DIMENSION
+
+Three directions or a returning distinction
+The dimension lemma can be applied after throwing away every extra coordinate
+that no future product experiment could ever detect.
+Assumptions. The local normalized bodies are Euclidean balls of dimension at least two, with
+all sharp binary directions. Products and their tests are as in §2. A transitive group of first-wire
+orthogonal motions lifts independently. A permitted reversible flow Ft = exp(tH) takes some product
+with pure first input to a state with impure first marginal. For each fresh second input, its reduced
+first channel can run on the first wire with the other untouched. Include these channels and both
+signs of the flow in the monoid. Local lifts obey their product action on inputs and the corresponding
+dual action on product statistics.
+Theorem 2. For first dimension d 6= 3, there exist a pure product p and a continuation u for which
+
+                                                 πuQHip 6= 0.
+
+Thus r ≥ 1 and an eraser difference returns at order t in a product probability after the history Ft
+and a fixed continuation. No claim is made that d = 3 suffices for zero defect.
+Proof. Restrict the physical body to R of §2 and take its image in R/Z . This compact convex body
+spans the quotient and inherits the specified operations. The quotient still contains P faithfully. On
+physical states lying in iP , a pure right marginal forces factorization. Indeed, conditioning on any left
+test gives a positive split of a pure state, hence proportional branches. Product statistics fix the whole
+vector on iP . A nonconstant right test contracts products to their left factor times its probability.
+If QHiP ⊆ Z , the induced generator leaves iP invariant. The restricted body on iP is preserved
+by both signs of the flow, by the transitive lifts and by the fresh-partner circuits. The purity change
+is visible in its first marginal. The dimension lemma of Why Three Directions?, §8, gives d = 3.
+Contraposition yields the assertion by the definition of Z and pure-product span. Differentiate (2) to
+obtain the response.                                                                                 □
+
+  The earlier argument forced motion outside the product span. Here the missing direction must
+  also come back to an accessible statistic. This rules out an explanation based solely on unreachable
+  or permanently silent coordinates.
+
+This step uses the paper proof of the dimension lemma. Without it, the realization theorem, the eraser identity and
+the population results stand independently.
+
+What Must Survive Replacement      /   Research note                                     28 December 2026        5
+
+[[page 6]]
+DISTINCTIONS     /   PHYSICS                                             04B   AN INFORMATION BOUND
+
+The cost of a returning distinction
+A weak pulse can be read in two ways. One can ask for a fixed absolute advantage,
+or for a fixed fraction of what a joint observer could see. The latter has a sharp con-
+sequence.
+Assume the independent supplies, readout protocols and measured cost C defined in §6. Let p and u
+witness Theorem 2. Write dt = (Ft − F−t )ip/2 and et = Qdt . Then et = tQHip + O(t3 ) and a joint
+test, even one implemented by u and a product test, sees a nonzero first derivative. The original time
+sign may also have a visible part. We can remove that part physically.
+
+A calibrated pair of preparations
+Choose a state q in the relative interior of the separable preparations in iP . Let w be a mixture with
+positive weights of finitely many products and fixed orbit states spanning S = span(iP, {Fs ip : |s| <
+s0 }). Their convex hull contains a mass-one relative ball about w in S . With A, B, C0 > 0 summing
+to one, prepare
+                               z± = AF±t ip + B(q ∓ Aiπdt /B) + C0 w.
+For small t > 0 the parenthesis is separable, since the displacement is O(t) and has zero mass. Thus
+z± = mt ± Aet where mt is their mean. Their product statistics agree exactly. Varying w inside its
+relative ball shows mt ± Aet /(Kt) are physical for a fixed sufficiently large K and small t.
+
+Why a vanishing pulse need not have a vanishing price
+These last two preparations define stronger fair labels. A binary noisy copy with correlation Kt
+gives the original pair. If n independent disjoint readouts of z± achieve mean advantage bt , the same
+protocol on the stronger labels has advantage bt /(Kt). The entropy comparison of §6 forces
+
+                                     C ≥ n[1 − h2 (1/2 − bt /(Kt))].
+
+At fixed positive fraction of the optimal joint advantage, bt = Ω(t). Thus the charge is extensive
+uniformly as t ↓ 0. The calibration uses finitely many fixed orbit times and shared randomization
+before separation. The proof prices access, not preparation.
+
+  If resolving every such returned distinction at fixed relative accuracy across fresh laboratories must
+  be possible at sublinear reference cost, the hypotheses of §4 force d = 3. This is a conditional
+  selection rule. Mere survival on one task does not imply it.
+
+What Must Survive Replacement    /   Research note                                28 December 2026         6
+
+[[page 7]]
+DISTINCTIONS      /   PHYSICS                                                   05   THE MINIMAL EXCEPTION
+
+One returning coordinate forces a real pair
+For two disks, assume independent continuous rotation actions on both, product
+tests as in §4, a connected interaction changing marginal purity, and r = 1. Include
+the rotations, interaction and inverses in the monoid and work in closure. There can
+be arbitrarily many silent coordinates upstairs.
+Theorem 3. In the reachable and observable quotient, the joint body is the set of real positive
+symmetric 4-by-4 matrices of trace one. There are two perfectly distinguishable joint states agreeing
+on every product test.
+
+Proof outline with the full proof in Minimal_disk.md
+By §2 the quotient has nine product coordinates (m, x, y, T ) and one hidden scalar h. Here x, y ∈ R2 ,
+T ∈ M2 (R), and products have T = xy ⊤ at mass one. The connected local torus fixes the hidden line.
+Positivity of endpoint tests gives
+
+                             1 + a ⊤ x + b⊤ y + a ⊤ T b ≥ 0      (kak = kbk = 1).
+
+Differentiate these contact inequalities at products where they vanish. Split generators by the two
+independent half-turns and use a compact-group invariant metric. Up to interchanging factors, a
+nonlocal sector must have the form
+                                                                             (       )
+                                                                               0 −1
+             ẋ = JT v, Ṫ = Jxv ⊤ , ẏ = b0 Jvh, ḣ = −b0 (Jv)⊤ y,     J=             .
+                                                                               1 0
+
+Rotation gives every v . Comparing the commutator on T and y at a pure first marginal forces
+b20 = 1. Choose the sign of h. With real Pauli matrices Z, X and σv = v1 Z + v2 X , these motions are
+conjugations generated by J ⊗ σv /2. Together with I ⊗ J they act transitively on real unit rays in
+four dimensions. Rotating one product preparation and one product test gives both inclusions of the
+claimed body.                                                                                      □
+
+  The two states τs = (I − sJ ⊗ J)/4, s = ±1, carry the hidden sign. A permitted rotation
+  brings it back into a single marginal. This reconstructs the predictive pair. Larger systems, local
+  instruments on them and the physical interpretation of h require further rules.
+
+For the rest of the concrete construction we explicitly use the standard composition and instruments of real quan-
+tum theory. The one-coordinate hypothesis is a minimality choice.
+
+What Must Survive Replacement      /   Research note                                    28 December 2026        7
+
+[[page 8]]
+DISTINCTIONS    /   PHYSICS                                                     06    THE PRICE OF ACCESS
+
+An arbitrarily small signal can cost a bit
+On separate real planes set Y = iJ as a complex coordinate device. Single Y is unavailable as a real
+test. The product Y ⊗ Y = −J ⊗ J is real. With fair label B = ±1, supply
+
+                              ρB (r0 ) = 14 (I + r0 B Y ⊗ Y ),    0 < r0 ≤ 1.
+
+The pulse exp(BtJ ⊗Z) on |0, +i followed by independent averaging over I, J on each output produces
+these states with r0 = sin(2t) for 0 < t ≤ π/4. Their global guessing advantage is r0 /2. Separate
+tests have zero advantage.
+
+A reference bill with operational units
+For a supply ω independent of the signals, charge
+
+                           C(ω) =           inf         sup D2 (M (ω)kM (ζ)).
+                                      ζ fully separable M joint
+
+Here D2 is classical relative entropy in bits. During the guessing task each laboratory can act locally
+and exchange classical messages. No quantum transmission is allowed.
+Theorem 4. To recover fraction f ∈ [0, 1] of the available advantage on average across n disjoint
+fresh pairs with independent labels, the minimum is
+
+                                        n[1 − h2 ((1 − f )/2)] bits.                                    (3)
+
+Proof. Sample latent fair signs Si with E[Bi | Si ] = r0 Si and supply τSi . The task is equivalent to
+mean sign correlation f with the Si . Under any fully separable reference the transcript is independent
+of all these signs. The joint comparison test can simulate the protocol while recording the signs. The
+relative entropy chain rule bounds C below by the information learned. Independent labels, the binary
+error bound and convexity give (3). For attainment give each pair ρ+ (f ) and compare each signal
+plane to its local reference through Y ⊗ Y . The product of outcomes estimates Si with correlation f .
+Comparing the supply with I/4 bounds the cost from above by the same expression.                     □
+
+  The bill stays constant at fixed fractional accuracy as t ↓ 0. The absolute advantage goes to
+  zero. At exactly t = 0 there is nothing to recover. The fresh-pair restriction prevents counting a
+  reusable reference multiple times.
+
+What Must Survive Replacement    /   Research note                                   28 December 2026    8
+
+[[page 9]]
+DISTINCTIONS      /   PHYSICS                                                                    07   GEOMETRY
+
+Which references can be reused?
+For repeated observers, the number of independent relations matters more than the
+number of requests. A loop can carry information even before a reference is sup-
+plied.
+Let every edge e of a loopless multigraph receive an independent pulse sign, with its own contrast
+re > 0. A vertex is one laboratory, free to compare all the planes it holds. Let A be the edge by
+vertex incidence matrix over F2 , k = rank A and B = im A, written as sign patterns. Set fe to the
+requested fraction of ideal advantage. The exact minimum is
+
+                          C∗ = k − max{H(q) : q on B, Eq se ≥ fe for every e}.                                 (4)
+
+For exact access this is k = |V | − #{components}. A second request on the same edge need not cost
+another bit. Adding a new vertex by one edge does.
+
+Why the maximum entropy law appears
+Under local real operations a free transcript is insensitive to reversal of every latent Y sign at a single
+vertex. It can know the cycle products. Condition on that syndrome. The remaining label is uniform
+in a coset of B . The information bound now uses conditional information. The estimation errors need
+not lie in B itself. For weights Ke ≥ 0, expanding the product of cosh Ke + se τe sinh Ke shows that
+                              ∑       ∑                ∑           ∑
+                                  exp( e Ke τe se ) ≤     s∈B exp( e Ke se )
+                                s∈B
+
+for every sign vector τ . Only even incidence terms survive and all their unsigned coefficients are
+nonnegative. This bounds entropy even on a frustrated error coset. Entropy duality gives (4). A
+mixture of vertex orientations with gradient law q realizes the bound through local comparisons.
+
+A geometry inferred from use
+The dual multipliers are Ising couplings. If only exact relations within components are available, two
+holders can share the sign precisely within the same component. The next calculation derives those
+components from a history of service and replacement.
+Reference_price.md proves (3)--(4), the even-hyperedge version, a Fisher information version and a calibrated
+lower bound for general escaping generators. Equation (4) prices this particular family of tasks. A predictive rank
+is not itself a monetary, entropic or energetic cost.
+
+What Must Survive Replacement         /   Research note                                  28 December 2026        9
+
+[[page 10]]
+DISTINCTIONS     /   PHYSICS                                                   08   A BODY THAT LEARNS
+
+The packet also calibrates the receiver
+There are N occupied addresses. Each holds a real plane initially in I/2, independently. At rate µ > 0
+per address all its quantum material is discarded and replaced independently. The event is visible.
+No quantum side store survives such a reset. Classical messages and a ledger on the live addresses are
+allowed. The rule starts with no common orientation.
+Every unordered pair has an independent Poisson encounter clock of rate γ/N . When it rings the two
+parties receive τB for a fresh independent fair sign B . They must route to one of two ports before
+seeing the outcome. Independently the packet is usable with probability η ∈ (1/2, 1). The reserve
+increases by one for a usable correct choice, capped at capacity, and falls by one otherwise. At zero
+the process stops. A flag subsequently identifies usability. On a usable trial, right or wrong reveals
+B . On an unusable one, nothing reveals B .
+
+A rule requiring one reference plane per address
+In the complex eigenbasis of Y , write si for the formal sign of the reference at i and hi , hj for the new
+signals. Their product is B . All actual operations below are real. Measuring the two commuting local
+parities gives
+                               l i = s i hi , l j = s j hj , li lj = Bsi sj .
+If the ledger determines si sj , route exactly. Otherwise guess fairly. Whenever a packet is usable,
+its feedback supplies the new comparison si sj = Bli lj . Store the relation even on a loss. A shared
+absolute sign is never measured.
+
+The finite record
+Keep one component label and one parity to a live representative per address. A new equation joins
+the two labelled components. If a representative disappears, choose a survivor and change conventions
+by multiplication. Reset detaches just that address. Comparisons between all other survivors remain
+true. The ledger needs O(N log N ) bits and can be replicated classically. No departed quantum part
+or growing history is queried.
+
+  This is a prescribed, time-independent event rule with random pair contacts. It charges the reserve
+  for failures. Addressing, classical processing, prompt feedback and a fresh stream of joint signals
+  are physical inputs. The model does not charge those inputs in joules.
+
+What Must Survive Replacement    /   Research note                               28 December 2026       10
+
+[[page 11]]
+DISTINCTIONS      /   PHYSICS                                                                 09   OPTIMALITY
+
+No other controller earns more
+Theorem 5. Condition on the past visible actions, flags, outputs and reset history. Before feedback
+a queried pair can identify its sign with probability one when linked and at most 1/2 when unlinked.
+The ledger strategy attains both bounds. It maximizes survival at every deadline.
+Proof. The stated strategy leaves the live reference signs uniform subject to the stored equations.
+Parity instruments are diagonal in the auxiliary sign basis and real as operators. A single local output
+is uniform. For an unusable packet, averaging over B makes the two local outcomes uninformative
+about the old signs. A usable label imposes exactly one equation. Removing a variable leaves the
+uniform law on the surviving relations, proving attainability by induction.
+For the converse, even an arbitrary protocol with private local quantum workspaces has, conditionally,
+a mixture of product states across the current ledger components. Initially this holds by independence.
+Unusable signals average to a product, and classical communication with local filtering preserves this
+property even on a transcript branch. Usable signals can join their two components, which the partition
+already allows. A total reset separates the fresh address. These facts prove the induction without
+assuming that the protocol actually keeps the ledger.
+For different components, fix a product term and a branch of local operations. Contract the ancillary
+state of each component into that branch. The remaining effects on the two incoming planes are
+separate real tests and are blind to B . Mixing and summing branches preserves blindness. The
+potential partition depends only on usable encounters and resets. Conditional on the same events,
+the strategy wins every linked usable trial and attains the sharp fair bound on unlinked usable trials.
+Sequential coupling and monotonicity of the capped reserve prove the claim.                          □
+
+An exact balance of stock and loss
+Let k = N − #{live components}, CN the fraction of distinct unordered pairs linked and UN the
+number of vertices in nonsingletons. For the process continued without stopping, the conditional
+instantaneous drift of k is
+                                          γη(N − 1)
+                                    Lk =              (1 − CN ) − µUN .                                (5)
+                                               2
+Each merger creates one independent comparison. Each reset in a nonsingleton removes one. In the
+realizing state this stock is exactly the cost in (4) of perfect service on a spanning forest, conditional
+on the ledger.
+Connectivity summarizes what can be recovered using all past comparisons. It does not assert a simultaneous phys-
+ical contact path between the querying sites.
+
+What Must Survive Replacement      /   Research note                                  28 December 2026        11
+
+[[page 12]]
+DISTINCTIONS      /   PHYSICS                                                             10   FORMATION
+
+The graph lives in the history
+Measure time in units of µ−1 and put a = γη/µ. Run from independent addresses for duration T .
+At each address, rate-one Poisson resets divide [0, T ] into intervals of continuous residence. Make one
+vertex for each interval. A usable comparison links the two intervals present at that time.
+
+Why intervals solve the memory problem
+Two current addresses are linked exactly when their current intervals are in the same undirected
+component of this graph. Old intervals can mediate a relation after their physical carriers have
+vanished. This follows directly from elimination of the old sign variables. Conditional on the intervals,
+distinct potential edges are independent with probabilities
+
+                                            1 − exp[−a|I ∩ I ′ |/N ].
+
+Even for the same two addresses the relevant observation times are disjoint. Intervals of the same
+address have no overlap of positive length.
+Let νT be the expected counting measure of the intervals of one address. Its mass is 1 + T . There is
+unit mass covering any given time, with a consistent endpoint convention. Write s(I) for the largest
+solution in [0, 1] of
+                                    ( ∫          )             ∫
+                      s(I) = 1 − exp −a ϕ(t) dt ,       ϕ(t) =     s(I) νT (dI).                 (6)
+                                               I                           I∋t
+
+Theorem 6. As N → ∞ at fixed T , the fraction of current addresses in the component with the
+most current members converges in probability to qT = ϕ(T ). All other components are sublinear.
+Thus CN (T ) → qT2 .
+Proof. The empirical interval measure divided by N converges to νT by independence across addresses.
+Explore a component from a fixed current address. Up to any fixed number of vertices, this converges
+to a Poisson branching tree with offspring measure a|I ∩I ′ |νT (dI ′ ). Edge probabilities are O(1/N ) and
+their sums converge by the empirical law. Conditioning on a finite exploration leaves unexposed edges
+independent. The survival equation is (6) by Fubini. Section 13 proves that the surviving fraction
+forms one component and gives the concentration needed for lifetime estimates.                            □
+This is a bounded inhomogeneous random graph with a random type list. The factor 1 + T is already included in
+νT . Dividing by the number of intervals a second time would shift the threshold.
+
+What Must Survive Replacement       /   Research note                               28 December 2026      12
+
+[[page 13]]
+DISTINCTIONS     /   PHYSICS                                                    11    THE FIRST THRESHOLD
+
+The operator that controls formation
+The same address can participate in many comparisons during one lifetime. The
+chance that two times still refer to the same carrier is the kernel that matters.
+                ∫                                                                              ∫
+Define Bh(t) = I∋t h(I) νT (dI) on the two L2 spaces of intervals and times. Then B ∗ g(I) = I g(t) dt.
+The linearized offspring operator in (6) is aB ∗ B . Its nonzero spectrum is that of aBB ∗ , with
+                                                   ∫ T
+                                          ∗
+                                      BB g(t) =           e−|t−s| g(s) ds.
+                                                      0
+
+Indeed the kernel counts intervals covering both times, which occurs precisely when there is no inter-
+vening reset.
+Theorem 7. A positive current fraction exists exactly when a > 1/2 and
+
+                                                   2               1
+                                 T > Tc (a) = √          arctan √        .                               (7)
+                                                  2a − 1          2a − 1
+
+Proof. The fixed-point map on ϕ is B(1 − exp(−aB ∗ ϕ)). It maps bounded functions to continuous
+functions by the chance of a reset between nearby times. The strictly positive continuous kernel has
+a positive top eigenfunction (maximize the Rayleigh quotient and take absolute values). Pairing a
+nonzero fixed point with it and using 1 − e−z < z for z > 0 forces akBB ∗ k > 1. Conversely a small
+positive multiple of the eigenfunction is a lower solution by uniform quadratic remainder and a positive
+minimum. Iterate monotonically. Strict concavity along positive rays and the maximum ratio of two
+positive solutions prove uniqueness. The same lower solution argument gives continuity from below
+in supercritical a by scaling a positive fixed point down slightly.
+For eigenvalue ξ , differentiating the kernel gives g ′′ = (1 − 2/ξ)g , g ′ (0) = g(0) and g ′ (T ) = −g(T ).
+The positive solution is proportional to cos(k(t − T /2)) with k tan(kT /2) = 1 on 0 < kT /2 < π/2.
+Thus ξ = 2/(1 + k 2 ). Solving aξ > 1 proves (7).                                                         □
+
+  A static graph of comparisons over one mean lifetime would suggest a threshold of one. The factor
+  two comes from sampling a residence interval through a contact. Longer intervals are more likely
+  to contain that contact.
+
+What Must Survive Replacement     /   Research note                                  28 December 2026     13
+
+[[page 14]]
+DISTINCTIONS     /   PHYSICS                                                          12    EXACT SOLUTION
+
+A cubic onset of useful information
+Reverse the observation window so that the present is at 0. By stationarity of resets the equation
+is unchanged. For an interval covering t, the distances to the left and right resets are independent
+                                                                                          ∫
+exponentials, censored at the endpoints. Let L(t), R(t) be the expected factors exp(−a ϕ) on the
+corresponding two halves of that interval. Then
+
+                     ϕ = 1 − LR,                                  L(0) = 1,    R(T ) = 1,
+                     L′ = 1 − (1 + aϕ)L,                            R′ = −1 + (1 + aϕ)R.
+
+The equations follow by advancing one infinitesimal step and allowing a reset. Hence ϕ′ = L − R and
+
+                                       L + R + ϕ + a2 ϕ2 = 2 + a2 qT2 .                                 (8)
+
+Theorem 8. The limiting probability that two random current addresses can use a common reference
+is F (a) = limT →∞ qT2 . It vanishes up to a = 1/2. Above that threshold,
+
+                                         2
+                           u=        √           ,     F (a) = (1 − u)2 (1 − u2 ).                      (9)
+                                a+       a2 + 4a
+
+Proof. Couple the branching experiments by restricting the same Poisson intervals and offspring con-
+tacts to nested windows. Survival increases with the window. The half-line limit of (6) is positive
+above threshold. Its profile increases with distance from the boundary by the same inclusion af-
+ter translation. Let m be its bulk limit. Dominated convergence on both exponential halves gives
+L, R → u = (1 + am)−1 and m = 1 − u2 > 0. Hence au(1 + u) = 1. Evaluating (8) first at the
+boundary and then in the bulk gives
+
+                                     2 F (a) = −(1 − u) + 2 (1 − u ) .
+                                     a                 2  a       2 2
+
+Substitute the relation for a to finish.                                                                 □
+
+The live population is at the boundary of its own past
+For ε = a − 1/2 ↓ 0, 1 − u = (4/3)ε + O(ε2 ). The interior fraction grows linearly. The fraction at the
+present grows like ε3/2 . A random pair succeeds in sharing the frame with probability
+
+                                                F (a) ∼ 128  3
+                                                         27 ε .
+
+A bulk estimate would therefore give the wrong critical exponent for the task.
+
+What Must Survive Replacement    /   Research note                                   28 December 2026   14
+
+[[page 15]]
+DISTINCTIONS     /   PHYSICS                                                 13   PROBABILITY CONTROL
+
+Why the macroscopic prediction is sharp
+Lemma. For fixed T > 0 and any fixed positive tolerance, the two convergences in Theorem 6 have
+error probability at most exp(−cN ) for some c > 0 and sufficiently large N .
+Proof. First count current vertices in components containing at least M interval vertices, for M fixed.
+The expected fraction converges by the finite exploration in §10. As M → ∞ the limiting fraction
+decreases to qT . This gives the upper bound after concentration.
+Conditional on the two Poisson counts, comparison events and reset events are independent uniform
+marked points of their respective kinds. Adding a comparison joins at most two components. Adding a
+reset splits one interval vertex in two, distributing its edges by contact time, and can create at most two
+components from one. In either change the truncated count changes by at most 2M + 2. Replacing a
+point costs at most twice this. Restrict counts to a small fixed fractional neighborhood of their means.
+Coupling by adding points bounds the change of the conditional expectation there, compared with
+the unconditional mean, by the same Lipschitz constant times the expected count difference. Poisson
+tails and bounded differences give exponential concentration at any fixed tolerance.
+
+Joining the large components
+For qT > 0, first use rate a′ < a so close that qT (a′ ) loses less than the desired tolerance. Keep the
+remaining independent comparisons in reserve. With exponentially high probability there are at most
+CN intervals and a positive fraction of addresses lasting the whole window. All but an arbitrarily
+small fraction of current intervals have length at least some δ > 0. These bounds follow from Poisson
+and binomial tails.
+Consider a cut of the large components with at least ϵN current vertices on both sides. On the final δ
+segment, at least ϵN/2 of each side are present. Give each reserved contact a random origin. Each full-
+window address has a probability bounded below of sending one contact to each side, excluding itself.
+These events are independent across origins. The probability of missing a bridge is at most e−c N .
+                                                                                                   ′
+
+There are at most 2CN/M cuts. Choose M sufficiently large. No such cut survives with exponentially
+high probability. Grouping components greedily shows that one final component contains all but
+O(ϵN ) of the large-component mass. The upper bound leaves all others sublinear. Shrink the fixed
+tolerances to conclude.                                                                              □
+When qT = 0 the upper bound alone suffices. The constants need not be uniform in T or the distance to the
+threshold.
+
+What Must Survive Replacement    /   Research note                                28 December 2026      15
+
+[[page 16]]
+DISTINCTIONS     /   PHYSICS                                                        14   LONG HISTORIES
+
+Does the initial condition matter?
+A computation based on fixed windows would be misleading if a fully connected re-
+mote past could leave a permanently larger common reference.
+For finite N , the unconstrained partition process has a unique stationary law. There is positive
+probability of a reset at every site with no comparison in a fixed interval, after which all sites are
+separate. Couple from any partition using the same comparison and reset sequence. A process begun
+from independent sites bounds it below in connectivity. Wiring every site together at the beginning
+of the window bounds it above.
+Proposition. In stationarity, CN → F (a) in probability as N → ∞. The same limit holds for any
+diverging window length and any initial partition.
+Proof. The lower bound follows from §10 at any fixed window T . For the upper bound explore the
+free graph of that window backward from two random current sites. In the wired graph they can
+connect only if their free components meet or both touch the initial boundary. Stop each exploration
+upon reaching M vertices or touching that boundary. If either finishes below M without touching,
+the chance of a connection contributed by such a small component is at most 2M/(N − 1). Otherwise
+the fixed-depth-in-size explorations converge to two independent branching experiments by the same
+rare-edge argument. The probability of a collision of the bounded explorations tends to zero.
+First let N and then M tend to infinity. The resulting upper bound is the square of the probability
+of survival or contact with the far boundary in a window of length T . Couple to the branching tree
+on the entire half-line. A finite tree has finitely many finite intervals, so it eventually misses the far
+boundary. Thus as T → ∞ the upper bound is at most the square of the half-line survival probability.
+That survival profile itself satisfies (6) on the half-line. It is increasing away from the present by
+restriction coupling. If nonzero, its bulk limit again gives au(1 + u) = 1 with u < 1, impossible for
+a ≤ 1/2. Otherwise (8) fixes the same boundary value as (9). This proves matching expectations.
+The free lower bound concentrates arbitrarily close to F (a), and 0 ≤ CN ≤ 1, giving convergence in
+probability.                                                                                        □
+
+  In stationarity, (5) gives lim E[UN /N ] = a(1 − F (a))/2. Below threshold there are already many
+  calibrated sites. They are scattered among small components and rarely help two strangers.
+
+What Must Survive Replacement    /   Research note                               28 December 2026      16
+
+[[page 17]]
+DISTINCTIONS    /   PHYSICS                                                           15   SELF-MAINTENANCE
+
+A common reference can still be too weak
+At dimensionless age t the optimal gain probability at the next encounter, conditional on the current
+partition, is η(1 + CN (t))/2. This probability is history-dependent. Replacing successive encounters
+by independent trials of the same average quality would change the problem.
+
+The operating threshold
+By §14, the long-run gain probability of the unstopped process in the large population limit is p∞ =
+η(1 + F (a))/2. A positive reserve drift requires
+
+                                                             1−η
+                                             F (a) >             .
+                                                              η
+
+There is a unique crossing alive (η) > 1/2 since F increases continuously from zero to one above
+formation. Equivalently solve (1 − u)2 (1 − u2 ) = (1 − η)/η and set alive = 1/[u(1 + u)].
+
+The price of starting with no comparisons
+Write YN (t) for cumulative gains minus losses without a cap or stopping, in units of reserve per
+address, starting from independent references. Its deterministic limit over any fixed time interval is
+                                                 ∫ t
+                                             a
+                                     y(t) =            {η[1 + qs2 ] − 1} ds.                             (10)
+                                            2η    0
+
+For a > alive let t0 be the first time the integrand reaches zero. The window inclusion argument
+shows qs is nondecreasing. The positive solution depends continuously on the horizon by rescaling to
+[0, 1] and applying compactness and the strict lower solution argument of §11. Hence y is convex and
+eventually increases linearly to leading order.
+                                                       ∫ t0
+                                                a
+                                b∗ = −y(t0 ) =                {1 − η[1 + qs2 ]} ds.                      (11)
+                                               2η        0
+
+The reserve must finance the entire period of negative drift. Merely lasting until a large component
+appears does not suffice.
+
+  For η = 0.8 and a = 2, Tc = 0.60460, t0 = 1.19350, b∗ = 0.22088. The population first forms its
+  reference, then reaches positive drift, then recovers what it spent. The unit of time is one mean
+  carrier lifetime.
+
+What Must Survive Replacement    /   Research note                                    28 December 2026    17
+
+[[page 18]]
+DISTINCTIONS      /   PHYSICS                                                            16   SURVIVAL PROOF
+
+Crossing the threshold changes the lifetime
+Theorem 9. Begin with independent references and full capacity BN = dbN e, b > 0. Assume
+a > alive . For b < b∗ the probability of surviving to t0 is exponentially small in N . For b > b∗ the
+optimal lifetime exceeds exp(cN ) with probability tending to one for some c > 0, and its mean is
+exp(Θ(N )). If a < alive , the mean lifetime is bounded in carrier time at fixed b, even from the best
+initial partition. No claim is made at either equality.
+
+Finite-time control
+For fixed T, ϵ > 0, the probability that supt≤T |YN (t) − y(t)| > ϵ is exponentially small. To check the
+compensator, §13 bounds deviations of CN at each fixed time. A finite grid suffices for its integral.
+Between grid points deletion can destroy only the pairs incident to the reset address, at most 2/N of
+all pairs per reset. Mergers never decrease CN . Thus values are bounded below by the earlier grid
+value minus the reset bound, and above by the later one plus that bound. Poisson tails control the
+counts, and monotonicity of qs makes the two deterministic sums converge. Subtract the compensated
+drift from YN . Jumps are at most 1/N at rate O(N ). The exponential martingale bound gives both
+maximal tails at fixed accuracy, since the logarithmic compensator at tilt θN is at most O(N T θ2 ) for
+|θ| ≤ 1.
+
+Starting and restarting
+A path capped at the top lies below the uncapped path, proving the first claim. For the second, choose
+a block length T with y(T ) > 0. The maximal fall from an earlier value of y is b∗ by convexity. On
+the good event the maximal fall is at most b∗ + 2ϵ, and the final value lies within 2ϵ of the running
+maximum. From within 2ϵN of capacity the capped path survives and ends within that band, for ϵ
+sufficiently small and y(T ) > 4ϵ. Begin the comparison afresh each block. Extra relations can only
+improve the coupled outcomes. A union bound over exponentially many blocks suffices. Conversely,
+BN consecutive unusable packets kill any strategy. Independent blocks of that many encounters give
+the exponential upper bound on the mean.
+The subcritical upper bound is proved on the next page. Below the startup threshold with positive operating drift,
+a rare survivor might live a very long time. The first statement is about typical startup, not mean lifetime.
+
+What Must Survive Replacement      /   Research note                                   28 December 2026        18
+
+[[page 19]]
+DISTINCTIONS          /     PHYSICS                                                                            17   CHECKS
+
+The threshold seen in individual events
+Finishing the subcritical argument
+Start a block in the fully wired state. For all sufficiently large fixed ages the upper comparison in §14
+bounds the expected linked fraction strictly below the drift threshold for large N . In detail, truncate
+at a fixed long window, wire its beginning, and dominate any older history. Choose the block length
+large enough that expected uncapped loss exceeds (b + 1)N . Normalized loss has bounded second
+moment because the encounter count is Poisson with mean O(N ). Cauchy–Schwarz now bounds the
+probability of losing at least BN below by a positive constant. Repeating blocks gives a geometric
+upper tail and bounded mean.                                                                          □
+
+           Linked pairs at late times                                Net reserve per site at a = 2
+
+    60%            Theory                                      0.0
+                   Runs
+
+    40%                                                       −0.1
+
+    20%
+                                                              −0.2
+                                                                                                     Startup loss 0.2209
+       0
+             0.5   1.0        2.0           3.0      4.0             0          1            2             3           4
+                    Usable encounters per lifetime                                  Elapsed mean lifetimes
+
+Numerical checks at η = 0.8
+The experiment uses 32 independent trajectories per rate and population size at nine rates and two
+sizes. Bars give one sample standard deviation. It continues the potential process past any reserve
+exhaustion, so the estimates do not select survivors. At a = 2, N = 12,000 and T = 16 the mean
+linked-pair fraction is 0.34816 versus the limiting 0.34808. The mean maximum reserve drop per
+address through that deadline is 0.22421 versus the fluid startup value 0.22088.
+The code performs event simulation by union and renewal. The left panel compares T = 16 to the late limit. Both
+panels use 12,000 addresses. A separate computation uses the first integral (8). Neither fit is used in the proof. At
+finite size the time of the largest drawdown fluctuates and need not equal t0 .
+
+What Must Survive Replacement           /   Research note                                     28 December 2026             19
+
+[[page 20]]
+DISTINCTIONS      /   PHYSICS                                                         18   GENERALIZATION
+
+A lifetime distribution selects a threshold
+The formation operator remains useful without a memoryless death process. It is the
+probability of uninterrupted identity between two encounters that enters the law.
+Take independent stationary renewal processes at the addresses. Lifetimes L are strictly positive with
+0 < EL < ∞. The stationary interval covering a typical time is size biased. The chance that it also
+covers a time h later is
+                                                 E[(L − h)+ ]
+                                        k(h) =                .
+                                                     EL
+For comparison rate λ/N per pair in physical time, the linearized operator on a window [0, T ] has
+kernel λk(|s − t|) by the same factorization as in §11. The interval-type law still holds by averaging
+independent renewal partitions. The kernel is continuous and positive near zero. A finite power
+connects any two open subintervals. The positive solution criterion therefore still applies, including
+for a bounded lifetime.
+Theorem 10. A macroscopic reference can form in some fixed finite window exactly when
+
+                                                     EL2
+                                                 λ       > 1.                                             (12)
+                                                     EL
+
+This includes an infinite second moment for every λ > 0.
+                                                                                             ∫∞
+Proof. The norm of the unscaled time operator is bounded by the full-line integral 2 0 k(h) dh.
+                                                         ∫T
+Testing the constant function gives the lower bound 2 0 (1 − h/T )k(h) dh, increasing to the same
+value. Integrate the formula for k . In the finite window, the positive survival probabilities determine
+the giant by the inhomogeneous random graph theorem. Irreducibility follows since intervals of positive
+length from neighboring open time sets can overlap, and a chain of such sets crosses the window. The
+current interval fraction follows by marking the intervals ending at the boundary.                    □
+
+A prediction at equal mean lifetime
+For fixed length ℓ with independent stationary phases, the critical rate is 1/ℓ. For exponential lifetime
+of mean ℓ it is 1/(2ℓ). Longer-lived individuals are overrepresented among the contacts that join
+histories. The result concerns formation. The value of the reserve threshold still requires the nonlinear
+response.
+The renewal version uses the general bounded-kernel giant component theorem. It does not use the special full-
+window connector proof of §13 when the lifetime is bounded. The exponential lifetime estimates of §16 have only
+been asserted for Poisson turnover.
+
+What Must Survive Replacement     /   Research note                                 28 December 2026        20
+
+[[page 21]]
+DISTINCTIONS     /   PHYSICS                                                       18B   NOISY FEEDBACK
+
+The second moment of reliability
+A shared frame can be useful before it is perfectly known. When the feedback can
+be wrong, a connected history alone cannot certify even weak predictive power.
+Keep the binary packet B but make the true resource port X = BE . On a usable encounter the
+true port and a mark R ∈ [0, 1] are disclosed after the decision. The independent noise sign E has
+conditional mean R. Marks are independent from encounter to encounter and of all contact times.
+Each past equation becomes
+                                       Zij = Xli lj = si sj E.
+For this extension keep the entire classical history in a fixed window. The posterior mean m of the
+queried relative sign gives optimal success (1 + E[R]E|m|)/2 on a fresh usable packet. A local real
+experiment on a single residence interval is invariant under reversing all its sign eigenstates. Measuring
+relative signs on that interval gives the full accessible data.
+Theorem 11. Under the renewal model of §18 there is a fixed finite observation window with a
+strictly positive limiting lower bound on guessing advantage precisely when
+
+                                                       EL2
+                                            λ E[R2 ]       > 1.                                        (13)
+                                                       EL
+
+Here λ is the usable contact rate per address in the large population, E[R2 ] > 0 and the test pair is
+uniformly random. With zero reliability there is no advantage.
+
+Proof mechanism
+An erasure experiment that keeps each comparison perfectly with probability R2 bounds Em2 above.
+This is the information-percolation comparison. For the converse, restrict to a supercritical finite list
+of residence types. Sum products of signed reliability along simple paths between two current vertices.
+Overlaps of two paths are controlled by a geometric sum over shared runs. The full second moment
+proof and an explicit description of the available observations appear in Noisy_histories.md.
+
+  At mean reliability 1/2, flagged perfect-or-useless feedback has second moment 1/2. Uniform
+  reliability has second moment 1/4. With exponential turnover the former needs more than one
+  usable comparison per lifetime to learn, the latter more than two.
+
+Equation (13) determines onset, not the full noisy gain curve. See Abbe and Boix, An Information-Percolation
+Bound for Spin Synchronization on General Graphs, and Spectral Detection in the Censored Block Model.
+
+What Must Survive Replacement    /   Research note                                28 December 2026       21
+
+[[page 22]]
+DISTINCTIONS     /   PHYSICS                                                      19   GENERALIZATION
+
+Arbitrary finite orientations and repair rates
+More than a sign
+Use a finite group G of size m ≥ 2. Each physical carrier stores a formal frame si ∈ G, its absolute value
+inaccessible. Allowed local tests on labels are invariant under common left multiplication at that site.
+Equivalently work with classical orbit distributions under the diagonal action, allowing comparison
+within a laboratory. A packet supplies hi , hj with uniform hi and hj = hi B for independent uniform
+B ∈ G. Usable feedback now reveals the actual port even on a wrong choice.
+The local comparisons li = s−1                −1 −1                                              −1
+                               i hi give B = li (si sj )lj . Thus a usable encounter determines si sj =
+li Blj−1 . A connected pair decodes exactly. Across components a free independent change of convention
+leaves a uniform posterior on B . The same component law holds, even for noncommuting groups. The
+gain probability and conditional reference stock become
+                                    [     (       )       ]
+                                      1         1
+                            p∞ = η      + 1−         F (a) ,      k log2 m bits.
+                                      m         m
+
+The stock follows by counting mk independent relative assignments, or applying the information
+argument to the forest. Use the new gain probability with qt2 in place of F in (10)–(11). The same
+proof works. The sign model is the case in which correctness alone resolves an active error.
+
+A rate bound for more general quantum supplies
+                                                    ∑
+Track the expected quantum total correlation T = i S(Ai ) − S(A1 · · · AN ) in bits conditional on the
+public transcript. This is a different cost from C , and upper bounds it by comparing with product
+marginals. Independent complete resets at rate µ remove I(Ai ; A̸=i ) at site i. Summing gives at least
+T by the chain rule, since I(Ai ; A̸=i ) ≥ I(Ai ; A<i ). Local operations and public messages cannot
+increase expected conditional T . For a local instrument, data processing against product marginals
+gives the claim after conditioning on its outcome. With fresh independent joint supplies of total
+correlation rate j(t),
+                                          d
+                                             ET ≤ j(t) − µET.
+                                          dt
+Count supplied feedback that unlocks correlations as part of the input. This inequality applies between
+demand trials or when all cross-site inputs have been charged. In a steady regime, service requiring
+cN correlation bits on average needs at least µcN bits per unit time. No energy unit is implied.
+
+What Must Survive Replacement    /   Research note                               28 December 2026      22
+
+[[page 23]]
+DISTINCTIONS     /   PHYSICS                                                              20   COHERENCE
+
+What if the lost answer was a phase?
+A population can agree on every relative sign and still lose the unknown state it was
+meant to carry. The continuation experiments have to include interference if that is
+what must survive.
+A separate construction in Coherent_turnover.md uses a ring with a marked occupied interval. In
+a legal flag configuration f of size n, encode an unknown m-level state by the isometry Vf |gi =
+|f, g, . . . , gi. Each end grows at rate b′ and shrinks at rate d′ . The single jump that grows an endpoint
+sums coherently over g , and its reverse uncomputes the departing site against its neighbor. This is a
+local time-independent dynamics with explicit flags. The last loss is absorbing.
+
+A difference invisible to population counts
+Let S(t) be the chance of remaining nonempty. Each site leaks a full unread label at rate λ. Each
+nonterminal shrink independently leaks the label with probability ϵ. Let Dt count these shrinks and
+τ be extinction. Define
+                                    [         (   ∫ t∧τ      )           ]
+                        Ccoh (t) = E 1τ >t exp −λ       ns ds (1 − ϵ) Dt
+                                                                           .
+                                                        0
+
+The optimal final entanglement fidelity is exactly
+                                                         (          )
+                                     1 − S(t) S(t)              1
+                               Fe∗ =     2
+                                             +     +         1−         Ccoh (t).
+                                        m          m            m
+
+The three events are extinction, survival with at least one read, and survival without a read. On the
+middle event the output is separable from the input’s spectator and has Bell overlap at most 1/m.
+Decoding the flag block attains the bounds on all three events without knowing which event occurred.
+
+A concrete separation
+From full occupancy and b′ > d′ , mean population lifetime grows like (b′ /d′ )N times a constant. For
+any fixed λ > 0 the visibility tends to zero even at fixed positive time as N grows, because almost all
+sites persist over that interval. The reference can continue to function while the unknown phase has
+already disappeared.
+
+  Coherent handoff requires access to a part before it leaves. This construction does not protect
+  a generic quantum input against unassisted disappearance of an encoded carrier. The random-
+  contact population of §8 solves a reference task and has no protected payload.
+
+What Must Survive Replacement    /   Research note                                  28 December 2026     23
+
+[[page 24]]
+DISTINCTIONS      /   PHYSICS                                                            21   INTERPRETATION
+
+The implication that survives every model
+A part can be replaced whenever the remaining records preserve the differences
+that a later interaction can still use. What has to remain depends on the permitted
+future.
+How the three arcs fit
+A history can leave two systems looking the same to separated observers. If some allowed interaction
+returns a difference, any state description omitting it will fail to compose. Under §4, the only possible
+dimension for a continuously interacting ball with no such defect is three. In the smallest two-disk
+extension, one returning coordinate suffices and has the concrete meaning of a relative orientation.
+In that example the orientation can be repaired after every original carrier has disappeared. The usable
+object is the set of comparisons among current carriers. A comparison with a dead intermediary can
+be eliminated algebraically while its consequence survives in two other parts. This is the sense in
+which the observer persists. The dynamics builds a history-dependent operational system on a given
+substrate.
+
+What persistence alone cannot prove
+Our population in real quantum theory has a stable operating phase despite a nonzero defect. It pays
+for the missing coordinate from its environment. Existence of a persistent observer therefore cannot
+exclude hidden joint information. A stronger selection principle would need to restrict the cost of
+resolving all returned distinctions across fresh independent cuts. At fixed relative accuracy, §6 and
+the calibrated generalization in the supplement make that restriction quantitative.
+A macroscopic component in the population model provides an aligned real plane on its survivors.
+For the usual simulation of complex operations one also needs compatible operations and a spectator
+preserving the orientation. Those conditions are supplied separately in The Cost of a Common World.
+The graph alone cannot select a unique microscopic field or the dimension of physical space.
+
+  The open physical problem is whether the same local law can discover which distinctions have
+  future consequences, assemble the comparison apparatus and preserve an unknown state through
+  uncontrolled losses. The results here derive what such a law would have to accomplish, with
+  separate realizations of reference formation and coherent turnover.
+
+Section 18B resolves the threshold for learning from noisy comparisons with full history. The outstanding issue is
+to maintain the relevant posterior with finite local memory while paying for the computation. A perfect-contact
+substitution bounds information but does not determine noisy service life.
+
+What Must Survive Replacement      /   Research note                                   28 December 2026        24
+
+[[page 25]]
+DISTINCTIONS      /   PHYSICS                                                                     22   METHODS
+
+Reproduction and prior work
+Computing the formation curve
+Let z = ϕ(T /2) and q = qT . Reflection makes ϕ symmetric. Window inclusion for a root shifted
+toward the middle is not required. Instead ϕ′ (0) = q > 0 and the autonomous, reversible two-
+dimensional system in §12 reaches its first turning point when L = R. Reflection then takes it to the
+right endpoint. This is the first possible R = 1, since R(t) < 1 for t < T in any positive solution.
+Equation (8) gives
+                (                     )             ∫ z
+                            2                                              dx
+        q =z 1−
+         2    2
+                           √            ,     T =2      √                                      .
+                     a(1 + 1 − z)   2
+                                                     q    (2 + a(q 2 − x2 )/2 − x)2 − 4(1 − x)
+
+Use 0 < z < 1 − u2 and substitute x = z − (z − q)v 2 to regularize the endpoint. The positive branch
+is unique by §11. The code also integrates (11) by parts. With q viewed as a function of z , it gives
+           ∫ z(t )
+b∗ = (a/2) 0 0 T (z) d(q 2 ) for a sign. Numerical values are approximations.
+
+Sources and boundaries
+Response. The rank calculation uses the classical minimal-realization idea of Hankel rank. See Balle,
+Panangaden and Precup, A Canonical Form for Weighted Automata and Applications to Approximate
+Minimization. The two-eraser experiment and the operational restriction are specified in §§2–4.
+Random graphs. Bollobás, Janson and Riordan, The phase transition in inhomogeneous random
+graphs, especially Theorems 3.1 and 9.10 on the giant and its type distribution. Here vertices are
+intervals, and the requested fraction is the mass of current intervals. The Poisson case is also proved
+directly.
+Quantum comparisons. Masanes et al., Entanglement and the three-dimensionality of the Bloch
+ball. Renou et al., Quantum theory based on real numbers can be experimentally falsified. See also
+Partial independence suffices to rule out Real Quantum Theory experimentally. Network independence
+is a physical restriction in such comparisons.
+The package includes source, Lean checks for the abstract splitting and rank lemmas, the four mathematical sup-
+plements, simulation data and reproduction scripts. The new dimension application, disk classification, pricing and
+stochastic limits have paper proofs. No claim of machine verification for them is intended.
+
+What Must Survive Replacement      /   Research note                                   28 December 2026         25

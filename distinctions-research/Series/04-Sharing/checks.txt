@@ -1,0 +1,14 @@
+Losses: 65,536 ordered function pairs, 524,288 allocations. 1,164 zero-cost pairs incl. constants.
+Parity graphs: 1,098 labeled graphs on 2 through 5 vertices, all endpoint allocations.
+All-column family: d=3..10, all pair profiles and exact broadcast decompositions.
+Counting bound: 74,496 linear target / unrestricted local decoder pairs (3 to 2).
+Polynomial family: {'r': 4, 'outputs': 15, 'raw_inputs': 1039, 'edits': 4, 'private': 14, 'low_public': 5, 'high_lower': 5, 'high_upper': 11}
+Polynomial family: {'r': 5, 'outputs': 31, 'raw_inputs': 7199, 'edits': 8, 'private': 30, 'low_public': 6, 'high_lower': 8, 'high_upper': 26}
+Polynomial family: {'r': 6, 'outputs': 63, 'raw_inputs': 45119, 'edits': 12, 'private': 62, 'low_public': 7, 'high_lower': 22, 'high_upper': 51}
+Polynomial family: {'r': 7, 'outputs': 127, 'raw_inputs': 311423, 'edits': 20, 'private': 126, 'low_public': 8, 'high_lower': 51, 'high_upper': 84}
+Polynomial family: {'r': 8, 'outputs': 255, 'raw_inputs': 2097407, 'edits': 32, 'private': 254, 'low_public': 9, 'high_lower': 120, 'high_upper': 169}
+Polynomial family: {'r': 9, 'outputs': 511, 'raw_inputs': 14942719, 'edits': 58, 'private': 510, 'low_public': 10, 'high_lower': 255, 'high_upper': 352}
+Polynomial family: {'r': 10, 'outputs': 1023, 'raw_inputs': 108004351, 'edits': 104, 'private': 1022, 'low_public': 11, 'high_lower': 543, 'high_upper': 732}
+Higher-order profiles: every triple on 11 and 15 outputs, every quadruple on 10.
+Linear covering: every radius for lengths 2..10, including all cosets.
+All finite checks passed.

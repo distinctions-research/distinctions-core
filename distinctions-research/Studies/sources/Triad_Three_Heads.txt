@@ -1,0 +1,322 @@
+[[page 1]]
+DISTINCTIONS / TRIAD                                                                         01 / LIVE TRANSFER
+
+Can growth beat a linear scorer?
+The immediate head’s lead in final choice shrank from +0.235 to +0.069 percentage points
+on fresh learners. The repeat interval included zero. Both planned eight-update tests were
+inconclusive.
+
+   SCREENING / +8 HEAD                                      FINAL CHOICE / +8 HEAD
+
+   −0.074 pp                                                −0.082 pp
+   97.5% interval [−0.218, +0.068]                          97.5% interval [−0.231, +0.065]
+
+Actual task scores across the full learning history
+Each row covers 480 paired histories across six unseen worlds. The growing inventor trained a single
+graph with three readouts. We froze the advisors, used one head throughout each run and let the local
+learners keep growing across worlds.
+
+ Decision               Head                     Growing          Linear            Gap          Adjusted interval
+
+ Screening              Immediate              71.547%         71.493%          +0.054          [−0.123, +0.224]
+
+ Screening              +3 updates             71.474%         71.428%          +0.046          [−0.125, +0.221]
+
+ Screening              +8 updates             71.257%         71.331%          −0.074          [−0.242, +0.094]
+
+ Final choice           Immediate              70.988%         70.754%          +0.235          [+0.052, +0.423]
+
+ Final choice           +3 updates             71.148%         71.134%          +0.014          [−0.162, +0.191]
+
+ Final choice           +8 updates             70.999%         71.080%          −0.082          [−0.252, +0.089]
+
+Gap is growing minus linear in percentage points (pp). The table adjusts across all six comparisons. The +8 tests
+were specified first. Their original two-comparison intervals appear above.
+
+   Advice versus ordinary local search
+   With the +8 head, growing beat unadvised search by +0.71 pp in screening and +0.41 pp in final
+   choice. Linear achieved +0.78 and +0.50 pp, respectively. Both advisors improved on ordinary
+   search. Their +8 scores were close.
+
+Success is the fraction of four-command intervals with positive reward during greedy evaluation. This is a synthetic
+transfer test. It does not evaluate the external 3D harness.
+
+SHARED INVENTOR     /   DECEMBER 2026                                                                      01 / 07
+
+[[page 2]]
+DISTINCTIONS / TRIAD                                                                          02 / FRESH LEARNERS
+
+The fresh learners did not confirm a win
+The original comparison prompted a new test on 480 fresh learners in the same six worlds.
+The main repeat used the same frozen advisors. Only the recipient seeds changed.
+
+Final selection after the local contest
+
+ Comparison                                   Growing              Linear             Gap               95% interval
+
+ Immediate, original                        70.988%            70.754%            +0.235          [+0.096, +0.375]
+
+ Immediate, repeat                          70.961%            70.891%            +0.069          [−0.075, +0.210]
+
+ Second growth seed¹                        70.932%            70.891%            +0.041          [−0.097, +0.181]
+
+ +3, repeat                                 71.158%            71.142%            +0.016          [−0.115, +0.148]
+
+ Immediate G vs +3 L                        70.961%            71.142%            −0.182          [−0.323, −0.041]
+
+Intervals are paired, in percentage points. Only the highlighted contrast was the replication test. The original panel
+was used to select it. ¹ The second inventor used the same donors with a different gate-search seed and the same
+immediate linear opponent.
+
+Deciding whether to edit versus ranking the edits
+On 1,152 matched states, the immediate models disagreed 120 times. They differed 76 times on
+whether to accept any edit and 44 times on which one. We crossed the two decisions on the fresh
+histories, letting each policy run for all 144 updates.
+
+ Accepts                Ranks                       Success                 Edits per world         Final local gates
+
+ Linear                 Linear                    70.891%                           11.40                     104.1
+
+ Growing                Linear                    71.020%                           12.26                     111.8
+
+ Linear                 Growing                   70.785%                           11.36                     103.8
+
+ Growing                Growing                   70.961%                           12.32                     112.6
+
+Switching acceptance from linear to growing changed success by +0.152 pp [+0.059, +0.245]. Switching
+the ranking rule changed it by −0.083 pp [−0.186, +0.021]. Each estimate averages over both settings of
+the other rule.
+
+The strongest immediate combination used growing acceptance with linear ranking. Its 71.020% still trailed +3
+linear at 71.142%. These policy comparisons are exploratory.
+
+SHARED INVENTOR     /   DECEMBER 2026                                                                        02 / 07
+
+[[page 3]]
+DISTINCTIONS / TRIAD                                                                        03 / DECISION RULES
+
+Where the advice helped
+In screening the advisor filters proposals before the local contest. In final choice it selects an
+eligible edit or abstains. Each comparison below uses the matching unadvised learner.
+
+Gain over ordinary search                                             Growing                    Linear
+
+Points show mean changes in task success. Bars show paired 95% intervals in percentage points.
+
+Screening       Immediate                                                                        +0.995       +0.941
+
+                +3 updates                                                                       +0.922       +0.876
+
+                +8 updates                                                                       +0.705       +0.779
+
+Final choice    Immediate                                                                        +0.404       +0.169
+
+                +3 updates                                                                       +0.563       +0.550
+
+                +8 updates                                                                       +0.414       +0.496
+
+                                −0.25     0.00     0.25        0.50       0.75     1.00   1.25
+
+Ordinary search scored 70.552% on the screening cohort and 70.585% on the final-choice cohort. The roles also
+differ in training data and descriptors. Compare methods within each role.
+
+Does separating the targets improve a blended decision?
+On the same 144 histories per role, one graph grew using all three errors separately. Another grew using
+their single weighted target. Both applied the same weights of ½ now, ¼ at +3 and ¼ at +8.
+
+ Decision                   Separate, blended             Single target            Gap                    95% interval
+
+ Screening                          71.468%                 71.389%              +0.079            [−0.146, +0.305]
+
+ Final choice                       71.064%                 71.176%              −0.112            [−0.332, +0.109]
+
+Both intervals include zero. For a fixed design, ridge regression on the blended target gives the same weights as
+blending three fitted linear heads. The maximum absolute coefficient difference was below 3 × 10 ¹⁶. Only a
+change in the learned representation can break that equivalence here.
+
+SHARED INVENTOR     /   DECEMBER 2026                                                                          03 / 07
+
+[[page 4]]
+DISTINCTIONS / TRIAD                                                                     04 / NEW ENVIRONMENTS
+
+How the live learners adapted
+Each local graph began empty. Its gates and readout persisted through six consecutive
+worlds. The shared advisors received no test labels. The results here use the +8 head.
+
+Scores by world
+Each cell shows a mean success rate or the growing-minus-linear change in percentage points.
+
+ World                   Screen G       Screen L         Gap             Choice G           Choice L          Gap
+
+ Crane                    46.67%        46.84%        −0.173             47.25%             47.52%        −0.267
+
+ Tug                      96.43%        96.35%        +0.082             95.66%             95.59%        +0.066
+
+ Kiln                     60.44%        60.51%        −0.063             60.44%             60.55%        −0.104
+
+ Press                    49.51%        49.68%        −0.172             49.16%             49.33%        −0.175
+
+ Duel                     85.20%        85.26%        −0.059             84.16%             84.17%        −0.009
+
+ Dispatch                 89.29%        89.35%        −0.060             89.33%             89.33%        −0.001
+
+ All worlds              71.26%         71.33%        −0.074             71.00%            71.08%         −0.082
+
+G and L denote growing and linear. No individual world showed a clear +8 win for either representation. Removing
+any one world leaves both aggregate gaps slightly negative.
+
+Across the 24 updates in each world
+
+ Role and advisor                           After 8         After 16          After 24            Final local gates
+
+ Screening / growing                       69.57%          71.63%             72.57%                        117.6
+
+ Screening / linear                        69.77%          71.67%             72.55%                        117.7
+
+ Final choice / growing                    69.21%          71.38%             72.41%                        142.7
+
+ Final choice / linear                     69.32%          71.40%             72.52%                        143.5
+
+Checkpoint scores average over worlds. Gate counts refer to the end of the sixth world. The two local learners
+grew to similar sizes within each comparison.
+
+The learners controlled a swinging crane, a tug with coupled thrust, a kiln with delayed heat, a slipping
+press, a duel against a reactive opponent and a dispatch system with degrading routes. They shared a
+two-action interface. Similar sensor and action conventions may help transfer.
+
+SHARED INVENTOR     /   DECEMBER 2026                                                                      04 / 07
+
+[[page 5]]
+DISTINCTIONS / TRIAD                                                       05 / HOW CREDIT CHANGES THE EDIT
+
+The heads learned different choices
+From exactly the same prepared state, switching from immediate to +8 changed the winner
+in 48.9% of screening decisions and 39.8% of final choices. No head was consistently best in
+these one-edit replays.
+
+One intervention, then ordinary local learning
+We paused 96 additional learners at 1,152 decisions. For every distinct winner we installed the edit,
+continued local learning without further advice, and evaluated greedy behavior now and after three and
+eight more updates.
+
+ Decision                     Head used                        Now                   At +3                  At +8
+
+ Screening                    Immediate                    +0.268                 +0.075                 +0.082
+
+ Screening                    +3 updates                   +0.251                 +0.017                 +0.139
+
+ Screening                    +8 updates                   +0.277                +0.082                  +0.027
+
+ Final choice                 Immediate                    +0.056                 −0.003                 +0.030
+
+ Final choice                 +3 updates                   −0.004                 −0.051                 +0.021
+
+ Final choice                 +8 updates                   +0.016                +0.041                  +0.004
+
+Each cell is a growing head’s change versus the ordinary winner, in percentage points. A row follows one decision
+forward. No +8 measurement in this table separates clearly from zero.
+
+When growing and linear disagreed at +8
+
+ Decision                  Changed edit             Mean |gap|              G wins           L wins          Ties
+
+ Screening                  246 / 1,152                2.86 pp                122             106             18
+
+ Final choice                85 / 1,152                2.95 pp                 46               38             1
+
+When the models chose differently, their eight-update outcomes differed by roughly three points in
+absolute terms. Across all 1,152 decisions the signed differences were +0.036 pp for screening and
++0.055 pp for final choice.
+
+The live comparison on page 1 repeats the advice at every update. The isolated comparison here changes just one
+edit. Later choices therefore need not agree between these two experiments.
+
+SHARED INVENTOR     /   DECEMBER 2026                                                                     05 / 07
+
+[[page 6]]
+DISTINCTIONS / TRIAD                                                                 06 / REPEATING THE SAME EDIT
+
+The future changed the answer
+We crossed two training futures with two test panels for each eligible edit versus abstention.
+At +8, repeating only the test gave similar effects. Changing the subsequent training
+experience erased most of that agreement.
+
+               Fixed future training                                         New future training
+      +15                                                           +15
+
+         0                                                            0
+
+      −15                                                           −15
+         −15                 0                +15                      −15                0                +15
+
+                         r = 0.880                                                  r = −0.033
+
+Each point is an edit’s +8 effect in percentage points on the original test (horizontal) and another test (vertical).
+The plots show one pairing within ±15 pp. Correlations use all 1,979 comparisons and both directions of the
+crossed replays.
+
+Can a choice made with hindsight survive a replay?
+Give the selector outcomes for every finalist and let it choose the best. Then measure that choice against
+ordinary search. The last two columns use new test episodes. Only the last also changes the subsequent
+training draws.
+
+ Horizon                         Same data               New test only                    New training and test [95%]
+
+ Immediate                         +0.863                      +0.553                         +0.553 [+0.43, +0.69]
+
+ +3 updates                        +1.822                      +1.477                         −0.043 [−0.23, +0.13]
+
+ +8 updates                        +1.834                      +1.498                         −0.021 [−0.17, +0.13]
+
+All values are gains in percentage points. This privileged selector sees the simulated outcomes before it chooses.
+It is a diagnostic, and its same-data score is optimistic.
+
+At +8, changing the training trajectory reduced a 1.50-point advantage to −0.02. At the immediate
+checkpoint, no further training intervenes and a 0.55-point gain survives.
+
+SHARED INVENTOR      /   DECEMBER 2026                                                                           06 / 07
+
+[[page 7]]
+DISTINCTIONS / TRIAD                                                                      07 / INTERPRETATION
+
+Which random draws mattered?
+We kept the current learner and edit fixed, then replaced one source of randomness in later
+updates. By +8, changing any one stream left little correlation between the original edit
+effect and the replay.
+
+Repeatability of each edit’s gain over abstaining
+Every row uses fresh evaluation episodes. Sign agreement excludes ties. Intervals resample all decisions from the
+same recipient together.
+
+ Training stream changed                 +3 corr.     +8 corr.            +8 interval (95%)         +8 sign match
+
+ None                                     0.936        0.875            [+0.854, +0.893]                  75.4%
+
+ Proposal search                          0.179        0.008            [−0.066, +0.081]                   52.6%
+
+ Exploration draws                        0.087       −0.006            [−0.084, +0.074]                   50.1%
+
+ Training episodes                        0.023        0.027            [−0.041, +0.094]                   50.9%
+
+ All three                                0.010       −0.033            [−0.099, +0.031]                  49.6%
+
+The first row repeats tests on the original training trajectory. Page 6 averages over both training trajectories.
+Changing a single random stream can alter later states, actions and candidate sets together. Its effect cannot be
+added to those of other streams.
+
+   Next test for the harness
+   Keep +3 linear as the final-choice baseline. Test a growing acceptor with that ranker, then
+   compare spending the same budget on more edits versus more independent futures per edit.
+   Match the training draws within each edit and reference pair.
+
+How the comparison was built
+Each growing advisor learned one Boolean graph with three separate ridge readouts. The screening
+graph grew 126 gates to depth 11 from 8,192 prior donors. The final-choice graph grew 93 gates to
+depth 10 from 2,048 new donors with directly simulated alternatives. Linear saw the same 128
+engineered input bits within each role.
+
+The original +8 tests used 20,000 resamples of whole paired lives. The immediate and +3 comparisons were
+expanded after those tests. The replay studies are exploratory. Intervals condition on these trained models and
+fixed synthetic world families. See METHODS.md for the full protocol.
+
+SHARED INVENTOR      /   DECEMBER 2026                                                                     07 / 07

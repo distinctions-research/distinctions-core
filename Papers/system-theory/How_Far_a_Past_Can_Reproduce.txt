@@ -1,0 +1,673 @@
+How Far a Past Can Reproduce
+System Theory   /   Research draft
+Source paper   How_Far_a_Past_Can_Reproduce.pdf
+
+Can a second observer live on the evidence of a first, do real work and return useful material while the old history remains checkable?
+
+New completed exchanges per 1,000 original exchanges, at the large-stock limit. Each new receiver comes from the old stock. The total includes all descendant rounds. A finite block of 1,000 can have different performance.
+
+Yes, for a limited number of exchanges
+
+In our resonant model, 56 spent supports suffice to build a seven-port successor, supply its receivers and make seven more payments. All seven ports can still protect their inherited intervals. Every test on the original receivers together retains exactly its old statistics.
+
+With collective processing we find a sharp lifetime capacity of $0.587185010505\ldots$ new payments per parent. Even a successor allowed to revisit every old receiver crosses a detectable threshold if it tries to do more while keeping the complete archive.
+
+A separate nearest-neighbor Hamiltonian forms a second working station out of spent supports and sends useful material back. The resulting feedback lasts as long as its incoming supply. The same machine run backward can withdraw the payments.
+
+§ 1   GUIDE   /   Which promise is being kept?
+
+A receipt here is a physical qubit left by an exchange. A station is a collection of modes meeting an explicit binding and service test. Neither definition entails a mind or a truthful autobiography.
+
+A concrete demonstration 3–6
+
+Use spent supports alone to build a successor capable of serving seven inherited sectors. No fresh ground-state receivers enter. The count of 56 is a sufficient construction. We have no minimality claim.
+
+The best rate with no exterior 7–14
+
+One stock, two rules. Under one rule paid receivers stay separate. Under the other rule all parts can meet again, but the entire archive must pass a joint test at the declared checkpoints. The asymptotic capacities coincide. The proofs of achievability differ.
+
+What small groups of observers can miss 15–19
+
+Individual tests on a fixed input can all pass while the whole record is altered. Allow each observer to vary its own input independently. Exact local tests then force the entire product channel.
+
+How much new matter must enter 20–23
+
+We derive a capacity for correlated, number-diagonal supplies with an inherited phase reference. A local deadline can leave that capacity inaccessible.
+
+The autonomous construction 24 onward
+
+In a separate transport model two neighboring contacts make and use a successor. We charge all incoming resources, show what reverses and compare the result with an independent entropy bound.
+
+All logarithms are base two unless specified. Excitations measure energy in units of $\hbar\omega$. Distances of states mean half their trace norm difference. Computations, proof notes and formal scope are listed at the end.
+
+§ 2   I / PHYSICAL TEST   /   What the successor has to do
+
+In the preceding work a constituent hops on a half-line whose endpoint attraction depends on a spin singlet. With both supporting arms present its two bound modes have energies $-1/2$ and $-1/12$. They give a qubit of splitting $\omega=5/12$ in the chosen units. This paper takes the modes as effective local systems.
+
+On removing one arm the mean remaining energy is the expectation of a matrix with diagonal $a,a+d$ and off-diagonal $\mp c$, where
+
+    a=1/4,\qquad d=5/48,\qquad c=\sqrt7/8 .
+
+Negativity is sufficient for nonzero bound weight. The two signs shift the useful interval by half a cycle. A port has excited population $v$ and lower-left coherence $w e^{i\phi}$. For $w>0$ it serves its assigned sector centered at $\phi$ if
+
+    M(v,w)=F w-a-dv>0,\qquad F=2c\cos(\pi/7).
+
+Indeed the worst assigned phase lies $\pi/7$ from the center. Seven evenly spaced ports cover the cycle for each sign. Six cannot, since even the widest half-window is $\arccos\sqrt{17/21}<\pi/6$ by optimizing over $w^2\le v(1-v)$.
+
+One unit of service
+
+A matched support is $\ket{\psi}=\sqrt{1-q}\ket0+\sqrt q\ket1$, $q=12/29$, in the frame of its port. Common phase precession is suppressed. The resonant gate on support and receiver fixes $00,11$, with block in the order $01,10$
+
+    R_\tau=\begin{pmatrix}\sqrt{1-\tau}&\sqrt{\tau}\\ -\sqrt{\tau}&\sqrt{1-\tau}\end{pmatrix}.
+
+Use $\tau=.003$ unless indicated. A standard payment uses $\ket\psi$ and $\ket0$, up to vanishing local errors in the rate theorems. The support must still pass immediately after paying, before renewal.
+
+§ 3   I / PHYSICAL TEST   /   What is left after one payment?
+
+In a port's rotating frame write $A$ for the spent support and $B$ for its receipt. A standard exchange produces
+
+    \ket P_{AB}=\sqrt{1-q}\ket{00}+\sqrt r\ket{10}+\sqrt y\ket{01}, \qquad y=\tau q, r=q-y .
+
+The donor has given the receiver $y$ excitations in expectation. There is no projective measurement of the delivered energy. The two reduced states are
+
+    \rho=\begin{pmatrix}1-r&z\\z&r\end{pmatrix}, \sigma=\begin{pmatrix}1-y&\sqrt{(1-q)y}\\\sqrt{(1-q)y}&y\end{pmatrix}, \qquad z=\sqrt{(1-q)r}.
+
+Each has determinant $ry$. Let $h$ denote binary entropy and set
+
+    \delta=(1-\sqrt{1-4ry})/2,\qquad s=h(\delta)=0.006339759212\ldots .
+
+Both parts separately have $s$ bits of entropy. Together they are pure. The original support passes after one payment. If simply used again it misses its sector. This follows by inserting $v=q(1-\tau)^j$, $w=\sqrt{v(1-q)}$ into $M$ at $j=1,2$.
+
+The witness holding $B$ can test its state. A joint test of $A$ and $B$ can also examine their correlation. Keeping the first promise makes it possible to change the second.
+
+We start with $n$ independent copies of $\ket P$. The known relative phase of each port can be removed and reinstated by number-conserving phase shifts. Every construction works under an unknown common shift. Random independent phase errors are outside the input model.
+
+§ 4   II / A FINITE SUCCESSOR   /   Thirteen spent supports give seven good ones
+
+Construction 1. A successor from 56 spent halves.
+
+Split the first 13 spent halves from the remaining 43. Never act on the 56 receipts. We will build seven active supports and seven receivers, make a positive payment on each port and keep the seven assigned deadlines. All operations commute with total excitation.
+
+Moving defects into other degrees of freedom
+
+For $n$ qubits the total spin can be $n/2-l$. A copy of that representation has one basis vector at each weight $k=l,\ldots,n-l$. Its multiplicity is $\binom nl-\binom n{l-1}$ by subtracting consecutive weight dimensions. We call such a copy a ladder.
+
+Separate seven active sites and six residual sites. Among the 12 ladders with $l=1$, five have a spin deficit on the residual sites alone. The other seven have symmetric residual sites. There are nine $l=2$ ladders with both units of deficit in the residual part and symmetric active sites. Choose seven. Exchange the seven unwanted $l=1$ ladders with these seven $l=2$ ladders at their common weights $2,\ldots,11$. Fix every other basis vector.
+
+This is a real involution. With Hamiltonian proportional to the involution it acts in one finite interval. The multiplicity traces in Concentration.md and their integer enclosures give the same reduced data for all seven active sites,
+
+    v=0.4124025323\ldots,\qquad w=0.4922130760\ldots .
+
+With perfect receivers the final margin is
+
+    M((1-\tau)v,\sqrt{1-\tau} w)>0.00005690 .
+
+A test of all 13 original pure pairs at this stage, before changing the relative phases, still passes with probability $0.9928968\ldots$. The final 56-site claim below concerns receipt tests only.
+
+§ 5   II / A FINITE SUCCESSOR   /   The receivers also come from the wreckage
+
+The remaining 43 spent halves must supply seven almost empty receivers. Their full rank precludes an exactly pure register. The success criterion is a strict energy and binding margin, so a bounded error suffices.
+
+Lemma 2. Optimal simultaneous vacuum weight.
+
+For $n$ input halves and $b$ desired empty qubits, project $\rho^{\otimes n}$ onto each total weight $k$. Sum the largest $\binom{n-b}k$ eigenvalues of the resulting unnormalized block, then sum across $k$. The result is the largest possible probability of finding all $b$ qubits empty after a conserving unitary.
+
+Proof. The target projector has precisely that rank in the block. Its trace against the rotated block is maximized by taking the top eigenspace. All the choices can be made simultaneously without reading $k$. □
+
+For each $l$ the eigenvalue at weight $k$ has the ladder multiplicity on page 5. Put $u=k-l$ and $v'=n-k-l$. The eigenvalue is
+
+    (ry)^l\sum_i\binom ui\binom{v'}i r^{u-i}(1-r)^{v'-i}z^{2i}.
+
+The determinant comes from $l$ antisymmetric pairs. Counting changes between equal-weight strings in the symmetric remainder gives the sum. Exact fractions in vacua.py give a joint failure probability below $1.987 10^{-9}$ for $n=43,b=7$.
+
+The receivers therefore have trace distance at most $4.457 10^{-5}$ from vacuum. They are independent of the 13-site block. After relative phase placement and seven exchanges the margin loss is at most $0.67$ times that distance, by the spectral diameter of the energy test. The change in receiver energy differs from the ideal payment by at most $2\sqrt{\tau}$ times that distance, by the spectrum of the gate's energy difference operator.
+
+Each port pays over $0.001232$ excitations net. Every final margin exceeds $0.000027$. The entire old receipt state is exactly unchanged. The block processing is collective and uses no extra register.
+
+§ 6   III / CAPACITY   /   How many descendants can one stock support?
+
+Define the maximum entropy of $d$ qubits at mean excitation $e$ by
+
+    \mathcal H(d,e)=d h(e/d),\qquad 0\le e\le d.
+
+Use the continuous value zero at $d=e=0$. The formula follows by dephasing, subadditivity and concavity, and is attained on identical independent diagonal qubits. We also use the same homogeneous function for fractions of a stock.
+
+Theorem 3. Reproduction capacity.
+
+Let $T$ be the number of additional payments from $n$ original pairs, retaining one distinct qubit for each old and new receipt. With no further systems and number-conserving unitaries, the asymptotic supremum of $T/n$ is the unique root
+
+    \boxed{\mathcal H(1-R,r-yR)=(1+R)s,\qquad R=0.587185010505\ldots .}
+
+For $J$ rounds, with every pair of inputs in a round simultaneously ready before that round's payments, the supremum is
+
+    R_J=R(1-b^J),\qquad b=\frac{R}{1+R}=0.369953727271\ldots .
+
+The statement holds under either of the two evidence rules on the next page. The rate allows vanishing error. No one finite unitary is asserted to run an unbounded sequence.
+
+Round | New per 1,000 originals | Total per 1,000
+
+1 | 369.954 | 369.954
+
+2 | 136.866 | 506.819
+
+3 | 50.634 | 557.453
+
+4 | 18.732 | 576.186
+
+6 | 2.564 | 585.680
+
+$\infty$ | 0 | 587.185
+
+The unit counted is one exchange. For seven parallel ports, group within each round and lose at most six slots to rounding.
+
+§ 7   III / CAPACITY   /   Two ways to protect the past
+
+Rule A. Keep all paid receivers separate
+
+After their payments, no paid receivers take part in later work. All joint old receipt statistics stay exactly fixed. For each new job the two local inputs approach the prescribed pure pair uniformly. The full new stream can contain correlations. Its entropy per receipt tends to $s$ even conditioned on the old archive.
+
+Rule B. Allow every part to return
+
+All old and new systems may rejoin. At the end the joint state of $n+T$ receipts must approach $\sigma^{\otimes(n+T)}$ in trace distance. For the finite-round formula apply the same duty also at each simultaneous readiness checkpoint and after payments. Actual payments still use the required input pairs. The construction for this rule even approximates a product of all fresh pairs within each round. Separate purification witnesses for every old pair are outside the duty.
+
+Lemma 4. The entropy balance.
+
+Suppose $t$ jobs have been completed and $m$ pairs are ready. Put $x=t/n$ and $a'=m/n$. Up to $o(1)$,
+
+    \mathcal H(1-x-2a', r-yx-qa')\ge (1+x)s .
+
+Proof. With Rule B, entropy continuity on the receipt register gives its entropy $(n+t)s+o(n)$. With Rule A the old entropy is $ns$. For each new job let $C$ be the two-qubit payment output and $P$ all prior receipts. The two inputs approach a pure pair, so $S(C)=o(1)$ uniformly by unitarity and continuity. Thus $I(B:P)\le I(C:P)\le 2S(C)=o(1)$ for its new receipt $B$. The chain rule gives the same entropy estimate.
+
+Global purity makes the entropy on the complement equal to that of the receipts. The $2m$ ready qubits have total entropy $o(n)$ by subadditivity. What remains has $n-t-2m$ slots and $nr-ty-mq+o(n)$ excitations, proving the bound. □
+
+§ 8   III / CAPACITY   /   Why greedily making successors is optimal
+
+The entropy function has a family of linear upper bounds. For $0<u<1$ let $H(v,u)=-v\log_2u-(1-v)\log_2(1-u)$. Then
+
+    \mathcal H(d,e)\le dH(e/d,u)
+
+with equality at $u=e/d$. This is nonnegativity of binary relative entropy.
+
+At $m=0$ the left side of Lemma 4 decreases in $x$ with derivative $-H(y,(r-yx)/(1-x))$ in the interior. The right side increases. At $x=0$ there is slack, and at $(1-r)/(1-y)$ the residual is fully excited. This proves uniqueness of $R$. Energy and available slots alone cap the rate at $0.5881784284\ldots$. The entropy requirement removes about one more job per 1,000. Most of the numerical restriction in this example comes from finding somewhere to keep the excitation. Set
+
+    u_*=\frac{r-yR}{1-R}=0.9975965391\ldots, c_*=H(r,u_*)-s, g_*=H(y,u_*)+s .
+
+Equality at the root gives $c_*=R g_*$. Applying the linear bound to Lemma 4 gives, in extensive units,
+
+    g_* t+(c_*+g_*)m\le c_* n+o(n)
+
+since $2H(q/2,u_*)=H(r,u_*)+H(y,u_*)$.
+
+What a completed job costs
+
+Before the next batch let $V=c_* n-g_* t$. The batch size obeys $(c_*+g_*)m\le V+o(n)$. Its completion leaves $V'=V-g_*m\ge b V-o(n)$. Iterating for fixed $J$ proves the upper bound on page 7. The limiting bound uses only the final test with $m=0$.
+
+Conversely, making just under $bn$ payments and then using only their newly spent material gives successive batch sizes approaching $b^j n$. At each threshold the unused residual part has density $u_*$. There is no asymptotic advantage to pooling the leftover parts to beat this schedule. We must still show that these conversions can actually be done.
+
+§ 9   III / RECEIPTS KEPT APART   /   How the phase survives the first generation
+
+Lemma 5. Concentration with correlations.
+
+Consider $N$ available spent sites. Suppose the mean ordered two-site marginal over distinct sites tends to $\rho\otimes\rho$. This is true of our initial stock. We will show it propagates to the newly spent group even when it is correlated with everything that came before.
+
+In the total-spin basis write $J=N/2-l$, excitation count $k$ and multiplicity index $\alpha$. The collective lowering operator is a shift $S$ down each ladder times the diagonal coefficient
+
+    w_{l,k}=\sqrt{(k-l)(N-l-k+1)} .
+
+At the bottom define the shift to give zero. In the common phase frame we have
+
+    k/N\longrightarrow r, l/N\longrightarrow\delta, w_{l,k}/N\longrightarrow z,\qquad \br S\longrightarrow 1 .
+
+The first three limits are in probability for the commuting labels.
+
+Proof. Write $J_a$ for the collective spin components. The assumed marginal gives $\br{(J_a/N-\mu_a)^2}=o(1)$ for the single-spin means $\mu_a$. The diagonal terms contribute $O(1/N)$. Boundedness and the factorization of a difference of squares then give
+
+    \left\|\left(\mathbf J^2/N^2-\sum_a\mu_a^2\right) \ket{\Omega}\right\|=o(1)
+
+on a purification $\ket\Omega$. Since $|\mu|=1/2-\delta$ this controls $l$. The same reasoning controls $k$ directly. Thus $w/N$ tends in mean square to $\sqrt{(r-\delta)(1-r-\delta)}=z$. The lowering expectation divided by $N$ tends to $z>0$. Replace $w/N$ by $z$ in that expectation using Cauchy--Schwarz and $\|S\|\le1$. This proves the last limit. □
+
+This argument needs no independence within the descendant stock. The coherence of the collective shift is the inherited phase reference.
+
+§ 10   III / RECEIPTS KEPT APART   /   Building supports and vacancies together
+
+Choose $m/N\to a'<b$ with $a'>0$. Let $c_N$ be the nearest integer to $Nr-mq$. Restrict the proof to a high-probability slice where $k=Nr+o(N)$ and $l=N\delta+o(N)$. The widths can be chosen tending to zero as fractions slowly enough for Lemma 5. We never measure this slice.
+
+There are at most $2^{Ns+o(N)}$ labels $(l,\alpha)$ there. There are $\binom{N-2m}{c_N}$ residual strings of weight $c_N$. Its logarithm exceeds $Ns$ by a linear amount because
+
+    \mathcal H(1-2a',r-qa')>s
+
+below $b$. The equality at $b$ follows by substituting $R=b/(1-b)$ into page 7. Choose a different residual string $w_{l,\alpha}$ for each label. Use the map
+
+    \boxed{\ket{l,k,\alpha}\longmapsto \ket{D^m_{k-c_N}}\ket{0}^{\otimes m}\ket{w_{l,\alpha}}.}
+
+Here $D_i^m$ is the normalized equal superposition at weight $i$. The weights are valid throughout the slice for large $N$. The output is orthonormal and conserves excitation. Complete it to a unitary in each energy sector, including every atypical input.
+
+Projecting a purification onto the good slice changes it by $o(1)$ in trace distance. There, each active marginal has population $q+o(1)$. Its lowering expectation is the input shift expectation times $\sqrt{q(1-q)}+o(1)$, because the symmetric one-site coefficient at weight $i$ is $\sqrt{i(m-i+1)}/m$. Thus each active site approaches $\ket\psi$. Each receiver approaches vacuum.
+
+For any two new jobs the four input sites jointly approach their pure product, by the union bound on commuting projections. Paying gives the required double marginal on the new spent group. Induction gives every fixed number of rounds. Taking larger fixed depths with increasing block sizes proves the lifetime rate under Rule A. No additional phase standard was introduced.
+
+§ 11   IV / UNRESTRICTED RETURNS   /   Excess reproduction can be detected
+
+Theorem 6. Strong converse for a pooled archive.
+
+Even if every part can revisit every other, a final rate above $R$ by a fixed amount forces the joint receipt state to trace distance tending to one from $\sigma^{\otimes(n+T)}$. The test can depend on the proposed operation. It is a terminal discrimination statement. It does not require checking the intervening path.
+
+Proof. Put $N=n+T$ and project the receipts onto the weight window $Ny\pm n^{2/3}$ with projector $G$. The promised product passes with probability tending to one. The initial total weight is binomial $(n,q)$, a law preserved by every allowed unitary. Except for vanishing weight, passing $G$ confines the other $n-T$ slots to charge
+
+    nr-Ty\ \pm\ 2n^{2/3}.
+
+Project also onto this latter window. It commutes with $G$. If there is no such weight the test is already finished.
+
+The resulting unnormalized pure vector has its receipt part supported on a subspace $L$ of $G$ of dimension at most
+
+    2^{ n\mathcal H(1-T/n, r-yT/n)+o(n)}
+
+by the dimension of the other side and the binomial bound. The candidate archive has probability $o(1)$ in $G-L$, writing $L$ also for its projector. The ideal archive has probability $1-o(1)$ there. Indeed almost all its mass lies in eigenvectors of probability at most $2^{-Ns+o(n)}$ by the law of large numbers, while $L$ has exponentially fewer dimensions. This argument needs no common eigenbasis for the tests. □
+
+For a fixed gap, fixed small fractional windows give exponential errors by binomial tails. A vanishing trace error, a fixed error below one and even a requirement of any positive limiting indistinguishability all give the same upper rate for the final archive. We next attain vanishing error.
+
+§ 12   IV / UNRESTRICTED RETURNS   /   Rebuilding the entire promised state
+
+For Rule B we may use all $N$ pairs at the start of one round. Fix $m/N\to a'<b$ and $j=N-2m$. Our target vector has the following factors.
+
+• $m$ fresh pure supports and $m$ empty receivers.
+
+• The old $N$ receipts with a purification using the remaining $j$ sites.
+
+Choose the typical eigenvectors $\ket{v_i}$ of $\sigma^{\otimes N}$ at eigenvalues $p_i$, renormalizing after discarding vanishing weight in the target description. Their number is at most $2^{Ns+o(N)}$. For each integer $k$ near $\mu=Nr-mq$, specifically $|k-\mu|\le N^{2/3}$, choose orthogonal residual strings $\ket{k,i}$ of weight $k$, one per eigenvector. The strict entropy slack on page 11 guarantees room in every such sector.
+
+Use the purification
+
+    \sum_i\sqrt{p_i}\ket{v_i} \sum_k\sqrt{d_k}\ket{k,i}
+
+for a distribution $d$ to be chosen. This is a pure target on the original $2N$ slots. Tracing the residual returns the truncated old receipt state. The residual charge distribution is independent of the old receipt measurement of charge, since $i$ is stored orthogonally within every $k$.
+
+A second conservation test
+
+Matching mean energy alone is insufficient. The entire distribution of total excitation must match to high accuracy. Apart from the vanishing truncation error the target law is the convolution
+
+    \operatorname{Bin}(N,y)*\operatorname{Bin}(m,q)*d.
+
+The original law is $\operatorname{Bin}(N,q)$. The residual degrees of freedom can absorb the difference in their variances as well as their means. This is the role of the distribution $d$.
+
+§ 13   IV / UNRESTRICTED RETURNS   /   Conserving every energy sector
+
+Choose $d$ as an integer translate of $\operatorname{Bin}(M,1/2)$ with
+
+    M=\operatorname{round}\!\left(4[(N-m)q(1-q)-Ny(1-y)]\right).
+
+Shift the mean to within $1/2$ of $\mu$ and renormalize on the allowed window. Here $M$ is positive of order $N$. This distribution describes amplitudes on the existing residual slots. It introduces no extra spins.
+
+Why the two charge laws converge
+
+Before truncation, the two means and variances agree up to $O(1)$. Both sums of independent Bernoulli variables have variances of order $N$. For a centered sum with variance $V$, the characteristic function at $t/\sqrt V$ tends to $e^{-t^2/2}$ by Taylor expansion. The modulus of each original factor squared at $u$ is $1-4p(1-p)\sin^2(u/2)$. On $|u|\le\pi$ the rescaled product is bounded by $e^{-2t^2/\pi^2}$. Fourier inversion and dominated convergence give Gaussian point masses with uniform error $o(N^{-1/2})$. Sum over any fixed number of standard deviations and then bound tails by Chebyshev. This proves convergence in total variation. The omitted tails of the target have vanishing mass.
+
+From probabilities to a unitary
+
+Within each total energy sector rotate the normalized initial vector to the target direction, using any direction if the target has zero weight. The overlap with the target is $\sum_k\sqrt{P_k Q_k}$ for the two charge laws. It tends to one. Thus the actual pure state approaches the proposed vector in trace distance. A real reflection per sector suffices in the common frame.
+
+Perform the payments. The new pairs are jointly close to their independent pure target and decoupled from the old receipts up to vanishing distance. Use only these pairs for the next round. Contractivity bounds accumulated error for any fixed number of rounds. Taking a diagonal sequence proves Rule B and finishes Theorem 3. The old receivers can be changed during the reorganization. Their checkpoint state is the promise.
+
+§ 14   V / VERIFICATION   /   How much can be sent back instead?
+
+Remove the need to supply receivers. Only $m$ matched supports must be sent back to the first observer. This is a different product specification. Omitting the new receivers increases residual room to $n-m$.
+
+Corollary 7. Returning matched material.
+
+When the old receipt register is left alone and the returned sites need only approach their pure targets individually, the sharp rate is
+
+    (1-A)h\!\left(\frac{r-Aq}{1-A}\right)=s,\qquad A=0.992242182419\ldots .
+
+With visits allowed and the old receipt product restored to vanishing trace error, the same rate is attainable even with joint product convergence of the fresh supports.
+
+Proof. Under the first rule use pages 8 and 11 with the empty-receiver factor deleted. Under the second, entropy continuity gives the same upper bound. For construction change $j$ on page 13 to $N-m$. The variance on page 14 is positive even at the limiting rate since $(1-A)q(1-q)>y(1-y)$. □
+
+Three meanings of an unchanged past
+
+If the whole receipt product must return exactly and $m$ returned sites must be exactly pure, even one such site is impossible in a finite closed block. The receipt product has rank $2^n$, but the purifying space would have dimension at most $2^{n-m}$. Arbitrarily accurate return in growing blocks behaves differently.
+
+If instead the original joint vector of all pairs must return, the spent supports themselves cannot be changed. In fact for operations on the spent halves alone that make a growing group ready for another standard payment on the marginal test, the original pure-pair test can succeed with asymptotic probability at most $0.291205$. The bound and its sharpness for that weaker readiness requirement are in Concentration.md.
+
+Preserving receipt statistics does not preserve the original physical identity of the systems purifying them.
+
+§ 15   V / VERIFICATION   /   An archive that fools every single reader
+
+Suppose each reader checks only its own single receipt. Let all 1,000 pairs be accessible and allow the successor to return perfect fresh supports. The initial total excitation is binomial $(1000,q)$. Keep 997 exact copies of $\ket\psi$ and three empty sites. Use the following pure state for all the old receipts,
+
+    \ket\chi=\sum_{j=0}^3 e^{i\phi_j} \sqrt{\binom3j q^j(1-q)^{3-j}}\ \ket{D_j^{1000}} .
+
+Theorem 8. Every one-site test can be exact.
+
+One can choose the phases so that each of the 1,000 receipt marginals is exactly $\sigma$. The conversion conserves excitation and the number of fresh supports reaches the energy ceiling.
+
+Proof. The binomial laws add to give the exact original law. Sector unitaries suffice. Each site has occupation $3q/1000=y$. Its coherence is a sum of three phasors with lengths approximately
+
+    0.0092700, 0.0160203, 0.0079923 .
+
+Align the last two. The length interval from their difference with the first to the sum contains the desired $0.0269760\ldots$ strictly inside. A common rotation of the three phasors supplies the phase. The three phase differences can be chosen independently. No more than $1000r/q=997$ matched supports can be returned by energy conservation. □
+
+Two readers can catch the change. For distinct $i,j$ the probability of both being excited is now
+
+    \frac{3\cdot2 q^2}{1000\cdot999} \text{instead of} y^2 .
+
+The joint receipt entropy has fallen from about $6.34$ bits to zero. Each reader, even with full single-qubit tomography over repetitions, would report unchanged local statistics.
+
+§ 16   V / VERIFICATION   /   Larger committees can still be fooled
+
+Proposition 9. Exact local checks of growing size.
+
+Fix $k=o(n)$. There is a number-conserving transformation preserving every marginal on every group of up to $k$ receipts exactly, yet reducing their joint entropy to $o(n)$. This statement alone makes no promise about the number of pure supports recovered.
+
+Proof. In the original state expand the support register in the computational basis. The excited subset $T$ has independent occupation probability $r$. Conditional on the basis label, the receipts in $T$ are empty, and every other one is in the state
+
+    \ket{\chi_0}=(\sqrt{1-q}\ket0+\sqrt y\ket1)/\sqrt{1-r}.
+
+This is an expansion of a vector. No physical measurement occurs.
+
+Keep the distribution of $|T|$. At each size replace the uniform distribution on subsets by one with at most $M_k=\sum_{j=0}^k\binom nj$ support points, preserving expectations of all square-free monomials up to degree $k$. Such a distribution exists by eliminating affine dependencies in the finite vectors of monomial values, which include the constant. It preserves all the local pattern probabilities by expansion of factors $1-x_i$.
+
+Use the square roots of these new weights as amplitudes on the same subset labels. The law of total excitation is unchanged because the conditional receipt weight distribution depends only on $|T|$. Every requested receipt marginal remains the same mixture of local states. There are at most $(n+1)M_k$ orthogonal labels, so the entropy is bounded by $\log_2((n+1)M_k)=o(n)$. □
+
+The extension in Witnesses.md trades exact tests for uniformly vanishing local error. Then a fraction approaching $1-\tau=0.997$ of perfect fresh supports can simultaneously be recovered. The verification groups may grow with $n$, as long as their fraction tends to zero. These transformations require collective access.
+
+§ 17   V / VERIFICATION   /   Let each reader change the question
+
+The preceding alternatives reproduce answers to a fixed preparation. Instead allow each parent support to vary independently among four pure probes. A single fixed physical channel must respond correctly to all combinations. It receives no additional description of the choices.
+
+For an input matrix $X$, the correct one-port channel to the old receiver is
+
+    \mathcal N(X)= \begin{pmatrix}X_{00}+(1-\tau)X_{11}&\sqrt\tau X_{01}\\ \sqrt\tau X_{10}&\tau X_{11}\end{pmatrix}.
+
+Choose probe populations and phase offsets
+
+    (q,0),\qquad(q,0.00032),\qquad(q-.009,0),\qquad(q+.009,0).
+
+All pass the original sector before and after a payment, by page 3 with $\cos(\pi/7+|\theta|)$ in the worst case. The three real probes have noncollinear Bloch vectors on a circle. The fourth leaves their plane. Their density matrices span the space of qubit operators.
+
+Theorem 10. Local challenges force the whole channel.
+
+Let $\Phi$ be any channel from $n$ supports to $n$ final receipts. If each single output has the correct state on all these product choices, then
+
+    \boxed{\Phi=\mathcal N^{\otimes n}.}
+
+Thus every pooled test, even with an entangled external reference, has the correct law. The channel may interact arbitrarily across sites.
+
+Proof. By linearity each local output map equals $\mathcal N$ composed with discarding the other inputs. Feed a normalized maximally entangled pair to each input, leaving its other half $R_i$ untouched. For the resulting normalized Choi state, every $R_iB_i$ marginal is supported on the image of the isometry
+
+    V\ket0=\frac{\ket{00}+\sqrt\tau\ket{11}}{\sqrt{1+\tau}}, \qquad V\ket1=\ket{10}.
+
+The tensor order is reference first. Positivity and the union bound put the full state in the product of these support spaces.
+
+§ 18   V / VERIFICATION   /   Why four local probes work
+
+The full Choi state thus has the form $V^{\otimes n} X (V^\dagger)^{\otimes n}$. Tracing out the receipts acts on $X$ by $\Xi^{\otimes n}$ with
+
+    \Xi(Z)= \begin{pmatrix} Z_{00}/(1+\tau)&Z_{01}/\sqrt{1+\tau}\\ Z_{10}/\sqrt{1+\tau}&Z_{11}+\tau Z_{00}/(1+\tau) \end{pmatrix}.
+
+This linear map is invertible. The references must have marginal $I/2^n$ by trace preservation, fixing $X$ uniquely. The honest product channel is a solution and hence the only one. The Choi state determines the channel. □
+
+Exactness matters
+
+Suppose instead the local normalized Choi tests put at most $\epsilon$ outside each of the two-dimensional supports. These tests refer to the mathematical Choi experiment. A raw error on four physical probe states cannot simply be substituted for $\epsilon$.
+
+Write $J$ for the actual Choi state and $J_0$ for the honest one. Normalized projection into the product support changes $J$ by at most $\sqrt{n\epsilon}$ in trace distance, by projecting a purification. For $D=\operatorname{diag}(\sqrt{1+\tau},1)$ the map
+
+    \Xi^{-1}(W)=DWD-\tau W_{00}\proj1
+
+amplifies trace norm by at most $1+2\tau$, including auxiliary systems. Undoing the reference map therefore gives
+
+    d(J,J_0)\le [1+(1+2\tau)^n]\sqrt{n\epsilon}
+
+when $n\epsilon<1$, and the trivial bound one always applies.
+
+This is a conservative bound on normalized Choi distance. It can be useless at scale. The four probes also have a matrix condition number around 30,350. The theorem requires independent variation over all product combinations, potentially $4^n$ settings. Its exactness comes with a potentially large experimental burden.
+
+§ 19   VI / THE EXTERIOR   /   What growth can buy
+
+Take a seed of spent halves with an inherited phase. Allow it to use $N$ further qubits in independent, identical finite blocks, each block diagonal in the computational basis. The mean excitation per qubit is $p$ and the joint entropy per qubit is $a$. Correlations inside each block are allowed. The seed size may grow but is $o(N)$. No other ancillary material enters.
+
+Theorem 11. Capacity of an exterior supply.
+
+For standard payments with Rule A and vanishing local error, the sharp number of payments per extra qubit is the largest $x$ satisfying
+
+    \boxed{\mathcal H(1-x,p-yx)\ \ge\ a+s x .}
+
+The size of the seed can be chosen along the achieving sequence. No rate of convergence independent of seed size or uniform physical processing speed is claimed.
+
+Proof. Initially the working inventory has entropy $Na+o(N)$. At a payment the two inputs are close to a pure product. Hence the outgoing receiver has entropy $s+o(1)$, but why does the entropy of the remaining material also increase?
+
+Purify the bank by everything outside it, including old receipts. By purity the entropy change of the bank when releasing this receiver is the conditional entropy of the receiver given that exterior. Its mutual information with the exterior is $o(1)$ by the two-qubit argument on page 8. The bank therefore gains $s+o(1)$ bits and loses one slot and $y+o(1)$ excitations. After $Nx$ payments apply the maximum entropy formula to the remainder. This proves necessity.
+
+Consequences before constructing a machine
+
+If $a=h(p)$ there is no positive rate. Indeed the tangent bound gives
+
+    x [s+H(y,p)]\le h(p)-a
+
+for $0<p<1$. At $p=0,1$ energy or vacancy is already decisive. A supply of uncorrelated identical diagonal qubits, at any temperature, cannot pay this bill by itself.
+
+§ 20   VI / THE EXTERIOR   /   How a small inherited seed serves a large stock
+
+To see sufficiency, use $m$ spent sites and $N_0$ incoming qubits per batch with $m/N_0\to x$ strictly below the positive limit. Start with $m$ independent spent sites. The next seed will be the newly spent sites, with the pair-average property of page 10.
+
+Keep typical incoming strings $\xi$ of weight $pN_0+o(N_0)$ and self-information $aN_0+o(N_0)$ in the proof. Their number is at most $2^{aN_0+o(N_0)}$, by the law of large numbers on the fixed-size blocks. The seed supplies at most $2^{ms+o(m)}$ typical ladder labels. Set $c$ to the nearest integer to $pN_0-my$.
+
+Reserve a string of weight $c$ on $N_0-m$ sites for each joint label $(l,\alpha,\xi)$. Strict slack in Theorem 11 gives enough strings. Extend the following map unitarily in each charge sector,
+
+    \ket{l,k,\alpha}\ket\xi\ \longmapsto\ \ket{D^m_{k+|\xi|-c}}\ket0^{\otimes m}\ket{w_{l,\alpha,\xi}} .
+
+The symmetric block has weight $mq+o(m)$. The seed shift is preserved because the string label does not depend on $k$. Exactly the argument on page 11 gives the matched supports, empty receivers and a new seed with the same limiting properties. All residual strings are retained in the physical inventory.
+
+For any fixed number $J$ of batches the induction applies as $N_0$ increases. Then choose a sequence with $J$ increasing sufficiently slowly. The seed fraction $m/(JN_0)$ tends to zero. This proves sufficiency. □
+
+The exterior need contain no phase coherence. Its correlations and energy can sustain a phase inherited from earlier payments. The proof uses a growing seed of vanishing fraction and collective transformations. It does not give an eternal clock of fixed size.
+
+§ 21   VI / THE EXTERIOR   /   Every small part can look like equilibrium
+
+Give the station a sequence of independent blocks of $L\ge 2$ bits. Within each block distribute uniformly over the strings of even parity.
+
+Each proper subset is exactly maximally mixed. Fixing any $k<L$ bits leaves $2^{L-k-1}$ admissible completions, independently of the values specified. But one bit of entropy is missing per block. Thus $p=1/2$ and $a=1-1/L$.
+
+Additional standard payments per parity block at the asymptotic optimum. A completely mixed source of the same size has rate zero. The plotted limit takes many blocks at each fixed $L$ first.
+
+At $p=1/2$ the tangent inequality gives $Lx\le1/(1+s)$. Expanding at $x=0$ gives $(1-x)h((1/2-yx)/(1-x))=1-x-O(x^2)$. Hence
+
+    \lim_{L\to\infty}Lx_L=\frac{1}{1+s}=0.993700\ldots .
+
+One missing bit in a sufficiently large block can support almost a whole payment. The receiver itself occupies a physical slot and the residual stock must carry the smaller additional entropy $s$.
+
+A volume bound
+
+Even an optimally chosen supply with $a=0$ needs at least $1+s$ incoming slots per job at positive asymptotic throughput with a negligible seed. This follows from $\mathcal H(d,e)\le d$. It is sharp at $p=(y+s/2)/(1+s)$, where the residual is half filled. Deterministic number patterns in increasingly large fixed blocks can approximate this density. Their preparation is a resource.
+
+§ 22   VI / THE EXTERIOR   /   When the hidden bit is too far away
+
+Theorem 12. A deadline for accessing correlations.
+
+Place the parity blocks on a line. Use depth $D$ of unitary gates on disjoint neighboring pairs per layer. Suppose the joint input of each counted service has a backward cone missing at least one site of every parity block. This is automatic for neighboring inputs when $2+2D<L$.
+
+Let $k$ seed qubits have initial entropy $S_0$ and be independent of the exterior. Count every other resource in the initial stock. For $T$ such services at vanishing uniform error with their receivers kept separate,
+
+    T(1+s-o(1))\le k-S_0 .
+
+Proof. Replace every parity block by the completely mixed state in a comparison run with the very same circuit. Every counted local input is identical in both runs because its past support has the same reduced state. The entire initial entropy deficit in the comparison is $k-S_0$. Each counted payment removes one available qubit and increases the remaining entropy by $s+o(1)$ as on page 20. Include all uncounted operations and their outputs in the bank. Its remaining deficit is nonnegative. □
+
+For bounded finite-range Hamiltonians the Lieb--Robinson estimate gives the corresponding approximation. An observable on a fixed pair at time $t$ can be restricted to radius $\ell$ with operator error $C e^{-\mu(\ell-v|t|)}$. If $2+2\ell<L$, the comparison inputs agree up to twice this error in observable expectations. Apply the same proof for localized, separated service events when that error vanishes. This assumes finite-dimensional sites and uniform local norm bounds.
+
+A region with at most $C_0 R^d$ qubit slots within radius $R$ must recruit radius at least $[(1+s-o(1))T/C_0]^{1/d}$ to store that many paid outputs and the residual entropy under the negligible-seed hypothesis. This is a count within a supplied geometry. It derives neither dimension nor a new universal velocity.
+
+§ 23   VII / AUTONOMOUS FEEDBACK   /   The second contact has no working support
+
+The capacity proofs allow large collective operations. We now require an exact static nearest-neighbor interaction. The following machine uses a continuing inflow of fresh material. It realizes feedback at a known rate. It does not claim the collective capacity.
+
+In the net forward order the primary contact pays into empty receivers. Its neighbor uses two spent supports to send one working support back. The reverse order and inverse operations occur in the same Hamiltonian.
+
+Use sites $-L+1,\dots,L$. Initially each nonpositive site has an A packet with one fresh seven-port bundle. Each positive site has a B packet carrying two empty receiver bundles, except site 1, which has one. A fresh stationary bundle $Q$ is present at 0. The special contact between 1 and 2 has no ready support of its own.
+
+Let $T_x$ exchange AB into BA on neighboring sites $x,x+1$ and carry the specified payload operation. Attach the two special rules on the next page. Give every internal qubit the same splitting. With $N$ the total internal excitation number,
+
+    H=\omega N+g\sum_x(T_x+T_x^\dagger).
+
+This is a real bounded-strength local interaction with $[H,N]=0$. The site space is a fixed direct sum over species and cargo sizes. Dummy empty slots are unnecessary. The initial density step, missing first receiver, supply of matched spares and fixed contact geometry are all supplied resources.
+
+§ 24   VII / AUTONOMOUS FEEDBACK   /   How a working support gets home
+
+A subscript gives the number of seven-port bundles on a packet. Each row is a reversible operation between subspaces of equal dimension. The gate on seven corresponding ports acts in parallel.
+
+Bond | In | Out | Action
+
+0 | $A_1 B_1$ | $B_1 A_1$ | First payment and replacement
+
+1 | $A_1 B_2$ | $B_3 A_0$ | Carry spent support back
+
+0 | $A_1 B_3$ | $B_2 A_2$ | Two payments and replacement
+
+1 | $A_2 B_2$ | $B_3 A_1$ | Rebalance two spent supports
+
+At bond 0 the stationary $Q$ pays the first receiver and is exchanged with the fresh support from A. The used support is now on A. When a working support has returned on B, it also pays the second receiver, then joins the first spent support on A.
+
+At bond 1 the first arriving A has only one spent support. It is routed onto the returning B. Subsequently the twice-used donor sends part of its energy to the newly spent support via a resonant rotation. The latter goes back with B. The donor leaves to the right. No blank receiver is used by the second contact to do the rebalancing.
+
+Why this works in a coherent superposition
+
+Write $n$ for the number of B packets at $x\le0$ and $m$ for the number of A packets at $x\ge2$. Then $n-m$ is one if site 1 holds A and zero otherwise. The net special steps are an alternating prefix starting at 0. A reverse special step removes the last gate.
+
+Within each species the packets never overtake. This fixes which qubits are acted on at every step of the prefix. The cargo sizes distinguish the first step in both directions. No counter is stored. The explicit assignments and the inverse check appear in Relay.md.
+
+§ 25   VII / AUTONOMOUS FEEDBACK   /   One rotation can do all three transfers
+
+Set the primary and return payment fractions to $\tau$ and $h'$ respectively. Use $b_0=\cos\theta$, $a_0=\sin\theta$ in the contact between two spent supports. Consider one port. In this section $r=(1-\tau)q$ and $z=\sqrt{r(1-q)}$ use the chosen primary fraction.
+
+Let $(v,w)$ describe the working support coming back. A payment leaves it with $u=(1-h')v$ and $z'=\sqrt{1-h'} w$. The newest spent support is independent of it since the primary was a pure fresh factor. The old return may be entangled with earlier payments. Multiplying the rotation on their two-site marginal gives
+
+    \begin{aligned} V&=b_0^2r+a_0^2u+2a_0 b_0 z z',\\ W&=b_0z+a_0(1-2r)z',\\ e&=u+r-V,\qquad f=b_0 z'-a_0(1-2u)z . \end{aligned}
+
+The first two entries form the next return, the last two the departing donor. The energy gain of one is the loss of the other. Coherence enables the interference term.
+
+Theorem 13. A working feedback loop.
+
+Use $\tau=h'=\sin^2\theta=.001$, including startup. Every support passes its inherited sector whenever present, including the departing donor. The limiting secondary payment per port is $0.000428781585\ldots$, about $3.62%$ larger than the primary payment $0.000413793103\ldots$.
+
+Proof. Start at $(r,z)$. The displayed affine map contracts in the maximum norm, since both absolute row sums are below one. Iteration through seven steps followed by a forward-invariant box gives $M>0.0000278$ for all needed margins. Outward integer computations in relay.py check the box and all preceding steps. Solving the two linear fixed-point equations gives $V_\infty=0.4287815852\ldots$. Multiply by $h'$ for the payment. □
+
+§ 26   VII / AUTONOMOUS FEEDBACK   /   When does the second station exist?
+
+For each species word $w$ let $D_w$ perform the alternating operations of page 25 and place their qubits in current packet order. Every neighboring transition takes $D_w$ into the decoration of the adjacent word. This gives an isometry intertwining the full walk with free AB exchange. In the rotating frame at time $t$ the state is exactly
+
+    \sum_w \bra w e^{-igt A_{\rm free}}\ket{w_0} \ket w D_w\ket{\Psi_0}.
+
+No observed trajectory or time of arrival was used. The second support exists at site 1 precisely in words with $n>0$. In each size sector its assigned reduced state is a convex mixture of passing states.
+
+Corollary 14. Activation from the stream.
+
+Take infinite volume before large time. Then
+
+    \mathbb{P}(\text{absent at }t)\le e^{-\E n(t)},\qquad \E n(t)=2g|t|/\pi+o(|t|).
+
+The numbers of primary and secondary jobs in a word are $n$ and $(n-1)_+$. They have equal leading mean rates.
+
+Proof. Free hard-core hopping on a line acts on ordered coordinates as an exterior power, since a hop never crosses a particle. If $C$ is the overlap of the evolved occupied orbitals with the left half, the empty-side probability is $\det(I-C)\le e^{-\Tr C}$ by the Slater overlap. The trace is $\E n$. With $x=2g|t|$ Fourier transformation gives
+
+    \E n=\sum_{k\ge1} kJ_k(x)^2= \tfrac{x^2}2(J_0^2+J_1^2)-\tfrac x2 J_0 J_1 .
+
+The identity follows by differentiating with Bessel recurrences. Large-argument asymptotics give the rate. □
+
+This is a probability of presence at a given time. A reverse crossing can take the support back out. No permanent birth event was assumed.
+
+§ 27   VII / AUTONOMOUS FEEDBACK   /   What this loop cannot regenerate
+
+At $\tau=.001$ an ordinary round receives one fresh bundle and two empty receiver bundles. The returning station makes a second job possible, but the final spent donor loses the energy of both payments in the steady balance. Its excitation tends to $r-h'V_\infty$. Returning the same working population each time is compatible with exhausting the incoming inventory.
+
+Pushing the primary harder
+
+Use the earlier $\tau=.003$ and let the first, shorter packet use $.0029$. Choose $h'=.00086$ and $\theta=.003$ radians. The stationary secondary payment is $0.00035604249\ldots$. With a uniform $.003$ primary from the start use $h'=.0008$ instead. The larger secondary fraction would fail a startup margin with that uniform choice.
+
+Proposition 15. A ceiling with one usable residual.
+
+With one fresh pure input per primary, separate empty loads, one residual qubit per round still passing the sector duty, no additional extensive stores and the two-body payment rules of the earlier study, the secondary mean $Y$ per ordinary primary at $\tau=.003$ obeys $Y<.000369$.
+
+Proof. Write $D(v)=v(1-v)-[(a+dv)/F]^2$ and $G(u)=h((1-\sqrt{1-4u})/2)$. Passing bounds the determinant by $D$. Energy conservation puts mean residual population at $r-Y$. Concavity bounds the final load entropy per round by $G(D(r-Y))$. Each primary contributes $s$. Each secondary adds at least 4.32 bits per expected excitation conditional on all older loads by the single-contact determinant inequality in Relay.md. Thus
+
+    s+4.32Y\le G(D(r-Y)).
+
+The right side decreases over the feasible range. The inequality fails at $.000369$ by more than $1.32 10^{-6}$ bits. The supplement and integer replay cover the derivative and endpoint bounds. □
+
+The tuned return achieves over $96.48%$ of this upper bound. The claim concerns logical prefixes with the specified inventory. It does not count a growing position register as free usable memory.
+
+§ 28   INTERPRETATION   /   What another observer can establish
+
+Receipt versus cause
+
+For any fixed net count the primary receivers in the autonomous example have their correct joint product state. Later work on spent supports alone leaves that state unchanged. Secondary receipts can be correlated with them. Any test on the earlier primary register alone is exactly as informative as before.
+
+For example, compare the service to a specified omission in which the receivers remain empty. On one port with $j$ primary receipts and a uniform primary fraction, testing for any excitation gives
+
+    P_{\rm false\ positive}=0,\qquad P_{\rm miss}=(1-\tau q)^j .
+
+The other six ports can supply disjoint checks of the same count hypothesis. These checks rely on the preparation and the alternative. A counterfeiter producing the same final state would pass. The calculation does not verify a unique microscopic beginning.
+
+What if the observer owns a purification?
+
+An outside observer holding only the receipts and any prior external registers is unaffected by a unitary on the spent supports alone. If the outside observer also requires the precise original entanglement with those very supports, the test has changed. Reorganization can be detected. The original pure-pair test on page 15 is one such test.
+
+What is assumed about timing?
+
+The block capacities use specified logical stages and unitaries. They impose no speed limit. The static two-contact model has no controller calling these stages. It pays for its simplicity with a particular supply, boundary and fixed interaction. The light-cone obstruction concerns actual local access. None of the three statements can silently take the operational privileges of the other two.
+
+The 997-return example, the 587-descendant capacity and the second station's 3.62% energy advantage answer three different questions. They count fresh supports, completed standard payments and energy in a smaller exchange, respectively.
+
+§ 29   INTERPRETATION   /   Does the growing region define the future?
+
+We can now make a conditional statement about growth that survives giving the machine access to its own past.
+
+Preserving a growing product archive imposes a volume and energy cost even if the engine can repeatedly enter and leave the archive. Above capacity, the problem is visible at one final date. No assumption that each microscopic crossing becomes irreversible is needed. The source of the bound is the number of distinguishable purifications at the available energy.
+
+The asymmetry still present
+
+The promise names an old archive and demands additional receipts. The input has a specified distribution of charges and correlations. The autonomous chain additionally contains a prepared interface. Both signs of time from that interface give the same mean activation law. Taking the complete time reverse of a later state can erase the added payments and restore the inventory.
+
+So these results constrain what a population with increasing obligations must recruit. They do not prove that an arbitrary population must acquire more distinct obligations in one direction, that regional entropy always increases, or that a universe must begin in the supplied family of states. No conversion of these bits to heat is assumed.
+
+A more discriminating next experiment
+
+Replace the infinite line of fresh A and B packets by local matter carrying one hidden parity per block, together with a finite inherited seed. Put the second contact at a distance that its delivered material has to traverse before the first object's deadline. Charge the preparation of the parity blocks and every position state.
+
+The competing scales are now calculable. The available entropy deficit sets the number of services. The distance over which that deficit is hidden sets a lower bound on access time. Whether the same encounter can uncover, use and reproduce that resource fast enough remains open.
+
+§ 30   CONTEXT   /   Where the proof methods come from
+
+The earlier internal study The Cost of Acting in Time supplied the seven-port test, resonant exchange and single-station stream. This draft uses those effective modes throughout. It does not establish a gate of fixed microscopic range acting exactly on the extended orbital wavefunctions.
+
+Purification and asymmetry
+
+J. I. Cirac, A. K. Ekert and C. Macchiavello, Optimal purification of single qubits, use the spin decomposition behind the finite and asymptotic reorganizations. I. Marvian, Coherence distillation machines are impossible in quantum thermodynamics, explains an obstruction to distilling coherent pure products from noisy inputs. Rule A asks for local purity. Rule B uses the pure joint pairs, including their old receivers.
+
+R. Takagi and N. Shiraishi, Correlation in Catalysts Enables Arbitrary Manipulation of Quantum Coherence, illustrate the importance of specifying which correlations must survive. Our work uses an explicit finite stock and does not grant a catalogue of free catalysts.
+
+Energetic counting and locality
+
+C. Sparaciari, J. Oppenheim and T. Fritz, A Resource Theory for Work and Heat, develop entropy and energy accounting without a free thermal background. Our capacity counts both the new recipient and the residual system, with an explicit charge-preserving construction.
+
+S. Bravyi, M. B. Hastings and F. Verstraete, Lieb--Robinson bounds and the generation of correlations and topological quantum order, provide the locality framework for page 23. T. Antal, Z. Rácz, A. Rákos and G. M. Schütz, Transport in the XX chain at zero temperature, give background for the free density step underlying page 27.
+
+The model-specific capacities, examples and channel argument are presented as research deductions. No claim of historical priority is made.
+
+§ 31   REPLAY   /   What was checked and what remains a proof
+
+Numerical and finite certificates
+
+capacity.py encloses the three principal roots with rational bounds for logarithms and square roots. It also checks the generation recursion and exterior curves. matching.py tests charge-law convergence and the local challenge inversion. Charge matching alone does not check the dimension of the purifying register. The rank estimate is a separate part of the proof.
+
+vacua.py checks the joint vacancy calculation with exact fractions and compares it with small matrices. concentration.py checks the finite spin-ladder transformations with radical bounds and direct small examples. witnesses.py checks the one-reader construction and several controls. The three detailed technical notes give assumptions and intermediate formulas.
+
+relay.py checks 67,071 permitted forward edges, invariant rectangles for the return map and two one-port Hamiltonians of dimension 10,240, including opposite time directions. Its upper ceiling uses outward integer arithmetic.
+
+What Lean checks
+
+Inventory.lean uses Lean 4 with Std. It proves the finite inventory recursion, the iterated bound and several arithmetic implications on a common integer scale. The entropy bounds, physical hypotheses and passage to asymptotic rates are written mathematical arguments. The file does not formalize the quantum or thermodynamic conclusions.
+
+How to replay
+
+Run python run.py inside the extracted directory. Add --full for Lean and the browser checks. The laboratory is self-contained. The archive includes the figure source, the complete XeLaTeX file and a reference run.
+
+All rate statements specify an ensemble, an evidence duty and an inventory. The existence of the parity supply itself still needs an explanation.

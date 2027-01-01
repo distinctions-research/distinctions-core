@@ -1,0 +1,458 @@
+[[page 1]]
+DISTINCTIONS / SCALING TRIAD                                                               01 / The result in brief
+
+A memory for rules invented later
+Suppose Triad invents a detector today. Can it know what the
+detector would be saying now if it had been running all week?
+For a substantial class of recurrent binary programs the answer is yes. One continuously
+updated summary of the observations is enough. A new program can read that summary once,
+initialize its memory correctly, and join the live computation.
+
+    A RULE WRITTEN AFTER THE EVENTS
+
+       A            B            A           C           A           B            C             C        C
+
+                         Overwritten                                Set               Flip three times
+
+                        A holds the bit. B sets it to one. C flips it. The final bit is zero.
+
+The newest B wipes out everything before it. Only the parity of C after that B matters. This logic
+works even if we did not know yesterday which event would count as a reset. We can record
+the necessary relationships for all choices simultaneously.
+
+The strongest qualification
+An unlimited number of independently updated one-bit memories can share this summary.
+Allow a bit to read another bit during its update, and the worst-case cost of supporting every
+future program can grow exponentially in the number of event classes. A one-way connection
+is enough.
+
+What changed in the actual learner
+An early Triad checkpoint turned out to contain a useful recurring calculation. On three
+workshop layouts held out of ranking calibration, starting with that reader and allowing four
+alternatives raised orders filled from 66% to 81%. The improvement was concentrated in one
+layout. All 58 readers delivered nearly the same average as five.
+
+  My design would keep a large versioned archive, learn which small set to
+  activate, and give each recurrent program an explicit way to reconstruct its
+  state.
+
+The workshop results use existing controllers in fresh simulations. The history index, large
+graph and compositional retrieval tests are separate prototypes. No terabyte-scale learner
+was trained.
+
+RESEARCH NOTE   /   TRIAD / SCALE AND RECURRENCE                                                         01 / 10
+
+[[page 2]]
+DISTINCTIONS / INDISCERNIBILITY                                                          02 / Exact result
+
+How much of the past survives?
+Two histories are the same object for a family of observers when every
+allowed observer ends in the same state on both.
+Fix m distinguishable classes of event. Each class can make a memory bit hold, flip, clear
+or set. These are all four possible deterministic maps from one bit to one bit. There are 4ᵐ
+complete transition tables. Each can be chosen after the stream ends.
+
+Store three facts
+
+ Fact                            What it lets a future rule recover
+
+ Total parity                    Whether each class occurred an odd number of times.
+
+ Last occurrence order           Which event last set or cleared this particular rule.
+
+ Parity snapshots                Which classes occurred an odd number of times after that reset.
+
+Record the cumulative parity vector at each class’s most recent occurrence. XOR it with
+today’s vector to recover the suffix parities. When no relevant reset occurred, use the
+starting bit and the whole history.
+
+Why the count is exact
+With k classes present, first choose their ordered list of last occurrences. There are
+m!/(m−k)! ways. Then choose k total parities and one suffix parity per ordered-by-recency
+pair. All these bits can be chosen independently by inserting extra copies in the gaps
+between final occurrences.
+
+          N₂(m) = Σ [m! / (m − k)!] × 2^(k(k+1)/2)                        for k = 0,…,m
+
+Each fact has a distinguishing program. A set event detects presence. A set and a clear
+compare recency. A flip detects total parity. Clearing on one event and flipping on another
+tests the suffix. Two different summaries therefore have some future observer that
+separates them.
+
+  The optimal fixed-width history record needs the ceiling of log₂ N₂(m) bits. At
+  32 event classes, that is 646 bits for all 2⁶⁴ rules.
+
+This counts the history given the alphabet. The code uses a larger, easier-to-update
+representation. Intermediate outputs, rewards and hypothetical actions are outside this
+guarantee.
+
+RESEARCH NOTE   /   TRIAD / SCALE AND RECURRENCE                                                 02 / 10
+
+[[page 3]]
+DISTINCTIONS / COMPOSITION                                                03 / Exact lower bound
+
+One connection changes the bound
+Give Triad one memory that asks whether a block is still valid. Let a
+second memory remember whether any valid block ever ended.
+Reserve one event as a delimiter. From the other m−1 event classes, choose any set S of
+half of them, rounding down. Suppose each block lists exactly that many distinct
+classes. One repeated entry is allowed for padding.
+
+ Register                                     Update within a block   At the delimiter
+
+                                              Clear if the event is   Set to 1 for the next
+ Valid, initially 1
+                                              outside S.              block.
+
+                                                                      Set if the prior Valid bit
+ Found, initially 0                           Hold.
+                                                                      was 1.
+
+Found detects whether the tape contained the particular set S. A block that uses only
+members of S must equal S because the sizes agree. A dummy with one extra distinct
+class always fails. The two registers need only three logical states since success is
+permanent.
+
+Now choose the observer after the fact
+There are N sets to ask about. Give each its own equal-length slot in the tape, putting in
+either its block or a dummy. The N yes-or-no answers can vary independently. Every
+possible answer string must have a distinct history record.
+
+    N = binom(m − 1, floor((m − 1)/2))                  bits required in the worst case
+
+At m = 32, the lower bound is 300,540,195 bits. It takes very long adversarial tapes to
+force that cost. For a tape with L slots, L ≤ N, the same construction forces at least L
+log₂(N/L) bits. Storing the raw tape is always an option.
+
+  The topology of memory updates controls how much of the past a future
+  learner can interrogate. Even a one-way link can matter.
+
+The lower bound concerns a shared summary for every rule in a family. Running a
+particular detector as events arrive still costs two bits. With a short shortlist or restricted
+questions the worst case can disappear.
+
+RESEARCH NOTE   /   TRIAD / SCALE AND RECURRENCE                                         03 / 10
+
+[[page 4]]
+DISTINCTIONS / WORKSHOP OBSERVATIONS                          04 / Empirical linear dependence
+
+Which distinctions need to grow?
+If the learner’s questions overlap, how many independent responses
+does the current situation actually contain?
+I evaluated all 161 distinct archived binary questions on workshop observations made
+by the existing learner. At each decision frame I treated each of the seven node
+positions as one event. Its label is the vector of the 161 positive-or-negative answers.
+This was an offline measurement.
+
+                                                                        Cumulative binary
+ Panel                           Frames            New event classes
+                                                                        rank
+
+ Familiar layouts                6,735             302                  112
+
+ Fresh familiar runs             6,714             41                   112
+
+ Three other layouts             2,488             118                  116
+
+The second panel contained 41 new kinds of event with no new linear direction. A
+fixed choice of 112 answers recovered the other 49 on all 2,302,902 checks. In the
+third panel five reconstructed questions made 161 bit errors. Only four extra
+independent coordinates were needed to describe the expanded table.
+
+An exact growth rule under full observation
+Reduce a new answer vector against the current basis using XOR. If anything remains,
+append the remainder. Its new coordinate is zero for every earlier vector. All stored
+parity aggregates gain a zero bit, so the old past needs no rewriting.
+
+This requires observing the discrepancy. In a deliberately fragile comparison, allowing
+only every third row to trigger expansion after fitting left the 161-bit running parity
+wrong on 2,486 of 2,488 transfer frames. One missing flip can persist for a long time.
+
+  A new combination of familiar attributes can be handled cheaply. A
+  genuinely independent answer can require growth. The learner needs a
+  way to tell which it just encountered.
+
+These statements describe the sampled response table. A dependence between signs
+need not preserve hidden magnitudes or actions. Checking every response incurs real
+work.
+
+RESEARCH NOTE   /   TRIAD / SCALE AND RECURRENCE                                     04 / 10
+
+[[page 5]]
+DISTINCTIONS / HISTORICAL ACCESS                                  05 / Replay checks and timing
+
+Waking an inactive program
+We can choose between giving every future rule a compact history
+and keeping a searchable log that answers one rule at a time.
+
+A shared record for every one-bit rule
+I concatenated the workshop observations from page 4 in a fixed order. This gave
+111,559 events in 461 classes. The exact two-state summary produced a shorter
+equivalent sequence of 3,299 events. All 4,096 rules drawn after recording agreed with
+independent replay, including random initial bits.
+
+The short sequence need not be physically realizable. It preserves terminal bits for the
+specified observers. We can also concatenate summaries or merge event labels directly.
+If a future rule separates two inputs that were recorded as the same label, the
+information to do that may already be gone.
+
+A direct index when storage is plentiful
+Keep a sorted list of positions for every event class. For a given rule, find the latest
+relevant reset by predecessor lookup. Count subsequent flip events by subtracting two
+positions in each list. This works on an arbitrary interval, including the lifetime of a new
+version.
+
+ Uniform synthetic log           Event classes     Build time            Per request
+
+ 8.39 million events             1,024             74 ms                 3.94 µs
+
+ 8.39 million events             65,536            134 ms                1.93 µs
+
+ 8.39 million events             1,048,576         776 ms                1.55 µs
+
+Each request names four reset classes and sixteen flip classes. Shorter lists help at
+higher cardinality. The figures are medians of three batch means in RAM. Sixteen
+requests per batch were directly replayed. The largest index used about 71 MB of vector
+capacity.
+
+  The returned bit describes what this rule would have tracked on the
+  recorded observations. It cannot tell us what world would have resulted if
+  the rule had been choosing actions.
+
+RESEARCH NOTE   /   TRIAD / SCALE AND RECURRENCE                                       05 / 10
+
+[[page 6]]
+DISTINCTIONS / PHYSICAL LAYOUT                                           06 / Synthetic execution benchmark
+
+How to execute a growing graph
+Overlap makes sharing possible. It does not prevent a topological order.
+Every newly constructed expression can point to operands that already
+exist.
+
+   TWO VERSIONS SHARE AN EXPRESSION AND READ THE SAME PRIOR STATE
+
+                                                                Rule A
+         Input                   Shared test
+                                                                                             Select
+
+                                                                Rule B
+
+                                                              Commit once per tick
+                                 Previous bit
+
+   The delayed write breaks the loop. The two branches can then execute in either order.
+
+Keep construction history, same-pass dependencies and delayed state access separate. A
+rewrite creates a new root and copies only the changed path. A reference to the prior tick
+reads a register. If the expression contains same-time cycles, group strongly connected
+components and give each cyclic group explicit execution semantics.
+
+What the benchmark measured
+I used 25,161,045 immutable 16-byte gates in 18,433 families. Each family starts with
+1,024 gates and gets 31 edits of 11 new gates each. Executing 32 related roots with the
+same incoming bit needs 1,365 distinct gates compared with 32,768 visits if interpreted
+separately.
+
+ One selected root                               Grouped by family               Spread across families
+
+ Logical pages touched                           5.00                            1,023.94
+
+ Direct, one tick                                14.19 µs                        204.30 µs
+
+ Compile and run, one tick                       46.01 µs                        419.97 µs
+
+ Compiled, 64 ticks, per tick                    2.60 µs                         8.90 µs
+
+Both layouts were topological. Compile frequently reused plans and interpret one-off
+requests directly. Share an intermediate only when its inputs, register bindings and tick
+agree. The benchmark starts with known IDs in roughly 384 MiB of resident gate records.
+Pages touched are logical addresses, not disk reads.
+
+RESEARCH NOTE    /   TRIAD / SCALE AND RECURRENCE                                                     06 / 10
+
+[[page 7]]
+DISTINCTIONS / NATIVE TRIAD                                          07 / Closed-loop interventions
+
+When an extra pass breaks a rule
+A circuit can learn something useful about the phase at which it is
+read, even when a programmer chose the number of passes.
+Twelve archived recipients ran seven workshop layouts at four matched seeds and 24
+orders per site. I varied the internal pass count of the recurrent questions inside each final
+reader. Their registers reset at the start of each decision. These loops differ from a
+memory that persists across decisions.
+
+                                              Orders filled out of
+ Internal passes                                                       Success rate
+                                              8,064
+
+ One                                          530                      6.57%
+
+ Seven, original                              5,139                    63.73%
+
+ Eight                                        4,597                    57.01%
+
+ Nine                                         4,553                    56.46%
+
+ Eleven                                       5,139                    63.73%
+
+ Twelve                                       4,597                    57.01%
+
+On the original trajectories, 7,080 question evaluations entered exact period-four cycles
+by pass seven. Eleven matched the original decisions. Nine preserved odd parity and still
+hurt. The drop at eight was concentrated in three recipients. One improved and eight had
+unchanged totals.
+
+A safe compiler
+Across donors, 120 of 142 recurrent definitions followed consumer links on every path
+back to a previous pass. Where the instantiated dependency graph is acyclic and the
+requested budget covers the deepest dependency, one ordered sweep suffices. Where it
+cycles, skip ahead only on a repeated full state while preserving the phase.
+
+This guarded evaluation matched all 103,038 original question calls with an estimated
+33% of scalar instruction work, before scheduling overhead. Stopping when visible signs
+repeat made mistakes on synthetic stress frames. Eleven also failed there.
+
+  Some repeated computations encode a graph search. Others behave like
+  clocks. The learned controllers used a supplied seven-pass schedule. They
+  have yet to demonstrate autonomous choice of depth.
+
+RESEARCH NOTE   /   TRIAD / SCALE AND RECURRENCE                                         07 / 10
+
+[[page 8]]
+DISTINCTIONS / NATIVE TRIAD                                     08 / Fresh workshop evaluations
+
+What did a larger library buy?
+An intermediate checkpoint was the strongest reader in calibration. It
+contained a reusable way to estimate how much work remained
+upstream.
+From 12 histories I extracted 58 distinct readers. The winner came from the +8 checkpoint
+of donor 949013. In plain terms it starts at dispatch, follows the inferred links backward,
+subtracts available stock, and checks whether the next proposed move looks locally useful.
+
+          z₀ = 0       zₜ₊₁ = Aᵀ zₜ − inventory + dispatch         for seven passes
+
+The interpreter clips each operation. Without clipping, the result sums demand propagated
+over walks of length zero through six. An independent implementation matched its
+decisions on 1,000 generated integer panels. This is the learned reader inside a larger
+controller.
+
+Same first reader, different fallback lists
+I ranked the readers by smoothed overall sales after 12,096 calibration orders. Every
+comparison below starts with the winner and allows a change only after failure. There were
+504 familiar sites and 216 sites in three layouts excluded from ranking calibration. Each site
+had 24 orders.
+
+                                                                             Zero-sale sites
+ Readers allowed            Familiar          Held out     Hardest layout
+                                                                             held out
+
+ One                        94.27%            66.01%       8.45%             70
+
+ Five                       94.03%            81.06%       53.94%            30
+
+ All 58                     93.99%            81.17%       54.40%            29
+
+The gain from one to five came from the layout called Triple. On Fork the score slipped
+slightly and on Split every method succeeded. A paired bootstrap over the twelve recipients
+puts the held-out gain at 9.22 to 20.53 percentage points. For all 58 versus five the interval
+is −0.12 to +0.46.
+
+  The useful scale here was access to a fallback when the favorite failed. This
+  exploratory comparison gives little reason to run the full archive on each tick.
+
+The test holds controller training fixed. The archived programs may have encountered
+similar layouts before. Results exclude the cost of calibration.
+
+RESEARCH NOTE   /   TRIAD / SCALE AND RECURRENCE                                      08 / 10
+
+[[page 9]]
+DISTINCTIONS / CONTROLLED RETRIEVAL                                              09 / Invented test family
+
+Finding a rule among billions
+A larger library supplies more useful parts and more wrong explanations
+that agree with the evidence so far.
+I gave the learner two banks of executable binary expressions. A rule selects one from each,
+combines them with XOR and optionally flips the result or includes the last output. With B
+parts per bank there are 4B² possible rules. None of the pairs has to be stored.
+
+          Both parts present                Ranked choice                      Uniform tie
+
+   100%
+
+    75%
+
+    50%
+
+    25%
+
+     0%
+          64              256              1,024             4,096            16,384           65,536
+                          Components available per side / 28 observations per task
+
+The tasks repeatedly favor a minority of components. For each size I tested the same 512
+targets with 28 observed output bits. At 4,096 components per side a uniform choice among
+exact matches identified 55.66% of targets. At 65,536 it fell to 0.98%. At the largest size a
+prior based only on order of admission got 86.52%. Independent past frequency counts got
+91.21%.
+
+How the search works
+Try each of four feedback settings. Given the observed outputs, remove the previous state
+and constant. Each possible left expression now specifies exactly which output sequence is
+needed from the right. Look it up in a table. This reduces an exhaustive pair search to a linear
+number of expected lookups with short packed traces.
+
+At 17.18 billion possible rules, the incremental ranked search stopped after a median
+11,761 entries per side. Median query time was 0.61 ms, with 11.27 ms at the 95th
+percentile. Many requests scanned everything.
+
+  This is a known grammar, fully observed output and stable popularity. The
+  learner receives no such guarantee in an open world. A hidden state or a
+  changed prior can remove the advantage.
+
+RESEARCH NOTE   /   TRIAD / SCALE AND RECURRENCE                                                09 / 10
+
+[[page 10]]
+DISTINCTIONS / NEXT ARCHITECTURE                                         10 / What I would build
+
+A testable scaling hypothesis
+Scale the archive, the evidence available for choosing a rule, and the cost
+of activating it independently. They can move in opposite directions.
+For K equally likely rules and n noiseless binary answers, each distinct transcript can identify
+at most one correct rule. Average exact identification is bounded by 2ⁿ/K and by one. The
+number of candidates still observationally interchangeable is the quantity to measure.
+
+ Evidence relative to log₂ K                  Exact recovery          Average matches
+
+ Four bits short                              6.67%                   16.91
+
+ At the threshold                             62.17%                  2.00
+
+ Four extra bits                              97.01%                  1.06
+
+ Ten extra bits                               99.97%                  1.00
+
+Here the target was always available. Each row pools six sizes with 512 tasks per size. The
+sample rates fluctuate around their expectations. The same crossover held approximately
+over a million-fold increase in possible rules. This is a property of this test family.
+
+Let the learner ask for evidence
+In this exact grammar, if every input can be controlled, 35 output bits are necessary and
+sufficient to identify all 2³⁴ rules in the worst case. Three probes identify the feedback and
+constant. Another 32 address the chosen wires. In a workshop, admissible experiments and
+their cost would have to be learned.
+
+A concrete next build
+Retain immutable programs, fine-grained logged observations and versioned state
+contracts. Select a short list by empirical value, then seek an affordable observation on
+which viable choices disagree. Activate by an exact summary, a posting-list lookup or a
+checkpoint and replay. Compile the shared work and commit delayed writes together.
+
+  The next experiment should give a new detector access to the past, charge for
+  finding and initializing it, and measure whether it prevents a real failure before
+  relearning could.
+
+The companion lab includes proofs, sources, raw results, reproducibility checks and
+limitations. The present experiments establish several components of this design
+separately.
+
+RESEARCH NOTE   /   TRIAD / SCALE AND RECURRENCE                                        10 / 10

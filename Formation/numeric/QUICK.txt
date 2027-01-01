@@ -1,0 +1,6 @@
+N=4 direct complex sparse check max norm discrepancy 5.4e-14
+N=8 direct complex sparse check max norm discrepancy 2e-13
+N=16 direct complex sparse check max norm discrepancy 7.8e-13
+Independent port checks 74912
+Both cut vs complete cycle checks passed
+Numerical replay matched 76 rows with absolute tolerance 1e-7 and relative 1e-10

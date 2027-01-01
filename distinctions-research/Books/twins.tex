@@ -1,0 +1,11 @@
+\begin{chart}
+\foreach \y/\label in {0/50,1.6/75,3.2/100}{
+\draw[linecol] (0,\y)--(10,\y);
+\node[grey,anchor=east,font=\sffamily\scriptsize] at (0,\y) {\label\%};}
+\foreach \x/\y/\v/\c in {2/2.0755/82.43/wave,3.3/.1562/52.44/reed,6.7/2.8915/95.18/wave,8/2.8915/95.18/reed}{
+\fill[\c] (\x-.49,0) rectangle (\x+.49,\y);
+\node[above,fill=white,inner sep=1pt,text=\c,font=\sffamily\footnotesize\bfseries] at (\x,\y+.06) {\v};}
+\node[font=\sffamily\footnotesize] at (2.65,-.4) {Lesson 16};
+\node[font=\sffamily\footnotesize] at (7.35,-.4) {Lesson 128};
+\end{chart}
+\chartnote{Balanced accuracy above the 50 percent baseline. Each pair shows intact earlier experience on the left and the relabeled control on the right.}

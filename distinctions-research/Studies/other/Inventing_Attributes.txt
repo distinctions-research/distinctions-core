@@ -1,0 +1,571 @@
+[[page 1]]
+DISTINCTIONS / ROUGH SETS AND LEARNING                           Research notebook / 21 December 2026
+
+Inventing attributes
+Imagine a box with six buttons and one light. You can reset
+it, press any sequence of buttons, then read the light once.
+What would justify believing there are four places inside?
+
+ONE RECOVERED NETWORK        /   DIAMOND 4                                   36 reachable configurations
+
+                                                Buffer 0
+                                    c          capacity 2          b
+       d        Buffer 3                                                       Buffer 2        e
+in                                                                                                  out
+                capacity 1          a                              f           capacity 1
+
+                                                Buffer 1
+                                               capacity 2
+
+                      The terminal light reads buffer 2. No other count is visible.
+
+This is one of the systems the learner reconstructed. It was given button names and
+repeatable access to the light. It first learned which histories behave differently. A
+second algorithm found four ordered groups of distinctions. Their values changed
+together in a way consistent with moving items between buffers.
+
+     A learner can discover what to measure by finding the experiment that
+     exposes a mistaken merger. In some systems the relations between those
+     experiments identify the hidden coordinates themselves.
+
+There are two levels of evidence. The general learner found the correct behavior in 114
+of 120 small network trials. A separate procedure given the rules of transport could
+recover far larger systems without enumerating their configurations. Pages 3–6 explain
+the difference.
+
+For Triad, deciding which distinction earns space is just as important. On archived
+Estuary records, the representation that better supported reuse also discarded
+information that a future task could need. Pages 9–10 quantify the choice.
+
+RESEARCH NOTE   /   ATTRIBUTE CONSTRUCTION                                                     01 / 13
+
+[[page 2]]
+DISTINCTIONS / 01 / FORMAL CRITERION                                 Indiscernibility and stable partitions
+
+When is an attribute missing?
+A learner can need a new measurement, a new way to combine
+measurements, or a better way to carry the result forward. A
+prediction error alone cannot tell us which.
+Let U be a finite set of states or histories. A set B of condition attributes induces the
+equivalence relation IND(B). Two rows are indiscernible when every attribute in B
+agrees. Its equivalence classes are the granules. An attribute is a function on the rows.
+A binary attribute is one yes-or-no distinction.
+
+For a deterministic decision d, the positive region contains rows whose entire granule
+has the same decision. On a consistent full table, an inclusion-minimal subset
+preserving perfect decisions is a decision reduct. Finding one selects from a supplied
+vocabulary. Here we can also change that vocabulary. [1, 2]
+
+What has to be preserved?
+For an encoder C, current output d and deterministic commands T, an autonomous
+update with output decoding exists exactly when identical codes imply identical outputs
+and identical successor codes under every command.
+
+            C(x) = C(z) ⇒ d(x) = d(z) and C(Tₐx) = C(Tₐz) for all a
+
+Necessity follows by running the same decoder and update on both inputs. For
+sufficiency, define each operation on a code using any representative. The implication
+makes the choice irrelevant.
+
+ Observation                      Consequence
+
+ A later answer differs           Every exact predictor of those futures must separate the pair.
+
+ Only successor codes             The current code cannot update itself. Merging redundant
+ differ                           successor classes may also repair it.
+
+ Full available inputs            Every formula of those inputs agrees. Recover history, add a
+ agree                            sensor, intervene or accept ambiguity.
+
+  The decision to split is logically forced only relative to the behavior we
+  promise to preserve. The particular attribute that implements the split is
+  usually a design choice.
+
+RESEARCH NOTE   /   ATTRIBUTE CONSTRUCTION                                                      02 / 13
+
+[[page 3]]
+DISTINCTIONS / 02 / ATTRIBUTE CONSTRUCTION                     Unknown dynamics / reset access
+
+Turn a wrong answer into a test
+Suppose the learner treats two histories as interchangeable. One
+additional button press exposes the mistake. That press is the
+definition of a new attribute.
+
+A REAL DISAGREEMENT      /   TWO BUFFERS
+
+                                                issue b
+         a               light 0                                  ab            light 1
+                                                issue b
+      empty              light 0                                   b            light 0
+
+In this actual run, pressing a had no visible effect. Testing b after a turned the light on.
+Testing b from reset left it off. The new condition attribute asks what b would reveal
+after any given history. No input column was called “inventory.”
+
+                                             Aₑ(u) = y(ue)
+
+The word u is the history, e is an experiment appended to it, and y is the terminal
+reading. Rows are histories. Columns are experiments. Start with the empty experiment.
+Try each command after each representative row, adding a representative whenever a
+new answer pattern appears.
+
+How to find the missing column
+When a sequence w gives the wrong answer, replace its first i commands with the
+access history of the state predicted after i steps. Replay the remainder. At i = 0 the
+answer is real. At the other end it is the model prediction. They disagree.
+
+Bisect the indices while retaining different endpoint answers. Adjacent indices give two
+histories that agree in every current column, followed by a common remainder on which
+they disagree. Add that remainder as e. For length L, this takes at most ceil(log₂ L) extra
+reset experiments once the endpoints are known. Finding the original failure can cost
+much more.
+
+This is counterexample analysis from active automata learning [3, 4]. The experiment
+itself can disturb the world. Once learned, its predicted answer can be carried in the
+model state without running it on a live system.
+
+RESEARCH NOTE   /   ATTRIBUTE CONSTRUCTION                                            03 / 13
+
+[[page 4]]
+DISTINCTIONS / 03 / STRUCTURE                           Residual languages and distributive lattices
+
+How a counter acquires meaning
+In a warehouse, if one pile has everything another pile has, any order
+the second can fill should also be possible for the first. The same
+comparison can be made using only the light.
+Orient the light so reset reads zero in our networks. On a minimal deterministic machine
+order states x and z by inclusion of all future experiments that turn the light on. This is
+an order because behaviorally identical states have already been merged.
+
+          x ≤ z exactly when y(x after e) ≤ y(z after e) for every e
+
+Compute it by starting from every pair with outputs 1 and 0 and tracing backwards
+under the same commands. Each reached pair has a witness against inclusion. The
+remaining pairs define the order. No exhaustive list of words is needed.
+
+The minimum family of tests
+Proposition. If the order forms a finite distributive lattice, there is a unique smallest
+family of terminal test columns separating its states, treating identical columns as one.
+There is one column for each nonzero join-irreducible, a state with one immediate
+predecessor.
+
+By Birkhoff’s theorem [5], each state is represented by a downward-closed set of these
+elements. Take one element p. Compare the smallest such set containing p to the
+largest one missing p. The first is not contained in the second, so some experiment
+succeeds on the first and fails on the second. By monotonicity that experiment reads
+membership of p on every state.
+
+A longest chain adds the elements one at a time. Each test can turn on only once along
+that chain. This proves minimality. The full proof of uniqueness uses the four edges of
+each diamond in the order and is in Active.md.
+
+  When the elements separate into mutually incomparable chains, each
+  chain contributes a count. The number of chains and their lengths come
+  from the comparisons. They need never appear in the training labels.
+
+This optimum counts terminal experiments. An arbitrary binary state index can be
+shorter, and an arbitrary machine need not have this order.
+
+RESEARCH NOTE   /   ATTRIBUTE CONSTRUCTION                                               04 / 13
+
+[[page 5]]
+DISTINCTIONS / 04 / EXPERIMENTS                                  Only one terminal bit per reset
+
+Did it find the missing attributes?
+On 91 of the 95 correctly recovered two-buffer systems, even perfect
+pruning of the original observation table could not give the smallest
+family of tests.
+In those 95 cases the table averaged 15.97 columns. Greedy deletion left 11.64.
+Construction reached 7.78, with 3.32 columns on average absent from the original
+table. We compared truth tables across all reachable states, so merely renaming a
+sequence earned no credit.
+
+How the learner explored
+A challenge combined an access history already known to reach a state, 2 to 12 random
+commands, and a known experiment. We compared this with random whole sequences
+and two controls borrowing information from the proposed challenges. Each run paid
+one unit per reset plus the commands actually executed. Repeated queries were
+cached.
+
+ Challenge construction                      64,000 units        256,000 units
+
+ Known history and experiment                45 / 120            114 / 120
+
+ Shuffle each proposed sequence              9 / 120             45 / 120
+
+ Match length, randomize symbols             11 / 120            35 / 120
+
+ Random words of length 2–22                 0 / 120             3 / 120
+
+Each row uses the same six small topologies, ten randomized trials per sensor setting
+and two settings. The sink in the four-buffer cases has capacity one, so both settings
+there give the same sensor. Dropping those 30 repeats gives 87/90, 43/90, 34/90 and
+3/90 respectively at the larger budget. These are runs on six graphs. The controls match
+proposals. Caching and table queries still differ.
+
+Verification explored the product of the learned and true machines after learning. Every
+exact model also matched the hidden counts and command graph up to a single
+relabeling. This is stronger than passing a collection of test words.
+
+Failure. At an early budget, 19 of 108 two-buffer runs already looked like a pair of
+counters. All 19 were wrong. In another family only one particular nine-command word
+broke the silence. Just 1 of 54 runs found it by 64,000 units.
+
+RESEARCH NOTE   /   ATTRIBUTE CONSTRUCTION                                           05 / 13
+
+[[page 6]]
+DISTINCTIONS / 05 / IDENTIFICATION THEOREM                    Additional assumption / transport
+
+Find the places before their sizes
+A second learner knows that commands load, transfer or drain a
+single item. It can discover an entire location from two carefully
+chosen questions.
+
+Assume deterministic buffers with unknown positive capacities, one inlet and one outlet
+at different vertices. Every vertex is reachable from the inlet and can reach the outlet.
+Every directed edge has its own button. Blocked commands do nothing. The light
+reports an unknown attainable threshold at the outlet, possibly inverted. Reset empties
+everything.
+
+Theorem. This terminal language determines all capacities, the graph and button
+meanings up to vertex renaming. A finite procedure requires no size bound. For acyclic
+graphs, with m buttons, n buffers, maximum capacity M and threshold h, the reset count
+is at most of order
+
+                           m² + m log(h + 1) + n log(M + 1).
+
+Calibrate a route that adds one item to the sink. Follow a lone item with h−1 deliveries
+on this route to read whether that item had reached the sink. Now find an experiment bB
+that succeeds where B fails. Only an item at the origin of b can make that difference. The
+two readings identify that location everywhere on the one-item states.
+
+Explore those locations and infer each edge from the change it produces. Then fill and
+test one buffer at a time, doubling and bisecting to find its capacity. Cycles are allowed
+in the general theorem, with an exponential search over command subsets in our
+implementation.
+
+ Acyclic test                                Reset queries         Commands
+
+ 8 buffers, 9 commands                       500                   28,343,396
+
+ 48 buffers, 61 commands                     10,682                38,369,786
+
+The second network had 32 possible counts per buffer, hence 2²⁴⁰ joint states. The
+evaluator checked the recovered parameters directly. Neither algorithm enumerated
+those states. This scale reflects the power of the supplied transport rule. Long
+experiments remain costly. Single_item.md gives the proof and lower bounds.
+
+RESEARCH NOTE   /   ATTRIBUTE CONSTRUCTION                                           06 / 13
+
+[[page 7]]
+DISTINCTIONS / 06 / STABLE PARTITIONS                                  A different access model
+
+What if the sensors are visible?
+Give the learner 48 unnamed binary sensors and a visible mode. Let
+it set a simulator state. Can it work out which sensors matter, even
+when the effect is delayed?
+Start with a set S of no sensors. For each mode and selected input pattern choose a
+representative completion. Try every command, project successors back onto the
+selected inputs, then minimize this tentative machine by partition refinement.
+
+Validate the predicted successor class. A harmless change in a discarded sensor need
+never matter. If two predicted classes disagree, construct an experiment on which they
+predict different outputs. At least one of those predictions must fail on the true
+trajectory.
+
+Bisect the failed run to isolate two concrete states agreeing on the mode and S but
+yielding different final outputs. Mix half of their differing raw bits and repeat the
+experiment. Continue with a disagreeing half. The last two states differ in one sensor.
+This is a certificate of its relevance. [6]
+
+A guarantee and a failure
+With a deterministic full input cube and exhaustive validation, each round adds a
+previously missing essential sensor. If there are k, the grid construction takes at most
+|Y| times the number of commands times (2^(k+1)−1) calls, excluding validation and
+localization. The method is expensive when many inputs matter.
+
+ Test on 32 seeds                            First strategy       Second strategy
+
+ Switching, 256 checks per stage             Immediate output 0   Successor class 32
+
+ Rare event, 40,000 calls                    Uniform resets 5     Walks with resets 32
+
+The sampled successor test recovered 255 of 256 non-rare machines. On the ninth
+family it got 0 of 32 at 256 checks. One hidden value occupied only one in 512
+assignments. Following the dynamics exposed that rare value because these simulated
+transitions deliberately realize the next latent state.
+
+  Failure to find a missing attribute can be a failure of access. The same
+  update rule can succeed when experience visits different parts of the
+  system.
+
+RESEARCH NOTE   /   ATTRIBUTE CONSTRUCTION                                           07 / 13
+
+[[page 8]]
+DISTINCTIONS / 07 / RECURSIVE APPROXIMATION                           Preserving possible outcomes
+
+Why two outcomes can need three values
+A representation between two lossy stages sometimes needs to
+remember whether the past committed it to zero, committed it to one,
+or permitted either.
+Imagine four recorded trajectories. All initially share the same coarse intermediate granule.
+We can add an attribute of the available letter there. The next stage is fixed. At each stage, a
+recursive prediction can continue along any row indistinguishable from the one it arrived on.
+
+ Start                            Letter             Next granule          Outcome
+
+ P                                a                  X                     0
+
+ Q                                b                  Y                     1
+
+ R                                c                  Z                     0
+
+ R                                c                  Z                     1
+
+Merging a with c would let P reach 1 through Z. Merging b with c would let Q reach 0.
+Merging a with b corrupts both. The attribute must distinguish all three letters, even though
+the final decision is binary.
+
+Where to put the attribute
+For each start s let F(s) be its set of recorded outcomes. A spurious path ends outside this
+set. List the intermediate sites where that path switches between different available inputs.
+A proposed set of sites can repair every error exactly when it meets every such list. An
+empty list proves that the available measurements cannot repair the error.
+
+Temporarily retain the full observations at the selected sites. Label a resulting cell by the
+intersection of F(s) over the starts reaching it. These labels are nonempty and can only
+shrink along a path. Merge equal labels within each selected granule. No forbidden outcome
+can reappear.
+
+     With m outcomes, at most 2^m−1 values per selected granule suffice
+     whenever any repair works. This bound is sharp. A single encoder shared
+     across k differently interpreted contexts can require (2^m−1)^k values.
+
+This preserves rough lower and upper approximations for every terminal event in the table.
+Probabilities and unobserved trajectories require additional assumptions. See
+Recursive_approximation.md.
+
+RESEARCH NOTE   /   ATTRIBUTE CONSTRUCTION                                              08 / 13
+
+[[page 9]]
+DISTINCTIONS / 08 / ESTUARY REPLAY                             Fixed output width / eight worlds
+
+Does construction buy anything?
+A learner deciding what to save can ask a running program for a
+couple of extra answers before it commits. It can also choose to
+spend a bit on a relationship between two inputs.
+
+We reconstructed 1,180 reused program prefixes with three or four wired inputs. We
+kept examples where changing the bit would change the selected action through the
+enclosing program. The learner received the available inputs and initial demands. Later
+demands, gate formulas and the names of useful variables were withheld.
+
+For each case, let w be the fewest raw inputs that fit the initial evidence. Allow w+1
+output bits. There were 992 cases where this still meant compression and 758 with at
+least one new required input later. The constructed option replaces one output with a
+two-input Boolean gate. A gate costs one extra read and one operation.
+
+ Encoding and probes                         All 992                Novel 758
+
+ Raw inputs, no probes                       69.26%                 59.78%
+
+ Gate allowed, no probes                     72.85%                 64.47%
+
+ Gate allowed, two random probes             80.01%                 73.83%
+
+ Raw, two adaptive probes                    77.54%                 70.61%
+
+ Gate allowed, two adaptive probes           84.63%                 79.88%
+
+ Raw plus one output, two adaptive
+                                             93.70%                 91.75%
+ probes
+
+Success means that some decoder could be refitted to answer every original and later
+demand using only the chosen record. The gate option improved on equal-width raw
+selection on the novel cases in all eight worlds. The wider raw control did better still. In
+96 four-input cases with three outputs, raw won even at equal width.
+
+The probes run the old program on formal inputs, including potentially unreachable
+ones. The score measures whether a decoder exists. We did not train an agent on these
+data or measure survival. Related prefix records are dependent.
+
+RESEARCH NOTE   /   ATTRIBUTE CONSTRUCTION                                            09 / 13
+
+[[page 10]]
+DISTINCTIONS / 09 / FUTURE LEARNING                              Pricing a change in representation
+
+When is specialization worth it?
+Among 503 records with at least two new demands, the same
+representation change bought about nine points on the old rule and
+lost almost eight on new questions about the inputs.
+
+ Fixed two-probe policies                      Raw only             Gate allowed
+
+ More examples of the old decision             62.44%               71.64%
+
+ Recover a random original input               70.78%               63.10%
+
+ Fit fresh independent binary labels           57.77%               56.41%
+
+The last two tasks are counterfactual. Each gets a fresh decoder on the same new rows. For
+r distinct inputs occupying c different codes, exactly 2^c of the 2^r binary decisions remain
+expressible. Splitting one occupied code into two doubles this count.
+
+Let the learner choose
+Give an encoding a score equal to the expected probability of fitting future demands, minus
+its costs. Weight continued use of the old rule by ρ and a new random input question by
+1−ρ. For the forecast, use four uniform future draws with replacement and fair independent
+unknown truth entries. At each step compare stopping with the expected best score after a
+probe, less its price.
+
+  HOW OFTEN THE POLICY CHOSE TO BUILD A GATE
+
+   100% old task                                                                   68.42%
+
+   75% old task                                                                    41.08%
+
+   50% old task                                                                    19.07%
+
+   25% old task                                                                      1.04%
+
+These are choices by a second policy with up to two free probes, stopping on ties. As
+expected reuse fell, the same records led it to construct fewer gates. With equal task
+weights, charging 0.02 per gate and 0.01 per probe reduced use further, from 19.07% to
+10.86%.
+
+  The forecast is an explicit assumption. For autonomous learning the next
+  challenge is to estimate it from experience. The observed percentages are
+  consequences of this model and these records.
+
+RESEARCH NOTE   /   ATTRIBUTE CONSTRUCTION                                              10 / 13
+
+[[page 11]]
+DISTINCTIONS / 10 / TRANSFER                                      Teaching from the learned order
+
+Can a new task use the discovery?
+After learning the first light, replace it with a new one. How many
+readings does the learner need to identify the new decision?
+
+Suppose the new light reads one of r canonical tests or its complement. The identity and
+polarity are unknown. There are N = 2r possibilities. The learner can reach any
+previously identified state and ask for its new label.
+
+Proposition. A query splitting the surviving candidates as evenly as possible attains the
+best worst-case and uniform average label counts on a finite distributive lattice.
+
+            h = ⌈log₂ N⌉          worst case = h     mean = h + 1 − 2ʰ / N
+
+The first label eliminates one sign of each test. From that initial state, walking up to the
+top or down to the bottom flips the relevant answers one at a time. At least one of those
+routes can flip half of the surviving tests. Repeat. This constructs a balanced decision
+tree and meets the binary information bound. See Transfer.md.
+
+Measured cost on correct two-buffer models
+
+Across the 95 exact sources there were 1,478 source-specific targets in this family. The
+learned basis identified them in 4.01 labels on average, versus 6.32 when searching
+among all distinct terminal experiments and their complements. Initial model
+acquisition is excluded. The initial table by itself covered only 848 targets.
+
+What happens outside the family?
+
+No single basis predicate represented a threshold on the total count. The full count
+vector still contains the needed information. Adding a comparison of the sum restored
+coverage. This rule was supplied after inspecting the failures.
+
+We tried a broader family on six larger models. It allows each coordinate to help or hurt
+consistently, with unknown signs. The learner builds a disjunction of threshold
+conjunctions. It recovered 480 of 480 generated in-family tasks, 12 of 42 exact-total
+tasks and 0 of 240 random decisions.
+
+This was exhaustive search within a supplied family of up to 137,278 hypotheses. The
+zero on random tasks shows why knowing when to enlarge the family matters.
+
+RESEARCH NOTE   /   ATTRIBUTE CONSTRUCTION                                             11 / 13
+
+[[page 12]]
+DISTINCTIONS / 11 / PROPOSED UPDATE                                       Implementation boundary
+
+What I would change in Triad
+Keep a record of the two histories, the experiment that separated
+them and what it cost. This gives a reason to keep a distinction, and a
+way to test its proposed replacement.
+1 Identify the failure
+Store pairs that the current encoder merges but a repeatable future experiment separates.
+For a stochastic world compare response distributions on held-out repetitions. A single
+surprising answer is insufficient there. If the conflict only appears after several layers of
+abstraction, trace the path back to the first observable switch that would prevent it.
+
+2 Generate competing repairs
+Try an unused input, a Boolean function of available inputs, an extra memory state, a
+predicted response to an intervention and a change to the decoder. Include an option to
+leave the representation alone. Check whether coarsening redundant successor classes
+suffices before adding memory.
+
+3 Separate exploration from deployment
+The test defines the attribute. A cheap predictor or state update can supply its value
+online. Record the cost and error of that implementation separately. A candidate that
+requires resetting the universe is still useful as a teacher if the learner can predict its
+answer from an ordinary history.
+
+4 Spend capacity against future demand
+Evaluate each alternative on blocked future windows. Price program search, probes, reads,
+writes, storage and foregone actions. Estimate recurrence from past reuse. When the
+forecast is uncertain, preserve enough raw examples to revisit the decision. Retirement
+should trigger replay of earlier witnesses.
+
+  A decisive next experiment would give the learner new sensors and
+  interventions partway through one continuous world. Hide the change points.
+  Compare the cost of learning genuinely new decisions after reuse, including
+  the cost of creating every earlier attribute.
+
+The package implements the discovery and valuation procedures separately. This page
+proposes a joint online update for Triad. A live Estuary comparison, noise tolerance and net
+lifetime savings remain open.
+
+RESEARCH NOTE   /   ATTRIBUTE CONSTRUCTION                                              12 / 13
+
+[[page 13]]
+DISTINCTIONS / 12 / READING GUIDE                                             Proofs, code and prior work
+
+Evidence and mathematical context
+The accompanying lab contains executable checks, full arguments and tables. Read
+Active.md for the attribute basis, Single_item.md for identification, Observed.md for
+stable partitions, Recursive_approximation.md for the sharp bound, and
+When_to_construct.md for the decision rule. The README identifies which program
+produced each table.
+
+Selected references
+
+01   Pawlak and Skowron · Rudiments of rough sets (2007)
+     Information systems, indiscernibility, approximation and reduction.
+
+02   Pawlak and Skowron · Rough sets and Boolean reasoning (2007)
+     Decision-relative discernibility and Boolean descriptions of reducts.
+
+03   Angluin · Learning regular sets from queries and counterexamples (1987)
+     Observation tables and active learning. Here we search for our own failures.
+
+04   Isberner and Steffen · Counterexample analysis in active automata learning
+     The binary search argument and its generalization. Learn automata from failed predictions.
+
+05   Birkhoff representation · Finite distributive lattices
+     Order ideals of join-irreducibles. See Theorem IV.12 in these lecture notes.
+
+06   Exact Learning of Juntas from Membership Queries
+     Finding relevant Boolean coordinates with controlled inputs.
+
+07   Zupan and colleagues · Machine Learning by Function Decomposition
+     Constructing intermediate attributes with a smaller range.
+
+08   Clarke and colleagues · Counterexample-guided abstraction refinement
+     Eliminating spurious paths in abstract models.
+
+09   Cabasino, Giua and Seatzu · Identification of Petri nets
+     An adjacent identification problem with a different observation model.
+
+The propositions here are research derivations. Simulation checks do not substitute for
+the proofs. Publication priority has not been established.
+
+RESEARCH NOTE   /   ATTRIBUTE CONSTRUCTION                                                     13 / 13

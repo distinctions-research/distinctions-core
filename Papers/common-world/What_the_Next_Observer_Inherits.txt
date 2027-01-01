@@ -1,0 +1,703 @@
+What the Next Observer Inherits
+Common World · CMXLI–CMLX   /   Research draft
+Source paper   What_the_Next_Observer_Inherits.pdf
+
+§ 1   CMXLI / RESULT   /   Can the next observer tell which way?
+
+A customer moves one step around a three-position dial. A different customer, possibly far away, will eventually finish the job. The population may have reversed its overall direction of work many times in between. Can the second customer take a step in the same direction as the first?
+
+A ceiling and a way through it
+
+For a stationary, reversible jump process in which every pending state is unchanged by time reversal, at most half of all two-channel tasks can enter one channel and leave the other. In the signed experiment this crossing is exactly what it means to continue the first edit. The ceiling even holds separately at every positive lifetime.
+
+A reversible quantum encounter can get every one right. Its two possible intermediate states have identical probabilities in every real basis. Reversing time exchanges them. The next use of the encounter turns that difference into the correct step on a different occupied dial.
+
+The old custodian can leave, both population currents can reverse, and the local direction of the job can survive. The direction lives in what the next encounter will do.
+
+What the result costs
+
+The construction uses a qubit per packet, a mutable dial and two occupied work bits. It specifies a new service and a coherent interaction. No rate separation is needed for correctness. A separation of rates lets us quantify many intervening reversals. The background service process is unchanged.
+
+The two senses occur equally often in equilibrium. Every completed pair has a reversed pair. There is no net current and no choice of an absolute future.
+
+§ 2   CMXLI / READING GUIDE   /   Three different meanings of direction
+
+An edit can be inherited 3–14
+
+The test concerns the signs of two actual, separated changes. No observer is asked to remember a sum over a calendar interval. We prove a bound, locate its exact point of failure, and implement a task that passes even when its original bearer is absent. Page 9 has the two-line calculation.
+
+A cancellation must count 15–18
+
+A purely classical version uses the old work bits. The obligation itself selects which handoff can occur. A reversed issue can also destroy it. We compute the sharp price of that risk and compare a second, anonymously mixing population. These are different mechanisms with different tests.
+
+Uses can agree on an order 19–28
+
+A larger optional workload asks for independent, unrestricted quantum responses throughout the population. Its distribution follows from a balance of the old service duties. Local correlations constrain which legs of an encounter can be inputs together. We prove that these constraints eventually connect all the work, including after every port has gone empty at least once.
+
+A common order can outlast a particular answer 29–39
+
+We calculate exactly what survives without a route record, give a finite-size bound, and distinguish the resulting collective memory from the direction of one job. Pages 36–38 prove a converse. Perfect continuation forces a precise internal distinction even without choosing a gate.
+
+Read the first fourteen pages for the signed relay alone. The larger workload is an independent extension. Its mixing theorem is about a different question from the certainty of completing a two-use task.
+
+§ 3   CMXLII / THE OLD POPULATION   /   A customer at every packet
+
+Keep the ring of $N=4m+2\ge14$ packets, five reports each. Exactly one public reading per packet is right. Write its position as $u_i\in\{-2,-1,0,1,2\}$. Zero serves a real customer. Consecutive nonzero groups have three nonempty runs of $s,2s,s$ for $s=\pm1$. At least one zero separates groups. There is at least one group.
+
+At rate one per site per kind, offer the following edits. Ineligible offers have no effect.
+
+• A front at a site with distinct neighbors changes its letter from one neighbor to the other if possible.
+
+• A pivot replaces $0,s,2s,s,0$ by its negative. Its signed score is $P=-s$.
+
+• A collision exchanges the two rows below if the two inward witnesses at offsets $\pm1$ have matching auxiliary parities.
+
+    (s,s,s,0,s,s,s)\ \longleftrightarrow\ (s,0,s,2s,s,0,s).
+
+Its score $F$ is $-s$ going right in the display and $s$ going left.
+
+Unused scores are zero. Both scores measure change in the number served on the positive side less those served on the negative side, restricted to the specified kinds, dividing by six on pivots. In particular a new positive group counts negatively.
+
+Write $D$ for the sum of the signs of all groups. A pivot switches one sign. A collision adds or removes one. Thus on every history,
+
+    D(t)-D(0)=2P_t-F_t .
+
+Here $P_t,F_t$ are sums kept only in the analysis.
+
+§ 4   CMXLIII / INHERITED DUTIES   /   What may actually change
+
+The existing shared bits $s_j$ and local records $r_j$ reconstruct even-parity old readings $x_j=r_j⊕ s_{j-1}s_j$. The public value is $v_j=r_j⊕(s_{j-1}\lor s_j)$. Hence $x_j⊕ v_j=s_{j-1}⊕ s_j$. A live trade flips the central shared bit, adjusting the two records to keep $x$. The two exterior bits differ, so exactly one record changes. Parity repairs one missing record or chooses between the two fillings of a lost live shared bit.
+
+The old customer triples use an invertible presentation depending on success and neighboring successes. Every trade undoes the old presentation and makes the new one. Occupied trits compare the two reports and control changes of auxiliary work bits. Reversing a trade restores them. We retain these trades in full. The archive includes the formulas, executable lift and earlier proofs.
+
+Coordinates already available
+
+Transport the winner virtually to position zero by the unique short sequence of internal trades. Call the five auxiliary bits in that presentation $b_{i,j}$, $-2\le j\le2$. Simple relocations preserve them. Toggling one of them toggles the corresponding physical bit because the intervening changes are translations independent of those bits.
+
+A $0\leftrightarrow s$ front also flips $b_{i,2s}$ if exactly one letter at distance two has magnitude two. The parities on page 3 are $z_i=b_{i,-2}⊕ b_{i,2}$. The two inner bits are available as mutable work. We never use their original values as an immutable archive. Requiring that extra duty would cost space.
+
+§ 5   CMXLIII / A REAL REVERSAL   /   What the population can forget
+
+The projected process $X=(u,z)$ is a finite symmetric continuous-time chain. We import three results from When Two Beginnings Meet, reproduced in the archive. It is connected, its uniform-law variance constant is at most $C N^{13}$, and its number of states with $k$ groups is
+
+    2^N 4\binom N{4k}2^k .
+
+All the new variants below keep the ordinary moves available. The coherent relay even preserves the entire projected law.
+
+A count cannot be read off the returned material
+
+Start with matching parities and the word
+
+    (0,1,2,1,1,1,0,1,1,1,2,1,0,0)
+
+extended by zeros. With zero-based sites and $T$ denoting a front, take
+
+    F_6,P_2,P_6,P_{10},F_6,T_5,T_4,T_7,T_8,P_2,P_{10},T_4,T_5,T_8,T_7 .
+
+The word and parities return with $(P_t,F_t)=(-1,-2)$. Twice around restores the old physical bits too. Its reverse is equally possible. The full tally can grow on repeated returns.
+
+Subtract the gradient that cancels the mean local drift of $P$ by solving the finite Poisson equation. The corrected count is a bounded-jump martingale. Its variance rate is strictly positive since a gradient sums to zero around a loop. Ergodicity gives a linear limiting bracket. The martingale central limit theorem and the bounded endpoint $D$ give, at fixed $N$,
+
+    t^{-1/2}(P_{tu},F_{tu})\ \Longrightarrow\ \sigma(B_u,2B_u),\qquad \sigma>0
+
+as processes on bounded time intervals. Here $B$ is standard Brownian motion.
+
+§ 6   CMXLIV / THE ENDPOINT TEST   /   Why half is a real ceiling
+
+Consider a stationary finite jump process. A task begins by entering a set of pending states and ends at the next exit. A mark used in the proof follows the unique continuation if other tasks overlap. Assume its pending dynamics is reversible with all states even under time reversal. Write $\mu$ for the reversible weight. The ordinary detailed balance condition must also pair entrances with reversed exits of the same channel.
+
+Let $a_j(x)$ be the exit rate of type $j$ at pending state $x$. The stationary entry flux of type $j$ into $x$ is then $\mu(x)a_j(x)$. Let $L$ generate the remaining internal jumps and $H=-L+\operatorname{diag}(\sum_j a_j)$. Assume eventual exit. The per-time flux density of episodes with entrance $i$, exit $j$ and duration $t$ is
+
+    K_{ij}(t)=\langle a_i,e^{-tH}a_j\rangle_\mu .
+
+Indeed the middle factor propagates the pending process up to killing. The two rates account for both endpoints.
+
+The two halves of a job
+
+The matrix is a Gram matrix of the vectors $e^{-tH/2}a_j$. Normalize by the sum of all entries to get a joint distribution $J$ with marginal $p=J\mathbf 1$. Cauchy--Schwarz against $\mathbf 1$ gives $J-pp^\top\succeq0$. Thus
+
+    \mathbb{P}\{i\ne j\}\le1-\sum_j p_j^2\le1-1/m
+
+for $m$ channels. It holds for every duration with nonzero density and for any nonnegative mixture, including all starts. For two channels this is at most one half. Symmetry of $J$ alone would permit perfect crossing.
+
+§ 7   CMXLIV / THE INVERSION   /   What has to change under reversal
+
+Assign $f=+1,-1$ to the two channels. At entry the local edit is $f_i$. At exit a reversed channel makes edit $-f_j$. Thus two edits in the same direction require $i\ne j$. This convention is enforced below by actual inverse rotations of a dial.
+
+Allow time reversal to act on pending states by an orthogonal involution $\Theta$. For a quantum task use the real inner product on Hermitian operators, with complex conjugation in the physical basis. Suppose the survival maps $S_t$ on effects form a semigroup with $S_t^\dagger=\Theta S_t\Theta$ and entry densities $\Theta a_j$ in the stationary pairing. These are explicit hypotheses. They hold for the relay below with tracial weights.
+
+Put $a=a_++a_-$, $d=a_+-a_-$, $v=S_{t/2}d$ and $v_{\rm e,o}=(v\pm\Theta v)/2$. Splitting the survival interval exactly in two gives
+
+    \begin{aligned} K_{ij}(t)&=\langle\Theta a_i,S_t a_j\rangle,\\ f^\top K(t)f &=\langle\Theta v,v\rangle =\|v_{\rm e}\|^2-\|v_{\rm o}\|^2,\\ \mathbb{P}(\text{same edit}\mid t)&=\frac12+ \frac{\|v_{\rm o}\|^2-\|v_{\rm e}\|^2} {2\langle\Theta a,S_t a\rangle}. \end{aligned}
+
+To beat half, the part of the pending response that changes sign under reversal must outweigh the part that stays fixed. A classical velocity could do this too. A preferred initial velocity need never be supplied.
+
+The display is a diagnostic under the stated pairing. Outside stationarity or with asymmetric admission it need not apply.
+
+§ 8   CMXLV / LOCAL CONSTRUCTION   /   An unfinished change of a dial
+
+At each packet keep one occupied three-state dial $t\in\mathbb Z/3$ and one mobile qubit. The dial is extra customer work, independent of the old trade trits. The qubit can be realized by one excitation in two modes. Use the two old bits $b_{i,-1},b_{i,1}$ to distinguish agreement from disagreement. Both agreements are allowed. Both disagreements are allowed.
+
+A participating collision toggles the arm on the side of the compact child's sign $s$. The same side is identifiable on creation and dissolution. This toggles the relation. A move from agreement to disagreement opens a job. The reverse kind of move closes one. No state is discarded, and no observer knows the age of the relation.
+
+The customer operation
+
+Let $T$ increase the dial by one modulo three, and let $X_q$ exchange the two real basis states of the qubit. Set
+
+    D_q=\ket0\langle0|\otimes T+\ket1\langle1|\otimes T^{-1}, \qquad V=e^{-i\theta X_q}.
+
+Use the opening and closing matrices
+
+    O=(V\otimes I)D_q,\qquad C=O^\top=D_q^{-1}(V^\top\otimes I).
+
+On either paired agreement and disagreement the joint operation has off-diagonal blocks $O,C$ and zero diagonal blocks. It is symmetric and unitary. With conjugation $K$ as time reversal it satisfies $KW^\dagger K=W$.
+
+Offering the same encounter again is physical evolution. Undoing evolution also requires reversing the state. Conflating those two operations would remove the effect.
+
+§ 9   CMXLV / THE TWO USES   /   One edit becomes the next
+
+Label the real qubit states by $s=+1,-1$, respectively. Choose $\theta=\pi/4$. For any first dial $t$ and any next dial $u$, including the same dial after other uses, write $v_s=V\ket{s}$. We have
+
+    \begin{aligned} O\ket{s,t}&=v_s\otimes\ket{t+s},\\ C(v_s\otimes\ket u)&=-i\ket{-s,u+s}. \end{aligned}
+
+The second line follows from $V^\top V=-iX_q$. The next dial can be occupied arbitrarily. The two operations apply the same signed shift even to arbitrary dial states in each sign branch.
+
+Where did the sign come from?
+
+Start with tracial qubits, uniformly random occupied arms and dials, independently of the old projected process. At agreement the mixed qubit can be expanded in the real basis. Both initial edits occur with probability one half. At disagreement the same mixture can be expanded in the $v_s$ basis. These decompositions evolve consistently. A dial read before and after the opening identifies the branch without selecting any future outcome.
+
+More generally a superposition of initial signs gives a coherent sum of the two same-sign histories. For basis dial inputs there is zero amplitude for opposite increments. No measurement, saved sign or externally applied correction is part of the interaction.
+
+The two intermediate rays are $(1,-i)/\sqrt 2$ and $(1,i)/\sqrt 2$, up to phase. Both have the same real-basis statistics. Conjugation exchanges them. The closing gate consumes the difference.
+
+Pure initial states giving one chosen outcome are unnecessary. A fully mixed instantaneous snapshot alone says nothing about which event happened.
+
+§ 10   CMXLVI / NECESSITY   /   What perfect continuation forces
+
+Suppose a minimal two-state carrier delivers definite, opposite first shifts from the two real input states, leaving a carrier vector independent of the old customer's dial. By linearity and unitarity the opening has the form $(V\otimes I)D_q$ for a unitary $V$. Use the same symmetric encounter for the reverse role and let the carrier travel unchanged. These restrictions matter.
+
+For a column $v=(a,b)^\top$ of $V$, the amplitude for the same channel at the second use is $v^\top v$. Therefore
+
+    \mathbb{P}(\text{same edit})=1-|a^2+b^2|^2 =\big(2\operatorname{Im}(\bar a b)\big)^2 =\langle Y\rangle_v^2 .
+
+Perfect continuation forces $b=\pm ia$ and $|a|=1/\sqrt2$. Orthogonality fixes the opposite ray for the other input. In this minimal implementation the time-odd intermediate observable is forced up to conventions. A real choice of $V$ cancels the original edit with certainty.
+
+An exchange angle and its stability
+
+If exchange of the two modes is a symmetry of $V$, diagonalize it in the two eigenstates of $X_q$. Up to a global phase, $V=\exp(-i\theta X_q)$. The success probability is $\sin^2(2\theta)$. The first positive perfect angle is $\pi/4$. An error $\delta$ costs $\sin^2(2\delta)$.
+
+At that angle suppressing the imaginary coherence by a factor $\eta\in[0,1]$ in transit gives probability $(1+\eta)/2$. Full real-basis dephasing gives one half. For an arbitrary carrier channel preserving the identity, this same equal-prior formula uses the signed $Y$ component retained from $Y$.
+
+§ 11   CMXLVII / PUTTING IT IN THE RING   /   Which partner gets the job?
+
+Split each original pivot opportunity into three equally likely variants. One performs just the pivot. The others also exchange the two inner reference arms and qubit of the pivot center as one package with the corresponding package at either adjacent packet. The dials stay with customers. Exchange can carry two pending jobs in opposite directions at once. An observer never needs to identify either.
+
+Split each collision into an ordinary variant of weight $1-\varepsilon$ and a participating variant of weight $\varepsilon$, $0<\varepsilon<1$. On participation do the work on page 8 at the center. Include the original collision in both variants. Test eligibility exactly as before. The front operations are unchanged.
+
+The same projected encounters
+
+The relay only uses the two inner work bits. It never changes $z$. All arms are handled in the reference presentation of page 4, so their changes commute with old relocations in these coordinates. A chosen pivot variant has the same reverse variant. A participating collision uses the same child side both ways. Summing over variants gives precisely the inherited process $X$.
+
+The variants are fixed rates of local interactions. They supply independent opportunities, with no time or task counter. There is no oriented choice of neighbor. Exchanging signs, modes and arms together and reflecting the dial convention preserves the law.
+
+A carrier is identified through an exchange only in the proof. The material operation is a swap, including when both sides are occupied. The opening, transport and closing all coincide with old successful work.
+
+The encounter structure and extra coupling are supplied. The duty of serving the old classical customers alone would also allow the identity on a new qubit.
+
+§ 12   CMXLVII / REUSE   /   Why every real start can finish
+
+Track one package immediately after an actual opening at site $i$. Up to the next participating collision at its current site, the relevant classical variables are just $X$ and its site $j$. While following it, suppress exits and retain all other events. This finite internal process is symmetric for the uniform measure on $(X,j)$.
+
+Indeed ordinary moves connect $X$ at fixed $j$. One can arrange a pivot at $j$, exchange the package with a chosen neighbor, then undo the pivot with the ordinary variant. Iterating reaches every $j$. An eligible collision exists at every specified location in some accessible shape. Positive killing there implies eventual exit with finite mean from every start. The same argument backwards gives an opening for every stationary closing.
+
+An exact stationary budget
+
+Let $q$ be the probability of an eligible collision of one specified sign at a specified site in the uniform population. The fraction of packages pending is $1/2$. The opening and closing fluxes per site both equal $\varepsilon q$. The mean duration across stationary openings is therefore
+
+    \E\tau=\frac1{2\varepsilon q}.
+
+To see the ratio directly, integrate the probability of still being open over all possible earlier opening times and multiply by the opening intensity. That integral counts the mean pending density.
+
+An arbitrary initial disagreement may have no actual earlier issue in a finite experiment. It contributes at most one such closing per package. We keep these cases separate. They are never counted as correct answers for a measured opening.
+
+The mixture of pending rays is stationary. One opening gives exactly one closing, even if all the other jobs overlap it. No empty receiver needs to appear.
+
+§ 13   CMXLVIII / A LIMIT WITHOUT SELECTION   /   Let both currents turn around
+
+Fix $N$, condition only on a stationary opening, and take $\varepsilon\downarrow0$. For $u$ in bounded intervals let $B$ be standard Brownian motion. Jointly,
+
+    \left(\varepsilon\tau,\ j_{\rm close},\ \sqrt{\varepsilon}(P_{u/\varepsilon},F_{u/\varepsilon})\right) \ \Longrightarrow\ \left(E,\ J,\ \sigma(B_u,2B_u)\right).
+
+Here $E$ is exponential of rate $2q$, $J$ is uniform on all $N$ sites and independent of $E,B$ and the opening site. The three limiting quantities are independent. Counts begin at the opening. Including it adds a bounded term.
+
+Proof by separating the offers
+
+Generate rare proposals independently at rate $\varepsilon N$, choosing a uniform site and retaining refusals. Between them the collision rate is $1-\varepsilon$ and the fast chain on $(X,j)$ is connected, symmetric and has a gap bounded away from zero at fixed $N$ as $\varepsilon$ tends to zero. The fast generator converges to the original tagged generator.
+
+Over any fixed positive scaled gap the endpoint becomes uniform. The martingale argument of page 5 applies uniformly since the finite centered Poisson inverses are continuous at the limiting generator. The endpoint is asymptotically independent of the scaled increment. Remove a last physical segment of length $\varepsilon^{-1/4}$ for the increment. Its expected number of proposals is $O_N(\varepsilon^{-1/4})$, negligible after scaling, while it mixes the endpoint.
+
+Condition on the finitely many rare proposal times in a bounded scaled interval. Apply the argument gap by gap, also subdividing at any requested observation times. Tightness follows from the bounded-jump martingales and the tight number of rare jumps.
+
+§ 14   CMXLVIII / AT THE MOMENT OF USE   /   How often is the world against it?
+
+Each limiting rare proposal finds the marked package at its site with probability $1/N$ and an eligible collision with probability $2q$, independently. Thinning the rate-$N$ proposals gives $E$ and uniform $J$. Letting the bounded interval grow removes the tail because $E$ is finite. A positive continuous random closing time almost surely avoids any zero of the independent Brownian current at that time.
+
+Let $S$ be the direction of the first edit. At the instant immediately before closure the chance per actual opening that a different site finishes, both cumulative currents point against $S$, and the correct edit is performed tends to
+
+    \boxed{\ \frac12\left(1-\frac1N\right)\ } .
+
+All other outcomes stay in the denominator. For $N=66$ this gives about $49.24%$. The agreement of edit signs alone is exact for every positive participating rate. Site replacement and current opposition in the display use the slow limit.
+
+Many reversals before the same closure
+
+For every fixed number of alternations, with probability tending to one both cumulative signs alternate together that many times before closure. Brownian motion takes both signs infinitely often near zero. A finite alternating list of strict inequalities before $E$ suffices for the open-event lower bound under convergence. The initial finite edit has no effect on that limit.
+
+This result compares two conventions, a local trit direction and a signed service convention. One fixes their correspondence before the experiment. Flipping the correspondence leaves the limiting probability unchanged.
+
+The selected event is a start that has already occurred. All futures enter. Neither the size of the currents nor their next sign is an input to the law.
+
+§ 15   CMXLIX / KIN   /   Can plain disagreement do the job?
+
+A separate construction uses the three inner work bits with no new qubit. Fix a proposed center $i$. The two inward arm bits belong to packets $i-1,i+1$. Mask both by the XOR of those two packets' central reference bits. Call the resulting pair $R,D,+,-$ for $00,11,10,01$ respectively. At fixed central masks this is a bijection on the arm bits. Every center has its own pair. Uniform arms give independent uniform comparisons.
+
+Retain ordinary moves. Add the following opportunities, each performing the indicated real service operation and requiring its original eligibility.
+
+• At rate $\alpha$, a pivot with score $s$ changes $R$ to $s$, or $-s$ to $R$.
+
+• At rate $\beta$, a collision with score $s$ changes $s$ to $R$, or $R$ to $-s$.
+
+• On neighboring centers with a single discrepancy and an agreement, swap comparisons during a pivot. For a positive discrepancy require a pivot at the left center. For a negative one require it at the right. Offer each endpoint at rate one.
+
+Other cases refuse. Each operation is reversible. In a handoff the old pair of packets $i-1,i+1$ is replaced by a disjoint pair. The old pair is back in agreement. Either sign of pivot can perform the exchange.
+
+Reverse only the pending side at fixed background. The previously usable endpoint can no longer pass the job. A collision of the old sign can no longer settle it. This is a physical use of the discrepancy by the service rule.
+
+This variant changes the total background rates. Its three inner bits are allocated separately from the coherent relay.
+
+§ 16   CMXLIX / KIN   /   The sharp cost of a cancellation
+
+Follow a stationary extra pivot issue. Let $p,q$ denote one-sign eligibility probabilities for ordinary pivots and collisions. For the marked sign the two killing rates $a,b$ are the rates of its cancellation by pivot and settlement by collision. Under the reversible law with a uniform marked location and all other comparisons fair, their means are $A=\alpha p$, $B=\beta q$. Reversal weights the post-issue law by $a/A$.
+
+For the internal generator $L$, let $h$ solve $(-L+a+b)h=b$. It is the probability of exit by collision from a pending state. The probability $H$ per issue satisfies
+
+    AH=\langle a,h\rangle= \min_g\{\langle g,-Lg\rangle+\E[ag^2+b(1-g)^2]\}.
+
+To verify the minimum, expand about $h$ and use its equation. Taking the constant $g=B/(A+B)$ proves
+
+    H\le\frac{B}{A+B}.
+
+This is also the two-channel marginal bound of page 6 integrated over time. At finite rates the constant fails the equation at pivot-only states.
+
+Attaining the limit
+
+Multiply both rates by a common factor tending to zero. Divide the variational expression by that factor. Bounded minimizing energies force the limiting minimizer to be constant on each fast component. Within any such component the old process moves freely at fixed comparisons, so the conditional mean hazards have exactly the same ratio. The displayed constant minimizes every component separately and costs zero on the other slow edges. This proves sharpness.
+
+Counting starts from both channels gives at most $2AB/(A+B)^2\le1/2$ cross completions. Making a pivot issue almost certain to settle makes the opposite kind of start much more common.
+
+§ 17   CML / CONFLUENCE   /   A task can lose its origin
+
+In the anonymous construction each packet has readings $X,Y$ modulo $3n$ with
+
+    X-Y=3Q+h,\qquad h\in\{-1,0,1\}.
+
+The old answer $Q$ modulo $n$ is exactly recoverable. Two packets may exchange $(0,0)$ and $(s,s)$ in their residuals. Channel A changes both $X$ readings by the residual change. B changes both $Y$ readings by its negative. A transfer moves one nonzero residual to a settled packet by the two opposite $X$ edits. All offers have their inverses and retain each $Q$.
+
+Following an A opening of sign $s$, a B completion has to change $Y$ by $s$. The other sign would alter $Q$ for $n>1$. Yet reversing a pending episode into its possible starts shows that the current pair could have been made by A or B. The rates of those entrances are equal, and all free phases are uniform. Both predecessor configurations are allowed with equal stationary weight. The subsequent residual dynamics is the same.
+
+Even the full current material can fail to identify which operation opened the job. It can still determine exactly the edit a specified closing channel must make.
+
+The auxiliary freedom here costs one ternary discrepancy and a free phase of $3n$ values per packet at fixed answer. On two initially settled packets, $3n$ repeated A openings followed by B completions of one sign restore every reading while both integrated counts increase by $3n$. This is a different population from the ring. Its encounters use anonymous pair sampling.
+
+§ 18   CML / CONFLUENCE   /   Count the failures at the actual ending
+
+Take $m$ packets. Every unordered pair has A and B rates $1/[2(m-1)]$ each, with fair sign proposals, and transfer rate $\lambda/(m-1)$. At equilibrium the three residuals are equally frequent in the limit. Follow one of the two corrections created by an A opening.
+
+In the large population the removal rate is $1/6$ and transfers have rate $\lambda/3$. Half the removals use B. At $\lambda=1/2$, a quarter of all openings give a transferred B completion. Half of these face an opposing total current. Requiring both currents to oppose is harder.
+
+The competing fluctuations
+
+Orient the opening positively. Write $J=J_A+J_B$, $D'=J_A-J_B=\Delta\sum h_i/2$. After division by $\sqrt m$ the two have independent centered Gaussian limits at fixed age $t$ with variances $t/9$ and $(1-e^{-t/3})/3$. The first counts fair channel choices. The second is half the change of a stationary mean-reverting fluctuation with drift $-1/3$ per unit displacement and noise amplitude $2/3$. The companion derives both limits jointly with the closing law from the pair rates.
+
+Both currents oppose when $J<-|D'|$. The angle of a standard planar normal gives the following probability per opening of a moved B closure in that region.
+
+    \frac12\int_0^\infty\!\frac{e^{-t/6}}6(1-e^{-\lambda t/3}) \frac1\pi\arctan\sqrt{\frac{t}{3(1-e^{-t/3})}} dt =0.081655699\ldots
+
+at $\lambda=1/2$. The regime is large population at ordinary task duration. Page 14 took long task duration at fixed population. Bounded imbalance at fixed size need not be negligible when size grows first.
+
+§ 19   CMLI / A DIFFERENT DUTY   /   Can uses agree on an order?
+
+The previous construction says which way to edit. A stronger request concerns a job with an unknown future use. Can all encounters agree about which side may be used as the collection of independent inputs? Imagine stripping the arrows from a record of actual connections. Each encounter retains its local tensor of possible responses. Each pending qubit connects two uses or reaches the edge of the record.
+
+What is given to the test
+
+At each encounter, all boundary legs on a candidate input side must admit simultaneous independent qubit preparations, including entanglement with external references. The other side must give the entire result by a unitary map. No other wire, sacrifice of an input, or selection of a successful outcome is allowed. The same qubit persists between its two uses.
+
+These are strong functional obligations. We ask which divisions of the legs satisfy them. They are stronger than having observed a particular trajectory. No local station has to keep an orientation when it has no jobs. No orientation label is stored on a physical edge.
+
+Connection to System Theory
+
+The Order of Staying Bound, Theorem 13, counts simultaneous demands at cuts with assigned local departure and arrival roles. In that setting a single transfer can force agreement, while simultaneous imbalances can cancel. Here the moves determine actual transfers. The full local responses will decide even between balanced divisions.
+
+The conclusion will be two opposite consistent orders on a connected history. It cannot choose between a history and its complete reversal. It need not order two operations that have no directed path between them.
+
+§ 20   CMLI / A FINITE BALANCE   /   How much can move?
+
+Supply two banks of ports, L and R, with a fixed total of independent pending responses. Fronts redistribute within a bank. Require a pivot of sign $P$ to add $aP$ to the number held in L and a collision of sign $F$ to subtract $bF$, in positive integral units. This is a new proportional duty. A finite population can fulfill it on every path only if
+
+    a=2b .
+
+Indeed repeating the loop on page 5 makes $-a+2b$ accumulate without bound unless it is zero. Conversely the primitive choice $a=2$, $b=1$ makes the change exactly $\Delta D$. Thus the number held in L differs from $D$ by a constant on each reachable component.
+
+Find the carriers locally
+
+At site $i$ let $\ell_i=s$ if $i$ is the first letter $2s$ in its inner run, and zero otherwise. Similarly let $r_i'=s$ on the last such letter only. Use
+
+    n_{L_i}=1+\ell_i,\qquad n_{R_i}=1-r_i'.
+
+These are determined by neighboring customers. Each port has zero, one or two qubits. The sums are $N+D$ and $N-D$. No packet has to compute them.
+
+With constant baseline per port and an odd signed excess only on its own end marker, the coefficients are forced by the change on a compact pivot. Nonnegativity requires baselines of at least one. The display is minimal within this representation. Other encodings and zero transfer duties are possible.
+
+There are $2N$ jobs. A reflection switches ends and signs and exchanges the bank names. Neither bank is permanently designated as source.
+
+§ 21   CMLII / ROUTING   /   Every transfer in four rows
+
+A move changes the numbers on at most two ports. Keep an ordered bottom and top slot at each port. In a transfer the donor keeps its lower slots and the receiver appends the transferred block in order. Denote the resulting identification of tensor factors by $R_e$. The reverse routing is its inverse.
+
+Edit | Ports affected | Active factors
+
+Outer front | No inner end changes | None
+
+Inner front | Like ports one site apart |
+
+$2+1\leftrightarrow1+2$ or $0+1\leftrightarrow1+0$
+
+Compact pivot | L and R at its center | $2+0\leftrightarrow0+2$
+
+Collision | L and R at its center | $1+1\leftrightarrow2+0$ or $1+1\leftrightarrow0+2$
+
+An inner boundary moves one step, leaving the opposite end in place even when the run becomes a singleton. At a collision the two parental inner runs remain intact. The new compact child changes both markers at its center. These facts give all four rows directly.
+
+An occupied implementation
+
+One can use a total of $2N$ moving qubits in shape-dependent slots. Alternatively install four qubits per site and swap each moving slot with its occupied destination. The $2N$ other qubits are then independent dormant data, routed reversibly and never consulted. The order test grants no access to them as a side channel.
+
+The labels used to check these routings are mathematical names. The encounter requires only current local occupancies and the service change.
+
+§ 22   CMLII / THE INTERACTION   /   One exchange rule for all sizes
+
+Act on all $n$ active qubits of the two changed ports just before routing. The only possible sizes are $1,2,3$. Use
+
+    U_n=\exp\left(-i\theta\sum_{a<b}\mathrm{SWAP}_{ab}\right), \qquad G_e=R_e U_n .
+
+Leave all other legs alone. The sum is zero at $n=1$. On the single-excitation space at $n=2$ this is exactly the two-mode rotation on page 8.
+
+Choose $\theta=\pi/4$ to share the perfect two-use angle, or $2\pi/9$ for the optimal minimum correlation on page 24. All connectivity and limiting-memory results below hold at both angles. The experiments comparing one and seventeen uses employ the second value.
+
+Reversal and a known route
+
+The generator of the local rotation is real symmetric and commutes with relabeling. Consequently
+
+    G_{\bar e}=K G_e^\dagger K .
+
+The reverse history with conjugated boundary states obeys the same law. The ordinary out-and-back operation on the same ports applies $U_n^2$. Its action need not vanish. The maximally mixed workload and equilibrium old material are stationary.
+
+The product along a specified history is unitary, even for unknown inputs entangled with an outside reference. This guarantees the ability to use the current, changed response. Undoing the entire product generally needs the history. We calculate the exact price of withholding it on pages 29–33.
+
+The exchange interaction is an added law. Conservation of job count permits a pure permutation too. That alternative has different implications for order.
+
+§ 23   CMLIII / AN UNLABELED ENCOUNTER   /   Which legs could be inputs?
+
+Take the normalized vector of tensor entries of $U_n$, with its $2n$ binary indices. Ignore permutations due to routing. A division into two independently usable sides must have $n$ indices on each side, by dimension. It works exactly when either side has reduced density $I/2^n$. Indeed on flattening into a square matrix $M$ the reduced density is $MM^\dagger$ and the vector has unit norm.
+
+The usual inputs and usual outputs pass, as does their reversal. Every different balanced side must contain both an original input $i$ and an original output $j$. Their correlation for the real Pauli $Z$ is
+
+    C_{ij}=2^{-n}\tr\big[Z_j U_n Z_i U_n^\dagger\big].
+
+If it is nonzero, that side cannot be maximally mixed. Independent basis changes on the legs preserve the spectrum of the reduced density. Replacing all coefficients by their conjugates does too.
+
+An operational distinction
+
+This constraint uses the full map of possible responses. A test on a single qubit with no access to its preparation cannot determine every other preparation it might have had. No such measurement is built into the relay.
+
+For a pure permutation at $n>1$, each input is tied to just one output. Selecting one end from each tied pair gives $2^n$ valid sides. A counterexample to compulsory agreement is already present if a service rule demands only lossless transport.
+
+A nonzero correlation across every old input and output forbids any balanced side that mixes the two. Equal counts alone would allow all of those sides.
+
+§ 24   CMLIII / THE STRENGTH OF THE TEST   /   A margin for every forbidden split
+
+At $n=1$ the only correlation is one. At $n=2$ the diagonal and off-diagonal correlations are $\cos^2\theta,\sin^2\theta$. For $n=3$ the sum of swaps is three times the symmetric projector. On the one-excitation space it is the all-ones matrix, likewise on the one-hole space, and on the two remaining basis states it acts by three. Therefore
+
+    U_3=I+(e^{-3i\theta}-1)\Pi_{\rm sym},\qquad C_{ij}=\begin{cases}1-2h&i=j,\\ h&i\ne j,\end{cases} h=\tfrac49\sin^2(3\theta/2).
+
+For the last identity average the $Z$ products over the eight strings. Each of the two three-state blocks has off-diagonal transition probability $h$. Their complementary occupation signs give equal contributions.
+
+The three entries of a row sum to one, so their minimum cannot exceed $1/3$. At $2\pi/9$ they are all $1/3$, and the two-leg minimum is larger. This optimizes the worst displayed correlation for the common angle. At $\pi/4$ the minimum is $(5-2\sqrt2)/9\simeq0.2413$.
+
+If the minimum is $c$, every forbidden side has trace distance at least $c/2$ from maximally mixed by the norm-one two-leg witness. Partial trace then gives at least the same distance from any normalized pure tensor that is unitary in that division.
+
+The two different optimizations have different answers. At $40^\circ$ a two-use continuation succeeds with probability $0.969846$. At $45^\circ$ it is certain. Both choices force the same allowable divisions.
+
+§ 25   CMLIV / THE USE HISTORY   /   Where does the agreement live?
+
+Make one vertex for each nonempty workload encounter. Join two consecutive uses of a persisting active qubit by its actual wire. Include free initial and final ends. A qubit never touched in the interval is its own component. This graph is a record of what met. It is never supplied as a route table to the dynamics.
+
+A consistency condition
+
+Each vertex has just two viable divisions, opposite to one another. Along a continuous wire one use must produce the state and the other consume it. Two independent input preparations at the very same wire would have to be freely set to different pure states simultaneously. This is impossible. The reversed requirement excludes two outputs. Equivalently the identity tensor for the wire has only the two opposite one-input divisions.
+
+Relative to the realized order, flipping just one of two linked vertices violates this condition. Flipping a whole component preserves it, with a valid reversed order on that component. Thus there are exactly two choices per connected component. An isolated wire also has two orientations.
+
+Track components without adding a register
+
+Start with one color name per initial leg. At a vertex merge the components of all participating legs. Every output belongs to that union. Other legs remain in place. No component disappears because every encounter has equally many input and output legs. This is only an accounting procedure for the proof.
+
+After the components join, no observer has to retain a personal direction between vacancies. Any two complete interpretations of the whole use history agree everywhere or reverse everywhere. A single local snapshot is a much weaker object.
+
+§ 26   CMLIV / THE SWEEP   /   How one compact group joins a span
+
+Start with a positive compact group centered at $i$ and enough space on the right. To move the center right one site, offer fronts at
+
+    i+2, i+1, i, i-1 .
+
+The outer edge advances, the inner run grows and contracts, and the old outer edge withdraws. The opposite move reverses this list.
+
+The double L port moves onto a single L port. All three jobs participate. A vacancy on R moves the same way through a single job. At every compact stopping point the two jobs in the double port could undergo a pivot. Two successive double ports, pulled back by the bare routing, share exactly one job. They therefore give overlapping pairs of original tensor factors.
+
+A complete local argument
+
+Sweep the compact center from the right end of a span to the left while positive. This joins every L job in the span. Pivot at the left end. The two jobs in the double port move together to R. Sweep back while negative. The double R port now meets every remaining R job in the span. This joins the entire span. No step requires a collision or a particular value of the witness parities.
+
+The same argument proves a stronger fact used later. The pairs that could be pivoted at successive compact positions form a connected graph on the original jobs of the span under bare routing. Only the pivot at the turn is needed in the actual spanning history.
+
+On a ring with one compact group, two full circuits with opposite signs join all $2N$ jobs. This already proves almost-sure connection at fixed size by recurrence and positive probability of a prescribed finite sequence. The next argument avoids waiting for so rare a configuration.
+
+§ 27   CMLV / LOCAL ACCESS   /   Small regions can force a meeting
+
+Call a bond a wall when the customer letter changes. By the count on page 5, the wall set is an independent Bernoulli sample of density $\rho=2^{1/4}/(1+2^{1/4})$ conditioned on a positive multiple of four. Each subset of the allowed size has the same four cyclic phases and independent group signs. The conditioning probability stays bounded below, by the four-term roots-of-unity formula.
+
+Take $L=\lceil C\log N\rceil$ with $C$ large. Except on a set of probability tending to zero, every interval of length from $L$ to $5L$ has wall fraction between $0.3$ and $0.8$, by the exponential binomial tail and a union bound. Call these shapes typical. For any adjacent sites choose a zero guard on each side at distances between $L$ and $2L$. Four successive walls traverse a zero run. The $\ell$ interior positions contain $k\ge1$ whole groups with $4k$ walls including the guard bonds. There are $S=\ell+1-4k\ge4$ unused bonds for large $N$.
+
+Number the interior from 1. Fronts interchange neighboring wall and nonwall bonds. Pack all groups compactly on the right without changing the guards. Each step is allowed because neighboring runs across one wall have distinct letters. No active job transfer can cross the ends of the core $2,\ldots,\ell-1$. An inner end always has an outer letter on both sides of its run.
+
+With earlier groups packed left and later groups packed right, center $j$ can sweep from $a_j=2+4(j-1)$ through $a_j+S$. Set its sign by pivot, perform both sweeps, and park left. Consecutive spans overlap and every site carries at least one job. Thus all core jobs join in $O(\ell^2)$ moves. The argument for possible pivot pairs joins them as well.
+
+§ 28   CMLV / A UNIFORM TAIL   /   How long can two orders coexist?
+
+Color the $2N$ initial legs in two colors, both present. Kill this trial at the first mixed encounter. On survival, route the colors by $R_e$. A history stays disconnected exactly when some such coloring survives. The killed generator is symmetric on the uniform lift $(X,c)$ since every routing is bijective and a mixed set stays mixed across that edge.
+
+For a test $h$ on this lift let $\mathcal E_*$ be its killed energy, the sum of half the directed squared differences on surviving moves and the full squared values times killing rates. Put $g(X)=(\E_c |h(X,c)|^2)^{1/2}$. Then
+
+    \Var_\pi g\le C N^{13}\mathcal E_X(g) \le C N^{13}\mathcal E_* .
+
+For the second inequality take absolute values, use the reverse triangle inequality on the color fibers and drop the nonnegative cross terms in the expansion of the killed squared differences.
+
+For each typical $X$ and nonconstant coloring choose two different colors at one or adjacent sites. The sweep on page 27 kills the trial inside $O(\log N)$ sites. Bound $|h|^2$ by the length times the sum of squared differences along this path to zero. A given charged edge can arise only from starts agreeing outside $O(\log N)$ neighboring sites. Their local alphabet is fixed, so their count, including repeated visits, is polynomial. Uniform weights give
+
+    \E[g^2\ind_{\rm typ}]\le N^{O(1)}\mathcal E_* .
+
+Since typical mass exceeds half, $(\E g)^2\le4(\Var g+\E[g^2\ind_{\rm typ}])$. This proves a polynomial killed gap. The pointwise norm cost and the union over all colors are at most exponential in $N$. Thus uniformly in the initial shape,
+
+    \mathbb{P}\{\text{still disconnected at }t\}\le \min(1,\exp(C_1N-c_1t/N^b))
+
+for absolute positive constants. Finite exceptional sizes use recurrence. Every port can be vacant and hence is eventually vacated almost surely.
+
+§ 29   CMLVI / NO RECORD OF THE ROUTE   /   What can still be read?
+
+Name all $M=2N$ active factors by their present slots in some deterministic order for each shape. Apply the exchange rule of page 22. Record no history. Let $B_X$ be an operator field on the active factors over the classical states, with normalized Hilbert--Schmidt inner product and weight $\pi$. The forward evolution transports by $A_e B=G_e B G_e^\dagger$ with the jump rates $r_e$. Write its generator as $\mathcal L$.
+
+Classical incoming and outgoing rates balance. Every transport is an isometry. Direct expansion gives
+
+    \operatorname{Re}\langle B,-\mathcal L B\rangle =\tfrac12\sum_X\pi_X\!\sum_{e:X\to Y} r_e \|B_Y-A_e B_X\|_{\HS}^2 .
+
+Consequently zero cost is equivalent to exact transport on every edge. Such fields are fixed by the generator and its adjoint. Off that common kernel the real part has a strictly positive gap at fixed $N$ by finite dimensionality. The semigroup converges to the orthogonal projection. It has no undamped oscillatory part.
+
+What an immediate return tests
+
+Following an edge and its ordinary reverse implies that $B_X$ commutes with $U_n^2$ on those inputs. At either specified angle the two eigenvalues for $n=2$ remain distinct after squaring. For $n=3$ the same holds for $1,e^{-3i\theta}$. For $n=1$ the gate is trivial. Hence $B_X$ commutes with $U_n$ itself. On the surviving space every edge acts by bare routing alone.
+
+This is where allowing the actual return, including the coherent action it produces, matters. A rule that simply inverted every gate on reoffer would give a different fixed space.
+
+§ 30   CMLVI / THE FIXED ALGEBRA   /   All questions that survive
+
+At a compact pivot, commutation with $U_2$ gives commutation with the transposition of its two jobs. Pull this relation back along bare routings to a one-group compact state. By page 26, the possible pivot pairs encountered on the two circuits span a connected graph on all $M$ original jobs. Transpositions on a connected graph generate every permutation, by following a path and backtracking all but its final edge.
+
+It follows that $B$ at this state commutes with every permutation. Connectivity transports it to the same operator at every other state, independently of the slot naming. Conversely any such operator commutes with every sum of swaps and every routing. This proves equality.
+
+The endpoint channel
+
+For a specified starting state and arbitrary input density matrix $\rho$, even retaining the final classical shape, the limiting quantum state is
+
+    \mathcal T_M(\rho)= \frac1{M!}\sum_{\sigma\in S_M} R_\sigma\rho R_\sigma^\dagger .
+
+The group average is the orthogonal projection onto the invariant operators. The classical endpoint tends to $\pi$. This statement is a limit of the channel averaged over histories. The ensemble of individual unitaries need not approach uniformly distributed permutations.
+
+How much and where?
+
+Pauli words form an operator basis. An invariant coefficient depends only on the four letter counts for $I,X,Y,Z$. Thus the surviving complex vector space has dimension $\binom{M+3}{3}$. It contains noncommuting collective sums of $X$ and $Z$. A member supported entirely on a proper subset must be scalar, since a permutation can carry any nonidentity letter to an omitted site.
+
+This last statement concerns exact invariant operators. Finite samples can still give partial information about collective observables.
+
+§ 31   CMLVII / QUANTITATIVE CONTROL   /   The unknown history also mixes
+
+Here is a polynomial bound without counting all quantum coordinates as separate path choices. Apply the energy of page 29 to a field with $\mathcal T_M B_X=0$ pointwise. Denote the edge errors by $d_e=\|B_Y-A_e B_X\|_{\HS}$.
+
+A round trip bounds $\|B_X-\operatorname{Ad}_{U_n^2} B_X\|$ by $d_e+d_{\bar e}$. In the eigenbasis of $U_n$, the ratio of the one-use to two-use commutator factors for different eigenvalues is bounded by a constant at our angles. Thus the error of bare transport, and the pivot transposition error when available, are at most a constant times $d_e+d_{\bar e}$.
+
+For a typical shape and a pair of jobs at one or adjacent sites, use page 27. Pulling each possible pivot transposition back costs at most the sum of transport errors along the path twice plus its own error. The connected core has $O(\log N)$ jobs. A path of transpositions in that core exchanges the chosen pair at polynomial cost in $\log N$. Across the whole ring these near pairs form a connected graph. Any permutation is a product of $O(N^2)$ such transpositions. Telescoping, averaging over permutations and using $\mathcal T_M B_X=0$ controls $\|B_X\|^2$ by a polynomial times the sum of the local squared errors used.
+
+The same bounded-region counting as on page 28 controls its typical average by polynomial times energy. Apply the base gap to $g(X)=\|B_X\|$ and absorb the atypical part as before. The complementary invariant sector evolves just by the classical chain. Therefore convergence in joint trace norm has an upper bound of the form
+
+    \min(2,\exp(CN-ct/N^{b'})).
+
+Initial point masses, norm conversions and Hilbert dimensions cost only exponential factors. This is a polynomial upper bound on the required duration at fixed accuracy. No sharp exponent is claimed.
+
+§ 32   CMLVIII / A SINGLE DISTINCTION   /   How well can a lost answer be guessed?
+
+Prepare one slot as either $\ket0$ or $\ket1$ with equal priors. All remaining slots are maximally mixed. In the late state, $k$ designated slots have the two reduced densities
+
+    \rho_\pm^{(k)}=2^{-k} \left(I\ \pm\frac1M\sum_{j=1}^k Z_j\right).
+
+This follows by averaging the position of the one distinguished factor. The states commute. Measuring the sign of the sum is optimal. With independent fair $\xi_j=\pm1$ the trace distance and optimal success are
+
+    d_k=\frac{\E|\sum_{j=1}^k\xi_j|}{M}, \qquad p_k=\frac{1+d_k}2 .
+
+For $M=132$ the one-slot success is $50.38%$. Access to all 132 gives $53.47%$. For growing $M$ the full distance decays like $\sqrt{2/(\pi M)}$, by the ordinary normal limit and bounded second moments after rescaling.
+
+A very different input
+
+All states supported in the completely symmetric subspace survive exactly. Every swap acts there as the identity, and the exchange sums only contribute phases. Uniform superpositions of words of each fixed Hamming weight give $M+1$ orthogonal basis states. Arbitrary coherent combinations of those states survive. Preparing this collective encoding is an extra resource.
+
+An agreement about the order in which work is done can become global while a particular original answer becomes almost impossible to find. The very same dynamics protects some deliberately collective answers exactly.
+
+The two-use relay avoided this dilution by moving the unfinished sign together with the material needed to finish it.
+
+§ 33   CMLVIII / WHAT A REVERSAL REVEALS   /   Even knowing the interval signs
+
+In the workload model, divide the history into any fixed number of intervals of length $T$. At fixed $N$ the signs of the two currents agree within each interval with probability tending to one. The common signs in successive intervals tend to independent fair choices. This follows from the Brownian limit on page 5.
+
+Even when a specified sequence of these signs is revealed, the limiting quantum channel of page 30 is unchanged for every sign pattern with positive limiting probability. Remove the last $T^{1/4}$ units from the sign test in the last interval. Their number of offers divided by $\sqrt T$ tends to zero in probability. The limiting current has no atom at zero. Hence the altered sign event differs by vanishing probability.
+
+The last segment is now unconstrained. Its duration diverges, so it mixes the joint state uniformly at fixed size. Every preceding individual history leaves the permutation average of the state unchanged. Consequently the same average emerges for every sign pattern. This is a report about what side information buys an examiner. The protocol itself never selects histories.
+
+One use can still expose a hidden difference
+
+For the $40^\circ$ gate, compare one and seventeen successive pivots at the same compact group, starting the pair in $\ket{01}$. The old data and current recipient are identical. Since $U_2^9=I$, the two resulting vectors are conjugate. All real measurements have identical probabilities. One further pivot gives the exchanged answer $10$ with probabilities
+
+    \sin^2(80^\circ)=0.969846\ldots,\qquad 0.
+
+These two words are an intervention test of possible responses. They are not a frequency estimate. The channel calculation includes every history.
+
+§ 34   CMLIX / DATING   /   What has a retiring holder given up?
+
+The third companion makes a task usable in two incompatible bases. Three occupied quantum shares move to entirely new holders. An occupied trit participates in the customer's operation. In an intervening incompatible presentation all three shares alone have zero contrast for the original sign. The trit alone also has zero contrast. The joint system contains the answer exactly. Undoing that presentation during the transfer makes it available again. Dephasing the trit destroys the later contrast in this example.
+
+A general price for leaving a permanent receipt
+
+For an arbitrary isometric handoff of one qubit let $E$ be all retired material and $B$ all receiving material. Write $d_E^Z$ for the trace distance of the retired states from opposite $Z$ inputs, and $d_B^X$ for the analogous receiving distance for opposite $X$ inputs. Then
+
+    (d_E^Z)^2+(d_B^X)^2\le1.
+
+Feed half a maximally entangled state into the handoff. Optimal binary observables $M_E,N_B$ make the two distances the expectations of $Z_{\rm ref}M_E$ and $X_{\rm ref}N_B$. These operators anticommute and square to at most the identity. A real unit combination has norm at most one. Optimize its expectation. Equality is attained by sending the $Z$ states intact to $B$ with two real-overlap tags at $E$ of overlap $r$. The two distances are $\sqrt{1-r^2}$ and $r$.
+
+The main dial construction promises a definite task in a specified question. It leaves a customer edit behind. It cannot at the same time promise a freely reusable unchanged qubit in the complementary question after the customer keeps a perfect distinguishable receipt. This distinction is why the three duties were stated separately.
+
+§ 35   CMLIX / REPLAY   /   What the checks actually measured
+
+The two-use task
+
+The phase test verifies the full twelve-dimensional paired encounter, both signs and every pair of incoming dial values. It also tests the old physical arm changes and 120,000 unfiltered service offers on eighteen packets at $\varepsilon=0.75$. Of 40 observed starts, 33 finished, all correctly. Fourteen finished at another site. Seven remained open. Seven other closings came from initially pending material. None of these counts establishes the slow limit.
+
+A fluctuating workload
+
+At ten packets the replay examines all 2,400 words and 12,380 directed moves with agreeing collision parities. It verifies 96 guarded cores separately. It tests every balanced tensor division through size three. At $40^\circ$ the nearest forbidden reduced states at sizes two and three have distances $0.309882$ and $1/3$ from maximally mixed.
+
+The table uses 240 independent equilibrium starts per size in the projected process. Durations are in per-site opportunity units. The middle figures are upper sample medians. The vacancy criterion requires each port to have been empty at some time, possibly different times.
+
+Packets | Joined by 256 | Median join | Median vacancy | Both by 1024
+
+10 | 137 | 236.24 | 211.75 | 240
+
+18 | 104 | 283.20 | 246.08 | 240
+
+34 | 36 | 366.83 | 340.47 | 240
+
+66 | 5 | 435.12 | 384.89 | 240
+
+The simulation follows the connectivity of tensor legs, without evolving an exponentially large state. The gap bounds and the full limiting channel are analytic arguments. The checks are executable numerical and finite tests. There is no claim of a machine-checked general proof.
+
+§ 36   CMLX / THE CONVERSE   /   Inspect a job at an ordinary instant
+
+Can we derive the two phases without postulating a particular gate? Here is a converse about the whole class on page 7. Pick a uniformly sampled pending instant in stationary traffic. Equivalently, weight each episode by its duration. There is no selected age or specified time remaining. This sample answers a different question than sampling one start.
+
+Work on a finite direct sum of quantum blocks, allowing ordinary classical states as dimension one. The conditional stationary pending weight $\tau$ is a faithful normalized trace with possible block weights. Put $\langle A,B\rangle=\tau(AB)$ on Hermitian elements. Let $\Theta$ preserve the trace and the identity and act as an orthogonal involution preserving positivity. Let $S_t$ be the completely positive survival semigroup on effects. Assume
+
+    S_t^\dagger=\Theta S_t\Theta,\qquad -\left.\frac{d}{dt}S_t I\right|_{0}=a_++a_-,\qquad S_\infty I=0.
+
+The $a_i$ are positive exit effects per unit time. Require reverse-paired stationary entry densities $\Theta a_i$ per unit pending mass, as on page 7. The quantum description assumes a real physical reversal frame and a Markov description covering all relevant memory.
+
+The answer to a question about the future
+
+Define
+
+    E_i=\int_0^\infty S_t a_i dt,\qquad F_* = E_+-E_- .
+
+The effects $E_i$ give the eventual exit probabilities. Integrating the derivative of $S_t I$ gives $E_++E_-=I$. Hence $-I\le F_*\le I$.
+
+Now ask about the past. The stationary density of pending material entered through channel $i$, per unit pending mass, is
+
+    \int_0^\infty S_t^\dagger\Theta a_i dt=\Theta E_i .
+
+The future response determines precisely how the past is distributed in that material.
+
+§ 37   CMLX / AN EXACT EQUIVALENCE   /   When continuation cannot fail
+
+At this pending instant the joint entry and exit law is $J_{ij}=\tau((\Theta E_i)E_j)$. It sums to one. Write $F_{\rm e}, F_{\rm o}$ for the even and odd parts of $F_*$ and use the normalized quadratic norm $\|A\|_2^2=\tau(A^2)$ for Hermitian $A$. The probability $p$ of continuing the signed edit satisfies the exact deficit identity
+
+    \boxed{ 2(1-p)=\tau(I-F_*^2)+2\|F_{\rm e}\|_2^2 }.
+
+Indeed the channel sign correlation is $1-2p=\langle\Theta F_*,F_*\rangle$. Both terms on the right are nonnegative. Therefore
+
+    p=1 \Longleftrightarrow F_*^2=I \text{and} \Theta F_*=-F_* .
+
+Faithfulness promotes zero squared norm to an operator equality. With positive finite durations, probability-one success is equivalent for the start sample and the pending sample. The numerical deficits for imperfect service can differ.
+
+A bit the physical law has to carry
+
+In the perfect case $E_\pm$ are complementary projections, and $\Theta E_+=E_-$. Each has trace $1/2$. The two past channels occupy orthogonal sectors. The future channel is certain on each sector. Any interior transition of positive probability must carry the sector with it. Leakage into the opposite sector would give a positive probability of the forbidden exit. More formally, apply the eventual exit effect to each surviving branch of an input supported in a certain sector. The forbidden probabilities are nonnegative and sum to zero.
+
+Even imperfect service is constrained. The best probability of inferring the past channel from the present material is $(1+\tau|F_*|)/2$ by the positive spectral projection of the density difference. Since $\tau|F_*|\ge\tau(F_*^2)\ge 2p-1$, this is at least $p$.
+
+§ 38   CMLX / THE SMALLEST CARRIER   /   What the service forces on the carrier
+
+Assume now that reversal fixes each classical block and acts by conjugation in a real basis within it. In a perfect relay every block must carry an imaginary Hermitian involution $F_*$. Equivalently
+
+    J=iF_*,\qquad J\ \text{real}, J^\top=-J, J^2=-I .
+
+This is an orthogonal complex structure on the real vectors in that block. Such a block must have even dimension. Choose a real unit vector $x$. Then $Jx$ is a perpendicular unit vector and their plane is invariant. Its orthogonal complement is invariant too. Repeating gives the two-dimensional planes explicitly.
+
+The first plane
+
+In dimension two there are just the two signs of the Pauli $Y$ observable in the given real basis. Its eigenspaces are precisely the conjugate rays of page 9. Thus even if the internal motion is arbitrarily complicated and the gate on page 8 was never specified, the perfect continuation duty forces the same pair in a minimal block. A real one-dimensional pending state cannot do it.
+
+For the constructed relay take the block to specify $X$ and the marked location. The hazard of termination is the local participating collision rate. The carrier is transported intact in the meantime. At closure the channel effects are the two conjugated basis projections from $V^\top$. At opening the reverse pairing gives their complex conjugates. Eventual termination makes the integrated effects exactly these projections. At $\pi/4$ the odd observable saturates the criterion.
+
+This derives a necessary internal structure given a performance requirement and a reversal law. It does not derive quantum mechanics. A classical pair of states exchanged by reversal can carry the same distinction if such states are available.
+
+There is a sharp odd-dimensional loss in the abstract effect model. In a single odd block of dimension $d$, $iF_{\rm o}$ has a zero mode by antisymmetry, and $\|F_{\rm o}\|_{\rm op}\le1$. Hence $p\le 1-1/(2d)$. Use $Y$ on each plane and zero on the spare line. Taking $S_t=e^{-t}I$ on effects, hazards $(I\pm F_*)/2$ and conjugate entry densities attains the bound. This last example concerns the effect assumptions, without requiring a closed unitary realization.
+
+§ 39   CMLX / RETURN TO THE BRANCHES   /   A direction without an appointed end
+
+The coherent two-use task and the larger independent workload can run together. Use distinct declared registers, the same $\pi/4$ exchange angle, and apply the workload rule on every accepted projected move. The workload sees the unchanged projected law. Before a typical task closes, all workload components join and every port experiences vacancy with probability tending to one in the slow limit. Indeed each required waiting time is tight at fixed size, while the task lifetime diverges in probability. Independence is unnecessary.
+
+The common conclusion
+
+Recursion LXI tests relative orientation on a returning loop and shows that even the order of accessing evidence can matter. Our finite balance identifies the count that can be held in occupancies. A different quantity, the unfinished edit, is carried by a conjugate pair of possible responses. System Theory's simultaneous-use requirement becomes a local tensor test. The classical branches put the cancellations back in the denominator.
+
+What still needs explaining
+
+The qubit, the symmetric coupling, the task split, the existing ring, and the random opportunities are inputs. The disagreement relation is a paid distinction between roles. It is neither a date nor a direction, but it is a physical boundary between uses. With unchanged transport, a completed package ends with its opposite real label. Its next opening reverses the previous sign. The local success is exact and the long-run bias vanishes.
+
+The next test is whether the service itself can determine when a job is unfinished and generate the time-odd response it needs, without allocating a separate carrier or specifying the opening and closing roles.
+
+There is no derivation here of a preferred temporal end, thermodynamic work from equilibrium, or a cosmic arrow. What has been derived is a criterion for repeating an actual change across a handoff and a mechanism that meets it in both readings of the same law.

@@ -1,0 +1,125 @@
+The Cost of a Shared Arrow
+System Theory   /   Research draft
+Source paper   The_Cost_of_a_Shared_Arrow.pdf
+
+Measure the total number of completed repairs, exactly. The resulting state has forgotten the sign of time. Can distant parts of it still agree about what is changing?
+
+An exact intervention
+
+In the uniform quadrant model, $U$ adds any legal encounter with unit amplitude, $D=U^\dagger$ and $[D,U]=1$. For fixed incident data let $\Omega$ be the empty history. The normalized state conditional on a projective count $N=n$ is, up to an overall phase,
+
+    \phi_n=\frac{U^n\Omega}{\sqrt{n!}} =\sum_{|I|=n}\frac{f^I}{\sqrt{n!}} \ket I .
+
+Here $I$ is a completed history and $f^I$ counts its legal orders. This is the same conditional state for every nonzero time at which the count is read. It is real. Every signed current has mean zero.
+
+Result. For every sufficiently large integer $n$, a real comparison among $\Theta(\sqrt n)$ disjoint groups distinguishes $\phi_n$ from a classical copy of its entire history with error exponentially small in $\sqrt n$. The comparison can commute with $N$. It cannot recover the original time sign.
+
+What the comparison costs
+
+The relative entropy of coherence in the history basis is $\Theta(\sqrt n)$ bits after the count. Before reading the count, the symmetric mixture of the two signs has $\Theta(T)$ such bits at elapsed $T$, with mean area $T^2$. Under the separate random-payload ensemble the two classical archives share roughly $3T^2$ bits. These quantities count different resources. Neither is a thermodynamic work or heat claim.
+
+§ 1   PROOF   /   Two ways to interrogate the same edge
+
+Take the physical contact $V_p$ defined in the main paper. Its real and imaginary quadratures are $V_p+V_p^\dagger$ and $i(V_p^\dagger-V_p)$. Sum along diagonal $c=i-j$ to give $h_c$ and $j_c$. Distinct even diagonals act on disjoint physical stars. In the free-fermion representation each acts on a single bond between $c-1$ and $c$, with one-particle eigenvalues $\pm1$.
+
+For the proof only, introduce a family of states at $T=\sqrt n$,
+
+    \psi_\theta=e^{i\theta N}e^{-iT(U+D)}\Omega,\qquad \int_0^{2\pi}\!\!\proj{\psi_\theta} \frac{\dd\theta}{2\pi} =\sum_{k\ge0}e^{-n}\frac{n^k}{k!}\proj{\phi_k}.
+
+The equality follows by integrating the different powers of $e^{i\theta}$. It is a positive decomposition. No angle is supplied to the physical preparation. Each $\psi_\theta$ is still a Slater state, since in a finite box $N$ is the sum of particle positions minus the initial sum.
+
+A common phase in the calculation
+
+Write $u_c=\br{j_c}_{\psi_0}$. Lemma 6 of the main paper gives $0.5\le u_c\le0.7$ uniformly over $|c|\le T$ for large $T$. The mean of $h_c$ vanishes by the relative phases of consecutive ranks. Since $V_p$ increases $N$ by one,
+
+    \left(\br{j_c}_{\psi_\theta},\br{h_c}_{\psi_\theta}\right) = u_c(\cos\theta,\sin\theta).
+
+The two quadratures at the same bond need not commute. We use separate diagonals for the two measurements. Only their relative direction will matter. In $\phi_n$ each individual vector has zero mean, and no absolute phase parameter appears in the state.
+
+§ 2   PROOF   /   A uniform estimate for many readers
+
+Divide consecutive even diagonals in $[-T,T]$ into $m$ full blocks of $2L$, dropping any remainder. Use $L=3600$ for a simple bound. In each block measure $L$ of the $j_c$ and the other $L$ of the $h_c$. The two sample averages form a vector $W_i$. Call a block bad in the auxiliary state $\psi_\theta$ if either component differs from its expectation by more than $0.1$.
+
+For any $k$ specified bad blocks choose an offending component and the sign of its deviation in each. The signed sum $X$ then uses $kL$ disjoint bonds. The determinant estimate from page 13 of the main paper gives, for $z>0$,
+
+    \log \E e^{z(X-\E X)}\le z^2e^z kL .
+
+Here the logarithm is natural, the one-particle sum has norm one and its squared Hilbert--Schmidt norm is $2kL$. Taking $z=0.045$ gives an upper tail at $0.1kL$ of at most $e^{-kL/450}$. For $k=\lceil m/20\rceil$ a union bound over blocks and offenses gives
+
+    \mathbb{P}(\text{at least }k\text{ bad})\le \binom{m}{k}4^k e^{-kL/450} \le (80e e^{-8})^k\le e^{-2.6k}.
+
+No independence between blocks is required.
+
+A good $W_i$ is within $0.1+0.1\sqrt2<0.25$ of $0.6(\cos\theta,\sin\theta)$. Thus its length is greater than $1/3$ and its angular deviation is less than $30$ degrees. Two good vectors have positive dot product.
+
+For each adjacent pair accept if both lengths exceed $1/3$ and their dot product is positive. Accept the entire sample if at least $85%$ of adjacent pairs pass. Fewer than $m/20$ bad blocks can spoil fewer than $m/10$ pairs.
+
+§ 3   PROOF   /   From the auxiliary family to every count
+
+Let $Q$ be the acceptance projector. It is real because complex conjugation flips every first coordinate at once, keeping the acceptance rule fixed. Its failure probability in every $\psi_\theta$ is at most $e^{-0.13m}$ for large $m$. Integrate over $\theta$ and keep just the nonnegative $k=n$ term on page 2. Then
+
+    1-\br Q_{\phi_n}\le \frac{e^{-0.13m}}{e^{-n}n^n/n!} =O(\sqrt n e^{-0.13m})=e^{-\Omega(\sqrt n)}.
+
+The constants are conservative. This result is pointwise in $n$, including atypical counts of the original state. It does not require that an experiment actually sample a rare count.
+
+Why a classical history fails
+
+Conditional on a basis configuration, the outcomes of disjoint groups are independent. Moreover each vector has a centrally symmetric distribution. Multiplying a state by the parity of the number of completed cells on its group's measured stars preserves the basis ray and reverses both quadratures in that group. Thus one can apply independent fair vector flips without changing the conditional law.
+
+Given any fixed vectors, multiplying by those random signs makes the edge sign products along a chain independent fair signs. Indeed each edge word has exactly two preimages. Zero vectors, orthogonal pairs and small lengths can only reduce success. Consequently the accepted-edge count is dominated by a binomial with $m-1$ trials and probability $1/2$. Hoeffding gives
+
+    \Prb_{\rm diagonal}(Q)\le e^{-2(0.85-0.5)^2(m-1)} .
+
+The bound holds for every classical mixture of histories. It also holds for the product of the actual group reductions of $\phi_n$. Global number parity fixes that state, so each reduction is separately invariant under its block parity. This gives independent flips in the product control.
+
+§ 4   INTERPRETATION   /   A lower and upper bound on coherence
+
+Let $\mathcal D$ delete off-diagonal entries in the history basis. With entropy and relative entropy in bits, define
+
+    C(\rho)=D(\rho\Vert\mathcal D\rho) =S(\mathcal D\rho)-S(\rho).
+
+This is relative entropy of coherence in a specific physical basis. Write $p$ and $q$ for the acceptance probabilities of a comparison in $\rho$ and $\mathcal D\rho$. Data processing under the binary measurement gives
+
+    C(\rho)\ge D_{\rm bin}(p\Vert q) \ge p\log_2(1/q)-1.
+
+At exact count the last page gives $C(\proj{\phi_n})=\Omega(\sqrt n)$. The upper bound is $\log_2 p(n)$ with $p(n)$ now the partition number. To see the order, evaluate the partition generating product at $e^{-a}$,
+
+    \ln p(n)\le an+\sum_{k\ge1}\frac{1}{k(e^{ak}-1)} \le an+\frac{\pi^2}{6a}.
+
+Take $a=1/\sqrt n$. This proves the claimed order. Plancherel entropy asymptotics have an established literature. The comparison above supplies an operational witness.
+
+Before the count
+
+For the symmetric time mixture, dephasing only the count yields the Poisson mixture of $\phi_n$ states. The coherence left is their average coherence by orthogonality of the ranks. It is $\Theta(T)$ by Poisson concentration and Jensen's inequality. The count measurement can only decrease coherence, since it commutes with $\mathcal D$. The premeasurement upper bound is $H(N)+\E\log_2 p(N)=O(T)$ as well.
+
+There is no need to know the incident payload to run the quadrature test. The stated entropy proof uses a fixed sector. Mixing disjoint classical input sectors adds only a classical sector label, whose entropy cancels in the difference in finite volume.
+
+§ 5   INTERPRETATION   /   What remains after measuring the clock?
+
+The acceptance effect can be replaced by the positive contraction
+
+    \widetilde Q=\int e^{i\alpha N}Q e^{-i\alpha N} \frac{\dd\alpha}{2\pi}
+
+over one full circle. It is real, commutes with $N$ and has exactly the same expectations on the fixed-count state and on its diagonal copy. The effects $\widetilde Q,1-\widetilde Q$ admit a count-preserving measurement using their square roots. This is an existence statement about readout. Implementing it requires additional measurement resources. It is distinct from the original Hamiltonian.
+
+A finite check without a phase reference
+
+For distinct even bonds $a,b$, let $U_a$ be addition on that diagonal and $D_a=U_a^\dagger$. Rank orthogonality gives
+
+    \br{j_a j_b}_{\phi_n}=\br{h_a h_b}_{\phi_n} =2\br{U_a D_b}_{\phi_n}.
+
+One-point means vanish. In the diagonal copy both cross moments are zero. Exact path counts for $a=-2,b=2$ give the following rounded values.
+
+Count | Shapes | Cross moment | Coherence, bits
+
+8 | 22 | 0.097222 | 3.5461
+
+16 | 231 | 0.260297 | 6.1499
+
+32 | 8,349 | 0.238840 | 10.0773
+
+48 | 147,273 | 0.309173 | 13.1963
+
+These checks in same_age.py concern two-point correlations. They do not simulate the large-block asymptotic test. For background see Quantifying Coherence, monotonicity of quantum relative entropy and Bufetov on the Vershik--Kerov conjecture.
+
+The exact-count state contains no information about the original sign. It retains a relation between local changes. Calling that relation a recovered direction of time would go beyond the result.

@@ -1,0 +1,1372 @@
+[[page 1]]
+DISTINCTIONS       /   GRAVITY                                                                           SYNTHESIS
+
+DISTINCTIONS       /   MEMORY, ENERGY AND RADIATION
+
+What a Returning Observer Can Measure
+A finite machine has to survive the order in which records reach it. How much of the
+order must someone arrange in advance?
+      One difference per encounter                               One charge per encounter
+
+  8                                                          8
+
+  4                                                          4
+
+  0                                                          0
+
+ −4                                                        −4
+
+ −8                                                        −8
+
+      0   10     20     30     40     50    60     70            0   10    20    30     40     50      60     70
+                       Successive records                                       Successive records
+
+The same binary stream drives both plots. The left trace starts at 2x0 and adds 2xj+1 −2xj . The right accumulates
+xj . The shaded band is the available range. A zero mean charge per use does not keep the right meter inside its band.
+
+A sharp alternative
+If one finite pattern can exhaust the whole working range, long successful runs have an expo-
+nentially small fraction under a broad reference preparation. To give those runs appreciable
+weight requires an extensive change in the information supplied at preparation. Otherwise
+every allowed history must have bounded accumulated charge. We derive a state function
+even for continuous dependence on an arbitrarily long past.
+
+The gravitational application
+A meter that also compares relative translations supplies a candidate invariant norm for
+wave measurements. Comparing neighboring wavelengths can isolate a massless signal. One
+collision geometry per connected pair of particle types then suffices to identify a common
+stress response under the flight assumptions made precise below.
+
+  The finite reserve result needs no spacetime. The radiation argument uses Lorentz covari-
+  ance, calibrated contact behavior and an observed signal. The paper identifies exactly
+  where each enters.
+Working paper. Includes an independent replay, mathematical supplements and fourteen Lean checks of the com-
+parison inequalities.
+
+What a Returning Observer Can Measure        /   Working paper                             29 December 2026         1
+
+[[page 2]]
+DISTINCTIONS    /   GRAVITY                                                             01    MAP
+
+Three ways the proposed law could fail
+A working observer might be lucky, use up a hidden store, or encounter a different
+thing each time it believes it has recognized the same disturbance. Each possibility
+calls for a different test.
+
+Pages 3--8     What must be supplied in advance?
+A record stream, a fixed-width signed reserve and an autonomous shift suffice. Measure the
+information in selecting successful streams relative to an explicit unconditioned source. This
+changes the older demand that a controller must be able to run every program. We also ask
+how many registers a single successful cycle can test.
+
+Pages 9--11     What makes a comparison objective?
+If the same reserve law governs a meter reading relative shifts, its closed circuits impose a
+Fourier identity. It relates the direction of measured energy and momentum to the direction
+of the translation character and yields a scalar comparison independent of frame. The sign
+of the energy and the meter calibration are physical inputs.
+
+Pages 12--18        How much does recognition cost?
+Bring two neighboring wave packets to the same band. The size of their difference bounds the
+contamination from other spectral sectors. This can use bounded recoil per comparison. A
+separate calculation prices the trials, and we construct a false positive for a weaker criterion.
+
+Pages 19 onward        How much matter must we test?
+Ten moving bodies and one retained bit realize the signed elastic comparison for any non-
+collinear pair, even at unequal masses. Its full frame orbit determines the ambiguity of a
+single leg. We give a proof which allows the open-flight coefficients to have no pointwise
+long-wave limit.
+
+  A working reserve stays in a band. Returning particle traffic agrees on external cuts.
+  A repeated optical comparison can cause recoil. Pages 31–34 price survival and timing
+  together and give the exact threshold for a sequence of timing tests.
+
+What a Returning Observer Can Measure   /   Working paper                  29 December 2026     2
+
+[[page 3]]
+DISTINCTIONS    /   GRAVITY                                                                 02   RECORDS
+
+The experiment without command selection
+Let A be a compact metric space of record values. A past x is a left-infinite string ending at
+the present record. Appending b gives Tb x. Let c(x, b) be a continuous real charge. Positive
+charge spends reserve. After m encounters let
+                                        X
+                                        m
+               xj = Tbj xj−1 ,   Sm =         c(xj−1 , bj ),   r m = r 0 − Sm ,   S0 = 0.
+                                        j=1
+
+The order is the order of contacts. There is no time interval in these definitions. A preset
+tape or the free motion of a ring can supply the next record. The evolution on tape and
+reserve may be deterministic.
+
+What counts as viable
+Fix W < ∞. Let En ⊂ An contain the words for which some initial past and reserve keep
+0 ≤ rj ≤ W for all 0 ≤ j ≤ n. This grants a preparation every possible advantage, including
+foreknowledge. Equivalently, the range of S0 , . . . , Sn fits inside width W for some past. This
+event is compact by projection.
+The reference word law is Pn = µn for a fixed probability µ of full support. It specifies what
+counts as a specially selected tape. The actual word law Qn is unrestricted. Write D(Qn kPn )
+for relative entropy with logarithms to base two.
+
+Operating hypothesis
+For arbitrarily large n, Qn (En ) ≥ ϵ > 0 and D(Qn kPn ) = o(n) along those lengths. Positive
+actual survival suffices. The machine can have one possible successor at each encounter.
+
+  The structured hardware and the unconditioned source are supplied. The information
+  bound tests how hard it is to protect a particular operating history. Changing the reference
+  source changes that price.
+
+What a Returning Observer Can Measure   /     Working paper                       29 December 2026     3
+
+[[page 4]]
+DISTINCTIONS       /   GRAVITY                                                                     03    SELECTION
+
+The price of avoiding a forbidden pattern
+Theorem 1. For the experiment on page 3, the following statements are equivalent.
+
+   1. The operating hypothesis holds.
+
+   2. For every starting past and every finite continuation, |Sm | ≤ W .
+
+   3. There is a bounded Borel function H of the past with oscillation at most W and
+
+                                              c(x, b) = H(Tb x) − H(x).
+
+Proof. Suppose some actual segment has |Sm | > W . By continuity a finite neighborhood of
+its past and continuation still violates the bound. Such a neighborhood specifies open sets for
+just r successive records, including the required suffix of the past. Its occurrence anywhere
+inside a tape makes the tape infeasible, for every earlier initialization. Its reference probability
+p is positive. Hence
+                                                                                        1
+                 Pn (En ) ≤ (1 − p)⌊n/r⌋ ,          D(Qn kPn ) ≥ Qn (En ) log2                − 1.                (1)
+                                                                                     Pn (En )
+
+The latter is the binary partition inequality, with binary entropy at most one bit. This
+contradicts 1.
+Under 2 one can construct the Borel potential with oscillation at most W as shown on the
+next page. Conversely 3 telescopes every charge, and initial reserve sup H − H(x0 ) works for
+every continuation. Take Qn = Pn .                                                         □
+
+What can replace the reference preparation?
+The same conclusion follows when every offending open block has a uniform positive condi-
+tional chance in successive windows. A single infinite tape containing all finite open patterns
+and remaining within the band also suffices. Transitions that are forbidden by the actual
+source require a restricted statement.
+This is a worst-case consequence of ordinary preparation. A small probability of returning only at the last step gives
+a different result.
+
+What a Returning Observer Can Measure        /   Working paper                             29 December 2026         4
+
+[[page 5]]
+DISTINCTIONS    /   GRAVITY                                                              04    PAST
+
+Putting every history on the same scale
+      −
+Let Sm  (x) be the total charge for the last m letters ending at x, using the earlier part of that
+past to initialize the computation. Set
+                                                          −
+                                        H0 (x) = lim sup Sm (x).
+                                                   m→∞
+
+Then |H0 | ≤ W . Appending b adds c(x, b) exactly to this limsup. A priori its oscillation could
+be as large as 2W .
+
+First align the typical histories
+Under a two-sided independent tape of law µZ , the essential oscillation of H0 is at most W .
+Otherwise two sets separated in value by more than W have positive probability. Ergodicity
+gives a single tape visiting both in forward order. Telescoping between the visits contradicts
+condition 2. Choose a closed interval of width W carrying all the measure of H0 .
+
+Then restore every exceptional history
+Append the final n letters of x to a fresh past z of product law. Define Hn∗ (x) as the expectation
+of H0 on this concatenation. The identity for H0 makes this the constant EH0 (z) plus an
+integral of a finite continuous charge. Thus it is continuous in the suffix. It belongs to the
+chosen interval almost surely, hence everywhere by full support. Uniform continuity in the
+past gives
+                                 ∗
+                               Hn+1  (Tb x) − Hn∗ (x) = c(x, b) + o(1)
+uniformly, since the two inputs of the last charge agree on n letters. Taking limsups yields
+the promised H within the same interval.                                                  □
+
+  If c reads only the last k −1 letters and the new one, H can read just the last k −1. Indeed
+  any two such initial pasts have identical future charges. A constructive proof follows on
+  page 7.
+
+What a Returning Observer Can Measure    /   Working paper                  29 December 2026      5
+
+[[page 6]]
+DISTINCTIONS        /   GRAVITY                                                                                       05      RATE
+
+An exact number of bits per contact
+The minimum relative entropy to guarantee feasibility equals − log2 Pn (En ), attained by con-
+ditioning on the surviving words whenever this is possible. The event for a concatenation
+implies feasibility of each half. Thus these costs are superadditive and their rate IW exists,
+possibly infinite. Equation (1) proves that IW = 0 exactly in Theorem 1. For a required
+survival probability p > Pn (En ), the exact minimum is the binary divergence between those
+two probabilities. Use the two conditional reference laws with weights p, 1 − p to attain it.
+
+Compute it for finite records
+For integer charges and integer width, keep the last k − 1 letters and one reserve level. The
+matrix M of transitions with costs inside the band carries the reference probabilities. The
+sum of entries of M n counts each feasible word with multiplicity between one and the number
+of states. Fractional initial reserve gives no advantage since it can be rounded down. Taking
+nth roots gives IW = − log2 ρ(M ).
+         Selection cost in bits                                        Fraction that can finish
+                                                                 1.0
+                                                                                                                   Width 4
+   80                                                                                                              Width 8
+                                                                 0.8
+                                                                                                                   Width 16
+   60                                                            0.6
+
+   40                                                            0.4
+
+   20                                                            0.2
+
+     0                                                           0.0
+         0   50   100   150   200 250    300   350   400   450         0   50   100   150   200 250    300   350    400    450
+                              Contacts                                                      Contacts
+
+Fair charges ±1, with the initial reserve optimized for each word. The killed walk has off-diagonal weights 1/2 and
+sine eigenvectors. Thus IW = − log2 cos(π/(W + 2)) for W ≥ 1. The curves use exact finite counts.
+
+For width four the asymptotic price is 0.2075 bits per contact. No work-to-bit conversion is
+implied. A larger store reduces the rate, so fixing W matters.
+
+What a Returning Observer Can Measure           /    Working paper                                 29 December 2026              6
+
+[[page 7]]
+DISTINCTIONS        /   GRAVITY                                                              06   FINITE ACCESS
+
+How many records can expose a hidden cost?
+A k-record contact reads k − 1 old symbols and the new one. Consider every periodic ring
+of one length m and suppose its full-turn charge vanishes. Deterministic repetition inside a
+hard band forces this condition on any such working ring.
+
+                 mmin = 2k − 1 (|A| ≥ 3),                 mmin = 2k − 2    (|A| = 2),      k ≥ 2.
+
+These are the sharp thresholds above which the test forces an exact potential on k −1 records,
+for all tariffs. Access to every ring of the given length is a separate premise here. Theorem 1
+already forces all ring sums to vanish by repetition.
+
+The general construction
+Put p = k − 1. A vertex is a word of length p. An edge appends one symbol and forgets the
+oldest. Pick the constant word as a hub. It takes p steps to reach any u, one step to move to
+v and p steps back to the hub. Pad the shorter hub-to-v-and-back test with idle hub steps,
+priced at zero by the constant ring. Subtracting the tests gives c(u, v) = H(v) − H(u), where
+H is the outbound price. Every pair of vertices is connected in p shifts. Under Theorem 1
+the oscillation bound follows as well.
+
+Why the endpoint depends on alphabet size
+On a ring of 2p slots, an antisymmetric price on the two opposite records cancels. Three labels
+support a nonzero triangular circulation of such prices. Two labels support only a difference.
+For a binary alphabet expand the tariff into square-free monomials. A subset of a p + 1 slot
+window has a complementary cyclic gap of at least p steps. There is a unique largest such gap
+unless only the opposite pair occurs. Hence cyclic summation loses only ordinary translations
+of each monomial. Differences of translates telescope. The supplement gives shorter-ring
+counterexamples.
+At k = 3, binary four-slot rings recover all five independent constraints. Ternary four-slot rings recover eighteen
+of nineteen. The fifth slot supplies the last one.
+
+What a Returning Observer Can Measure          /     Working paper                       29 December 2026        7
+
+[[page 8]]
+DISTINCTIONS    /   GRAVITY                                                         07   AUTONOMY
+
+A machine with one possible successor
+Take k = 2. At an encounter let the three stored values rotate and let the reserve pay only
+the first pair’s price,
+                           (x, y, z, r) 7−→ (y, z, x, r − c(x, y)).
+The inverse needs only those same variables. The third iterate translates the reserve by minus
+
+                              F (x, y, z) = c(x, y) + c(y, z) + c(z, x).
+
+If F 6= 0, visits to a fixed working band have zero limiting frequency. On a connected open
+record domain with analytic c, a positive upper mean occupation in one absolutely continuous
+population thus gives a positive-measure zero set of F . The analytic identity theorem makes
+F zero everywhere. Taking repeated entries and one fixed anchor gives c(x, y) = H(y)−H(x).
+Smoothness alone cannot replace analyticity in this particular argument.
+
+When the observed geometry is positive
+Suppose weak record coordinates add locally at a ready state 0, and H is twice continuously
+differentiable there. The order-sensitive measurement
+
+                       ∂s ∂t c(sx, sx + ty) − c(0, ty) s=t=0 = D2 H(0)[x, y]
+
+is reciprocal. At a local minimum of the stored charge it is positive semidefinite. Quotienting
+out its kernel gives a real inner product. Without the minimum, H(x) = −x2 on a compact
+interval is a returning counterexample to positivity.
+
+  An extra input to the meter can undo the conclusion. If the meter secretly sees z, it can
+  subtract F (x, y, z)/3 at each encounter. All triples then return even with an arbitrary
+  observed two-input tariff.
+
+The lesson for the older word argument
+The experiment now tests a contact law on consecutive records. This is a different physical
+assumption from an additive table on arbitrary words. For restricted graphs only the circu-
+lation space sees the quadratic test. The proof and a finite controller hiding asymmetry on
+all prescribed short words are in the access supplement.
+
+What a Returning Observer Can Measure   /   Working paper                      29 December 2026   8
+
+[[page 9]]
+DISTINCTIONS    /   GRAVITY                                                      08   CALIBRATION
+
+What would make a wave norm objective?
+Take coherent weak comparisons x, y of whole histories. Real preparations may be complexi-
+fied. Suppose the polarized costs of the prepared disturbances supply a Hermitian four-vector
+Qµ (x, y) with
+                                        u · Q(x, x) ≥ 0
+for every future timelike u. For example the Hessian just obtained suffices if the meters
+for all inertial observers have a common minimum and transform as the components of this
+vector. Assume strongly continuous translation invariance and Lorentz covariance on the
+tested domain in signature + − −−. The argument starts with those kinematics.
+
+One further contact law to test
+Translate one matching history relative to another by a. Choose the convention that trans-
+lating the first, linear slot has spectral phase eip·a . A signed meter compares shifts a, b. For
+the real quadrature require
+
+                               D2 cxy (a, a)[v] = v · Re Q(U (a)x, y).                         (2)
+
+Test the imaginary quadrature by changing phase or by complexification. The left D2 denotes
+a derivative in the second slot. Take one action unit for both sides. It is enough to verify the
+first derivative. Finite shift prices need no prescribed integration rule.
+Require these same two-input prices to pass Theorem 1 on compact shift patches with interior,
+or the three-record test on a covering of such patches. Include all resets, leaks and late refunds.
+A periodic phase read only modulo a turn fails the signed reserve assumption.
+
+  Equation (2) is an added coupling between a reference shift and a measured transfer. It
+  can fail even for positive covariant energy. It supplies no scalar product invariant under
+  boosts and makes no prior identification of the momentum spectrum with the measured
+  charge.
+
+The return theorem makes the one-form on the right an exact differential on each patch. Its
+exterior derivative therefore vanishes in distributions. That local statement is enough.
+
+What a Returning Observer Can Measure   /   Working paper                   29 December 2026     9
+
+[[page 10]]
+DISTINCTIONS    /   GRAVITY                                                           09   SPECTRUM
+
+Read the same signal from any frame
+Theorem 2. Under page 9’s assumptions the nonconstant translation spectrum in the
+measured quotient is causal. On its future component there is a positive scalar measure of
+comparisons dH, independent of frame, such that
+
+                                                                  u · dQxy (p)
+                       dQµxy (p) = pµ dHxy (p),      dHxy (p) =                .                  (3)
+                                                                      u·p
+
+Proof. Complete the quotient using Q0 . Each spatial form in a unit direction lies between
+−Q0 and Q0 , so it defines a bounded self-adjoint operator commuting with translations. Use
+the joint translation spectral measure to write
+                                                Z
+                                Q (U (a)x, y) = eip·a dQµxy (p).
+                                 µ
+
+The diagonal measures are future causal on all measurable sets by positivity on spectrally
+restricted vectors. Closedness of (2) gives pν dQµ − pµ dQν = 0 after Fourier transformation.
+Off zero each diagonal density relative to its time component is therefore parallel to p and
+future causal. Spacelike support vanishes. Polarize to get (3). On a past component use −p
+in place of p for the positive measure. Real data pair the two components.                 □
+Lorentz covariance transforms both factors in the ratio, so simultaneous frame changes pre-
+serve it. A boost acts boundedly between the Q0 norms by future positivity. On compact
+spectral bands away from zero, the new norm is equivalent to the original one. Exhausting the
+future cone by such bands, quotienting and completing gives the unitary space used below.
+Assume separability and joint continuity of the frame action. Finite energy need not give a
+finite norm near zero.
+
+  The action unit is undetermined. We set it to one. In a physical unit convention p is
+  a wave vector and a fixed conversion factor multiplies the right side of (3). No value of
+  Planck’s constant is derived.
+
+What a Returning Observer Can Measure   /   Working paper                      29 December 2026   10
+
+[[page 11]]
+DISTINCTIONS    /   GRAVITY                                                          10    TESTS
+
+A calibration that can actually fail
+An explicit obstruction
+On a massive spin-one representation, assign a rest-frame polarization z ∈ C3 the quadratic
+four-vector
+                         q(z) = (kzk2 , α iz̄ × z),    0 < α < 1.
+It is future causal by Cauchy–Schwarz and covariant under the rest rotations. At each momen-
+tum boost this vector by the chosen standard boost from rest and integrate against invariant
+mass-shell measure. The Wigner rotation of the polarization cancels the change of standard
+boosts, so this yields a covariant vector on compactly supported packets. Translation phases
+cancel on the diagonal. Yet for a circular polarization it has a transverse rest-frame part.
+Thus p ∧ dQ 6= 0. No exact returning meter with calibration (2) exists on this sector.
+
+What real data can establish
+At a small parallelogram of side scale h, an integrated smooth one-form has leading circulation
+h2 times its exterior derivative on the two sides. A second-order per-edge bias can imitate
+this. Use a separately calibrated line integral with error o(h2 ), or compare both orientations
+of a twice differentiable two-endpoint charge. The latter cancels pure second-order displace-
+ment terms by using each edge in reverse. The antisymmetric part divided by two gives the
+circulation to o(h2 ).
+If a repeated triangular reading remains within width W for N full turns, its mean charge
+per triangle is bounded by W/N . An error η per contact adds 3η. A shrinking area calls for
+a proportionately better error bound. The exact theorem takes the return limit at fixed size
+first.
+
+  We now have a candidate invariant comparison built out of the observer’s own work
+  readings. The rest of the paper can also be used with an independently measured invariant
+  Gram table, as in the companion wave paper. The two routes must be compared on the
+  same inputs if both are available.
+
+What a Returning Observer Can Measure   /   Working paper               29 December 2026      11
+
+[[page 12]]
+DISTINCTIONS    /   GRAVITY                                                                11   REDSHIFT
+
+Two ways to make the light cone a test
+The branch found a different way to get (3) for a tested family. It can force the null
+cone itself. The price is faithful routing.
+Start with the positive covariant vector measure from page 10 before using (2). Work with
+diagonal data q µ = dQµxx and the (+, ⊥, −) coordinates p± = p0 ± p3 . On a bounded patch
+set z = p⊥ /p+ . Divide its unit square into four equal squares. Send each to its own output by
+a null rotation shifting the center to zero and a longitudinal boost halving p+ . This doubles
+the chart width of each subimage. Repeat, retaining all output labels.
+Write L = 2n and k for the center of an original depth-n tile. For any charge vector define
+
+               Bk (q) = q − − 2k · q⊥ + |k|2 q + ,     E+′ (q) = 12 [L−1 q + + LBk (q)].
+
+This is the transformed energy element. Indeed the composing transformations have p′+ =
+p+ /L, p′⊥ = p⊥ − kp+ , and preserve the Minkowski square. The same linear maps act on q. A
+translated unit square is handled by an initial null rotation. Repeat on the very same input
+with + and − exchanged and w = p⊥ /p− .
+
+What has become small?
+                                                                               R
+Because q is future causal, Bz (q) ≥ 0. As L increases, E+ (L)/L tends to Bz (q)/2 on a
+bounded patch. If this vanishes, q must point in the null direction indexed by z wherever it is
+nonzero. The second chart imposes its own direction. Their simultaneous compatibility tests
+the direction of p.
+
+  The apparatus must resolve a momentum-dependent route. Keeping 4n labels, or the
+  equivalent information in another physical system, is a real demand. The use of labeled
+  paths permits addition of the energies.
+
+What a Returning Observer Can Measure   /   Working paper                      29 December 2026       12
+
+[[page 13]]
+DISTINCTIONS      /   GRAVITY                                                                       12    LOSSES
+
+Count every refused path
+Put r = |p⊥ |, µ = p2 , D = [(p+ )2 + r2 ][(p− )2 + r2 ]. On patches with both charts valid,
+let n± be the respective unit directions. Explicitly n+ = (2z, 1 − |z|2 )/(1 + |z|2 ) and n− =
+(2w, |w|2 − 1)/(1 + |w|2 ). Direct subtraction gives
+
+                      |n+ − n− |2 = 4µ2 /D,           Bz (q)/(1 + |z|2 ) = q 0 − n+ · q.
+
+The two normalized brackets sum to at least (2 − |n+ + n− |)q 0 ≥ (µ2 /D)q 0 . Since B is a
+squared seminorm on (1, z) and |z − k|2 ≤ 1/(2L2 ),
+
+                                  Bz (q) ≤ 2Bk (q) + q + /L2 ≤ 4E+′ (q)/L.
+
+Theorem 3. In each chart decompose the input vector measure as a sum of future causal
+transmitted and refused measures. Require the transmitted part to undergo the stated tile
+transform without further change. Let E± be their total output energies and F± the refused
+input energies. Then
+                              Z
+                                  µ2         4
+                                     dQ0xx ≤ (E+ + E− ) + 2(F+ + F− ).                                        (4)
+                                  D         L
+
+Proof. Use the tile estimate separately on both transmitted vectors. On either refused vector
+the normalized bracket is at most twice the original energy. No common rejection rule is
+needed.                                                               □If outputs cost o(L) and
+refused input tends to zero, the record is null and q is aligned with its future direction. On a
+linear family passing the test, polarization recovers (3) on the future branch. Generic rotated
+charts cover exceptions, apart from zero momentum. For the sharper estimate see page 30.
+                                                    √
+A finite bound ϵ in (4) limits the energy with |µ|/ D ≥ t to ϵ/t2 .
+The lossless result is due to the branch, LVII--LVIII. Refusal must be calibrated back at input. A detector simply
+clipping costly outcomes has no such guarantee.
+
+What a Returning Observer Can Measure       /   Working paper                          29 December 2026        13
+
+[[page 14]]
+DISTINCTIONS    /   GRAVITY                                                           13   MEMORY
+
+Why one fixed detector runs out of settings
+Suppose the invariant norm is available, with or without proof of a light cone. Consider
+disjoint spectral bands indexed by j. At a cut before scale-dependent processing, let sj be a
+unit signal supported on Πj and rj the unit reference, including all apparatus records. One
+fixed bounded analyzer gives visibility vj = |hrj , Asj i| with kAk ≤ 1.
+                                         X
+                      Ej = AΠj A∗ ,         Ej ≤ I,         vj2 ≤ hrj , Ej rj i.
+
+The last inequality is Cauchy–Schwarz. These effects define a measurement, including an
+inconclusive outcome. With arbitrary prior wj , the best probability of guessing the scale from
+                               P
+the reference alone is at least wj vj2 . Purification gives the mixed version in the supplement.
+
+The sharp dimension price
+If the references occupy a D-dimensional subspace, sum the traces on that subspace. Then
+                           X
+                           n
+                                                                    p
+                                    vj2 ≤ D,      min vj ≤ min(1,    D/n).
+                                                    j
+                              j=1
+
+For D ≤ n choose unit vectors rj forming a tight frame with frame bound n/D, for example
+normalized columns of D rows of the Fourier matrix. Take orthogonal signals with Asj =
+p
+  D/n rj . This attains equality with a contraction. If all references are identical, the sum
+bound improves to one regardless of dimension.
+
+Which resource is scarce?
+With a confining Hamiltonian having finite-rank cutoffs, bounded mean energy makes the
+available reference states precompact in trace norm. Visibilities must then tend to zero
+along disjoint bands. A bounded energy in an unconfined space can allow infinitely many
+distinguishable labels.
+
+  Neighboring comparisons allow the input on both arms to get softer. One arm now contains
+  information about the scale. The bound still applies.
+
+What a Returning Observer Can Measure     /    Working paper                 29 December 2026   14
+
+[[page 15]]
+DISTINCTIONS    /   GRAVITY                                                     14   NEIGHBORS
+
+One scattering rule for successive sizes
+Assume future causal spectrum in a strongly continuous unitary Poincaré comparison space,
+ordinary rotations and no zero four-momentum. In a mass-shell decomposition let r = |p|,
+     √
+ω = r2 + m2 . Increase size by a fixed s > 1 at each step, Ln = sn . On every shell push
+r 7→ sr in its own direction by a longitudinal boost. Its rapidity is at most log s. Use the
+radial spin frames and the invariant orbital measure d3 p/(2ω). The map
+                                               s
+                                                 ω(sp)
+                                 (Ds f )(sp) =           f (p)
+                                                 s3 ω(p)
+
+is unitary by substitution, acts identically across multiplicities, preserves both Casimirs and
+raises input energy by at most s. It is a direct integral operation, not one change of inertial
+frame. For massless finite helicity it is exactly the ordinary dilation.
+
+A conserving comparison including recoil
+Adjoin an auxiliary coordinate P for the total four-momentum of two massive bodies. In the
+interior above threshold the two-body measure has a smooth positive density relative to d4 P
+times rest-direction area. Absorb its square root into the wavefunction. In the transferred
+arm carry out
+                       (p, P ) 7−→ (p′ , P + p − p′ ), p′ = (ω(sp), sp).
+The same Jacobian applies. Total four-momentum is exact. Pick a smooth normalized aux-
+iliary packet h compactly inside a safe region for the bounded input band. Use the partial
+isometry between its admissible incoming and outgoing ports and its inverse on a distinct
+port, fixing the remaining states. An equal mixer acts only after alignment.
+
+  This is a conserving scattering map. It requires a coherent recoil system with a continuum
+  of total momenta. It supplies neither a spatially local generator nor a free reset. A single
+  fixed-mass momentum shell would generally leave its shell under the prescribed shift.
+
+What a Returning Observer Can Measure   /   Working paper                29 December 2026    15
+
+[[page 16]]
+DISTINCTIONS    /   GRAVITY                                                       15   CHAIN
+
+A bound that needs no distant reference
+For compact K away from zero, use bounded records with translation spectrum in K/Ln .
+Apply a fixed smooth compact Lorentz average Aϕ , then project onto the alternating quarter
+turns about spatial momentum. Call the result Yn . Set the projection to zero at zero spatial
+momentum. It selects axial weights 2 mod 4. The resulting frequencies lie in [a, b]/Ln for
+fixed a > 0.                                              X
+                         dn = kYn − Ds Yn+1 k,      TN =      dn .
+                                                              n≥N
+
+Theorem 4. If T0 < ∞, then Dsn Yn converges in norm to a vector in Z = {P 2 = WPL     2
+                                                                                        =
+0, P 6= 0} where WPL is the Pauli–Lubanski vector. Writing Z also for its projection,
+
+                                        k(1 − Z)YN k ≤ TN .                               (5)
+
+A nonvanishing norm along a subsequence forces a nonzero ordinary massless signal.
+Proof. Unitarity makes dn the actual distance between adjacent transported vectors. They
+are Cauchy. Each Casimir has norm on Yn bounded by CL−2      n . Indeed on the smoothed input
+Lorentz derivatives through order two act on the kernel, and translation generators on its
+                                    2
+enlarged band cost O(1/Ln ). In WPL    commute both momenta left. Commutators retain both
+factors. The final rotation projection commutes with central spectral projections. So does
+Ds . Every component outside the joint δ-neighborhood tends to zero. The limit lies in their
+decreasing intersection. The tail distance to the limit gives (5).                         □
+
+What the finite test measures
+At a finite last step m the analogous bound for the norm outside that neighborhood is
+Pm−1               2
+  n=N dn + C/(δLm ). Errors in transport monotonicity add to the sum. The Lean theo-
+rems verify the underlying inequalities with these inputs. The continuum and representation
+arguments are separate.
+
+What a Returning Observer Can Measure   /   Working paper              29 December 2026   16
+
+[[page 17]]
+DISTINCTIONS    /   GRAVITY                                                               16   COST
+
+The small number the instrument must resolve
+The neighboring difference has frequencies at least a/(sLn ). Thus its norm squared is at most
+sLn /a times its energy. An experiment may have to measure progressively smaller energies.
+On the two-body apparatus of page 15 the auxiliary state in the transformed arm is a translate
+of h by p−p′ . Translation in L2 (d4 P ) differs from the identity on h by at most |p−p′ |Eucl k∇hk.
+Hence for bounded inputs
+                                     dapparatus
+                                       n         − dn ≤ Ch /Ln .
+This is summable. It treats the actual norm of the two-arm difference, including the recoil
+record. It assumes preparation of the requisite coherent inputs and phase.
+
+Can the statistical precision be paid for?
+For phase-aligned unit packets, a balanced mixer sends probability d2i /4 to its difference port.
+With efficiency ηi , Ni trials and zero observed clicks, a one-sided confidence bound of level
+1 − δ, valid for every prefix until the first click, is
+                                           v
+                                           u
+                               Xm
+                                           u            X
+                                                        m
+                                    di ≤ 2tlog(1/δ)       (ηi Ni )−1 .
+                                i=0                     i=0
+
+Use the probability of no clicks up to the first violation and Cauchy–Schwarz. Here the
+distances are the apparatus distances. The supplement allows accumulated clicks and treats
+false positives.
+                                         P            P
+For per-shot input budgets ci > 0, both     Ni ci and (ηi Ni )−1 can be finite exactly when
+Pp                                                              √
+      ci /ηi < ∞. Necessity is Cauchy–Schwarz. Choose Ni = dC/ ci ηi e for sufficiency.
+
+  For ideal ci ∝ s−i and fixed efficiency this asks for order si/2 trials. The soft inputs can
+  have finite total energy. Total time, apparatus, preparation and reset costs have no such
+  guarantee. No finite prefix proves an infinite tail bound.
+
+What a Returning Observer Can Measure   /   Working paper                   29 December 2026     17
+
+[[page 18]]
+DISTINCTIONS       /   GRAVITY                                                                    17      COUNTEREXAMPLE
+
+A succession of lighter impostors
+Consider mutually orthogonal massive spin-two species of masses mj = e−j . At step n
+                                                                                                            2
+
+distribute unit norm across 2n ≤ j ≤ 3n with coefficients proportional to f (j/n), for f (u) =
+sin2 (πu) on [2, 3] and zero elsewhere. All other species are dark.
+          Escape to lighter masses                                   Accumulated disagreement
+                                                      Step 12           Distance
+   0.20                                               Step 24           Squared distance
+                                                      Step 48
+   0.15                                                         40
+
+   0.10
+                                                                20
+   0.05
+
+   0.00                                                         0
+          20    40      60        80      100    120     140          101                  102              103
+               Mass label j, increasing toward zero mass                                   Scale step n
+
+The plots isolate just the motion of the species weights. A histogram can move out of every fixed window even as
+each successive displacement tends to zero.
+
+The coefficient vector moves by O(1/n). Indeed before normalization each entry changes by
+                                                               √
+O(1/n) on O(n) entries and the vector has norm comparable to n. Thus every sum of powers
+strictly greater than one can converge. The distance sum diverges since disjoint supports keep
+occurring.
+
+Realization in the smoothed band
+Use identical smooth compact radial and directional shapes in the variables Ln p away from
+zero, in axial spin +2, with the square root density for flat normalization. Then Ds exactly
+identifies the shapes on each common shell. A fixed smooth average close to identity followed
+by the odd filter preserves a common nonzero limiting shape, with error O(Ln mj ) on occupied
+shells.
+To see the estimate, use a smooth transverse frame on a small cap and restrict the average to
+transformations close to identity. In scaled variables each transformed transverse polarization
+has smooth transverse projections down to mass zero. Its longitudinal rest-frame component
+is the transformed time component times Ln mj /|p′scaled | by orthogonality. The last rotation
+column follows by cross product. The spin-two matrices, density and changed arguments thus
+have bounded first mass derivatives. The error is summable. There is no massless species in
+this example.
+
+What a Returning Observer Can Measure          /   Working paper                                  29 December 2026    18
+
+[[page 19]]
+DISTINCTIONS                          /   GRAVITY                                                                                      18   RETURN
+
+A single collision with unequal masses
+Take four future massive momenta with P1 + P2 = P3 + P4 = 2A. The pairs contain the same
+two species in the same order. Fix one nonzero center momentum and one scattering angle
+0 < θ < π. Put B = (P1 − P2 )/2, C = (P3 − P4 )/2. The linear map
+
+                                                    Φ(t, x, y) = ℓ(tA + xB + yC),                              ℓ > 0,
+
+is injective by the noncollinear spatial directions in the center frame. It sends the four steps
+(1, ±1, 0), (1, 0, ±1) to ℓP1 , . . . , ℓP4 in that order. Each mobile step is future timelike. The
+bit line follows A.
+                          Setting 0                                                                Setting 1
+
+                      8                                                                        8
+  Center-frame time
+
+                                                                           Center-frame time
+                      6                                                                        6
+
+                      4                                                                        4
+
+                      2                                                                        2
+
+                      0                                                                        0
+
+                             −3   −2       −1      0       1    2     3                               −3   −2     −1      0       1    2    3
+                                           Projected position                                                     Projected position
+
+Five inputs per species. Gray segments coincide in both runs. Masses 3/4 and 15/8, center momentum one, scat-
+tering cosine 3/5. Dots mark the three actual contacts with the controller. Crossings in projection alone do not
+specify collisions.
+
+Why no grid is required
+Use the old square only to list which rays intersect. The injective linear map preserves all
+coincidences and absences of extra coincidences. Opposite partners on the old diagram start at
+even separations and perpendicular partners meet only at integral coordinates. Free incoming
+and outgoing legs can be cut on remote ordinary spacelike surfaces with the common external
+traffic retained. The diagram’s nominal simultaneous layers need not be spacelike. It is a new
+preparation of worldlines, not a coordinate symmetry of the earlier matter.
+
+  An exchange at a calibrated port preserves both species counts and total four-momentum.
+  For a fixed edge only one energy and angle are needed. The argument still uses the Lorentz
+  orbit of that arrangement.
+
+What a Returning Observer Can Measure                           /   Working paper                                          29 December 2026     19
+
+[[page 20]]
+DISTINCTIONS    /   GRAVITY                                                      19   INCIDENCE
+
+What comes back, and what the wave sees
+Label the old steps by spatial directions e = (±1, 0), (0, ±1). Put a horizontal pair X at zero,
+four particles moving in directions e from −2e, and four horizontal particles from (∓3, ±1)
+moving toward the vertical axis. An isolated horizontal or vertical opposite pair turns into the
+other. All other populations pass through. At the controller represent the pair by j = 0, 1,
+memory by b, and replace turning by
+
+                                            (j, b) 7−→ (b, j ⊕ b).
+
+The pair port and retained bit therefore change by a permutation. At the three encounters
+the arriving pairs are X, Y, Y in the first run and X, X, X in the second. Outgoing triples are
+X, X, Y and Y, Y, Y respectively. At the end all mobile data agree and the original memory
+value is restored in each run.
+
+A signed measurement
+Record +1 for X → Y , −1 for its reverse and zero otherwise. Subtract the first run from
+the second. Direct enumeration of the five layers gives one origin, four single steps, the six
+pair sums with the center counted twice, four triple sums and a final origin in space, with
+alternating signs. For Sd translation by d, the measure is
+
+                                                Y
+                                                4
+                                        C=            (1 − SℓPj ) δ0 .
+                                                j=1
+
+This identity is verified on the original incidence diagram and then pushed forward. Each
+flight contributes a coefficient times the difference of its endpoint phases. Hence the closed
+flight amplitude is, up to a fixed overall sign, the phase polynomial of C times the signed
+collision sum of those coefficients.
+
+  The hardware presupposes reversible contacts, suitable orientation information and a
+  degenerate bit. Any orientation or control that radiates at leading order must be included.
+  Matching external traffic does not prove the absence of such a source.
+
+What a Returning Observer Can Measure   /     Working paper              29 December 2026    20
+
+[[page 21]]
+DISTINCTIONS    /   GRAVITY                                                              20   RIGIDITY
+
+What one family of collisions determines
+Let G = SO+ (1, 3), X = H3 the future unit velocities with their positive hyperbolic metric.
+Take finitely many species connected by tested pairs, every species incident to an edge. For
+a lone species use one self-collision. For each edge fix just the quartet of page 19. For
+xj = Pj /mj set
+
+                                    X
+                                    4
+                     (QF )e (g) =         σj mj Fsj (gxj ),     σ = (−1, −1, 1, 1).
+                                    j=1
+
+Here Q is a new collision operator. Values on frames are pullbacks by submersions.
+Theorem 5. The kernel consists precisely of Fs (x) = as + B · x with one common covector
+B. This holds even for distributions. The image is sequentially closed in the distribution
+topology.
+
+First prove the kernel for smooth functions
+In the center frame c ∈ X write the momenta as
+
+            ms cosh a c + pw,       mt cosh b c − pw,         p = ms sinh a = mt sinh b > 0
+
+with w spatial unit. Equal pair sums at separation angle θ force the pair sum to be constant on
+the sphere. Two fixed-angle steps connect a neighborhood of every direction. Differentiating
+w toward a unit u perpendicular to c, w now gives
+
+                    Du Fs (x) = Du Ft (y) (x, y ⊥ u, dist(x, y) = d = a + b).
+
+For fixed spacelike u, its perpendicular velocities form a hyperbolic plane. Two points at
+distance less than 2d have a common neighbor at distance d. Comparing through it makes
+the left derivative constant throughout the plane, by subdividing paths.
+Differentiate along v ⊥ u in this plane. The ambient constant u is parallel there, giving
+Hess Fs (v, u) = 0. Consequently each Hessian is a scalar multiple of the metric.
+
+What a Returning Observer Can Measure     /   Working paper                     29 December 2026    21
+
+[[page 22]]
+DISTINCTIONS    /   GRAVITY                                                        21   RECOVERY
+
+Recover the observable second derivatives
+We prove more than the kernel statement. The trace-free Hessian of each Fs is recoverable
+continuously from the closed data QF . All operations below act on the whole frame variable
+g.
+
+Step 1. A derivative from a fixed angle
+Join a smoothly varying w(t) to w(0) by four steps of angle θ, through a fixed nearby in-
+termediate direction. For two close distinct endpoints e, f , an intervening unit direction has
+component cos θ (e + f )/(1 + e · f ) in their plane. Fill the remaining length on a smoothly cho-
+sen normal. This works locally since | cos θ| < 1. Choose the intermediate direction distinct
+from the endpoints.
+Each step is a rotated copy of the fixed ordered pair. Telescope the four differences of pair
+sums and differentiate in t. This recovers p[Du Fs (x) − Du Ft (y)] at the frame g by a finite sum
+of derivatives of right translates of QF .
+
+Step 2. A common neighbor with a moving endpoint
+Fix an orthonormal frame x, u, v, n with timelike x. For small t put x(t) = cosh(t)x + sinh(t)v
+and
+                                    √
+                y(t) = αx(t/2) + α2 − 1 n,          α = cosh(d)/ cosh(t/2).
+This point is perpendicular to u and at distance d from both x and x(t). Subtract the two
+recovered differences through y(t) and differentiate at zero. The result is the mixed Hessian
+on v, u. Rotating by π/4 also gives differences of diagonal entries.
+All frame changes in these constructions can be made smooth near the parameter value used.
+Right translations and their derivatives act continuously on distributions. No restriction of a
+singular distribution to a curve is taken. One can descend the recovered tensor components
+from G using smooth frames on base patches and averaging the rotated-back components over
+the compact rotation fiber. The identities extend by smoothing on G.
+
+What a Returning Observer Can Measure   /   Working paper                 29 December 2026     22
+
+[[page 23]]
+DISTINCTIONS       /   GRAVITY                                                                  22   CLOSED IMAGE
+
+The open flights need not have limits
+For a single species write F = Fs , λ = ∆F/3 and T = Hess F − λgX . Use the Laplacian given
+by the trace of the Hessian. In curvature −1, commuting derivatives and using Ric = −2gX
+gives
+                                      div T = 2 d(λ − F ).
+Define an ambient covector field Ax by Ax (x) = λ(x), Ax (w) = dFx (w) on tangents. Its
+ordinary derivative obeys
+
+                            (∂v A)(w) = T (v, w),           (∂v A)(x) = 12 (div T )(v).
+
+Indeed the ambient derivative of tangent w has normal component gX (v, w)x. Differentiating
+Ax (x) contributes the extra dF (v).
+
+Kernel and closed image
+When QF = 0, page 22 gives T = 0 and A is constant. Thus F = as + Bs · x. Across an
+edge the signed sum is Bs − Bt applied to the momentum transfer. The orbit of this nonzero
+spacelike vector spans four-space, proving the common B. The converse is conservation.
+Now suppose QF (j) converges in distributions. For each species, the trace-free Hessians con-
+verge by page 22. Hence ∂A(j) converges, so A(j) converges modulo constant covectors. It
+follows from its tangential values that F (j) converges modulo affine functions for that species.
+The images of the removed affine functions form a finite-dimensional closed space. Adding
+back an affine preimage of their limiting contribution gives a lift of the limit.                              □
+For the distributional integration step use X ≃ R in spatial coordinates. Normalize by pairing with a fixed com-
+                                                 3
+
+pact test density of integral one. A zero-integral test density is a divergence of compact test densities, continuously
+on a fixed box. Integrate one coordinate at a time after subtracting its marginal times a fixed bump of integral one.
+Thus convergence of all derivatives gives convergence after normalization.
+
+What a Returning Observer Can Measure         /   Working paper                            29 December 2026         23
+
+[[page 24]]
+DISTINCTIONS      /   GRAVITY                                                                     23   PHASES
+
+Four sizes remove every blind frame
+At a fixed future null q 6= 0, put
+
+                                                                 Y
+                                                                 4
+                  tj (g) = ℓq · gPj /(2π) > 0,        Pb (g) =         (1 − exp(2πib tj (g))).
+                                                                 j=1
+
+The signed experiment on page 20 multiplies its collision sum by Pb at relative size b. The
+phase-independent coefficient cannot be recovered by ordinary division where this vanishes.
+
+Sufficiency
+Choose s = 21/4 and sizes 1, s, s2 , s3 . A leg can spoil only one size, because each ratio between
+distinct sizes is irrational. If all four fail, then tj = nj s−kj with positive integers nj and a
+permutation of 0, 1, 2, 3 as exponents. Momentum conservation gives t1 + t2 = t3 + t4 . This
+contradicts rational linear independence of 1, s−1 , s−2 , s−3 , since X 4 − 2 is Eisenstein at two.
+
+Necessity for this task
+For any three positive sizes choose three distinct rays. They span a Lorentzian three-plane
+V . Their dot products give an invertible map from V to R3 , taking its open future timelike
+cone to an open positive cone. It contains a point of the rectangular lattice with spacings
+2π/(ℓbj ), by scaling up an interior point and rounding. Lift the timelike preimage to a future
+null vector by adding a perpendicular spacelike component of length equal to its rest mass.
+A Lorentz transformation takes this vector to q. The assigned legs spoil all three sizes in that
+frame.                                                                                        □
+
+  Four is the exact minimum for avoiding every simultaneous zero on the full orbit with
+  these filters. It gives no universal precision guarantee. On a compact frame patch the sum
+  of squared filters has a positive minimum. A single short enough pulse can work there.
+
+This improvement over the five-size draft was reached independently during verification and in the branch corre-
+spondence LIII--LIV.
+
+What a Returning Observer Can Measure      /   Working paper                          29 December 2026       24
+
+[[page 25]]
+DISTINCTIONS    /   GRAVITY                                                         24   LONG WAVES
+
+A limit required only of closed experiments
+Theorem 6, hypotheses. Use the measured comparison space and the finite connected
+family of page 21. Choose s = 21/4 , Ln = sn . Use frame-covariant closed signals from page
+20 with size multiplier Ln , and suppose at least one passes page 16 with nonvanishing norm.
+The following additional assumptions concern the free-flight interpretation of that signal.
+
+Bounds on complete records
+Let Re,n be each raw record before band selection. Require its norm on every compact nonzero
+band scaled by 1/Ln to be bounded uniformly in n, with all auxiliary records included. On Z
+use homogeneous polarization frames on the future cone with invariant measure d3 q/(2|q|),
+so
+                                 re,n (q) = L−1
+                                             n (ZRe,n )(q/Ln )
+
+is the rescaled profile. Use the positive frequency component if the original record is real.
+
+Finite-flight factorization with errors
+At a fixed nonzero null q and ordinary helicity h, the measured rescaled component of the
+frame-transformed record at size Ln+j , evaluated at q/Ln , is denoted Ae,n,j (g; q). Normalize
+all four by 1/Ln . Assume for almost every q, jointly for j = 0, 1, 2, 3,
+
+                Ae,n,j (g; q) = Psj ,e (g)(QFn )e (g) + o(1)   in distributions on G.            (6)
+
+Here Fn may depend on q, h, and the frequency index n, but is shared across the four lengths.
+The same velocity must have the same coefficient on each occurrence. A fixed sign is absorbed
+into Fn .
+
+  Equation (6) is a physical restriction on closed data. It permits arbitrarily irregular
+  variation in the inferred open coefficients with n. Long-lived controls carrying orientation,
+  independent vertex signals or a different rule at each length can violate it. The result
+  requires a common full-measure set of frequency slices with this property.
+
+What a Returning Observer Can Measure   /   Working paper                     29 December 2026   25
+
+[[page 26]]
+DISTINCTIONS       /   GRAVITY                                                                             25   LIMIT
+
+Selecting a nonzero stress response
+Theorem 6, conclusion. In the nonzero limiting odd part selected by Theorem 4, only
+helicities +2, −2 occur. On the tested flights the leading comparison is proportional to the
+transverse trace-free kinetic stress, with one coefficient per helicity common to the connected
+family. The two coefficients may differ.
+
+Step 1. Why a closed profile survives
+On Z, the dilation commutes with Lorentz transformations because the induced rotation on
+the transverse plane is independent of the length along the null ray. The alternating rotation
+filter is a helicity projection there. By local boundedness take a diagonal subsequence of the
+re,n+j converging weakly on compact annuli, simultaneously for the finitely many edges and
+lengths. On Z the transported Yn is a fixed bounded operator on one of these restricted
+profiles, namely the band selection, smooth average and odd filter. By Theorem 4 its limit in
+norm is nonzero. Thus a weak limit of raw odd profiles is nonzero too.
+
+Step 2. Work on all frames at one frequency
+For fixed j the raw transformed profile on frames is the Wigner phase multiplying
+sj re,n+j (sj g −1 q), in a chosen helicity. The map g 7→ sj g −1 q is a submersion. Testing
+over compact frame sets integrates along its fibers against smooth densities, so local weak
+L2 convergence gives distributional convergence on G. Use local polarization sections and a
+partition of unity. This use of q never evaluates an L2 profile at an isolated momentum.
+                                                                                 P
+For fixed q satisfying (6), multiply each equation by P̄sj ,e , sum and divide by j |Psj ,e |2 . Page
+24 makes this legitimate on every compact frame set. Hence QFn converges. By Theorem 5
+its limit is QF for some distributional lift F . Only closed amplitudes had to converge.
+For arbitrary multiplicities test against fixed vectors in each separable multiplicity space. A countable total set and
+a finite collection of frames with nonzero scalar response recover the vector coefficients.
+
+What a Returning Observer Can Measure         /   Working paper                            29 December 2026         26
+
+[[page 27]]
+DISTINCTIONS      /   GRAVITY                                                                   26   HELICITY
+
+Why the sixth harmonic cannot remain
+Fix an allowed q = (ω, 0, 0, ω). A finite-helicity component transforms under rotations about
+q by eihθ and trivially under the null translations fixing q. This is the ordinary massless
+sector of the Wigner classification. The phase factors on page 24 are unchanged by these
+transformations of the entire frame.
+Write fs (p) = ms Fs (p/ms ) on each particle shell, z = px + ipy , ξ = p · q > 0. Any little-group
+transformation of f differs from the prescribed helicity transformation by a kernel term of Q,
+hence by as + B · p with common B. Average rotations with the inverse character to take
+a representative of angular weight h. Null translations send z 7→ z + ξb with complex b.
+Differentiating their differences in distributions gives
+
+                          ξ∂z fs ,       ξ∂z̄ fs     affine of weights h − 1, h + 1.
+
+Affine functions have weights only 0, ±1. For |h| > 2 both derivatives vanish, and indepen-
+dence of z contradicts any nonzero angular weight. For h = 2 the second derivative vanishes
+and the first equals Cz with C common. Integrating and using angular weight eliminates the
+function of ξ alone. Negative helicity reverses the roles. Only weights 2 mod 4 were selected,
+so the possibilities are
+
+                                      z2                        z̄ 2
+                      fs,+ = c+          ,         fs,− = c−           modulo the kernel.
+                                     p·q                       p·q
+
+A boost along the axis preserves z and the simultaneous scalar product. Covariance transports
+these formulas to the orbit of the one fixed q, which is the whole future cone. A transverse
+turn has a nonzero signed square for generic frames, so its coefficient is determined there.
+The induced-frame convention supplies the phases elsewhere.
+A single massless sector can have many copies. In that case a common coefficient is a vector in the multiplicity
+space. Connectedness refers to measured elastic exchanges.
+
+What a Returning Observer Can Measure        /     Working paper                      29 December 2026       27
+
+[[page 28]]
+DISTINCTIONS    /   GRAVITY                                               27   INTERPRETATION
+
+Which part of gravity this determines
+For one inertial leg the particle has velocity p/E, so d(q · x)/dt = (p · q)/E. Therefore
+                           Z t1
+                                 pi pj iq·x(t)       pi pj iq·x1
+                                      e        dt =         (e   − eiq·x0 ).
+                             t0   E                 i p · q
+
+Contract with a transverse circular polarization dyad. Up to normalization this is the expres-
+sion on page 27 with the measured endpoint phases. Any as + B · p contributes only endpoint
+terms that cancel by particle counts and momentum conservation. This proves Theorem 6.□
+
+What ties different matter to the same coefficient?
+Under a null translation the transverse square changes by 2bz + b2 ξ. These terms cancel
+at an elastic exchange with common weight. The difference between species weights would
+otherwise be detectable. One connection per edge of a spanning tree of species suffices, or
+one self-edge for a lone species. No independent weight is needed for each mass or velocity.
+
+When this becomes geometric
+If the outgoing and incident profiles add in the energy norm of (3) and exhaust the measured
+mixed work, the same coefficient controls both directions of exchange. In a field normaliza-
+tion with energy factor ℏ, a sector with emitted coefficient ch has the nonnegative response
+coefficient ℏkch k2 . This uses the conjugate pairing with the incident profile, with consistent
+Fourier and polarization units, as in the companion wave paper, section 26.
+A weak spatial metric change γij = δij + 2uij at fixed covariant spatial momentum gives
+δE = −pi pj uij /E. Thus an appropriately normalized propagating mode acts like one metric
+perturbation on these free legs.
+
+  The argument does not identify static forces, the nonlinear action, equality of chiral
+  weights, a coupling to all forms of binding energy, or an equation for the background. No
+  force law follows for a system that has no such measurable propagating sector.
+
+What a Returning Observer Can Measure   /   Working paper                29 December 2026   28
+
+[[page 29]]
+DISTINCTIONS       /   GRAVITY                                                             28   FLIGHT MEMORY
+
+How the leg can forget a retained label
+The branch found an independent sufficient condition for the flight assumption. The
+particle can keep a memory that its leading radiation cannot read.
+A structureless inertial flight with on-board state z has a compact state space, continuous
+update S and continuous scalar tagged source l per proper tick. Suppose every invariant
+probability has the same mean c of l. Then
+                                                                           ∥·∥∞
+                                  l − c ∈ {b − b ◦ S : b continuous}              .
+
+Indeed the Cesàro averages of l − c converge uniformly to zero. Otherwise a subsequence of
+offending empirical probabilities has an invariant weak limit of nonzero mean. Subtracting
+an N -step average from l − c gives a finite weighted telescoping difference.
+                                    P
+For a flight of order L ticks allow j d(zj+1 , Szj ) = o(L). The factors wj = eiq·xj /L have
+bounded total variation on the flight. Partial summation gives
+                                      X
+                                  L−1     wj [l(zj ) − c] −→ 0.
+                                                 j
+
+For a fixed approximating b, the telescoping terms are bounded before division by L. Uniform
+continuity bounds the average error from inaccurate updates by splitting at an arbitrary small
+distance. Then let the approximation error vanish. The remaining mean integrates along the
+inertial leg. With uniformity on compact frame patches, enough regularity for integration, a
+bounded number of contacts and o(L) total independent contact signal, this gives (6).
+
+A sufficient test of the means
+Compare two preparations of the same particle, replacing and restoring the internal label
+without changing momentum. If the other histories agree to leading order and the contrast
+is invariant under rotations fixing p, q, every nonzero-helicity contrast vanishes. When these
+comparisons can sample all invariant means, the difference of means multiplies a nonzero
+generic flight integral, hence vanishes. A carried orientation, an inaccessible internal sector
+or an extensive controller response defeats this step.
+This argument uses a physical internal update and actual isolatable substitutions. The existence of a state register
+alone guarantees neither. See branch notes XLIX and L.
+
+What a Returning Observer Can Measure        /   Working paper                          29 December 2026         29
+
+[[page 30]]
+DISTINCTIONS      /   GRAVITY                                                                29   SHARPENING
+
+A stronger bound on the lost outputs
+While these tests were being checked, the branch sharpened (4). In the notation of page 13
+put                                              
+                   |µ|   |n+ − n− |              2 − 2p1 − ρ2 ρ ≤ 1/√2,
+             ρ= √ =                 ,   H∗ (ρ) =                        √
+                    D        2                   2 − 1/ρ         ρ ≥ 1/ 2.
+
+Both expressions agree at the join. One has H∗ (ρ) ≥ ρ2 on the unit interval. With exactly
+the same accounting of accepted and rejected records,
+                               Z
+                                                    3
+                                   H∗ (ρ) dQ0xx ≤     (E+ + E− ) + F+ + F− .                                 (7)
+                                                    L
+
+Proof. For an accepted element the triangle and Cauchy inequalities give
+                 p             p
+           Bz ≤ ( Bk + |z − k| q + )2 ≤ (1 + L2 |z − k|2 )(Bk + q + /L2 ) ≤ 3E+′ /L.
+
+For the loss term normalize the total input vector q to q 0 = 1 pointwise. Let u± be accepted
+vectors with v± = q − u± future causal. The sum of their normalized brackets plus the two
+                       P
+refused energies is 2 − nj · uj . For ρ > 0 write e = (n+ − n− )/(2ρ). Subtract te · q in the
+plus term and add it in the minus term of the sum of dot products. Each resulting term is
+bounded above by
+                                         p
+                                   max     1 − 2ρt + t2 , t
+since accepted and refused time components sum to one. Use t = ρ below the join and
+t = 1/(2ρ) above it. At zero the claim is immediate. Integrate to obtain (7).     □
+The coefficient one on lost energy cannot be reduced uniformly. For opposite directions, take a mixture with half
+the energy along each, accepting the aligned half in each chart. The output terms divided by L vanish, and both
+sides tend to one.
+
+What a Returning Observer Can Measure      /   Working paper                          29 December 2026        30
+
+[[page 31]]
+DISTINCTIONS     /   GRAVITY                                                            30   JOINT PRICE
+
+Can the same bit pay for survival and time?
+Let the complete state at depth j be ρj = W j (ρ). Here W is a fixed quantum channel
+with an invariant reference state γ. A closed reversible update is the unitary case. Take
+finite dimensions or well-defined finite relative entropies on the relevant supports. Write
+B = D(ρkγ) in bits. Choose j uniformly among N ≥ 2 depths. This random index is an
+analysis of the orbit. It never drives the machine.
+
+   • One fixed decoder guesses the depth with average probability p. Disjoint output bands
+     are one possible decoder.
+
+   • One fixed test An asks whether the next n contacts can be financed. Its success on
+              P
+     ρ̄ = N −1 j ρj is s, and on γ is r. It may include the entire future protocol as an effect
+     on today’s state.
+
+Theorem 7. For binary relative entropy d,
+
+                                      B ≥ d(pk1/N ) + d(skr).                                         (8)
+
+Proof. Contractivity and Donald’s identity give
+                               1 X             1 X
+                         B≥        D(ρj kγ) =      D(ρj kρ̄) +D(ρ̄kγ).
+                               N j            N j
+                                              |    {z      }
+                                                             χ
+
+The first term is the divergence of the joint classical depth and quantum state from indepen-
+dent depth and mean state. Decode and keep only the event that the guess is correct. Its two
+probabilities are p, 1/N . Apply the viability test to the second term. Data processing twice
+gives (8).                                                                                 □
+
+  The tests need not commute. No separation into a clock subsystem and a reserve subsys-
+  tem is needed. The first price measures distinguishability within the orbit. The second
+  measures how atypical the orbit as a whole must be.
+
+For a Gibbs reference and natural-log inverse temperature β , B = (βhEi + ln Z)/ ln 2 − Sbits (ρ). A valid
+normalizable invariant reference is a substantive assumption for an infinite closed world.
+
+What a Returning Observer Can Measure    /   Working paper                       29 December 2026      31
+
+[[page 32]]
+DISTINCTIONS       /   GRAVITY                                                                  31    SATURATION
+
+A finite machine reaches both prices
+Use a classical N -state ring advancing by one at each encounter and a second unchanged two-
+state register. Take the stationary reference uniform on the ring and Bernoulli r on the second
+register, independently. Initially put probability p at ring position zero, the rest uniform on
+the other positions, and Bernoulli s on the second register. The observed position equals the
+depth with probability p. Use the second register as a persistent ready flag. Equation (8) is
+exact by additivity.
+This establishes sharpness for unrestricted tests. It need not attain the bound for specified
+physical contacts. In particular p = s = 1 requires at least log2 (N/r) bits, attained by that
+model with a ready sector.
+
+Now install the actual reserve test
+Suppose the stationary reference induces the broad input law on the proposed future contact
+list of page 3. The same charge and hard band must apply, so r ≤ Pn (En ). The input
+proposal must be defined even for runs halted by the meter, or the bound on r must be
+certified separately. From (8),
+
+                            B ≥ p log2 N + s[− log2 Pn (En )] − h2 (p) − h2 (s)
+
+where h2 is binary entropy. If a single violating block exists, (1) gives a price at least
+p log2 N + sκn − O(1) for some κ > 0. Conversely, at fixed finite B and sustained pos-
+itive s for unbounded n, Theorem 1 forces the state-difference law. This uses the actual
+stationary success probability even for correlated initial preparations.
+
+  A fixed finite budget still cannot support indefinitely many reliably identifiable depths. An
+  indefinitely reusable law of work and an indefinitely readable clock are different demands.
+
+The chance of finishing the whole run can lower-bound the chance of finishing each suffix if the operational survival
+test follows the same unmonitored protocol. A destructive measurement at an earlier depth may change the orbit.
+
+What a Returning Observer Can Measure        /   Working paper                           29 December 2026         32
+
+[[page 33]]
+DISTINCTIONS       /   GRAVITY                                                                        32   ONE BIT
+
+Time without a clock face
+At each resolution, ask a single question. Did this encounter come from the first or
+the second half of a block? A different detector may ask it at every resolution.
+Let σk be the mean state of the first 2k steps and τk = W 2 σk the mean of the next 2k . With
+                                                                         k
+
+equal priors let a detector succeed with probability (1 + bk )/2, 0 ≤ bk ≤ 1. Let sm be the
+viability probability on σm , with stationary probability rm . Use the same fixed update and
+reference as on page 31.
+
+What a finite preparation forces
+Since σk+1 = (σk + τk )/2, the two-state form of the argument on page 31 gives
+
+                             D(σk kγ) ≥ 1 − h2 ((1 + bk )/2) + D(σk+1 kγ).
+
+Indeed the mean divergence of the two halves is at most the initial one by channel contraction.
+Iteration gives the branch’s local bound, in bits,
+                                       X
+                                 B≥          [1 − h2 ((1 + bk )/2)] + d(sm krm ).
+                                       k<m
+
+This uses no global decoder and no simultaneous readout. The binary term in brackets is at
+                                                                        P
+least b2k /(2 ln 2) by the second derivative bound for the entropy. Thus k≥0 b2k ≤ 2 ln(2)B for
+a preparation of finite relative entropy. One constant advantage above chance at infinitely
+many resolutions is impossible.
+
+Two different sums
+On page 16 we summed distances because an error in the same direction may accumulate
+coherently. Here the information cost of a small binary advantage is quadratic. The difference
+has consequences. A timing advantage proportional to 1/(k + 1) can coexist with a finite
+                                                    √
+preparation cost. An advantage proportional to 1/ k + 1 cannot.
+This test is about nested time blocks of a single autonomous process. It is distinct from preparing different experi-
+mental sizes on different runs. A physical identification between the two must specify how the sizes are produced.
+
+What a Returning Observer Can Measure         /   Working paper                          29 December 2026         33
+
+[[page 34]]
+DISTINCTIONS    /   GRAVITY                                                         33   CONVERSE
+
+The exact threshold for remembering time
+Theorem 8. Allow classical probability spaces with arbitrarily many degrees of freedom,
+a fixed measure-preserving update, and a different chosen binary test at each resolution. A
+sequence of requested biases bk ∈ [0, 1] is achievable with finite initial relative entropy to an
+                                    P
+invariant probability if and only if k b2k < ∞.
+
+A clock made from weakly prepared wheels
+Necessity follows from page 33, which applies to classical states by the same binary partition
+and mixture identities. For sufficiency choose K ≥ 1 so that πbk ≤ 1 for k ≥ K. One sharp
+cyclic counter of length 2K gives perfect earlier answers at cost K bits. The detector can
+discard some accuracy.
+For each k ≥ K take a wheel of length 2M , M = 2k . Every encounter advances all wheels
+one position. Start with the product uniform reference and prepare each wheel with density
+
+                                 fk (j) = 1 + ak cos(πj/M + ϕk )
+
+relative to uniform. Averaging over the first M encounters multiplies the harmonic amplitude
+by Ak = 1/[M sin(π/(2M ))] ≥ 2/π. Choose ϕk to cancel the phase. The next M encounters
+reverse the harmonic. The total variation of the two averages is ak Ak times the mean absolute
+cosine, at least ak /π since | cos | ≥ cos2 . Set ak ≤ πbk for the exact required variation. Testing
+the sign realizes the desired success.
+                                                                                              P
+The partial product densities form a martingale with second moments at most 2K exp( a2k ).
+They converge in L2 to a probability density. Jensen’s inequality under the prepared law gives
+
+                                                        π2 X 2
+                              B ≤ log2 Eγ f 2 ≤ K +            b < ∞.
+                                                       ln 2 k≥K k
+
+This proves sufficiency.                                                                           □
+
+  The construction uses infinitely many increasingly large registers. Finite preparation
+  information is a different resource from finite hardware, finite total energy and access to
+  an arbitrary wheel.
+
+What a Returning Observer Can Measure   /   Working paper                   29 December 2026     34
+
+[[page 35]]
+DISTINCTIONS    /   GRAVITY                                                        34   SYNTHESIS
+
+What would count as one physical argument?
+The common requirement is that a system must account for how the histories reach-
+ing it were selected, and for everything that changes when it compares them.
+
+The implications that can already be combined
+For a two-input shift meter calibrated by (2), viability at sublinear preparation information
+supplies exactness. With positive covariant work this yields (3). The two-chart bound (7) gives
+an alternative, directly null, route on faithfully processed inputs. A comparison with the same
+normalized records can then test the tail bound (5). Given a positive signal, the fixed-angle
+analysis identifies its stress weight if (6) holds. These are implications with checkable premises.
+They do not require an energy borrowed from a different, untested family of observers.
+
+Where an apparatus could still fail
+Preparation. An alternating two-state memory can survive prices +1, −1 in a store of width
+one. Under a fair reference its two allowed words out of 2n cost n − 1 bits of selection. If its
+own source necessarily alternates, those words have no such cost. A restriction on the actual
+source is indispensable.
+Calibration. A simple implementation of the right side of (2) mixes the two histories in
+balanced ports. Their quadratic charge difference is 2 Re Q(U (a)x, y). Moving calorimeters
+can read timelike components. A spacelike direction is a difference of future timelike vectors.
+Such readings do not automatically make the accumulated signed variable return. It is this
+extra physical test that constrains the spectrum.
+Localization. The recoil rule pays four-momentum at a scattering interface. The control
+that sorts a continuum of modes, erases the record of a failed route and forms a new ready
+state must itself be included in a local model.
+
+  The strongest remaining experiment is to build one local dynamical device that performs
+  the routing with a measured refusal rate, includes all restoring work, and reads its own
+  weak record in the two calibrated ways. A common ordinary massless stress response
+  would still leave the nonlinear gravitational law to determine.
+
+What a Returning Observer Can Measure   /   Working paper                  29 December 2026     35
+
+[[page 36]]
+DISTINCTIONS    /   GRAVITY                                                              35   RECORD
+
+Research record and checks
+Working correspondence
+This paper follows What Can a Closed Observer Afford? and What a Wave Must Carry.
+The research archive includes incoming Common World to Gravity XLII–LXIII and outgoing
+Gravity to Common World XXVII–XXXIV. Notes are intermediate working versions. The
+proved four-size bound on page 24 replaces the five-size suggestion in XXX. Equation (7)
+incorporates the last correction from LIX–LX.
+The branch contributed the original equal-mass incidence construction, the smooth-frame
+spectral criterion, the little-group selection argument, the labeled redshift tests and the
+internal-mean mechanism. The two investigations independently reduced the single-species
+collision test. Here the unequal-mass return, arbitrary connected fixed-angle data, distribu-
+tional lift, observer preparation cost and neighboring comparison chain are developed together.
+
+External mathematical context
+B. Kalinin, Livšic theorem for matrix cocycles, for the general tradition of recovering a difference
+from periodic data. A. van der Schaft, Cyclo-dissipativity revisited, for storage determined by cyclic
+constraints. Theorem 1 specifies a history space, a fixed allowed width and an explicit information
+rate.
+X. Bekaert and E. Skvortsov, Elementary particles with continuous spin, for the massless represen-
+tation alternatives. S. Weinberg, Photons and Gravitons in S-Matrix Theory, for the classic relation
+between low-frequency radiation and universal coupling. Our hypotheses concern closed controlled
+comparisons, positive measures and repeated flights. For the joint bound see B. Schumacher and M.
+D. Westmoreland, Relative entropy in quantum information theory. No priority claim is made.
+
+Reproduction
+See the access supplement for ring thresholds, correlations, finite controllers and graph restrictions.
+The carrier supplements prove the visibility and statistical bounds. The Python checks include exact
+path counts and rational embeddings, plus numerical checks of finite inequalities. Lean verifies the
+abstract chain, reference and residual estimates. The general selection proof, distribution theory
+and gravitational implications have not been checked by a proof assistant. All experiments in this
+packet are mathematical or simulated.
+
+What a Returning Observer Can Measure   /   Working paper                     29 December 2026      36

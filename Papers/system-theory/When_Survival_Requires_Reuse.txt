@@ -1,0 +1,499 @@
+When Survival Requires Reuse
+System Theory   /   Research draft
+Source paper   When_Survival_Requires_Reuse.pdf
+
+Can the material bearing evidence of one repair become the client of the next repair while the past remains readable?
+
+One passage of the local rule. Each pair of digits shows the evidence seen by two separate readers. The original third record carried a one on both sides. It leaves ready for a child. Together the first two records still specify the original triple exactly.
+
+A local answer
+
+Three successful offers create an immediate shortage of one record. Exactly then, four different histories agree about which successors qualify. A reversible change of representation releases the missing record in place. Its old labels travel with it. In the next encounter one of those labels is itself vulnerable to damage.
+
+A transition in physical time
+
+For the specified supply limit, survival on a tree requires a return reliability greater than one half. The same threshold separates bounded, square-root and linear growth of the mean recorded history under a static Hamiltonian. Every individual family is finite at the threshold.
+
+The construction supplies a seed, local machinery, fresh matter and a substrate. It identifies a necessity within this model. A preferred sign of time and a source of unlimited organized matter remain open.
+
+§ 1   OVERVIEW   /   What the result requires
+
+Can a local exchange release material on demand? Must surviving lines actually use it? How does that change the amount of history present at a physical time?
+
+The shared service
+
+A site must survive one contact. It restores an unknown disturbed client, preserves inherited labels, leaves two readings of the actual correction, and issues three possible offers. Either of two readers can subsequently establish the offers. Together they also reconstruct the original three exterior bits. Each successor performs the same service.
+
+The restriction that makes reuse necessary
+
+Every prospective successor has two of the three exterior records needed to start. It needs a third occupied record at its arrival port. Each parent has two fresh portable records and can offer one of its own used records. There is no extra store, cross-family loan or access to the private interior record for this purpose. A site cannot start on credit.
+
+One more fresh portable record per parent removes the shortage. This makes the resource assumption testable. The same input law then permits indefinite continuation without reuse.
+
+Which model proves which claim
+
+The tree gives an exact threshold and a time-independent Hamiltonian. Its single cursor can postpone some siblings forever. The parallel layout instead serves all reached sites on the forward passage, permits spatial mergers and uses a discrete reversible map. The last sections give separate results for a serial carrier and finite buffers.
+
+Pages 3–8 give the local mechanism and compulsory reuse. Pages 9–16 derive physical-time laws. Pages 17 onward examine competition, alternative deadlines and the limits of the construction.
+
+§ 2   CONTACT   /   An inherited record becomes the client
+
+Each record has four cells. Use XOR, denoted $⊕$. Write
+
+    [a,b;L,R]=(a,a⊕ L,b⊕ R,b).
+
+The endpoints carry arbitrary inherited bits $a,b$. Two readers using disjoint halves recover $L$ and $R$ respectively. A ready record has $L=R=0$. Call a record ordinary when $L=R$. On an ordinary record, either endpoint equals the XOR of the other three cells.
+
+The elementary write
+
+For port $w$ and physical cells $(a,l,r,b)$, compute $\delta=w⊕ a⊕ l$ and toggle $w,l,r$ by $\delta$. The same $\delta$ is obtained after this operation. Applying it twice is the identity. On a ready record it writes $w$ on both sides and leaves zero in the port.
+
+What is waiting at a site
+
+An arriving ready record $A$ joins two resident ready records $B,C$. They are the three exterior records. The first two physical cells of $A$ give the primary client $p=q=a_A$. The value that must be protected came in on the arrival record.
+
+There are also three private secondary client pairs, each initially equal, and one private interior ready record $I$. Four lanes have incident bit pairs $(x_i,y_i)$ preassigned independently and uniformly. Two additional ready records $P,Q$ are the portable reserve. Each nonroot site has an empty arrival slot. The root is supplied with one occupied arrival.
+
+The encounter
+
+First the primary pair is hit. A primary mismatch exposes the other three lanes to hits in the same encounter. Repair the primary, transferring its residual bit to $I$. Repair exposed secondaries, transferring their residuals to $A,B,C$ respectively. The primary use of $A$ finishes before its secondary write.
+
+§ 3   CONTACT   /   Disturbance, correction and witnesses
+
+For a lane with current client pair $p,q$, the hit is the sequence
+
+    h=p⊕ x⊕ y,\qquad u=x⊕ y⊕ h⊕ q .
+
+Keep $h,q,u,y$. First update $p$, then $x$. Both changes are reversible. On the intended inputs $u=0$ and $h⊕ q=x⊕ y$. For the primary lane denote this last bit by $D$.
+
+Use the write on $y$ and the designated record, leaving $w$ on the port. Tap the client before and after the correction as follows.
+
+    \begin{aligned} g&=u⊕ h,\qquad k=w⊕ h,\\ p'&=h⊕ g⊕ q,\qquad (x',y')=(g⊕ p',k⊕ p'). \end{aligned}
+
+Lemma 1. On ready inputs $p'=p$ and each tap reads the actual displacement $h⊕ p'$. Testing with a flip inserted just before the last taps changes both reports by that flip.
+
+Proof. The write gives $w=0$ and $u=0$. Thus $g=k=h$ and $p'=q=p$. Both taps compare the actual values. Each instruction has an inverse. □
+
+Unused secondary inputs pass through unchanged. On the valid sector the primary taps identify the branch. In reverse, undo secondary writes and corrections first so that the client pair in $A$ is restored before undoing primary repair. Undo the hits last.
+
+Exactly what leaves the site
+
+Before reorganization the exterior carries three ordinary parities
+
+    Z=(D y_1,D y_2,D y_3),\qquad \mathbb{P}(000)=9/16, \mathbb{P}(z)=1/16\ (z\ne000).
+
+A nonzero letter establishes $D=1$ within the specified sector. An all-zero letter is ambiguous even after a genuine contact.
+
+§ 4   CONTACT   /   A release exactly when needed
+
+Index the exterior bits by $A,B,C$. The full cyclic evidence test is
+
+    M=(z_A\lor z_B,\ z_B\lor z_C,\ z_C\lor z_A).
+
+Any unequal pair rules out a quiet parent. All-zero visible parities are compatible with quiet. For these reading neighborhoods this is the most permissive rule that never reports on quiet. The four words of weight at least two all give $M=111$. Each of the four remaining words has its own mask.
+
+Put $h=\one_{\{|Z|\ge2\}}$, $u=z_A⊕ z_B$ and $v=z_B⊕ z_C$. Write $L$ for the three left parities across the records, and $R$ for the three right parities.
+
+Theorem 2. A local permutation on the three records gives
+
+    (L,R)= \begin{cases} ((u,u,0),(v,v,0)),& h=1,\\ ((u,1-u,v),(u,1-u,v)),& h=0 . \end{cases}
+
+At $h=1$, $C$ is ready and neither reader needs it again.
+
+Proof. On each side change coordinates to $(h,u,v)$. This is bijective, since $z_B=h⊕(uv)$ and the two differences recover the other bits. When both leading bits are one, XOR the right $v$ into the left $v$, the left $u$ into the right $u$, then swap the last two right coordinates. On each side send $(h,x,y)$ to $(x,x\oplus1⊕ h,y)$. All these maps are permutations on arbitrary inputs. Endpoints stay fixed. □
+
+Each reader sees equality of the first two parities exactly in the high case. Either reader can reconstruct the mask. In the high case the left side keeps $u$ and the right keeps $v$. Their joint history remains exact even when the third record is rewritten.
+
+§ 5   CONTACT   /   Older obligations survive the move
+
+Delivering the material
+
+At a low word, give the active child ports $P,Q$ in increasing order, or keep both if none qualify. At a high word, send $C$ to port zero and $P,Q$ to ports one and two. Each delivery is a swap into a separate vacant slot. When the return link is absent, keep $C$ ready and omit only port zero on high words. The link is a fixed property of the site. The original offers remain readable.
+
+For $Z=011$, the reader pairs initially give $00,11,11$. After reorganization they give $10,10,00$. Both readers infer three offers. $C$ moves into the first child's $A$ slot. If the child's primary mismatch is one, the child's first action toggles the inherited endpoint of this very record. Its correction restores that endpoint and both taps record the movement.
+
+What happened to the old backup?
+
+The XOR of the four physical cells of a record is $L⊕ R$. In the new code the combined parity of $A,B$ is zero because $L_A⊕ L_B=R_A⊕ R_B$. Any missing endpoint in those two records is recoverable using the other seven cells. $C$ is ordinary until it enters its next transaction. Once it becomes the child's $A$, it is covered by the child's pair at the completed handoff.
+
+The old three-cell backup inside one record can fail. Reading seven other cells is optimal in the model without a free indication of the branch. A visible vacancy drops the sharp cost to four queries including that probe. A separate adjacent-pair implementation preserves the pair check after each of its five maps. See page 19 for the precise restrictions.
+
+The endpoint value is inherited. Its backup neighborhood changes. No material label needs to be reset, and the old history remains accessible without finding the transported record.
+
+§ 6   SURVIVAL   /   A supply threshold with a physical cause
+
+Choose return links independently once, with probability $p$. Keep them fixed through all forward and reverse motion. Count from a single activated root on a three-child tree. The variables of a site are independent of the event that it is reached.
+
+Theorem 3. The generating function of the number $K$ of funded children is
+
+    f_p(s)=\frac{9+(7-4p)s^2+4ps^3}{16},\qquad m=f_p'(1)=\frac78+\frac p4.
+
+The survival probability in the joint ensemble is
+
+    S(p)=\max\left(0, 1-\frac{18}{7+\sqrt{49+144p}}\right).
+
+Proof. Silence has mass $9/16$. Three one-hot words fund two ports. Four high words fund either two or three. Independence below each funded port gives extinction-by-depth recursion $q_{n+1}=f_p(q_n)$ with $q_0=0$. The least fixed point is the limit. Dividing $16(f_p(s)-s)$ by $s-1$ leaves $4ps^2+7s-9$. The positive root lies below one precisely for $p>1/2$. □
+
+An upper bound that permits other allocations
+
+If a family may use at most its two portable reserves and one possible return, it can fund no more children than $K$, even by choosing the recipients adaptively. At a quiet site it must fund zero. For causal choices independent of unobserved downstream packets and links, independent child supplies give domination by the stated tree. At $p=0$ expected size decays at least as fast as $(7/8)^n$. At $p=1$ the rule reaches $S=0.1384445013\ldots$.
+
+Here $p$ is availability of a physical return. The earlier access experiment varied the number of readable parities. Both readings are available throughout this study.
+
+§ 7   SURVIVAL   /   Every surviving line uses marked material
+
+A returned record might already have been blank. Count it only if the parent's raw write put a one into both of its evidence positions and the record then became the child's client.
+
+At full reliability a return edge is the first edge out of a high site. A marked return requires $Z\in\{011,101,111\}$. Its expected count per site is $w=3/16$. For all returns $w=4/16$. On any infinite line the child also has a nonzero output, hence its primary mismatch actually disturbed that inherited endpoint.
+
+Theorem 4. Almost surely, simultaneously on every infinite line, the lower limiting fraction of marked returns is at least $0.0194289$. For all returns it is at least $0.0486252$. The exact limiting lower bounds are sharp on the tree.
+
+Proof. Give each counted edge weight $s$ and the rest weight one. Independence by layer gives expected path polynomial $(m-w+ws)^n$ at depth $n$. Thus the chance of any path with at most $an$ counted edges is bounded for $0<s<1$ by
+
+    [s^{-a}(m-w+ws)]^n.
+
+The best exponent is negative when $a<w/m$ and $D(a\Vert w/m)>\ln m$, with binary relative entropy in nats. Summability, then a countable limit from below, give the stated lower bounds by solving equality.
+
+For sharpness take $a$ slightly above the root. The expected number of good depth-$n$ descendants with at most $an$ marked steps is $m^n$ times a binomial lower tail. One term and Stirling's formula show this exceeds one for some fixed $n$. Iterating such blocks is a supercritical branching process. On original survival the population tends to infinity, since each bounded positive size risks a fixed probability of extinction next step. Independent subtrees at that depth therefore eventually supply a surviving good line almost surely. Its finite prefix and partial last block have negligible cost. Take a countable limit in $a$. □
+
+§ 8   DYNAMICS   /   A cursor that has to perform the repair
+
+We can replace the externally ordered list of contacts by a static local Hamiltonian. A physical moving degree of freedom supplies the ordering.
+
+Give the tree one cursor with eight local states per occupied site. In a classical configuration exactly one site has it. There is no counter of depth, operating time or generation. Write the states in order as
+
+    I,\ H,\ W,\ P,\ O_0,\ O_1,\ O_2,\ O_3 .
+
+The symbol $I$ here denotes entry and $P$ denotes the packed stage. The interior record and reserve with the same letters remain physical data.
+
+The four service edges
+
+From entry, hit the client and the exposed lanes. From $H$, perform the repairs and raw writes. From $W$, reorganize the three records. From $P$, dispatch the funded records into the children's arrival slots. Reaching $O_0$ completes one service. Each move is reversible on its specified inputs.
+
+Where to go next
+
+At $O_j$, $j<3$, read the saved offer and link. If that port was skipped, move to $O_{j+1}$. Otherwise enter child $j$ in state $I$. At its $O_3$ ascend to the parent's $O_{j+1}$. At the root, $O_3$ is terminal.
+
+The parent needs no stack pointer. The incoming edge of the child fixes $j$. To reverse from $O_{j+1}$ the parent reads its still available records. They select either the preceding skip or a descent to the completed child. Entering the parent in reverse through $O_0$ occurs only after all of its children have been undone, so dispatch can be reversed exactly.
+
+This is depth-first order. A first infinite subtree can delay a sibling forever. All published offers remain recorded. Publication and completed service are different obligations.
+
+§ 9   DYNAMICS   /   A path inside the many-body dynamics
+
+Let $T_e$ be the local partial permutation for a directed move on a site and its immediate neighbors, including the stage change. Define one time-independent operator
+
+    \mathcal H=-J\sum_e(T_e+T_e^\dagger),\qquad J>0 .
+
+The sum uses the same local tables everywhere with static ports and link bits. Only the root termination differs. Each move connects disjoint local cursor states and has Hermitian edge norm $J$. Require the corresponding input pattern for each move, and include its exact output pattern for the adjoint. This is a bounded-degree, bounded-support construction. The contact within a star can involve several records at once.
+
+Proposition 5. The component of any prepared basis configuration is a path. A finite family of $N$ services gives exactly $8N$ vertices. An infinite family gives a half-line.
+
+Proof. There is a unique possible next move except at termination. There is a unique predecessor except at root entry. The only potentially competing predecessors at an $O_{j+1}$ are distinguished by the stable offer test. Each visited site-stage pair occurs once along the forward list. A completed finite subtree visits all eight cursor states at each of its sites. An infinite traversal cannot stop or revisit. Thus no other local edge leaves the listed path. □
+
+On the component, $\mathcal H$ is the adjacency hopping operator with amplitude $-J$. Its norm is at most $2J$, also on the infinite path. The path description follows by analyzing the local rules. It is unnecessary to write a global path into the initial state.
+
+A physical symmetry
+
+The Hamiltonian is real and symmetric. With $\hbar=1$, the states at opposite times from a real preparation are complex conjugates. Configuration probabilities are even. Energy is exactly conserved. A configuration snapshot samples a history position. No sequence of intermediate measurements is used.
+
+§ 10   DYNAMICS   /   The speed along the history
+
+Put $T=J|t|$. On an infinite history let $K_T$ be the measured position, starting at zero. Use $\mathrm J_j$ for a Bessel function of the first kind. Fourier transform on the line gives amplitudes $i^k\mathrm J_k(2T)$ at positive time. Subtract a source at $-2$ so the amplitude vanishes at $-1$. For $k\ge0$ this gives
+
+    \mathbb{P}(K_T=k)=[\mathrm J_k(2T)+\mathrm J_{k+2}(2T)]^2 =\frac{(k+1)^2}{T^2}\mathrm J_{k+1}(2T)^2 .
+
+Lemma 6. $K_T/T$ converges in distribution to $v=2\sin\theta$ for $\theta\in[0,\pi]$ of density $2\sin^2\theta/\pi$. In particular
+
+    \lim_{T\to\infty}\E K_T/T=\overline v=16/(3\pi).
+
+Proof. For the full-line law $\mathrm J_j(2T)^2$, the characteristic function at $s/T$ is $\mathrm J_0(4T\sin(s/(2T)))$. This follows by integrating the product of the Fourier multiplier $e^{2iT\cos u}$ with its conjugate shifted by $s/T$. The limit $\mathrm J_0(2s)$ gives $2\sin\theta$ for uniform angle on the circle. Restricting to positive indices and weighting by $(j/T)^2$ gives the displayed half-line law. The fourth moment of $j$ is $6T^4+2T^2$ by differentiation, giving uniform integrability for this change of weight and the mean. Integrate $4\sin^3\theta/\pi$. □
+
+A finite path bound
+
+For any path $\E K_T\le2T$. The commutator of position with unit hopping is the difference of two shifts of norm at most one. This bound also controls histories that have already reflected off their terminal point.
+
+§ 11   DYNAMICS   /   How many steps make one repair?
+
+Supercritical families have extinction probability $q=1-S$. Condition on survival. Follow the first infinite child at each level. At such a vertex let $j$ be its index starting at zero and $\ell$ the number of enabled children before it. Those $\ell$ subtrees must be finite.
+
+Let $b$ be an actual funded mask and $p_b$ its original probability. For each enabled $j$ the conditional probability of $(b,j)$ is
+
+    p_b q^{\ell(b,j)}.
+
+The factor $S$ for survival of the chosen child cancels the conditioning denominator. A failed subtree has generating function $f_p(qs)/q$ for its root offspring and mean total size $1/(1-f_p'(q))$. This follows by weighting every child by its extinction probability.
+
+Lemma 7. On almost every infinite family, completed services $V(k)$ satisfy
+
+    \frac{V(k)}{k}\longrightarrow \beta=\frac{1+B}{5+\E j+8B},\qquad B=\frac{\E\ell}{1-f_p'(q)} .
+
+Proof. Between successive infinite-child entries, count four service moves, $j$ earlier choices and one descent. A finite subtree of size $r$ adds $8r$ moves beyond its initial entry, including its ascent. Thus this segment contributes $1+\sum r$ services in $5+j+8\sum r$ moves. These segments are independent with the same distribution by the conditional child decomposition. The strong law gives the ratio and finite mean makes a single unfinished segment negligible. □
+
+Furthermore $\E\ell=(1-f_p'(q))q/(1-q)$. Sum $\ell q^\ell$ over the possible children by differentiating $(1-f_p(q))/(1-q)$. Hence
+
+    \beta=[8+(\E j-3)S]^{-1}.
+
+At full availability $B=6.223111\ldots$ and $\beta=0.1296715\ldots$.
+
+§ 12   DYNAMICS   /   The rate of completed service
+
+The random variable $V_T=V(K_T)$ counts how many services have been completed in the sampled configuration. It can decrease on reverse traversal. It does not count all microscopic crossings with multiplicity.
+
+Theorem 8. For the stated Hamiltonian, the joint input and position ensemble obeys
+
+    \lim_{T\to\infty}\E V_T/T= \begin{cases} 0,&p\le1/2,\\ S(p) \overline v \beta(p),&p>1/2 . \end{cases}
+
+On surviving families the factor $S$ drops out.
+
+Proof. An infinite component has the same half-line walk in every realization. Lemmas 6 and 7 give the conditional limit by cutting at a large fixed position and using convergence of $V(k)/k$. Finite components have bounded counts for each realization. The inequalities
+
+    5V(k)\le k+1,\qquad k\le8V(k)+3
+
+follow by counting visited states. Every committed vertex has visited at least five of its own states and at most eight. At most one new vertex is partially served. Together with $\E K_T\le2T$ these estimates allow dominated convergence over families. □
+
+Full reliability
+
+On a surviving family the mean completed count grows at $0.22013717\ldots$ per unit of $T$. Each marked return goes to the first child, served next. In order of first encounter the newly used packets can be drawn from an independent sequence. On survival, its almost sure frequencies remain valid. Therefore marked returns occur at $3/16$ of the service rate. Half of those children also experience an actual primary mismatch, by the strong law for adjacent independent packet pairs, splitting even and odd if needed.
+
+At $p=1$ the surviving-family rate of actual repairs of a client arriving on a previously marked record is $0.02063786\ldots$ per unit of $T$. This counts the prefix present at observation.
+
+§ 13   CRITICALITY   /   Every family ends, yet the mean grows
+
+At $p=1/2$ the offspring probabilities for $0,2,3$ are $(9,5,2)/16$. The mean is one and the variance is $\sigma^2=11/8$. Extinction is almost sure. The full-size law nevertheless gives substantial weight to very large finite families.
+
+Theorem 9. At this point,
+
+    \E V_T\sim c_* \sqrt T,\qquad c_*=0.47346850799\ldots .
+
+For $p<1/2$ one has $\sup_T\E V_T\le1/(1-m)$ by summing mean generation sizes.
+
+Proof, part one. The size and shape of a finite family
+
+For total size $N$, independent offspring counts $X_i$ give
+
+    \mathbb{P}(N=n)=n^{-1}\mathbb{P}\Big(\sum_{i=1}^n X_i=n-1\Big) \sim c n^{-3/2},\qquad c=(2\pi\sigma^2)^{-1/2}.
+
+For the equality, among the cyclic starts of increments $X_i-1$ summing to $-1$, exactly one keeps the running sum nonnegative before its last term. Use the first minimum of the prefix sums up to $n-1$. For the asymptotic use the lattice local limit theorem. Equivalently Fourier inversion uses $1-\sigma^2u^2/2+O(|u|^3)$ for the centered characteristic function at zero and modulus strictly below one away from zero by span one.
+
+Write $G=\E e^{-\lambda N}$ and $Z_h$ for generation size. Then $G=e^{-\lambda}f(G)$ and
+
+    \E[e^{-\lambda N} Z_h]=G(e^{-\lambda} f'(G))^h .
+
+Expand at one to get $1-G\sim\sqrt{2\lambda/\sigma^2}$. For $h\ge\epsilon n$, choosing small fixed $\lambda$ makes $e^{\lambda n}(e^{-\lambda} f'(G))^h$ exponentially small. Divide by $\mathbb{P}(N=n)$. Thus height divided by $n$ tends to zero in conditional probability.
+
+§ 14   CRITICALITY   /   Keeping all the reflections
+
+Proof, part two. The finite quantum walk
+
+Only ancestors of the current cursor can be partially traversed after commitment. Hence $|k-8V(k)|\le8(\mathrm{height}+2)$. Given $N=n$ the difference divided by $n$ therefore vanishes uniformly in position in probability as $n$ grows.
+
+Set $L=8n$, $r=k+1$ and $\theta_j=\pi j/(L+1)$, $1\le j\le L$. Path eigenvectors are normalized sines $\sqrt{2/(L+1)}\sin(r\theta_j)$ with energies $-2J\cos\theta_j$. Initial amplitudes in that basis are $\sqrt{2/(L+1)}\sin\theta_j$.
+
+For every fixed integer $l\ge1$, multiplication by $\cos(l\pi r/(L+1))$ shifts the sine index by $\pm l$ with coefficients $1/2$. Endpoint terms contribute $O(l/L)$. Along $n/T\to x>0$, the phase differences tend to $\pm l\pi(2\sin\theta)/(8x)$. A Riemann sum gives the limiting cosine moments of $g(v/(8x))$, where $g(y)=\mathrm{dist}(y,2\mathbb Z)$ and $v$ has the law from Lemma 6. Cosines determine a measure on $[0,1]$. In particular
+
+    \E[V_T/n\mid N=n]\longrightarrow \E g(v/(8x)).
+
+Proof, part three. Mixing the lengths
+
+Use $\E[V_T\mid N=n]\le\min(n,(2T+1)/5)$. This gives the integrable envelope proportional to $x^{-3/2}\min(x,1)$ in the size sum after scaling. Thus
+
+    c_*=c\int_0^\infty x^{-1/2}\E g(v/(8x)) \dd x =c \E\sqrt{v/8}\int_0^\infty g(y)y^{-3/2} \dd y.
+
+The first factor after $c$ is $\Gamma(7/4)/(\sqrt\pi \Gamma(9/4))$. The last integral is $4\sqrt2(1-2^{-3/2})\zeta(3/2)/\pi$, by expanding $g$ as the sum of $4(1-\cos(j\pi y))/(\pi j)^2$ over positive odd $j$ and integrating. □
+
+§ 15   EVIDENCE   /   An entropy law for the two archives
+
+Let $G$ denote the supplied hardware, including which return links exist. Observe the left and right exterior parity arrays $L_T,R_T$ at one time. Use zero for vacancies and unmarked positions. Exclude all extra readings such as inherited labels, cursor and raw receipts. These are classical readout entropies averaged over preparations. Each path position has a distinct cursor location and state, so tracing the cursor removes interference between positions within each preparation.
+
+Theorem 10. Let $a=H((9,1,1,1,2,2)/16)=1.9669171867\ldots$ bits. When $\E V_T\to\infty$,
+
+    H(L_T\mid G)+H(R_T\mid G)\sim 2a \E V_T .
+
+In the subcritical regime the sum is uniformly bounded.
+
+Proof. Record the symbols of one side in order of service. There are four low symbols and two equally likely high symbols conditional on high. Fresh packets in order of first encounter are independent even for a fixed wiring. Extend this sequence by unused independent samples if traversal ends. Its observed prefix ends at $V_T$, which can depend on the whole sequence.
+
+A particular observed string has probability at most the product of its one-symbol probabilities, since it could only occur as that prefix. Its entropy is therefore at least its expected product surprise. It is at most that expectation plus $H(V_T)$, by cross entropy at each given length. The entropy of a nonnegative count is at most $\log_2(e(1+\E V_T))$. The expected surprise differs from $a\E V_T$ by at most $\epsilon\E V_T+C_\epsilon$ for every $\epsilon>0$. Indeed deviations exceeding $\epsilon n$ have exponentially small probabilities at fixed $n$ for bounded independent summands. Sum the absolute deviations on those exceptional events over all $n$.
+
+Given the count and wiring, the archived symbols can be read in traversal order by following the masks. Conversely they reconstruct the side array up to one unfinished contact at the next site, costing only bounded extra bits. This proves the result on each side. □
+
+§ 16   EVIDENCE   /   The onset of the archive current
+
+Exact probabilities and asymptotic entropy rates on the tree. The horizontal coordinate is the probability that the reserve shortage can be covered on a high event. The rate averages over both extinct and surviving families.
+
+Let $\mathcal S(T)=H(L_T\mid G)+H(R_T\mid G)$. Combining the preceding results gives
+
+    \begin{array}{ll} p<1/2 &\mathcal S(T)=O(1),\\ p=1/2 &\mathcal S(T)\sim 2a c_*\sqrt T,\\ p>1/2 &\mathcal S(T)\sim 2a S(p) \overline v \beta(p) T. \end{array}
+
+At $p=1$ this last coefficient is $0.1198906062\ldots$ bits per unit of $T$. On surviving families alone it is $0.8659831564\ldots$. For the conditional statement, the probability of a given prefix increases by at most the inverse conditional survival probability. The mean logarithmic cost under the surviving wiring law is finite by boundedness of $-x\log x$. The same deviation argument applies.
+
+The slope at onset
+
+Implicit differentiation gives $S(p)\sim4(p-1/2)/11$ on approach from above, while $\beta\to1/8$. Thus the linear service coefficient opens with slope $\overline v/22$. These are long-time mean accumulation rates. No pointwise derivative or monotonicity at short times is required.
+
+Each archive contains information also present in the other. The sum counts capacity used in two places. Global fine-grained entropy remains constant. No heat conversion factor is assumed.
+
+§ 17   GEOMETRY   /   Serving every reached site in parallel
+
+The tree cursor makes the spectral problem tractable. Here is a second realization with no depth-first priority between subtrees. Use sites $(t,x)$ on layers with three targets in the next layer. Each parent has its own incoming slot at each destination. A child with several offers uses the lowest indexed occupied slot as its $A$ and preserves the others. Assign port zero the highest priority everywhere. Thus a returned $C$ always serves as a client even at a merger. The evidence in all parents is preserved.
+
+Give each site a waiting packet and a private vacant output rail. For each layer parity $i$ use an involution $S_i$. In a matching layer at a site with an arrival, perform the local transaction and dispatch, exchanging a waiting packet for receipts in vacant rail position zero. On the precise reverse pattern, swap back and perform the inverse. Use the identity off these pairs. Along its rail also swap $(1,2),(3,4),\ldots$. On nonmatching rails swap $(0,1),(2,3),\ldots$.
+
+Stars in a layer target distinct input ports. The two cases exchange occupancy patterns. The input selection is unchanged throughout and at inverse dispatch the earlier child material is available again. The rail swaps are disjoint from the current transaction. Hence
+
+    U=S_1 S_0,\qquad S_0 U S_0=U^{-1}.
+
+From prepared data the first passage visits every reached site at substep equal to its layer. Receipts move away one rail position each subsequent substep. A horizon $n$ needs only $n+3$ slots per rail.
+
+The cost of fairness here
+
+Every funded site is reached promptly, including siblings. Empty rails, layer wiring and a discrete update rule are now supplied. Finite rails eventually permit returns. The exact Hamiltonian coefficients on the preceding pages belong to the single-cursor construction only.
+
+§ 18   GEOMETRY   /   A spatial survival certificate
+
+At full reliability the activated sets of the parallel system obey the earlier offer law exactly. Use $x\in\mathbb Z^3$, with offsets $-v,0,v$ for the three ports. Repeat the sequence $e_1,e_2,e_3,3e_1,3e_2,3e_3$. This costs $O(n^4)$ possible sites and $O(n^5)$ slots including the rails. The layer dimension is additional to the three transverse coordinates.
+
+Proposition 11. From one active root, survival has probability at least $163/3160$. Every infinite path obeys the marked-return lower bound of Theorem 4.
+
+Proof. Path counting still gives the same first moment, even when paths merge. For the survival estimate count open paths of length $n$ and normalize by $m^n$. In a pair expansion of the second moment, paths at different sites move as independent uniform walks. At the same site the normalized weights of staying together and splitting are $1/m$ and $f=\E[K(K-1)]/m^2=40/27$.
+
+If $R$ bounds remeeting probability after any split, the second moments are bounded by $B=f(1-R)/(1-1/m-fR)$ whenever the denominator is positive. Indeed the recursion is bounded by $B/m+f[1+R(B-1)]$ using first return. Cauchy--Schwarz gives survival at least $1/B$.
+
+No return is possible through the first six steps including a split by balanced ternary uniqueness. Each period of six gives a uniform cube of side nine. For sums of $j$ uniforms of length nine let $C_j$ be the collision probability. At steps $6j+1$ through $6j+6$ the remainder after the split contains $j$ complete periods. Cauchy--Schwarz for translated distributions and contraction by convolution give $R\le6\sum_{j\ge1}C_j^3\le2/81$ by the estimate on page 23. Substitute to get the stated bound. The marked-edge estimate uses only path expectations and the port priority. □
+
+§ 19   LOCALITY   /   How much of the past must be nearby?
+
+A universal backup decoder is required to work on every ordinary array and on the new packed arrays with fixed occupied positions. It gets no mode bit. Its task is exact recovery of an absent endpoint from other raw cells. Queries may depend on earlier replies.
+
+Proposition 12. Seven other bit readings suffice and six cannot suffice when the code permits a record of odd parity.
+
+Proof. On an ordinary array all three remaining cells of the affected record must be inspected. Flipping an unqueried one together with the erased endpoint otherwise gives another ordinary completion. A six-read algorithm cannot also inspect a full second record on any ordinary execution.
+
+Suppose a query would complete a second record for the first time on some other input. The preceding transcript extends to an ordinary array, since every other record has an unread cell. The same next query on that ordinary array would be impossible within budget. Thus every transcript extends to an ordinary array. The algorithm can only output the XOR of the three remaining cells in the affected record. This fails on an odd record. The joint parity of the first two records gives the upper bound. □
+
+Sharper variants
+
+The supplementary proof removes the universal-input condition for label-independent three-record codes returning $C$ on all four high letters with arbitrary ordinary reuse. If vacancy reveals the high branch at cost one, three data reads plus this query suffice in our code.
+
+A second question concerns elementary gate count. On a line of three records, require each map to act on an adjacent pair, preserve endpoint labels and both backup checks, and use no scratch register. Five maps suffice for this code. Enumerating the two alternating four-map orders rules out four. The gate tables and proof of the finite reduction are in Locality.md. Charging five microscopic moves instead of one changes the cursor speed, with no change to the family tree.
+
+§ 20   SERIAL MACHINE   /   One line with no collection interval
+
+The branching system returns a record when the shortage occurs. A serial stream instead benefits from returning records as frequently as possible.
+
+Use the same source of triples but take every encounter in order. A head on a tape writes three consecutive ready records. The following code is printed in readback order, from the newest occupied cell toward the oldest.
+
+$Z$ | Left reader | Right reader | Available third position
+
+000 | 00 | 00 | yes
+
+001 | 01 | 01 | yes
+
+010 | 100 | 100 | no
+
+100 | 101 | 101 | no
+
+011 | 110 | 110 | no
+
+101 | 110 | 111 | no
+
+110 | 111 | 110 | no
+
+111 | 111 | 111 | no
+
+Physically reverse each codeword in the window. For a short code leave the third position ready. The eight distinct output pairs on the three-position window define a partial injection from duplicated raw words. Close each open chain into a cycle and fix the unused points to make a permutation.
+
+The head advances by the code length. Its inverse learns that length from the newest archived bit alone. Zero means two and one means three. Thus a short result places the next contact on the same third record. The preceding positions keep sufficient evidence for each reader. With $n\ge1$ contacts, expected distinct records touched are
+
+    3n-(n-1)\frac{10}{16}=\frac{19n}{8}+\frac58.
+
+The opening lab example uses $001$ followed by $101$. The released one is followed by a new one at the very same physical position. This serial code preserves endpoint labels but does not impose the branching code's seven-cell backup constraint.
+
+§ 21   DEADLINES   /   Can the third record always come back?
+
+Suppose a processor serving independent arrivals must normally keep two records and return the third, regardless of the offers. It may retain the third when necessary. Let each reader have $b$ bits of private carry, including phase. Each sees its own retained bits and a visible occupancy pattern distinguishing the two lengths. The readers must independently decode all masks. Together they retain all details.
+
+A surprising shortage
+
+Each side can use six symbols of probabilities $\pi=(9,1,1,1,2,2)/16$. Mean information fits inside two bits. The worst case does not. For $n$ masks, a mask word with $k$ high letters represents $4^k$ possible originals. If the two sets of reader configurations have sizes $A,B$ for this word, $AB\ge4^k$. Different mask words use disjoint sets on each side. Summing square roots and using Cauchy--Schwarz gives
+
+    6^n\le 4^n 2^b
+
+for any run guaranteed never to miss the deadline.
+
+Sharp orders under an additional read requirement
+
+Require either reader to recover any recent normal suffix from current carry and those frames alone. The written derivation in Overflow.md gives optimal guaranteed horizon $b/\log_2(3/2)+O(1)$, optimal mean time to a first shortfall $\Theta(2^{\lambda b})$, and least long-run mean shortfall fraction $\Theta(2^{-\lambda b})$, where
+
+    9^\theta+3+2^{1+\theta}=4^{1+\theta},\qquad \lambda=(1-\theta)/\theta=0.0566352\ldots
+
+using the root $0<\theta<1$. The proofs permit arbitrary splitting of the private details. The table uses a visible occupancy choice on shortfalls. It assumes an available decoder and does not bound physical lookup speed.
+
+Even a small positive average slack can coexist with a very expensive deadline. The branching gate avoids that deadline by making the need for a return depend on the evidence.
+
+§ 22   PROOF DETAIL   /   The spatial collision bound
+
+For completeness this page supplies the walk estimate used on page 18, adapted from the earlier spatial construction in When a Record Becomes a Successor. The probability $C_j$ that two sums of $j$ independent uniforms on $0,\ldots,8$ coincide satisfies
+
+    C_j=\frac1{2\pi}\int_{-\pi}^\pi \left|\frac{\sin(9u/2)}{9\sin(u/2)}\right|^{2j}\dd u \ \le\ \frac1{9\sqrt j}.
+
+The integral follows from orthogonality of integer Fourier modes. For $j=1,2,3$ the numerators over $9^{2j}$ are respectively $9,489,32661$ by direct convolution.
+
+For $|u|\le 2\pi/9$ integrate $\cot x-1/x\le-x/3$ from $|u|/2$ to $9|u|/2$. For the inequality, the derivative of $(1-x^2/3)\sin x-x\cos x$ is $x(\sin x-x\cos x)/3\ge0$ on $[0,\pi]$. The integrand is thus bounded by $\exp(-80j u^2/12)$ on that interval.
+
+On the complement the absolute ratio is at most $1/3$, since $9\sin(\pi/9)>3$. Leave two powers under the integral, whose full mean is $C_1=1/9$. Gaussian integration and the complementary bound give
+
+    9\sqrt j C_j\le \sqrt{3/\pi} \frac{9}{\sqrt{80}}+\frac{\sqrt j}{3^{2j-2}}<1 (j\ge4).
+
+Hence $6\sum C_j^3\le18/729=2/81$. Only times after the first six steps from a shared start count in this sum. In any cyclic rotation of the six directions, distinct first choices cannot cancel through that first period, since the base-three digits in each coordinate specify the path choices uniquely.
+
+Why the graph matters
+
+On the simple row with offsets $-1,0,1$ the expected number of distinct sites at depth three is only $8058249/8388608$. Subadditivity over roots makes this a contraction. The same complete return rule then dies out almost surely.
+
+§ 23   EXPERIMENT   /   Finite checks on the physical claims
+
+Left, Born probabilities for the semi-infinite path. Right, a finite-size check of the critical coefficient using mean history position divided by eight as a proxy for completed services. The proof that these have the same leading term uses the height bound.
+
+How the measurements were obtained
+
+For the critical proxy, expand $G(z)=z(9+5G(z)^2+2G(z)^3)/16$ for total-size probabilities. For each size through $\lfloor T+32\rfloor$ propagate the actual reflecting path of length $8n$ by the discrete sine transform. Replace the much longer tail by the half-line mean. The first omitted length was checked numerically against that mean. At $T=1024$ the scaled proxy is $0.46414$ compared with the limit $0.47347$. This numerical tail replacement is separate from the analytical proof.
+
+Reversals and rates
+
+The cursor replay reverses 256 finite trees, including 32 deliberately forced examples of marked material being hit again. The parallel test reverses 96 overlapping regions and includes 55 actual mergers. A finite microscopic path is assembled from forward and inverse contacts before checking both signs of time by diagonalization.
+
+In 800 separate exploratory full-return trees, 109 reached 10,000 services. Their observed services per cursor step were $0.129782$ against the predicted $0.129671$. The fraction of marked returns followed by an actual hit, divided by all services, was $0.09437$ against $3/32$. The sampling cutoff is not proof of infinite survival.
+
+§ 24   INTERPRETATION   /   Where the direction comes from
+
+On every infinite path, matter used to distinguish an earlier history becomes part of a later obligation. This is a directed relationship inside a particular prepared history.
+
+What became internal
+
+The customer of one repair physically includes matter transferred by another. The same hit generates the need for correction, its evidence, and the condition that makes the next record available. In the branching gate no collector waits for a favorable batch. The stored representation can change while earlier answers and the successful offers remain readable.
+
+The probability law of the time-independent dynamics is even in time. From the specified root preparation the mean archive grows in both temporal directions. Returning along a configuration path reconstructs the inputs while taking apart the later records. Reversibility is required by the proof, including at the finite terminal boundary.
+
+What remains supplied
+
+The record alphabet, topology, child ports, correlation in ready records, independent incident data, physical cursor and initial condition are all inputs. Each site services one episode. Sustained activity requires an unbounded supply of sites. High demand releases one of three exterior records while other material stays occupied. The model does not produce an indefinitely self-sufficient organism.
+
+Agreement of two calibrated readers cannot authenticate the initial condition against arbitrary planted evidence. The entropy here is the uncertainty in their separate accessible archives. A thermodynamic heat current requires a specification of reservoirs, energies and boundary conditions beyond the information accounting.
+
+The remaining challenge. Can a single static finite-range Hamiltonian serve every outstanding obligation in a region of polynomial volume, while retaining the local return and both independent records? The present Hamiltonian and the parallel map establish different portions of that target.
+
+§ 25   DOCUMENTATION   /   Methods and proof status
+
+Relation to prior work
+
+The record and collision coordinates extend the project notes When Repair Falls Behind and When a Record Becomes a Successor. The branch and flow calculations use established probability and quantum-walk methods. Their application here is a research argument. No literature priority or external peer review is claimed.
+
+Random trees. For total progeny and local limits see S. Janson, Simply generated trees, conditioned Galton--Watson trees, random allocations and condensation, especially Sections 15 and 18. For the broader setting of path minima see Minima in branching random walks. The path estimate on page 8 is proved by a direct first-moment and block argument.
+
+Quantum propagation. See N. Konno, Limit Theorem for Continuous-Time Quantum Walk on the Line, for the full-line limit. The boundary image and finite reflecting calculation are given here. For a physical cursor implementing a sequence by a fixed Hamiltonian see the Feynman cursor example. The present sequence depends on a tree generated by the same local service.
+
+Included materials
+
+Locality.md gives the adaptive backup converse, the gate tables and a correction to the earlier block cost. Pairwise checks eliminate the extra global parity record for that earlier task. Overflow.md derives the finite-carry orders in the distinct serial deadline problem.
+
+Record_Return.lean verifies finite identities, readback through arbitrary replacement, offer counts, threshold arithmetic and two rational exponential bounds. Some integer checks use native computation. The branching-process, Hamiltonian and limiting arguments are written proofs. The two labs illustrate different service rules. The source archive includes replay instructions and checksums.

@@ -1,0 +1,2555 @@
+[[page 1]]
+DISTINCTIONS                 /   FINITE SYSTEMS                                                    SYNTHESIS
+
+RESEARCH SERIES                   /    OBSERVERS AND GRAVITY
+
+The Cost of
+Returning Ready
+A machine can remember the answer, forget the route and replace every
+working part. What must survive if it is to keep even one bit?
+
+The experiment
+Turn one control and watch the other. Reverse their roles. Four separable mixtures suffice to
+test whether the two responses agree. If they disagree, there is a direct price in the accuracy
+with which the machine returns the controls.
+
+                                                     Exact equality      Near equality
+                    24
+    Internal bits
+
+                    18
+
+                    12
+
+                    6
+
+                    0
+                         0            4              8           12            16          20           24
+                                                         Completed handovers
+
+Both mechanisms give the same response difference. Each must leave enough room for the next use on every
+possible internal state. The more economical one pays a second-order penalty in return accuracy. The capacity
+counts the support of the whole internal register, including waste.
+
+The physical consequence
+For a regular, calibrated return the leading response is reciprocal. A separate finite apparatus
+tests whether the live dynamics and the contact share an invariant sector. One perfect bit
+survives precisely when they do. Even losing only the last sites of the apparatus suffices for
+this test.
+
+Working paper · 29 December 2026. The packet includes three technical supplements, an offline laboratory
+and reproducible calculations. None of the continuum applications has been machine verified.
+
+The Cost of Returning Ready                /   Working paper                             29 December 2026    1
+
+[[page 2]]
+DISTINCTIONS   /   FINITE SYSTEMS                                                 01   THE PROBLEM
+
+Which distinctions does a world have to keep?
+The last paper built an energy meter and a phase comparison. The observer still received
+a supply of prepared cells, interaction rules and a place to put the used equipment. Here
+the equipment, programs, retained records and inaccessible material all come from a common
+finite inventory. We ask what one can recover, how often, and with what operational promises.
+
+A short answer
+There is no universal storage cost per event. A reversible machine can repeatedly undo a
+computation. A summary can replace a history. Even a joint phase experiment on a long
+signal train can sometimes return almost all accessible cells. The price changes when an
+alternative must remain available to a later question or when the apparatus must work on
+every branch in its remaining support.
+
+    Experiment                              Main result                                     §§
+
+    Manufacture a record                    Clean space and a leakage threshold             2–5
+    Allow correlated histories              Two simultaneous storage rates                 6–10
+    Make a record available                 A sharp cost of actual reports                11–13
+    Return two controls                     Four separable mixtures                       14–17
+    Reuse the stock                         Sharp growth under calibration                18–21
+    Follow classical recoil                 Area balance and minimum noise                22–26
+    Test the gravity proposal               Which constraints can be forced             27–32G
+    Test a clock and one bit                Sharp flag cost and finite survival          32H–Y
+    Read the evidence                       Numerical checks and sources                  33–35
+
+  The models answer different questions. A dimension that is sufficient with a small prob-
+  ability of failure need not be sufficient on every history. A classical canonical pair can
+  hold continuous data. Its rank is never converted into a qubit count here.
+
+The prior paper is How an Observer Builds a Standard. Go to §§32N--W for the autonomous one-bit
+theorem and strict front, §§32H--I for the sharp clock bound and §§27--28 for the gravity tests.
+
+The Cost of Returning Ready   /   Working paper                               29 December 2026    2
+
+[[page 3]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                          02 BOUNDARY
+
+Close the inventory before counting it
+A closed experiment has an initial state, a fixed evolution including its controls and a chosen
+set of records that can enter future service. Each finite horizon is a separate construction. A
+prepared program, repeating interactions and ordered blank cells are positive resources. A
+declaration that the whole machine is unitary does not make its used parts blank again.
+
+The source of the alternatives
+A deterministic reversible machine on K configurations has at most K distinct histories at
+any fixed horizon, conditional on a fixed program. Its only initial randomness is in the initial
+configuration. An arbitrarily long stream of fresh fair signs cannot be demanded from that
+machine at fixed K.
+The quantum statement needs a qualification. Suppose a closed D-dimensional system starts
+in a state of rank r. A proposed family of histories has class operators Ch and positive
+             √
+weights kCh ρk22 . Under exact medium decoherence those matrices are mutually orthogonal
+in Hilbert–Schmidt space. They have only r input columns in the eigenbasis of ρ. At most
+Dr histories can occur. For pure input there are at most D. Coherent paths that can still
+interfere need not satisfy this bound.
+
+A reversible escape
+Let a compensated machine move by either I or R and let the choices be retained somewhere.
+Over N visits, the endpoint depends only on the count of R moves. A counter with N + 1
+labels gives exact repair by the appropriate inverse if that inverse is available. For a free orbit
+and arbitrary starting point these labels are necessary. Two counts a, b sharing a label yield
+the same endpoint from z and Ra−b z.
+
+  Retiring every control bit, restoring the initial word and being ready to answer a question
+  about any past bit are three separate services. Only a specified service has a minimum
+  cost.
+
+We use base-two logarithms for inventory bits and natural logarithms for entropy unless a subscript indicates
+otherwise. A sign contrast is the maximum absolute difference of yes probabilities.
+
+The Cost of Returning Ready    /   Working paper                                     29 December 2026      3
+
+[[page 4]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                           03   FORMATION
+
+An instrument that moves through its own parts
+Consider a line of identical cells. Each has a signal track, a possible partner and private work
+tracks. A finite moving program prepares a real two-path superposition. One path encounters
+an unknown repeated phase. The partner can retain information about which path was taken.
+The state of a fresh pair is
+
+                          2−1/2 (|0i|e0 i + eiθ |1i|e1 i),    he0 |e1 i = ν ∈ [0, 1].
+
+A constant overlap phase has been absorbed into the unknown phase. The partner is inside
+the inventory and beyond the reach of the forward repair. This is an explicit access restriction.
+Returning to the partner could change the price.
+
+What the machine actually does
+For N identical pure signals, the amplitudes of strings of weight k are identical. Their nor-
+malized uniform combination is one vector. A reversible change of basis collects the whole
+phase-bearing state in N + 1 levels. Varying θ spans all those levels by the discrete Fourier
+identity, so no smaller exact subspace suffices. The other accessible cells can be handed on
+blank.
+With marks present, the machine can instead move a register of total weight, total spin and an
+index for lower-spin branches. A local addition step rotates the next signal into this register.
+Its old cell is cleared by recomputing the branch bit from the updated index. A swap moves
+the work to the next cells. A final count or a comparison can steer another local operation.
+
+What has been built in
+The factory supplement supplies the rotations, finite steering and a static hopping implemen-
+tation running a local program. Its work cells can all be replaced while the register moves.
+Ordered track length, time for head motion, a repeated phase encounter and partner capacity
+are paid separately. The program does not emerge spontaneously from a stationary state.
+
+The supplement is A finite observer assembled during its first experiment. It distinguishes the optimal
+subspace, an explicit algorithm and the slower finite-alphabet realization. Its completion estimate uses a first
+passage within the finite line.
+
+The Cost of Returning Ready     /   Working paper                                       29 December 2026      4
+
+[[page 5]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                 04   INDEPENDENT MARKS
+
+A discontinuity in exact repair
+Let ρθ be the accessible one-cell state and q = (1 − ν)/2 its smaller eigenvalue. A successful
+coherent repair puts the accessible state in a fixed D-dimensional subspace after reversible
+processing, while all other accessible levels are returned to their prescribed blanks. Count any
+scratch that remains correlated with the result in D.
+Theorem 1. Let τN be the uniform average of ρ⊗N    θ   over the common phase. The optimum
+worst-phase clean probability is the sum of its largest D eigenvalues.
+Indeed a fixed success subspace projects onto at most D dimensions before the unitary. Its
+mean success is at most this eigenvalue sum by the spectral variational principle. The twirl
+deletes only elements between unequal weights. Choose the leading eigenvectors within indi-
+vidual weight sectors. The projector commutes with phase and attains the same probability
+at every θ. □
+                                           ( )
+For q = 0 the nonzero eigenvalues are 2−N Nk . For any q > 0 each input is full rank. Thus
+at zero failure tolerance the required D jumps from N + 1 to 2N .
+
+A more useful finite law
+Let Dq be the fewest most probable length-N Bernoulli(q) strings with combined mass at
+least 1 − ϵ. For 0 < ϵ < 1 the required dimension obeys
+
+                                         Dq ≤ Dϵ ≤ (N + 1)Dq .
+
+At a single phase the input spectrum gives the lower bound. Project a leading subspace at
+that phase onto each weight sector and take the span. It contains every phase rotation of
+that subspace, proving the upper bound.
+
+  Keeping a small failure allowance changes
+                                         √ the physical conclusion. With no marks at all,
+  fixed positive tolerance allows Dϵ = Θ( N ) by binomial concentration and the maximum
+  point mass.
+
+A compression channel that is allowed to discard its environment need not satisfy this price. Here the retired
+accessible cells have to be clean on the success sector.
+
+The Cost of Returning Ready    /   Working paper                                        29 December 2026    5
+
+[[page 6]]
+DISTINCTIONS                   /   FINITE SYSTEMS                                                    05 CROSSOVER
+
+How weak must a hidden mark be?
+Corollary. For a fixed 0 < ϵ < 1, a sequence of independent mark strengths permits
+     Dϵ = O(log N ) exactly when N q = O(1). In terms of the best one-pair path contrast
+log2 √
+d = 1 − ν 2 this means N d2 = O(1).
+If N q is bounded, retain all eigenwords of weight at most a sufficiently large constant K.
+Markov’s inequality and §4 suffice. Conversely along any subsequence with N q → ∞, the
+probability of every fixed lower weight range goes to zero by concentration. Most probable
+words come in increasing weight, so any fixed polynomial number eventually carries too little
+probability. Finally d2 = 4q(1 − q).
+
+The transition has discrete steps
+When N q → λ and 1 − ϵ lies strictly between the Poisson(λ) probabilities of the events j < K
+and j ≤ K, the sharper result is
+
+                                                 log2 Dϵ = (K + 12 ) log2 N + O(1).
+
+The factory supplement proves this by resolving the twirled spectrum by spin and weight.
+A lower-spin branch list with at most K entries and a weight counter suffice for logarithmic
+retained space. This algorithm operates on one fresh signal at a time.
+
+                                                 N = 64 · 95% success         One expected event
+
+                      40
+      Retained bits
+
+                      30
+                      20
+                      10
+                      0
+                           0            1            2             3             4          5            6
+                                                    Expected smaller-eigenvalue count Nq
+
+The solid curve is the finite N = 64 optimum at 95 percent success. Physical space for the line and its partners
+is additional. A constant number of expected marks still changes the power of N in the dimension.
+
+The Cost of Returning Ready                  /   Working paper                                  29 December 2026   6
+
+[[page 7]]
+DISTINCTIONS    /   FINITE SYSTEMS                                              06 CORRELATED RECORDS
+
+One stock, two places to keep evidence
+We now give the observer the freedom to correlate all marks. Use the pure state
+                                           ∑
+                           |Ψθ i = 2−N/2          eiθk(x) |xi|ex i,
+                                                 x∈{−1,1}N
+
+where k counts positive signs and the unit vectors ex are arbitrary. They need not be or-
+thogonal or split into cells. There is a common physical supply, partitioned into an accessible
+train and a hidden record of dimension BN . Write AN for the number of accessible states left
+occupied on successful repair. The repair sees the train only and succeeds with probability at
+least 1 − ϵ for every phase.
+
+Which record can be read?
+A second observer may later ask for any one sign xj using the tag alone. The sign is defined
+by the train’s occupation basis before repair. Concretely it may be scored in a separate
+experiment measuring that basis. The decoder knows the index. It gets no prefix, ∑ external
+                                                                        ¯     −1
+random seed or side information. Let dj be its optimal contrast and put d = N     j dj . Each
+test is a Hermitian contraction Oj with outcomes coded ±1, so
+
+                                         dj = Ex xj hex |Oj |ex i.
+
+Different questions may be incompatible.
+
+The two capacities
+Use nats per sign. Suppose lim sup N −1 ln AN ≤ A and lim sup N −1 ln BN ≤ B. Define
+
+                I(t) = ln 2 − h((1 + t)/2),         h(p) = −p ln p − (1 − p) ln(1 − p).
+
+Write v = I −1 on [0, ln 2], extended by one above that interval. We may take 0 ≤ A ≤ B
+since the tag bounds Schmidt rank and the phase span costs at most a factor N + 1.
+
+The capacities count support at the comparison. The construction also needs the initial train of N cells. An
+inaccessible register has not disappeared from the world simply because a repair cannot reach it.
+
+The Cost of Returning Ready    /   Working paper                                    29 December 2026      7
+
+[[page 8]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                        07 RATE THEOREM
+
+What survives optimal compression
+Theorem 2. In the model of §6 the sharp asymptotic boundary is
+
+                                    lim sup d¯ ≤ (1 − ϵ)v(A) + ϵv(B).                                       (1)
+
+The right side can be approached for every index simultaneously. An orthogonal description of
+reconstruction words attains the asymptotic bound. The converse allows arbitrary quantum
+tests.
+
+Proof of the upper bound
+           ∑
+Set Sx =       j xj Oj . For every fixed rank-D projection P and u > 0,
+
+                                       E Tr(P euSx ) ≤ D(cosh u)N .
+
+Expand the series. All words containing an odd count of any index average to zero. Each
+surviving product is a contraction, so its projected trace has absolute value at most D. The
+same count with scalar unit factors gives the displayed bound. No commutation of the tests
+was used.
+Let Πt (x) project onto eigenvalues of Sx /N greater than t. The exponential bound and
+minimization in u give
+
+                                E Tr(P Πt ) ≤ De−N I(t)          (0 < t < 1).
+
+At phase zero, successful repair implies that the largest AN eigenvalues of the tag state
+E|ex ihex | have mass at least 1 − ϵ, by the common nonzero Schmidt spectrum. Take their
+projector P , of rank at most AN . The triangle inequality in mean square gives
+                               √              √              √
+                                 EkΠt ex k2 ≤ AN e−N I(t) + ϵ.
+                                          √
+Using the entire tag space instead gives BN e−N I(t) . The two tail bounds are the source of
+the two terms in (1).
+
+The tail threshold I(t) is the usual fair binary rate at Hamming distortion (1 − t)/2. The simultaneous success-
+space condition is the extra restriction imposed by physical repair.
+
+The Cost of Returning Ready     /   Working paper                                       29 December 2026      8
+
+[[page 9]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                       08   ACHIEVABILITY
+
+One code for success, another for failure
+For 0 ≤ a ≤ b ≤ 1, the scalar upper step function a + (b − a)1y>a + (1 − b)1y>b dominates
+y ∈ [−1, 1]. Apply it to Sx /N in the state ex . With a > v(A) and b > v(B) the resulting
+bound is                          √    √
+                 d¯ ≤ a + (b − a)( ϵ + AN e−N I(a) )2 + (1 − b)BN e−N I(b) .
+Use endpoint one directly when necessary. Take the upper limit and then approach both
+thresholds. This proves the converse.
+
+Construct the records
+For rate R and t < v(R), an independent uniform reconstruction word has probability
+exp[−N I(t) + o(N )] to agree with a fixed input to contrast at least t, by the largest bi-
+nomial term. With deN R e independent words, failure for any one input tends to zero faster
+than exponentially. A union bound over inputs gives a deterministic covering. Rate zero may
+use a constant answer with zero expected contrast.
+Choose two such codebooks with rates approaching√     A and
+                                                          √ B. The tag is a coherent sum of
+their orthogonal word labels with amplitudes 1 − ϵ and ϵ, respectively. Include a coherent
+uniform cyclic shift of positions in each label and undo the shift in the answer. This costs at
+most a factor N and equalizes every index’s expected contrast. Measure the indicated word
+bit. The achieved contrasts are at least the weighted cover contrasts.
+For each low-rate label, collect its train vector and project onto each of the N + 1 possible
+weights. The span of these vectors contains the whole first branch for every phase. Projecting
+onto it succeeds with probability at least 1−ϵ. Rotating the span into the clean sector achieves
+the required rate. □
+
+The arbitrary decoder in this theorem is a space optimum. It does not guarantee a short local circuit or a free
+description of the codebook. Section 9 gives a way to charge the descriptions with vanishing asymptotic rate.
+
+The Cost of Returning Ready    /   Working paper                                       29 December 2026      9
+
+[[page 10]]
+DISTINCTIONS   /   FINITE SYSTEMS                                               09   JOINT PRICE
+
+Can a world move the cost into its blind spot?
+Suppose the occupied tag and successful train support share a budget A + B ≤ C in nats per
+sign. For 0 ≤ ϵ ≤ 1/2, monotonicity and concavity of v give
+
+                       (1 − ϵ)v(A) + ϵv(B) ≤ v((1 − ϵ)A + ϵB) ≤ v(C/2).
+
+Equal allocation attains it. Thus sustaining contrast d requires, sharply,
+
+                                  Cmin = 2I(d) = d2 + 16 d4 + O(d6 ).                        (2)
+
+This is a price in the two occupied supports. For the straightforward construction reserving
+the entire train and separately provisioning the tag, peak space includes the full train even
+when the successful support is tiny. A failure may occupy those cells again.
+
+Paying for the codebooks
+Fix a large block length l before increasing N . Reuse the same finite covering tables and
+finite block unitaries across blocks. Make one common branch choice for the whole train,
+rather than allowing independent failures in different blocks. This can be implemented with
+a branch flag that travels with the builder. Each tag block stores its own shift. The first
+branch’s success span is contained in a tensor product of the block success spans. The rate
+overhead per sign is O(log l/l) plus integer rounding. The last incomplete block can be kept
+whole.
+For fixed l the fixed tables and reversible work tape are a constant in N . One may process
+an entire block before moving on. With exact programmed block gates this is a direct imple-
+mentation. With approximate gates, total error must be budgeted over all blocks. A positive
+tolerance can be approached from below, using growing steering precision. The zero-error
+claim concerns abstract exact subspaces.
+
+  One branch of small weight can carry substantial evidence. Counting only the success-
+  ful repair space misses that possibility. Charging the hidden partner as well restores a
+  quadratic price for weak evidence.
+
+The Cost of Returning Ready   /   Working paper                           29 December 2026   10
+
+[[page 11]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                   10   SIDE INFORMATION
+
+What if the earlier signs are supplied?
+Allow the tag test for j to know the true prefix x<j . Write dj for its contrast averaged over
+prefixes. For any integer k ≥ 1,
+                          ∑                   √
+                             (dj − ϵ)2+ ≤ (1 + ϵ)2 [(2k − 1)!! AN ]1/k .                   (3)
+                               j
+
+Here the earlier tail proof cannot simply commute a future test past an earlier sign.
+
+Proof
+                                 ∑
+Use nonnegative weights wj , S = j wj xj Oj (x<j ) and
+                                                     ∑ the successful Schmidt projection P
+of §7. Expanding each ex = P ex + (I − P )ex bounds j wj dj by
+                                       ∑               √
+                                   ϵ       wj + (1 +       ϵ)(EkSP k2op )1/2 .
+                                       j
+
+The tail against itself contributes the first term. The two remaining terms follow by Cauchy–
+Schwarz with SP acting on the projected component.
+For the rectangular partial sum M = SP , append xj wj Oj P . Expand Tr(M † M )k after this
+update. Odd new signs vanish conditionally. Terms with 2l old factors are bounded in absolute
+trace by wj2k−2l Tr |M |2l by Schatten Hölder on the old factors and contraction bounds on the
+rest. For l = 0 use rank at most AN . Induct over the steps and moments, comparing with
+the scalar even-power recursion. This gives
+                                        ∑                              ∑
+                   E Tr |SP |2k ≤ AN E(    wj xj )2k ≤ AN (2k − 1)!! (   wj2 )k .
+                                              j                                  j
+
+The last inequality follows by Gaussian pair counting. Take wj = (dj − ϵ)+ to obtain (3). □
+
+                                                                                               √
+With k of order 1 + ln AN , polynomial successful space forces average contrast at most ϵ + O( log N/N ).
+A common failure branch carrying the full word makes the ϵ term necessary. This is a different conclusion from
+independent hidden marks.
+
+The Cost of Returning Ready    /   Working paper                                     29 December 2026      11
+
+[[page 12]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                              11   READINESS
+
+How many visits can one qubit serve?
+Consider a new task. In round j a fresh fair sign, independent of the retained observer, chooses
+one of two unital trace-preserving channels. The observer keeps only its D levels, including
+all usable internal controllers. An external choice of stopping time can test the newest sign.
+The unitality hypothesis models reversible processing or mixtures that supply no new purity.
+
+The entropy account
+If the two conditional states are u, v and their mean is m, the entropy increase over the
+previous retained state is at least
+
+                       S(m) − 12 (S(u) + S(v)) ≥ I(dj ),               dj = 21 ku − vk1 .
+
+Unitality gives the first inequality by eigenvalue majorization. For the second,
+                                                                            ∑    measure the
+optimal binary test and use the binary decoding entropy bound. Hence j I(dj ) ≤ ln D −
+S(ρ0 ). Neither the sign source nor the removal of its tape comes for free.
+
+A sharp qubit law
+In Bloch coordinates write the mean and half difference as m and v. If the initial radius for
+this round is r, both child radii are at most r. The parallelogram identity gives
+
+                                               |m|2 + d2j ≤ r2 .
+                              ∑ 2
+Sum over all rounds to get       dj ≤ r02 . Conversely rotate the current mean vector by opposite
+angles ±θj in a fixed plane, with r sin θj = dj . The next√radius is r cos θj . This attains every
+feasible profile. One initially pure qubit gives exactly 1/ N contrast at any one of N possible
+stopping times.
+
+The test is a possibility at each visit. If it is actually performed every time, the state after each read must be
+propagated. Section 12 gives a different optimum for that task.
+
+The Cost of Returning Ready     /   Working paper                                       29 December 2026       12
+
+[[page 13]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                                12 REPORTS
+
+The price of asking every time
+Let the conditional states u, v be read by a common binary instrument Λy with y = ±1. Its
+sum Λ is unital and trace preserving. The report leaves the retained observer. No future
+choice depends on it unless charged to the retained state. For descending eigenvalues pj of a
+state define                      ∑                ∑
+                          Φ(p) =      (pi − pj ) =   (D + 1 − 2j)pj .
+                                         i<j                j
+
+Theorem 3. For actual reported contrasts,
+                               ∑ report
+                                di      ≤ Φ(pinitial ) − Φ(pfinal ) ≤ D − 1.                                   (4)
+                                i
+
+Proof
+Let Pj be ordered rank-one eigenprojections of the output mean and cj = D + 1 − 2j. The
+effects Cjy = Λ∗y Pj have weights wjy = Tr Cjy summing to one for each j. Arrange coefficients
+cj + y in decreasing order, keeping each j together. The gap between adjacent cj is two. For
+any prefix, its effect has trace t and lies between zero and identity. It receives probability on
+u at most the sum of the largest t entries of p, linearly interpolated, because u is majorized
+by the input. These are exactly the prefix sums of pj wjy . Summation by parts bounds the
+weighted sum accordingly.
+For v use cj − y and reverse the order within each group. Average both inequalities. Orient
+the reports to have positive contrast. The left side becomes Φ(pnext ) + dreport and the right
+becomes Φ(p). Telescope. □
+
+A reset by injection of a pure ancilla can violate the unital assumption. Any such ancilla, retained correlations,
+accessible report register and its successor hardware must then enter a larger account.
+
+The Cost of Returning Ready     /   Working paper                                       29 December 2026       13
+
+[[page 14]]
+DISTINCTIONS         /   FINITE SYSTEMS                                                            13   SHARPNESS
+
+Readiness and use have different exponents
+For a qubit let the mean point along x. Rotate it by the two signed angles of §11, then read Z
+with effects (I ± λZ)/2 and square-root update. The reported contrast and surviving radius
+are                                                      √
+                            d = rλ sin θ,    r′ = r cos θ 1 − λ2 .
+Their sum is at most r. Equality holds with λ = sin θ. Choose λ2i = sin2 θi = 1/(N − i + 1).
+A pure qubit produces an actual contrast of 1/N every time, saturating (4) at every horizon.
+
+                                              One chosen stop           Report on every visit
+              1.00
+
+              0.75
+   Contrast
+
+              0.50
+
+              0.25
+
+              0.00
+                         5             10          15           20           25         30         35       40
+                                                            Number of visits
+
+A classical bit can always be queried in its own basis without changing the averaged distri-
+bution. It therefore pays the linear price even for potential queries. A coherent qubit can
+store the increment in a direction transverse to its mean. Actually extracting each increment
+removes this advantage in the specified model.
+
+Application to a small discrepancy
+For a contrast at least as2 on every visit, one pure qubit can remain ready through b1/(a2 s4 )c
+visits. Requiring an actual report on every visit lowers the maximum to b1/(as2 )c. These
+are exact optima for the independent-sign qubit task. No claim is made that a gravitational
+apparatus automatically generates these alternatives.
+
+The supplement How often can one observer be ready? handles finite lifetimes, bias, arbitrary binary
+trees, correlations already present before a return and the cost of extra repair resources.
+
+The Cost of Returning Ready        /        Working paper                                    29 December 2026    14
+
+[[page 15]]
+DISTINCTIONS    /   FINITE SYSTEMS                                               14   A LOCAL EXPERIMENT
+
+Can one control push without feeling a push?
+Use two qubit handles A, B attached to a common interaction. Everything else including
+clocks, history, repair and material is included in a channel E on the handles. It must be the
+same channel on the four probes. The environment can be unknown, initially independent of
+the selected input.
+
+Isolate the cross response
+Use Pauli observables X, Y, Z and set PB = XA ZB , PA = ZA XB . Prepare the four states
+
+          ρB,± = (I ± PB )/4,        ρA,± = (I ± PA )/4,       P B = X A ZB ,    P A = ZA X B .
+
+They are separable. For PB , toss a fair sign r. Prepare A in the X eigenstate with eigenvalue
+r and B in the Z eigenstate with eigenvalue ±r. Exchange roles for PA .
+
+                                            Input at A     Input at B    Read
+
+                              First pair        rX           ±rZ         YB /2
+                              Second pair      ±rZ            rX         YA /2
+
+Take half the difference within each pair, and subtract the second result from the first. Call
+the signed result d. Since the one-handle marginals stay fixed, this isolates
+
+                                     d = 18 Tr[YB E(PB ) − YA E(PA )].                                 (5)
+
+Using only +Z on the receiving handle would include XA and XB contributions without a
+spectator sign. A general channel can give a different statistic in that experiment.
+
+No input entanglement is needed to measure (5). Eight deterministic product preparations implement the four
+mixtures. A common sign can be stored before separation. The reports must be compared physically.
+
+The Cost of Returning Ready     /   Working paper                                 29 December 2026      15
+
+[[page 16]]
+DISTINCTIONS   /   FINITE SYSTEMS                                      15 A SHARP INEQUALITY
+
+Every missing reverse response has a price
+Let |Ii be the normalized maximally entangled state of the two handles and a four-level
+reference. The Choi state is ρ = (E ⊗ id)(|IihI|). The probability of failing the ideal joint
+return test is p = 1 − Fe , where Fe = hI|ρ|Ii. This is an operational benchmark on the entire
+channel. Equation (5) can lower-bound it without preparing this state.
+Theorem 4. For every channel on the two handles,
+
+                                            |d| ≤ 1 − Fe .                                 (6)
+
+Indeed d = Tr(Dρ) with
+                                    D = 12 (YB ⊗ PBT − YA ⊗ PAT ).
+The two terms inside the parentheses are commuting involutions. Their four joint sign sectors
+each have dimension four, by taking the traces of the involutions and their product. Thus
+D has eigenvalues 1, 0, −1 with multiplicities 4, 8, 4. The identity YB PB = YA PA = iXA XB
+implies D|Ii = 0. Hence |D| ≤ I − |IihI|, proving (6). □
+
+The meaning of a small stroke
+Suppose the complete isometry Vs is differentiable in the pulse parameter and at s = 0 returns
+all handle inputs exactly. In a purification of the Choi state the component outside |Ii has
+norm O(|s|). Consequently p = O(s2 ) and d = O(s2 ). A nonzero linear response of (5) is
+impossible with these conditions.
+
+  The return can consume an arbitrary hidden memory. All that entered this last inference
+  was exact idle calibration and a regular dilation. A channel that is smooth only after its
+  environment has been discarded can behave differently.
+
+The Cost of Returning Ready   /   Working paper                         29 December 2026       16
+
+[[page 17]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                         16   ATTAINMENT
+
+A rare operation reaches the boundary
+There is a unitary U mapping PB to −YB and PA to YA by conjugation. Apply a controlled
+sign on |11i, swap the qubits, then use opposite quarter-turns around Z, positive on A and
+negative on B. The normalized Choi vector of this unitary lies entirely in the negative sector
+of D and is orthogonal to the ideal vector.
+
+                            Et = (1 − t)id + t AdU ,         AdU (ρ) = U ρU † .
+
+Then d = −t and p = t. Reverse both turns to reverse the response. A classical branch flag
+or its coherent purification must be included in the machine.
+
+Matching a one-way signal
+For real product states with Bloch vectors (sin α, 0, cos α) and (sin β, 0, cos β), demand initial
+slopes of the two observed means
+
+                                   JA = 0,         JB = −Γ sin α cos β.
+
+For Γ > 0, take t = Γs and follow the mixture by the small coherent pulse generated
+by ΓXA XB /2. On the first-order terms the rare unitary gives +Γ cos α sin β/2 at A and
+−Γ sin α cos β/2 at B. The coherent pulse contributes the negative half at both, producing
+the desired law. The sign-reversed version covers Γ < 0. The return error is |Γ|s + O(s2 ).
+
+A physical qualification
+                                                 √
+The isometry producing the branch has amplitude t. Its derivative in s is singular at zero.
+A fixed bounded interaction from a blank cannot generate that amplitude in time O(s). Its
+speed would have to grow or the duration or preparation would have to change. This is
+precisely the escape from §15.
+
+A term independent of the driving handle can also be supplied by a private coherent rotation. The subtraction
+in (5) removes that term.
+
+The Cost of Returning Ready    /   Working paper                                    29 December 2026      17
+
+[[page 18]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                            17   ENTROPY
+
+How much of the price becomes entropy?
+Suppose s ≥ 0 and the reduced channel has a right derivative at the identity in finite di-
+mension. Write ρs for its normalized Choi state, with ds = Γs + o(s). Its largest eigenvalue
+is simple near zero. Its derivative at zero equals the derivative of hI|ρs |Ii, by first-order
+eigenvalue perturbation. Thus the sum ws of its other eigenvalues obeys
+
+                                                                 S(ρs )
+                              ws = ps + o(s),        lim inf             ≥ |Γ|.                          (7)
+                                                       s↓0     s ln(1/s)
+
+Indeed S(ρs ) ≥ h(ws ) for small s. The rare unitary of §16 gives exactly h(t). The coherent
+correction does not change its entropy.
+For a pure dilation with the ideal entangled probe the final hidden environment has this same
+entropy. Any unitary compression retaining all of that state must accommodate the entropy.
+Returning the environment while retaining an independent report requires a further account
+of where the entropy went.
+
+Why this does not automatically multiply by N
+Use one common random bit, of bias t, to select the identity on every visit or the rare unitary
+on every visit. Each marginal has the same d and p. The whole sequence on independent
+entangled probes has only two orthogonal alternatives and total entropy h(t). With fresh
+independent branches the corresponding entropy is N h(t). Marginal tests cannot distinguish
+these costs.
+
+  Even an optimal one-use inequality does not establish a lifetime. A statement about
+  every possible operating state, a bound on correlations or an explicit renewal mechanism
+  must enter the argument.
+
+Temperature has not entered (7). Exchange entropy on the tested input, minimal support and actual heat deliv-
+ered in a finite reset are separate quantities.
+
+The Cost of Returning Ready    /   Working paper                                    29 December 2026      18
+
+[[page 19]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                             18   RENEWAL
+
+How much room must the next return leave?
+The environment can keep an arbitrary compressed quantum state. Let its usable input
+subspace have dimension m. A fresh pair of two-qubit handles and references is fed in the
+ideal entangled state. The next evolution, including repair, is an isometry
+                                               ′
+                                                           ∑
+                        W : Cm −→ C16 ⊗ Cm ,         W =        |aiAa .
+                                                                      a
+
+Here m′ counts all remaining internal support, including material that has become inaccessible.
+If anything else is exported it must be added as an output. Use an eigenbasis of D containing
+|0i = |Ii and orient D for a positive test. There are four positive vectors.
+Theorem 5. Suppose every unit input vector in the usable subspace gives
+
+                      p ≤ p∗ < 1,      d ≥ δ > 0,     |ρ0a | ≤ η   for all positive a.
+
+If δ > 16η 2 /(1 − p∗ ), then
+                                            m′ ≥ m + dm/4e.                                               (8)
+No independent sequence of errors is assumed.
+
+Proof
+We have A†0 A0 ≥ (1−p∗ )I, and the sum of the four positive A†a Aa dominates δI. The numerical
+radius of each A0† Aa is at most η, so its operator norm is at most 2η by polarization. Projecting
+Aa into the range of A0 therefore costs at most 4η 2 /(1 − p∗ ) in squared norm per unit input.
+Stack the four components orthogonal to that range. The inequality ensures this stack is
+injective. Its target has dimension 4(m′ − m), proving (8). □
+
+The hypothesis concerns coherent superpositions throughout the operating support. A common hidden      √ ran-
+dom bit can pass a marginal test and fail this one. The coherence term excludes a rotation of amplitude δ that
+uses the old support alone.
+
+The Cost of Returning Ready     /   Working paper                                    29 December 2026      19
+
+[[page 20]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                          19   CONSTRUCTION
+
+A machine attaining the smaller growth rate
+Choose joint eigenvectors |pj i of PB , PA and joint eigenvectors |yj i of YB , YA with the same
+first eigenvalue and opposite second eigenvalue. All four joint sign pairs occur once. The
+positive sector of D has basis |yj i|pj i. Since it is orthogonal to the ideal vector, hpj |yj i = 0.
+Group the m old states in groups of at most four. An old label r = (g, j) determines the
+group g and its in-group position j. Allocate precisely one new state |g, ∗i per group. For
+0 < t ≤ 1/4 map the input with old label r by
+                                   √                           √
+           |ψi|ri 7−→ Kj |ψi|ri + 2 t |yj ihpj |ψi |g, ∗i, Kj = I − 4t|pj ihpj |.
+
+This is an isometry. The first terms have orthogonal old labels. Within a group the new
+contributions have orthogonal handle vectors. The norms sum correctly for every input.
+
+The exact payment
+The Choi components of Kj have no projection in either signed sector. For input eigenvector pl
+the output of Kj is parallel to pl and both signed sectors are orthogonal to the corresponding
+ideal component. The latter statement follows by applying §15 separately in each PB , PA
+eigenspace. The new term has only positive components. Thus for every internal input,
+                                                     (        √        )2
+                                                         3+   1 − 4t
+                    d = t,    η = 0,       p=1−                             = t + O(t2 ).
+                                                              4
+
+The bound (8) is sharp. The construction is a local isometry when all of these levels meet at
+a single station. Its completion on unused basis states is arbitrary.
+
+Optimality here refers to the measured coefficient and support-wide conditions. An additional requirement to
+duplicate an entire prescribed control channel would need its own realization.
+
+The Cost of Returning Ready    /   Working paper                                     29 December 2026      20
+
+[[page 21]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                        20   SATURATION
+
+Exact equality costs one fresh qubit
+Theorem 6. Under the hypotheses of Theorem 5, if d = p on the entire usable subspace,
+then m′ ≥ 2m. This is attainable.
+Since I − |IihI| − D is positive, every output Choi state is supported on the ideal and positive
+spaces. For a handle vector |pj i the joint isometry has the form
+
+                                            |pj iA0 + 2|yj iAj ,
+
+where the matrices act on the incoming internal state. The factor two is the normalization of
+the four-level ideal vector. Orthogonality yields
+
+                                       4A†j Aj = I − A†0 A0 ≥ δI
+
+for each j. The proof of §18 now works for one Aj alone. The projection away from A0 is
+injective, requiring m′ − m ≥ m. To attain equality, carry the old memory unchanged and
+add a fresh orthogonal binary flag for the rare unitary of §16 with sign reversed. □
+
+A finite lifetime
+If the initial occupied dimension is one and the entire reservoir contains B binary cells available
+for this purpose, (8) implies
+                                                   B
+                                          N≤              .
+                                               log2 (5/4)
+The exact integer recurrence gives a slightly shorter horizon. Exact saturation instead gives
+N ≤ B. These bounds apply while the same support-wide conditions hold. The export-
+ed handles and their fresh input supply are outside this internal count and must also be
+provisioned.
+
+  A rare failure can have very small exchange entropy and still demand a whole new or-
+  thogonal branch. If the machine must remain usable on every branch, entropy alone
+  understates its bill.
+
+Unitary embeddings for a specified finite horizon can be composed with blank slots preallocated. A timetable
+or local compiler is extra. Section 3 gives a separate concrete factory for phase sensing.
+
+The Cost of Returning Ready    /   Working paper                                   29 December 2026      21
+
+[[page 22]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                   21   RETURN ORDER
+
+A test with a genuine null outcome
+Two alternative ways of unwriting a setting can have different baseline effects. The controller
+supplement makes the following distinction precise. Let J be a common write isometry,
+Us = exp(−isG) and Ri two fixed returns. If both preserve the same sharp projection P on
+every logical input at s = 0, their pulled effects Ai = R∗i (P ) satisfy
+
+                                     J † Ai J = P   =⇒   Ai J = JP.
+
+Indeed an effect has expectation one on the image of the yes sector and zero on the no sector,
+forcing its action there. With Rs = (I − JJ † )Us J, the difference of the pulled effects after a
+pulse is exactly
+                                      Rs† (A0 − A1 )Rs .
+Its norm is at most s2 k(I − JJ † )GJk2 by comparison with the block-diagonal evolution. A
+linear signal on a few selected inputs need not preserve that reading on the whole input space.
+
+A quadratic probability can still cost quadratic information
+                                                                           ∑
+Take a blank latch coupled through Hermitian matrices Fa by G =                a Fa ⊗ (|aih0| + |0iha|).
+The excitation probability is
+                                                       
+                                                 √
+                                                  ∑
+                                ℓ = Tr ρ sin2 s    Fa2  .
+                                                          a
+
+Two different orders of controlled swaps on a blank three-level pointer give disjoint conclusive
+flags on excitation and a common blank otherwise. With a fair order bit the information is
+exactly ℓ ln 2. Squaring this already rare probability would miss its leading cost.
+
+See When resetting a controller changes a reading for the finite autonomous circuit, false alarms and
+the distinction between reproducing a law and remembering what actually happened. A coupling selected to
+test Fa does not derive a physical law requiring Fa = 0.
+
+The Cost of Returning Ready   /   Working paper                                  29 December 2026    22
+
+[[page 23]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                22 CANONICAL SYSTEMS
+
+Where does the missing area go?
+We change descriptions. Now the reservoir has canonical
+                                                    ∑         coordinates. The currency is the
+number of independent conjugate pairs. Use ω =          dqi ∧ dpi and ιXf ω = df . Let z denote
+live data on a smooth admissible family. In a closed canonical operation let a(z) and b(z) be
+the initial and final apparatus states, and Φ(z) the live endpoint.
+Theorem 7. The entire balance is the pullback identity
+
+                                       Φ∗ ω − ω = a∗ ωR − b∗ ωR .                                       (9)
+
+It follows by pulling the preserved full two-form back to the graph of initial data. Thus
+an apparatus of r pairs has defect rank at most 4r, or at most 2r with fixed initial state.
+Correlations and waste remain on the right side. A change of coordinates or a reversible
+compression cannot reduce the rank on the left.
+
+The linear price is exact
+For a square real linear target X on the full canonical space write Ω for the block matrix with
+entries Ωqp = 1, Ωpq = −1. Factor the skew form Ω − X T ΩX = B T Ωr B by its orthogonal
+two-plane decomposition. It takes r equal to half its rank. The stacked matrix with blocks
+X, B is a symplectic embedding. Its image is nondegenerate, so a symplectic basis of its
+orthogonal complement completes the full transformation. This realizes X on the live data
+for a zero initial reserve.
+
+A regular idle
+If a is fixed and bs is independent of z at zero pulse, with dz bs = O(s), the defect is O(s2 ).
+For Φs = id + sY + o(s) in C 1 this implies
+
+                                               d(ιY ω) = 0
+
+on the admissible tangents by the first variation of the pullback. This is the reciprocity
+condition we will use.
+
+The linear construction is local in phase space. Constraints of spatial implementation, energy bandwidth and
+thermal preparation are extra.
+
+The Cost of Returning Ready    /   Working paper                                   29 December 2026      23
+
+[[page 24]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                     23   HEAT AND REPAIR
+
+A thermal blank cannot hide a perfect copy
+Let the initial reservoir point r be sampled independently of z from a fixed positive density
+on an open phase space, for instance a finite-temperature Gibbs density. All other hardware
+belongs in the same account. Suppose the zero stroke returns the actual live point z exactly
+with probability one for each admitted z. Smoothness and full support then give that identity
+throughout the open support.
+
+Why the idle erases the cross derivative
+Write the closed evolution as (Z(z, r), R(z, r)). At zero, ∂r Z = 0. Pairing two reservoir
+tangents in the symplectic identity makes ∂r R symplectic, hence invertible. Pairing one such
+tangent with a live tangent gives
+
+                                   ωR (∂z R δz, ∂r R δr) = 0    for all δr.
+
+It follows that ∂z R vanishes along the admitted family. This proves the zero-stroke premise of
+§22 separately at each reservoir point. For a regular small stroke the first-order live response
+is therefore reciprocal for each point. It remains reciprocal after averaging whenever the
+derivative and average can be interchanged.
+
+Thermal noise at finite amplitude
+For a linear canonical map with live row (X, B), independent reservoir covariance νI, and
+fixed input point, the output covariance from the reservoir is νBB T . Since
+
+                         BΩR B T = Ω − XΩX T =: F,               Tr BB T ≥ kF k∗ ,
+
+the minimum added trace is νkF k∗ . The inequality is Schatten Cauchy–Schwarz. Equality
+follows by putting equal square roots of each skew singular value into the corresponding pair
+in B and completing symplectic rows. The norm k · k∗ sums singular values.
+
+The covariance bound uses isotropic thermal units and a linear map. The idle argument is nonlinear. A sharply
+initialized position or momentum is singular on the joint phase space. It need not obey the full-support argu-
+ment.
+
+The Cost of Returning Ready    /   Working paper                                     29 December 2026      24
+
+[[page 25]]
+DISTINCTIONS     /   FINITE SYSTEMS                                            24   QUANTUM FLUCTUATIONS
+
+A local noise bound for any channel
+Use canonical bosonic modes with [Ri , Rj ] = iℏΩij and coherent input of mean x and co-
+variance ℏI/2. Let f (x) be the output canonical means of a fixed channel, X = dfx and V
+the symmetric output covariance. Assume finite second moments and differentiability in the
+relevant operator domains.
+Theorem 8. At every such input, without a Gaussian channel assumption,
+
+                           N = V − ℏ2 XX T ,         N + iℏ2 (Ω − XΩX T )   0.                            (10)
+
+Consequently Tr N ≥ (ℏ/2)kΩ − XΩX T k∗ . A linear device with vacuum ancillas attains this
+minimum for any prescribed real slope.
+
+Proof
+Dilate the channel to an isometry and write Ψ for the image of the coherent input. The
+vectors (Ri −fi )Ψ have Gram matrix V +iℏΩ/2. At the input, displacement derivatives along a
+canonical pair are,
+                  √ modulo the
+                            √ input vector, the corresponding displaced one-excitation vector
+multiplied by 1/ 2ℏ and i/ 2ℏ. Differentiate fi in those two directions. The overlap of the
+propagated one-excitation vector with (Ri − fi )Ψ is
+                                    √
+                                      ℏ/2 (Xi,q + iXi,p ).
+
+Subtract the Gram matrix of these projections for all pairs. The residual Gram matrix is
+precisely (10). In each real orthogonal two-plane of the skew matrix F , positivity forces the
+sum of the two diagonal noises to be at least ℏ times its positive skew singular value. Sum
+the planes and apply §23 for equality. □
+
+The modes have continuous coordinates. This is a finite number of modes, not a finite-dimensional representa-
+tion of the canonical commutation relations. Coherent attenuation can give a pure output with positive N . This
+trace is not an entropy.
+
+The Cost of Returning Ready    /   Working paper                                      29 December 2026      25
+
+[[page 26]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                     25   THE SAME DEFECT
+
+The cost of a transverse response
+For invertible X define E = X T ΩX − Ω and F = Ω − XΩX T . The identity F = XΩEX −1 Ω
+yields
+                                ℏ
+                      Tr N ≥        kEk∗ ,   κ(X) = kXkop kX −1 kop .
+                             2 κ(X)
+Thus the classically missing area has a quantum measurement cost. To see the simplest case
+let a pair of handles have a momentum response
+
+                                    qi′ = qi ,   p′1 = p1 ,   p′2 = p2 − sΓq1 .
+
+The defect is a single antisymmetric plane on the two input positions. Its two singular values
+are |sΓ|. The output defect has the same singular values here. The least possible added trace
+is ℏ|sΓ|.
+
+Attain it with one pair
+                                                                                                       √
+Let u, v be an ancillary canonical pair of variance ℏ/2 in vacuum units. Put b =                        |sΓ|,
+c = sign(sΓ). Keep both positions and set
+
+                                p′1 = p1 + bu,           p′2 = p2 − sΓq1 − cbv.
+
+The two output momenta commute because the cross commutators cancel. The remaining
+canonical relations are unchanged. Complete the rows as in §23. Noise in each momentum is
+ℏ|sΓ|/2. The required coupling goes as the square root of stroke size.
+
+  A reciprocal pair of kicks generated by sΓq1 q2 would also move p1 by −sΓq2 . It requires
+  no additional mode. Suppressing just this reverse impulse is where the charge appears.
+
+This is an exact finite-gain statement in a chosen canonical normalization. Squeezing can redistribute the price
+between the two momenta.
+
+The Cost of Returning Ready     /    Working paper                                    29 December 2026       26
+
+[[page 27]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                      26   THIN FAMILIES
+
+Only the two handles need calibration
+One might worry that §24 requires probing all field coordinates. A stronger idle argument
+needs only the family of coherent handle inputs one can actually prepare.
+Theorem 9. Let Vs be a common differentiable isometry on the input handles with any fixed
+external state purified into its dilation. On a smooth family of coherent inputs |xi, suppose
+the baseline output on the handles is exactly |xihx|. Then the initial velocity Y (x) of their
+means obeys
+                            ω(Y, dx) = dh,      h(x) = iℏhx|V0† V̇0 |xi
+on the admitted tangents. Derivatives and first moments are assumed to exist in the indicated
+domains.
+
+Proof
+Purity implies V0 |xi = |xi|ex i. Coherent overlaps never vanish. Isometry of V0 therefore
+makes hex |ey i = 1 for all admitted pairs. The environment vector is common. The operator
+V0† V̇0 is anti-Hermitian. Differentiate h along a displacement. The coherent tangent modulo
+phase is
+                                    −(i/ℏ)(δq · P − δp · Q)|xi.
+Its image under V0 is that same tangent tensored with the common environment, up to the
+same phase. Substitution gives −δq · Yp + δp · Yq . This is exactly the claimed form. □
+
+A test using a rectangle
+Keep the two mean momenta fixed. The integral of Yp1 dq1 + Yp2 dq2 around every small
+rectangle must vanish. For the one-way response of §25 the integral has magnitude |Γ| times
+the area. If both measured slopes have uniform error at most e, the discrepancy can be hidden
+only when e times the perimeter is at least that large.
+
+The apparatus can be correlated internally before the run. Its initial state must be common to the selected
+inputs. A collection of unrelated channels, one per setting, would invalidate the test.
+
+The Cost of Returning Ready   /   Working paper                                   29 December 2026      27
+
+[[page 28]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                              27   GEOMETRY
+
+The controller that feels its own setting
+Start from a canonical model with a normal generator density H and spatial momentum
+density Di . Write F = (H, D1 , . . . , Db ) for b spatial labels. These are candidate densities. No
+constraint is imposed on their values. The question is which physical control laws can operate
+on candidate data.
+
+Writing a value produces a reverse impulse
+Use canonical variables (z, a, l) where z denotes all live data and a, l are a setting and its
+conjugate momentum. A unit write generated by l n(z) takes a = 0, l = 0 to a = n(z), l = 0.
+A short use generated by aC(z) changes the live data at velocity nXC and gives
+
+                                            l∗ = −sC(z) + O(s2 ).
+
+An inverse write using the actual momentum then contributes sCXn + O(s2 ) on the live
+data. If l∗ is transferred to a local reserve first and the inverse write sees zero, this second
+contribution disappears. The two velocities are
+
+                          Yfrozen = nXC ,        Yfeedback = XnC = nXC + CXn .
+
+Hence d(ιYfrozen ω) = dn ∧ dC, whereas the feedback velocity has zero defect. The formula
+integrates pointwise for a field of settings with the usual variational derivatives.
+
+Why a blank matters
+The early transfer can keep a copy of n(z) or of its conjugate response. The first operation
+then violates precisely the zero-stroke calibration condition of §22 on the whole apparatus.
+A canonical swap can enact the transfer if a suitable momentum blank is supplied. The two
+orders represent physically different experiments.
+
+The frozen velocity treats only the written coefficient as frozen. Dependence of C itself on the live variables is
+varied in full. This distinction is essential in applying the marker construction.
+
+The Cost of Returning Ready     /   Working paper                                       29 December 2026       28
+
+[[page 29]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                           28 LOCAL TEST
+
+Replace a family of universes by two handles
+Fix a single live preparation in a cell. Let f be a real test profile there. Two local canonical
+handles have coordinates α, β and momenta pα , pβ . Write a = n(z) + αf , use
+                                              ∫
+                                 K = (1 + β) a(x)C(x; z) dx
+
+and return in the frozen order. The profiles and C are independent of both handles. At the
+start of the use, l = 0. The intended slopes on the two momenta are
+                                                 ∫
+                             Jα = 0,     Jβ = − (n + αf )C dx.                        (11)
+
+These are local physical readings. A nonlocal profile requires distributed hardware and the
+resulting measurements must be gathered.
+Theorem 10. If a single implementation  ∫ of (11) has a regular, calibrated idle in the sense
+of §22, §23 or §26 on both handles, then f C = 0 for every implemented profile.
+
+Proof
+On the plane of handle positions, with input momenta fixed, the contraction of∫the first-order
+velocity with the canonical form is −Jα dα − Jβ dβ. Its exterior derivative is ( f C)dα ∧ dβ.
+Apply the corresponding reciprocity result. □
+For a quantum probe of a fluctuating central state one must identify (11) with an expectation
+under that preparation. A vanishing mean need not imply a vanishing operator. The four-
+mixture witness of §14 tests the corresponding two-qubit real-plane response of §16.
+
+A counterexample to the unconditional inference
+                                                                     ∫
+If the inverse write sees the actual recoil, then Jα = −(1 ∫+ β) f C. Reciprocity holds
+identically for any value of C. Even more simply a generator η(χ)ΠT advances a marker T
+at rate η(χ) while leaving the rods χ fixed, irrespective of the proposed densities.
+
+Matching the displayed clocks alone is insufficient. In this experiment the conjugate readings of both control
+handles are what make the law testable.
+
+The Cost of Returning Ready    /   Working paper                                     29 December 2026      29
+
+[[page 30]]
+DISTINCTIONS   /   FINITE SYSTEMS                                              28A SCALAR CONTROLS
+
+Which projections determine the constraints?
+In the scalar-controller model let y 1 , . . . , y b be physical rod fields with invertible gradient on
+a patch. Choose rod offsets v, keeping their gradients fixed. Use
+
+                              wv = (dy)−1 (y + v),      Cv = H + wvi Di .
+
+Assume the candidate densities are unchanged when the offsets are chosen. The apparatus
+reads the combination through its actual contact. It cannot get this coupling merely by
+writing an equation for it.
+
+A conditional reconstruction
+Suppose Theorem 10 holds for test profiles separating densities on the patch, at b + 1 offsets
+with affinely independent values. Then Cv = 0 as a distribution at each such offset. Subtract
+the first result from the others. The differences of the vectors wv form a basis at each point.
+Thus for smooth data
+                               Di = 0 (1 ≤ i ≤ b),        H = 0.                          (12)
+Conversely on a common zero of the densities the recoil correction proportional to each Cv
+vanishes to first order. This is a converse for the initial velocity only. Continued agreement
+along a trajectory requires tangency to the zero set.
+
+A second implementation
+Use a gain 1 + T in the pulse, with T an additional clock. Assume an admissible tangent B
+that translates T by one and fixes n, C, and a tangent A changing n by f . Then
+                           ∫                              ∫
+                              [dn ∧ d((1 + T )C)](A, B) = f C.
+
+This uses a single common clock displacement. The two-handle test instead confines such
+variations to the controller.
+
+  Four offsets suffice for three spatial coordinates. This count is conditional on the dimen-
+  sion supplied. These arguments do not choose the dimension, specify the matter sector
+  or classify all possible gravitational dynamics.
+
+The Cost of Returning Ready   /   Working paper                                29 December 2026     30
+
+[[page 31]]
+DISTINCTIONS     /   FINITE SYSTEMS                                             28B   AN INDEPENDENT ROUTE
+
+A momentum density can require many pairs
+Consider smooth canonical fields with the cotangent action of spatial relabelings and its
+equivariant momentum density D. Restrict to compactly supported vector fields in a chart.
+Assume the family of live inputs contains the relabeling orbit, and the live endpoint Φ is
+equivariant. Let δu denote the orbit tangent for a vector field u. The momentum-map
+identity, up to the common convention for the action, is
+                                               ∫
+                              ωz (δu , δv ) = ± Di (z)[u, v]i .
+                                                       ∫
+Indeed contraction by δu differentiates the generator Di ui . Its derivative along the other
+orbit tangent is given by equivariance or integration by parts using the covector density Lie
+derivative.
+Theorem 11. If (9) holds with finitely many apparatus pairs, then D(Φz) = D(z) for
+smooth densities in that chart.
+By equivariance the pulled-back defect on these tangents is the same integral with D replaced
+by ∆D = D(Φz) − D(z). If one component ∆Di were strictly signed on a ball, choose any
+number m of disjoint smaller balls. On each use u = f ∂i and v = xi f ∂i for a nonzero smooth
+bump f . Their bracket is f 2 ∂i . Off-block brackets vanish. The form has rank at least 2m,
+contradicting §22. □
+
+The finite-resolution version
+With fixed initial hardware, m such independently witnessed pairs require at least m appa-
+ratus pairs. Perturbing the test matrix by less than its least singular value preserves rank. If
+the cells shrink, their signals and witness norms must be tracked. The continuum proof does
+not give a uniform resolution bound.
+
+This proof assumes physical access to the relabeling orbit in the unreduced description. It cannot be used after
+simply identifying all those tangents with zero. Also, one independent latch per resolved cell can already pay
+this rank once. Section 28 is a different route with its own hypotheses.
+
+The Cost of Returning Ready     /   Working paper                                     29 December 2026       31
+
+[[page 32]]
+DISTINCTIONS     /   FINITE SYSTEMS                                               28C    MOMENTUM BALANCE
+
+What a frozen field does to the orbit
+For a covariantly transforming spatial scalar latch a with momentum density l, the contri-
+bution to the spatial momentum density is l da, where d here is the∫ spatial derivative. This
+follows by pairing l with Lu a = ui ∂i a. For an invariant use pulse aC the augmented mo-
+mentum density is conserved. With sharp initial setting a = n and l = 0,
+                                                           ∫ s
+                       Dearly − Din = −l∗ dn,       l∗ = −     C(zλ ) dλ.
+                                                                      0
+
+The first equality applies at the end of use, and to a subsequent release that leaves the live
+fields unchanged. If the whole equivariant experiment has the finite-rank property in §28B,
+then C dn = 0 at first order. Settings whose gradients do not vanish together force C = 0.
+The actual release may involve a continuum reserve. It must be counted.
+
+A clock rate need not be prescribed
+                                                 ∏
+For the marker example one may take n = eu0 i [1 + (y i + v i )2 ] for a scalar u0 . At fixed data
+the logarithmic gradient varies with the offset. If all offsets in an open set are accessible, at any
+point the subset with nonzero gradient is open and dense by the invertible rod gradient and
+analyticity in v. Applying the preceding conclusion at those offsets recovers the independent
+linear equations for H, D.
+
+What this argument cannot do
+                  ∫
+The full generator nC including all variations is invariant. Its momentum is conserved for
+arbitrary H, D with the declared transformation laws. Thus the same sensor settings with
+complete feedback escape the inference. Demanding that a measured setting act as if it had
+been supplied externally is a physical requirement on the apparatus.
+
+The previous three sections isolate a possible route into a classification of field dynamics. They do not assume
+or establish a hypersurface-deformation algebra. Those further results depend on field content, admitted data,
+tangency and locality hypotheses outside the present proof.
+
+The Cost of Returning Ready     /   Working paper                                       29 December 2026     32
+
+[[page 33]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                          29   AUTONOMY
+
+Can we eliminate the external service schedule?
+Consider a resonant register whose impulse is the integral of a load along a closed excursion.
+Before using a classical oscillator at definite position and momentum, it is worth asking
+whether a finite quantum system admits an exact version.
+
+A stationary contact
+Let the whole finite system have the time-independent Hamiltonian
+
+                                          K = I ⊗ G + A ⊗ C,
+
+with Hermitian matrices. The first factor consists of possible positions or internal states of
+the apparatus. It has ready state η and a subspace Q whose occupation makes the specified
+service unavailable. Use Q also for its projection. No spatial graph is needed. The second
+factor includes live dynamics G, any independent repair it performs and its native coupling
+C. The matrix A can include arbitrary apparatus paths.
+We test the observer at an unknown return time by the average of the unavailable probability.
+In finite dimension it vanishes exactly when the unavailable amplitude vanishes identically.
+To see this, resolve K by its distinct eigenvalues e with projections Pe . Then for any initial
+unit vector ξ,              ∫
+                          1 T                          ∑
+                      lim       k(Q ⊗ I)e−itK ξk2 dt =     k(Q ⊗ I)Pe ξk2 .               (13)
+                     T →∞ T 0
+                                                        e
+
+The mixed oscillatory terms average to zero. The same zero test works with a probability
+density positive on an interval by analyticity.
+
+What is being asked
+Suppose a handover may be requested throughout operation. Its relevant parts must be
+accessible, and the unavailable region really prevents service. Requiring zero loss then becomes
+a test on the dynamics. A device that simply performs its service inside Q has not met this
+premise. The forbidden sector must come from the task.
+
+A scalar shift can always make the finite Hamiltonian positive without changing the experiment. Which part of
+the interaction is called the load must be fixed by the actual apparatus dynamics.
+
+The Cost of Returning Ready    /   Working paper                                    29 December 2026      33
+
+[[page 34]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                      30 ONE EXPERIMENT
+
+One contact tests all orders of tangency
+Set d = min{j : QAj η 6= 0} and suppose 1 ≤ d < ∞. Define
+
+                                       ∩
+                                       n−1
+                                K0 =          ker(CGj ),      n = dim Hlive .
+                                        j=0
+
+This is the largest G-invariant subspace in ker C by Cayley–Hamilton.
+Theorem 12. On input η ⊗ ψ, the mean loss (13) is zero exactly when ψ ∈ K0 .
+
+Proof
+If no Gj ψ ever sees C, the motion stays a product with the apparatus at η. Otherwise let
+m be the first j for which CGj ψ 6= 0. Every contributing word needs at least d contacts to
+reach Q and at least m free factors before its first contact. At length d + m there is only one
+possible word. The projected coefficient is
+
+                            (Q ⊗ I)K d+m (η ⊗ ψ) = QAd η ⊗ C d Gm ψ 6= 0.
+
+The last step uses ker C d = ker C for Hermitian C. This proves the equivalence. □
+Thus if a protected state satisfies the test, the entire free orbit is invisible to the coupling.
+In particular Cψ = 0 and [G, C]ψ = 0, and every repeated commutator annihilates it. The
+conclusion concerns a subspace of the prepared states.
+
+Several native couplings
+    ∑
+For a Aa ⊗Ca in place of one contact, assume the vectors QAa η are independent.
+                                                                        ∑       At the first
+m for which some Ca G ψ 6= 0, the projected coefficient at order m + 1 is a QAa η ⊗ Ca Gm ψ.
+                     m
+
+Independence gives the common orbit criterion. Without it different contacts may cancel.
+
+One run describes a stationary interaction law. Establishing a probability or confidence interval still requires
+sampling. If d is large, the leading short-time leakage can be extremely small.
+
+The Cost of Returning Ready     /   Working paper                                     29 December 2026       34
+
+[[page 35]]
+DISTINCTIONS                  /   FINITE SYSTEMS                                             30A    COUNTEREXAMPLE
+
+Three cells can hide a nonzero load
+Entangled encodings evade the product theorem. Take M ≥ 5 ports on a cycle with adjacency
+A and choose                                            
+                                0 1 0                0 0 1
+                         G = 1 0 0 ,         C = 0 0 0  .
+                                0 0 0                1 0 0
+The live kernel of C is spanned by e2 , and Ge2 = e1 . Thus K0 = 0. Nevertheless
+
+                                                            |0ie3 − A|0ie2
+                                                       ξ=         √
+                                                                    3
+is an exact zero eigenvector. The two terms in Kξ cancel. The observer can remain inside
+the three ports 0, ±1 forever even though no individual product input there passes the test.
+This is a compact localized state.
+
+                                                One dephasing at launch          Coherent launch
+                    0.8
+     Outside mass
+
+                    0.6
+
+                    0.4
+
+                    0.2
+
+                    0.0
+                          0                5                10                 15                  20
+                                                       Elapsed time in hopping units
+
+An operational perturbation
+Replace a port through an interface that transfers its occupancy reliably but may retain
+a path mark. The resulting dephasing destroys part of the cancellation. On the 11-port
+example, losing the initial port coherence completely gives a time-averaged outside probability
+of approximately 0.438790. Every product launch at the three service ports has mean outside
+probability at least 0.413391.
+
+This test changes one physical resource, the ability to protect relative phases across a replacement. A perfectly
+coherent swap of the entire local state into a new part can evade the test.
+
+The Cost of Returning Ready                 /   Working paper                                 29 December 2026   35
+
+[[page 36]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                         31   TURNOVER
+
+One uncertain handover removes the hiding
+Allow any initial joint state ρ supported in the service ports. At each of those ports j assume
+dj = min{l : QAl |ji 6= 0} is finite. Let P erase port coherence, and let a handover give
+(1 − p)ρ + pP(ρ) with any p > 0. The subsequent Hamiltonian is identical on the two
+branches. There is no accessible flag selecting a different repair.
+Theorem 13. The mean unavailable probability vanishes exactly when the entire live
+marginal has support in K0 . This holds for arbitrary prior encodings.
+Indeed the dephased component is a positive sum of product inputs. A zero total requires
+each term to pass Theorem 12. Positivity then forces joint support in the apparatus space
+tensored with K0 . Conversely that support stays within the original ports. □
+
+A sharp finite diagnostic
+For each service port define the live positive matrix
+                                          ∑
+                                 Lj = hj|      Pe (Q ⊗ I)Pe |ji.
+                                                 e
+
+Its kernel is exactly K0 . Let λ∗ be the smallest eigenvalue over all ports restricted to K0⊥ ,
+when that space is nonempty. Then
+
+                                     P loss ≥ pλ∗ Tr[(I − PK0 )ρlive ].                               (14)
+
+For p = 1 equality is attained at a minimizing port and eigenvector. There is no universal
+positive lower bound on λ∗ over all apparatuses.
+
+Without an ongoing source of randomness
+It suffices to pass the unperturbed test and the test with one sign reversal I − 2|jihj| at any
+single service port. Take the difference of the two vanishing amplitudes to isolate that port.
+The same argument works on each vector in the support of a mixed input.
+
+The conclusion is conditional on the stipulated handover. Mere physical replacement of a component does not
+imply dephasing.
+
+The Cost of Returning Ready   /   Working paper                                   29 December 2026      36
+
+[[page 37]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                      31A FULL GENERALITY
+
+Start with the interactions themselves
+Let H now be any finite Hamiltonian on a sum of port spaces. It may include internal
+correction and arbitrary hidden sectors. Write Pj for the port projections and take Q to be
+the sum over unavailable ports. Require exact service for arbitrary waits interspersed with
+any finite sequence of port sign reversals.
+Theorem 14. The largest allowed space is
+                              (            )⊥
+                           S = span B ran Q ,               B = alg∗ (I, H, {Pj }).                         (15)
+
+Here B is the unital complex star algebra. Start with the unavailable space, add its images
+under H and all port projections, and iterate until dimension stops growing. The orthogonal
+complement of the answer is the desired space.
+
+Proof
+Waits span the same unital algebra as H by differentiation at zero in finite dimension and
+the spectral theorem. The sign operations span the projections together with identity. Thus
+passing every finite word is equivalent to being annihilated by QB for every B ∈ B. Taking
+adjoints gives (15). Conversely this subspace is invariant under the operations and orthogonal
+to the unavailable space. □
+Equivalently solve for the largest family of spaces Si with Si = 0 at unavailable ports and
+Hji Si ⊆ Sj for every block. A code or internal repair is permitted whenever the true Hamil-
+tonian preserves such a collection. If every port has a path to an unavailable one through
+injective blocks, all Si vanish by backward propagation.
+
+  Arbitrary interactions do not guarantee a persistent observer. One can compute exactly
+  which states survive a declared loss of access. Encoding a useful memory within them
+  still requires a distinguishable pair and usable operations.
+
+This characterization starts with a space of interactions and a physical service test. It does not derive the test
+or the port algebra itself.
+
+The Cost of Returning Ready     /   Working paper                                       29 December 2026       37
+
+[[page 38]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                          31B   LONG USE
+
+Slow dephasing has a singular limit
+Return to I ⊗ G + A ⊗ C. Take A with zero diagonal and connected nonbipartite support on
+M ports. Consider sustained dephasing
+
+                                   ρ̇ = −i[K, ρ] + γ(Pρ − ρ),       γ > 0.
+
+This effective model requires a physical source of dephasing. For an input initially in the
+service region and r unavailable ports,
+
+                                                 r
+                                      P loss =     Tr[(I − PK0 )ρlive ].                               (16)
+                                                 M
+
+Proof
+A stationary matrix T must be block diagonal since the real part of the Hilbert–Schmidt
+pairing with its generator is −γk(I − P)T k22 . It must also commute with K. Hence [Ti , G] = 0
+and Ti C = CTj along each edge. Around an odd closed walk from i this yields [Ti , C l ] = 0 for
+odd l. Odd powers are injective on the real spectrum, so [Ti , C] = 0. Adjacent blocks agree
+on the range of C, therefore on the span of its successive images under G. The latter space is
+K0⊥ by orthogonal complementation.
+The projection onto this coupled space commutes with both G, C and total population there
+is conserved. Every stationary limit of Cesàro averages therefore assigns its mass uniformly
+over ports. The complementary sector never changes ports, so it makes no contribution to
+the unavailable region. All subsequential averages give (16). □
+
+A consequence
+In §30A with eleven ports, any positive permanent rate gives mean loss 8/11, whereas pre-
+serving the initial phases perfectly gives zero on the special localized state. The limits of long
+duration and small disturbance do not commute. On a bipartite graph the odd-walk step
+fails.
+
+Equations (14) and (15) need no sustained Markovian reservoir. Equation (16) concerns the additional dephas-
+ing model, including its own physical cost.
+
+The Cost of Returning Ready    /   Working paper                                   29 December 2026      38
+
+[[page 39]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                  32   FINITE OBSERVATION
+
+How much time does a null test cost?
+A single blank pointer starts at zero and couples by X ⊗ C in addition to the live generator
+G. This is the d = 1 case of §30. The amplitude of a flip is
+
+                                     F (t) = 12 [e−it(G+C) − e−it(G−C) ].
+
+Let a single absorption record the bit at rate κ independent of its value. Its positive effect is
+             ∫ ∞
+       Rκ =      κe−κt F † F dt = 21 (I − Re S),   κS − i(G + C)S + iS(G − C) = κI.
+                0
+
+Here Re S = (S + S † )/2. Integrate the derivative of the cross product of the two propagators.
+In the left and right eigenbases all denominators have real part κ > 0. This is a finite-rate
+alternative to the Cesàro test.
+
+The first failed obligation
+If m is the first nonvanishing index in §30, expansion at zero and exponential integration give
+                                                 (        )
+                                                   2m + 2
+                             lim κ 2m+2
+                                        hRκ iψ =            kCGm ψk2 .
+                            κ→∞                    m+1
+
+The integral outside any fixed neighborhood decays exponentially. The kernel at every finite
+positive rate is the same K0 . At high rates one can be very likely to sample before any signal.
+
+A finite alternative
+A four-stage cycle with a one-bit pointer unfolds on its active branch to an eight-cycle. Its
+opposite pointer sector has mean occupation 1/2, or 10/51 with sampling rate equal to hop-
+ping. A separate resolvent calculation verifies the latter value. The switch on that cycle is
+an engineered dilation of a particular test. The direct contact here needs only the physical
+matrix C.
+
+The exponential sampler presumes a sink or equivalent paid timing resource. Equation (13) is a statement about
+a closed finite evolution, with a choice of when to inspect it.
+
+The Cost of Returning Ready    /   Working paper                                     29 December 2026      39
+
+[[page 40]]
+DISTINCTIONS    /   FINITE SYSTEMS                                             32A THE MISSING COUPLING
+
+Why should the apparatus feel the live law?
+What the Clock Gives Back makes the central gap explicit. A perfectly useful meter can have
+a contact C unrelated to the force we would like it to register. We now give an operational
+sufficient condition selecting a common generator, with sharp qualifications about offsets and
+tunability.
+
+A work test for the same pointer
+Use the native contact of §32. Tracing out the pointer gives the equal mixture of the two
+unitaries generated by G ± C. Test on a state with populations strictly decreasing between
+distinct energies, constant within each eigenspace. An example is the Gibbs state at any
+positive inverse temperature. Let W (t) be the change in mean bare live energy. Then
+                                        ∑
+                           W ′′ (0) = 2   (pi − pj )(Ej − Ei )|Cij |2 .                (17)
+                                           Ei <Ej
+
+This follows by expanding the transition probabilities to second order. Thus W ′′ (0) = 0
+exactly when [G, C] = 0. Each unitary has W (t) ≥ 0 by rearrangement, since squared
+transition moduli give a doubly stochastic matrix. Consequently zero mean work under a
+sampling density positive on an interval has the same implication by analyticity.
+
+When can a finite stock force the test?
+Run the same contact on fresh passive modules. If every trial incurs the same expected cost,
+no other resource supplies energy and the total available decrease in all nonmodule energy
+including contacts is o(N ), conservation implies N W ≤ o(N ). This forces W = 0 for a fixed
+experiment. For a sequence of different devices one obtains only a bound on mean cost.
+Repeatedly reusing the same saturated module is not a supply of fresh passive inputs.
+
+The passive ensembles, coupling and comparison of bare energy are premises. Work during engagement and
+disengagement, preparation power and stored correlations must be accounted for. In particular a stock growing
+linearly in N can often pay a positive cost per experiment.
+
+The Cost of Returning Ready    /   Working paper                                    29 December 2026      40
+
+[[page 41]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                        32B UNIVERSALITY
+
+A theorem for interchangeable parts
+Let G and C be Hermitian on a finite product of ports. Join ports i, j when for some single-
+port Hermitians Ui , Vj ,
+                                     [[G, Ui ], Vj ] 6= 0.
+Assume the graph is connected with at least two ports. It can be recovered from the interac-
+tions without assigning spatial distances.
+Theorem 15. Suppose the following experiment is possible at every port. Vary its private
+potential by any V near zero. The new live generator is G + V and the contact becomes
+C + Di (V ), where Di (V ) is private at the same port, continuous at zero and zero there. It
+may be nonlinear and unknown. Suppose the native work test of §32A vanishes for all these
+settings, including zero. Then
+                                         C = λG + µI .                                   (18)
+At a generic setting on a coupled port the private contact change is also λV up to a scalar.
+
+Proof, first step
+By (17), [G + V, C + Di (V )] = 0. For a fixed port expand using a real Hermitian basis Bα of
+the traceless spectator matrices,
+                               ∑                               ∑
+                  G=H ⊗I +         Aα ⊗ B α ,     C =K ⊗I +        Cα ⊗ B α .
+                                      α                                      α
+
+Write W = H + V , L = K + Di (V ). Subtract the equation at zero to cancel all commutators
+of the unchanged interactions. One obtains
+
+                     [W, L] = [H, K],         [Aα , L] + [W, Cα ] = [Aα , K] + [H, Cα ].                    (19)
+
+The diagonal of [W, L] vanishes in every eigenbasis of W . Those bases contain an open set of
+unitary bases because the allowed settings contain a simple matrix and its nearby conjugates.
+The diagonal of [H, K] therefore vanishes in every basis by real analyticity on the connected
+unitary group. Hence [H, K] = 0.
+
+For traceless-only potentials the omitted scalar is immaterial. Continuous, freely tunable changes of the contact
+away from the selected port would invalidate the subtraction in (19).
+
+The Cost of Returning Ready     /   Working paper                                      29 December 2026       41
+
+[[page 42]]
+DISTINCTIONS   /   FINITE SYSTEMS                                                   32C PROOF
+
+From private loads to one common scale
+For simple W , L is diagonal in its basis. By the same argument the right side of the second
+equation (19) is zero. For any two different basis vectors u, v of W , the off-diagonal equation
+reads
+                             (wu − wv )(Cα )uv = (lu − lv )(Aα )uv .
+Consequently Im(Auv Buv ) = 0 in every orthonormal basis, where (A, B) is any real linear
+combination of corresponding coefficient pairs. Again the condition is analytic in the basis
+alone.
+
+A small matrix lemma
+For nonscalar A this implies B = λA + µI. Diagonalize A. Choose any two unit eigenvectors
+of different eigenvalues and mix them equally with arbitrary relative phase. The off-diagonal
+element of A in the resulting two-vector basis is real and nonzero. The imaginary part of
+that of B vanishes for every phase, forcing the original cross element of B to be zero. Thus
+A, B commute. Diagonalize both. For a unit vector u with every component nonzero, the
+two vectors (I − uu† )Au, (I − uu† )Bu have real-proportional overlaps against all v ⊥ u. The
+second vector is a real multiple of the first, as follows by varying v along and transverse to
+the first. This proves the lemma.
+For scalar A, (19) directly makes B scalar. Therefore the linear map sending traceless parts of
+A to those of B is well defined and preserves every line. Applying it to sums shows a common
+scalar λi . Then L − λi W commutes with W and every Aα . For a dense set of simple W a
+fixed nonscalar Aα has all off-diagonals nonzero, so L − λi W is scalar. Take V → 0.
+Thus C −λi G commutes with all readings of this port. By Jacobi a nonzero mixed commutator
+forces λi = λj . Connectivity and irreducibility of the full product algebra prove (18). □
+
+The Cost of Returning Ready   /   Working paper                           29 December 2026   42
+
+[[page 43]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                           32D FINITE TESTS
+
+How to falsify a common scale
+For a qubit port with H and the Aα having only scalars in their common commutant, use
+the zero setting plus three W with linearly independent Bloch vectors. The diagonal tests in
+§32B now force both constant commutators to vanish since a traceless qubit matrix is fixed
+by three independent axes. Write the traceless part of L as λW times that of W .
+For a nonscalar Aα , the Bloch vector of Cα must lie in each span of Aα and W , by (19). The
+intersection is the line of Aα . For two or more nonparallel axes not collinear with Aα the gain
+is now fixed. They force every other coefficient to have that gain up to a scalar. At zero the
+remainder K − λi H commutes with H and all Aα , hence is scalar. This is a finite variant of
+(18).
+
+An alternative that uses no work meter
+For each local observable X require the following. Whenever Tr ρ i[G, X] = 0, the contact
+slope Tr ρ i[C, X] is zero as well. Use an informationally complete set of product preparations
+with a strictly positive mixture equal to the maximally mixed state. Test its members and
+mixtures of two. If the natural slopes are nonzero, some are positive and some negative.
+Pair opposite signs in the mixture that stops the natural slope. This identifies a common
+ratio on all the frame members. Zeroes match by hypothesis. The two slope operators are
+consequently proportional.
+Test a spanning list of local observables and their sums, or all signed linear combinations
+obtained by classical randomization. Linearity gives one ratio per port by kernel inclusion
+and the same line argument as §32C. Mixed commutators lock these ratios as before.
+
+Product preparations alone can fail. For G = 3Z1 +3Z2 +Z1 Z2 and C = 4Z1 +2Z2 +Z1 Z2 every product-
+state single-port slope has the same sign or zero in the two tests, because each effective field is positive along
+Z . The global generators are inequivalent.
+
+The Cost of Returning Ready     /   Working paper                                       29 December 2026       43
+
+[[page 44]]
+DISTINCTIONS   /   FINITE SYSTEMS                                                     32E   LIMITS
+
+The work test does not fix the zero of a load
+The common-scale theorem reduces a large ambiguity to two parameters on an irreducible
+connected system. It does not ensure λ 6= 0 or choose µ. An observed response to any
+noncommuting calibration fixes a nonzero scale. A scalar term in C is visible to a pointer,
+although it drops out of the live energy-change test. A reference level for the pointer is an
+additional physical decision.
+
+What happens when the two tests meet
+If the same G, C enter both (18) and Theorem 12, then [G, C] = 0 and
+
+                          K0 = ker C = ker(G − E∗ I),      E∗ = −µ/λ,
+
+for nonzero gain. Exact service has selected a single energy sector. This conclusion is strong
+enough to freeze every relative phase generated by that same G within the sector. A dynamical
+observer cannot simply apply the theorem to its whole time generator and then declare an
+ordinary internal evolution.
+
+What a gravity application would have to establish
+The individual local normal and momentum generators are different directions of operation.
+A global calibration once gives at most a common scale for the one generator tested. To
+use (18) for a family one needs separate admissible calibrations with the relevant common
+contact rule. A genuine noncommuting constraint algebra cannot simply be replaced by one
+commuting matrix. If G is a separate relational evolution preserving the common kernel,
+nontrivial evolution there is possible.
+
+Why the counterexamples matter
+A contact such as G2 passes a single passive test. Retuning it to (G + V )2 generally changes
+interactions outside the selected port. Such a family evades (18) precisely because the reaction
+is shared. Disconnected sectors, invisible multiplicities and a contact of zero gain supply other
+escapes.
+
+  This result explains a common response under a private replacement rule. Whether the
+  physical apparatus obeys that rule, or pays for a shared response through another channel,
+  remains a question about the interaction law.
+
+The Cost of Returning Ready   /   Working paper                            29 December 2026    44
+
+[[page 45]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                         32F ROBUSTNESS
+
+A finite certificate for experimental data
+The continuum of load settings in Theorem 15 is avoidable when a finite collection already
+has a small kernel. For each setting a write Ga = G + Va . Let La be the permitted space
+of contact corrections, consisting of private Hermitian matrices on the selected port, and put
+L0 = 0 at the original setting. Define a real linear map on candidate contacts
+                   ⊕
+          T (B) =      (I − πa )i[Ga , B], πa = orthogonal projection onto i[Ga , La ].
+                      a
+
+Use Hilbert–Schmidt norms. The kernel always contains I, G. If it is exactly their span, let
+σ denote the smallest nonzero singular value. Then
+                                           (                     )1/2
+                                     1         ∑                                       Ej − Ei
+             dist2 (C, span{I, G}) ≤               ba Wa′′ (0)          ,   ba = max           .          (20)
+                                     σ                                          Ei <Ej pi − pj
+                                               a
+
+Take zero for an empty maximum. The energies and populations here are those of the corre-
+sponding setting.
+
+Proof
+Projection removes every allowed private correction. The remaining squared norm is at most
+k[Ga , C + Da ]k22 , which is bounded by ba Wa′′ (0) term by term using (17). Sum over settings
+and invert on the orthogonal complement of the measured kernel. □
+
+An explicit test
+For G = .25ZI + .43IY + .71XX + .22Y Z − .12ZY , use the original setting and replace each
+local term in turn by 0.56 times each Pauli axis. The numerical map has nullity two. The
+candidate G2 commutes exactly before retuning and produces a nonzero projected residual
+afterward. The same calculation gives the conditioning of this finite design.
+
+Small work can be uninformative when populations are almost equal or the design has a near-null direction. A
+numerical implementation of (20) needs reliable work curvature estimates, with estimation errors propagated
+as upper bounds.
+
+The Cost of Returning Ready    /   Working paper                                       29 December 2026     45
+
+[[page 46]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                   32G   A FINITE RESERVOIR
+
+A spatially repeated realization
+There is a direct way to make an occupied force use up access to cells. Use a ring of M cells,
+each with a center and two leaves. Hop with strength g from every center to both its leaves,
+applying S = e−isG on the live register. Couple the right leaf to the next left leaf with matrix
+gC. Every reverse link is the adjoint. This is a bounded time-independent Hamiltonian.
+Choose a central launch in a service region of r < M/2 cells.
+Rotate the center basis to absorb S into the initial vector. In an eigenchannel λ of C, a cell
+Fourier mode of wave number k has characteristic equation in hopping units
+
+                                      E 3 − (2 + λ2 )E − 2λ cos k = 0.
+
+This follows by expanding the determinant of the three-site Bloch matrix with center links
+one and intercell link λeik . The zero channel remains in its starting cell. For λ 6= 0, a fixed
+energy occurs at at most two distinct momenta. Within that energy space the squared norm
+in one cell is at most 2/M of the total by Cauchy–Schwarz on those plane waves, even if a
+momentum is degenerate.
+
+The resulting bound
+Let w = kPC̸=0 Sψk2 . Apply (13) per channel and sum to get
+
+                                       (1 − 2r/M )w ≤ P outside ≤ w.
+
+Vanishing for gains accumulating at zero forces CGj ψ = 0 for every j by analyticity. The
+converse is immediate. Section 30 avoids varying the gain by letting G run on the live system
+throughout.
+
+  The ring makes the footprint visible. It is an assumed structure of the machine. Neither
+  this example nor the arbitrary-port version derives a spatial metric from the count of
+  cells.
+
+The use of a live label at gates assumes it is carried with the moving excitation or accessible at those gates. A
+separate distant copy of a global operator cannot be invoked freely.
+
+The Cost of Returning Ready     /   Working paper                                      29 December 2026       46
+
+[[page 47]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                      32H   CLOCK CONTRAST
+
+The price of a clock that moves
+Use the native pointer of §32 with C = λG + µI and λ 6= 0. In a separate run without the
+pointer, demand a clock reading with
+                           1
+                           2
+                             kρ − e−itG ρeitG k1 ≥ d,           0 ≤ d ≤ 1,    t > 0.
+
+This is the optimum distinguishability of two times if one can implement the best measure-
+ment. An actual readout with this contrast suffices. Write
+                                   √                               2 arccos2 (1 − z)
+        b = κt/|λ|,     L=1−           1 − d2 ,      rb (z) =                             (0 ≤ z ≤ 2).
+                                                                b2 + 4 arccos2 (1 − z)
+
+Theorem 16. Let hb be the greatest convex minorant of rb on [0, 2]. For a pointer trial on
+the same input, the sharp bound over all finite spectra is
+
+                                                  Pflag ≥ hb (L).                                            (21)
+
+At most three energy levels attain it. A restricted spectrum can cost more.
+
+Proof of necessity
+Use the spectral probability measure of G in ρ, and put θ = t(E − E∗ ) with E∗ = −µ/λ.
+Evolve a purification on its live factor. Trace distance contracts under partial trace and the
+purifications have overlap of modulus |Ee−iθ |. Hence E(1 − cos θ) ≥ L.
+The exponential average of sin2 ((λE + µ)u) at rate κ is 2θ2 /(b2 + 4θ2 ). Folding θ onto [0, π]
+at fixed cosine can only decrease this value. The expectation therefore exceeds or equals
+Ehb (1 − cos θ). Jensen gives (21), since hb is nonnegative, convex and zero at zero, hence
+nondecreasing.
+
+Imperfect calibration
+                               √           √          √                             √
+If kC − λG − µIkop ≤ ∆, replace hb (L) by ( hb (L) − 2∆/κ)+ as a lower bound on Pflag .
+Duhamel gives amplitude error at most u∆ at sampling time u. Take the weighted L2 norm
+using Eu2 = 2/κ2 . Equation (20) can supply ∆ for a fit with measured nonzero gain.
+
+A flag reports contact with this pointer. The clock test concerns a free run. Equation (21) does not equate the
+flag rate with a loss of clock contrast in the coupled run.
+
+The Cost of Returning Ready    /   Working paper                                         29 December 2026     47
+
+[[page 48]]
+DISTINCTIONS                /   FINITE SYSTEMS                                                      32I ATTAINMENT
+
+Three levels suffice
+For 0 < θ < π put z = 1 − cos θ. The derivative rb′ (z) is 4b2 θ/[(b2 + 4θ2 )2 sin θ]. Its logarithmic
+derivative in θ, divided by θ, is
+                                  (            )
+                                    1    cot θ           16
+                                       −         −             .
+                                    θ2     θ         b2 + 4θ2
+
+The bracket increases from 1/3 to infinity. Its derivative has the sign of a = θ2 + θ sin θ cos θ −
+2 sin2 θ, with a(0) = a′ (0) = 0 and a′′ = 4 sin θ(sin θ − θ cos θ) > 0.
+For b2 ≥ 48 the function is convex. Set θ∗ = 0. Otherwise it is concave then convex, and
+zrb′ − rb first decreases from zero, then increases to infinity. Its unique interior zero satisfies
+
+                                                 2b2 tan(θ∗ /2) = θ∗ (b2 + 4θ∗2 ).
+
+Join the origin to this tangent point, then follow rb . The line minimizes rb (z)/z in slope.
+Convexity bounds any minorant by this chord up to the contact, proving the prescription.
+
+A preparation that attains the bound
+Take α = max{θ∗ , arccos(1 − L)} and w = L/(1 − cos α), with w = 0 for L = 0. Use a pure
+state with probabilities 1 − w, w/2, w/2 at energies E∗ , E∗ ± α/t. The overlap after removing
+a common phase is 1 − L. The flag probability is wrb (1 − cos α) = hb (L). □
+
+                                                     b=1            b=4              b = 10
+                  0.25
+   Minimum flag
+
+                  0.20
+                  0.15
+                  0.10
+                  0.05
+                  0.00
+                      0.0              0.2               0.4                 0.6              0.8            1.0
+                                                      Required free clock contrast d
+
+At b = 1, a perfectly distinguishable tick requires at least 0.243761708 probability of a flag, rounded. At
+b = 10 this becomes 0.044915081. A faster sampler can stop before the pointer has responded.
+
+The Cost of Returning Ready               /   Working paper                                   29 December 2026     48
+
+[[page 49]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                         32J EQUILIBRIUM
+
+Which equilibrium does the observer inherit?
+Can equilibrium of the assembled device replace the work premise? There are three physically
+different experiments. Rotate pointer axes so the interaction is Z ⊗ C and write H = I ⊗ G +
+Z ⊗ C. All temperatures here are strictly positive and finite.
+
+Leave the device alone
+The Gibbs state Ω = e−βH / Tr e−βH is stationary for every C, even if [G, C] 6= 0. Thus zero
+change in the bare energy on this state supplies no calibration at all.
+
+Exchange a part with an identical device
+Prepare two independent copies of Ω and exchange only their pointers. Each device now has
+marginal Π = Ωptr ⊗ Ωlive . The excess mean energy per device is exactly
+
+                              β Tr H(Π − Ω) = D(ΠkΩ) + I(ptr : live)Ω .                                  (22)
+
+Here D uses natural logarithms. Add the relative entropies in both directions. The expecta-
+tion of log Π cancels because the marginals match, and D(ΩkΠ) is the mutual information.
+Zero price requires Ω = Π. Taking logarithms and comparing the Z coefficients forces C
+scalar. This swap cost can be recovered by undoing the exchange while both copies are
+available. It is an energy difference, with no irreversibility claim.
+
+Renew an independent bare load
+Prepare the Gibbs state for G with an independent unbiased pointer in the sign basis. The
+two unitaries each have nonnegative bare energy change. If their mean vanishes, both preserve
+that Gibbs state, since β times the change equals the relative entropy of the output from the
+input. For a single duration τ with τ diam(G ± C) < 2π, the exponentials separate distinct
+eigenvalues on each branch. Commuting with the Gibbs state then forces [G, C] = 0. The
+converse holds at every time.
+
+The sign probabilities alone matter after tracing out the pointer. Equal coherent amplitudes give the same re-
+duced dynamics. Equation (22) compares the full energy before and after the exchange, while the last experi-
+ment measures the bare energy of the live system.
+
+The Cost of Returning Ready    /   Working paper                                     29 December 2026      49
+
+[[page 50]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                      32K   FINITE MEMORY
+
+Can a single surviving bit constrain the law?
+A further test uses neither equilibrium nor a derivative of work. Give a D-dimensional live
+register successive independent sign cells of equal weights. Each cell interacts once for duration
+τ > 0 and leaves the accessible system. Take τ diam(G ± C) < π. The two live unitaries are
+U± = e−iτ (G±C) , and the channel Φ is the equal mixture of their conjugations. There are no
+intermediate recovery operations.
+Theorem 17. For D ≥ 2 the following are equivalent.
+
+   1. Two inputs remain perfectly distinguishable on the live system after D2 − 1 cells.
+   2. G, C have a common nontrivial reducing projection.
+   3. One classical bit can be preserved on the live system through arbitrarily many such
+      interactions.
+
+A reducing projection commutes with both generators. Its two sectors retain a bit, so only
+the first implication needs proof.
+
+First step. Exclude peripheral motion
+Suppose the common commutant consists of scalars. This is equivalent to the absence of
+such a projection, by taking Hermitian parts and spectral projections. If Φ(X) = ξX with
+|ξ| = 1, equality in the Hilbert–Schmidt triangle inequality gives U± XU±† = ξX separately.
+All adjoint frequencies of the two Hamiltonians lie strictly between −π/τ and π/τ . There is
+only one frequency ω for that phase, so
+
+                                      [G, X] = ωX,          [C, X] = 0.
+
+Thus X † X commutes with both and is scalar. A nonzero X is invertible. Taking the trace of
+G − XGX −1 = ωI gives ω = 0. It follows that X itself is scalar.
+The channel is a contraction in the Hilbert–Schmidt norm. No peripheral Jordan block can
+grow. In finite dimension, trace preservation now gives Φn (X) → Tr(X)I/D for every X.
+
+Perfect distinguishability means trace distance one. The two preparations may be chosen for this single horizon.
+No replacement of input information from a protected external memory is permitted. The bound on the number
+of cells is sufficient, with no claim of minimality.
+
+The Cost of Returning Ready     /   Working paper                                     29 December 2026       50
+
+[[page 51]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                      32L FINITE MEMORY
+
+Why a finite stock is enough
+Let Wn be the length-n products of the two unitaries. Define the complex matrix subspace
+
+                            Sn = span{W † V : W, V ∈ Wn },              S0 = CI.
+
+             words on the left with the same letter shows Sn ⊆ Sn+1 . Padding on the right
+Padding both ∑
+yields Sn+1 = a,b Ua† Sn Ub . A plateau is permanent.
+The Choi matrices of Φn converge to the positive definite Choi matrix of complete depo-
+larization. Eventually the Kraus words span all matrices, because their vectorizations span
+the Choi range. Hence eventually Sn = MD . Starting at dimension one, it must reach full
+dimension by D2 − 1. For two nonzero vectors x, y, orthogonality of their output supports
+would require hx|W † V |yi = 0 for all word pairs, impossible at full span. Mixed inputs cannot
+help because each pure component contributes its support. This proves Theorem 17. □
+
+What finite observers can infer
+A verified restriction on the allowed contacts can strengthen the conclusion. If the only
+admissible C sharing any reducing subspace with G are affine in G, then one perfect bit forces
+(18). This hypothesis is substantially stronger than a classification of commuting contacts.
+Theorem 17 is independent of that proposed classification.
+
+Where the lost information went
+With coherent sign cells the joint evolution is an isometry. Recovering all outgoing cells
+permits reversal. With access only to the live system we have a genuine finite bound. A very
+weak noncommuting contact can still preserve a bit with fidelity arbitrarily close to one at
+this horizon. The theorem supplies no uniform gap in approximate fidelity.
+
+A collision schedule and the withdrawal of the used signs are premises. A position-controlled implementation
+can turn a two-site term into a three-site term. A locality theorem for the original generator has to be checked
+again on the enlarged apparatus.
+
+The Cost of Returning Ready     /   Working paper                                     29 December 2026       51
+
+[[page 52]]
+DISTINCTIONS    /   FINITE SYSTEMS                                              32M   A FINITE CERTIFICATE
+
+How close to perfect could the bit be?
+For the normalized Kraus words Ka = 2−n/2 Wa , count each sign string, including repetitions.
+Vectorize in the Hilbert–Schmidt metric. Set
+                              ∑
+                         Jn =    |Ka† Kb ihKa† Kb |, γn = λmin (Jn ).
+                                     a,b
+
+This is the unnormalized Choi matrix of (Φn )∗ Φn in the corresponding convention. It can be
+computed without enumerating sign strings. The proof of Theorem 17 gives γD2 −1 > 0 when
+the common commutant is scalar.
+
+A bound from overlap
+For pure inputs x, y, the overlap of the outputs σx , σy obeys
+                                          ∑
+                             Tr(σx σy ) =    |hx|Ka† Kb |yi|2 ≥ γn .
+                                                a,b
+
+The last step tests Jn on the unit matrix vector |xihy|. Bilinearity extends the bound to
+                                                                  √ √
+mixed inputs. The overlap is at most the squared trace norm of σx σy . By purifying the
+two outputs with the relative unitary from the polar decomposition, their purifications have
+this trace norm as their overlap in modulus. Partial trace contracts trace distance, so
+                                                  √
+                                   1
+                                   2
+                                     kσx − σy k1 ≤ 1 − γn .
+
+This gives a one-sided falsification test. It can be loose, especially in large dimension.
+
+Example
+Take G = Z, C = 0.8X + 0.32Z and τ = 0.68. The first three frame ranks are 2, 4, 4. At step
+three γ3 ≃ 0.4063, so even the best binary code has contrast below 0.771. The same example
+gives an energy increase of about 0.399 per copy on exchanging pointers at β = 0.72. With
+C = 0.6Z the protected population bit survives and the frame stays singular.
+
+These are direct matrix tests of a specified channel. A bound on γn inferred from measurements would require
+propagating statistical uncertainty. A positive exact gap can be too small to resolve in practice.
+
+The Cost of Returning Ready    /   Working paper                                   29 December 2026      52
+
+[[page 53]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                           32N AUTONOMY
+
+Remove the collision schedule
+Can the timing of the test itself be physical? A single finite apparatus for
+each live dimension needs no sequence of external switches. Its exact
+guarantee holds for every positive observation time.
+Take D ≥ 2, n = D2 − 1 and M = 4D2 + 2. Use M paths, each with sites 0, . . . , n. Write
+A, B as real symmetric matrices on their disjoint union. On each path put an independent
+potential vj in A on each site. On bond j use entries aj of A and bj of B. All other entries
+vanish. The whole machine evolves under one constant Hamiltonian
+
+                                      H = I ⊗ G + A ⊗ I + B ⊗ C.                                            (23)
+
+The cursor starts in the equal superposition of the M path origins, independent of the live
+input. Only the live output is retained. The incoherent uniform mixture of origins gives
+exactly the same channel, since paths never mix.
+Theorem 18. For Lebesgue almost every design (v, a, b) in any open bounded box, the
+following statements hold simultaneously for every Hermitian pair G, C and every T > 0.
+
+   1. If the joint commutant of G, C is scalar, the reduced channel has positive definite Choi
+      matrix. Every input gives a full-rank output.
+   2. Otherwise a fixed pair of preparations for that G, C stays perfectly distinguishable for
+      all times.
+
+Preserving one perfect bit at even one positive time is equivalent to a nontrivial common
+reducing projection. A bit here belongs to the live system alone, with no outside decoding
+key.
+
+  Choose the apparatus first. The generators, observation time and input code may be cho-
+  sen later. The proof must control an uncountable family of tests with a single exceptional
+  set of designs.
+
+A design consists of M (3n + 1) real parameters. The cursor has M D 2 orthogonal states. A single occupied
+path in a run still requires physical provision for the alternatives. Section 32Q gives a smaller sufficient size.
+
+The Cost of Returning Ready     /   Working paper                                       29 December 2026       53
+
+[[page 54]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                               32O PROOF
+
+What can the live contact explore?
+Write C(s) = eisG Ce−isG . Let A be the complex unital algebra generated by the full orbit
+{C(s) : s ∈ R}. It is closed under adjoint.
+
+Lemma. A scalar joint commutant implies a full orbit algebra
+Conjugation by eitG preserves A. It permutes its finitely many minimal central projections
+continuously, hence fixes each one. Such a projection commutes with G and C. Thus there is
+only one central block.
+By the finite-dimensional structure of matrix ∗-algebras, in a suitable basis A = Mr ⊗ Im .
+To see the decomposition, split its identity into minimal projections. The compression at
+each minimal projection is scalar by spectral calculus. A nonzero corner between two of them
+is therefore a multiple of a partial isometry connecting them. Connectivity is forced by the
+scalar center. Compositions through a chosen reference projection give matrix units, and their
+common rank is m.
+Expand G in an identity and traceless Hermitian basis on the second factor. Since [G, X ⊗ I]
+belongs to A for every X, every coefficient on a traceless second-factor basis element is scalar
+on the first factor. Hence G = Gr ⊗ I + I ⊗ Gm . For m > 1 any rank-one eigenprojection of
+Gm tensored with Ir would reduce both G and C. Thus m = 1. □
+
+How long a word is needed?
+The linear span of products of at most k orbit elements, including the empty word, grows
+from dimension one. If it stops growing, multiplication by any generator stays in the span and
+it never grows again. Hence products of at most n = D2 − 1 elements suffice. This argument
+allows repeated or coincident frequencies.
+
+If a joint reducing projection exists, I ⊗ P commutes with (23). Its two live sectors certify the second part of
+Theorem 18 directly.
+
+The Cost of Returning Ready     /   Working paper                                     29 December 2026       54
+
+[[page 55]]
+DISTINCTIONS     /    FINITE SYSTEMS                                                              32P PROOF
+
+A single path can test every matrix element
+Fix a tuple (G, C, T, X) with scalar joint commutant, T > 0, and any nonzero complex D by
+D matrix X. On one path let
+
+                           K = hn|e−iT Hpath |0i,      f (v, a, b) = Tr(X † eiT G K).
+
+We claim this real analytic, complex-valued function is not identically zero. Suppose it were.
+Multiply every hopping on this path by a variable h and consider the coefficient of hn . There
+is only one shortest walk to the endpoint. In the interaction picture of the potentials and free
+live motion its coefficient, apart from (−i)n , is
+                ∫                                      [                          ]
+                                 ∑n                         ∏
+                                                            1
+                                                              (                 )
+                              e−i j=0 vj (sj+1 −sj ) Tr X †     aj I + bj C(sj ) dn s,
+                     0<s1 <···<sn <T                           j=n
+
+where s0 = 0, sn+1 = T , with later factors on the left. This must vanish for every choice of
+parameters. An identity in any open box extends to all real parameters by analyticity.
+The first n dwell times give independent coordinates on a compact simplex after taking its
+closure. Set vn = 0 and take derivatives in the remaining potentials. Every polynomial mo-
+ment of the continuous trace factor vanishes. Polynomials uniformly approximate its complex
+conjugate on this simplex. Thus its squared modulus integrates to zero, and the trace vanishes
+throughout.
+Select I or C(sj ) independently at every position. This kills the pairing of X with every
+ordered subword on the open time simplex. Each pairing is analytic in its selected times, so
+it vanishes for all real times in any order. The lemma in §32O gives X = 0, a contradiction.
+□
+
+Differentiation, variation of potentials and the interaction picture are proof devices. The working apparatus
+runs a fixed Hamiltonian once. The live observer never has to undo its free motion or synthesize a matrix chosen
+by the proof.
+
+The Cost of Returning Ready       /    Working paper                                    29 December 2026     55
+
+[[page 56]]
+DISTINCTIONS      /   FINITE SYSTEMS                                                                    32Q PROOF
+
+One apparatus for uncountably many tests
+The tuple z = (G, C, T, X) of §32P has at most p = 4D2 + 1 real coordinates. Denote the
+design variables of path j by uj and all design variables by u, of total dimension q. Call (z, u)
+bad when every endpoint pairing f (z, uj ) vanishes for an admissible tuple.
+
+Why the exceptional designs form a null set
+At a bad point, the real analytic function |f (z, uj )|2 has a finite-order nonzero derivative in
+uj by §32P. Choose one of lowest order, and remove its last differentiation. The resulting
+derivative gj vanishes at the point, and has a nonzero partial derivative in one coordinate of
+uj .
+For each such choice, the M equations gj = 0 have independent gradients where those partials
+are nonzero. The design part of their Jacobian contains an invertible diagonal minor. By the
+implicit function theorem the selected points lie on smooth charts of dimension q + p − M .
+We can use countably many charts by second countability and there are only countably many
+derivative choices.
+Project these charts onto the design coordinates. A smooth map from dimension less than q
+into Rq has null image, by locally bounding its derivative and covering by small cubes. Here
+M = p + 1. The entire projection is null.
+Outside it no nonzero X annihilates all endpoint matrices for any admissible  √ tuple. The
+                      iT G
+common left unitary e      preserves span. The endpoint matrices divided by M are Kraus
+operators already spanning MD . Their vectorizations give a positive definite contribution to
+the Choi matrix. □
+
+Fewer paths suffice
+Diagonalize G, subtract its first eigenvalue and use phases to make a spanning tree of off-
+diagonal entries of C real positive. Such a tree exists by irreducibility even in a chosen
+degenerate eigenbasis. Transform X along with them and divide it by one nonzero entry.
+There are finitely many gauge choices for the tree and entry. We now need (D − 1) + (D2 −
+D + 1) + (2D2 − 2) + 1 = 3D2 − 1 coordinates, so 3D2 paths suffice by the same proof.
+
+This is an existence result for exact designs. It does not certify a particular rounded design for all future contacts.
+No minimality claim is made.
+
+The Cost of Returning Ready       /   Working paper                                         29 December 2026        56
+
+[[page 57]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                            32R   ROBUSTNESS
+
+What a nearly perfect bit can certify
+Write η for the smallest eigenvalue of the unnormalized Choi matrix of the live channel ΦT
+of (23). The channel minus η Tr(·)I is completely positive, because the latter term has Choi
+matrix ηI. It follows that
+
+                                     sup 12 kΦT (ρ) − ΦT (σ)k1 ≤ 1 − Dη.                                     (24)
+                                     ρ,σ
+
+Indeed the common component cancels in the difference, with the remaining map a channel
+times 1 − Dη, or zero. The smallest eigenvalue using only the endpoint contribution also
+suffices.
+
+A finite operating range
+Measure distance to a common sector by
+
+                         e(G, C) = min{k(I − P )GP kop + k(I − P )CP kop },
+                                           P
+
+where the minimum runs over nontrivial orthogonal projections. This is continuous by com-
+pactness and vanishes precisely on reducible pairs. Fix a good design, bounded closed norm
+balls for G, C, an interval 0 < T0 ≤ T ≤ T1 < ∞ and a separation e(G, C) ≥ e0 > 0. On any
+such nonempty set η has a strictly positive minimum. Thus sufficiently high contrast forces
+an approximately reducing sector. The constants depend on the design and operating range.
+By continuity this bounded-range conclusion tolerates sufficiently small design errors.
+
+A converse with explicit error
+Use a minimizing P . The off-diagonal block of H across its two sectors has norm at most
+a = max(1, kBkop )e(G, C). Delete the block and its adjoint. Duhamel bounds the difference
+in joint propagators by T a. For an input in either sector, the probability of reaching the other
+is at most T 2 a2 . Reading P therefore achieves contrast at least (1 − 2T 2 a2 )+ .
+
+At T ↓ 0 the channel approaches the identity. At very late times simultaneous recurrence of finitely many
+eigenphases can bring it arbitrarily close again. Exact loss at every positive time coexists with arbitrarily accu-
+rate returns.
+
+The Cost of Returning Ready      /   Working paper                                       29 December 2026       57
+
+[[page 58]]
+DISTINCTIONS                 /   FINITE SYSTEMS                                                     32S EXAMPLE
+
+A clock that tests one bit by moving
+For a live qubit take G = 0.81Z, C = 0.35Z + qX. The cursor uses 18 paths of four sites.
+Each potential and hopping coefficient was drawn once from [−1, 1] and reused. For a qubit
+the largest singular value of the linear Bloch matrix equals the largest possible trace distance
+between two outputs. The translation cancels, and opposite ends of the maximizing diameter
+attain it.
+
+                                               q=0            q = 0.08           q = 0.4    q=1
+                  1.00
+  Best contrast
+
+                  0.75
+
+                  0.50
+
+                  0.25
+
+                         0            2               4                 6               8      10              12
+                                                          Elapsed time in hopping units
+
+At time four the best contrasts are 1, 0.98686, 0.77252, 0.47291 in order of increasing q. At
+q = 0 the population survives. At q = 0.08 the best one-shot decoding success with equal
+priors is still about 99.34 percent. A finite-precision observer can easily miss the distinction
+between longevity and exact protection.
+
+The physical boundary
+The initial cursor position is ordered. A path mixture can eliminate coherence between
+origins. The path label must then stay hidden. Access to the entire pure cursor and live
+system permits exact reversal. No spatial homogeneity, thermal preparation, autonomous
+disposal of the cursor or self-assembly of this apparatus has been proved.
+For a single-site C, a cursor bond can couple to that site. If C is a sum spread over a whole
+network, the factor B ⊗ C already calls for coordination across that network. A bounded-
+degree path controls only the cursor graph. It does not license instantaneous coupling to
+distant matter.
+
+The numerical example uses direct diagonalization and independent endpoint checks. Theorem 18 is an analytic
+assertion about almost every design. The plotted finite grid by itself cannot verify its simultaneous quantifiers.
+
+The Cost of Returning Ready                /    Working paper                               29 December 2026    58
+
+[[page 59]]
+DISTINCTIONS    /   FINITE SYSTEMS                                              32T    ADMISSIBLE CONTACTS
+
+What would turn survival into universality?
+The preceding theorem does not impose a particular form on a contact preserving one bit. For
+example, C = G2 can preserve every energy population. A further restriction on the available
+contact space can rule out such examples.
+
+A conditional implication
+Fix a simple-spectrum G and let V be a real linear space of candidate contacts containing
+I, G. For each nontrivial spectral cut P of G, test
+
+                                        C ∈ V 7−→ (I − P )CP.
+
+If every such real linear map has kernel of dimension two, then in a good design of (23) a
+perfect bit at one positive time forces C = λG + µI. Indeed Theorem 18 supplies a common
+projection, simplicity makes it one of the cuts, and its kernel is already exhausted by I, G.
+Conversely every such affine C retains the energy populations.
+This is a direct finite test if the matrices are specified. It can require exponentially many
+cuts in the live dimension. A theorem covering all cuts of generic two-body networks would
+remove this enumeration. This paper does not establish a generic threshold or certify the
+ranks of all those maps.
+
+Why the restriction matters
+For s qubits the space( )of one- and two-body Hermitian operators including the identity has
+dimension 1 + 3s + 9 2s . A rank-one cut imposes at most 2(2s − 1) real conditions. At six
+qubits the dimensions are 154 and 126. At seven they are 211 and 254. Counting excludes the
+two-dimensional kernel at six and permits it at seven. Sufficiency requires additional proof.
+
+  A common sector protects a bit. Common scale requires a restriction on possible contacts.
+  A zero pointer flag is a further demand, and only that demand freezes the tested motion
+  at nonzero common gain.
+
+The test above uses the live contact space. A controller can change physical interaction order in the enlarged
+system. Neither a space of local constraints nor the gravitational field equations follow from a single global
+spectral cut.
+
+The Cost of Returning Ready    /   Working paper                                      29 December 2026     59
+
+[[page 60]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                  32U LIMITED ACCESS
+
+Keep everything except the endpoints
+The pure cursor version of Theorem 18 has a stronger interpretation. Encode its position by
+one excitation among the sites. Keep the live system and every nonterminal site coherently.
+Withhold only the last site of each path. Denote the endpoint Kraus matrices, including the
+initial weights, by Kj , and write L for the single remaining component of the joint isometry.
+After tracing out terminal sites the accessible state is a direct sum
+                                                 ∑
+                                    LρL† ⊕            Kj ρKj† .
+                                                       j
+
+In the second block the visible cursor sites are vacuum. The two blocks have orthogonal
+hidden occupations. No other path record has been erased.
+Let p = kI − L† Lkop and let ηend be the minimum eigenvalue of the unnormalized Choi matrix
+of the endpoint map. For the best accessible output trace distance dmax over pairs of inputs,
+
+                                     1 − p ≤ dmax ≤ 1 − Dηend .                                      (25)
+
+The upper bound uses the common√positive channel component in the vacuum block just
+as in (24). For p < 1 write L = U L† L. Keep the first block and apply the contraction
+√
+  1 − p(L† L)−1/2 U † . This recovers any input perfectly with probability 1 − p. Orthogonal
+inputs then give the lower bound. At p = 1 it is automatic.
+
+A price for travel
+Let V be the hopping part of (23), x = T kV kop . The diagonal evolution preserves every
+position. In the interaction expansion the first n − 1 orders and the constant term cannot
+reach an endpoint. Therefore
+                             (             )2 
+                                ∑∞                   {                }
+                   p ≤ min 1,        xk /k!      ≤ min 1, e2x x2n /(n!)2 .
+                                              
+                                       k=n
+
+For irreducible pairs the upper bound in (25) is strictly below one at every positive time, yet
+the loss can be factorially small in path length.
+
+This bound concerns motion on the apparatus. The Hamiltonian has analytic short-time tails. A strict front
+needs a different dynamics. No geometric locality of a distributed C is implied.
+
+The Cost of Returning Ready   /   Working paper                                   29 December 2026     60
+
+[[page 61]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                 32V   A STRICT FRONT
+
+A discrete experiment with no early loss
+A second construction makes the time of first loss exact in the cursor graph. Assume a fixed
+elementary update. Each position has a right and left internal direction. After a free live
+rotation U = e−iτ G apply the site coin
+
+                                         exp[−iXdir ⊗ (aj I + bj C)].
+
+Then move right or left by one site according to direction. At an outward boundary stay
+put and reverse direction. This shift is a permutation. Repeat exactly the same rule. Start
+uniformly and coherently at the origins facing right and withhold only endpoints as in §32U.
+Let l = 1 + D(D − 1) and choose N = (D2 − 1)l bonds per path. Use 4D2 + 2 paths with
+independent site parameters. Fix τ > 0 and assume τ diam G < π.
+Theorem 19. Almost every such design preserves the entire quantum input on the accessible
+part for every step before N . At step N , simultaneously for every pair obeying the spectral
+assumption, a perfect bit survives precisely when there is a nontrivial common reducing
+projection.
+
+Proof
+Before step N there is no endpoint amplitude, so the accessible map is an isometry. At the
+first arrival only the path with all steps right contributes. After removing the common final
+free motion its endpoint matrix, apart from normalization, is the time-ordered product
+
+                              ∏
+                              1
+                                    cos(aj−1 I + bj−1 Cj ),   Cj = U −j CU j .
+                              j=N
+
+If a witness annihilates this matrix for all parameters, select identity factors by setting a =
+b = 0. At each remaining site take one b derivative at a = π/2, b = 0. This selects −Cj .
+Therefore the witness annihilates every ordered subword of the Cj .
+
+The pulse angle and rotation are parts of the repeated unitary. This model assumes an elementary discrete
+update. It does not obtain strict finite speed from a continuous finite Hamiltonian.
+
+The Cost of Returning Ready    /     Working paper                               29 December 2026     61
+
+[[page 62]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                   32W    A STRICT FRONT
+
+No external timing decisions
+The orbit C(s) is a sum of at most l distinct frequency components. The condition τ diam G <
+π separates their phases modulo 2π. By the Vandermonde determinant, the Cj from any
+l consecutive steps span all frequency components, hence every C(s). Repeated gaps are
+combined into one component.
+Divide the N positions into D2 − 1 consecutive blocks of length l. Choosing at most one
+factor per block, linear combinations of ordered subwords now span all products in §32O. For
+irreducible pairs this forces the witness to vanish. The analytic parameter argument of §32Q
+applies to the endpoint functions, with τ fixed. It makes their span full simultaneously for all
+such pairs. Equation (25) gives the strict loss. A common reducing projection, if present, is
+preserved by every step. □
+
+How much of a distinction arrives?
+The endpoint block has a simple upper bound. If every forward factor has norm at most
+c < 1, the worst endpoint probability is at most c2N after summing the equally weighted
+paths. Thus the first exact loss need not be a resolvable signal. One can keep this bound on
+a bounded set of contacts by choosing an open interval of angles away from multiples of π
+and sufficiently small |bj |.
+
+The remaining locality assumption
+Both constructions use the same C wherever the cursor meets the live system. A path index
+may be an internal degree of freedom of a single laboratory. In that interpretation it gives an
+order of interactions, with no assertion about physical distance.
+If the sites are instead spatially separated, one must specify how the live material gets to the
+contacts and how the accessible outputs return to the observer. The premise that one remote
+system can be acted on at every position is not a causal implementation. A self-contained
+spatial realization must charge propagation, routing, preparation and the eventual recovery
+of used matter.
+
+  The exact front in this construction belongs to the interaction graph. Deriving that graph,
+  and a common speed on it for the material and the apparatus, remains an independent
+  problem.
+
+For the qubit of §32S with q = 0.4, the walk in front.py keeps every state through eight steps. At step nine
+(25) places best contrast in [0.93968, 0.99438], rounded outward. The decoding bounds grant joint operations
+on the accessible part.
+
+The Cost of Returning Ready    /   Working paper                                   29 December 2026      62
+
+[[page 63]]
+DISTINCTIONS    /   FINITE SYSTEMS                                            32X   SERVICE ON A SECTOR
+
+When the clock has to work on every input
+Compare exact access with approximate storage after losing some of a network at readout.
+A finite clock adds a second obligation. How many sectors can stay quiet while admitting
+internal motion?
+Suppose C = λG + µI with λ 6= 0. In the exponential experiment of §32, require Pflag ≤
+p < 1/2 on every input of a G-invariant sector. This is stronger than the promise on a single
+preparation in §32H.
+Theorem 20. The whole sector must lie in the spectral band
+                                               √
+                                             κ      p
+                          |E − E∗ | ≤ W =               ,
+                                            |λ| 2 − 4p
+
+and this is sufficient. Consequently the sum of dimensions of orthogonal qualifying sectors
+cannot exceed the spectral rank in this band. If even one state in such a sector must have
+free clock contrast at least d after time t, the sharp universal price is
+
+                                           2 arcsin2 d
+                                  p ≥                    ,    b = κt/|λ|.                            (26)
+                                        b2 + 4 arcsin2 d
+
+Proof
+Every energy eigenvector in the sector must pass. Solve the single-energy flag inequality in
+§32H for |E−E∗ |. Conversely the effect is diagonal in energy, so every state in the band passes.
+If tW ≤ π/2, the real part of the centered free overlap is at least cos(tW ). The purification
+argument of §32H gives d ≤ sin(tW ). For larger tW the necessary condition tW ≥ arcsin d
+already holds. Substitution gives (26). Two symmetric energies E∗ ± arcsin(d)/t with equal
+amplitudes attain equality, with a single level sufficient at zero. □
+
+  For b = d = 1, quietness on a single preparation costs at least 24.38 percent in flag
+  probability. Quietness on every state of a sector containing such a clock costs at least
+  45.40 percent. The difference comes from the service promise alone.
+
+Equation (26) is the unconvexified function in (21). The same Duhamel correction as in §32H applies to the
+square root of the worst-case flag probability on a fixed invariant sector.
+
+The Cost of Returning Ready   /    Working paper                                  29 December 2026     63
+
+[[page 64]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                 32Y    STORAGE AND CLOCKS
+
+A running pair inside each approximate label
+Here is a greedy construction with two energy bands. Take an s-qubit system. Inside the
+allowed band of §32X select two disjoint sets of energy lines of sizes R− , R+ ≥ L. Require
+every cross-pair to satisfy
+                                 | sin((E+ − E− )t/2)| ≥ d.
+There exist L orthogonal invariant two-dimensional sectors. Each admits a pure state of free
+contrast at least d and every state passes the pointer budget. For each known erased set of k
+qubits there is a fixed decoder of the classical sector label. Its error, uniformly over states in
+each sector and elapsed times at the single readout, is at most
+                       {            ( ) (                                  )}
+                                      s k           1               1
+                   min 1, 2(L − 1)       4                 +                   .
+                                      k       R− − L + 1 R+ − L + 1
+
+Proof
+After selecting j pairs, let PE project on the span of their reduced supports
+                                                                       ∑      outside the erased
+        ( )rank is at most 2j 2 . Thus the positive operator S = E PE ⊗ IE has trace at
+                                 k
+set E. Its
+most 2j ks 4k . Select one unused line from each set minimizing expectation of S there. The
+expectation on either line is bounded by this trace divided by R± − j. The total of the two
+bounds controls the operator norm of the positive compression of S to the new pair.
+For each E, assign the orthogonal increment of the reduced support span to the new label.
+Every state of the pair has reduced support in the enlarged span. Its error is at most its weight
+on the old span and hence at most the bound above. Fill any unassigned space arbitrarily.
+The estimate increases with j, giving the result at L − 1. The equal superposition in each
+pair has the claimed free contrast. □
+
+This protects the label after a single known loss. The tick contrast is for the full free state. The label decoder
+might erase the tick, and tracing out material might already hide it. A fast local encoder, a surviving phase read-
+out and repeated repair are all additional obligations.
+
+The Cost of Returning Ready      /   Working paper                                        29 December 2026      64
+
+[[page 65]]
+DISTINCTIONS     /   FINITE SYSTEMS                                                                33   CHECKS
+
+What survived attempts to break the model
+
+   Check                                                Result
+
+   Direct spectrum and spin addition through            Agreement      across   all   tested    phase-mark
+   seven cells                                          strengths
+   64 cells, 95 percent return                          4.000 retained bits without marks, 17.818 at
+                                                        q = 1/64, 63.926 at q = 1/2
+   Random channels and two-handle return                160 trials of (6), including direct evaluation
+                                                        with separable mixtures
+   Support-wide construction                            24 isometries checked by full matrix identities,
+                                                        including coherent memory inputs
+   Naive four pure probes                               Spurious coefficient 0.5 in a measure-and-
+                                                        prepare example. Corrected coefficient zero
+   Coupled three-cell state in 11 ports                 Coherent loss zero to numerical precision, de-
+                                                        phased loss 0.438790
+   Native capture                                       Sylvester and quadrature difference below
+                                                        10−12
+   Private load changes on two qubits                   Two-dimensional kernel, projected G2 residual
+                                                        2.07938 in the test convention
+
+How to use the checks
+The scripts give small direct calculations, including cases where the proposed conclusion
+should fail. The support checks test matrix identities independently of which pure internal
+state is selected. The contrast calculation includes both signs of the spectator preparation.
+The dephased example distinguishes a single handover from a persistent noise process.
+The exact support costs, large-N laws and continuum implications are proved analytically
+under their respective assumptions. The checks do not simulate an assembled observer at
+macroscopic size, verify a continuum limit or establish that our universe uses the proposed
+calibration. No formal proof assistant was used here.
+
+The packet includes a deterministic runner for the calculations, an offline lab and three technical supplements.
+
+The Cost of Returning Ready     /   Working paper                                     29 December 2026       65
+
+[[page 66]]
+DISTINCTIONS   /   FINITE SYSTEMS                                                34   SYNTHESIS
+
+What a finite world can afford
+An observer can carry a condensed history through the replacement of every working cell.
+What makes the process expensive is independent evidence escaping into degrees of freedom
+it cannot clean, or a promise to keep serving even every unlikely continuation. The difference
+between accessible work space, total occupied space and exact reserve is measurable.
+
+The strongest positive result
+The observer can demand two services from its controls. It can use them to set a process, and
+it can ask to receive them back in operational condition. The reverse response that appears
+in the second service has a quantitative meaning in the first. We can measure its absence
+with two qubits, bound the reserve it consumes and compute the canonical area and quantum
+fluctuations required for a continuous response. These statements survive arbitrary internal
+rearrangements within their stated models.
+
+The strongest obstruction
+A system can keep a distinction alive by avoiding contact altogether. It can store a phase in a
+correlated stationary state. It can also allow full reciprocal back reaction and pay no one-way
+price. All three options block an argument from persistence alone to gravity. Theorem 15
+narrows the freedom of a passive, privately retunable contact. It still leaves a scalar offset
+and the question of which directions admit that test.
+
+A decisive next experiment
+Use the same material to supply the contact and to undergo it. Exchange a small part of the
+load with the apparatus while retaining its interactions with neighbors. Measure whether the
+residual response lies in the private correction space in (20). Independently measure the two
+reverse impulses and the four-mixture return witness. A detectable shared correction would
+locate the exact point where the present calibration fails. A passive private fit would justify
+testing which reference cancels the scalar term.
+
+  Theorem 18 removes the external switching schedule. Theorem 19 locates the first loss
+  in a discrete walk. The next step is to make the endpoint physically inaccessible through
+  the same finite interactions that build the cursor and transport its material.
+
+The Cost of Returning Ready   /   Working paper                          29 December 2026     66
+
+[[page 67]]
+DISTINCTIONS    /   FINITE SYSTEMS                                                           35   SOURCES
+
+Lineage and scope
+Related papers
+How an Observer Builds a Standard supplies the earlier instruments, delayed questions and
+compensated counter. What Two Observers Owe motivates the use of mixed commutators.
+The Cost of Measuring Geometry and What the Clock Gives Back are companion papers. The
+conditional results here stop short of a classification of the field dynamics.
+
+External context
+C. E. Shannon, Coding Theorems for a Discrete Source With a Fidelity Criterion, and A.
+Nayak, Optimal lower bounds for quantum automata and random access codes, give the rate-
+distortion and quantum random-access background to §§6–10. Our task additionally con-
+strains a successful Schmidt subspace and the total tag support.
+J. E. Marsden, Lectures on Mechanics, chapter 2, for cotangent momentum maps. K. R.
+Parthasarathy, Symplectic Dilations, Gaussian States and Gaussian Channels, and F. Caruso,
+J. Eisert, V. Giovannetti and A. S. Holevo, The optimal unitary dilation for bosonic Gaussian
+channels, give background on linear canonical extensions.
+D. Kouznetsov, R. Ortega and D. Rohrlich, Quantum Noise Limits for Nonlinear, Phase-
+Invariant Amplifiers, for earlier nonlinear gain bounds. Section 24 uses a coherent-state
+tangent projection and gives its proof directly.
+
+Companion proofs
+The factory, readiness and controller supplements prove the implementation and resource
+claims referenced in the main text.
+
+Research draft · 29 December 2026. These are conditional results. No claim of priority, independent review,
+machine verification or experimental confirmation is intended.
+
+The Cost of Returning Ready   /   Working paper                                   29 December 2026      67

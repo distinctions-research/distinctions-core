@@ -1,0 +1,930 @@
+[[page 1]]
+D I S T I N C T I O N S / A F I E L D G U I D E
+
+What a learner
+keeps
+Six groups change. An old memory buys time.
+
+Follow any orange square. It changes groups between visits. The three green circles
+beside it stay together.
+
+ASTRA / 15–16 DECEMBER 2026                                       OPEN THE BOOK →
+
+[[page 2]]
+D I S T I N C T I O N S                                    WHAT A LEARNER KEEPS
+
+THE SHORT ANSWER
+
+Remember who belonged together
+A returning learner faced a new rule in every lesson. It
+recognized enough of the old organization to learn much faster
+the second time.
+After 16 lessons it scored 82% on new problems. A twin whose earlier
+visit used different names scored 52%. Both reached 95% by lesson 128. A
+final score alone would have missed the main benefit of memory.
+Then some learners seemed to forget. The old record was still inside. For
+six striking losses, changing where the search began raised the average
+from 57% to 89%. For another learner that same intervention ruined a
+good answer.
+
+  My first choice for the next experiment is a learner that can consult two
+  old possibilities before committing. It has to decide with the evidence
+  available at the time. We picked the six losses after seeing them.
+
+These are controlled computer experiments. The strongest result concerns
+an explicit memory and a search procedure. A separate neural experiment
+starts on page 13.
+What ties the work together is a test you can reuse. What could two
+situations agree on right now, yet force you to do differently later?
+If you merge those situations in memory, you lose the ability to respond
+to the difference.
+Pick a starting point
+3     The idea behind Distinctions, in three stickers
+5     A network that can say the carry and still get the sum wrong
+7     The returning learner and its twin
+13    What can travel from one neural task to another?
+16    Three questions about proof, information and reconstruction
+19    A mathematical result about repeating directions
+20    Five predictions, three setbacks and a next experiment
+23    How to use the research collection
+
+CONTENTS   RESULTS   SOURCES                                             2 / 24
+
+[[page 3]]
+D I S T I N C T I O N S                                         WHAT A LEARNER KEEPS
+
+01      /    THE FRAMEWORK
+
+Three stickers and a lie
+Imagine a shop that puts up to three kinds of stickers on a box. Each
+sticker is either present or absent. Boxes may carry only an even number
+of stickers. That leaves these four possibilities.
+
+            000               011                   101                   110
+
+ Invented item                                 111        All three pairs occur.
+
+A filled circle means yes. Read from left to right. A zero means the sticker is absent.
+
+A customer claims to own the bottom box. Check the first two stickers.
+The last legal box has both. Check the first and third. The third legal box
+has those. Check the last two. The second legal box has them.
+Every inspector who sees just a pair can find a real example that agrees.
+Nobody can produce the box.
+What does it mean to call something an object?
+The manuscript begins with the questions we can ask and the
+combinations we forbid. Within this description a complete, possible
+record counts as an object. If we know only the first two answers, keep all
+legal records that fit. What they agree on is forced.
+Here, two yeses already force a no, if a legal box is promised. Checking
+the customer’s unsupported claim takes all three answers.
+
+     The difference between identifying a possibility and rejecting an
+     impossibility shows up again when a learner tries to reuse what it knows.
+
+Framework §§1–4 · Exact example                                      NOTES 1, 54, 215
+
+CONTENTS      RESULTS   SOURCES                                                 3 / 24
+
+[[page 4]]
+D I S T I N C T I O N S                                WHAT A LEARNER KEEPS
+
+02   /     QUESTIONS
+
+Nine possibilities, two prices
+Suppose I choose one row in one of these two tables. I tell you which
+table. You may point to any column and ask whether the chosen square is
+green. How many questions guarantee you can name the row?
+                A single cutoff                   At most one mark
+            0                                 0
+            1                                 1
+            2                                 2
+            3                                 3
+            4                                 4
+            5                                 5
+            6                                 6
+            7                                 7
+            8                                 8
+
+                  5 yes, 4 no                       1 yes, 8 no
+
+On the left the row number tells you how many squares to fill, starting at
+the left edge. The highlighted question rules out at least four rows. Keep
+dividing the remaining options in half. Four questions suffice. Three could
+give only eight different sequences of replies.
+On the right row zero is empty. Each other row has just one green
+square. Every no eliminates only one candidate. If I chose the empty row,
+you must ask all eight questions.
+Where is the cost hiding?
+Both tables need four bits to write down the number of a row. You could
+ask me to send that number if our rules allowed it. But your instrument
+can read only one square at a time.
+With 1,024 rows of the same kinds, the worst cases are 10 questions and
+1,023. The number of possible objects leaves out which observations can
+separate them.
+
+Framework §§8–11 · Exact decision costs                      NOTES 1, 90–91
+
+CONTENTS    RESULTS    SOURCES                                      4 / 24
+
+[[page 5]]
+D I S T I N C T I O N S                                    WHAT A LEARNER KEEPS
+
+03     /   COMPUTATION
+
+Two ways to get 02
+A network learned to add columns from right to left. Its first
+wrong move is easier to see if we stop it one column early.
+Take 100 + 902 and 101 + 901. The correct answer to both is 1002. Work
+from the right. After two columns, both sums end in 02. Neither needs a
+carry. The next digits are 1 and 9 in both problems.
+Columns read so far             Carry             Next pair           Output
+
+     00 + 02 = 02                 0                 1 + 9              1002
+
+     01 + 01 = 02                 0                 1 + 9              0002
+
+Actual answers of learner 41000. The final column shows the complete answer,
+including the overflow on the left.
+
+How can the carry be right and the sum wrong? The network sent sixteen
+numbers to the next column. We could ask it whether there was a carry. It
+always answered that question correctly after two columns in this test.
+The next column could still respond to the other differences in those
+numbers.
+An experiment you can do on paper
+Try all 100 possible pairs of next digits. Write down the digit and
+overflow each time. Two histories that give the same list can stand in for
+one another for that one more step.
+Ordinary addition needs just two lists. This network and its fifteen
+companions offered 1,908 to 2,759 different lists each after two columns.
+
+Framework §§5–8 · Development example                                NOTES 33–35
+
+CONTENTS    RESULTS   SOURCES                                            5 / 24
+
+[[page 6]]
+D I S T I N C T I O N S                                            WHAT A LEARNER KEEPS
+
+04     /       COMPUTATION
+
+One narrow channel
+We trained another version of the same network. The only value it could
+send forward was its estimated chance of a carry. Neither version saw
+sums longer than two columns during training.
+       Carry only, 16                Vector, 16                  Vector, 2 digits
+
+ 100%
+
+     75%
+
+     50%
+
+     25%
+
+     0%
+           0       16        32     64     128     256     384      512    768      1024
+                              Training updates · checks equally spaced
+
+Percentage of whole sums correct. The green and orange curves test sixteen
+columns. The dotted blue curve tests the vector on two. Each point averages the
+same 16 learners in a condition.
+
+At 128 updates the version with sixteen numbers got 99.65% of the short
+sums right and 2.84% of the long ones. At 1,024 updates the long score
+had fallen to 1.09%. The narrow version reached 100% on the long sample
+at 128 and stayed there.
+Can we say anything about a million digits?
+Mark two narrow bands of possible messages, one around zero and one
+around one. For every pair of digits we checked that every input in its
+correct band gives the right digit and lands safely inside the next band.
+Start with zero. The argument repeats as often as we like.
+This worked for all 32 feedforward models trained with the carry channel
+at two learning rates. The proof treats their saved coefficients as exact
+and allows a disturbance of 1/512 between columns. It assumes real
+arithmetic inside each column.
+
+Development curves at rate 0.009 · Separate proof                           NOTES 35–37
+
+CONTENTS        RESULTS   SOURCES                                                   6 / 24
+
+[[page 7]]
+D I S T I N C T I O N S                                      WHAT A LEARNER KEEPS
+
+05   /     MEMORY
+
+A school that never calls roll
+Imagine a school with six groups of four students. Every lesson has a
+different teacher. We want a learner to discover who sits together. After a
+long absence, the school returns. This time one student in every group
+has traded places with another.
+Earlier
+             2      7      1      6   5   16     9   14     11 15        4     8
+
+            13      3     17 18       19 12     20 10       22 23       21 24
+
+Return
+             2      7      1      6   5   16     9   14     11 15        4     8
+
+            13 10         17 12       19 18     20   3      22 24       21 23
+
+The actual groups for learner 51032. Each orange square carries its number to a
+new group. The learner never sees this chart.
+
+What a lesson really is
+Each student is a numbered switch that can be on or off. A teacher
+secretly chooses two groups. Each group gives a yes or no by its own new
+rule. The teacher answers yes if both groups say yes, or in other lessons if
+exactly one does.
+Starting at a hidden setting, flip just switch 1 and ask for the answer. Put
+it back. Flip just switch 2, and so on. A lesson delivers those 24 answers.
+Sometimes the whole row is reversed. Each answer also has a 4% chance
+of an independent mistake.
+Switches that keep affecting the same answers give a clue to the
+grouping. The learner builds possible charts, stores a few, and scores how
+well each explains later rows. There is no announcement when the school
+changes or comes back.
+
+Changed return · Task and measurement                     NOTES 223, 235–237, 252
+
+CONTENTS    RESULTS     SOURCES                                              7 / 24
+
+[[page 8]]
+D I S T I N C T I O N S                                                 WHAT A LEARNER KEEPS
+
+06     /       MEMORY
+
+Follow one learner home
+Learner 51032 spent 618 lessons in other schools. Its twin had the same
+life with one difference. During the earlier visit to this school we
+randomly permuted the switch names. Everything on the return is
+identical.
+           Intact history                          Twin with changed names
+
+ 100%
+
+     90%
+
+     80%
+
+     70%
+
+     60%
+
+     50%
+           0       2      4      8     12     16     24     32     48      64    96     128
+                              Lessons since return · checks equally spaced
+
+One learner and its twin. Each mark is a test. Horizontal spacing shows the order of
+the tests. Read the numbers for the time between them.
+
+At twelve lessons they were still tied near 51%. Four lessons later the
+intact learner jumped to 94%. Eight after that it was down to 52%. By
+lesson 48 both had reached about 95%. Both slipped again at 96.
+How to read a test score
+Pause the learner. Give a separate reader its proposed pairs of groups and
+48 examples of each new problem. Ask for answers to 1,536 other cases.
+Give equal weight to getting yes right and getting no right. Average over
+30 problems.
+This is balanced accuracy. Always saying no earns 50%. We repeat the
+same tests at each age and keep their answers out of the learner’s
+memory. The changes in the curve come from its intervening experience.
+
+A single history · Same test at every age                                             NOTE 252
+
+CONTENTS        RESULTS   SOURCES                                                      8 / 24
+
+[[page 9]]
+D I S T I N C T I O N S                                                  WHAT A LEARNER KEEPS
+
+07      /       MEMORY
+
+A head start that disappears
+We chose the measures and the decision rules before opening 32 new
+histories. Each learner spent between 202 and 692 lessons away. Each
+returned to a school in which every group had changed.
+            Intact history                          Twin with changed names
+
+ 100%
+
+     90%
+
+     80%
+
+     70%
+
+     60%
+
+     50%
+            0       2      4      8     12     16     24     32     48      64    96     128
+                               Lessons since return · checks equally spaced
+
+Means of all 32 histories. The shaded region contains the five checks chosen in
+advance. The two curves coincide at the end.
+
+At lesson 16 the intact learners scored 82.43%. Their twins scored 52.44%.
+At lesson 128 both groups scored 95.18%. Every intact learner improved
+between arrival and lesson 32. The average dipped between 24 and 32.
+Across the five early checks the intact history was worth 24.54
+percentage points. Scrambling a different visit instead changed the
+mean by less than a thousandth of a point. Individual histories could still
+be sensitive to that change.
+
+     Did the gain last? A later count tells us that by lesson 16, 26 of 32 intact
+     learners had scored at least 80% once. Only 13 scored that well at lesson
+     16 and on every check through lesson 128.
+
+Earlier visit intact · Prospective comparison                                          NOTE 252
+
+CONTENTS         RESULTS   SOURCES                                                      9 / 24
+
+[[page 10]]
+D I S T I N C T I O N S                                      WHAT A LEARNER KEEPS
+
+08      /   MEMORY
+
+All thirty-two returns
+Solid green is the intact learner. Dashed orange is its twin. Each plot uses the
+checks on page 9. Horizontal lines mark 50% and 100%. Vertical lines mark lessons
+24 and 32. The number at upper right is the mean early advantage in points.
+
+51032          +8.5    51033      +17.1      51034   +32.4    51035       +14.7
+
+51036         +31.6    51037      +25.6      51038    +5.1    51039         0.0
+
+51040           0.0    51041      +27.1      51042   +42.2    51043       +34.9
+
+51044         +32.3    51045       +0.4      51046   +17.0    51047       +14.6
+
+51048         +24.0    51049      +38.9      51050   +21.6    51051       +30.9
+
+51052         +17.1    51053      +43.1      51054   +39.3    51055       +43.1
+
+51056         +35.1    51057      +29.0      51058   +38.5    51059       +29.3
+
+51060         +25.3    51061      +17.7      51062   +23.2    51063       +25.8
+
+The clean separation in the average hides very different experiences. Find
+51051 and 51038. Look between the two vertical lines. One loses almost
+everything it had gained. The other finally takes off.
+
+Individual trajectories · Lessons 0 to 128                               NOTE 252
+
+CONTENTS     RESULTS   SOURCES                                           10 / 24
+
+[[page 11]]
+D I S T I N C T I O N S                                     WHAT A LEARNER KEEPS
+
+09      /   MEMORY
+
+Did the learner really forget?
+At lesson 24 the reader for 51051 had all fifteen useful pairs of groups
+within reach. By lesson 32 it had none. The old chart was still in memory.
+The learner had chosen a different starting point for its search.
+Learner          Lesson 24             Lesson 32             32 with old start
+
+51051            93.53%               52.16%                         93.35%
+                15 of 15 pairs        0 of 15 pairs                 15 of 15 pairs
+
+51038            52.71%               93.10%                         52.65%
+                0 of 15 pairs        15 of 15 pairs                 0 of 15 pairs
+
+The last two columns use exactly the same new evidence. The final column
+changes only the starting chart. The counts say how many true pairs the search
+makes available before the task examples arrive.
+
+Six learners each lost more than 30 points at this step. All six still had the
+earlier school in memory. Reusing the search start from lesson 24 brought
+their lesson 32 average from 56.86% to 89.32%.
+But do the same for 51038. Reusing the earlier start makes the answer
+collapse. Switching was how this learner found the useful memory.
+What follows from that?
+We selected the six after seeing the losses. Across all 32 histories the same
+replay moved the mean from 81.23% to 85.20%. An operating learner
+would not know it was at lesson 32 of a return.
+
+     When a skill seems to disappear, check what is still in storage, what the
+     search can reach and what the reader does with it. Here those checks give
+     different answers.
+
+Replay after seeing a dip · Exploratory                             NOTES 252–254
+
+CONTENTS     RESULTS   SOURCES                                            11 / 24
+
+[[page 12]]
+D I S T I N C T I O N S                                       WHAT A LEARNER KEEPS
+
+10   /     MEMORY
+
+Which part of a list can go?
+The learner can offer 2,175 possible pairs of groups. It gives each a weight
+based on how well the evidence supports it. The reader gets examples of a
+new problem and lets compatible explanations vote.
+Suppose we must simplify the list. We can keep the 240 most promising
+pairs and their weights. Or we can keep every pair and forget how
+confident we were in each one.
+                                                24 examples        48 examples
+
+240 with weights                                 59.31%              75.32%
+
+2,175 with equal votes                           57.05%              76.88%
+
+2,175 with weights                               59.43%              78.25%
+
+Mean balanced accuracy over the five early checks. Green marks the better of the
+two simplified lists. The last row keeps everything.
+
+With 24 examples, the short weighted list won by 2.26 points. With 48,
+the longer equal list won by 1.56. That is a shift of 3.82 points. We
+predicted the reversal before running these histories. Its size was smaller
+than we had seen in development.
+Additional examples can rule out bad explanations. They cannot vote for
+a useful pair that has already been thrown away. With fewer examples,
+the old weights help sort the survivors.
+What would we actually use?
+The full weighted list did best here. The short one was about five times
+faster to read at 48 examples on the test machine. These comparisons
+change the amount of information and the work. The right choice
+depends on which resource is tight.
+
+A change in the value of detail · Prospective                        NOTES 246–252
+
+CONTENTS    RESULTS   SOURCES                                             12 / 24
+
+[[page 13]]
+D I S T I N C T I O N S                                                WHAT A LEARNER KEEPS
+
+11     /       NEURAL LEARNING
+
+The switch that did nothing
+A neural network learns to answer six yes-or-no questions about 24
+switches. It says yes when its score is above zero. On this input, flipping
+either switch 2 or switch 5 leaves every answer at no.
+First input           Lamp 1          Lamp 2     Lamp 3      Lamp 4     Lamp 5       Lamp 6
+
+Before                    −9.94       −12.64     −3.24      −14.43      −15.20       −9.22
+
+Flip 2                −10.78          −12.84     −3.37      −14.47      −13.42       −10.74
+
+Flip 5                −10.76          −11.67     −3.77      −15.33      −14.39       −10.01
+
+Network 51000, pass 36, second trial. The signs stay fixed. The sizes of the
+changes carry information.
+
+Exchange the two rows of scores at both settings in this trial. Every
+decision and every true local answer stays the same. A reader using the
+scores to guess which switches belong together goes from six groups
+right to four.
+       New task                     Reassigned                     Familiar task
+
+ 100%
+  90%
+     75%
+     60%
+     45%
+           0                1               4              12               24           36
+                                  Training passes · checks equally spaced
+
+32 new histories. Each reading uses 50 calls, including two starting settings. New
+tasks get 48 examples apiece.
+
+As training continued the familiar task approached perfection. Help on
+new tasks peaked at 76.51% and eased to 72.90%. At the last check,
+moving whole score records among eligible switches lowered it to
+60.89%. Every learner lost something. The evaluator used the hidden
+rules to make this a controlled intervention.
+
+Quiet switches · Prospective                                                NOTES 173, 183–184
+
+CONTENTS        RESULTS     SOURCES                                                   13 / 24
+
+[[page 14]]
+D I S T I N C T I O N S                                                WHAT A LEARNER KEEPS
+
+12     /       NEURAL LEARNING
+
+Only the wiring
+A different machine has eighteen switches. Eight hidden instructions
+scramble the input. An instruction might flip switch 13 when switches 6
+and 7 are both on. A program searches examples for a way to undo the
+scrambling. Then every local rule changes.
+A fresh neural network receives only the learned instructions. It learns
+the new rules from examples. At checkpoints a separate reader tests what
+the network can do on unfamiliar combinations with 24 examples each.
+       Program                     Original inputs                   Hidden activity
+
+ 100%
+     90%
+     80%
+     70%
+     60%
+     50%
+           0              1             4           8           12          24           36
+                                  Training passes · checks equally spaced
+
+16 development worlds. Green and orange allow single-switch tests in the
+network’s input coordinates. Dotted blue reads the rewired network’s hidden
+activity directly.
+
+With the program, new-task performance rose from 52% to 96%. On the
+original inputs the same kind of reader reached 64%. But it took 2,816
+calls to probe each network at a reading. A reader using the rewired
+network’s hidden activity reached just 65%.
+The new network also learned its familiar tasks better, going from 51% to
+98%. A small table learner with the program reached 95% on new
+combinations after 128 source examples per task. Finding the program
+cost about 14 seconds over seven searches. Fitting a network took about a
+quarter of a second on that machine.
+
+Programs and networks · Development                                              NOTES 277–280
+
+CONTENTS        RESULTS       SOURCES                                                 14 / 24
+
+[[page 15]]
+D I S T I N C T I O N S                                              WHAT A LEARNER KEEPS
+
+13   /       NEURAL AND SYMBOLIC LEARNING
+
+Sixteen bytes for tomorrow
+Try changing the rules as we learn the wiring. Each lesson gives 64
+examples per task. New rules expose different clues.
+     New rules                Repeated                     Repeated and pooled
+
+  90%
+  80%
+  70%
+  60%
+  50%
+         1              2           4                  8            16              32
+                              Lessons · checks equally spaced
+
+Keep every example. On new tasks, changing rules reached 87.65%. Pooling
+repetitions reached 71.21%.
+
+Now erase the examples every four lessons. Here are all sixteen bytes
+learner 41012 kept at the end.
+
+ fe 88 4f e1 e5 6f e1 f7 79 b0 b7 04                                     46 a7 38 02
+
+                        Eight instructions                                    Six groups
+
+        Program kept                         Switch names rotated
+
+  75%
+  70%
+  65%
+  60%
+  55%
+  50%
+         4         8         12         16        20           24        28         32
+                              Lessons · checks equally spaced
+
+Shift all incoming switch names by one for just that update. Test on new problems.
+Both plots average 16 learners.
+
+At equal search effort, correct names gained 6.68 points over seven
+checks. Ten of sixteen learners improved overall. Only memory between
+blocks is capped.
+
+Changing teachers · Development                                                 NOTES 287–293
+
+CONTENTS      RESULTS    SOURCES                                                     15 / 24
+
+[[page 16]]
+D I S T I N C T I O N S                                      WHAT A LEARNER KEEPS
+
+14   /     THE PRICE OF A QUESTION
+
+The third verdict
+Two teachers each said no ten times. One could have proved
+the machine on the left was in use. The other could never have
+settled it.
+A fair coin selects one of two wirings for the eighteen switches. They
+differ by exchanging the names of two settings in one group of three. The
+teacher secretly chooses two groups and accepts four of eight settings in
+each. It says yes only if both accept.
+The choice of which four to accept follows a known rule. It excludes
+fourteen special sets. As a result one teacher in 21 has a complete
+pattern of replies that settles the issue. Every other pattern is equally
+likely under the two wirings.
+What the next reader needs                     Can adapt             Fixed list
+
+Best guess for one teacher                         10                   16
+
+Did the teacher prove left?                        11                   22
+
+Left, right or undecided                           12                   24
+
+Exact minimum budgets for the longest possible interview under this teacher law.
+An adaptive interview chooses its next question after hearing the previous reply.
+
+If you only care about guessing correctly, you can mix some ties with
+proofs of left and guess left for both. The best possible accuracy for one
+teacher is just 52.38%. Ten well-chosen questions already achieve it.
+If a second teacher is coming, it matters whether the first proved
+anything. With eleven questions per teacher, one bit recording whether
+anyone ever proved left suffices for the best final guess. With 48 teachers
+that score passes 95%.
+
+Chosen questions · Proof with finite checks                          NOTES 281–286
+
+CONTENTS    RESULTS   SOURCES                                              16 / 24
+
+[[page 17]]
+D I S T I N C T I O N S                                                    WHAT A LEARNER KEEPS
+
+15       /       THE PRICE OF A QUESTION
+
+When the first clue is tiny
+Take the school of six groups again. This time you know the old chart and
+when the change happens. Each group sends one member away. A fair
+coin chooses which kind of movement occurs.
+              E             F                         E           F
+
+     D                              A          D                           A
+
+              C             B                         C           B
+
+             One circle of six                     Two circles of three
+
+One whole noisy lesson has exactly the same distribution in both cases.
+Across two lessons even five chosen answers cannot help. Six can. A
+careful choice lets the reader count whether the number of yeses is odd.
+Its chance of being right becomes 50.0004924%.
+         Circle type                        Group A                   Whole chart
+
+ 100%
+     75%
+     50%
+     25%
+     0%
+             0       1          2       4      8      12     16       24       32    48     64
+                                        Lessons · checks equally spaced
+
+Now use all 24 answers in each lesson. Each value averages the probability
+assigned to the best answer in 24,576 simulated histories. The reader tracks
+655,360 possible charts.
+
+Even with every answer to two lessons the best accuracy for the kind of
+movement is just 50.68%. By lesson 32 it is about 96%. Knowing when an
+observation can first matter leaves open how long a useful decision takes.
+
+Exact signal and simulated learning                                                 NOTES 257–270
+
+CONTENTS          RESULTS   SOURCES                                                       17 / 24
+
+[[page 18]]
+D I S T I N C T I O N S                                    WHAT A LEARNER KEEPS
+
+16   /     COMBINATORICS
+
+The list gives away the people
+Twelve people answer yes or no. Each question splits them six and six.
+Here are two such splits. When the pair is perfectly balanced, exactly
+three people give each possible pair of answers.
+
+First split
+
+Second split
+
+                       Yes, yes      Yes, no       No, yes          No, no
+                           3           3              3               3
+Circles mean yes. Squares mean no. Keep the two question names together on a
+list whenever these four counts are equal.
+
+Make one question for every balanced split, treating reversals as the
+same. There are 462. The list contains 46,200 pairs. Now throw away all
+the individual answers and jumble the question names.
+Every report on the list says exactly the same thing. Yet which
+questions were paired determines the entire table up to renaming the
+people and choosing which side of each question means yes.
+How much can we lose?
+Each question has 200 partners. Trade one person each way between its
+halves. The new split shares 100 of those partners. If repeated splits are
+allowed, deleting just the other 100 reports can hide a copy. Fewer
+deletions anywhere always leave a unique solution.
+If all splits must still occur, the first possible ambiguity takes 200
+deletions. A decoder recovered one damaged list with only a single entry
+left for one question. The argument relies on the special complete design.
+
+Reconstruction · Proof and decoder                        NOTES 232–234, 271–276
+
+CONTENTS    RESULTS   SOURCES                                             18 / 24
+
+[[page 19]]
+D I S T I N C T I O N S                                      WHAT A LEARNER KEEPS
+
+17      /   GEOMETRY
+
+When does it pay to repeat?
+What if we have too many questions to keep all their answers
+independent? Model them by directions. Two perpendicular directions
+cost nothing. Repeating a line costs one. For everything in between, take
+the absolute cosine of the angle and raise it to a power 𝑝.
+
+            One duplicate                      Three equal angles
+             Cost 1 + 0 + 0                        Cost 3 × (½)ᵖ
+
+For three lines the choice is easy to see. At power one the picture on the
+right costs 1½. At power two it costs only ¾. Repetition costs exactly one
+either way. Increasing the power makes partial overlaps cheaper.
+A question from the literature
+For an odd number of lines in the plane, begin with a perpendicular pair
+repeated as evenly as possible. At what power does an alternative first tie
+that arrangement?
+The research draft gives a proof that adding two lines always moves the
+first transition strictly closer to two. For a large odd count 𝑚, the gap to
+two is approximately 𝑚 1ln 2 . The argument limits how widely a rival can
+spread and then removes two carefully chosen lines.
+
+     This addresses Conjecture 3.3 of Ben-Av and colleagues. The draft still
+     merits independent mathematical review. Priority is open. Its result
+     concerns the first transition in the real plane.
+
+Research proof · Separate twelve-page paper                 NOTES 217–221, 229–231
+
+CONTENTS     RESULTS   SOURCES                                            19 / 24
+
+[[page 20]]
+D I S T I N C T I O N S                                      WHAT A LEARNER KEEPS
+
+18   /     EVIDENCE
+
+Five predictions made in advance
+We tried many ideas in development. For five comparisons we wrote
+down the tests, thresholds and controls before using new histories. All
+five met their specified conditions. Two questions need a little more
+context.
+Translation. Two students use different names for the same things. With
+six teacher replies, looking ahead helped one student finish with a single
+interpretation and the right word. When the remaining interpretations
+could vote, planning gained only 0.17 point.
+Changing rhythm. Three choices sometimes changed together and
+sometimes independently. Letting the learner revise its estimate of that
+tendency prevented about 72 mistakes in 24,576 decisions. On steady
+streams the same design cost a little.
+First 32 worlds                           Gain              Interval         Wins
+
+Names on quiet scores                  +12.00           [10.01, 13.98]         32
+
+Unique and correct                      +3.86            [2.81, 4.87]          31
+
+Revisable rhythm                       +0.292           [0.260, 0.323]         32
+
+Different 32 worlds                       Gain              Interval         Wins
+
+Earlier visit intact                   +24.54           [19.55, 29.24]         30
+
+Shift with examples                     +3.82            [2.52, 5.25]          28
+
+Percentage points. Wins count positive paired differences out of 32. The last row
+measures a change in an advantage. The comparisons have different goals, costs
+and scales.
+
+We resampled whole histories 10,000 times. The approximate intervals
+adjust for three tests together, then two in a separate group, each at 95%
+family coverage. Repeated readings in one world stay together. These two
+sets of worlds address different problems.
+Prospective comparisons · Two decision sheets                       NOTES 183, 252
+
+CONTENTS    RESULTS    SOURCES                                             20 / 24
+
+[[page 21]]
+D I S T I N C T I O N S                                WHAT A LEARNER KEEPS
+
+19    /    EVIDENCE
+
+Three tempting shortcuts
+We got better explanations by trying to make the attractive
+stories fail.
+Give the learner a more precise answer
+In the quiet-switch study on page 13 the real scores helped at a fixed
+number of calls. Hold the number of reply bits fixed instead. At 1,200
+bits, a different reader using 200 calls with one bit per answer scored
+94.03%. Fifty calls with four bits per answer gave 63.66%.
+Both the observations and the reader changed. A limit on how often one
+can ask a question is a different constraint from a limit on the amount one
+can send back.
+Undoing an edit proves it was right
+We moved a network’s internal state to change an answer. Sometimes the
+move could be reversed exactly and worked in either order with another
+move. Yet only 55% of required two-edit cases were right both before and
+after.
+In a different test an alternative move matched the old changes but
+succeeded on only 6.5% of new ones. The way to distinguish the moves
+was to ask something new after making them.
+Buy more time to judge a memory
+The losses on page 11 suggest giving a new starting chart a trial. We let
+one proposed correction predict later lessons. That lost 2.28 points on
+the early checks in development. Testing corrections for every candidate
+bought just 0.68 point on average with substantial uncertainty and extra
+work. Delay can be costly when the learner needs an answer soon.
+
+Controls and failed alternatives             NOTES 183, 253–254   /    N4, X2
+
+CONTENTS    RESULTS    SOURCES                                        21 / 24
+
+[[page 22]]
+D I S T I N C T I O N S                                           WHAT A LEARNER KEEPS
+
+20      /    WHAT I WOULD BUILD NEXT
+
+Give the old guess a seat
+When a learner changes its mind, keep a little room for what it
+just stopped believing.
+The results make a specific failure visible. A good old memory can be
+present while all useful answers fall outside the current search. Keeping
+everything can be expensive. Waiting longer before switching can miss
+the useful part of a return.
+A test that could rule this out
+On a change of search start, let the new choice supply most of the
+candidate pairs. Give the displaced choice a fixed share of the same 2,175
+places. Remove duplicates. Let the next task’s examples decide which
+pairs still deserve a vote.
+Compare this with the present single start and with spending that extra
+search on an unrelated chart. Charge for both searches. Conceal the
+change times. Keep the original stream running, including its mistakes.
+Check both recoveries and missed improvements.
+
+     The bet is fewer abrupt losses without delaying the gains like 51038′s.
+     Reject it if fresh learners fail to improve early, fall behind later, or do just
+     as well when the second chart is unrelated.
+
+A harder transfer
+Change the wiring itself in the sixteen-byte experiment. Give no advance
+warning. Can the learner reuse part of its program, repair the rest and
+later recognize the old wiring? Until that works, carrying a short program
+across new rules is a result about a stable machine.
+These are proposals. We have seen both earlier sets of histories. A new
+prediction needs new histories.
+
+Research direction · See guide/next.md                                          PROPOSAL
+
+CONTENTS      RESULTS   SOURCES                                                 22 / 24
+
+[[page 23]]
+D I S T I N C T I O N S                                 WHAT A LEARNER KEEPS
+
+21   /     A MAP OF THE WORK
+
+How to open the collection
+The web pages work offline. Open index.html in the extracted folder.
+Each example offers a short introduction, a first action and a limit on
+what it can show.
+I want to understand the original idea
+Open Framework. It follows the supplied manuscript in order, one
+question per section. Each part starts with an example and links to the
+corresponding page of the original. Start with Four cards and see how the
+right memory changes with the job. The glossary is at the end.
+I want to see the learner change its mind
+Start with What a learner keeps. Follow one student before looking at
+the average. In Results switch between individual histories, controls and
+the five decisions. Look for the histories where a method lost.
+I want to follow a different branch
+Open Library. Its reading routes organize 293 numbered research notes.
+Choose the questions about short programs, changing sensors, agreeing
+on a language, or incompatible reports. The number of a note is a
+location. It tells you nothing about how strongly to believe it.
+I want to check a result
+Open Replay. The smaller packages can be run separately. The full
+collection includes the original packet, records of development, data,
+source, forecasts, revisions and corrections. The geometry article has its
+own PDF.
+
+External sources need a connection.                       GUIDE   /    REPLAY
+
+CONTENTS    RESULTS   SOURCES                                         23 / 24
+
+[[page 24]]
+D I S T I N C T I O N S                                     WHAT A LEARNER KEEPS
+
+22   /     SOURCES
+
+What the claims rest on
+The starting point. The supplied Distinctions and Computation and
+Distinctions Harness 1.0 are the reference. The notes, experiments and figures
+in this edition are work from the 24-hour campaign of December 15–16, 2026.
+The original study and the new tests are separated in the collection.
+Learning. The returning learner adapts existing ideas from frequency tracking,
+switching predictors and change detection. The key question here is how a
+hidden grouping helps when the individual rules have changed. See the two
+decision sheets in the Library. The measured comparisons are in guide/
+primary.json.
+
+Arithmetic. Earlier work includes verification of recursive neural programs
+and invariants for recurrent networks. Note 36 gives the argument with the
+actual trained coefficients. Notes 35 and 37 describe failures and simpler
+alternatives.
+Geometry. The standalone draft When does it pay to repeat a direction?
+compares the result with Ehler and Okoudjou, Glazyrin and Park, and Ben-Av
+and colleagues. The proof includes finite calculations. A different check and the
+history of a correction accompany it.
+Scope. The learning tasks are synthetic. Their structure, the available questions
+and their costs are part of each result. The eighteen research questions also
+include development findings, exact finite examples and open problems. A
+useful next step is to learn when the assumed structure itself has changed.
+
+What will the next reader need to tell apart?
+ASTRA / DISTINCTIONS AND COMPUTATION
+
+CONTENTS    RESULTS   SOURCES                                            24 / 24

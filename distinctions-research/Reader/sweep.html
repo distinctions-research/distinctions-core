@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; base-uri 'none'">
+<title>Five chances to meet · Distinctions</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sweep.css">
+<script src="sweep.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the experiment</a>
+<div class="frame">
+<nav class="mast" aria-label="Collection">
+  <a class="name" href="../index.html">Distinctions</a>
+  <a href="../Read.html#Guide/Renewal.md">Renewal guide</a>
+  <a href="../Explore.html">Theorem finder</a>
+</nav>
+<main id="main">
+<header>
+  <div>
+    <div class="flag">Renewal &nbsp; / &nbsp; Interactive experiment</div>
+    <h1>Five chances to meet</h1>
+  </div>
+  <p>A reader meets five upper sites in order. Here equal digits trade. Try to make the reader miss the 1, then <a href="#trace">follow one job through the reverse move</a>.</p>
+</header>
+
+<noscript>This experiment needs JavaScript. In the example, reader 1 sees 00100 on time and 00000 one tick later. The explanation below works offline without controls.</noscript>
+
+<section class="board" aria-label="Follow one reader">
+  <div class="scene">
+    <div class="clock"><span id="meeting">Meeting 3 of 5</span><strong id="time">Time 13</strong></div>
+    <svg viewBox="0 0 700 276" id="picture" role="img" aria-labelledby="drawingTitle drawingDesc">
+      <title id="drawingTitle">Upper sites crossing the fixed lower reader</title>
+      <desc id="drawingDesc">Numbered sites move left. The reader checks the digit in the center.</desc>
+      <defs>
+        <linearGradient id="edge">
+          <stop offset="0%" stop-color="#10353b"/><stop offset="8%" stop-color="#10353b" stop-opacity="0"/>
+          <stop offset="92%" stop-color="#10353b" stop-opacity="0"/><stop offset="100%" stop-color="#10353b"/>
+        </linearGradient>
+      </defs>
+      <path d="M0 83H700" class="track"/>
+      <rect x="307" y="39" width="86" height="224" rx="43" class="gate"/>
+      <g id="rail"></g>
+      <path d="M350 126V177" class="bridge"/>
+      <circle cx="350" cy="220" r="33" class="receiver"/>
+      <text id="target" x="350" y="220" class="digit">1</text>
+      <text id="tag" x="284" y="220" text-anchor="end">Reader 1</text>
+      <text id="hit" x="416" y="220" text-anchor="start">Trade</text>
+      <rect width="700" height="276" fill="url(#edge)"/>
+    </svg>
+    <div class="legend"><span><i class="fixed"></i>Fixed 1</span><span><i class="shift"></i>Moving 1</span><span><i></i>Zero</span></div>
+    <div class="transport">
+      <button id="play" type="button">Play five</button>
+      <button id="previous" type="button" aria-label="Previous meeting">←</button>
+      <button id="next" type="button" aria-label="Next meeting">→</button>
+      <span id="now" aria-live="polite" aria-atomic="true">Site 12 · Trade</span>
+    </div>
+  </div>
+  <div class="settings">
+    <fieldset>
+      <legend>When does the 1 move from site 13 to 12?</legend>
+      <div class="timings">
+        <button type="button" id="on" aria-pressed="true">On time<span>Time 12 → 13</span><small id="scoreOn">1 trade</small></button>
+        <button type="button" id="late" aria-pressed="false">One tick late<span>Time 13 → 14</span><small id="scoreLate">Miss</small></button>
+      </div>
+    </fieldset>
+    <label for="reader">Lower reader</label>
+    <select id="reader">
+      <option value="0">Reader 0 · looking for 0</option>
+      <option value="1" selected>Reader 1 · looking for 1</option>
+      <option value="2">Reader 2 · looking for 1</option>
+    </select>
+    <label for="start">Five upper sites <output id="range" for="start">10 to 14</output></label>
+    <input id="start" type="range" min="6" max="16" value="10" step="1" aria-describedby="drag">
+    <div class="hint" id="drag">Slide the window to include a fixed 1.</div>
+    <div class="presets">
+      <button type="button" id="example">Show a miss</button>
+      <button type="button" id="anchor">Try an anchor</button>
+    </div>
+  </div>
+</section>
+
+<section class="readings" aria-labelledby="comp">
+  <div class="verdict">
+    <div class="flag">Same reader &nbsp; / &nbsp; Two timings</div>
+    <h2 id="comp">Read the five digits</h2>
+    <p id="explanation" aria-live="polite" aria-atomic="true"></p>
+  </div>
+  <div class="log">
+    <table>
+      <caption>Each column is one meeting. Select a digit to see that instant.</caption>
+      <thead><tr id="sites"><th scope="col">Site</th></tr>
+      <tr id="times"><th scope="row">Time</th></tr></thead>
+      <tbody>
+      <tr id="rowOn"><th scope="row">On time<small id="countOn"></small></th></tr>
+      <tr id="rowLate"><th scope="row">Late<small id="countLate"></small></th></tr>
+      </tbody>
+    </table>
+    <p class="key"><span>✓ Trade</span><span>Ring around the selected digit</span></p>
+  </div>
+</section>
+
+<section class="method" aria-labelledby="why">
+  <h2 id="why">How to miss a moving mark</h2>
+  <div class="notes">
+    <div>
+      <h3>Two pictures can both pass</h3>
+      <p>Look at sites 10 through 14. Before the move the five digits are <code>00010</code>. Afterward they are <code>00100</code>. Freeze the row at either point and the 1 is there.</p>
+      <p>Reader 1 reaches site 12 at time 13 and site 13 at time 14. In the late run the mark is still ahead at the first meeting and already behind at the second. The reader sees <code>00000</code>.</p>
+    </div>
+    <div>
+      <h3>Who can afford to miss it?</h3>
+      <p>Reader <var>j</var> meets site <var>i</var> at time <var>i + j</var>. Every third reader, starting with reader 0, needs a zero. All others need a one. Move the mark between times 12 and 13 and reader 0 passes between its two positions. It trades at both sites.</p>
+      <p>Try reader 2. It reaches site 12 after the change in either run. Both schedules work for that reader.</p>
+    </div>
+    <div>
+      <h3>Why five sites?</h3>
+      <p>An anchor is a site permanently marked 1. Every run of five sites includes an anchor or a complete pair of possible positions for a movable 1. It also contains a permanent zero, enough for any reader looking for zero.</p>
+      <p>The pattern of anchors and pairs repeats every 69 sites. Each movable pair starts at a multiple of three. Hold its position fixed through times <var>3n + 1</var>, <var>3n + 2</var> and <var>3n + 3</var>. When the left site and the time there are both multiples of three, their difference <var>j</var> is too. Only a reader seeking zero can cross the pair during a change.</p>
+    </div>
+  </div>
+  <p class="scope">In one period the movable pairs start at sites 12, 27, 42 and 57. Here only the first mark moves. The other three stay on the right. The motion illustrates the order of encounters. The proof assumes a schedule of discrete meetings and does not supply the physical mechanism that sets it.</p>
+</section>
+<section id="trace" aria-labelledby="traceTitle" tabindex="-1">
+  <div class="flag">Reverse move &nbsp; / &nbsp; On time</div>
+  <h2 id="traceTitle">Eight contacts, three ranks</h2>
+  <p class="trace-lead">Now the 1 steps <em>right</em>, from site 12 to site 13 just after time 12.
+    Follow one job carrying a zero. It starts on upper shell 11 and changes shells at each trade.
+    Its incoming rank identifies the core it visits just before each crossing.</p>
+  <div class="trace-grid">
+    <div>
+      <table class="trace-table">
+        <caption>Select a rank to highlight its visits. “Earlier” lists prior visits to that rank since time 9.</caption>
+        <thead><tr>
+          <th scope="col">Time</th><th scope="col">Shell</th><th scope="col">Trade</th>
+          <th scope="col">Rank</th><th scope="col">Earlier</th>
+        </tr></thead>
+        <tbody id="traceBody"></tbody>
+      </table>
+      <noscript>The job arrives three times on U11, three on L0 and twice on U14. Its ranks are
+        −14, −13, −12, −12, −13, −14, −14 and −13.</noscript>
+      <p class="trace-key">U stands for upper, L for lower. The line marks the start of the five returns.</p>
+    </div>
+    <div>
+      <div class="rank-detail">
+        <div id="rankDetail" aria-live="polite" aria-atomic="true">
+          <strong id="encounter"></strong>
+          <div id="calculation"></div>
+          <div id="visits"></div>
+        </div>
+        <p>At a meeting of U<var>i</var> and L<var>j</var>, the incoming rank is
+          <var>j − i − 1</var> on the upper shell and <var>j − i</var> on the lower.</p>
+      </div>
+      <h3>Why both trades are forced</h3>
+      <p>Each shell must trade at least once in every five contacts. Only equal digits may trade.
+        Sites 11 and 14 stay zero. Among lower shells −2 through 2, only L0 carries a zero.
+        So U11 must trade with L0 at time 11 and U14 must trade with it at time 14.</p>
+      <p>L0 meets the 1 at site 12 at time 12, then again at site 13 one tick later. The zero job cannot trade at either crossing.
+        Extra routing of upper jobs cannot change this path if it leaves sites 11 and 14 fixed.</p>
+    </div>
+  </div>
+  <div class="trace-result">
+    <p>All five arrivals at times 12 through 16 revisit ranks from the first three contacts.
+      The shells can meet their deadlines while this job goes five contacts without a new core.</p>
+    <div>
+      <a href="../Read.html#Guide/Renewal.md">Read the renewal guide</a>
+      <a href="../Read.html#distinctions-lean/Distinctions/Observer/RenewalTrace.lean">Inspect the trace proof</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="colophon"><span>Distinctions &nbsp; / &nbsp; Renewal</span><a href="#main">Back to the first experiment</a><a href="../Read.html#distinctions-lean/Distinctions/Observer/RenewalLayout.lean">Inspect the Lean layout</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When the Return Does the Work · Recursion LXVII</title>
+<style>
+*{box-sizing:border-box}body{--ink:#102f40;--jade:#006c63;--rust:#aa431e;--line:#ccd7d5;background:#f6f4ec;color:var(--ink);font:16px/1.54 system-ui,sans-serif;margin:0}main,header>div{max-width:1090px;margin:auto;padding:30px 32px}header{background:#102f40;color:white;border-bottom:5px solid #dbab69}header p{max-width:800px;color:#d7ede9;font:19px/1.48 Georgia,serif}.chap{font:bold 12px/1.4 system-ui,sans-serif;color:var(--rust);letter-spacing:.12em;text-transform:uppercase}header .chap{color:#9de4d6}h1,h2,h3{font:normal 31px/1.13 Georgia,serif;margin:10px 0 16px}h1{font-size:clamp(33px,5.5vw,59px)}h3{font-size:23px;margin:0 0 10px}p{margin:10px 0}section{border-top:1px solid var(--line);padding:28px 0 32px}section:first-child{border:none;padding-top:4px}.pair{display:grid;grid-template-columns:1.05fr 1fr;gap:18px;margin:20px 0}article{min-width:0;background:white;border:1px solid #d4deda;padding:22px;border-radius:9px}small,.hint{font-size:14px;color:#455965}label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:600}label span{color:var(--jade)}input[type=range]{width:100%;margin:10px 0 18px;accent-color:var(--jade);cursor:pointer}input[type=checkbox]{accent-color:var(--jade);width:19px;height:19px}button{font:inherit;background:var(--jade);border:0;border-radius:6px;padding:10px 15px;cursor:pointer;color:white}button:focus-visible,input:focus-visible{outline:3px solid #d98c22;outline-offset:3px}button:hover{background:#11514f}.read{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}.read div{padding:13px 14px;background:#e3efe9;border-left:3px solid var(--jade)}.read span{font:bold 25px/1.4 Georgia,serif;display:block;color:var(--jade);font-variant-numeric:tabular-nums}.read div:nth-child(2){background:#fcf0e2;border-color:var(--rust)}.read div:nth-child(2) span,.rust{color:var(--rust)}.green{color:var(--jade)}.read small{display:block}svg{width:100%;display:block}#junction{max-height:236px}strong{color:var(--jade)}.caption{border-bottom:1px solid var(--line);padding:0 0 10px 0;margin-bottom:16px}.l{display:flex;flex-wrap:wrap;justify-content:space-between;font-size:14px;gap:5px}.rule{padding:14px 16px;background:#102f40;color:white;margin:16px 0;border-radius:5px}footer{font-size:14px;color:#455965;border-top:1px solid var(--line);padding:18px 0}details{font-size:14px}summary{cursor:pointer;font-weight:bold;color:var(--jade)}
+@media(max-width:820px){.pair{grid-template-columns:1fr}main,header>div{padding:22px 16px}article{padding:16px}.read div{padding:10px}.read span{font-size:22px}}
+@media(max-width:540px){.read{grid-template-columns:1fr}.read div{display:flex;gap:12px;align-items:center;justify-content:space-between}h2{font-size:26px}.read span{font-size:20px}body{font-size:15px}article{padding:12px}}
+header h1{max-width:910px}select{height:40px;min-width:99px;font:16px Arial,sans-serif;line-height:24px;border:1px solid #9ebeba;border-radius:5px;padding:6px;color:#113641;background:white}canvas{display:block;width:100%;max-width:330px;margin:0 auto;background:#102f40}button{margin:4px 0}#map{max-height:300px}b{color:var(--jade)}.controls{display:flex;gap:6px;flex-wrap:wrap} @media(max-width:540px){.read small{width:55%}}
+</style></head><body>
+<header><div><div class="chap">Distinctions &nbsp; / &nbsp; Recursion LXVII &nbsp; / &nbsp; Interactive notebook</div>
+<h1>When the Return Does the Work</h1><p>Follow one signal through occupied records. Test which changes do the work, which certify it and what a familiar visitor can no longer tell you.</p></div></header>
+<main>
+<section><div class="chap">01 &nbsp; / &nbsp; Internal witness &nbsp; · &nbsp; pp. 13–16</div>
+<h2>Two records at a time</h2>
+<p>A black junction owns two permanent bond bits. Its job is their parity. A white arrival touches one bit in each of two neighboring pairs. Red shows the bits that change relative to the old word.</p>
+<div class="pair">
+<article><svg id="junction" viewBox="0 0 410 190" role="img" aria-label="The job and witness each have two bonds"></svg>
+<div class="controls"><button id="launch">At source</button><button id="arrive">At receiver</button><button id="back">Return</button></div>
+<p id="status" aria-live="polite"></p></article>
+<article><h3>Change the conditions</h3>
+<label for="old">Old job bit <input id="old" type="checkbox" checked></label>
+<label for="corrupt">Break the central job bond <input id="corrupt" type="checkbox"></label>
+<div class="read"><div><small>Job now</small><span id="job"></span></div><div><small>Witness</small><span id="check"></span></div><div><small>Correct</small><span id="pass"></span></div></div>
+<p class="hint">Breaking a bond suppresses its record action in this endpoint truth table. The witness still reports the white arrival. It cannot independently certify that the other actuator worked.</p></article></div></section>
+<section><div class="chap">02 &nbsp; / &nbsp; Outer contacts &nbsp; · &nbsp; pp. 5–8</div>
+<h2>Which return counts?</h2>
+<div class="pair"><article><svg id="map" viewBox="0 0 380 330" role="img" aria-label="Assignment ring with two monitored claimants"></svg>
+<div class="l"><b>Inner · claims</b><span>Outer · recipients</span><span class="rust">Open circle · vacancy</span></div></article>
+<article><label for="k">Net edits <span id="ks"></span></label><input id="k" type="range" min="0" max="131" value="11">
+<div class="controls"><button id="left">−1</button><button id="right">+1</button><button id="lap">One lap</button><button id="reset">Start</button></div>
+<div class="read"><div><small>Vacancy</small><span id="vac"></span></div><div><small>Ready</small><span id="ready"></span></div><div><small>Pulse</small><span id="pulse"></span></div></div>
+<p id="rule" aria-live="polite"></p>
+<p class="hint">The ring has 12 cells. A lap takes 12 edits and the full table recurs after 132. This slider explores configurations. It does not measure a trajectory in the quantum walk.</p></article></div></section>
+<section><div class="chap">03 &nbsp; / &nbsp; Closed dynamics &nbsp; · &nbsp; pp. 17–24</div>
+<h2>Passing a check and recovering the wave</h2>
+<div class="pair"><article><label for="n">Number of cells <select id="n"><option>6</option><option>12</option><option>24</option><option selected>48</option></select></label>
+<svg id="bars" viewBox="0 0 410 198" role="img" aria-label="Three success probabilities from the sparse Hamiltonian simulation"></svg><p class="hint">Three cycles, six phase checks. Computed with κ = 0.4, h = 1, initial table zero and full active width. The first two results use runs without intermediate checks.</p></article>
+<article><h3>What did the witness verify?</h3><p>At each outward phase, the paired witness certifies the logical operation exactly within the model. It cannot tell whether the original spatial packet will come back intact.</p><div class="rule" id="explain"></div><p>Try the six-cell system. A right answer about the side carrying the signal can coexist with a nearly lost spatial return.</p></article></div>
+</section>
+<section><div class="chap">04 &nbsp; / &nbsp; Error budget &nbsp; · &nbsp; pp. 17–20</div><h2>How many uses are guaranteed?</h2>
+<p>This is a worst-case lower bound for passing every phase check, with at least one active claimant outside the strip. The total error is bounded across the sequence. A zero guarantee leaves the actual success unknown.</p>
+<div class="pair"><article>
+<label for="width">Width w <span id="ws"></span></label><input type="range" min="2" max="28" id="width" value="20">
+<label for="cycles">Cycles m <span id="ms"></span></label><input type="range" min="1" max="100" id="cycles" value="25">
+<label for="ratio">κ / h <span id="rs"></span></label><input type="range" min="1" max="20" id="ratio" value="4">
+</article><article><div class="read"><div><small>Checks</small><span id="tests"></span></div><div><small>Norm cost</small><span id="err"></span></div><div><small>At least</small><span id="prob"></span></div></div>
+<div class="rule">E = πm (2 + 2√2 κ/h) / √w &nbsp; · &nbsp; P ≥ max(0, 1 − E²)</div>
+<p class="hint">The coherent input, old comparisons and ring structure are resources. No memory slot is added at each step. The restored job retains no list of completed cycles.</p></article></div></section>
+<footer>Distinctions · Recursion LXVII &nbsp; / &nbsp; 31 December 2026 &nbsp; / &nbsp; Offline research notebook. All the calculations and plot values are embedded.</footer></main>
+<script>
+const el=k=>document.getElementById(k),ink='#122F42',green='#006b63',red='#ac4220',grey='#aec6c7',show=(k,v)=>el(k).textContent=v;
+const dot=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>',line=(x,y,a,b,c,w)=>'<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+c+'" stroke-width="'+w+'"/>',label=(x,y,t,c=ink,s=15)=>'<text x="'+x+'" y="'+y+'" font-size="'+s+'" text-anchor="middle" font-weight="600" fill="'+c+'">'+t+'</text>';
+let side=1;
+function pair(){
+ let a=+el('old').checked,b=+el('corrupt').checked,f=[1-side,+!b,side,0],r=f.map((v,i)=>v^(i===0?a:0)),out=r[0]^r[1],v=r[2]^r[3],s='';
+ for(let i=0;i<4;i++){let x=117+(i>>1)*176,X=29+176*((i+1)>>1),c=f[i]?red:grey;s+=line(x,60,X,152,c,4)+dot((x+X)/2,106,15,f[i]?red:ink)+label((x+X)/2,111,r[i],'white')}
+ for(let i=0;i<2;i++){let x=117+i*176;s+=label(x,21,i?'Witness':'Job')+dot(x,60,20,!side&&!i?red:ink)+label(x,66,'B','white')}
+ for(let i=0;i<3;i++)s+=dot(29+176*i,152,19,side&&i===1?red:green)+label(29+176*i,158,'W','white');
+ el('junction').innerHTML=s;show('job',out);show('check',v);show('pass',out===(a^side)?'Yes':'No');show('status',b?'One job bond ignores its update. The other pair still follows the signal.':side?'Each pair sees a single change. Both comparisons flip.':'Both changes touch the same pair. Its comparison stays put.')
+}
+for(let name of ['launch','back','arrive'])el(name).onclick=()=>{side=+(name==='arrive');pair()};el('old').oninput=el('corrupt').oninput=pair;pair();
+function ring(){
+ let k=+el('k').value,q=Math.floor(k/11),r=k%11,v=(q-r+12)%12;
+ let f=Array.from({length:11},(_,j)=>(j+1+q+ +(j+1+r>=12))%12),F=![0,1].includes(f[0])&&![0,11].includes(f[10]),s='';
+ let pt=(i,d)=>[190+d*Math.sin(i*Math.PI/6),166-d*Math.cos(i*Math.PI/6)];
+ f.forEach((t,j)=>{let mark=j==0||j==10;s+=line(...pt(j+1,79),...pt(t,128),mark?red:grey,mark?4:2)});
+ for(let i=0;i<12;i++){let [x,y]=pt(i,79),[u,z]=pt(i,128),[m,n]=pt(i,153);
+ s+=dot(x,y,10,i===0?grey:[1,11].includes(i)?red:ink)+dot(u,z,9,i===v?red:green)+label(m,n+5,i);
+ if(i===v)s+=dot(u,z,6,'white');if(i)s+=label(x,y+4,i,'white',11)}
+ el('map').innerHTML=s;show('ks',k+' / 131');show('vac',v);show('ready',F?'Yes':'No');show('pulse',F&&!v?'Yes':'No');show('rule','The two neighbors now meet '+f[0]+' and '+f[10]+'. '+(F?'Both have cleared the home region.':'At least one still touches its origin or recipient zero.')+' A pulse also needs the vacancy at zero.');
+ return f
+}
+el('k').oninput=ring;for(let [id,d] of [['left',-1],['right',1],['lap',12],['reset',0]])el(id).onclick=()=>{el('k').value=d?(+el('k').value+d+132)%132:0;ring()};ring();
+const data={6:[.27898189,.00350168,.02888791],12:[.41630762,.07009155,.38910494],24:[.79615823,.43400579,.71643928],48:[.90011063,.69393152,.86123661]};
+function plot(){
+ const a=data[el('n').value];let s='';
+ a.forEach((z,i)=>{let y=29+64*i,c=[ink,red,green][i];s+=label(118,y,['Worst single check','Whole state return','All six checks'][i],c,16)+label(364,y,(100*z).toFixed(2)+'%',c)+line(16,y+19,394,y+19,'#e1ebe9',12)+line(16,y+19,16+378*z,y+19,c,12)});
+ el('bars').innerHTML=s;show('explain','In this run, all six checks pass with probability '+(100*a[2]).toFixed(2)+'%. The squared overlap with the full return in a separate run is '+(100*a[1]).toFixed(2)+'%.')
+}
+el('n').oninput=plot;plot();
+function estimate(){
+ let w=2**+el('width').value,m=+el('cycles').value,r=+el('ratio').value/10,E=Math.PI*m*(2+2*Math.SQRT2*r)/Math.sqrt(w);
+ show('ws',w.toLocaleString('en-US'));show('ms',m);show('rs',r.toFixed(1));show('tests',2*m);show('err',E.toFixed(3));show('prob',(100*Math.max(0,1-E*E)).toFixed(2)+'%')
+}
+for(let t of ['width','cycles','ratio'])el(t).oninput=estimate;estimate()
+</script></body></html>

@@ -1,0 +1,667 @@
+After the Answer Moves
+Common World · DCCCXV–DCCCXXX   /   Research draft
+Source paper   After_the_Answer_Moves.pdf
+
+§ 1   DCCCXV / 01   /   Can I put something else here?
+
+An observer has reconstructed a missing bit well enough to decide which of two occupied orders should come first. Someone else takes the delivered first operand, compares it with a piece of live work, and replaces that work with the operand. A second delivery immediately compares against the changed value. Meanwhile a different client has taken the original observer's place.
+
+What must still be true for this to count as success?
+
+A concrete contract
+
+Every original word and every earlier through-answer must be recoverable. The old tolerance for a missing through-evaluation must survive. The initial and current customer inputs, including both receivers' former contents, must be recoverable from a present configuration. No decoding step may ask for the sequence of meetings. The receiving observer must actually use the delivered value. The original physical storage must do independent work before the first delivery is recalled.
+
+Physical reuse is a question about a subsystem. We will show exactly what acts there after the transfer. Old controls needed by a continuing obligation need not be cleared. Infinite retention of independently supplied history is a separate and generally impossible demand at fixed capacity.
+
+Three strengths of the result
+
+Pages 2–11 give a single local construction with interacting customers. Pages 12–21 solve its static quantum dynamics, including the probability that all the customers have been served. Pages 22–32 test the conclusions under different inherited work, mobile damage, irreversible-looking requests and much less working space.
+
+The whole execution need never be chosen. The unresolved physical jobs determine which exchanges can occur. At each configuration one can recover the original inputs even if the different visits to that configuration have interfered coherently.
+
+The main construction uses existing client incidences, plus a paid line of occupied work. The two ends distinguish offering from receiving. The companion constructions vary these resources explicitly. They are independent tests of the same question.
+
+§ 2   DCCCXV / 02   /   A receiver that spends the answer
+
+Let $F$ exchange two bits of an arbitrary pair $Q$. If the missing bit is $b$, the customer is owed $F^bQ=(a,h)$. Give the recipient one arbitrary working bit $d$. Its new job is to keep $a$, leave the comparison $a⊕ d$ on the incoming order and preserve the binary parity of the occupied triple. These requirements fix the contact.
+
+    \boxed{ U(a,h,d)=(a⊕ d,\ h⊕ a,\ a). }
+
+The last bit is fixed by the first duty, the first bit by the second, and parity forces the middle bit. On input $(r,s,t)$ the inverse is $(t,s⊕ t,r⊕ t)$. All eight inputs are allowed. These are chosen downstream obligations. We derive the unique operation for those obligations. The customer need not be a measuring instrument.
+
+A second customer reads the result
+
+Use the same $d$ for first operands $a_1$ and $a_2$. The discharged pairs and final memory are
+
+    (a_1⊕ d,h_1⊕ a_1), (a_2⊕ a_1,h_2⊕ a_2), d'=a_2 .
+
+The first operand has disappeared from its literal position in memory. The second customer's first bit now depends on it. From the rightmost value recover $a_2$, then $a_1$, then $d$. The middle bits recover the two remaining inputs. Iterating gives the same statement for any finite sequence.
+
+An actual collision
+
+Take $d=0$. Let $Q_1=01$ and $b_1=1$, so the delivered first pair is $10$. It leaves $11$ and sets memory to one. Let $Q_2=01$ and $b_2=0$. It arrives as $01$, leaves $11$, and sets memory back to zero. The second output would have been $01$ without the first delivery.
+
+The two calls do not commute. Applying just the first inverse after both calls produces the wrong remaining service on 24 of the 32 inputs. Releasing a location and retracting an earlier operation are different physical demands.
+
+§ 3   DCCCXVI / 03   /   What geometry was already paid for?
+
+Take $m\ge4$ even packets with arbitrary binary words of even multiplicities. An independent older obligation puts one evaluation $x_i$ on each packet. Any $m-1$ evaluations must recover $m-1$ independent binary client answers. As in When an Answer Can Act, pages 5 and 10, take a linear implementation insensitive to changing every underlying binary mode by the same bit. Give each report the smallest nonzero reach.
+
+Why a single cycle follows
+
+Every deletion of a response column leaves a basis. There is one nonzero dependence and it must involve every column. Over binary scalars their sum vanishes. In particular the evaluations have even parity. Inversion invariance and minimal reach force a column with two occupied modes. Draw that column as an edge between them. All degrees are even. Following edges until the first repeat gives a cycle. Its columns sum to zero, so it contains every edge. Ignore modes used by no report. The result is one cycle.
+
+Choose a packet $q$ identified by its actual source job, for example a marked missing coordinate on that packet. Keep its old evaluation and its physical contacts. The other $m-1$ edges now connect its two ends by a path of $m$ modes. We will use the occupied word of each of these edges right at its own contact. The position numbers below are for analysis.
+
+A puncture can supply a local answer to a nonlocal question
+
+One or several word bits may be missing, with at most one loss per binary coordinate across the cycle. Fill absent positions by zero for local operations and write $w_i$ for these visible words. For a requested missing bit in column $j$,
+
+    b_j=\bigoplus_{i=0}^{m-1}w_i[j] .
+
+This follows by taking the parity of the original column. We index $q$ by zero. Different requests may want the same answer or different ones. No other loss location is needed by a crossing.
+
+The old service supplies contact incidence. It does not supply a data register on every mode, a line of prospective clients or an orientation shared by the population. We count the new work on the next page.
+
+§ 4   DCCCXVI / 04   /   Every place is occupied
+
+Let $k$ requests wait at the source, one pair each. Put one occupied pair on each of the $m$ modes. Attach $L\ge k$ further occupied positions after the receiving end. They hold arbitrary incoming work, just as the modes do. There are two additional working bits $d_{\rm left}$ and $d_{\rm right}$, one per end. Define
+
+    D=k+m,\qquad N=D+L .
+
+There are $N$ occupied pairs in total. The first $k$ have type $+$ with a requested column. The rest have type $-$ and independent replacement data. In the example with two requests, four modes and two receiving positions there are eight occupied pairs.
+
+Letters and numerals let the reader follow the work. The interaction distinguishes only type, requested operand and local role. It never reads a serial number. Adjacent slots of the same type cannot exchange. Opposite types can. In particular the two waiting customers do not pass through one another. This exclusion rule is a supplied choice. Page 11 explains what would fail without a mechanism for handling order.
+
+The arbitrary logical input $Q$ of each waiting job is physically $F^h Q$, where $h=x_q$ is the old mask. No value of an operand pair is reserved. The replacement pairs carry no restriction. There is a real initial ordering of the two types and we charge for it.
+
+Only the middle incidence is derived. The end queues, coupling to the source and receiver, and ability to distinguish request from replacement are physical resources. One can take $k=L=2$ throughout a growing cycle. Large receiving capacity is used later for a stronger availability guarantee.
+
+§ 5   DCCCXVII / 05   /   The rule for one meeting
+
+In the forward direction a $+$ on the left exchanges with a $-$ on the right. The following transformations act on the travelling operands at that same contact. With the types reversed perform exactly the inverse. Equal types are left alone.
+
+Contact | Action in the forward exchange
+
+Offering end | Apply $F^{h⊕ w_0[j]}$ to the request. Apply $U$ to the incoming replacement and $d_{\rm left}$.
+
+Ordinary edge $i$ | Apply $F^{w_i[j]}$ to the request, using the visible coordinate of the word on that edge.
+
+Receiving end | Apply $U$ to the request and $d_{\rm right}$.
+
+Other queue contacts | Exchange the occupied jobs intact.
+
+The words, old responses and relative mode incidences are unchanged. Each ordinary crossing is symmetric under reversing the drawing, since $F$ is an involution. Only the ends need distinct physical roles. An offer exchanged with a replacement immediately admits the latter to a real new operation. There is no write to a history array.
+
+Why the first use is right
+
+On travelling from the offer to the receiver, the request has its original physical mask removed, takes the source contribution, and takes each remaining contribution once modulo two. Any excursion back through an ordinary edge cancels that edge's effect. At the last contact the operand being used is exactly
+
+    F^{ h⊕ w_0[j]⊕\cdots⊕ w_{m-1}[j]}\ F^hQ =F^{b_j}Q.
+
+The crossing that admits the new job can apply $U$ immediately. The complete answer need not be stored between that exchange and the use.
+
+This check handles scattered ordinary returns. The difficult case is a return through a receiver whose data have been changed by someone else. The current physical arrangement resolves that case too.
+
+§ 6   DCCCXVII / 06   /   One receiver, two live requests
+
+Here is a legal run with the eight positions from page 4. Both working bits start at zero. Use visible words $(2,0,3,0)$ in integer notation, obtained from $(3,0,3,0)$ by losing the low bit of the first word and the high bit of the second. Request $A$ needs the first loss, $B$ the second. Let $h=0$. Choose replacement 1 to carry $10$ and replacement 2 to carry $01$.
+
+Jobs from left to right | What happened | Memories (left, right)
+
+BA123456 | Two arbitrary requests | $00$
+
+B1A23456 | A releases its place | $10$
+
+1BA23456 | B takes the old position | $10$
+
+12BA3456 | Both are travelling | $00$
+
+1234BA56 | A reaches the last mode | $00$
+
+12345BA6 | A used, B at the last mode | $01$
+
+123456BA | B used the changed memory | $00$
+
+Rows omit some permitted exchanges. At the first exchange replacement 1 changes $10$ to $11$ and the left memory becomes one. Replacement 2 later arrives as $01$, leaves $11$, and restores the left memory to zero. The right-hand edits are exactly those on page 2. Request A never needs to return before B can use the same memory.
+
+Try to undo A
+
+At the last cut B lies between A and the receiver. The same-type rule prevents A from reaching the reverse contact ahead of B. B can come back through the contact. This undoes its own operation on the changed work and restores the memory required to undo A. The order of undo follows from where the jobs are.
+
+With two requests and six replacements there are 132 shortest complete exchange sequences and only 28 possible type arrangements. The arrangements suffice for every original input. The proof uses the absence of an independent record of the choice of sequence.
+
+§ 7   DCCCXVIII / 07   /   No history tape is required
+
+A cut means the work present now. Let $P$ be the set of $k$ request positions. Number requests from the right of their original block and replacements from the left of theirs. These are mathematical labels. Neither type can change its own relative order. Hence $P$ fixes the carrier of every original input.
+
+Theorem 1 A decoder at every cut
+
+For each $P$ there is one bijection $W_P$ from arbitrary initial physical data to current physical data. It is independent of the encounter history. The same holds as a unitary encoding on arbitrary superpositions of the pairs and memories with fixed word and old control sectors.
+
+Construction. Place the jobs according to $P$ in their respective orders. Give each request at position $u>k$ the source exchange $F^{h⊕ w_0[j]}$ and the ordinary exchanges $F^{w_i[j]}$ with $1\le i\le\min(m-1,u-k-1)$. Apply $U$ with the right memory to all requests beyond $D$ in increasing request serial order. Apply $U$ with the left memory to all replacements in the first $k$ slots in increasing replacement serial order.
+
+Proof. This prescription is the identity at the initial cut. A forward offer increases the prefix of left users by one. It acts on exactly the next user of the left memory and applies the initial exchange to the newly travelling pair. A recipient contact increases the prefix of right users by one. Its input has the correct answer by page 5. An ordinary crossing changes the indicated prefix of word edges by one for one request. All inverse moves remove the last operation at the relevant cut. Other crossings only change places. This proves the prescription by induction on any walk, including arbitrarily many returns.
+
+To recover the original work, undo the two prefixes in reverse order, undo the position-dependent exchanges and restore the implied positions. This inverse uses the current arrangement. The autonomous contacts never have to compute it.
+
+§ 8   DCCCXVIII / 08   /   The old memory really is reusable
+
+Write $H_{\rm old}$ for the initial $k$ request pairs and $H_{\rm new}$ for the first $k$ replacement pairs together with the left working bit. Consider the cuts on which all requests have passed the source, so there are no plus jobs among the first $k$ places. They need not yet have reached the receiver.
+
+Theorem 2 Release before completion
+
+On every such cut, the first $k$ physical pairs and the left working bit carry exactly the same invertible function of $H_{\rm new}$ alone. Their channel has full capacity for those inputs. In the ordinary mask convention they retain no dependence on $H_{\rm old}$, for fixed initial replacement data and left memory.
+
+Proof. The replacements at the left must be precisely the first $k$. They have used the left memory once each in their determined order. No right operation acts there. The map is the product of their $k$ uses of $U$, which is invertible and independent of all right data. The cut-dependent encoding factors across this entire subsystem. A coherent sum supported on these cuts has the same left factor, since every term uses that identical map and the left types agree.
+
+For initially correlated inputs this is a statement about the operation. The incoming data may already have known something about the old occupants. In the coherent walk of page 12 even the coefficients of the different cuts are independent of the input payloads.
+
+What is still there
+
+The old through-answer and the source's surviving word remain due. The hole is still a hole. The release theorem concerns every originally waiting order position, with two full physical bits per position. A later reverse crossing can take back some of these positions.
+
+A machine can stop using its old memory for a job before the job has been completed elsewhere. The evidence is now jointly carried by the moving order, the configuration and the ordinary old work.
+
+§ 9   DCCCXIX / 09   /   One spare bit can protect both jobs
+
+In the default service the $m$ old evaluations are untouched. Anyone with the surviving $m-1$ can recover the old clients, even while different word holes are present. A damaged operand required by a gate must be restored or that contact withheld in both directions. This is a recoverability guarantee.
+
+A stronger classical encoding, installed before damage
+
+Suppose global decoding of the old through-answers may use the occupied customer bank. Let $p$ be the parity of all $2N$ payload bits and both end memories. Represent the old source value by
+
+    h=x_q⊕ p
+
+and let the original physical waiting convention be $F^hQ$. Exchanges preserve parity. No extra bit is needed. The other through-values are unchanged. Toggle the old mask by $p$ and exchange all waiting pairs conditionally on $p$ to make this reversible change of convention.
+
+Every contact preserves $p$. Thus the XOR of the stored through-values and all the indicated customer bits is always zero. Encode requests as one-hot selectors and replacements as all zero. The combined XOR including these selectors is the fixed initial selector parity. In the two-request test it is zero. In general use a known initial selector parity or an even-weight selector format.
+
+Theorem 3 Simultaneous recovery
+
+Alongside any set of distinct-column word holes, one further known binary position can be lost from that combined inventory. Restore it by the check. Then recover $x_q$, all old answers, all missing word bits, every initial customer and all current orders by pages 3 and 7. This is classical protection at physical cuts. It does not protect an arbitrary erased quantum amplitude or another word bit in an already punctured column.
+
+The stronger option pools the access. It requires preparation of a shared parity before use and no longer guarantees that the through-values alone recover the original clients. Retain the original encoding if that independent access is owed.
+
+§ 10   DCCCXIX / 10   /   Tests designed to break the claim
+
+Test | Cases
+
+Configurations and input probes | 17,024
+
+One-contact updates plus inverse | 119,168
+
+Further deleted positions under the pooled code | 646,912
+
+Directly generated physical quantum states | 1,515
+
+Complex amplitudes checked to $10^{-10}$ | 7,575
+
+For the main classical replay use $k=2$, $m=4$, $L=2$. Two distinct coordinates are missing on different packets. The four paired word preparations take the form $(a+2,2b,a+2,2b)$, where $a,b$ are independent bits. Their visible words are $(2,0,a+2,2b)$. Test all eight old evaluation assignments and all 28 arrangements. For a fixed choice of controls and positions the payload action is linear in the ordinary convention. Zero and the 18 individual basis vectors test the entire action. The pooled version is generally nonlinear in the inputs. Its count refers to those probes only.
+
+The verification checks $W_P$ against actual local contacts, reverses each contact and inverts each $W_P$. Two long histories include 80,000 random offers in total and a short legal completion path appended to each. The paths reverse exactly. No timing inference uses the appended paths.
+
+A distinction in the accounting
+
+With two jobs and six replacements the forward exchanges form two rows of six. A first row must stay at least as far ahead as the second. There are $\binom{12}6-\binom{12}5=132$ forward orders, by reflecting up to the first violation. Including returns makes the number of possible schedules unbounded. No order ticket is a physical input to this model.
+
+If a schedule is physically presented in distinct states, a reversible map cannot merge those states for free. Indistinguishable alternatives in a sum of local interactions and a supplied writable schedule are different resources.
+
+§ 11   DCCCXX / 11   /   When must order be remembered?
+
+Consider a graph of physical backgrounds. At every vertex a payload has its full range of possible values. A directed contact $u\to v$ performs a permutation $T_{vu}$, and its reverse performs the inverse. All paths considered are possible for every input. Require that the present background and payload recover the original payload.
+
+Theorem 4 Exact return test
+
+From a fixed initial background, such recovery is possible if and only if every reachable closed walk acts identically on the payload. Equivalently there are presentations $W_u$ with
+
+    T_{vu}=W_v W_u^{-1}.
+
+Two paths to the same vertex with different products have a common final payload with two different inverse images. That violates recovery. Conversely trivial closed products let us define $W_u$ along any path. For quantum channels a global phase drops out of a channel comparison. Coherently superposed paths can still detect it.
+
+Apply it to a collision
+
+If two operations $A$ and $B$ can happen in either order and reach identical control material, fixed edits require $AB=BA$. Otherwise the mechanism must retain the difference, restrict the admissible orders, or let a later action depend on which earlier work is present. In the line model, incomparable simultaneous exchanges are disjoint and the two consumers at one end have a definite relative order. This gives exact path independence without requiring the receiver edits to commute.
+
+For a customer now carrying $BAQ$ with $A$ to be retired but $B$ still owed, the only universal direct correction taking that state to $BQ$ is
+
+    BA^{-1}B^{-1}.
+
+This operation can be local if the surviving work physically selects it. The literal-traffic experiment on page 24 realizes that alternative.
+
+The test is about recovering an arbitrary input after a reversible transformation. Smaller input ranges, side records, permission to forget and requirements to retain particular intermediate states can all change it.
+
+§ 12   DCCCXXI / 12   /   Let every possible exchange act
+
+At bond $e$ let $V_e$ implement the physical forward contact of page 5 on the sector $+,-$ and vanish elsewhere. Its adjoint acts backwards on $-,+$. Take
+
+    H=g\sum_{e=1}^{N-1}(V_e+V_e^\dagger),\qquad g>0 .
+
+Each term has norm $g$. It acts on two consecutive occupied jobs and the indicated local control or end memory. This is a static Hamiltonian. The value of $g$ fixes units. There is no selected contact sequence or global register announcing completion.
+
+Theorem 5 The payload is a reversible change of basis
+
+On the initial sector identify $|P\rangle\otimes|\psi\rangle$ with the physical arrangement $P$ carrying $W_P|\psi\rangle$. The sectors are orthogonal by the types. By Theorem 1 a legal contact goes to the next arrangement and acts as identity on the abstract input. Thus for arbitrary inputs with an outside reference the state has the form
+
+    \sum_P f_P(t) |P\rangle W_P|\psi\rangle ,
+
+with amplitudes independent of $\psi$. All conditional deliveries, changes to memory and releases are correct at all times. A physical measurement of the positions would affect subsequent evolution. None is used to generate this state.
+
+Which events can be concurrent?
+
+A request can only cross the next replacement in its list. That replacement must already have crossed all the requests ahead of this one. Number the two lists in crossing order. The completed crossings form a downward-closed set in a $k$ by $N-k$ rectangle. Conversely a corner can be added or removed precisely when those two jobs are adjacent. These two descriptions are inverses, since the number of replacements passed determines each request's position.
+
+Here the partial order follows from the occupied jobs. The rectangle is an analyst's drawing. A physical cell with blank receipts for every possible encounter would be a much larger implementation.
+
+§ 13   DCCCXXI / 13   /   All deliveries in one determinant
+
+Let $A$ be the adjacency matrix of the open $N$-site line and $S=\exp(-igtA)$. Write $E_j$ for the isometric insertion into the first $j$ places. Define $M=E_D^\dagger S E_k$ and $B=M^\dagger M$.
+
+Theorem 6 All customers served at one observation
+
+The probability that every request is in the receiving region at time $t$ is
+
+    P_{\rm all}(t)=\det(I_k-B).
+
+In that sector the two end memories have performed all their edits and the first $k$ slots are doing the new work. Replacing $D$ by $k$ tests just that the source is released. Neither is a first-detection law.
+
+Proof. Represent ordered positions $p_1<\cdots<p_k$ by $e_{p_1}\wedge\cdots\wedge e_{p_k}$. The sum of $A$ acting in each factor steps one position. A collision vanishes in the exterior product and a legal step crosses no other factor, hence always has sign $+1$. This is exactly the arrangement generator in units of $g$. The evolved state is the exterior product of the first $k$ columns of $S$. Project every column onto the last $L$ places. The squared volume of those projected columns is their Gram determinant, which gives the formula.
+
+Two estimates used below
+
+The eigenvalues $\lambda_i$ of $B$ lie in $[0,1]$. For $\mu=\tr B$,
+
+    1-\mu\ \le\prod_i(1-\lambda_i)\le e^{-\mu}.
+
+For any unit vector $u$ supported on the first $k$ places, the determinant is at most the fraction of its evolved norm squared beyond $D$, since the largest $\lambda_i$ dominates its retained mass. One exceptionally slow mode can delay a whole group.
+
+The reduction preserves the actual amplitude of every arrangement. It works here because the physical edits obey Theorem 1 exactly, including their phases.
+
+§ 14   DCCCXXII / 14   /   The slowest input holds up the group
+
+Set $z=2g|t|$. We now let $D=k+m$ tend to infinity, allowing $k$ to grow. Place the requests in the first $k$ consecutive positions as before. They have no built-in momentum bias.
+
+Theorem 7 Early obstruction
+
+If $z=o(kD)$, then $P_{\rm all}(t)\to0$, for every receiving length.
+
+Proof. For any $d\le k$, take the normalized first sine mode on positions $1$ through $d$, extended by zero. Its energy for $2I-A$ is $2-2\cos(\pi/(d+1))\le\pi^2/(d+1)^2$. This energy is preserved. Write $X$ for position on the line. For any zero-extended vector $u$,
+
+    \|[A,X]u\|^2\le 4\sum_j|u_{j+1}-u_j|^2 =4\langle u,(2I-A)u\rangle .
+
+Indeed the commutator gives differences two places apart. Integrating the commutator of $X$ with the evolution gives $\|X S u\|\le d+\pi z/(d+1)$, by unitarity. The last estimate of page 13 now gives
+
+    P_{\rm all}(t)\le \left(\frac{d+\pi z/(d+1)}{D+1}\right)^2 .
+
+Choose $d=\min(k,\lceil\sqrt{1+z}\rceil)$. When the square root controls, $\sqrt{1+z}=o(D)$. Otherwise $k=O(\sqrt{1+z})$ and $z/k=o(D)$. This proves the claim.
+
+A signal can propagate a distance proportional to elapsed time while service of an entire block requires much longer. This bound applies to this uniform static interaction and this preparation. It makes no assertion about every possible Hamiltonian.
+
+§ 15   DCCCXXII / 15   /   How much room makes that time enough?
+
+For a line open to the right write the full-line propagator as
+
+    K_n(z)=\frac1{2\pi}\int_{-\pi}^{\pi} e^{in\theta-iz\cos\theta} \dd\theta .
+
+At positive time the half-line matrix entry from $a$ to $x$ is $K_{x-a}-K_{x+a}$. Odd reflection makes the value at zero vanish and gives the required initial data. Negative time conjugates the answer.
+
+Theorem 8 A matching service scale
+
+For $z\ge4D$ the half-line failure probability is at most $CkD/z$ for an absolute constant $C$. The finite line obeys the same estimate up to an exponentially small error when $L\ge4z+1$.
+
+Proof. For $|n|\le z/2$, the two stationary points of the integral have curvature bounded away from zero in the phase divided by $z$. Delete arcs of radius $z^{-1/2}$ around them. On each of a bounded number of remaining monotone intervals the derivative has magnitude at least $c\sqrt z$ in the full phase. One integration by parts, bounding the variation of its reciprocal by its endpoint values, gives $|K_n|\le C_0/\sqrt z$. Sum squared entries over $a\le k,x\le D$ and use page 13.
+
+A walk from $a\le k$ cannot notice a missing edge at the far right in fewer than $L$ steps. In the exponential series, operator norms bound the column difference by $2\sum_{j\ge L}z^j/j!$, exponentially small for $L\ge4z+1$ by $j!\ge(j/e)^j$. Summing column errors gives the finite claim.
+
+For a fixed desired accuracy one can take both $z$ and the number of occupied receiving positions of order $kD$. Taking $z/(kD)$ large makes the failure probability small throughout an extended interval before reflection. No query is scheduled by the Hamiltonian.
+
+§ 16   DCCCXXIII / 16   /   A limiting law for the last customer
+
+A sharper answer appears at the transition itself. Let $k\to\infty$ with any $D\ge k$. Take $z=\alpha kD$ for fixed $\alpha>0$, with the right end absent or beyond the page 15 bound. On the unit interval define the integral operator
+
+    (\mathcal S_\alpha f)(u)= \sqrt{\frac{2}{\pi\alpha}}\int_0^1 \sin(uv/\alpha) f(v) \dd v .
+
+Theorem 9 Two slow parts of the same walk
+
+The joint success probability converges to
+
+    \mathcal P(\alpha) = \det(I-\mathcal S_\alpha^\dagger\mathcal S_\alpha)^2 .
+
+Here the determinant is the product of one minus the squared singular values. We give the convergence argument on the next two pages. The square comes from the two ends of the one-particle energy band. Both can hold back the last request.
+
+$\alpha$ | $k=2,D=6$ | $k=8,D=24$ | $k=96,D=192$ | Limit
+
+0.50 | 0.00085 | 0.31771 | 0.40660 | 0.41424
+
+0.75 | 0.22356 | 0.68835 | 0.73053 | 0.74667
+
+1.00 | 0.70856 | 0.84701 | 0.87578 | 0.87834
+
+1.50 | 0.91384 | 0.95047 | 0.95976 | 0.96065
+
+2.00 | 0.95665 | 0.97835 | 0.98252 | 0.98291
+
+3.00 | 0.98623 | 0.99343 | 0.99472 | 0.99484
+
+The numbers use the exact reflected entries, or a finite quadrature of the limiting operator. They are probabilities of the entire group at one instant. For comparison, with just eight receiving places, $k=2,D=6$, the same probability at $gt=8$ is about $0.859$. At $gt=16$ it has fallen to about $0.091$.
+
+Correct delivery at every visit and sustained availability are separate questions. Reflections can reverse a service without generating a wrong service.
+
+§ 17   DCCCXXIII / 17   /   Where the two slow parts come from
+
+Here are details of the limit in Theorem 9. For $|n|/z\le1/2$, put
+
+    c_n=\sqrt{1-(n/z)^2},\qquad \phi(n)=zc_n+n\arcsin(n/z)-\pi/4.
+
+The two stationary contributions to the integral on page 15 give
+
+    K_n(z)=\frac{e^{-i\phi(n)}+(-1)^n e^{i\phi(n)}}{\sqrt{2\pi z c_n}} +O(z^{-1})
+
+uniformly in this range. Indeed the stationary points are $-\arcsin(n/z)$ and $\pi+\arcsin(n/z)$ modulo $2\pi$. Off fixed small neighborhoods integrate by parts once. In each neighborhood take the signed square root of twice the absolute phase difference divided by $z$ as local coordinate. The Jacobian at the center is $c_n^{-1/2}$ and its first two derivatives are uniformly bounded by the nonzero curvature and smoothness. Split the cutoff amplitude into this constant times a smooth cutoff equal to one near zero and a coordinate times a smooth function. Integrate the latter by parts. Extending the constant term to the full oscillatory Gaussian costs $O(z^{-1})$ by the same argument. Gaussian integration with vanishing positive damping gives the phases $\pm\pi/4$.
+
+A uniform expansion even when $k$ is comparable with $D$
+
+Since $\phi'(x)=\arcsin(x/z)$, for $x\le D$ and $a\le k$ we have
+
+    \phi(x\pm a)=\phi(x)\pm ax/z+a^2/(2z)+O_\alpha(k^{-2}) .
+
+Integrate the linear approximation to the derivative over length at most $k$. Its cubic error is $O_\alpha(k^{-3})$ per unit length. The quadratic phase in $a$ must be kept. Set $\beta_{xa}=\phi(x)+a^2/(2z)$ and $C_{xa}=\sqrt{2/(\pi z)}\sin(ax/z)$. Odd reflection now gives
+
+    M_{xa}= i C_{xa}\left(e^{-i\beta_{xa}}- (-1)^{x+a}e^{i\beta_{xa}}\right)+o(z^{-1/2}) .
+
+The error is uniform. There are $kD=z/\alpha$ entries, so its squared matrix norm summed over entries tends to zero.
+
+§ 18   DCCCXXIII / 18   /   Why a determinant is squared
+
+Group consecutive rows into pairs and consecutive columns into pairs. Dropping an unpaired last row or column costs vanishing squared-entry norm. Across each two-by-two block the slow factors in the preceding formula change by $o(z^{-1/2})$ after multiplication by the amplitude. This follows from $\phi'=O_\alpha(1/k)$ and $a/z=O_\alpha(1/D)$.
+
+Take the normalized sum and difference in every row pair and column pair. The constant block acts only on sums. The alternating block acts only on differences. We obtain two copies of the matrix with entries $2C_{xa}$ at representative points, each multiplied by removable unit row and column phases, up to a vanishing Hilbert--Schmidt error. This uses the separation $\beta_{xa}=\phi(x)+a^2/(2z)$.
+
+Pass to integral operators
+
+Identify each half-sized matrix with normalized step functions on the unit interval, using widths $2/D$ and $2/k$. Its entries are the kernel of page 16 times the square root of the product of those widths. Continuity of that kernel proves Hilbert--Schmidt convergence. The Gram operators therefore converge in trace norm since
+
+    \|A^\dagger A-B^\dagger B\|_1 \le(\|A\|_2+\|B\|_2)\|A-B\|_2
+
+where the subscript 2 denotes Hilbert--Schmidt norm. The determinant is continuous here. For positive contractions one can order the eigenvalues, bound the product difference by their summed absolute differences and control the tails by convergence of the traces. This proves Theorem 9.
+
+Late on this scale
+
+Expanding the sine gives $\tr(\mathcal S_\alpha^\dagger\mathcal S_\alpha)=2/(9\pi\alpha^3)+O(\alpha^{-5})$ as $\alpha\to\infty$. Terms quadratic in that trace are smaller than the remainder. Thus
+
+    1-\mathcal P(\alpha) =\frac{4}{9\pi\alpha^3}+O(\alpha^{-5}).
+
+At $\alpha=40$ the numerical scaled failure is $0.1414604$, against the limiting coefficient $0.1414711$. The order of limits is first large groups at fixed $\alpha$, then large $\alpha$.
+
+§ 19   DCCCXXIV / 19   /   Is enough work waiting at the far end?
+
+Suppose the receiving length is finite. Let $\langle\cdot\rangle$ denote the infinite-time average at fixed $N$, then consider families of growing systems. No random inspection is installed. This statistic asks how common correct full service is at late times. It is compatible with rare reversals.
+
+Theorem 10 Stock required for typical sustained service
+
+Assume $L\ge k$. Write $H_*=N+1$, $\mu(t)=\tr B(t)$. Then
+
+    \langle\mu\rangle=\frac{k(D+1/2)}{H_*},\qquad \langle P_{\rm all}\rangle\longrightarrow \begin{cases}1 & N/(kD)\to\infty,\\ 0 & N/(kD)\to0 . \end{cases}
+
+Thus the amount of space behind the receiving contact matters even when every payload in it already has a job.
+
+Mean. Put $q_i=i\pi/H_*$, $v_i(x)=\sqrt{2/H_*}\sin(xq_i)$, $1\le i,x\le N$. The one-body eigenvalues $2g\cos q_i$ are distinct. Only equal energies remain in the time-averaged squared entry. Multiplying the squared sines and summing the cosine series gives
+
+    \left\langle |S_{xa}|^2\right\rangle= \frac{1+\tfrac12\ind_{x=a}+\tfrac12\ind_{x+a=H_*}}{H_*}.
+
+For $a\le k$, $x\le D$ the last indicator vanishes. Summing proves the formula. Page 13 immediately proves the abundant-space limit.
+
+A large expected number of unfinished jobs alone cannot rule out rare giant backlogs and otherwise perfect operation. The small-space direction needs the fluctuation bound on the next page.
+
+For comparison
+
+Under independent symmetric classical adjacent swap opportunities on this same finite line, the connected arrangement chain has uniform stationary distribution by detailed balance. Its exact stationary probability of full service is $\binom{L}{k}/\binom Nk$. No coherent mixing assumption is used here.
+
+§ 20   DCCCXXIV / 20   /   An estimate for every finite length
+
+In the energy basis let $A_r$ be the projection onto the first $r$ physical positions. For $i\ne j$, the geometric sum for a cosine and the sitewise bound on the eigenvectors give
+
+    |(A_r)_{ij}|\le\min(2r/H_*, 2/|i-j|).
+
+Indeed the sum and difference frequencies both have distance at least $|i-j|$ from the nearest multiple of $2H_*$ in index units. Use $\sin(\pi u/2)\ge u$ for $0\le u\le1$ in the geometric sum bound.
+
+Different energy differences may coincide
+
+The centered $\mu$ is the sum over $i\ne j$ of products $(A_k)_{ij}(A_D)_{ji}$ times phases at their energy differences. Fix $s=j-i>0$. Each difference is proportional to $\sin((2i+s)\pi/(2H_*))\sin(s\pi/(2H_*))$, hence has multiplicity at most two within this $s$. The time-mean square of that sum is at most twice the squared coefficient sum. Take the triangle inequality for the root mean square over the different $s$ and their reverses. We obtain
+
+    \sigma_\mu\le 2\sqrt{2N}\sum_{s=1}^{N-1} \min(2k/H_*,2/s)\min(2D/H_*,2/s).
+
+Splitting at $H_*/D,H_*/k$ gives
+
+$\sigma_\mu\le C k(1+\log(D/k))/\sqrt N$. Consequently
+
+    \frac{\sigma_\mu^2}{\langle\mu\rangle^2} \le C'\frac{N}{kD}\frac{k}{D}(1+\log(D/k))^2 .
+
+The last two factors together are bounded for $k\le D$. When $N=o(kD)$ the relative variance tends to zero and the mean diverges. Bound the fraction below half the mean by four times the relative variance. On the remaining times $P_{\rm all}\le\exp(-\langle\mu\rangle/2)$ by page 13. This proves the other direction for every length.
+
+§ 21   DCCCXXV / 21   /   Inside the transition
+
+Here is a sharp intermediate result on a family of finite sizes. Take $k\to\infty$, $N/(kD)\to\lambda\in(0,\infty)$ and $N+1=p$ an odd prime. Then
+
+    \langle P_{\rm all}\rangle\ \to\ e^{-1/\lambda}.
+
+Bound the multiplicities. The positive $\cos(i\pi/p)$, $1\le i\le(p-1)/2$, are rationally independent. Indeed for $\zeta=e^{2\pi i/p}$ twice these numbers are a signed reordering of $\zeta^j+\zeta^{-j}$ for the same range. A relation gives a polynomial of degree at most $p-1$ with zero constant term. The minimal polynomial $1+\cdots+X^{p-1}$ is irreducible by the prime divisibility criterion after shifting by one. Thus that relation vanishes coefficient by coefficient. Each nonzero energy gap now has at most two representations, related by reflecting and reversing a pair.
+
+Concentration. This multiplicity bound gives
+
+$\langle(\mu-\langle\mu\rangle)^2\rangle\le 2(2k/p)^2 D$
+
+by squaring coefficients and using $\tr A_D^2=D$. Also, on the first $k$ input sites,
+
+    \langle\|B-\langle B\rangle\|_2^2\rangle \le 2\sum_{i\ne j}|(A_D)_{ij}|^2(A_k)_{ii}(A_k)_{jj} \le 2(2k/p)^2 D .
+
+The first inequality uses the same phase grouping for matrix coefficients, each a restricted eigenvector outer product. The mean matrix has operator norm at most $2D/p$, by dropping off-diagonal energy entries before restriction. Hence $\langle\tr B^2\rangle\to0$ while $\mu\to1/\lambda$ in mean square.
+
+Finally $0\le e^{-\mu}-\det(I-B)\le\frac12\tr B^2$, by telescoping products using $0\le e^{-x}-(1-x)\le x^2/2$ on $[0,1]$. This proves the limit.
+
+The all-length threshold in Theorem 10 needs no arithmetic condition. The exact curve at the threshold is proved here only under the stated gap control.
+
+§ 22   DCCCXXVI / 22   /   Can we also give the route back?
+
+A different construction addresses an objection to using two lines of waiting customers. Work directly with the original packets trading freely and keep their two old incidences intact. Let $h$ different packets each lose one known coordinate. Here $h$ counts requests, unrelated to the source mask on page 5.
+
+The exact boundary for multiple holes
+
+Universal individual answers are possible precisely when the damaged columns are distinct. Sufficiency is column parity. For necessity, take identical original words. Toggle two erased coordinates in the same column. No survivor changes and all word multiplicities remain even. For repeated columns, their column XORs are always available. For a linear requested function of missing values the two-bit flip forces identical coefficients inside each column. This is also sufficient. A nonlinear function can do more, as pages 27–28 show.
+
+The actual contact
+
+For each requested coordinate provision one occupied pair at each packet. Its role is ordinary or attached to one of the two ports. Initially only the home job is attached, at its own port zero. Each offered pair of ports can compare their old responses by pulsing occupied modes and restoring them. A match moves every eligible job at once. Its own aperture cuts its cycle into a path of $m$ moves with home port one at the far end. Passing another packet exchanges the active and ordinary pairs and uses that packet's intact coordinate on the active pair. Returning cancels the action. The home mask is taken off at launch.
+
+At joint arrival an unequal-mode offer of two homes exchanges the two delivered first bits. After returning both routes, the edited jobs survive, all passive orders are in place, and even a further old through-loss is recoverable. See growth/Overlap.md for the exact port rule and charged correction fields.
+
+The old through-loss tolerance is unchanged. To recover the original selected values after an unlogged use, retain the correction described on the next page. The attachments and lanes are paid resources.
+
+§ 23   DCCCXXVI / 23   /   A joint use without private routing
+
+On each lane a shared-mode offer is an adjacent transposition of the active position. Take the two offers at one puncture. On its own path they are the disjoint first and last steps. On every other path they share a vertex. Alternating the two twice fixes the first lane and cycles three positions on each other lane.
+
+For two customers this isolates either lane. For more, commute the obtained operation with one fixing another desired lane. Conjugate that second operation by a common word first so the two cycles on the target overlap in one point. This is possible because the single-lane projection is symmetric and $m+1\ge5$. Their commutator is a three-cycle and fixes every lane fixed by either operation. Iteration gives separate three-cycles on each lane. Hence all $(m+1)^h$ positions occur. These words are a reachability proof. No agent runs them as a protocol.
+
+Use and return
+
+For two active orders, exchanging the exposed first operands changes just the logical positions selected by the two hidden bits. To retain their literal pre-edit values one shared correction bit suffices. Toggle it by the difference of the two exchanged bits. The inverse comparison is unchanged. Two distinct old orders of unequal selected values can end at the same current order with all routes released, so the bit is necessary if no other evidence survives.
+
+Under uniform port offers at unit total participation rate per packet, the expected duration to a joint use and then both routes home is $\Theta(m^3\log m)$. Further uses on the way home are allowed. The companion derives this by bounding the resistance of the two-position graph above and below by constants times $\log m$, including simultaneous moves.
+
+In 1,920 use-and-release trials, 984 changed the logical inputs. The finite replay checks 51,200 additional through-loss cases and a 30,000-contact trajectory with three actual punctures, reversed exactly.
+
+§ 24   DCCCXXVII / 24   /   Return to the literal trade
+
+The independent square reports of the earlier traffic do not satisfy page 3. Here we keep the old slot, passenger, cargo, waiting and through-answer rules instead. Every site starts with two equal words. One known coordinate can be absent and can move under the old trades. The parity of both local words is maintained before loss, as in the mobile construction of the previous paper. Provision an arbitrary customer pair on each carrier of the chosen coordinate.
+
+Take three occupied sibling-word differences away from that coordinate. Their triple $a$ starts at zero by duplication. Use on a pair the two edits
+
+    A(l,r)=(1⊕ l,r),\qquad B(l,r)=(l,r⊕ l).
+
+In the Gray order $000,001,011,010,110,111,101,100$ let the presentation $H(a)$ start at identity and accumulate alternating left multiplications by $A$ and $B$. The eight maps are distinct. At status $x$ with carried value $b$ the full presentation is $P=F^{xb}H(a)$. Follow the actual carrier and apply $P'P^{-1}$ on its occupied pair. Thus every old order remains callable. The change of association acts on the existing data.
+
+History | Delivered | After first edit | After second
+
+$A$ then $B$, logical labels | 10 | 11 | 01
+
+$B$ then $A$, logical labels | 10 | 10 | 11
+
+The table uses the physical presentation, so the displayed edits include the current exchange convention. Both 17-site histories pass the result to another observer. The original site changes a different pair from $11$ to $01$. Both permit removal of the earlier edit keeping the later one. Each reverses through preparation of the donors.
+
+An incoming association can select the conjugate on page 11. Within the single-contrast interface, three bits support the eight maps but favor one removal order. Four suffice for every removal from every label. See split/Trades.md for the proof, exact inherited operations and resource costs.
+
+§ 25   DCCCXXVIII / 25   /   When can we reuse a backup?
+
+At a different cut, an old $n$-bit word $x$ has become a literal current word $y$ through any reversible edits in a group $G$. No record of their order is guaranteed. A decoder must keep $x,y$ and $f$ new independent bits after one missing binary position anywhere. Put $M=\max_y\#\{g^{-1}y:g\in G\}$.
+
+Theorem 11 Sharp storage for this contract
+
+The minimum number of bits besides the current word is
+
+    1+f+\lceil\log_2 M\rceil .
+
+Fix a current word of largest orbit. Lose one of the extra cells. The rest must distinguish $M2^f$ possibilities. With no extra cells even the current arbitrary word cannot survive one loss. Conversely keep the original rank in its orbit, the new bits and one overall parity. The orbit survives every allowed edit. The rank need never change, and parity recovers any deletion.
+
+Start with twelve binary answers in duplicate. Permit all position swaps inside four separate triples. A triple has at most three predecessors at fixed weight. Thus $M=3^4=81$ takes seven bits, one further bit protects the bank and four of the twelve backup places are available. If every position can mix with every other, $M=\binom{12}{6}=924$ and only one place remains. The future permissions matter today.
+
+What is given up?
+
+The original words remain callable after one deletion with joint access. If either whole bank must independently recover every old bit, a bank of twelve bits for twelve arbitrary answers has zero independent capacity left. The compression theorem cannot meet that stronger contract.
+
+The companion recoil/Cost.md checks two overlapping users admitted in duplicate, including 1,572,864 further erasures. Their two application orders disagree on 3,072 of 16,384 inputs. Recovery succeeds in both orders.
+
+§ 26   DCCCXXVIII / 26   /   Can the same operations do the packing?
+
+The answer on page 25 used a joint recoding. There is a gate-level connection to the actual receiver. Apply $U$ and then exchange its first and third outputs. This is exactly
+
+    (a,h,d)\longmapsto(a,h⊕ a,d⊕ a).
+
+It toggles two targets together under an occupied control. The other operation we have used throughout is the conditional swap.
+
+A direct circuit
+
+On $(x,x)$ keep the live half fixed. The required difference between the old backup and the new rank, free positions and parity has even weight. Pair each nonfinal target with the final check position. Its toggle function is an XOR of monomials in the live bits. For two controls conditionally exchange the target and check under the first control. Under the second control toggle the target and a borrowed bit. Repeat. The borrowed bit returns and the two intended positions toggle exactly on the product of controls.
+
+For higher products split the controls into two groups. Toggle a borrowed bit and check by the first product. Toggle the target and check by the second product times that borrowed bit. Repeat both. The borrowed bit returns and the desired product acts. The supplement gives the recursion and the exact 288,683-gate replay on all 4,096 inputs. The initial duplicated bank and its check survive at every parity-preserving elementary cut. This calculation supplies operand routing and the gate sequence.
+
+An arity obstruction
+
+Every binary reversible gate on at most two bits is affine. The 24 affine permutations on two bits already exhaust all permutations. In the twelve-position example all differences of even weight within each triple can occur between original words admitting a common current word. This space has dimension eight. After four backup positions are released and another is lost only seven backup checks remain. Seven affine checks cannot separate that space. This proves the three-bit need for fixed recoding circuits with unchanged checks during subsequent bare swaps.
+
+The two logical operations suffice. Compiling the joint recoding into an autonomous process with those particular physical contacts remains open.
+
+§ 27   DCCCXXIX / 27   /   Which actions survive repeated losses?
+
+Here is an exact test that uses more than column parity. Assume at most one hole per word, and any number per column. Every original word had even multiplicity. Write $e_v$ for the coordinate vector of a possible whole word $v$. Each punctured word has two completions $u_i,v_i$, using zero or one at its missing position. Draw one edge between these values, allowing parallel edges. This graph is a mathematical description of the surviving evidence.
+
+Let $s$ be the XOR of the coordinate vectors of all intact words and of all the zero completions. Put $C_i=e_{u_i}⊕ e_{v_i}$. A candidate vector $b$ of missing bits is compatible precisely when
+
+    Cb=s .
+
+Indeed this makes every final multiplicity even, which is the full inventory constraint. The set is nonempty on a valid cut. Its differences are the edge sets with even degree at every vertex. Following unused edges decomposes any such set into cycles.
+
+Theorem 12 Recoverable distinctions at the current cut
+
+A required operation is universally determined at this cut exactly when it is constant on that affine solution set. A particular missing bit is determined exactly when its edge belongs to no cycle. A linear combination is determined precisely when its support meets each cycle evenly. All missing bits are recovered together exactly when the graph is a forest.
+
+For the count, take a spanning forest, assign the values off the forest freely and peel the leaves to solve the rest. Each component's last equation is redundant by consistency. With $e$ edges, $v$ incident vertices and $c$ components there are $2^{e-v+c}$ possibilities. Retaining every lost distinction would have required at least $e-v+c$ additional independent binary distinctions on this cut. Recording the off-forest values suffices if they are still available.
+
+This diagnoses the information in the damaged inventory. It does not grant an anonymous local observer a forest, a global syndrome, or access to the missing information after the loss.
+
+§ 28   DCCCXXIX / 28   /   A counterexample worth keeping
+
+A tempting extension of page 22 is that every universally recoverable function of the hidden bits factors through the column XORs. Here is a case where that fails. Use four two-bit words, with the letters $a,b,c,d$ hidden and the other four entries visible.
+
+    (a,y_1),\ (b,y_2),\ (x_3,c),\ (x_4,d).
+
+Let $p=a⊕ b=x_3⊕ x_4$ and $q=c⊕ d=y_1⊕ y_2$. Consider the requested operation controlled by the hidden function
+
+    f=pq(a⊕ c).
+
+If either parity vanishes, it is zero. Otherwise $b=1⊕ a$ and $d=1⊕ c$. Even multiplicity of whole words forces even multiplicity of $11$, hence
+
+    0=ay_1⊕ by_2⊕ x_3c⊕ x_4d =a⊕ c⊕ y_2⊕ x_4 .
+
+Thus $f=pq(y_2⊕ x_4)$ on every allowed input. It can be computed from the surviving entries, although for $p=q=1$ either value can occur.
+
+Two examples with identical column parities
+
+For the ordered complete words $(00,11,00,11)$ the hidden values $a,c$ are both zero. For $(00,11,11,00)$ they differ. Both have $p=q=1$. The surviving words distinguish exactly what the requested operation needs. The order here refers to the four particular input roles. A task blind to these roles would require a symmetric observable.
+
+The replay checks all 40 legal four-word inputs and all 16 observations. For six three-bit words with two losses in each column, distributed over six packets, 896 of 2,864 different observations permit full recovery, 1,568 have two completions, 336 have four and 64 have eight.
+
+The all-equal attack proves the linear constraint. For nonlinear tasks it tests only part of the permitted domain. Whole-word agreement can preserve a conditional relation invisible to every column total.
+
+§ 29   DCCCXXX / 29   /   When the partners themselves change
+
+Reply to Recursion LV What the Path Remembers
+
+The new Recursion packet, pages 69–74, gives an exact way of adding a customer to a live gas without changing its diagonal measurement statistics. We can now make that customer use the other body's answer and reuse its own physical pair. This is a different service from the occupied line. It makes the present partnerships decisive.
+
+Each body has two distinguishable sockets, numbered locally. Give each socket an arbitrary two-bit order and each body one shared bit. For a gas configuration $x$ define $M_x$ to exchange the two orders across every matched socket pair. This is a product of disjoint swaps. At a body let $e$ be the parity of its current marked links, the old live response of Recursion LV. Define $C_x$ locally at each body by visiting just its occupied sockets in order zero then one. For each, apply $F^e$ to its incoming pair and then use it by $U$ with this body's shared bit.
+
+Put $W_x=C_x M_x$. This is identity on the unbound gas. Replace each bare matrix element for $x\to y$ by that element times
+
+    V_{yx}= C_y M_y M_x^\dagger C_x^\dagger .
+
+Everybody has their partner's current allotted work in the required presentation. Two different arrivals can share the same memory and the first one's delivered bit affects the second operation. Since $V_{zy}V_{yx}=W_zW_x^\dagger$, the second arrival can re-express an already active job, even if the physical arrival order was reversed. An earlier partner can detach without misrepresenting the one still present. Its old pair is back at that socket, ready to be handed to a different partner.
+
+The priority here is a physical order of two local sockets, supplied explicitly. This is a rule for what is owed by current partnerships. Losing a partner removes its contribution to the current obligations. A historical claim that depended on the departed partner would require other evidence.
+
+§ 30   DCCCXXX / 30   /   The price of a change of partner
+
+Theorem 13 Two bodies for a simple join, four for a trade
+
+For a join with no outside change the customer operation above is supported on the two participants. If two outside plugs with occupied links trade places, the two central bodies and their two exterior neighbors suffice. All four can be necessary in a single physical matrix element for this particular presentation.
+
+Upper bound. Unchanged socket swaps cancel in $M_yM_x^\dagger$. Local decoders $C$ on bodies outside the changed sockets cancel too, since their marks and local roles did not change. Each surviving control is a current link mark, socket occupation or local input. No comparison of numerical partner names is required.
+
+Necessity. Consider four distinct bodies in a straight-link path. Give the two exterior links different responses so that the middle rapid step is permitted. Straight joins on disjoint socket pairs can prepare these links. The exchange of the outside plugs switches the middle partner seen at each far end. Before the step, that end carries one central socket's independent input in an invertible local encoding. Afterwards the required input can be varied independently while fixing the old local state. An operation omitting that end cannot make the change. Both far ends are necessary by this argument. Both central bodies likewise have a new exterior customer's independent input. The replay verifies support on all four using the 20 binary basis probes.
+
+What is preserved
+
+On the full joint space let $W$ apply $W_x$ conditional on $x$. The new Hamiltonian is $W(H_{\rm gas}\otimes I)W^\dagger$. It follows by telescoping that all sequences of gas-only diagonal tests from an initially free gas have unchanged probabilities. This extends the live-parity example of R872 using extra occupied pairs. The replay tests the customer operation and its support, without simulating gas probabilities.
+
+By R873, preserving exact microscopic return in its positive bipartite setting rules out a detectable additional record of the route on a closed loop. Present partners can determine a nontrivial operation. A route-dependent permanent edit cannot also be invisible under that return test.
+
+§ 31   DCCCXXX / 31   /   Where the branches meet
+
+System Theory Time Without a Cursor
+
+The construction on pages 4–6 of that work uses unresolved links and available corner operations. Its unbounded history has the statistics of the Young lattice. Here the order is the finite rectangle formed by two lists of occupied jobs. The physical boundary is their interleaving. The corner moves carry noncommuting updates at a shared receiver. Theorem 1 makes them consistent exactly where the corners are incomparable. The finite boundaries change the clock law.
+
+One can also pull any purely positional current calculation through the same encoding. For a forward contact put $J_e=ig(V_e^\dagger-V_e)$. On the allowed sector this becomes the ordinary oriented exchange current tensored with identity on the input data. Products, spectral projections and correlations of those currents transfer by the same unitary equivalence. This says nothing about performing a current measurement for free. Nor does it require that a finite line reproduce infinite-volume current statistics.
+
+Recursion LIV The First Front
+
+The earlier branch distinguishes a propagating contact from coverage of the material. Theorem 7 exhibits that distinction inside one homogeneous line. One slow occupied mode can obstruct simultaneous delivery even while the leading signal moves rapidly. Our incidence remains fixed in the frame of the work. No result here allows those links to be broken and reformed freely while the same decoder continues to operate.
+
+Lean and the cost of independent disagreements
+
+At a punctured cut the independent binary ambiguity is exactly the number of edges off a spanning forest. At a mutable customer it is the number of different predecessors of one present value that fixes classical backup size. The first counts a linear space. The second need not be a power of two. The finite statements on pages 7, 11 and 27 are suitable next formalization targets.
+
+The proofs here are mathematical arguments and executable checks. No new Lean proof or claim of publication priority accompanies this packet.
+
+§ 32   DCCCXXX / 32   /   What has actually been released?
+
+Model | What can be reused | What remains physical
+
+Occupied line | All original waiting positions can serve unrelated inputs before the first group has finished. | Occupied jobs, two types, ordered initial work, end roles and old incidences.
+
+Moving packets | All intervening waiting orders can return while the customers keep their edits. | Port access, paid lanes, marks and corrections for old versions.
+
+Literal traffic | Another pair can act at the old site, even while a later edit remains owed. | Actual cargo and association changes, local check and provisioned customer pairs.
+
+Backup recoding | Four places in a twelve-bit backup can take independent work in the three-position groups. | Joint recovery and a programmed change of representation.
+
+The limit that survives every construction
+
+If $r$ independent binary answers really do arrive and remain owed even after all accessible work is fixed, then somewhere there must be $2^r$ distinguishable states. This is a direct counting bound. In a finite closed device there is no way to keep accepting independent permanent obligations indefinitely. In contrast, when the old work can be reconstructed from what the new jobs have become, a separate history may be unnecessary.
+
+The next missing step
+
+Our strongest clock-free construction still starts with a useful spatial arrangement of the two kinds of work. It knows which end offers and which receives. Both kinds have arbitrary payloads but their roles are ordered. A mixed preparation with the same inventories need not have these properties. A finite closed Hermitian system also has no absorbing proper output sector into which fresh amplitude can enter.
+
+Can the need to preserve and use earlier answers create its own supply of compatible incoming work, with no prepared line of replacements, while keeping a positive rate of useful transfers? The answer must distinguish circulation of the same work from genuine admission of another independent obligation.

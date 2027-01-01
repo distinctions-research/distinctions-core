@@ -1,0 +1,637 @@
+[[page 1]]
+DISTINCTIONS           /   49H                                                         28 DEC 2026
+
+Learning which tests to buy
+The learner first discovers which observations determine other
+observations. Then it tries the same operation on the rules it found,
+across machines with different settings.
+
+  What happens after the wiring changes?
+  Mean probes per workshop during a large reorganization. Twelve checks per workshop.
+
+  Freeze                                                                         474
+
+  Expand                                                                378.69
+
+  Align                                                              343.22
+
+    Additional cohort of 48 lineages. First-try success is 100%, 99.95% and 100%, respectively.
+
+A way to test the learner itself
+The cheapest set of probes can determine the parameters of a model and leave no
+way to contradict it. We quantify the price of experiments that could reveal a mistake.
+
+The smaller change can be more dangerous
+Adding verified exceptions improves acquisition after a broad change, but can conceal
+a two-site swap. Learning an alignment from a recovered example preserves more
+testing power.
+
+MATHEMATICS / WORKING PROOFS                                                A learner across changes
+
+[[page 2]]
+DISTINCTIONS       /   49H                                                A learner across changes
+
+Learning which tests can replace other tests
+A learner must prepare before the jobs are announced. Every available reporter sometimes
+matters, and exactly half the time its partner matters instead. Every pair of relevance
+decisions is independent. No method ranking the reporters by past utility has a population
+advantage. Can the learner still discover what is worth investigating?
+In this experiment the transferable information is a dependency between decisions about
+relevance. We apply the same operation twice. First find a small set of measurements
+whose outcomes determine all the others. Then treat that determination rule as an object,
+and find a small set of measurements that determine the rule. Choosing a coordinate system
+for the first step matters greatly to the second.
+A further distinction appears when the learned dependencies change. The cheapest experi-
+ments that identify everything under a model can have exactly zero power to disprove that
+model. We quantify the missing tests and buy some of them. Under a large reorganization
+this teaches the learner how to investigate later machines more cheaply. A two-site change
+can be more dangerous. Simply adding every verified exception makes a poor test for the
+next one.
+
+1. A job that has not arrived yet
+Each machine has 24 pairs of reporters. In each pair either the left or the right reporter feeds
+a downstream output. The hidden selector vector z has 24 bits. Before service a learner
+may pay to clamp the two reporters of any pair to (0, 1) and read the downstream bit. This
+gives exactly zi . The actuator is local and error free. Every distinct pair interrogated on
+this machine costs a probe.
+Only after commissioning do eight future jobs arrive. Each requests a uniform random
+subset of 12 different sites. Every reporter now emits an independent fair bit. To answer a
+job the learner reads its selected reporter at each requested site, one per pair, and submits
+the resulting 12-bit word. A single success bit tests the whole command. On failure it tries
+masks in order of increasing Hamming weight and then integer order, counting the first
+submission as attempt one. A job is late after four unsuccessful submissions. The chosen
+reporters remain fixed across all eight jobs. Service feedback only advances the submission
+order and never trains the learner. This isolates preparation before service. A system
+allowed to use a completed command as a new calibration label has a different opportunity.
+Idle readings are also available. For each pair one randomly chosen reporter changes a fair
+initial sign with probability 1/16 per tick, the other with probability 1/4. The slow side is
+chosen independently of every selector. The passive comparator reads 32 ticks and selects
+the less variable side, ties to the left. We generate transition counts directly from 31 flips
+since its decision is independent of initial signs. The complete idle process would be equally
+uninformative.
+Leakage control. Hold every idle trace fixed and exchange the two downstream wires
+at every site. An arbitrary passive decision makes exactly 24 mistakes summed across the
+two machines. It therefore averages twelve. Our simulation also checks this equality on the
+
+28 December 2026   /   Working proofs                                                           2
+
+[[page 3]]
+DISTINCTIONS       /   49H                                                 A learner across changes
+
+passive comparator for every machine. The obstacle is a symmetry of the observation law.
+The consequential probe breaks that symmetry.
+If the chosen selectors disagree at m sites, first-try success averaged over a new job is exactly
+
+                                    1 X m            24 − m −i
+                                               !               !
+                                                             2 .                               (1)
+                                    24
+                                    12  i
+                                          i           12 − i
+
+The intersection with wrong sites has the indicated sampling law. The two reporters agree
+with probability one half independently at each such site. This is why downstream success
+can overstate knowledge of the instrument.
+
+2. Structure of the world
+Each lineage contains a sequence of workshops. A workshop has 32 machines sharing
+one mechanism for generating selectors. The learner knows the boundaries of machines
+and workshops. It does not receive the underlying coordinates, their number, a list of
+dependencies, the generating rule, the times at which the rule changes or examples of a
+future job.
+All arithmetic on bits in this paper uses addition modulo two. The experimenter chooses ten
+of the 24 site names uniformly and keeps their set P hidden. In each workshop a machine
+draws a fresh independent uniform ten-bit vector x. Index the names within each set in
+increasing order. Put
+                                 zP = x,     zP c = M (1, x)⊤ .                          (2)
+Here M is a 14 by 11 matrix, fixed only within this workshop. The same physical probe
+reads every kind of site. An anchor means a site in a proposed input set for (2).
+The matrices for the first part of the lineage have the form
+                                                     7
+                                        Mθ = B 0 +                                             (3)
+                                                     X
+                                                           θj Bj .
+                                                     j=1
+
+Uniformly shuffle all 128 seven-bit words to choose workshop parameters without replacement.
+No test workshop repeats a parameter from training. The random matrices are generated
+one output row at a time. We draw all eight 11-bit rows for that position independently and
+uniformly, retrying until for every parameter its last ten entries are nonzero, are different
+from each standard unit vector, and are different from every previously accepted slope at
+that parameter. We check that the seven directions have rank seven. Every pair of selector
+bits is therefore independent fair, conditional even on the workshop matrix. Each pair of
+distinct nonzero slopes is linearly independent over the binary field. The complete selector
+vector nevertheless has entropy only ten bits conditional on the matrix.
+The construction deliberately provides a compositional regularity. The learning challenge is
+to find coordinates in which it can be used, recover it from paid observations and maintain it
+across changes. No claim is made that arbitrary collections of machines have this structure.
+
+28 December 2026   /   Working proofs                                                            3
+
+[[page 4]]
+DISTINCTIONS       /   49H                                             A learner across changes
+
+The sequence and the forks
+• Source. Commission all 24 sites on all machines of the first 16 workshops. Retain the
+  resulting selector rows for fitting. The price includes every source probe.
+• New instances. Use 64 further workshops, all with unseen matrices of (3).
+• Reorganization. On the next 32 workshops, apply one fixed random derangement of
+  the 14 output rows and an independent fixed vector of polarity flips to the new maps.
+  The ten anchor addresses stay put.
+• Return. Use the original family for the final 16 unseen parameters.
+• Two alternative futures. Fork immediately before the reorganization. In the first
+  branch exchange only two output rows, with no polarity changes. In the second use
+  independently drawn matrices Bj on the same anchors. Repeat the same input draws,
+  service jobs and probe randomization tapes as the large reorganization. These branches
+  are excluded from the lifetime bill.
+
+The second alternative changes the entire family of dependencies while retaining an input
+coordinate system. A change in those input addresses would also challenge the fresh-workshop
+comparator below. That case is left open.
+
+3. Discovering coordinates for a second application
+For each source workshop, subtract its first selector row from each other row and collect
+an independent basis of differences by elimination. If all observed dimensions agree, call
+that dimension k. Otherwise the conservative fallback is a full survey. Enumerate subsets
+of k site names, pruning a partial set the instant it has dependent columns in even one
+workshop’s difference basis. If no common set exists use a full survey.
+For each surviving subset S, projection of the observed affine space to S is a bijection, so
+ordinary elimination gives the unique rule from the k coordinates to all other coordinates.
+This is a coordinate chart. Write its coefficient matrix as one long vector, including its
+intercept. Now apply the first calculation again. Subtract the first such vector from
+the others and collect an independent basis of differences. Choose the chart minimizing this
+new dimension h, with ties in lexicographic enumeration order. Save the addresses, the base
+map and the h directions.
+This is operational model selection. A coordinate set can describe every training workshop
+perfectly while making the rules relating them look far more complicated. A change of
+inputs in a linear system requires inversion of the selected submatrix. The submatrix can
+depend on the unknown parameter, and inversion generally fails to preserve an affine family.
+For a true workshop with k uniform input bits and T machines, failure of the observed
+differences to span has probability at most (2k − 1)2−(T −1) . Indeed some nonzero linear
+functional must vanish on every difference. Conditional on the first vector the other
+differences are independent uniform. This bound addresses sampling of a single workshop,
+not the identification of the correct common chart. In particular, a short list of workshops
+can make many charts appear equally simple.
+
+28 December 2026   /   Working proofs                                                        4
+
+[[page 5]]
+DISTINCTIONS       /   49H                                               A learner across changes
+
+How the learned rule selects a new test
+On arrival of a machine, pay for its k anchor readings. Let v = (1, x)⊤ . In the fitted family
+with base C0 and directions Cj , measuring output i would give
+                                                    h
+                                   zi + (C0 v)i =         γj (Cj v)i .                       (4)
+                                                    X
+
+                                                    j=1
+
+The unknown weight vector γ is shared by this workshop alone. The learner can compute
+the coefficient row of each potential equation before paying for its outcome. Scan sites
+in a random order and buy the outcome only when its coefficient row is independent of
+the equations already purchased. Carry these equations to the next machine within this
+workshop. They determine all currently needed outputs, even if γ is not yet unique.
+Proposition 1. Within the fitted family, for any realized input sequence, the minimum
+number of nonanchor probes required to recover every selector exactly is the rank of the
+stacked coefficient rows in (4). This holds for a learner already reading all anchors and
+requiring a guarantee over every weight vector. The greedy rule achieves it online.
+Proof. Conditional on the anchor sequence, if an unmeasured coefficient row lies outside
+the span of the queried rows, two choices of weights agree on the entire branch of answers
+and differ on that row. Their difference can be any vector annihilating the former rows but
+not the latter. This remains true for adaptive decisions because the branch is unchanged.
+Conversely every dependent row takes a known value after subtracting the intercept. The
+rank increases by one at each purchase. □
+The same argument applied to all affine rules gives the optimal unrestricted-map comparator
+under the same anchor protocol. If the vectors v span dimension l, each of the 24 − k outputs
+requires l independent measurements. Read every output at exactly those machines where a
+new v increases rank. The total cost is
+
+                                        T k + (24 − k)l.
+
+For T = 32, k = 10 and l = 11 the bill is 474, versus at most 327 for (3). The comparator
+receives the correct common anchors at no discovery charge. Neither pointwise claim assumes
+information about which parameters have already appeared.
+
+Optimality even if anchors can be skipped
+There is also a distributional result for arbitrary query orders. Suppose that independently
+of the fresh inputs, the map is drawn uniformly from a known affine family A. For a fixed
+anchor sequence X let RA (X) be the rank of the output projection over all machines of
+this workshop. Then the exact minimum expected number of single-bit probes for zero-
+error recovery of every selector, even with an arbitrary ordering of probes and unrestricted
+decoding, is
+                                        T k + EX RA (X).
+Indeed the selector transcript itself includes X, of entropy T k. Its remaining entropy given
+X is precisely RA (X) bits for that sequence, since the projection is uniform on an affine
+
+28 December 2026   /   Working proofs                                                          5
+
+[[page 6]]
+DISTINCTIONS       /   49H                                              A learner across changes
+
+subspace. A binary decision tree recovering the complete vector has expected depth at least
+its entropy. To see this directly, its leaf probabilities pi and depths di satisfy 2−di ≤ 1
+                                                                                  P
+
+and Jensen gives pi log2 (2−di /pi ) ≤ 0. Conditional on independent internal randomness
+                  P
+
+the bound is unchanged. Anchor-first acquisition and Proposition 1 attain it. This result
+concerns a uniform family prior, not the experiments’ sampling of distinct parameters
+without replacement or the easier task of guessing a single command.
+
+4. Identifying a model and challenging it
+There is a problem with the optimal acquisition rule. On every possible new workshop,
+however strange its dependencies, the independent equations it chooses can always be fitted
+perfectly. Confidence based on the residual error of just those equations has no basis.
+We can quantify what a further probe buys. Fix all anchor readings and let A ⊆ B be two
+nonempty affine spaces of possible maps. Let O be a list of measured outputs at specified
+machines. Each observation evaluates an affine function of the coefficients. Write rA (O) for
+the affine dimension of the projected answers from A, and similarly for B.
+Proposition 2. With a uniform map in B, the maximum probability of detecting departure
+from A with zero false accusations against any member of A is
+
+                                        1 − 2−(rB (O)−rA (O)) .                             (5)
+
+For adaptive selection, let O be the list along a random path in the smaller model, using a
+uniform draw from A. The probability of escaping detection under uniform B when every
+contradiction is reported is exactly
+
+                                        EA 2−(rB (O)−rA (O)) .                              (6)
+
+Proof. Every attainable answer string has probability 2−rA (O) under A because the fibers
+of an affine projection are equal in size. The analogous statement holds under B. A report
+is allowed precisely on strings impossible under A. For an adaptive policy fix its private
+random tape and consider any leaf reached under A. The event of reaching the leaf is still
+given by the list of equalities on that path. Their fulfillment implies the same successive
+measurement choices. The ratio of its B to its A probability is the factor in (6). Sum over
+the leaves and average over the independent tape. □
+An independent query for A always increases both ranks by one. It contributes zero to the
+gap. A query redundant for A but novel for B increases the gap by one. In the uniform
+comparison it halves the surviving probability of a false account. These are two separate
+uses of evidence. Under uniform A the first query supplies a bit of information about the
+map and the second supplies none.
+In our implementation A is the learned family, while B allows arbitrary affine functions
+of the same anchors. Rank under B is simply the sum of input ranks separately for each
+output. At each machine, buy the independent equations of §3 first. Then scan remaining
+sites in the same random order. Buy a redundant outcome if it increases rank under B,
+until the workshop has paid for b such outcomes. Compare every one with the fitted answer.
+
+28 December 2026   /   Working proofs                                                         6
+
+[[page 7]]
+DISTINCTIONS       /   49H                                               A learner across changes
+
+We try budgets 4, 12 and 24. A contradiction triggers fresh acquisition. The learner can
+check this criterion using only the matrix descriptions and paid readings.
+The qualification uniform is consequential. Suppose two reports exchange roles and all
+others stay unchanged. Their distinct affine slopes imply that at a random input their values
+still agree with probability exactly one half. Even a complete audit of the first u machines
+sees no difference with probability at least 2−u . For example 12 redundant comparisons
+made within just two machines can be silent with probability at least 1/4 on this change,
+despite the 2−12 miss probability if 12 rank increments are achieved against the unrestricted
+uniform alternative. The simulated reorganizations all have structure. Equations (5)–(6)
+are reference laws rather than guarantees against those changes.
+
+5. What a contradiction teaches
+On the machine that first contradicts its model the learner buys all remaining outcomes,
+then switches to fresh acquisition for the rest of that workshop. Only completely measured
+rows are admitted as evidence for a replacement map. Completely observed rows from
+before the first failure in this workshop are usable too. Partial rows and predictions from
+the failed model cannot populate the new fit. Earlier service mistakes remain on the bill. If
+the verified inputs fail to span, no new map is passed on.
+We compare three responses to a completely measured map M∗ .
+
+1. Freeze. The correction stays local. Start the next workshop with exactly the old family.
+2. Expand. Add M∗ to the affine hull of previously verified maps. The next independent
+   probes are chosen from the larger family. This can make a formerly disconfirming
+   experiment an ordinary parameter measurement. The implementation allows up to 30
+   directions. The main experiment uses at most 15.
+3. Align. Ask whether a relabelling and polarity change of the outputs explains the new
+   map. If a unique transformation of the fitted family is identified, apply it. Otherwise
+   expand as above.
+
+One recovered map can teach a change to an entire family
+Consider a candidate family A of maps with the same input coordinates. Suppose every
+member has distinct slope rows. The fingerprint of a map is the unordered collection of
+these slopes, dropping the intercepts. If the fingerprints are different for different members,
+the following holds.
+Proposition 3. Assume a new workshop map comes from some member of A by a common
+unknown output permutation and polarity vector. One completely measured new map
+uniquely determines the transformation of the entire family.
+Proof. The fingerprint determines the original member. Matching equal slopes then identifies
+each row’s old address. A comparison of the matched intercepts gives the polarity change.
+These operations determine the transformed image of every member. □
+
+28 December 2026   /   Working proofs                                                          7
+
+[[page 8]]
+DISTINCTIONS       /   49H                                                 A learner across changes
+
+Only uniqueness at the observed fingerprint is needed for this recovery. We enumerate the
+current affine family if it has dimension at most nine. We accept a single candidate with
+unique matching rows, using a generic test for this particular transformation class. If the
+class is wrong, the same fingerprint is possible by coincidence. Agreement on this map then
+gives no logical guarantee about the next. We continue auditing after a successful alignment.
+This class of transformations is supplied to the learner. The permutation, the signs, the
+existence of a match and its time of application are not supplied.
+The learning intervention is measurable. Hold the current reacquisition and the original
+evidence fixed. Let just one learner use the recovered map to change the equations it buys in
+later workshops. Every difference in those later bills then concerns a change to acquisition
+itself.
+
+6. Evidence before the first reorganization
+We used two groups of 48 paired simulation seeds, 49000–49047 and 49100–49147. We
+developed the expansion strategy on the first group. Its difficulty with the sparse change
+motivated alignment. We used the second group to check that response, with a subsequent
+implementation correction that restored an affine offset during basis reduction. All results
+use the corrected routine. The second group is additional evidence on the same generator. It
+is not a preregistered independent replication. The source data of a lineage alone determine
+the chart. No target records participate in this selection.
+The true ten anchors and rank seven were recovered in all 96 lineages. In the first 48, taking
+the first common basis found the right anchors in 17. In the second 48, it succeeded in 13.
+All other first charts fit every training row and had rank 15. In the second group, pruning
+tested 201,410 partial    extensions on average and left only 3.10 common charts to score,
+compared with 24      =   1, 961, 256 possible full sets. This is an instance-dependent result.
+
+                  10
+The search still has combinatorial worst-case cost.
+The following table uses the second group and the 64 new workshops before reorganization.
+Probes are per workshop of 32 machines. Service numbers average over 256 jobs per
+workshop. All percentages refer to the first submission.
+              Selection policy                 Probes   First try   Mean attempts
+              Always choose left                    0     3.18%            414.88
+              More persistent reporter              0     3.14%            415.03
+              Last source map, fresh anchors      320    14.17%            102.41
+              First common chart               332.83    46.24%             60.05
+              Minimum rank, blind extras          327    65.41%             40.62
+              Blind then complete              327.84      100%                 1
+              Minimum rank, active                327      100%                 1
+              Active with 12 checks               339      100%                 1
+              Fresh map, free anchors             474      100%                 1
+              Full survey                         768      100%                 1
+
+28 December 2026   /   Working proofs                                                            8
+
+[[page 9]]
+DISTINCTIONS       /   49H                                                  A learner across changes
+
+The first common chart uses the same active procedure in its own coordinates. The blind
+schedule buys seven uniformly selected other outputs on the first machine in addition to the
+anchors throughout. It carries those equations forward and sets undetermined coefficients
+to zero in the fitting basis. Directly observed labels always override the prediction. The
+active schedule instead chooses an independent set after seeing each input. The inexpensive
+repair of the blind schedule is important. Keep its seven probes, then buy any missing
+independent equations when needed. An average of just 0.842 additional probes per
+workshop removed the entire observed service deficit. The large fixed-budget performance
+separation coexists with a small difference in acquisition price.
+
+7. Relearning after a break
+Here and below the main tables concern the second group unless otherwise specified. The
+first two numeric columns show the large reorganization and the last two the separate,
+paired, two-site exchange. Each branch starts with the same acquired model. All rows
+reporting 12 checks use the same budget rule before updating.
+             Policy                          Probes    First try   Probes   First try
+             Active, no audits                327.00    15.10%     327.00    53.79%
+             One check per machine, expand    394.40    99.58%     402.73    97.45%
+             12 checks, freeze                474.00      100%     426.45    92.72%
+             12 checks, expand                378.69    99.95%     363.42    84.62%
+             12 checks, align                 343.22      100%     343.22    99.48%
+             Fresh map, free anchors          474.00      100%     474.00      100%
+
+A failure of expansion. In the first group, after a two-site exchange, freezing gave 92.86%
+first-try success and expansion 84.30%. The second group reproduced the direction of
+this gap. The expanded family spent fewer probes under the same audit rule. It could
+explain more of a new machine’s readings without recognizing a problem. It also had less
+opportunity to encounter the discrepancy when its audits ended early. A simpler remedy
+already worked well. Spreading one extra check over each machine gave 97.45%, at a higher
+probe count. The comparison changes both audit timing and coverage. It does not isolate
+their individual effects.
+A positive example of recursive improvement. During the large reorganization the
+frozen learner needed a fresh survey in every workshop in the second group. Expansion
+encountered eight contradictory workshops in each lineage. Each provided a new direction
+and the dimension grew from seven to fifteen. On return to the old regime the expanded
+learner required 347 probes per workshop and made no service errors. It retained the old
+possibilities while also paying to distinguish the new ones.
+Alignment did better in this environment. It encountered one contradiction per lineage
+during the large change and one on return. In each case a single verified map was enough
+to teach it how to acquire all subsequent maps under the new names. Its average 343.22
+probes in the changed period equal the cost of one fresh workshop and 31 workshops at 339.
+The sparse branch still produced selector errors in 23 of the 48 lineages before detection. Its
+
+28 December 2026   /   Working proofs                                                             9
+
+[[page 10]]
+DISTINCTIONS       /   49H                                                    A learner across changes
+
+99.48% first-try success is not perfect recovery. In the unrelated-family branch, the matcher
+accepted no transformations. It fell back to expansion with 378.69 probes, the same as plain
+expansion, plus its matching computation.
+
+8. The cost of buying a better way to learn
+A single clamp and downstream reading costs λ = 128 accounting units. The cost is
+intentionally high relative to a passive bit. Each service job pays 12 for contact and 12 per
+submission. The idle comparator pays one per bit. With Q clamps, N jobs, G submissions,
+L idle bits and F metered operations, the bill is
+
+                               C = λQ + 12N + 12G + L + F/64.
+
+The meter charges one operation for a partial coordinate extension, a workshop form
+examined, a call to reduce a binary equation, a pivot elimination, a map row evaluated
+or added, a coefficient parity computed, an output correction, a solved pivot and a row
+comparison during matching. It also charges for rebuilding the transported basis. See the
+increments of the work counter in the supplied source. The meter does not price compiler
+overhead, general indexing and control flow, physical time spent waiting or memory traffic.
+It is an explicit proxy. We retain counts to allow different prices.
+The 16 source workshops receive 12,288 probes for every policy fitting the chart, including
+controls with access to only part of the fit. For a deliberately strong fresh comparator we
+charge 474 per source workshop with the correct anchors granted at the outset and no source
+computation cost. This equals the full-input-rank cost on these source rows. Each policy
+that buys these source measurements is charged for perfect service on the source, since its
+selector information there is complete. The meter bills the full chart search to the methods
+using it. It averaged 7,004,284 operations on the second group. The no-probe controls are
+assessed only on new jobs.
+      Method                                         Lifetime probes   Lifetime bill, millions
+      Complete survey                                        98,304                    13.369
+      Fresh map, free anchors                                60,672                     8.553
+      Active, no audits                                      48,912                    16.830
+      All redundant tests on first machine, freeze           54,148                     7.902
+      One check per machine, expand                          53,748                     7.819
+      12 checks, freeze                                      54,576                     7.888
+      12 checks, expand                                      51,654                     7.522
+      24 checks, expand                                      52,902                     7.678
+      12 checks, align                                       50,526                     7.372
+
+The table gives means over the second 48 lineages, with probe counts rounded. It includes
+source, 64 new workshops, 32 reorganized workshops and 16 returning workshops. It excludes
+the two alternative futures. Each measured lineage has 28,672 post-source jobs. The policy
+with no audits uses few probes, yet the equality search after the change more than doubles
+its lifetime bill relative to alignment.
+
+28 December 2026   /   Working proofs                                                             10
+
+[[page 11]]
+DISTINCTIONS       /   49H                                                A learner across changes
+
+Compared to the strong fresh comparator, alignment saved an average of 1,181,202 units, or
+13.81%, and had the lower bill on all 48 lineages. The standard deviation of the paired
+saving was 12,081 units. Every post-source job under alignment on this path succeeded on
+its first attempt. Expansion with 12 checks saved 12.06%, but its perfect service in the first
+group failed to repeat on one lineage of the second. The sensitivity of first-try accuracy to
+the sparse fork cautions against treating the large-change result as a guarantee.
+
+Where the advantage disappears
+• Short lives. During the 64 workshops before reorganization, alignment pays for 339
+  probes per workshop against 474 for the fresh method. Repaying the extra 4,704 source
+  probes and mean source calculation costs takes about 42 such workshops at this tariff.
+  The acquisition rule can be better immediately yet lose on a short lifetime.
+• Cheap interventions. Holding the policies fixed on the main path, the mean crossover
+  between alignment and fresh acquisition is λ ≃ 11.58. Both serve perfectly there. Below
+  this price, the extra calculation exceeds the measurement saving. Retraining at another
+  price could change the policies themselves.
+• Expensive computation. Across all source and test workshops, alignment used an
+  average 7,544,339 metered operations against 25,254 for fresh acquisition. With λ = 128,
+  repricing these above about 0.173 units each reverses the mean ordering. The table uses
+  1/64.
+• Storage. The persistent rank-seven rule can be encoded by a 24-bit indicator of P and
+  eight matrices of 154 bits, or 1,256 bits, with fixed dimensions. The actual simulation
+  uses uncompressed arrays. Relative to handing over only P , charging for the 1,232 extra
+  bits on each of the 112 target workshops would erase the mean saving at about 8.56
+  units per bit per workshop. This sensitivity analysis omits temporary working space for
+  discovery.
+
+9. What the learner was allowed to discover
+The learner has a clock, a distinction between successive machines and workshops, an
+intervention with a known interpretation and tools for affine elimination. We supplied the
+idea of fitting the same type of relationship at two scales. We also supplied the hypothesis of
+a row permutation with polarity changes to the alignment variant. The learner discovered the
+coordinates, two ranks, which new outcomes can replace others, which additional outcomes
+can contradict its inference, and the content of any accepted transformation. We have shown
+a finite instance of learning how to acquire another relevance rule. We have not shown
+autonomous invention of arbitrary higher-order mechanisms.
+The hierarchy of information is quite concrete. No isolated reporter has elevated relevance.
+No pairwise association between selectors reveals a useful site. Nevertheless a carefully
+chosen set of probes can reveal every selector. The useful fact about a question can be how
+many other questions it makes unnecessary, and another question can be worth paying for
+precisely because the current theory says its answer is already known.
+
+28 December 2026   /   Working proofs                                                         11
+
+[[page 12]]
+DISTINCTIONS       /   49H                                               A learner across changes
+
+Reproduction and data
+Run the included Python check with a C++17 compiler. It regenerates five tables. The
+training table gives the coordinate search for every seed. The run table gives per-policy
+and per-phase totals. The path table retains workshop curves for selected policies. The
+summary table gives means by cohort. The lifetime table separates source and later costs
+through its two cost fields, in sixty-fourths of a unit. A zero lifetime field for a no-probe
+control indicates that no source evaluation was charged.
+The data names are short. Active denotes no audit. Paid completes the blindly selected
+equation list. First uses the first common chart. Last uses just the last source map. Front
+uses all redundant readings on the first machine and freezes. Monitor uses one per machine
+where possible and freezes. Keep uses the same schedule and expands. Reset uses the same
+schedule but erases the old family at the first verified break, then expands. Limit freezes
+with 12 checks. Audit followed by a number expands with that budget. Align uses the
+matching test with 12 checks. Same, changed and returning form the main path. Sparse
+and unrelated are the two forks.
+The Python suite also checks the exact first-try formula, exhaustion of small nested ob-
+servation spaces with feedback and the meter totals. The C++ code uses a deterministic
+pseudo-random stream. The independent unit of sampling is a complete lineage. The
+many requests, workshops and paired policies in one lineage do not constitute independent
+replications.
+
+10. What instrument would a learner want to build?
+We can isolate one consequence of the two-site failure. A learner with a trusted earlier map
+can work out which kind of new measurement would help it test whether that map survived.
+Here we solve a separate finite design problem. The ability to evaluate a new test physically
+at unit cost is an explicit extra resource.
+Take n = 2s sites. Their old response profiles over s contexts are exactly the binary words x
+of length s, each once. Name each site by its old profile. An unknown permutation π has
+changed the profile at x to π(x). It was fixed before any random choices in the audit. All
+contexts are available again. A probe at one site reads one coordinate of the current profile,
+or, when the instrument permits, a single Boolean function of that profile. Charge one
+per probe and require zero false alarms. The learner only needs to detect that something
+changed.
+
+28 December 2026   /   Working proofs                                                        12
+
+[[page 13]]
+DISTINCTIONS       /   49H                                                   A learner across changes
+
+Probabilistic detection
+Theorem 1. For an integer budget b ≥ 0 of coordinate readings, the largest guaranteed
+detection probability over all nonidentity permutations is
+
+                                        min{1, b/(s2s−1 )}.                                      (7)
+
+If arbitrary single-site parities are available, the answer for 0 ≤ b ≤ n/2 is exactly b/(n − 1).
+Both results hold also when the only alternatives are transpositions.
+Proof. Fix the private randomness. Along the unchanged path one coordinate reading can
+detect exactly one of the s2s−1 swaps of neighboring words, namely the edge crossing that
+bit at that site. Any undetected swap follows exactly the same path. Average over edges
+and then the random tape. Conversely, take a uniform sample without replacement from
+the positions where the old table has a one. Any nonidentity permutation destroys at least
+one such entry, since the total number of ones is conserved and all rows are distinct. This
+proves (7).
+One nonconstant parity reading at a site distinguishes n/2 of the n2 transpositions. The
+
+same averaging gives the second upper bound. Choose a uniformly random nonzero linear
+functional on the profiles. Of the n/2 sites where it was one, test b chosen uniformly. Fix
+any moved site. Its image has a different parity with probability n/(2(n − 1)). Whenever
+that occurs, conservation of the number of ones gives at least one lost one somewhere.
+Conditional detection is then at least 2b/n. Multiplying proves the claim. □
+With s = 10 and 512 readings, the worst-case guarantees are 10 percent and just over 50
+percent. This comparison allows even a single two-site exchange. There is a surprise when
+the requirement changes to certainty.
+
+28 December 2026   /   Working proofs                                                            13
+
+[[page 14]]
+DISTINCTIONS       /   49H                                                      A learner across changes
+
+Exact detection and the degree of a test
+Theorem 2. Suppose a probe may return any Boolean polynomial of degree at most k at a
+single site, with 1 ≤ k ≤ s. Degree is measured over the binary field in multilinear form.
+The exact worst-case price of detecting every nonidentity permutation with certainty is
+                                                    s
+                                                              !
+                                                      s
+                                        L(s, k) =                                                   (8)
+                                                    X
+                                                                  ⌈j/k⌉ .
+                                                    j=0
+                                                          j
+
+In particular parities give exactly the same price s2s−1 as coordinate tests. Arbitrary
+functions give 2s − 1. The intermediate prices have an exact implementation using only
+conjunctions of at most k bits.
+Proof. On the unchanged path let cx be the number of readings at x. For each tested
+polynomial f there, the factor 1 + f (y) + f (x) is one exactly when a candidate profile y
+gives the old answer. Multiply these factors to get a consistency indicator Px (y) of degree
+at most kcx , with Px (x) = 1.
+Draw an arrow x → y for each different y with Px (y) = 1. A directed cycle could be
+substituted for the identity while preserving the entire transcript, even for an adaptive audit.
+Hence the graph is acyclic. Ordering the words topologically makes the matrix [Px (y)]
+triangular with ones along its diagonal. Its rows are linearly independent.
+Consequently the number of sites with cx ≤ t is at most j≤kt sj , the dimension spanned
+                                                                        P
+
+by square-free monomials of degree at most kt on the cube. Sum the lower bounds on the
+counts with cx > t for integers t ≥ 0. Each monomial of degree j contributes once for every
+kt < j, giving (8). Private randomness cannot lower this bound under certainty since there
+are finitely many permutations and almost every tape must work on all of them.
+At each site partition the old one positions into groups of at most k and test the conjunction
+in each group. If all pass, no old one was lost anywhere. The total count forces complete
+equality, so the permutation is the identity. This uses exactly (8). □
+The same formula extends to any family of old supports closed under taking subsets, with
+the sum taken once over the sizes of its members. Monomials indexed by absent supports
+vanish everywhere on this family. The construction is unchanged.
+This supplies a concrete choice between two kinds of instrument. A long parity can improve
+early detection sharply while leaving the exact certification bill unchanged. A conjunction
+can lower that bill. Computing either function after buying all its inputs separately gives no
+such physical discount. In the 24-site experiment there is no unit-cost joint instrument and
+contexts arrive over time. Equations (7) and (8) are design results under the assumptions
+here, not fitted explanations for its percentages.
+
+28 December 2026   /   Working proofs                                                               14

@@ -1,0 +1,1752 @@
+[[page 1]]
+DISTINCTIONS / COMPUTATION                                                 RESEARCH NOTE / 25 DECEMBER 2026
+
+Local evidence and global computation
+How much of a computation survives when we forget which inputs the
+outputs share?
+Imagine two machines with 502 switches and 202 lights. Pick any two lights. You can see their
+complete response to every setting of the switches. A technician may relabel the switches for
+each new pair. Under that rule the machines look identical, even if you check every pair.
+Now give each switch to a single reader. Each reader controls one light. A central observer
+can see everything and send one common message. How much does it have to say?
+Exact property                                                 First machine                 Second machine
+
+Active switches                                                          502                              502
+Joint output entropy under fair inputs                               202 bits                         202 bits
+Total bits if messages are private                                       102                              102
+Minimum common broadcast                                                 1 bit                        101 bits
+Best chance of all answers correct with one bit                             1                            2−100
+
+What differs is how the same local patterns fit together. One machine can reuse a single
+parity everywhere. In the other, 101 particular switches produce more changes than the
+readers can follow on their own.
+
+Four ways into the problem
+Identification, §§1–3. Build the two machines. Then reverse the question. How many
+outputs must we examine at once if a small broadcast is known to suffice?
+Communication, §§4–9. Trade direct access against tolerated errors. An exact asymptotic
+rate, an exponential success law and a finite exception come from the geometry of Hamming
+balls.
+Stability and testing, §§10–14. Derive a quantitative condition under which near inde-
+pendence guarantees approximately disjoint computations. Compare the information sup-
+plied by two kinds of experiment.
+Geometry, §§15–20. Restrict the set of legal states. Determine how large a goal must be
+to expose an incorrect abstraction on several families of spaces.
+
+NOTES A standalone continuation of Minimal change and independence and Who needs to see which inputs? The ques-
+tions settled here are from this research program. No priority claim is intended.
+
+Local evidence and global computation · 25 December 2026                                               1 / 46
+
+[[page 2]]
+DISTINCTIONS / COMPUTATION                                                    RESEARCH NOTE / 25 DECEMBER 2026
+
+A guide to the results
+What the observer can infer
+Hypothesis                                         Conclusion                                             Page
+
+One bit suffices, all inputs active                Pairs can hide almost the full price                  11–12
+Same assumptions, triples agree                    One global relabeling suffices                            13
+Only two inputs per output on average              o(d) versus d − o(d) with pair agreement                  10
+Only b bits suffice                                Order t forces identity if b < t − log(t + 1)              6
+
+The construction on pages 4–5 is the shortest entry point. Try to predict which of the two
+matrices costs more before looking at the decoder. Pages 7–9 explain why the effect persists
+even with arbitrary Boolean truth tables at each reader.
+
+What the observer can do
+Resource or test                                    Exact or asymptotic answer                            Page
+
+Direct fan-out and tolerated loss                   Budgets add inside binary rate–distortion            16–18
+Linear message under mean error                     Strict rate penalty in the interior                      19
+Wiring across unequal groups                        Group bounds add to leading order                        20
+Odd dimension at the half-volume limit              A mixed budget costs one extra bit                   21–22
+Near independence on every face                     Disjoint prediction with logarithmic loss            24–28
+                                                       √
+Sampling spectral sets or hidden edges              Θ( D/δ) or Θ(D/δ)                                    29–30
+Near independence and few bad starts                Both can miss large shared dependence                31–34
+
+The symbols ρ, δ in the rate law measure direct access per group coordinate and errors per
+output. In the testing problem δ is a promised lower bound on total prediction error. The
+experimental units differ between the two oracles.
+
+Which goals certify an abstraction?
+Start with the local upper bound on page 35. Page 36 breaks its converse. Pages 37–39
+give sharp thresholds on block graphs and grids. Pages 40–42 explain how to combine the
+witnesses across factors. The synthesis, remaining questions, checks and references occupy
+pages 43–46.
+
+NOTES Section numbers label arguments. The page numbers here refer to the accompanying PDF. The linked bookmarks
+in that document lead to the individual proofs.
+
+Local evidence and global computation · 25 December 2026                                                2 / 46
+
+[[page 3]]
+DISTINCTIONS / COMPUTATION                                                                        I / IDENTIFICATION
+
+1. The observation model
+A task F : {0, 1}D → {0, 1}d has d readers. Reader j must compute output bit j . Choose
+fixed sets Sj of inputs, allowing each input to appear in at most a sets. This cap is the fan-
+out. Unless specified, a = 1. A sender sees the entire input x and broadcasts a common b-bit
+message M (x). All functions are unrestricted unless explicitly constrained. We minimize b
+over both wiring and protocols.
+Write Dm (x) for the vector returned if we force message m while supplying the actual local
+inputs. This includes inputs where the sender would choose a different message. Use |x| for
+Hamming weight, ⊕ for XOR and logarithms to base two. Probabilities use independent fair
+inputs unless indicated.
+
+  For every fixed message, |Dm (x) ⊕ Dm (x′ )| ≤ a|x ⊕ x′ |. Only readers connected to changed
+  inputs can react.
+
+What an observer can recover
+For a binary linear task F (x) = Ax, each column is the output response to flipping one input.
+We name a column by its support, the set of rows where it is one. Equal columns still denote
+distinct raw bits.
+A view of a specified row set is the multiset of columns restricted to those rows. It deter-
+mines the selected truth table up to permutation of input names. Different views can use
+different permutations. Persistent input names would let the single-row views reconstruct
+the matrix. With anonymous inputs we ask how much agreement through order t implies,
+meaning agreement on every set of at most t rows.
+
+A useful baseline with private messages
+Suppose each recipient pays separately for fixed-length assistance. Join two rows if their
+supports intersect. At fan-out one the minimum total private cost is the size of a minimum
+vertex cover of this graph.
+Indeed, any reader missing even one summand of its parity has one bit of conditional entropy
+and needs a bit. Readers given complete supports form an independent set. Conversely,
+satisfy a largest independent set locally and send each remaining reader its answer. This
+proves both directions.
+
+NOTES All isomorphisms of tasks in Part I keep output names fixed. Input permutations are the only allowed relabeling.
+We count transmitted bits, excluding internal computation and the description of the fixed wiring.
+
+Local evidence and global computation · 25 December 2026                                                     3 / 46
+
+[[page 4]]
+DISTINCTIONS / COMPUTATION                                                             I / IDENTIFICATION
+
+2. One common bit versus half the outputs
+Theorem. For each s ≥ 1 there are two onto tasks with d = 2s + 2 outputs and D = 5s + 2
+active inputs. All pair views agree. Their exact broadcast costs are 1 and s + 1. Both private
+costs are s + 2.
+Name the outputs Y = {y1 , . . . , ys+2 } and h1 , . . . , hs . Write Yi = Y \ {yi }. The table lists all
+columns. Each row in the first four lines is repeated for every 1 ≤ i ≤ s.
+Inputs                                              First task                            Second task
+
+One per i                                           {yi }                                 {yi }
+One per i                                           Y ∪ {hi }                             Yi ∪ {hi }
+One per i                                           {hi }                                 {yi , hi }
+Two per i                                           Yi , Y i                              Y, Y
+Two more in total                                   Ys+1 , Ys+2                           {ys+1 }, {ys+2 }
+
+Checking every local view
+Put bj = 1{j ≤ s}. In each matrix the counts are
+
+                                  deg(yj ) = 3s + 1,              deg(hi ) = 2,
+                              deg(yj , yk ) = 3s − bj − bk , deg(hi , hl ) = 0,
+                              deg(yj , hi ) = 1.
+Here a pair degree counts columns containing both distinct rows. These numbers and D
+determine the four counts 00, 01, 10, 11. The y rows form a clique joined to an independent
+set of s helpers. Thus the private price is d − s.
+Both matrices have full row rank. In the first, the singletons span the first s ordinary units
+and all helpers. Removing those units from the final two columns supplies the last two
+ordinary units. In the second, all ordinary units are present and the pairs supply the helpers.
+Hence under fair inputs the entire vector of outputs is uniform.
+
+  This gives a constant versus linear separation with linearly many inputs. For onto maps this
+  input order is optimal, since D ≥ d.
+
+Local evidence and global computation · 25 December 2026                                               4 / 46
+
+[[page 5]]
+DISTINCTIONS / COMPUTATION                                                                      I / IDENTIFICATION
+
+2.1. A short proof against arbitrary decoders
+In the first task, broadcast the parity of all inputs whose columns have size greater than one.
+Apply that bit to every row of Y . Each such column differs from Y in exactly one position.
+Wire the input to that position to make the correction, and send each singleton directly to
+its row. Zero bits cannot work since some column has weight greater than one.
+In the second task, broadcast the parity p of inputs in lines two and four of the table, and
+the s answers hi . Then yi = p ⊕ hi plus its singleton for i ≤ s. Each final ordinary output is
+just p plus its singleton.
+
+                  Four varying inputs                                    Changed answers
+         Pair 1      Pair 2   Pair 3    All five                     Each pair flips two lights.
+   y1
+   y2                                                          Without the last input, k changes flip 2k.
+   y3
+   y4                                                               The last input flips every y.
+   y5
+   h1                                                          Include it and exactly five lights change.
+   h2
+   h3
+
+Figure 1. Vary the highlighted inputs for s = 3. Fix every other input. Any two settings within this small cube of
+inputs must receive distinct messages.
+
+Why all of those bits are necessary
+Vary the s inputs with columns {yi , hi } and one input with column Y . If two settings differ
+on ℓ > 0 pair inputs alone, their correct answers differ in 2ℓ positions. If the Y input also
+differs, the distance is (s + 2 − ℓ) + ℓ = s + 2. In both cases the distance strictly exceeds the
+number of flipped inputs. The fixed-message bound of §1 rules out using the same message
+for both settings.
+Consequently each of the 2s+1 settings requires a distinct message. For a shorter broadcast
+the exact optimal probability of answering every bit correctly is
+
+                                          pall (b) = min{1, 2b−s−1 }.
+At most 2b settings can succeed for each fixed background. For the reverse bound keep the
+2b most probable messages of the exact protocol, encode their indices and map all others to
+a retained message. This last argument works for any finite protocol.
+
+Local evidence and global computation · 25 December 2026                                                    5 / 46
+
+[[page 6]]
+DISTINCTIONS / COMPUTATION                                                                      I / IDENTIFICATION
+
+3. When agreement forces global identity
+Theorem. If two matrices agree through order t ≥ 1 but differ globally up to input permu-
+tation, then D ≥ 2t . At fan-out one, each task also requires
+
+                                             b ≥ t − log(t + 1).
+Choose a smallest distinguishing row set of size m > t. Let c(u) be the signed difference of
+multiplicities of a projected column u ∈ {0, 1}m . Deleting any one row makes the difference
+vanish. Thus c(u) = −c(u ⊕ ei ) for each unit ei , and c(u) = c(0)(−1)|u| with c(0) 6= 0. Each
+task contains every word of one parity at least once.
+Fix the input at zero and consider flipping one such column. A given message can answer
+correctly only within distance one of its forced output at zero. A radius-one ball meets a
+parity class in at most m words. Hence 2b m ≥ 2m−1 . The bound follows by monotonicity.
+This argument examines the first view on which global consistency breaks.
+
+Equality and a one-bit gap
+Take m = 2r with r ≥ 2. One matrix consists of all odd columns, the other all even columns,
+each once. Append all unit columns to both for surjectivity. The even list includes a dummy
+zero. Every proper view agrees. The odd price is m − 1 − r, the even price m − r.
+For the odd matrix take the check matrix H with columns (1, j) indexed by j ∈ Fr2 . Each
+odd column u has Hu = (1, j) for some j . Give that raw bit to reader j . The residual column
+u ⊕ ej lies in ker H . Broadcast the aggregate of all residuals in a basis of that kernel. The
+appended units go directly to their readers. For the even matrix use checks j alone, costing
+m − r.
+To see why the even matrix needs the extra bit, the message used at zero has center zero
+there. Its ball contains just one even word. With 2m−1 /m messages the other balls cannot
+make up the deficit. Integer bit lengths give the claim.
+
+NOTES The alternating multiplicity argument is the elementary minimal-support case behind combinatorial trades. The
+broadcast refinement uses the number of words of the appropriate parity inside one decoder ball.
+
+Local evidence and global computation · 25 December 2026                                                   6 / 46
+
+[[page 7]]
+DISTINCTIONS / COMPUTATION                                                       I / IDENTIFICATION
+
+3.1. An almost maximal gap in linear size
+Theorem. With d outputs and 3d + 1 active inputs there are onto tasks with identical pair
+views, private cost d − 1 and public costs O(log d log log d) versus d − o(d). With 5d + 1 inputs
+they can agree through order three. The iterated logarithm can be replaced by any slower
+divergent factor.
+We give the construction first. Sections 3.2–3.3 prove that suitable matrices exist even against
+nonlinear readers. Let d = Lq with L a power of two. Split readers into L groups of q . For
+each group choose a binary q × q matrix Rg . For now these are arbitrary.
+Use a sign matrix H of order L with diagonal one, skew off-diagonal entries and HH ⊤ = LI .
+Beginning with [1], replace H recursively by
+
+                                                               !
+                                                   H       H
+                                                                   .
+                                                 −H ⊤ H ⊤
+Block multiplication verifies the properties. Conjugate by the diagonal matrix made from its
+first row. Now the first row is constant and all others are balanced. The Walsh sign matrix
+Wga = (−1)⟨g,a⟩ , indexing groups from zero by binary strings, has the same row sums and
+Gram matrix. Write hga , wga for their bit representations, with a minus sign encoded as one.
+
+Swapping two inputs within one group
+For rows (g, i) and columns (a, t, b) with g, a group indices, i, t within-group indices and b a
+bit, set
+
+                                    Agi,atb = wga ⊕ bRitg ,
+                                    Bgi,atb = hga ⊕ (b ⊕ 1{g = a})Ritg .
+First replace W in A by H . Single and pair sign sums agree because summation over a factors
+through row sums and inner products. Then perform the indicated swaps. Within one group
+those are harmless permutations. For distinct groups g, g ′ only a = g, g ′ can change the
+sum of pair products. In one case the first factor swaps its two values over b, in the other
+the second swaps. The changes before multiplication by group signs are identical. Their
+multipliers Hg′ g and Hgg′ cancel.
+
+Local evidence and global computation · 25 December 2026                                   7 / 46
+
+[[page 8]]
+DISTINCTIONS / COMPUTATION                                                            I / IDENTIFICATION
+
+3.2. Exposing independent computations
+The single and pair sign sums determine the pattern counts by expanding the indicator for
+each pattern as a product of factors (1 ± x)/2. For agreement through triples, append the
+complements of the core columns to both matrices. All odd sign products now sum to zero.
+Pair products still agree.
+Translate all core columns of both tasks by a common vector outside both lists, possible for
+large d. This preserves agreement and removes any zero columns. Append all d units and
+one all-ones column to both. These ensure surjectivity and private cost d − 1.
+
+How much must the sender reveal?
+The easy core lies in the span of the log L group-index vectors from W , the q columns obtained
+by stacking Rg vertically, the translation vector and the all-ones vector. Thus q + log L + 2
+broadcast bits suffice. The units go directly to their readers.
+In the hard task restrict to inputs (a, t, 0) in the original half, fixing all others to zero. Except
+for group-constant terms and the translation, the computation becomes
+
+                                   (x1 , . . . , xL ) 7−→ (R1 x1 , . . . , RL xL ).
+Any protocol for the hard task therefore computes this block diagonal map for at most L + 1
+extra bits. Just broadcast and subtract the unwanted terms. The next lemma makes the
+block diagonal map expensive even if wires cross groups.
+
+Counting a decoder’s correct inputs
+Take the Rg independent and uniform. Fix a wiring and a single forced message. Ignore
+readers with more than T inputs, at most d/T readers. Fix arbitrary Boolean truth tables
+                                                                             T
+at the rest. Across all wirings the number of choices is at most (d + 1)d 2d2 . For a particular
+choice let Z count the inputs on which every retained table is correct.
+Expand EZ K over ordered K -tuples of inputs. In group g this gives a q ×K matrix of rank rg .
+Select rg independent columns. Their products with Rg are independent uniform q -vectors,
+                                                                P
+independently across groups. Correctness specifies at least q g rg − Kd/T bits of these
+vectors. These requirements are fixed by the tuple and tables, including any dependence on
+inputs from other groups.
+
+Local evidence and global computation · 25 December 2026                                        8 / 46
+
+[[page 9]]
+DISTINCTIONS / COMPUTATION                                                                           I / IDENTIFICATION
+
+3.3. Simultaneous control of all decoders
+There are at most 4 · 2r(q+K−r) binary q × K matrices of rank r. Indeed there are at most 2qr
+                                                  2 Qr
+ordered bases to consider and each r-space has 2r       (1 − 2−i ) bases. The product exceeds
+                                                    Pi=1 −i
+1/4 by taking the first two factors and using 1 − i≥3 2 for the rest. Once the space is
+fixed, there are at most 2rK column lists.
+Multiplying by the probability bound from §3.2 cancels qr per group. Since r(K −r) ≤ K 2 /4,
+summing over ranks gives
+
+                                                              2   L
+                                       EZ K ≤ 2Kd/T 4(K + 1)2K /4 .
+By Markov’s inequality and a union bound, except with probability at most 2−d , every choice
+simultaneously satisfies
+
+              log max(1, Z)     1    K     log(4(K + 1)) log(d + 1) + 2T + 1
+                             ≤ +        +               +                      .
+                     d          T    4q         qK                  K
+Every message value is covered by that same event. If the right side is η , a single message
+succeeds on at most 2ηd inputs. Exact recovery requires at least (1 − η)d bits. At b bits even
+average success is at most 2b−(1−η)d for the block computation.
+
+Two regimes
+           √
+Set K = d2 q log de and T = b(log log d)/2c. If q/ log d → ∞ then η = o(1), and L+1 = o(d),
+proving §3.1. If q ∼ √
+                     C log d for a constant C > 1, the two costs are at most (C +1+o(1)) log d
+and at least (1 − 1/ C − o(1))d respectively.
+
+NOTES For general large d, take L a power of two just below d/(log d log log d), q = ⌊d/L⌋. Pad leftover output rows with
+private units, extend the common column and repeat it to reach the stated input count. Restrict away padding in the lower
+bound. The fixed-C statement uses the indicated subsequences.
+
+Local evidence and global computation · 25 December 2026                                                        9 / 46
+
+[[page 10]]
+DISTINCTIONS / COMPUTATION                                                     I / IDENTIFICATION
+
+3.4. Two active inputs per output
+Here is a smaller variant along a growing sequence of dimensions. With D = 2d we can get
+o(d) versus d − o(d) for matched pairs. Doubling the list by complements gives D = 4d for
+triples.
+Take even q , L → ∞, q/ log d → ∞. Use the same skew sign matrix H on both sides in §3.1.
+Keep just the 2d core inputs. Add the unit at (a, t) to both columns (a, t, b) in each task.
+Require each Rg to have zero diagonal and U g = I + Rg to be invertible with U g 1 = 1.
+
+Checking the modifications
+Within a group the permutation still works. Across groups the change from swapping b in
+only one row can be nonzero in the pair sum only if both rows depend on b. At a private
+correction the corresponding diagonal entry of Rg is zero, so the old cancellation still works.
+The easy task broadcasts at most L + q bits and handles the added units locally.
+Restrict to b = 0 columns, where b here is the column index. The two square matrices are
+I + B and diag(U g ) + B . The group-sign term B has image in the group-constant space
+and vanishes there because q is even. Both leading maps are invertible and fix that space
+pointwise. Thus both sums are invertible. All columns are active even after complementation.
+In their own group, before the group sign, they look like a unit or U a et . Neither is zero or
+all ones by invertibility and U a 1 = 1.
+
+Enough randomness remains
+The constraints cost only O(q) bits per group. Build an invertible (q − 1)-square matrix with
+ones on its diagonal by adjoining a row and column to an invertible minor. At least half the
+free choices keep the new Schur complement equal to one, by fixing the column and imposing
+one homogeneous equation on the row. Append a last column making all row sums odd and
+a last row e⊤q . This gives at least 2
+                                       q 2 −O(q)
+                                                 choices of U g .
+Apply §3.3 to the matrices U g . Conditioning on these constraints increases the moment
+bound by at most 2O(d) , adding only O(1/K) to the normalized bound. The group term costs
+at most L bits to remove, proving the claim.
+
+Local evidence and global computation · 25 December 2026                                10 / 46
+
+[[page 11]]
+DISTINCTIONS / COMPUTATION                                                                  I / IDENTIFICATION
+
+3.5. Hiding a computation behind one bit
+Theorem. Along an infinite sequence of dimensions, two onto tasks can have the same pair
+views, all inputs active, and exact costs 1 versus d − o(d) bits. One sufficient input count is
+O(d3/2 log2 d). The first half of the argument is a general way to hide an arbitrary family of
+columns.
+Take a list of nonempty columns C on d > 2 rows. Suppose every pair of rows occurs together
+exactly λ times. Define its excess incidence and two integers by
+
+                           X                          E − (d − 1)λ
+                     E=          (|c| − 1),     r=                 ,      x = E − dλ.
+                           c∈C
+                                                         d−2
+Assume E ≥ dλ and r is integral. For the easy task take r copies of each column omitting
+exactly one row. For the hard task take C plus x columns containing every row. In the two
+lists the common pair degrees agree because
+
+                                              (d − 2)r = λ + x.
+The excess incidences agree too, since d(d−2)r = E +(d−1)x. Now add singleton columns to
+the side with lower degree in each row until the row degrees agree. This does not affect either
+invariant. The number of columns equals the sum of row degrees minus excess incidence.
+The two lists therefore have equal length, proving agreement of every pair view.
+Add one more unit per row to both so both tasks are onto. Whenever r > 0, the easy task
+costs exactly one bit. Send the parity of the nonsingleton inputs and correct each omission
+locally. The hard task is at least as expensive as any computation contained in C , by fixing
+all other inputs to zero.
+
+What makes this useful?
+An arbitrary hard core may have irregular pair counts. We can equalize them by adding a
+column of size two to fill each deficit. With many rows the resulting list can be long. The
+next page uses affine lines to cover a large set of deficits simultaneously and uses a small local
+change to obtain the needed divisibility.
+
+NOTES The construction works with repeated columns, each representing a different input. All columns must stay
+nonempty for the active-input guarantee.
+
+Local evidence and global computation · 25 December 2026                                             11 / 46
+
+[[page 12]]
+DISTINCTIONS / COMPUTATION                                                     I / IDENTIFICATION
+
+3.6. Balancing pair counts with affine lines
+Let p be a large prime, d = p2 , and index outputs by (g, i) ∈ F2p . In each group g divide the
+p rows into blocks of q = d(log d)2 e rows, setting aside a remainder of fewer than q . On the
+full blocks use the independent square matrices of §3.3. That proof needs no power-of-two
+restriction on the number of blocks. There are d − o(d) used rows, so a choice costs d − o(d)
+bits. Delete zero columns, which never help a deterministic protocol.
+Build C to have pair degree λ = 2q . Within a group every pair has current degree at most
+q . Fill the deficit by copies of that pair alone. Across groups, for every a, b ∈ Fp include λ
+copies of the column
+
+                                           {(g, ag + b) : g ∈ Fp }.
+Two points in different groups determine a unique such line, while two in one group never
+share one. These lines alone contribute λp2 (p − 1) to E , well above dλ.
+
+Correcting the remainder
+We may replace the three pair columns of a triangle by one triple. This preserves every pair
+count and decreases E by one. In every group use the p cyclic triples of consecutive indices.
+Any pair occurs in at most two such triples for p ≥ 5. Every within-group pair has at least q
+filler copies. We may therefore perform any number of these replacements up to p2 . Use the
+least nonnegative residue of E − (d − 1)λ modulo d − 2.
+There are O(qp3 ) incidences in total. The original blocks use at most dq , the pair fillers at
+
+most 2λp p2 , and the lines λp3 . Thus r = O(qp) and x = O(qp3 ) in §3.5. The additional
+                             P
+singleton count is at most c∈C |c| + d(λ + r) before the final units. Indeed the two row
+degrees differ by the original degree minus λ + r. The total input count is O(qp3 ) as claimed.
+
+  With pair views alone, even knowing that one task has the smallest positive broadcast cost
+  gives no sublinear upper bound for the other.
+
+Local evidence and global computation · 25 December 2026                                12 / 46
+
+[[page 13]]
+DISTINCTIONS / COMPUTATION                                                                            I / IDENTIFICATION
+
+3.7. Three rows recover a one-bit task
+Theorem. Suppose both tasks have all columns active, or just the same number of zero
+columns. If one admits a one-bit protocol at fan-out one, identical views through order three
+force identical matrices up to one global input permutation. By §§3.5–3.6 the order cannot
+be lowered.
+
+What a one-bit protocol looks like
+At input zero let S be the support of the forced output under the message other than the
+actual one. Flip a column of weight at least two. The message must change, since one local
+reader cannot handle the change alone. At the new message the answer differs from the
+indicator of S in at most one position. Thus every column is a singleton, zero, or within
+distance one of S . This condition also suffices. Broadcast the parity of the heavy inputs, add
+it on S and route the corrections and singletons directly.
+
+Reconstructing the list
+Remove equal zero counts. Outside S no two rows ever co-occur. Fix an outside row j .
+Among columns containing j , the rows of S are either all present or all absent. Indeed the
+only possible heavy such column is S ∪ {j}. The second matrix has the same property, since
+any disagreement of two rows of S in a column containing j would be seen in a triple. When
+S has fewer than two rows the property is automatic. Pair and singleton counts now identify
+all columns involving outside rows. Subtract them from both lists.
+If s = |S| ≤ 3, the remaining view is already complete. Otherwise, in the easy list each
+remaining column has weight w in {1, s − 1, s}. The sum over columns of
+
+                                           (w − 1)(s − 1 − w)(s − w)
+is determined by views through order three by expanding in the row indicators. Each sum-
+mand is nonnegative at every possible integer weight 1 ≤ w ≤ s. The sum is zero, so the
+second list uses the same three weights.
+The first three moments, including moment zero, recover the three multiplicities by interpo-
+lation. The count of columns of weight s − 1 omitting a specific row is determined by the sum
+of (w − 1) over columns omitting it, divided by s − 2. Subtract those and the full columns.
+Row degrees now determine the singletons. This proves global recovery.
+
+NOTES The even and odd four-row lists in §3 illustrate exactly why unequal zero counts matter. They agree on every triple,
+one needs only a single bit and the other needs two.
+
+Local evidence and global computation · 25 December 2026                                                        13 / 46
+
+[[page 14]]
+DISTINCTIONS / COMPUTATION                                                                       II / COMMUNICATION
+
+4. A displacement bound for all protocols
+Suppose an input can move in a few flips to any of many distinct output displacements. How
+much of that movement can direct connections explain? Write
+
+                                min(n,⌊r⌋)                        (
+                                  X            n                      1 − h2 (p)   0 ≤ p ≤ 1/2,
+                  V (n, r) =                       ,    R(p) =
+                                   j=0
+                                               j                      0            p ≥ 1/2,
+where h2 is binary entropy with 0 log 0 = 0. Here R denotes a rate. We no longer use the
+random matrix of §3.2.
+Proposition. For each of N distinct displacements z of a linear task F , let wz be an input
+of weight at most k with F (wz ) = z . If Lerr counts wrong answers then
+
+                                Pr(Lerr ≤ e) ≤ min{1, 2b V (d, ak + e)/N }.
+Draw X uniform and choose z independently and uniformly from the list. Then X ′ = X ⊕ wz
+is uniform. Given X , the N targets F (X) ⊕ z are distinct. Success with message m puts the
+target within ak + e of Dm (X) by §1. Count across messages and average. Section 9 applies
+the same reasoning to a parity class.
+
+Expected error
+For N = 2d , Y ′ = F (X ′ ) is uniform independently of X . Given X and M = M (X ′ ), use
+DM (X) to predict Y ′ . The expected number of errors is at most ak + E , where E = ELerr .
+Subadditivity of entropy for the error bits and concavity of the capped function 1 − R give
+
+                      b ≥ I(Y ′ ; M | X) = d − H(Y ′ | X, M ) ≥ d R (ak + E)/d .
+These bounds survive independent random coins by conditioning on the coins and using
+convexity for the mean bound. Wiring may be selected using shared randomness before the
+input arrives.
+
+NOTES The experiment couples two uniformly distributed inputs. A counting bound just at the origin would prove a worst-
+case statement. Translating the experiment is what gives the distributional guarantees.
+
+Local evidence and global computation · 25 December 2026                                                     14 / 46
+
+[[page 15]]
+DISTINCTIONS / COMPUTATION                                                                       II / COMMUNICATION
+
+4.1. Agreement through any fixed order
+The swap argument handles triples economically. A different construction works for every
+fixed order t ≥ 2. Give a group of q + 1 rows a header and q data rows. One task has every
+column (1, z) for z ∈ {0, 1}q . The easy task lists a much smaller collection with repetitions,
+still totaling 2q columns.
+Choose q labels hj ∈ Fr2 such that every set of at most t is independent. Choose greedily,
+avoiding sums of up to t − 1 earlier labels including the empty sum. It suffices to take the
+least r with
+
+                                                      t−1
+                                                      X
+                                                 r          q−1
+                                               2 >                    .
+                                                      j=0
+                                                                j
+Thus r = Ot (log q). For large q , list (1, (hhj , ui)j ) over all u ∈ Fr2 , repeating the list 2q−r
+times. Every selected set of up to t data rows sees all patterns equally often. Headers are
+fixed, so the views agree.
+
+Separating the prices
+Use n such groups with separate inputs. Add a unit per row and one global all-ones column
+to both tasks. All inputs are active and both private costs are d − 1 for d = n(q + 1). The
+easy task costs at most n(r + 1) + 1 bits by sending coordinates in each group span plus the
+global bit.
+Ignore headers for the lower bound. One flip per group realizes any displacement of the nq
+data rows. Section 4 gives b ≥ nqR(1/q) even if readers can be wired across groups.
+
+  For every fixed observation order and every ε > 0 there is a linear input budget giving costs at
+  most εd and at least (1 − ε)d for all sufficiently large sizes.
+
+Choose q large enough for strict inequalities in both limiting fractions, then let n grow,
+padding leftover rows as before. The constant in the input budget depends on t and ε.
+Letting q grow arbitrarily slowly gives o(d) versus d − o(d) with any prescribed diverging
+upper bound on the input-to-output ratio.
+
+NOTES Whether one fixed input ratio suffices for the limiting gap at orders four and higher remains open here. The rank
+argument in §3.3 makes that ratio constant for pairs and triples.
+
+Local evidence and global computation · 25 December 2026                                                     15 / 46
+
+[[page 16]]
+DISTINCTIONS / COMPUTATION                                                      II / COMMUNICATION
+
+5. Trading replication for error
+Consider a group of q output bits with one raw bit for every q -bit column. Its output is
+the XOR of all columns whose inputs are one. Call this the complete list. A zero column is
+harmless. One input change suffices for every nonzero displacement.
+Finite theorem. If every input can feed a readers and at most e errors are allowed on every
+sample, the optimal number B of common bits satisfies
+
+                      q − log V (q, a + e) ≤ B ≤ min {g(m, a) + g(q − m, e)},
+                                                         0≤m≤q
+
+where g(0, r) = 0 and, for n > 0,
+
+                                                2n
+                     g(n, r) = min n, log             (1 + n ln 2)     .
+                                             V (n, r)
+The lower bound is §4. To prove the upper bound we need a covering subspace. In n bits, a
+subspace of dimension at most g(n, r) comes within distance r of every word.
+
+The covering argument
+Start with the zero subspace. The uncovered fraction is 1 − V (n, r)/2n . If it is u, add
+a uniformly chosen vector to the span. The enlarged covered region is the previous one
+together with a translate of it. The expected remaining fraction is u2 , by counting points
+uncovered in both copies. Choose a translate doing at least this well. After j steps the
+fraction is at most
+
+                                                     j
+                               (1 − V (n, r)/2n )2 ≤ exp(−2j V (n, r)/2n ).
+The logarithmic choice of j in the definition of g makes this less than 2−n , so nothing is
+uncovered. Using the entire space also works.
+
+Two uses of the same cover
+On m coordinates replace each raw column by a nearby subspace vector. Wire its input to
+the at most a residual positions. Broadcasting the sum of the subspace vectors for active
+inputs now recovers these m answers exactly. On the remaining coordinates approximate the
+final aggregate once, to radius e, by a second cover. Transmit its index. The second step
+uses no direct wires.
+
+  The order of operations matters. Approximate individual columns before addition where direct
+  wires can repair them. Approximate the sum after addition where errors are allowed.
+
+Local evidence and global computation · 25 December 2026                                 16 / 46
+
+[[page 17]]
+DISTINCTIONS / COMPUTATION                                                                       II / COMMUNICATION
+
+5.1. Why the two budgets add
+The extra cost over the volume lower bound in §5 is at most 3 log(q + 1) + 2 bits. The crucial
+combinatorial inequality is
+
+                                                    X
+                                                    q
+                                  V (q, a + e) ≤          V (m, a) V (q − m, e).
+                                                    m=0
+Cut a word after its ath one. Cut at the start if a = 0, or at the end if there are too few
+ones. Its prefix and suffix satisfy the two budgets. Thus some term is at least the left side
+divided by q + 1. Use that cut length for the protocol in §5. Each covering overhead is at
+most log(q + 1) + 1. This proves the finite gap bound.
+
+The asymptotic law
+Take L independent complete lists on groups of size q , with d = Lq , q → ∞. Allow a/q → ρ
+and e/d → δ . Readers may be wired across groups. The optimal broadcast rate, under either
+the worst-case allowance e or an expected allowance e, is
+
+                                              lim B/d = R(ρ + δ).
+Indeed k = L flips suffice for all displacements, giving the mean converse directly. For the
+upper bound assign be/Lc tolerated errors per group. Use §5 and log V (q, r) = q(1−R(r/q))+
+O(log(q + 1)). For r ≤ q/2 the binomial term at r is within a factor q + 1 of 2qh2 (r/q) by
+examining the mode at bias r/q . For larger radii at least half the cube is covered.
+
+How fast does success disappear?
+If b/d → β and p is the best probability of at most e errors under uniform inputs, then
+
+                                      lim −d−1 log p = [R(ρ + δ) − β]+ .
+Section 4 proves one inequality. Keeping the most frequent messages of the worst-case pro-
+tocol as in §2.1 proves the other. A zero exponent at the boundary does not specify the
+limiting probability.
+
+NOTES This settles the joint interior left open in §11.1 of Who needs to see which inputs? The next section checks that
+the same result applies to the exact family used there.
+
+Local evidence and global computation · 25 December 2026                                                     17 / 46
+
+[[page 18]]
+DISTINCTIONS / COMPUTATION                                                                           II / COMMUNICATION
+
+6. The original matched family
+The previous note hid complete lists inside a pair of tasks with identical low-order views. It
+is worth checking exactly what survives this extra structure.
+Partition d rows into L = dd/qe groups of length q = dlog de, with a possibly shorter final
+group. Write Pg z for insertion of a q -word into group g , truncating any excess. Use labels
+hj from §4.1, now for d rows. Put c(u)j = wj ⊕ hhj , ui for a fixed offset w. The two column
+lists are
+
+                                    Ag,z,u = c(u),          Bg,z,u = c(u) ⊕ Pg z.
+There is an independent raw bit at every index. Both tasks also have a private unit column
+per row. By balance in u, every view through order t agrees. Choose w so every c(u) has
+weight greater than q . At most 2r V (d, q) < 2d offsets are forbidden for large d.
+
+Converse and construction
+The easy task needs at most r + 1 public bits, since c(u) lies in a span of that dimension.
+On the hard task select one column with u = 0 per group, choosing z to realize any desired
+vector. For odd L add a column with z = u = 0 to cancel the extra w. Identical columns
+selected twice cancel. This costs at most k = L + 1 flips.
+For the protocol, send the easy component separately. On the remaining grouped columns
+apply §5, treating repetitions as distinct raw inputs with identical routing. Send the final
+partial group exactly and wire each private unit directly. Here a ≥ 1 and the extra expense
+r + 1 + q is o(d). Assign be/Lc errors per full group. Since ak/d → ρ for a/q → ρ, both the
+rate and the success exponent of §5.1 follow unchanged.
+
+  The law survives an added linear computation if its broadcast cost is negligible and the per-
+  turbations can still range over the whole answer space using the same asymptotic number of
+  flips.
+
+NOTES At zero fan-out no raw bit is visible. For any onto linear map the answer is uniform, so the rate is R(δ) directly by
+the entropy bound and aggregate covering. This also handles sequences where the cap sometimes vanishes.
+
+Local evidence and global computation · 25 December 2026                                                         18 / 46
+
+[[page 19]]
+DISTINCTIONS / COMPUTATION                                                                    II / COMMUNICATION
+
+6.1. The cost of insisting on linear messages
+Keep the same tasks and an expected allowance of δd errors. Constrain the broadcast to
+binary linear functions, leaving local decoders arbitrary. For 0 ≤ δ < 1/2 the sharp limiting
+rate is
+
+                                                                 ρ
+                                           (1 − 2δ) R                       .
+                                                               1 − 2δ
+At δ ≥ 1/2 constants suffice. The gap from R(ρ + δ) is strict when δ > 0 and ρ + δ < 1/2.
+Proof. Given linear observations of a uniform input, a target parity lies in their row span or
+is conditionally fair on every fiber. In the latter case every answer errs half the time. Thus
+at least d′ ≥ (1 − 2δ)d rows can be answered exactly. In fact for a specified retained row set
+J the optimal linear cost is
+
+                   min rank(AJ − C),           every column of C has weight at most a,
+                    C
+where A is the task matrix. The locally available terms supply C . The rest lie in the broadcast
+span. Conversely route the terms of C and transmit a basis of the remainder.
+Project the displacement argument onto the retained rows. It gives b ≥ d′ R(ak/d′ ), increasing
+weakly in d′ . For achievability keep d(1 − 2δ)qe rows per full group, code them exactly by
+the linear part of §5 and guess constants on the rest. Treat any partial group exactly.
+               Shared bits per output
+   0.6
+
+                                                                                          Linear sender
+   0.4
+                                                                                       0.365 at 10% error
+
+   0.2
+                                                                                           Unrestricted
+                                                                                       0.278 at 10% error
+   0.0
+         0.0             0.1             0.2                0.3                 0.4
+                           Mean fraction of wrong answers
+
+Figure 2. At direct fan-out fraction ρ = 0.10, the optimal mean-error rates separate. The linear rate mixes the
+points ρ/(1 − 2δ) and 1/2 on the entropy curve with weights 1 − 2δ and 2δ . Their mean is ρ + δ , giving the strict
+gap by convexity.
+
+Local evidence and global computation · 25 December 2026                                                 19 / 46
+
+[[page 20]]
+DISTINCTIONS / COMPUTATION                                                                            II / COMMUNICATION
+
+7. Unequal groups and shared budgets
+Suppose groups g are complete lists of lengths qg . Inputs originating in group g may each
+feed ag readers anywhere. Let eg be the expected number of mistakes made on the outputs
+of group g .
+Theorem. Even with arbitrary cross-group wiring and a single joint broadcast,
+
+                                                  X
+                                            b≥          qg R (ag + eg )/qg .
+                                                   g
+                                                                             P
+For prescribed upper allowances eg , separate protocols attain this within O( g log(qg + 1)).
+Use §5 with beg c and the binomial estimate. Rounding one error changes the entropy cost
+by at most O(log(qg + 1)).
+
+Making the converse add up
+Write pg = (ag +eg )/qg and process groups in decreasing order of pg . Draw a uniform input X
+and independent uniform displacements Zg . Flip the indexed column in each group, including
+the dummy if needed. Let M be the message on the final input. Denote by cgj the expected
+                                                                             P
+number of group g readers wired to the selected column of group j . Then g cgj ≤ aj .
+Given X, M and earlier displacements, evaluate the forced decoder at the input with just the
+earlier changes. Its group g prediction, XORed with the original group answer, estimates Zg
+                    P
+with at most eg + j≥g cgj expected mistakes. Put h = 1 − R. The entropy chain rule and
+the same binary estimation bound as in §4 bound H(Z | X, M ) by
+
+                                                                                   !
+                                          X                       X
+                                                 qg h (eg +             cgj )/qg       .
+                                            g                     j≥g
+
+Take tangents at pg with slopes sg nonnegative and nondecreasing.                                    The excess over
+P
+  g qg h(pg ) is at most
+
+                                           XX                     X
+                                                       sg cgj −         sg ag ≤ 0.
+                                             j   g≤j               g
+
+At zero use tangents at pg + η throughout and let η ↓ 0. Finally b ≥ I(Z; M | X) gives the
+theorem.
+
+NOTES For a single total error budget, equalize the ratios by adding errors to the smallest (ag + eg )/qg first, stopping at
+1/2. Convexity or the common marginal derivative proves optimality of this allocation for the leading term.
+
+Local evidence and global computation · 25 December 2026                                                         20 / 46
+
+[[page 21]]
+DISTINCTIONS / COMPUTATION                                               III / FINITE OBSTRUCTIONS
+
+8. A perfect volume bound can be wrong
+At finite size the two resources can behave differently. Take one complete list with q = 2t + 1
+rows and a + e = t. Exactly half the cube lies in a ball of radius t, so the volume bound asks
+for one bit.
+Theorem. For worst-case error the exact cost is one bit if a = 0 or e = 0, and two bits if
+both are positive.
+On either axis use the repetition code {0q , 1q } as the cover in §5. For the interior, two bits
+suffice by using that code once on 2a + 1 exact coordinates and once on 2e lossy coordinates.
+
+Why a single bit fails
+Suppose one bit works. Fix any input x. Every target can be reached by changing at most
+one input. The balls of radius t about D0 (x) and D1 (x) must therefore partition the cube.
+Their centers are complements, since balls at distance at most 2t intersect.
+Fix one message m. For every x let r(x) = F (x) ⊕ Dm (x), identifying words with supports.
+Let F be the family of all size-e supports r(x) over all inputs. It has two properties.
+Every t-set contains a member. For a given t-set U flip the input indexed by r(x) ⊕ U .
+The new target is at distance t from Dm (x) and t + 1 from the other center. The new
+message must be m. All a available changes of local answers must correct positions of U ,
+leaving exactly e errors there.
+Every (a + 2e)-set S has a fixed core. Choose a member E ⊆ S of F using the first
+property and start at an input realizing it. Flip the column S . The target is now displaced
+by S \ E from the forced center, again at distance t. All a readers wired to that column must
+lie in S \ E . These same readers must avoid every such E . Hence all members inside S lie
+on a common set C of 2e points. Conversely every e-subset of C is a member. Add the a
+excluded readers and apply the first property.
+
+Local evidence and global computation · 25 December 2026                                 21 / 46
+
+[[page 22]]
+DISTINCTIONS / COMPUTATION                                                                III / FINITE OBSTRUCTIONS
+
+8.1. Incompatible restrictions
+Keep S and its core C from §8. Write A = S \ C for the a excluded readers. Choose z outside
+S , possible because q − |S| = a + 1. We use a, e ≥ 1.
+First replace one point of A by z . All e-subsets of C remain members of F , so their union
+forces that same core C . In particular no set consisting of z and e − 1 points of C can belong
+to the family.
+Now return to S and replace one point c of C by z . All 2e − 1 remaining core points still
+occur in old members, since 2e − 1 ≥ e. No point of A can enter the new core. It would form
+a member with e − 1 remaining core points, forbidden inside the original S . Thus z must
+complete the core, requiring exactly a member we just ruled out.
+This contradiction proves the theorem. For the smallest instance a = e = 1, q = 5, the family
+is just a set of marked positions. Every pair must meet it, yet every triple must contain
+exactly two marks.
+
+What the example tells us
+At the endpoints a radius-t cover supplies a valid one-bit protocol. In the interior, every
+translated view of a hypothetical protocol would still supply a perfect cover. The obstruction
+comes from using the same physical wiring at all translated inputs.
+Complete list on five outputs                 Direct cap                Worst errors                 Minimum bits
+
+Only direct repair                                       2                           0                             1
+Both resources                                           1                           1                             2
+Only aggregate loss                                      0                           2                             1
+
+  Identical one-step volumes can conceal inconsistent choices of which readers must respond to
+  the same raw bit. An asymptotic rate can be exact even when the volume bound misses every
+  finite member of an infinite family.
+
+NOTES The argument uses fixed routing. If the sender were allowed to reassign wires for each input without paying for
+that information, the two uses of a column in the proof would no longer have to agree.
+
+Local evidence and global computation · 25 December 2026                                                   22 / 46
+
+[[page 23]]
+DISTINCTIONS / COMPUTATION                                                                  III / FINITE OBSTRUCTIONS
+
+9. What local observations can certify
+Here is a way to carry the first distinguishing view of §3 into other communication models.
+Choose any smallest distinguishing row set of size m. Both tasks realize a full parity class on
+these rows by one flip. A radius-r ball meets at most
+
+                                                                 X
+                                                                             m
+                                     P (m, r) = max
+                                                   σ∈{0,1}                   j
+                                                             0≤j≤min(m,r)
+                                                             j≡σ (mod 2)
+
+members of that class. For a protocol with fan-out a the probability of at most e errors in
+the entire answer is therefore bounded by
+
+                                       p ≤ min{1, 2b−m+1 P (m, a + e)}.
+Use the uniform translate in §4 and count within the projected parity class. For mean error
+E , the translated target on those rows has conditional entropy m − 1 given the original input.
+The same entropy proof yields b ≥ mR((a + E)/m) − 1.
+
+A certificate requiring only one easy task
+If two tasks agree through order t and one has a protocol beating these bounds for every
+feasible m > t, there can be no distinguishing view. They are the same matrix up to a single
+input permutation. It suffices to test m = t + 1 for the mean inequality by monotonicity. For
+the probability inequality, P (m + 1, r) ≤ 2P (m, r) by splitting on one coordinate, so again
+the first size suffices.
+For example, take t = 15, fan-out one and exact recovery. A ten-bit protocol on one side
+certifies global identity. At eleven bits there is an ambiguity, realized by the odd list in §3,
+since 15 − log 16 = 11.
+
+A diagnostic for finite data
+A violation is informative only under the stated observation contract. Estimates of joint
+output frequencies under fair inputs cannot replace the view of the restricted matrix. Every
+onto linear task in this note has exactly the same fair output law at a given dimension.
+
+NOTES The results so far concern linear tasks and unrestricted protocols. Next we drop linearity of the task, study near
+independence on faces and seek local predictors without any message.
+
+Local evidence and global computation · 25 December 2026                                                      23 / 46
+
+[[page 24]]
+DISTINCTIONS / COMPUTATION                                                                             IV / STABILITY
+
+10. When near independence is enough
+Use uniform inputs on the full Boolean cube. A face fixes any subset of bits and leaves the
+rest fair and independent. Let ∆ be the maximum, over faces and pairs of output bits, of the
+total variation distance between their joint law and the product of their marginals. Write
+outputs as signs f ∈ {−1, 1}. The influence Ii (f ) is the probability that flipping input i
+                        P
+changes f , and I(f ) = i Ii (f ).
+Stability theorem. For any integer k ≥ 2, if ∆ < 2−600k , there are predictors on pairwise
+disjoint input sets with individual error at most
+
+                                    I(f )    1     −k
+                                                +2      .
+                                      2     k+1
+Thus the error is O(I(f )/ log(1/∆)) with no dimension factor. Constant predictors are al-
+lowed. If each bound is below the corresponding minority probability, the resulting predictors
+are nonconstant and the joint map is onto. The numerical constant 600 is conservative.
+
+Which inputs should a predictor keep?
+                              P        Q
+On input signs, write f (x) = S fb(S) j∈S xj . These products form an orthonormal basis
+by independence, so squared coefficients sum to one. Take a = Di f = (fi=1 − fi=−1 )/2.
+Let P be its projection onto Fourier degrees through k − 1, and put Wi (f ) = kP k22 . This
+counts precisely the squared coefficients of f of degree at most k involving i. Retain i for f
+if Wi (f ) > 2−9k .
+For a multilinear polynomial of degree at most r, kP k4 ≤ 3r/2 kP k2 . Indeed write P = U +xV
+in the last sign. Its fourth moment is at most
+
+                                         kU k44 + 6kU k24 kV k24 + kV k44 .
+Induct on the number of variables, using degrees r, r−1 for U, V . This gives at most 32r (kU k22 +
+kV k22 )2 , as required. The constant case is immediate.
+
+NOTES All norms in the proof are under independent fair signs unless another law is specified. The fourth-moment esti-
+mate is the familiar low-degree hypercontractive bound.
+
+Local evidence and global computation · 25 December 2026                                                    24 / 46
+
+[[page 25]]
+DISTINCTIONS / COMPUTATION                                                               IV / STABILITY
+
+11. A shared input leaves a detectable signal
+Since a is zero or a sign, Hölder’s inequality gives
+
+                                                             p
+                               Wi (f ) = E[P a] ≤ 3(k−1)/2    Wi (f ) Ii (f )3/4 .
+On a discarded input, using Wi (f ) ≤ 3k−1 Ii (f )3/2 , Wi (f ) = Wi (f )1/3 Wi (f )2/3 ≤ 2−k Ii (f ).
+Summing bounds the discarded mass through degree k . Higher degrees have mass at most
+                          P
+I(f )/(k+1), since I(f ) = S |S|fb(S)2 by expanding the derivatives. Conditional expectation
+given the retained bits therefore loses at most I(f )(2−k + 1/(k + 1)) in squared norm. For
+conditional mean m, optimal sign error is (1 − |m|)/2 ≤ (1 − m2 )/2. This proves the error
+bound.
+
+Could two readers keep the same input?
+Suppose f, g both retain i. Write a = Di f , b = Di g and extend them multilinearly. At a
+vector x of input means their values are expectations under the corresponding product law.
+At every ternary point x ∈ {−1, 0, 1}D−1 we have
+
+                                               |a(x)b(x)| ≤ 4∆.
+Indeed, with other means x, the covariance of f, g at fair i minus the average of the two
+covariances at fixed i is a(x)b(x). Each sign covariance has magnitude at most 2∆ by the
+four-cell probability table.
+Let U, V be independent uniform sign vectors. Put ρ = 2−12 , xt = ρ((1−t)U +tV ), At = a(xt )
+and Bt = b(xt ). The functions are bounded by one on this segment. By independence at
+opposite ends and orthogonality,
+
+                          E|A0 B1 | ≥ EA20 EB12 ≥ ρ4(k−1) Wi (f )Wi (g) ≥ 2−66k .
+The next step brings these two endpoint signals to a common bias. Then a second interpo-
+lation brings the common bias back to genuine faces.
+
+Local evidence and global computation · 25 December 2026                                     25 / 46
+
+[[page 26]]
+DISTINCTIONS / COMPUTATION                                                           IV / STABILITY
+
+12. Interpolating the two derivatives
+Truncate a, b at total degree L = 32k , giving A′t , Bt′ on the segment. For every fixed t,
+coordinates of xt are independent, centered and bounded by ρ. Thus distinct multilinear
+monomials are orthogonal. Each discarded tail has norm at most ρL+1 by Parseval. Each
+retained part has norm at most one. Consequently for all s, t,
+
+                                         E|At Bs − A′t Bs′ | ≤ 2ρL+1 .
+Take the grid T = {j/(2L) : 0 ≤ j ≤ 2L}. Interpolating a polynomial of degree at most L at
+either endpoint from any L + 1 grid points uses coefficients whose absolute values sum to at
+most
+
+                                      X
+                                      L
+                                            (2L)L      (4L)L
+                                                     =       ≤ 16L .
+                                      j=0
+                                          j!(L − j)!     L!
+Indeed, in the Lagrange formula each numerator factor has magnitude at most one. The
+ordered grid gaps in each denominator are at least the corresponding multiples of 1/(2L).
+The last inequality uses L! ≥ (L/e)L .
+For each draw of U, V , at least L + 1 points have |A′t | ≥ 16−L |A′0 |. Otherwise interpolate
+from L + 1 smaller values. Likewise at least L + 1 points have |Bt′ | ≥ 16−L |B1′ |. The two sets
+intersect. Summing over the grid before taking expectations yields
+
+                         X
+                               E|At Bt | ≥ 16−2L 2−66k − 2(2L + 2)ρL+1 ≥ 2−323k .
+                         t∈T
+
+Some fixed t therefore satisfies E|At Bt | ≥ 2−330k . If arbitrary product laws were available
+as tests, the covariance argument would already suffice. To use only fair faces, we must
+still account for the fact that the product of two multilinear functions is quadratic in each
+coordinate.
+
+Local evidence and global computation · 25 December 2026                                 26 / 46
+
+[[page 27]]
+DISTINCTIONS / COMPUTATION                                                                    IV / STABILITY
+
+13. From arbitrary biases to fair faces
+Fix the t just found and set x = xt . Let ξ be a fresh vector of independent fair signs. Consider
+the polynomial
+
+                                 h                   √         √    i
+                         Q(λ) = E sgn(a(x)b(x)) a(x + λ ξ)b(x + λ ξ) .
+Here Q(0) ≥ 2−330k . For ρ ≤ λ ≤ 2ρ, conditional on x, replace each perturbed coordinate by
+an independent ternary variable with mean xj and second moment x2j + λ. This is possible
+since |xj | ≤ x2j + λ ≤ 1. The two moments preserve the expectation. Hence |Q(λ)| ≤ 4∆ on
+this interval.
+To bound its coefficients, expand each factor in the fresh signs. Only matching sets J survive,
+with factors λ|J| ∂J a(x)∂J b(x), where ∂J differentiates once in each listed variable. Orthogo-
+nality as in §12 gives
+
+                          X                       X
+                                                                        |S| 2(|S|−m)
+                                 E(∂J a(x)) ≤
+                                            2
+                                                         b
+                                                         a(S)   2
+                                                                             ρ       ≤ 2m .
+                                                                         m
+                         |J|=m                   |S|≥m
+      |S|
+                |S|
+Use    m
+        ≤ 2 and 2ρ ≤ 1. Cauchy–Schwarz with the same bound for b gives coefficient
+                            2
+
+magnitude at most 2m . Truncating at M = 64k costs at most 2(4ρ)M +1 on the interval.
+Interpolate this truncation at zero from M + 1 equally spaced points of [ρ, 2ρ]. The same
+Lagrange estimate applies, now with numerator factors at most 2ρ and spacing ρ/M . Thus
+
+                                 2−330k ≤ Q(0) ≤ 16M 4∆ + 2(4ρ)M +1 .
+This forces ∆ ≥ 2−600k , contradicting the hypothesis. The retained input sets are pairwise
+disjoint, completing the proof.
+
+Local evidence and global computation · 25 December 2026                                          27 / 46
+
+[[page 28]]
+DISTINCTIONS / COMPUTATION                                                         IV / STABILITY
+
+14. Sharpness and an active test
+Use n disjoint blocks of h ≥ 2 bits. Output the parity of the number of all-zero blocks and
+the parity of the number of all-one blocks. Each output has influence I = nh21−h . Under any
+product law the two indicators within a block have disjoint events with probability product
+at most 4−h . Replacing their joint laws by independent copies one block at a time gives
+
+                                            2 · 4−h ≤ ∆ ≤ 2n4−h .
+The lower bound leaves one block fair and fixes the rest. A predictor missing bits in r blocks
+has optimal error (1 − (1 − 21−h )r )/2. Indeed conditional parity bias factors over blocks. A
+complete block contributes absolute bias one. In an incomplete block the conditional event
+probability is at most half, so the expected absolute bias is 1 − 21−h .
+One of two disjoint predictors misses bits in at least n/2 blocks. For 2 ≤ n ≤ 2h its error is
+                  −h
+at least (1 − e−n2 )/2, of order I/ log(1/∆) as h grows. Taking n near 2h /h even keeps I
+bounded. This shows sharpness for the statistical test alone.
+
+A one-sided test using direct queries
+For two outputs let αi , βi be their influences at input i. Give each input to its more sensi-
+tive reader. Refreshing omitted bits one at a time changes the corresponding answer with
+probability half the influence per step. By a union bound the optimal sum of errors satisfies
+        P
+E∗ ≤ 21 i min(αi , βi ).
+Choose i uniformly. Test the first output on a random edge in direction i. If it changes, test
+both outputs on independent fresh edges in direction i until either changes. Reject if the
+second changes, including a tie. The conditional rejection probability given i is
+
+                                     αi βi
+                                                ≥ 21 min(αi , βi ),
+                                αi + βi − αi βi
+with 0/0 = 0. Expected repeat pairs per trial are at most one. A rejection certifies shared
+dependence. If E∗ ≥ δ , averaging gives rejection probability at least δ/D per trial, so O(D/δ)
+expected queries suffice for constant power.
+
+Local evidence and global computation · 25 December 2026                               28 / 46
+
+[[page 29]]
+DISTINCTIONS / COMPUTATION                                                                       IV / STABILITY
+
+14.1. A different oracle changes the price
+Test whether two Boolean functions have disjoint essential inputs, against optimal summed
+uniform prediction error E∗ ≥ δ for disjoint predictors. Require success probability at least
+two thirds. Consider an oracle returning independent Fourier samples. Choose an output
+sign f and receive a subset A with probability fb(A)2 . This is a sampling model. We do not
+count the cost of producing these samples.
+                                          √
+Theorem. The sample complexity is Θ( D/δ) for sufficiently large D, 0 < δ ≤ 1/4 and
+log2 (1/δ) ≤ D/8.
+Draw n samples per side. Reject if any cross-pair intersects. This certifies a shared input.
+To see why the test has power, make a bipartite network with Fourier subsets on each side.
+Source and sink capacities are their probabilities. Connect intersecting subsets across sides
+by arcs of capacity three.
+A minimum cut pays exactly the least deleted weight needed to remove all cross-intersections.
+Indeed deleted vertices on the left go to the sink side, those on the right to the source side.
+Assign each retained union to its reader. The squared projection loss is at most the deleted
+mass by orthogonality. Thus the max-flow value τ is at least 2E∗ by §11’s sign error inequality.
+For analysis, mark each flow arc by a shared input. Given a sampled vertex, select an incident
+arc with probability its flow divided by the vertex weight, leaving leftover probability un-
+marked. Perform this independently. Both sides now have identical label masses pi summing
+to τ .
+Let C count cross-pairs with equal nonempty labels. Then
+
+                             X                                               X
+            µ = EC = n2            p2i ≥ n2 τ 2 /D,        Var C ≤ µ + 2n3       p3i ≤ µ + 2µ3/2 .
+                               i                                             i
+Only pairs of comparisons sharing √
+                                  a sample contribute covariance. Matching three labels has
+            P 3
+probability i pi . Taking n = d8 D/δe makes Pr(C = 0) < 1/3 by Chebyshev. The test
+needs no flow computation.
+
+Local evidence and global computation · 25 December 2026                                             29 / 46
+
+[[page 30]]
+DISTINCTIONS / COMPUTATION                                                          IV / STABILITY
+
+14.2. Two matching lower bounds
+Let p = 2−h ∈ [2δ, 4δ]. A private gate is active when its h fair bits are all one. In both
+constructions take m a power of two of order D with 2m + 2h + 2 log2 m ≤ D, possible in the
+stated regime. Pad with unused inputs.
+
+Fourier samples
+Each reader has an independent private gate and a private uniform address selecting one of
+m positions. While inactive it returns +1. When active it copies the sign of a data bit at its
+addressed position in a hidden list. The lists have distinct entries within each list, selected
+from 2m data bits. They are either disjoint or identical, uniformly chosen subject to that
+condition.
+In the identical case, even granting both predictors all gate and address bits, every data bit
+is missing from at least one reader. When active and selecting that bit, the affected reader
+guesses a fair sign. Thus E∗ ≥ p/2.
+A Fourier sample contains a data index with probability p, uniform within the list. Indeed
+the multiplier for each data sign is a gate-and-address point indicator. Its squared Fourier
+mass is p/m, spread equally over all private subsets. All other terms involve private bits only.
+Pre-draw n samples per side, enough for any adaptive test of n calls. Couple the two cases
+using the same private samples and position draws. Until a cross-list position collision, the
+exposed data labels in either case are uniformly distinct for distinct exposed positions. The
+probability of such a collision is at most n2 p2 /m. Distinguishing needs at least 1/3 total
+variation, proving the lower bound.
+
+A hidden-edge oracle
+Now a query specifies a direction. It returns only the two flip indicators at a fresh unseen
+uniform edge. The first function takes parity of the first half of the data. The second takes
+parity of the second half when active and is constant otherwise. Replace one random wire of
+that second parity by a random wire of the first. Then E∗ ≥ p/2.
+Gate responses still have the same law. Couple to the disjoint transcript. A difference requires
+probing one of the two hidden wires while active. Its probability in n calls is at most np/m.
+This proves Ω(D/δ) for this oracle, matching §14 after capping work by Markov’s inequality.
+
+Local evidence and global computation · 25 December 2026                                30 / 46
+
+[[page 31]]
+DISTINCTIONS / COMPUTATION                                                          IV / STABILITY
+
+14.3. Both tests can fail at low influence
+Give each reader a private address of s = 2h bits, h ≥ 3. Addresses of weight divisible by
+three are active. Give each active address its own pool of n = 2h fresh blocks as in §14. At
+an active address each reader returns its respective parity in that pool. At other addresses
+return zero for weight 1 modulo three and one for weight 2 modulo three. XOR J independent
+copies for each output.
+Statistical test. Condition on the addresses. Each marginal depends only on its own
+address. The answers are independent for different active addresses or a constant answer.
+On agreement §14 bounds TV by 21−h even for product biases. Independence of addresses
+and successive replacement across copies bound TV by J21−h .
+Update test. A literal asks that one bit take a specified value. A minimal edit changes
+an inclusion-minimal set of inputs achieving it. For a changed literal it touches only one
+copy, since any one toggled summand suffices. If it uses data, its final address must be active
+and within one flip of the initial one. Otherwise the address interval spans at least three
+consecutive weights, offering both constant answers without editing data. Thus if the two
+addresses in each copy differ by more than one, each minimal literal edit preserves the other
+output. Any interval to the opposite answer then contains both neighbors by minimizing
+each literal inside it. Each neighbor is attainable using private address edits alone. Hence all
+goals pass in the sense of §15. Bad starts have fraction at most J(1 + s)2−s .
+Prediction. Give both predictors all addresses. For one reader let u be the fraction of blocks
+missing at least one input across all pools in a copy. The expected absolute conditional sign
+bias is at most 1 − (1 − e−2 )u/4. Indeed active addresses have probability at least 1/4
+by varying the last two bits, and §14 bounds bias with r incomplete blocks by e−2r/n ≤
+1 − (1 − e−2 )r/n.
+Each block has shared inputs. The two fractions sum to at least one per copy. Biases
+                                                  −2
+multiply. Thus one error is at least (1 − e−J(1−e )/8 )/2. At J = 8 this exceeds 1/4, yet each
+total influence is at most J(s + 2h) by conditioning on the addresses. Both tests can therefore
+fail at the logarithmic influence scale.
+
+Local evidence and global computation · 25 December 2026                                31 / 46
+
+[[page 32]]
+DISTINCTIONS / COMPUTATION                                                                                 IV / STABILITY
+
+14.4. Two refinements of the example
+Bounded total influence
+Give each final output in §14.3 a private gate of ℓ = dlog he bits. When they are all one,
+return the old bit. Otherwise return zero. Put p = 2−ℓ . The statistical bound is preserved
+by independent local processing. The same bound on the fraction of bad starts holds. Any
+minimal edit involving data must end with the gate open, and a shorter address edit reaching
+the desired constant would still work with that gate open. Both answers can be reached using
+private inputs.
+Total influence is now at most p[J(s + 2h) + 2ℓ]. Each original influence is multiplied by p
+and each gate input has influence at most 2p. Conditional on a reader’s gate being active the
+old lower bound for its assigned data still applies. Thus with J = 8 and s = 2h the worse
+error is at least p/4.
+
+  Even when every product-law discrepancy and the fraction of bad starts are exponentially s-
+  mall in h, bounded total influence permits errors of order 1/h. This matches the logarithmic
+  dependence in §10 up to constants.
+
+Fewer raw inputs
+Without the final gates keep J = 8 and set s = h + dlog he. The proof of §14.3 only requires
+s ≥ 2. Both discrepancies are O(2−h ) and one error exceeds 1/4. The total input count is
+at most J(2s + 2s h2h ) = O(h2 4h ). This is already below the cubic dependence on inverse
+tolerance in the earlier note.
+There is a second route that saves another logarithmic factor in the dimension. It uses a
+stronger bound on dependence across independent pairs of observations. It gives up the
+small influence guarantee.
+
+NOTES For two output bits, a literal request offers two destinations. An interval from a start to a new output consists of
+all subsets of the changed input positions. Sections 15 and following give the general formalism for these tests.
+
+Local evidence and global computation · 25 December 2026                                                        32 / 46
+
+[[page 33]]
+DISTINCTIONS / COMPUTATION                                                                               IV / STABILITY
+
+14.5. Tensorizing the statistical test
+Consider a block of 3h inputs, h ≥ 2. Two readers share a word U and have private words
+V, W , all of length h. With |V | denoting weight, compute
+
+                                  A = 1{|V | = 1 or (V = 0h , U = 0h )},
+                                  B = 1{|W | = 1 or (W = 0h , U = 1h )}.
+Take the respective parities across n = 4h independent blocks. For any product input law
+consider the flags of U = 0h and U = 1h , of probabilities p, q . Their absolute correlation is
+
+                                          r
+                                                    pq           1
+                                                             ≤ h   .
+                                              (1 − p)(1 − q)  2 −1
+Indeed (1 − p)/p is the sum over nonempty subsets of products of the coordinate odds. The
+corresponding terms for (1 − q)/q are their reciprocals. Cauchy–Schwarz gives the bound.
+Degenerate inputs follow by continuity of the final probability inequality.
+
+Why the number of blocks drops out
+Each reader sees its own flags through independent private randomness. Integrate that
+randomness out of each final sign separately. The resulting centered functions of their flag
+vectors have norms at most one. In each block standardize the flag by subtracting its mean
+and dividing by its standard deviation. Products of these standardized flags over subsets are
+an orthonormal basis on each side.
+In the covariance expansion only matching nonempty subsets survive by independence across
+blocks. Each surviving factor is the product of the corresponding block correlations. Its
+absolute value is at most their maximum. Cauchy–Schwarz on the coefficients bounds the
+absolute sign covariance by 1/(2h − 1). Hence the total variation discrepancy is at most
+1/[2(2h − 1)], uniformly in n and in all product biases.
+
+NOTES This is the binary proof of tensorization of maximal correlation. A sum of individual total variation errors would
+lose the useful dependence on h in this example.
+
+Local evidence and global computation · 25 December 2026                                                      33 / 46
+
+[[page 34]]
+DISTINCTIONS / COMPUTATION                                                            IV / STABILITY
+
+14.6. Bounding the required dimension
+For §14.5 a bad start requires a block with V = W = 0h and U equal to one of its two
+extremes. Indeed a minimal edit changing the first parity only needs one block and leaves
+W alone. From |V | ≥ 2, crossing weight one suffices. From weight one an edit using shared
+bits can only leave 0h by one flip after clearing V . From zero it either leaves 0h by one flip or
+moves to 0h without changing V . Only that last move can toggle the second reader, starting
+at the opposite extreme with W = 0h . The other direction is symmetric. Private edits can
+always attain either bit, so the reasoning of §14.3 applies.
+The bad fraction is at most 2n2−3h = 21−h . One disjoint predictor misses a shared input
+in at least n/2 blocks. Even given both private words, each incomplete block has expected
+absolute bias 1 − 21−2h by conditioning on the private word being zero and using §14. Thus
+its error is at least (1 − e−1 )/2.
+
+A dimension lower bound from concentration
+Let Dmin (ε) be the least dimension with both discrepancies at most ε but worse disjoint
+prediction error at least 1/4 for every assignment. By §14 some direction has both influences
+at least 1/(2D). Its two derivative supports in the (D − 1)-cube have distance r. On the
+smallest face joining a closest pair, each support contains just its respective endpoint. A
+different point would lie closer to the opposite endpoint. Thus the product of the two mean
+derivatives has magnitude 4−r . Section 11 gives 4−r ≤ 4ε.
+Distance to the first support is 1-Lipschitz. Each tail at distance u from its mean has
+probability at most exp(−2u2 /(D − 1)) by bounded differences. The two supports have mass
+at least 1/(2D), so one tail at u = r/2 has at least that mass. Hence r2 ≤ 2(D − 1) ln(2D).
+With l = log(1/ε) this gives, for small ε,
+
+                                    Ω(l2 / log l) ≤ Dmin (ε) ≤ O(l/ε2 ).
+For the upper bound use h = dlog(2/ε)e in §14.5. Closing this gap remains open.
+
+Local evidence and global computation · 25 December 2026                                  34 / 46
+
+[[page 35]]
+DISTINCTIONS / COMPUTATION                                                   V / LEGAL STATE SPACES
+
+15. A local bound can overcount rivals
+Let X, Y be finite legal subsets of Boolean cubes and π : X → Y onto. Write [x, z] for the
+legal words agreeing wherever x, z agree. From x, a destination z is minimal in a goal if no
+other offered word lies in [x, z]. A goal G ⊆ Y passes if projecting the minima of π −1 G gives
+exactly the minima of G from a = π(x).
+Suppose two-element goals pass at every start. Call z a lift of v when π(z) = v . A lift is
+minimal if no other lift occurs in [x, z]. Put I = [a, v] and Cz = π([x, z]). Then I ⊆ Cz .
+Otherwise descend inside [x, z] to a minimal lift of v . It survives against a missing member
+of I , a contradiction.
+Each Cz is convex, meaning it contains every interval between its points. Apply the inclusion
+above to any two points of [x, z], whose interval stays inside it. For a minimal lift, Cz avoids
+
+                                        Ua (v) = {c 6= v : v ∈ [a, c]}.
+Indeed a lift of c strictly before z would give an earlier lift of v . If some minimal lift has
+Cz = I , call v attained. It then survives every goal where abstractly minimal. Coverage
+already removes every dominated destination.
+Let k(a, v) count the minimal strict convex extensions of I avoiding Ua (v). Each nonattaining
+minimal lift contains one such extension in its image. Offering v and one new point from
+each extension detects failure. In particular k ≤ 1 forces attainment under pair agreement.
+
+A further constraint
+If v ∈ [a, y] and y is attained, take a minimal v lift below an attaining y lift. Its image lies
+inside [a, y]. Thus v must also be attained if none of its admissible extensions fits inside that
+interval.
+
+  Attainment at a more distant destination can rule out a whole collection of apparent obstruc-
+  tions at once.
+
+Local evidence and global computation · 25 December 2026                                  35 / 46
+
+[[page 36]]
+DISTINCTIONS / COMPUTATION                                                          V / LEGAL STATE SPACES
+
+16. Arbitrarily many rivals, yet pairs suffice
+Theorem. For every m ≥ 2 there is a legal space with max k(a, v) ≥ m where passing pairs
+at all starts guarantees every goal for every onto map.
+Represent words by sets. Take |M | = m, N = M \ {r}, and fresh bits p, q . Put z = {p},
+d = {p, q} and
+
+                        Y = A ∪ {z} ∪ B,         A = 2M ,   B = {d ∪ S : S ⊆ N }.
+At (∅, z) each singleton from M gives a distinct convex extension of {∅, z}. Any nonempty
+member of A forces a singleton. Any member of B forces the forbidden d. Hence k(∅, z) = m.
+
+Why every target is attained
+Take any start label a and a target v in either cube. If a, v agree on a bit freely flippable at
+v , every point of a minimal lift image agrees there too. A disagreement would put the single
+flip of v in that image by convexity, violating avoidance. Thus extras outside I lie outside
+v ’s cube.
+If a lies in the opposite cube, an extra can only differ on a fixed bit r, with v ∈ B and r ∈
+                                                                                            / a.
+Every extra then lies in A and forces the same rival (v ∩ N ) ∪ {r} on its interval to v .
+If a = z , all extras are in the opposite cube and force its point with ordinary coordinates
+v ∩ N on their interval to v . The same argument works for a, v in one cube sharing a bit
+of M , since that bit excludes z . Otherwise, for a, v in one cube, I contains its origin, ∅ or
+d. Any opposite point forces z between itself and this origin. In each case a common rival
+contradicts pair agreement if no lift attains.
+Finally take target z . For a ∈ A, use an attaining lift of d. A minimal z lift below it excludes
+all of B , since any such point forces d between itself and z . This leaves exactly [a, z]. From
+B use ∅ symmetrically. From z stay put.
+
+Local evidence and global computation · 25 December 2026                                         36 / 46
+
+[[page 37]]
+DISTINCTIONS / COMPUTATION                                                                V / LEGAL STATE SPACES
+
+17. Where the local bound is sharp
+Theorem. Let Y be a finite connected block graph with at least three vertices. For the
+Boolean encoding below, let K = maxa̸=v k(a, v). The smallest goal size sufficient to certify
+all goals at all starts, over arbitrary legal Boolean detailed spaces, is K + 1.
+Build the graph from cliques by attaching each new clique at a single existing vertex. This
+includes trees and complete graphs. Encode a vertex by one block of bits per clique. Within
+a clique use one unit vector per vertex. A vertex outside that clique records the unit vector
+of its unique entrance to the clique.
+Interval geometry. Equivalently the incidence graph with nodes for vertices and cliques is
+a tree. Between two vertices take the route in this tree, keeping its vertex nodes. They form
+the unique shortest path in the graph. Every walk between the endpoints contains all these
+vertices, since inserting clique nodes turns it into a walk in the tree.
+That path is precisely the Boolean interval. In any clique the entrance recorded by a path
+vertex is one of the two endpoint entrances. Conversely a vertex off the route leaves it through
+a clique node or a vertex node. In the first case it records a third entrance there. In the
+second it records a different entrance in the first clique off the route, where both endpoints
+record the same vertex. Both cases violate the Boolean interval condition.
+
+Counting the rivals
+For a path P = [a, v], count all vertices outside P adjacent to a path vertex other than v .
+Each such b gives a convex extension P ∪ {b} avoiding Ua (v). Indeed the route to P joins
+at a vertex or through a clique on the path. Any other added point either lies beyond v or
+forces one of the counted neighbors on its way to P . This proves the count is k(a, v).
+
+                   1                                  3
+                                                                                         Path from a to v
+
+          a                u                 w                v                            Three rivals
+
+                           2                                           c                     Beyond v
+
+Figure 3. The triangle neighbor numbered 3 joins the path before its endpoint. The point c lies beyond v , so any
+interval containing it from a already passes through v .
+
+Choose a maximizing path. If v belongs to several cliques, extend it through a clique outside
+the route. No counted vertex is lost. Continue until v belongs to just one clique. Then
+Y \ {v} is convex.
+
+Local evidence and global computation · 25 December 2026                                                37 / 46
+
+[[page 38]]
+DISTINCTIONS / COMPUTATION                                                     V / LEGAL STATE SPACES
+
+18. Realizing the rivals simultaneously
+Section 15 gives the upper bound. Here K ≥ 1 by taking a vertex with two neighbors. For
+K = 1, a detailed chain of nested supports listing all labels once witnesses a pair failure.
+Start with a vertex and put two of its neighbors next, offering those two as the goal.
+Suppose K ≥ 2. Write b1 , . . . , bK for the counted vertices from §17. Start at a root x with
+empty support labeled a. Attach K copies Ci of Y at the root, entering each at its a. At bi
+in Ci attach a second copy Bi entered at its bi .
+Each attached copy uses the support of the attachment point plus a fresh entry bit and a
+fresh coordinate block encoding its vertex relative to its entrance by XOR. Between branches,
+the interval contains the segments to and from the attachment points. This follows directly
+because the blocks are disjoint. These segments project to a walk, giving coverage.
+Let ci , di be the supports of v in Ci , Bi . Delete every such endpoint and insert states labeled
+v with supports
+
+                                 Zi = ci ∪ di+1 ∪ {ti },   i   (mod K),
+where ti are fresh private bits. Old pairs retain their segments since removing v leaves a
+convex set. From an old point in a contributing branch to Zi , the interval contains the same
+segments as to its former endpoint, with that endpoint replaced by Zi . From another branch
+it includes the route through x. Pairs of new states have the same label.
+Each old point in Ci reaches v via Zi , and each in Bi via Zi−1 . The shared entry bit excludes
+other branches, leaving exactly the original within-copy interval with the endpoint replaced.
+Reverse these intervals for new starts. Other labels are attained within each copy, and from
+x via any Ci .
+Finally [x, Zi ] projects to P ∪ {bi+1 }, the union of P with the route via bi+1 . Offer v with all
+K rivals. It is abstractly minimal but every lift is eliminated. Every smaller goal passes at
+every start.
+
+Local evidence and global computation · 25 December 2026                                    38 / 46
+
+[[page 39]]
+DISTINCTIONS / COMPUTATION                                                            V / LEGAL STATE SPACES
+
+19. An exact threshold on grids
+Let Y = {−1, 0, 1}d , encoded by 00, 01, 11 per axis. For d ≥ 2 the universal testing threshold
+is d + 1.
+Intervals are boxes. Any extra point differing on a fixed axis forces a forbidden step from the
+target. On a varying axis an extra can only overshoot the target, also forbidden, or extend
+past the start. The latter forces a unit step from the start in that direction. Thus k ≤ d.
+From zero to 1 each negative step gives a distinct minimal extension.
+
+A construction using seven bits per axis
+One bit marks a word as guarded. The two unguarded words r, t have empty and full supports
+on the other six bits 1, 2, a1 , b1 , a2 , b2 , with labels 0, 1. The guarded words for j = 1, 2 have
+these remaining supports, labeled 0, −1, 0, 1 in order.
+
+                    qj = {j},     uj = {j, aj },     mj = {1, 2, aj },   vj = mj ∪ {bj }.
+If either endpoint is guarded, every required label has a guarded representative between them.
+From r to uj use qj . From t to any guarded word indexed by j use vj . Between uj and any
+positive endpoint use mj for zero.
+Every word can also attain each label while retaining an existing guard. From qj reach 1 via
+v3−j to avoid both negative words. Stay put for the current label. For other changes keep
+the same index, using mj for zero. Unguarded starts use r, t or u1 .
+Take all tuples with at least one guard, plus rd . Coverage survives by keeping a guard
+wherever either endpoint has one. Every other start attains every target coordinatewise.
+The root attains any target except 1 by guarding negative coordinates with u1 , or one zero
+with q1 if needed.
+Every lift of 1 has a guarded axis i, so its interval from the root contains a lift of −ei . With
+only axis i guarded, every extra is negative exactly there. The d such sets are disjoint. Hence
+the smallest failing goal needs d rivals alongside 1.
+Longer chains. Extend any axis down to −h by appending h − 1 fresh bits. For labels
+−s, 2 ≤ s ≤ h, use uj with the first s − 1 bits appended. All older words leave them zero.
+The nested prefixes supply all intermediate negatives and introduce no extras on the chosen
+intervals.
+
+Local evidence and global computation · 25 December 2026                                           39 / 46
+
+[[page 40]]
+DISTINCTIONS / COMPUTATION                                                  V / LEGAL STATE SPACES
+
+20. Products of block graphs
+For a Cartesian product of connected block graphs with at least three vertices each, encode
+each factor as in §17 and concatenate the blocks. Write Ki for its individual maximum. The
+exact universal threshold is
+
+                                                       X
+                                                  1+           Ki .
+                                                           i
+Every nonempty convex set is a product of convex sets. Intervals are products, so a convex set
+contains all coordinate mixtures of its points. A minimal strict admissible extension grows in
+just one factor, since otherwise one can undo the growth in another. Growing past the target
+in one factor is forbidden by pairing that point with target coordinates elsewhere. Thus the
+counts k add, giving the upper bound.
+
+A sufficient construction for one factor
+Choose a, v, P = [a, v] maximizing k with terminal v as in §17. We will construct an alphabet
+with a guard bit and an unguarded root r labeled a. Require coverage, with guarded repre-
+sentatives of all required labels whenever either endpoint is guarded. Each word must reach
+every label by an interval with no extras, keeping its guard if already guarded. Descending
+inside such an interval gives attainment.
+For y 6= v require a guarded endpoint whose interval from r projects to [a, y], even for y = a.
+Every guarded lift of v must expose a guarded representative of a counted rival before it. For
+each rival b, require one such interval projecting to exactly P ∪ {b}.
+
+Why this suffices
+As in §19 retain all tuples with some guard, plus the root tuple. Any interval with a guarded
+endpoint admits simultaneous coverage by keeping a guard on that axis. Every nonroot start
+attains all targets. The root attains every target except the tuple of chosen terminals by
+guarding one differing axis.
+Each guarded lift of that last tuple exposes a rival on one axis with all other labels at their
+starts. Conversely, choose a lift with just one guard and its single specified rival. On all
+other axes take attaining unguarded lifts of the terminals. Its extras have that specific rival
+on the chosen axis and path labels elsewhere. These sets are disjoint over all choices of axis
+                        P
+and rival. Thus exactly i Ki competing labels are needed.
+
+Local evidence and global computation · 25 December 2026                                 40 / 46
+
+[[page 41]]
+DISTINCTIONS / COMPUTATION                                                  V / LEGAL STATE SPACES
+
+20.1. Building the guarded alphabet
+Start with §18, running the construction with two copies of the same rival if K = 1. Give
+every word except the root a guard. Cross-branch routes still cover their paths without using
+r, since each branch has its own guarded entrance labeled a.
+Call the states in the original copies Ci , Bi other than their deleted endpoints ordinary. At
+every ordinary x, attach a copy Dx at its label, then a copy Fx at the state labeled a in Dx .
+Use fresh entry bits and relative encodings as in §18. In each new copy replace its v endpoint
+by the union of its support with di+1 and a fresh private bit, where x belongs to branch i.
+The argument of §18 still applies. Each replacement joins two distinct branches. From either
+branch the interval includes the route to the deleted endpoint, with its last point replaced.
+From a different branch use a route through the entrances. Within the copy the entry bit
+excludes the other branch, giving attainment. From r, a copy Ci gives the required guarded
+endpoints for y 6= v . The detour via di+1 always includes a rival. The original single-rival
+intervals remain unchanged.
+
+One more attachment
+Call all the merged endpoints z , including the original Zi . At each z attach Dz , Fz by the
+same rule, this time retaining both copies whole. Their new lifts of v already have z before
+them from r. Hence their intervals expose a rival as well.
+All attached copies preserve coverage since any interval connecting a new copy to an earlier
+point includes the segments through its attachment. A pair within one new copy uses its
+own interval. New starts attain all labels there. Old intervals retain their earlier projections
+because every added word requires a fresh entry or private bit.
+This supplies the guarded part of the alphabet. It remains to add unguarded words that give
+a clean route from r to v without damaging coverage.
+
+Local evidence and global computation · 25 December 2026                                 41 / 46
+
+[[page 42]]
+DISTINCTIONS / COMPUTATION                                                   V / LEGAL STATE SPACES
+
+20.2. Adding the unguarded path
+For each w ∈ P \ {a} introduce an unguarded word tw labeled w. Turn on all bits originally
+reserved for the copies Ci , Bi , excluding the guard. In the fresh blocks of each pair Dx , Fx ,
+including those attached to merged endpoints, set the local bits to the support of the un-
+replaced Fx (w). In other words record the route to Dx (a) and then to Fx (w), ignoring the
+support inherited from x. For w = v also switch on the private bits of all replacements of the
+Fx (v) endpoints.
+These supports are strictly nested along P . The Dx bits are constant and the Fx coordinates
+record the route from a. Thus the unguarded words alone give an exact path. No tw enters
+an earlier interval from r, since no earlier word uses the fresh entries of all the attachments.
+Guarded pairs exclude unguarded words automatically.
+
+Checking the mixed intervals
+From an ordinary or merged point x to tw , the interval includes the guarded route via Dx (a)
+to Fx (w). The same holds starting inside Dx , while a point of Fx can use the route there
+directly. Indeed the inherited coordinates can remain fixed at the starting values, and the
+local blocks of tw specify exactly the indicated endpoints. If the last endpoint was replaced,
+its extra detour bits and private bit are all present in tv . These routes cover every required
+label.
+Finally tw attains every path label by the unguarded path. For another label y , fix a merged
+endpoint z and use Fz (y). Both ends share its fresh entry. Among guarded words only this
+last, intact copy can qualify since nothing was attached to it. Any intervening unguarded
+word is some tu . Its local Fz bits encode u just as in that copy. Thus every intervening label
+belongs to [w, y]. Coverage gives equality.
+This verifies all the one-factor conditions in §20.
+
+Local evidence and global computation · 25 December 2026                                  42 / 46
+
+[[page 43]]
+DISTINCTIONS / COMPUTATION                                                        VI / SYNTHESIS
+
+21. What transfers between the problems?
+The most useful connection is a proof technique. Freeze part of the description and ask how
+many full answers can still be compatible with it. The right object to freeze depends on what
+the observer knows.
+Freeze                                 What must remain consistent       Consequence
+
+All smaller row views                  Counts after each deletion        A parity class, §3
+One message                            Readers unaffected by edits       A ball, §4
+A column’s recipients                  Repairs at every input            Incompatible cores, §8
+An input direction                     Two projected derivatives         A common face, §13
+A start and a goal                     Rivals on every lift              A hitting set, §15
+
+A precise bridge between the first and last parts
+Suppose a full-cube map is onto. If its outputs use disjoint sets of essential inputs, every
+interval covers its projected interval. To realize any intermediate label, take each output’s
+input block from the desired endpoint. For attainment of a target, change only the necessary
+blocks and within each use an inclusion-minimal edit. No unchanged bit can move in the
+interval. Thus all goals pass.
+Conversely, if two outputs share an essential input, take a smallest face on which they share
+any input. If it is an edge, both change there. Otherwise an edge changing one and a parallel
+edge changing the other must occur at opposite contexts, by minimality. There is just one
+of each in that direction. Each output is constant across the two layers of that direction
+away from its exceptional context, in the sense that the two values on each such parallel edge
+agree.
+To see the stronger conclusion, for the first output any variation in that common background
+along a different axis would give dependence on that axis on both layers. The second output
+depends on that axis on at least one layer because its exceptional edge has unequal ends.
+This contradicts minimality. The background cube with one point removed is connected.
+Both outputs therefore have just one exceptional vertex, and these vertices must be opposite
+or a smaller face contains both exceptions. From one, requesting the other exceptional value
+forces both outputs to change in a minimal edit.
+Thus the disjoint prediction errors in Part IV quantify distance from the full-cube rule, with
+constants allowed. The examples in Part V show what changes on restricting the legal states.
+
+Local evidence and global computation · 25 December 2026                                43 / 46
+
+[[page 44]]
+DISTINCTIONS / COMPUTATION                                                                            VI / SYNTHESIS
+
+22. Questions with concrete next steps
+Can one bit hide almost everything in linear size?
+With D = 5s + 2, §2 hides a cost of d/2 behind one bit. With two active inputs per output,
+§3.4 hides d − o(d) behind o(d) bits. Section 3.6 gets one versus d − o(d) with a superlinear
+input budget. Can all three requirements hold together?
+The normal form of §3.7 gives a restriction worth trying first. Suppose all d rows belong to
+its center and there are no unused columns. The statistic
+
+                                              X
+                                                    (|c| − 1)(d − |c|)
+                                                c
+is determined by pair views. On the easy side only columns omitting one row contribute,
+each by d − 2. Thus at most O(D/d) columns of the other task can have weight between d/4
+and 3d/4. A linear-size example in this case would have to concentrate near the extremes in
+relative weight. This excludes a simple construction from many independent dense random
+columns.
+
+What survives four-output observation?
+For every fixed order, §4.1 gets arbitrarily close to maximal separation with a linear input
+budget whose constant depends on the requested gap. At orders two and three one constant
+works as the gap vanishes. The first unsettled case here is four. Complementing the list
+erases odd sign moments and preserves even ones. It cannot hide a discrepancy in the fourth
+moment.
+
+How large must a simultaneous counterexample be?
+Section 14.6 improves both dimension bounds. The lower bound uses the distance between
+derivative supports in a single direction. The upper bound exploits many independent blocks.
+A possible improvement would control the sum of the smaller influences over all directions
+from the distance constraints and the small fraction of bad starts jointly.
+
+Is there a general composition rule for legal spaces?
+Section 20 proves additivity after subtracting one from the testing threshold for products of
+block graphs. In §16 the maximum local extension count can exceed the true threshold by
+an arbitrary factor. Does the shifted threshold itself add for those spaces? The first finite
+case is the product of the seven-state space at m = 2 with a three-point path.
+
+NOTES These are questions left by the present arguments. They are not claims about the absence of solutions elsewhere.
+
+Local evidence and global computation · 25 December 2026                                                    44 / 46
+
+[[page 45]]
+DISTINCTIONS / COMPUTATION                                                                      VI / SYNTHESIS
+
+23. What was checked
+The companion contains the source manuscript, the PDF renderer, and six Python suites with
+their exact output. Run python3 check.py from the extracted directory. The mathematical
+checks use only the standard library.
+Suite                                             Cases and properties checked
+
+pricecheck.py                                     All pair counts, ranks and codes through s = 100
+paddingcheck.py                                   Four affine constructions, 319,770 four-row lists
+ratecheck.py                                      Rank counts, swaps, covers and 12,340 cut inequalities
+stabcheck.py                                      65,536 three-input function pairs and both oracle examples
+geomcheck.py                                      435 graph growth histories, three grids and §16
+productcheck.py                                   1,802,267 pairs in 21 guarded alphabets
+
+What the counts mean
+The first suite checks every nonzero difference in the expanding input cubes for 1 ≤ s ≤ 16,
+a total of 262,124. It checks all difference weight classes through s = 100. Testing individual
+raw inputs checks the linear constructions on a basis. The lower bound against arbitrary
+decoders is a proof.
+The balancing test uses small arbitrary matrices in place of asymptotic hard instances. It
+verifies all added columns, both ranks and every pair count. The four-row enumeration
+identifies lists of eight columns up to input permutation and requires all eight active. The
+moment argument for growing dimension establishes existence. The small matrices have no
+asserted asymptotic hardness.
+The stability tests count all 1,164 pairs independent on every face of the three-input cube.
+They check the interpolation constants for k = 2, . . . , 128. Large address constructions
+use scalar checks. The guard examples in §14.6 were exhaustively checked on single blocks
+through h = 4.
+The graph counts include repeated isomorphism types. The grid checks cover 1,022,683
+ordered intervals. The final suite checks the one-factor conditions of §20 on unordered pairs
+of distinct detailed words. The passage to arbitrary products is by proof.
+
+  The proofs and experiments are separate evidence. No independent replication, peer review
+  or formal proof assistant verification is claimed.
+
+Local evidence and global computation · 25 December 2026                                              45 / 46
+
+[[page 46]]
+DISTINCTIONS / COMPUTATION                                                                          VI / SYNTHESIS
+
+24. Where to enter the literature
+The following are starting points for the underlying methods. The cost comparisons in this
+note depend on the information and wiring available to the readers. Those assumptions
+should be checked before identifying any of the formulas with a theorem from a neighboring
+model.
+
+Local views and communication
+[1] E. Ghorbani, S. Kamali, G. B. Khosrovshahi and D. S. Krotov. On the volumes and affine
+types of trades. Compare the cancellation of projected multiplicities in §3 with combinatorial
+trades.
+[2] A. Khalesi and P. Elia. Multi-User Linearly-Separable Distributed Computing. A related
+distributed computation model using covering codes. Section 5 uses a linear cover twice at
+two different stages of the calculation.
+[3] Stanford EE376A. Information theory notes. The binary Hamming rate–distortion func-
+tion provides the reference curve in §§4–7. The direct inputs here are constrained by fan-out.
+
+Influence and testing
+[4] Hypercontractivity and Friedgut’s junta theorem. The low-degree estimate in §10 is
+included with proof. Requiring approximations for distinct outputs to use disjoint sets in-
+troduces the shared derivative question.
+[5] A. Bogdanov and B. Wang. Learning and Testing Variable Partitions. Related work
+on identifying variable partitions. Our two oracle models in §§14–14.2 charge for different
+observations.
+[6] V. Anantharam, A. Gohari, S. Kamath and C. Nair. On maximal correlation and hyper-
+contractivity. For the tensorization principle used in §14.5.
+[7] CMU 36-710. Bounded differences and concentration. Apply the bounded-differences
+inequality to Hamming distance in §14.6.
+
+NOTES Related work is selective. The arguments are exploratory research. The titles Minimal change and independence
+and Who needs to see which inputs? refer to earlier notes in this series.
+
+Local evidence and global computation · 25 December 2026                                                 46 / 46

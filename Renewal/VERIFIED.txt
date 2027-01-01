@@ -1,0 +1,210 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Python 3.12.16
+Two integer/rational checks, 0 bytes different
+256 inverse pairs, 2048 accepted paths, loop fixed counts 6/6 then 6/12, cycle gap 5
+compatible tables for 2 and 3 symbols: 0 and 6
+Entropy-current passed, q=2 free J=0/17, q=2 pinned J=11/9, q=3 free J=0/61, q=3 pinned J=52/29
+68229 increasing-event comparisons, two-edge covariance -2/49
+Toggle 2x3 grid, 10 cuts, 320 orders, 310 require repeats, 310 paired walks
+Toggle 3x3 grid, 20 cuts, 8790 reachable states, 21504 orders
+License 18 central trades, 169 scan pairs each, 4/648 complete offers, radii 0-9
+Cuts one-hot signatures through 7! assignments, masked paths through 5 recruits
+80 exact rational networks, 800 horizons, 4 hidden offset laws, 3 sharp examples
+64 observed films, exact reversal odds after summing out the cells
+All 64 windows satisfy the stock identity
+Three-edge model, pivot rates at u=2 and v=0,-1,-2: 4/135, 0, -12/1045
+N=3, 20 histograms, fresh:spent=1:1, J=0.000000000, eta=0.000000000
+N=3, 20 histograms, fresh:spent=9:1, J=0.000000000, eta=0.000000000
+N=4, 35 histograms, fresh:spent=1:1, J=0.000000000, eta=0.000000000
+N=4, 35 histograms, fresh:spent=9:1, J=0.008440333, eta=0.004262686
+N=5, 56 histograms, fresh:spent=1:1, J=0.000000000, eta=0.000000000
+N=5, 56 histograms, fresh:spent=9:1, J=0.017361564, eta=0.008680782
+N=6, 84 histograms, fresh:spent=1:1, J=0.000000000, eta=0.000000000
+N=6, 84 histograms, fresh:spent=9:1, J=0.024717354, eta=0.012358677
+Checked Absence.lean
+Checked Archive_Geometry.lean
+Checked Burst_Current.lean
+Checked ContactHistory.lean
+Checked Cursorless.lean
+Checked Echo_Service.lean
+Checked Joint_Repair.lean
+Checked Last_Repair.lean
+Checked Live_Answer.lean
+Checked Moving_Cut.lean
+Checked Record_Return.lean
+Checked Relay.lean
+Checked Renewal.lean
+Checked RepairOrder.lean
+Checked Repair_Current.lean
+Checked SecondObserver.lean
+Checked Shared_Time.lean
+Checked Spatial_Repair.lean
+Checked Successor_Relay.lean
+Checked Encounters.lean
+Checked Verdict.lean
+Checked GrowingPath.lean
+Checked JobLoops.lean
+Checked RepairDirection.lean
+Checked RepairCapacity.lean
+Checked FourFunctions.lean
+Checked HistoryCount.lean
+Checked ServiceComparison.lean
+Checked DirectedCurrent.lean
+Checked Components.lean
+Checked Chronology.lean
+Checked Clock.lean
+Checked Relays.lean
+Checked SharedBudgets.lean
+Checked SharedSeam.lean
+Checked CutRecovery.lean
+Checked CutBudget.lean
+Checked Toggle.lean
+Checked License.lean
+Checked Flux.lean
+Checked Lifetime.lean
+Checked Timing.lean
+Checked Parity.lean
+Checked ReturnCurrent.lean
+Checked Transfer.lean
+Checked Extremes.lean
+Checked Fanout.lean
+Checked Collision.lean
+Checked RenewalLaw.lean
+Checked HiddenCurrent.lean
+Checked SteadyWork.lean
+Checked WorkRate.lean
+Checked Recharge.lean
+Checked BankBound.lean
+Checked BankMean.lean
+Checked Film.lean
+Checked FilmBudget.lean
+Checked FilmSeed.lean
+Checked FilmSharp.lean
+Checked Traffic.lean
+Checked TrafficOverlap.lean
+Checked TrafficRenewal.lean
+Checked TrafficPath.lean
+Checked Cycle.lean
+Checked Turnover.lean
+Checked LivingRing.lean
+Checked LivingCost.lean
+Checked LivingDriver.lean
+Checked LivingGate.lean
+Checked BankCycle.lean
+Checked FourWitness.lean
+Checked FilmOdds.lean
+Checked CurrentDrive.lean
+Checked Mobility.lean
+Checked VisibleTally.lean
+Checked LoopForce.lean
+Checked PassiveReader.lean
+Checked PairParity.lean
+Checked TimedRenewal.lean
+Checked HitBudget.lean
+Checked RelativePhase.lean
+Checked PortCycle.lean
+Checked ThreeReader.lean
+Checked ThroughReader.lean
+Checked ReaderTrade.lean
+Checked BlockReader.lean
+Checked RankCut.lean
+Checked RankMass.lean
+Checked RankDecision.lean
+Checked ReadDeadline.lean
+Checked CommonReader.lean
+Checked PendingSign.lean
+Checked OddPending.lean
+Checked EndpointCost.lean
+Checked RankRisk.lean
+Checked ServiceClock.lean
+Checked Inventory.lean
+Checked PendingGap.lean
+Checked ContactMode.lean
+Checked ContactLoss.lean
+Checked LegacyMode.lean
+Checked LegacyOpening.lean
+Checked MatchingGap.lean
+Checked OrbitSign.lean
+Checked ArcCount.lean
+Checked ArcOptimal.lean
+Checked ActionCost.lean
+Checked TurnWait.lean
+Checked TurnCost.lean
+Checked TurnThreshold.lean
+Checked Roots.lean
+Checked MistakeRoots.lean
+Checked EffectPower.lean
+Checked Fifteen.lean
+Checked Comparison.lean
+Checked ProbeBudget.lean
+Checked ProbeSharp.lean
+Checked ActiveProbe.lean
+Checked FourReadings.lean
+Checked OneContact.lean
+Checked PopulationRead.lean
+Checked SharedTurn.lean
+Checked RestartDial.lean
+Checked RestartPrice.lean
+Checked RestartRoute.lean
+Checked RoomCut.lean
+Checked RoomShape.lean
+Checked RoomPeriods.lean
+Checked ArrowCurrent.lean
+Checked ArrowSector.lean
+Checked ArrowEnergy.lean
+Checked ArrowStrict.lean
+Checked ArrowSharp.lean
+Checked VacancyBoard.lean
+Checked VacancyOrbit.lean
+Checked VacancySheet.lean
+Checked ConeSelect.lean
+Checked ConeAlgebra.lean
+Checked ConeSymbol.lean
+Checked ConeDelivery.lean
+Checked Staggered.lean
+Checked BackAction.lean
+Checked ReceiverPhase.lean
+Checked MarkCost.lean
+Checked RenewalWindow.lean
+Checked BoxPacket.lean
+Checked PacketMass.lean
+Checked PacketBudget.lean
+Checked RenewalAudit.lean
+Checked TurnoverBit.lean
+Checked LocalWitness.lean
+Checked CompletionGate.lean
+Checked FinalChain.lean
+Checked SharedReaders.lean
+Checked SharedEvidence.lean
+Checked SharedRepair.lean
+Checked SharedDate.lean
+Checked SharedStreams.lean
+Checked SharedTrial.lean
+Checked SharedCycle.lean
+Checked Encounter.lean
+Checked EncounterProgress.lean
+Checked EncounterRadius.lean
+Checked BlockedFile.lean
+Checked WaitingRank.lean
+Checked WaitingBlocks.lean
+Checked WaitingService.lean
+Checked R67Orbit.lean
+Checked R67Witness.lean
+Checked R67Cone.lean
+Checked R67Continuation.lean
+Checked R67Use.lean
+Checked R67Chain.lean
+Checked MatchingBridge.lean
+Checked SafeStrip.lean
+Checked PastCarry.lean
+Checked DenseForce.lean
+Checked WorkService.lean
+Checked UniformService.lean
+Checked ContinuationBound.lean
+Checked WitnessBit.lean
+Checked Headline.lean
+Auditing transitive dependencies
+Replaying in a fresh kernel environment
+2709 named proofs · REPLAY 7561 theorem declarations in 182 modules
+Transitive dependencies ['Classical.choice', 'Quot.sound', 'propext']
+PASS

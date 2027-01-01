@@ -1,0 +1,763 @@
+When Different Worlds Work Together
+Common World · MXXI–MXL   /   Research draft
+Source paper   When_Different_Worlds_Work_Together.pdf
+
+§ 1   MXXI / SYNTHESIS   /   Can two histories work together?
+
+Two groups have protected the same kinds of decisions through different histories. Each can use its own records. A handoff looks perfect. Then the recipient changes the wrong customer's record.
+
+There is an exact sense in which that mistake already is the instruction for repairing the handoff. A reversible encounter can act on it before either participant has learned the other's history. The work used to test the transfer is undone. Whatever value the borrowed bit held at the start returns at the end.
+
+A correct handoff costs one context-dependent bit of action. A complete description of the relative convention takes eight bits. An exact monitor of what the evidence so far settles can take twenty-three bits. These are three different tasks.
+
+The distinction matters in a moving population. We find an exact threshold for learning a large system from failed comparisons alone. We also find a regime in which every handoff is correct and a disturbance spreads at a fixed speed, yet the very record that started it falls arbitrarily far behind.
+
+The strongest conclusion
+
+In the single-file model the collective response itself sets the scale for the motion of a retained record. We can eliminate elapsed time and interaction strength from the answer. The result explains why tracking a wave can overstate the reach of an observer. Pages 36–40 derive the more general law directly from order and recover the missing term for a common flow.
+
+§ 2   MXXI / GUIDE   /   Four questions, four tests
+
+Pages | What must come back intact?
+
+3–10 | A live job, its possible next uses and the old customers. Two actual repairs and a stronger transfer of four native letters.
+
+11–19 | Enough evidence to reject a wrong explanation. Two operators without names, then many groups with matched contacts.
+
+20–22 | The information formerly carried by incompatible histories. A sharp count of how much room permanent agreement consumes.
+
+23–35 | Motion of the decisions and of a particular ordered record. Exact cancellation of dynamic local changes, a loop obstruction and a density crossover.
+
+36–40 | An order argument that removes the hopping law. Why an undetected common flow changes the answer.
+
+41–43 | How the tests fit, where their assumptions differ and how to falsify a proposed common law.
+
+What is inherited
+
+The starting point is the response law from What a Missed Encounter Costs and the elementary success--failure exchange from The Reach of One Choice. We state the needed operations again. Independent calculations by Kin, Dating and Confluence accompany the proofs.
+
+The transfer circuit, passive learning model, population experiment and coherent chain have different access assumptions. We give an exact way to compose a transfer with a chain step. A chain of these steps need not generate the diversity of comparisons assumed in the statistical experiment.
+
+§ 3   MXXII / THE OLD DUTY   /   What an encounter already decides
+
+A success carries a trit $h$, a failure a trit $p$. The shared bit determines a sign $e=\pm1$. On trading places, the success takes $h+ep$, the failure keeps $p$ and the sign flips. The old response is
+
+    q=h-ep=e(c-p)\pmod 3,\qquad c=eh .
+
+Zero leaves the work bits alone. Positive changes the bit at the edited record. Negative changes the bit at the partner. The three possible requests recover $c$ from the idle case and $e$ from either active target. Permission alone loses the sign.
+
+The old packet carries a letter $j$ modulo twelve. It equals $c$ modulo three and $\ind_{e=-1}+2B$ modulo four. Here $B$ is the parity of the work bits in the alternating set hit by negative edits. At success slot $k$ the parity of this set's indices is $k+\ind_{e=-1}$ modulo two. It stays fixed in a crossing. Thus $B$ toggles precisely when the negative request $\nu=c+e$ arrives.
+
+Let $k_p$ be $9,5,1$ for $p=0,1,2$, respectively. Checking the residues modulo three and four gives
+
+    j'=k_p-j+6\ind_{\nu=p}\pmod {12},\qquad \nu'=-\nu-p\pmod3 .
+
+The six visible letters $j\bmod6$ encode the whole response table. The other bit records which lift of that table the work has produced.
+
+§ 4   MXXII / CARRIED CONVENTIONS   /   One invisible bit per job
+
+A port has an even binary function $a$ on three requests, with entries $(u,v,u⊕ v)$. In the earlier packet realization two occupied work degrees of freedom carry it. Write $\pi_p(t)=-t-p$. The update
+
+    a'(t)=a(\pi_p t)⊕\ind_{t\ne p},\qquad \widehat j=j+6a(\nu)
+
+gives $\widehat j'=k_p+6-\widehat j$ modulo twelve. Indeed the two indicator terms in the corrected update sum to one. Both the raw move and chart update are involutions.
+
+A job uses four such ports. For $L=\{x\in\Z^4:\sum x_i\text{ even}\}$ put $H=L/6L$. A class is a visible tuple $v=x\bmod6$ of even total and one winding bit $w=\sum_i\lfloor x_i/6\rfloor\bmod2$. There are $648\cdot2=1296$ classes. The two lifts of $v$ differ by $\eta=6e_0$ for the first coordinate vector $e_0$. Any other coordinate works equally well.
+
+The whole chart $a$ consists of four port functions. For the vector of negative requests $\nu_i=v_i+(-1)^{v_i}\bmod3$, put
+
+    \ell_\nu(a)=\bigoplus_i a_i(\nu_i),\qquad C_a x=x+\eta \ell_\nu(a).
+
+Because the visible letters stay fixed, $C_aC_b=C_{a+b}$ with binary addition of charts. Each chart is its own decoding map.
+
+§ 5   MXXIII / UNIQUENESS   /   The only handoff that survives use
+
+At a joint call the inherited operation in corrected coordinates is
+
+    2U=\begin{pmatrix}1&-1&1&1\\1&1&-1&1\\1&1&1&-1\1&1&1&1\end{pmatrix}, \qquad F_a=C_a U C_a .
+
+The columns of $2U$ are orthogonal of length two. Even input sum gives integer outputs, and $U$ and its transpose preserve the sum. Both descend to $H$. The square exchanges the first pair with the second. Crucially, $U\eta$ has visible tuple $(3,3,3,3)$.
+
+Theorem 1
+
+With ports and request meanings matched, preserving today's full response and the response after one joint call forces the following transfer from $a$ to $b$ on $H$.
+
+    \boxed{T_{ab}=C_b C_a,\qquad F_b T_{ab}=T_{ab}F_a.}
+
+Today's response fixes $v$. Of its two lifts just one gives the intended next sign, even at a single port. Decoding and encoding gives that lift, proving existence and uniqueness. The displayed identity follows by cancellation. The same argument with the affine update on page 4 applies to specified paired ordinary requests when both charts follow those requests.
+
+Thus $T_{bc}T_{ab}=T_{ac}$. A chain of matched transfers, of any length, adds no error. A different choice of future requests in the two histories would be a different test.
+
+§ 6   MXXIII / A WITNESS   /   The next decision goes backwards
+
+Give the first owner chart zero and the second owner the mask $(0,1,1)$ at port zero and zero elsewhere. Hand over four raw zeros and winding zero. Each current negative request is $1$. All four present response tables coincide.
+
+At home the turn does nothing. At the destination the input is first corrected by $\eta$. After the turn the visible output is four threes. The following table describes any one of its ports.
+
+Next request | 0 | 1 | 2
+
+Home turn | idle | partner | edited record
+
+Literal transfer | idle | edited record | partner
+
+Translated transfer | idle | partner | edited record
+
+Add six to one input letter on transfer. The destination now decodes four zeros. No current response changed and every next decision is correct.
+
+In general the error is $\sigma=\ell_\nu(a+b)$. When $\sigma=1$, all four turned signs flip, every active target reverses and every permission stays the same.
+
+Permission is blind even through longer common sequences of ordinary and joint calls. Modulo three the ordinary rule uses only $c,p$, and the joint rule uses $U$ with two inverted modulo three. The hidden winding contributes nothing there. The distinction between a work target and permission will matter in every test below.
+
+§ 7   MXXIV / KIN   /   Let the old front do the comparison
+
+Arrange eight blocks of ten occupied packets on a ring. In each block use success offsets from the middle
+
+    (0,1,1,w,2,1,0,0,0,0),\qquad w=1\text{ or }2.
+
+Each owner takes four variable ports. The old front just to the left of $w$ moves exactly when $w=2$. A move flips a particular shared bit $s$. The next offer undoes it. Because each packet has four failures, all entrances have the same polarity. The first turned sign therefore determines approval with the same convention on both sides.
+
+Borrow an occupied bit $b$. Twice in succession add $s$ into $b$ modulo two and offer the old front. The two readings cancel unless the front moved. Test after the home turn, undo the turn, swap the raw jobs, test at the other owner and restore everything except $b$. This gives
+
+    D:(x,b)\longmapsto(x,b⊕\sigma(x)).
+
+Let $A$ add $b\eta$ to $x$. Apply $D,A,D,A$ in that order. The error bit stays invariant under $A$, so the second $D$ restores $b$. The two edits sum to $\eta\sigma(x)$.
+
+The old front has supplied both the comparison and the control for its own correction. This uses a shared entrance convention. Two separate rings of unknown relative polarity could add a spurious bit.
+
+§ 8   MXXIV / INDEPENDENT CHECK   /   What if the old front is unavailable?
+
+Instead borrow two occupied work bits and two distinct failure trits $p_0,p_1$. After each owner's turn, temporarily bring the same trit beside the success at port zero. Tap the negative work target into its borrowed bit before and after the actual crossing. Undo the crossing, restore the trit and undo the turn. Compare the two owners by using the same bit on both sides, as on page 7.
+
+The net toggle for challenge $i$ is
+
+    d_i=\sigma \ind_{c^*\ne p_i},
+
+where $c^*$ is the turned trit residue, common to both owners. Both toggles survive an input shift by $\eta$. At most one challenge idles. Consequently $\sigma=d_0\lor d_1$. The three possible nonzero vectors $01,10,11$ show why a fixed linear combination cannot always work.
+
+An OR with no empty bit
+
+At four successive corners let $b,c$ denote the current borrowed bits. Add $\eta$ times the indicated binary expression, then toggle the indicated bit by the corresponding comparison.
+
+Corner | 0 | 1 | 2 | 3
+
+Control | $bc+b$ | $bc+b+c$ | $bc+c$ | $bc$
+
+Toggle | $b$ by $d_0$ | $c$ by $d_1$ | $b$ by $d_0$ | $c$ by $d_1$
+
+The four products sum to $d_0d_1$. The remaining terms sum to $d_0+d_1$. Both bits return exactly.
+
+§ 9   MXXV / PHYSICAL TEST   /   What was borrowed and returned
+
+The second circuit runs on sixty five-position packets. Each owner selects four separated movable boundaries in a bounded window. Two inner bits outside both windows supply the scratch space. Two existing failures supply the trials. Equal trits leave this offer inactive. Each total transfer translates both jobs and then exchanges them.
+
+At each completed transaction we check the decoded customer inputs, four original crossing verdicts per packet, reference syndromes, outer witnesses, charts and borrowed bits. Repeating the transaction must restore the entire physical state. The tests use random occupied preparations and specified motifs.
+
+| Front | Signed work
+
+Prepared rings | 72 | 128
+
+Eligible rings | 72 | 85
+
+Jobs exchanged | 144 | 170
+
+Would fail literal transfer | 68 | 89
+
+Still wrong after repair | 0 | 0
+
+Failed full reversals | 0 | 0
+
+The front circuit restored 32 missed approvals, including 22 active work edits, and prevented 36 false approvals. The separate algebraic check covered all $1296\cdot256^2$ ordered chart and job combinations and $7{,}962{,}624$ choices in the two-bit identity.
+
+The coupled tests, temporary access, syndrome compensation and order of operations are supplied. Old verdicts may be disturbed inside a transaction. The guarantee is at completed cuts. A scheduler that interrupts halfway would need its own protection.
+
+§ 10   MXXV / A STRONGER DUTY   /   Transfer all four native letters
+
+The class $H$ forgets three individual high bits. A handoff that must preserve each corrected native letter has a stronger obligation. Mixed turns can meet it.
+
+Choose any two positions $i,j$ from each job, in the same order. Offer the inherited corrected turn twice on those four letters, using its even-total guard. When eligible, two turns exchange the corrected pairs exactly. This uses the native realization whose square is pair exchange, verified on all $10{,}368$ eligible native tuples in closure.py.
+
+Color each position by the parity of $x_i+y_i$ for the two raw jobs. A pair acts exactly when its colors agree. Its action preserves both colors. Both color classes have even size, since each initial job has even total.
+
+Offer all six pairs once in any order. A position in a class of size two or four is exchanged once or three times. Every position therefore crosses, with the correct encoding.
+
+The completed pair operations commute. Six is minimal for a fixed list of this form. Any selected pair can be a color class of size two, so it must occur oddly. A random stream can undo an earlier transfer. Nothing marks the first moment of simultaneous completion.
+
+In the 144 front trials both solutions agreed on the class, but 129 native tuples differed between methods. This is a measurable cost of choosing which distinctions the customer can demand later.
+
+§ 11   MXXVI / DATING   /   Learn while the work continues
+
+Suppose two operators share one quartet. Their private masks follow every ordinary trade together. At a joint call, one operator runs its own turn and leaves both masks in place. The job continues from that output. There is no second copy on which to repeat an experiment.
+
+Write $T_i$ for the inverse of the ordinary request permutations since the start at port $i$. Each ordinary update adds the same inhomogeneous term to both masks. Their difference on the current request is the original difference $\delta_i$ on $T_i\nu_i$.
+
+One equation from a failed prediction
+
+Two consecutive ordinary requests at a port, with no joint call in between, obey
+
+    q'-q=e(p'-p)\pmod3 .
+
+For distinct requests they determine the earlier sign and $c=p+eq$. Such pairs at all four ports recover a visible input. Try its two windings at the next joint call. A subsequent active old target resolves the ambiguity because their signs are opposite. Ordinary trades preserve that opposition.
+
+Propagate the resolved corrected winding to the following call by page 4. If the operator stays, this predicts its winding. At a switch the discrepancy is exactly
+
+    \ell_{(T_i\nu_i)_i}(\delta).
+
+The first active target after that call settles the discrepancy. The operator names, raw winding and chart contents need never be read to recognize a failed prediction. Recognizable calls, persistent ports and signed work receipts are required.
+
+§ 12   MXXVI / TRAFFIC   /   When do new questions appear?
+
+Ordinary moves alone carry the request label and its chart by the same permutation. More of the same work can keep asking exactly the same question. The joint calls break that lock.
+
+Put $Y=e_0e_2=e_1e_3$. The equalities follow from even total. A turn preserves $Y$ by exchanging the two opposed differences up to sign. A crossing of one port in each opposed pair reverses $Y$.
+
+Start with signs $e_i^0$. Let $s_i$ count ordinary sign changes multiplicatively, $z_i=e_i^0T_i(\nu_i)$ modulo three, and $\chi_i=e_i^0s_i e_i$. Ordinary moves leave $z_i$ fixed. Write $e,f$ for the signs before and after a turn and $d=(U-I)c$. Substitution for $i=0,1$ gives
+
+    \Delta z_i=\chi_i(e_i d_i+e_if_i-1),\qquad \Delta z_{i+2}=\chi_i(-Y e_i d_i+e_if_i-1).
+
+The two $d_i$ are an invertible linear transform of $c_0-c_2,c_1-c_3$. Independent uniform last challenges on a crossing pair make them uniform. The signs are fixed conditional on earlier data and the contact choices, since corrected ordinary motion is $3-x$ modulo four.
+
+At $Y=+1$ this refreshes both differences of opposed $z$ values. At $Y=-1$ it preserves the differences and refreshes the sums. In that order the two calls give a uniform question among all 81. If $Y$ is always negative, two fixed differences restrict the question rank to at most four. See Dating for the full calculation.
+
+§ 13   MXXVII / NO OPERATOR NAMES   /   Failures can name a difference
+
+If the previous operator would have predicted the wrong answer, there was a switch. Keep only such equations, with right side one. Let $D$ be the true nonzero difference and $E$ the error in any alternative. For uniform questions $R$, put $k(F)$ equal to the number of nonzero port masks and $m(F)=(-1/3)^{k(F)}$. Each nonzero mask is one on two of three inputs. Independence gives
+
+    \mathbb{P}(RD=RE=1) =\frac{1-m(D)-m(E)+m(D+E)}4\ \ge\ \frac19.
+
+Here each nonzero argument has mean sign between $-1/3$ and $1/9$. The bound is sharp. Every false alternative can therefore be excluded by a failure.
+
+Take independent positive geometric ordinary segment lengths of mean ten, uniform pairs and trits, and independent fair operator choices. A bounded sequence of segments can realize the two refreshes, supply the distinct receipts and give a switch. Its chance is bounded below uniformly over entering states. Dating gives the event construction. Repetition eliminates every wrong alternative almost surely for $D\ne0$.
+
+Exact equality has no finite unmarked certificate. If no error has occurred, every finite history compatible with equality can be reproduced by using only one operator and leaving a different second chart unseen.
+
+The 255 nonzero differences each passed a separate simulated trajectory, requiring 28 to 212 calls, with median 93. This is an observability result. It supplies the finite inference logic.
+
+§ 14   MXXVII / THE COST OF KNOWING   /   Eight settled bits, twenty-three in flight
+
+At the interface of resolved equations, ask an observer to say whether any proposed row has a known zero, a known one or an unsettled answer. Here marked switches can supply both zeros and ones.
+
+The sufficient state is the span $W$ of received rows together with the linear functional of their answers. It is also necessary. If spans differ, some legal generator of one lies outside the other. If the functionals differ on a common span, some legal generator witnesses that difference. Each functional extends to a full assignment.
+
+Dimension | 0 | 1 | 2 | 3 | 4
+
+Reachable spans | 1 | 81 | 2,808 | 38,610 | 143,622
+
+Dimension | 5 | 6 | 7 | 8 |
+
+Reachable spans | 93,231 | 10,737 | 255 | 1 |
+
+Count each dimension $d$ with weight $2^d$. This gives exactly $6{,}321{,}683$ states, hence 23 binary digits with unrestricted finite logic. The counter in Dating enumerates all subspaces, keeping those generated by the legal rows they contain.
+
+For independent uniform resolved rows the mean to full rank is $9.83874016$. After twelve rows the chance of incompleteness is $0.08327$. On the correlated passive stream with marked operators, 100 runs averaged 46.25 joint calls. Many calls resolve nothing.
+
+This state count excludes the receipt extractor, port permutations, initialized uncertainty and any record of information discarded during inference.
+
+§ 15   MXXVIII / CONFLUENCE   /   When do the pieces fit?
+
+Let $n$ groups have fixed eight-bit charts $g_u$ in consistently matched coordinates. At a comparison of groups $u,v$, an identified question $R$ yields $b=R(g_u+g_v)$. Form a binary row with $R$ at both endpoints and zeros elsewhere. Stack these rows as $A$.
+
+Theorem 2
+
+For honest data the actual receipts force every relative chart if and only if $\operatorname{rank} A=8(n-1)$. Constant chart fields always lie in the kernel. At full relative rank these exhaust it. Conversely, a nonconstant null field changes some pair by a nonzero $h$. A uniform context detects this with probability $p(h)=(1-m(h))/2$.
+
+Changed ports | Differences | Detecting rows of 81
+
+1 | 12 | 54
+
+2 | 54 | 36
+
+3 | 108 | 42
+
+4 | 81 | 40
+
+A future decision is settled precisely when its row is in the observed span. One comparison per edge of a tree gives rank $n-1$, leaving $7(n-1)$ unresolved relative bits. At the opposite extreme, all questions on all pairs give a receipt code of minimum distance $36(n-1)$. At least $n-1$ pairs differ under a nonconstant shift. Changing one group at two ports attains both minima.
+
+The endpoints here are identifiable at each overlap. The preceding two-operator anonymity result does not give an anonymous network decoder.
+
+§ 16   MXXVIII / A FOUR-GROUP TEST   /   Every separate route can pass
+
+Take four groups. Give their three perfect matchings the respective contexts $0000$, $1111$ and $2222$. Each question appears on two disjoint edges. None forms a loop alone.
+
+At each vertex the three rows sum to zero because every port mask has even parity. A nonempty zero sum there requires all three edges. Connectivity now gives exactly one relation among the six rows. Any five receipts fit. Flipping one answer in a consistent set of six makes the whole history impossible.
+
+In general $Ad=b$ has a solution precisely when every selection with zero incident row sum at each group has even total outcome. This is the left kernel test. Impossible data diagnose changed charts, records or matching.
+
+If labels themselves move by affine maps along edges, a consistent assignment exists exactly when all loops at one base have a common fixed value. Transport it along any path to prove sufficiency. Preserving every possible base value requires identity around every loop.
+
+§ 17   MXXIX / TWO LEARNING THRESHOLDS   /   What does silence cost?
+
+Choose $M$ independent uniform unordered pairs of distinct groups, each with an independent uniform question among the 81. Count attempted comparisons. Define
+
+    D=8(n-1)-\operatorname{rank} A_{\rm retained}.
+
+For the second protocol draw the private charts independently and uniformly once, and keep them fixed. Use natural logarithms.
+
+Theorem 3
+
+For fixed real $c$, rounding the following counts down gives the same limiting uncertainty.
+
+    \begin{array}{ll} \text{Keep every answer} & M=\tfrac98 n(\log n+c),\\[2pt] \text{Keep only disagreements} & M=\tfrac94 n(\log n+c). \end{array}
+
+    \boxed{D\ \Longrightarrow\ {\rm Poisson}(54e^{-c}), \mathbb{P}(D=0)\to \exp(-54e^{-c}).}
+
+The factor 54 counts two-port discrepancies, the hardest failures to expose. The factor two in traffic requires proof. Retained questions are biased toward the disagreements they detect. Simply thinning all observations independently would skip that dependence.
+
+This is uniqueness from the equations that remain. If the number and pattern of silent trials are public, their likelihood may also alter posterior odds. The threshold counts logical certificates. It does not price storage, routing, elimination time or the generation of uniform contexts. In particular, the busy restricted history on page 12 need never enter this regime.
+
+§ 18   MXXIX / PROOF I   /   Why large hidden differences disappear
+
+A candidate error field $h$ survives if every retained row annihilates it. Subtract its modal value, leaving $s$ nonzero sites, $1\le s\le255n/256$. Set $p_*=4/9$ and $q_*=p_*$ for all answers, $q_*=p_*/2$ for failures alone. In both cases $M\sim n\log n/(2q_*)$.
+
+For failures condition on a true field with each label frequency within $n^{-1/3}$ of $1/256$. This holds with probability tending to one by a variance bound and a finite union. Against a uniform partner, a changed site with value $h_i$ is exposed with probability
+
+    \mathbb{P}(Rh_i=1,\ R(g_i+g_j)=1)=p(h_i)/2+O(n^{-1/3}).
+
+For each fixed row half of all partner labels give one. Excluding the other changed sites costs $O(s/n)$. For the first protocol drop the second test and the factor two. Thus the expected number of surviving fields at size $s$ is at most
+
+    {n\choose s}255^s \exp\{-s(\log n+c)[1-O(n^{-1/3}+s/n)]\}.
+
+For $s\le n^{1/3}$ this is at most $(C/s)^s$. From $n^{1/3}$ to $\epsilon n$ take $\epsilon$ sufficiently small that the exponent coefficient exceeds $5/6$. Since $\log(en/s)\le1+\frac23\log n$, this range vanishes in sum.
+
+For $s\ge\epsilon n$ at least $ns/2$ unordered pairs have distinct errors by the modal count. For failures alone, at most $s(n/256+O(n^{2/3}))$ of these have equal true charts. On each remaining pair detection is at least $1/9$ by page 13. The resulting $\exp(-\Omega(n\log n))$ dominates $256^n$.
+
+§ 19   MXXIX / PROOF II   /   Why the last errors are isolated
+
+For any fixed small support, conditional on survival the probability of even one attempted internal edge is $O_s(\log n/n)$. Each independent draw avoids rejection with probability $1-O_s(1/n)$. Multiply by the bounded expected number of survivors of each fixed size and use the tight tail from page 18. With probability tending to one every surviving error is a sum of individually invisible changes.
+
+At one site a hardest change survives with probability $n^{-1}e^{-c}(1+o(1))$ by the single-site calculation. Easier changes have expected total tending to zero. For two distinct nonzero changes $h,h'$ at the same site, the chance the question sees either is
+
+    \tfrac12\big(p(h)+p(h')+p(h+h')\big)\ge\tfrac32p_*.
+
+Failure retention halves this up to the uniform balance error. The total chance of such double survivors vanishes.
+
+For $j$ specified hardest changes on distinct sites the per-draw rejection rate is $2jq_*/n+O_j(n^{-4/3}+n^{-2})$. Their survival probability is $n^{-j}e^{-jc}(1+o(1))$. There are $(n)_j54^j$ ordered choices. Repeated sites cost an extra half power of $n$ by the double test. Thus all falling factorial moments tend to those of the asserted Poisson count. The isolated vectors are independent modulo constants whenever some site is untouched, which holds with high probability.
+
+Only a tight number of sites remain ambiguous. A new random pair almost surely misses them in the limit, even when complete certainty has a small limiting probability.
+
+§ 20   MXXX / ACTING ON THE RESULT   /   Who chooses the common chart?
+
+With full relative rank, solve $Ad=b$. For odd $n$ exactly one solution has $\sum d_u=0$ in binary arithmetic. Every solution differs by a constant field and that shift changes the sum by exactly itself. The final common chart is $\sum g_u$. No one needs to announce its absolute value.
+
+For even $n$, take two equal halves differing by a fixed nonzero chart and symmetric complete comparisons. Interchanging halves preserves the transcript. An equivariant deterministic correction from those data would assign equal corrections across paired sites. That cannot remove the difference. A selected event or an asymmetric role can resolve the choice.
+
+What performs the edit?
+
+Apply four old requests at a port, paired with zeros at any other port. Direct substitution on page 4 gives the table.
+
+Requests | 0000 | 0102 | 0121 | 0201
+
+Change to $(u,v)$ | 00 | 11 | 01 | 10
+
+Each word restores the corrected native letter. The other port returns exactly. Four such words suffice for one whole group. The Confluence replay obtained a rank-64 basis from 300 trials among nine groups, performed the corrections and checked the old diagrams.
+
+The ability to supply those requests on the chosen ports is essential. Preserving earlier raw presentations also requires keeping their offsets recoverable. A solution on paper has yet to pay for both access and storage.
+
+§ 21   MXXX / CONSERVATION   /   The cost of erasing a disagreement
+
+Fix all independently owed work in decoded coordinates. Allow every chart independently. Permanent equality at a specified cut leaves $2^8$ possibilities for $n$ former charts, compared with $2^{8n}$ before. If the remaining material admits $S$ initial and $T$ final states with these duties held fixed, an injective conversion requires
+
+    2^{8n} S\le 2^8 T,\qquad \log_2(T/S)\ge k=8(n-1).
+
+For uniform inputs the success fraction is at most $\min(1,2^{-k}T/S)$. A fully occupied independent scratch register multiplies both counts by the same factor. It supplies no net room. The quantum version follows by dimensions for an isometry on the full protected subspace.
+
+The count is sharp with available room. Store one chart and the $n-1$ differences to it by an invertible binary change of variables. Exchange the differences with $k$ initially fixed bits, leaving zeros in the difference registers. Decode the jobs in their new common convention. An inverse can restore everything. Selection of the reference is a convenience for this capacity proof.
+
+A reversible system can act correctly at every matched handoff with no permanent equality at all. It cannot compress independent conventions into one while leaving nowhere for their differences to go.
+
+A first hitting time can bias the observed state. Implementing a stop, recording it and preventing subsequent reversals costs something outside the fixed-cut count.
+
+§ 22   MXXXI / SHARED PAST   /   How much room is in old correlations?
+
+Suppose the additional material consists of $m$ independent pairs $(A_i,A_i⊕ E_i)$. The first bits are fair, and the independent errors have probability $\epsilon<1/2$. Both members are individually fair. The old pair values must be recoverable on reversal, with no requirement of unchanged local presentation.
+
+At fixed work and uniform independent charts, equality can hold for a fraction $2^{-k}$ of the complete state space. A permutation can assign that many highest-probability inputs to the agreeing subspace and complete the mapping arbitrarily. Layer $j$ of error weight contains $2^m{m\choose j}$ pair states in decreasing order of probability per state.
+
+Fill $2^{2m-k}$ pair slots from low weight upward, allowing a fractional layer because each state occurs with $2^{8n}$ chart choices. If the last layer is $j$ and its filled fraction is $f$, the optimum is
+
+    \mathbb{P}(Z<j)+f\mathbb{P}(Z=j),\qquad Z\sim{\rm Binomial}(m,\epsilon).
+
+For $k=48$ and $\epsilon=1/5$, it is $0.19347$ at 128 pairs, $0.53084$ at 160 and $0.99118$ at 256. At fixed $k/m$ the transition is at $1-H_2(\epsilon)$ by concentration of the error weight and $\log_2{m\choose j}=mH_2(j/m)+O(\log m)$.
+
+This bridges to Where New Room Comes From at the level of capacity. The optimizing permutation is global. Local generation, reuse and replenishment of these correlations do not follow from counting.
+
+§ 23   MXXXII / COMPOSITION   /   Put a job on a moving record
+
+Return to a single file of successes and failures. The old rule exchanges adjacent unlike statuses. Both kinds can carry occupied data. Give each position two local resources, a current convention and room for a job of class $H$. This enlarges the microscopic model. It lets us ask exactly what the transfer theorem contributes to motion.
+
+In a live exchange let $a,b$ be the incoming site charts, $a',b'$ the outgoing charts from a reversible local update. For raw jobs $x,y$ require their entire corrected contents to follow their respective records. The output must be
+
+    (x',y')=(C_{a'}C_b y,\ C_{b'}C_a x).
+
+The inverse uses the reversed update. Chart evolution can be caused by these same exchanges. For example, use a carried request $p$ unchanged by the exchange and apply the involution of page 4 to the two site masks at one port. Re-encode the jobs as displayed. This changes the physical conventions, with no prescription of how many differences to maintain.
+
+For unchanged charts the displayed map is the paired transfer of pages 7–9, provided that access is available. For changing charts one needs the additional conversion to the outgoing convention. A physical implementation may first transfer and then re-encode locally.
+
+This is an exact composition rule for the protected job. Whether the traffic itself moves well will turn out to depend on a separate property of the same encounters.
+
+§ 24   MXXXII / THE MICROSCOPIC TEST   /   Why the open line is special
+
+Freeze one shared bit of the earlier ring and suppress its exchange. This opens the line of statuses. In the old binary service, adjacent shared bits $s_{i-1},s_i$ and an occupied record $r_i$ give the protected answer $x_i$ and public response $v_i$ by
+
+    x_i=r_i⊕(s_{i-1}s_i),\qquad v_i=r_i⊕(s_{i-1}\lor s_i).
+
+Their disagreement is $s_{i-1}⊕ s_i$. Write $n_i=1$ for agreement. Flipping $s_i$ at unlike neighboring statuses swaps them. Adding the exterior bits to the two records restores $x$ exactly. The old ordered customer triples are decoded with the old public values and encoded with the new ones.
+
+Two disjoint live swaps commute even when separated by only two bond indices. The shared bits they read from each other are unchanged. Trit and work edits touch disjoint pairs. The physical customer updates can have overlapping support, but their common decoded input and final encoding are identical in either order. Repeating one swap reverses it.
+
+The conserved global parity restricts the finite cut ring to an even number of failures. The open-line sorting proof holds in each such sector. In the infinite-volume equilibrium calculations we take the ends away first. Conditioning a Bernoulli file on global parity does not change the limiting finite marginals for $0<\rho<1$.
+
+§ 25   MXXXIII / SORTING   /   Every route has the same action
+
+Theorem 4
+
+Consider an open binary file at fixed count. Every unlike exchange is available. Put an arbitrary unitary $W_{yx}$ on the internal registers for an edge $x\to y$ of the configuration graph. Assume reversal gives its adjoint and disjoint live swaps commute as maps including their state-dependent controls. Then there exist unitaries $V_x$ with
+
+    W_{yx}=V_y V_x^\dagger .
+
+No equality of internal data, chart density or prescribed encounter order is required.
+
+Proof
+
+Direct each sorting step from $01$ to $10$. The number of zero-before-one inversions decreases by one, so sorting ends at the unique word with all ones first. If two downward moves are possible, they cannot overlap. Each is still available after the other. Their two products agree.
+
+Induct on inversion count. All downward paths starting with a fixed move agree by induction. For any two possible first moves, complete their commuting square and sort from the common lower word. This proves that every downward path gives the same map $V_x^\dagger$ to the sorted registers. Adjoining the edge to such a path proves the claim for either orientation.
+
+The sorted word is a device in the proof. The population never has to reach it, locate its ends, know its count or execute a sorting algorithm.
+
+Even bad job translations can satisfy this theorem. It certifies path consistency. The target tests on pages 5–10 certify which records the transport actually preserves.
+
+§ 26   MXXXIII / OBSTRUCTION   /   Six ordinary crossings around a ring
+
+On three sites use integer bit masks with bit zero least significant, raw records $r=0$, shared mask $s=1$, zero customer triples, trits $(0,1,2)$ and work mask $b=0$. Apply the old unmodified crossing on edges $2,0,1,2,0,1$.
+
+Last edge | $r$ | $s$ | trits | $b$
+
+initial | 0 | 1 | 012 | 0
+
+2 | 1 | 5 | 210 | 4
+
+0 | 0 | 4 | 102 | 4
+
+1 | 4 | 6 | 120 | 0
+
+2 | 0 | 2 | 021 | 1
+
+0 | 2 | 3 | 201 | 1
+
+1 | 0 | 1 | 012 | 3
+
+The customer triples remain zero. The entire input comes back except for two work bits. Changing local coordinates only conjugates this loop action. It cannot turn it into the identity.
+
+A direct interference test
+
+On an isolated unit-weight square with reversible links, let $W$ be the ordered product around the square on a $d$-dimensional internal space. The normalized trace of the fourth power of adjacency at a vertex is
+
+    6+2\Re\tr(W)/d=8-\|I-W\|_{\rm HS}^2/d .
+
+Six of eight returning walks retrace edges. Two traverse the loop. Identity, a bit flip and minus identity give $8,6,4$. This is a comparison of amplitudes. It does not assume every microscopic ring reduces to a square.
+
+§ 27   MXXXIV / COHERENT MOTION   /   What changes the traffic?
+
+Give every live exchange on bond $i$ a real amplitude $g_i$, depending only on the bond, and add its reverse. Take no additional configuration-dependent diagonal interaction. This defines one time-independent Hermitian generator. In the direct sum of internal spaces, conjugating by $\bigoplus_x V_x$ gives
+
+    H_{\rm physical}= V (H_{\rm file}\otimes I)V^\dagger .
+
+For a definite initial file $x$ and arbitrary internal state the block of the propagator to $y$ is
+
+    [e^{-itH_{\rm file}}]_{yx} V_y V_x^\dagger .
+
+Every internal state, including one entangled with a spectator, gives the same file probabilities. This also applies to classical mixtures of initial files with different conditional internal states. Initial coherences between different files require transforming the state as well.
+
+On an open line $H_{\rm file}$ is the sum of the one-body hopping matrix $h$ acting on each factor of the ordered antisymmetric product. A hop onto an occupied site vanishes. A legal adjacent hop crosses no other occupied position and has positive ordering sign. Thus the transition amplitude between two ordered subsets is the determinant of the corresponding minor of $K=e^{-ith}$.
+
+Arbitrary changing conventions can accompany this traffic with no scattering. A missing bond, a rate depending on the internal state or an extra interaction is a different dynamical assumption. Correct transfer alone fixes none of them.
+
+§ 28   MXXXIV / THE COLLECTIVE ANSWER   /   One more success here
+
+Choose independent initial occupations with probability $0<\rho<1$, and read the occupations after evolution. This is a two-time experiment. The tag below is an order statistic of the two readings. We do not monitor intervening quantum paths.
+
+Write $\chi=\rho(1-\rho)$. Conditional on an initial subset, the final mean at $j$ is $\sum_i |K_{ji}|^2 n_i(0)$ by expansion of the exterior product. Averaging gives the normalized response
+
+    \R_{ji}=\frac{\operatorname{Cov}(n_j(t),n_i(0))}{\chi} =|K_{ji}|^2.
+
+The final unconditioned occupations are again independent Bernoulli because the initial law is constant in every number sector and the file propagator is unitary.
+
+For uniform amplitude $g$ on the infinite line, Fourier modes have energy $2g\cos k$. With $z=2|g|t$ the response at distance $r$ is
+
+    \R_r=J_r(z)^2,\qquad \sum_r r^2\R_r=z^2/2.
+
+The first equality uses the Fourier coefficients of the phase $\exp(-iz\cos k)$. The second is Parseval applied to its derivative. The collective root mean square radius grows linearly for every fixed nontrivial density.
+
+For later use, the distribution of $r/z$ tends to $\sin k$ for uniform $k$. Its characteristic function is the averaged product of phases shifted by $u/z$. The phase difference tends to $u\sin k$ up to sign. The second moment bounds the first-moment tails.
+
+§ 29   MXXXV / THE RECORD   /   Follow the same success
+
+Condition on an initial success at zero. In the outgoing ordered successes, locate the one of the same rank. Call its displacement $X$. All admissible adjacent exchanges preserve this rank. When the transfer on page 23 is implemented, this is the destination of the original corrected job. No tag is needed in the physical rule.
+
+Use finite open files first. For integers $b,m$ define
+
+    D_{b,m}=N_t(>m)-N_0(>b),\qquad Q=D_{0,0}.
+
+A successful origin ends to the right of $m$ precisely when $D_{0,m}\ge1$. Also $D_{-1,m}=D_{0,m}-n_0(0)$. The difference of their positive parts is exactly the indicator of that joint event. Hence
+
+    \rho \mathbb{P}(X>m)=\E(D_{0,m})_+-\E(D_{-1,m})_+ .
+
+Throughout, probabilities of $X$ use the conditioned law. Expectations on the right use the original equilibrium law.
+
+Under translation invariance let $d_m=\E(D_{0,m})_+$. The right side becomes $d_m-d_{m+1}$. With reflection symmetry, summing the tail on $m\ge0$ now gives
+
+    \boxed{\rho \E |X|=\E |Q|.}
+
+Here $\E Q=0$ and $d_m\to0$ by concentration of the occupied interval and integrability of the current. This identity already trades the travel of a particular job for the amount of collective work across a cut.
+
+§ 30   MXXXV / COUNTING CURRENT   /   An exact distribution from one-body motion
+
+Let $P$ project onto initial sites right of $b$ and $R=K^\dagger P_{>m}K$. Sum over all initial and final occupation sets with their determinant probabilities. Cauchy--Binet sums over final sets, and expansion into principal minors sums the initial sets. For nonzero $u$ this gives
+
+    \E u^{D_{b,m}}=\det[(1-\rho)I+\rho u^R u^{-P}].
+
+For $m\ge b$, take the squared singular values $p_j$ of $K_{>m,\le b}$. On each two-dimensional plane the projection pair has form
+
+    P=\begin{pmatrix}1&0\\0&0\end{pmatrix}, R=\begin{pmatrix}1-p&\sqrt{p(1-p)}\\\sqrt{p(1-p)}&p\end{pmatrix}.
+
+To obtain these planes diagonalize $(I-P)R(I-P)$ on $\ker P$. For each eigenvector with $0<p<1$, normalize its image under $PR$. The projection identity fixes the other entries. Pair opposing one-dimensional exceptional spaces at $p=1$. Common directions contribute one.
+
+Each plane contributes $1+\chi p_j(u+u^{-1}-2)$. The remaining $m-b$ excess initial directions give $1-\rho+\rho u^{-1}$ each. Thus $D_{b,m}$ has the law of independent three-valued increments with probabilities $\chi p_j$ for each sign, minus an independent binomial of size $m-b$ and parameter $\rho$.
+
+For bounded nearest-neighbor amplitudes the exponential series bounds fixed-time entries at distance $r$ by a factorial tail. The cut blocks converge in squared-sum norm, so the finite formulas pass to the infinite limit.
+
+§ 31   MXXXVI / THE SCALE   /   Eliminate the shared clock
+
+Use the infinite open line at fixed equilibrium density, with any bounded real static nearest-neighbor hopping amplitudes as on page 27. The measured collective response defines
+
+    \bb=\sum_{i\le0<j}\R_{ji}.
+
+By page 30, $\Var Q=2\chi\bb$. Along any sequence with $\bb\to\infty$ we have the following result.
+
+Theorem 5
+
+    \frac{X}{\sqrt{2(1-\rho)\bb/\rho}}\ \Longrightarrow\ {\cal N}(0,1),\qquad \E X^2\sim \frac{2(1-\rho)}{\rho}\bb .
+
+Equivalently, for a symmetric translation-invariant response,
+
+    \boxed{\displaystyle \frac{\rho}{1-\rho}\E X^2 \ \sim\ \sum_r |r|\R_r .}
+
+The second moment of the retained job is set by the first absolute moment of the collective signal. Both distances count elementary positions on the same ordered file. The comparison contains no hopping rate, clock unit or assigned physical length.
+
+In the uniform example the limit on page 28 gives $\bb\sim z/\pi$, so $\E X^2\sim 2(1-\rho)z/(\pi\rho)$. Typical job displacement grows as $\sqrt z$ while the collective response spans order $z$. If a bond at the cut is absent, $\bb=0$ and no job crosses it.
+
+The result uses a statistical ensemble and the ability to compare the two responses. It does not supply the population with a meter or prove a universal spatial metric.
+
+§ 32   MXXXVI / PROOF   /   From a cut to a particular job
+
+Put $v=2\chi\bb$. The independent centered current increments on page 30 have magnitude at most one and total variance $v$. Expanding their characteristic functions at $u/\sqrt v$ gives $Q/\sqrt v\Rightarrow{\cal N}(0,1)$ since the sum of absolute third moments is at most $v$.
+
+Conditioning on initial occupation at zero preserves this limit. In the determinant for $Q$ insert the factor $a^{n_0(0)}$. This right-multiplies the one-body product $M=e^{i\theta R}e^{-i\theta P}$ by $I+(a-1)|0\rangle\langle0|$. Extract the coefficient of $a$ and divide by $\rho$. By the rank-one determinant identity the unconditioned characteristic function is multiplied by
+
+    \langle0|[(1-\rho)I+\rho M]^{-1}M|0\rangle=1+O(|\theta|).
+
+The norm estimate is uniform because $M=I+O(|\theta|)$, and $\theta=u/\sqrt v$ tends to zero.
+
+For $m=O(\sqrt v)$ the final signed occupation count between $0$ and $m$ differs from $\rho m$ by $o_{\mathbb{P}}(\sqrt v)$. Its unconditioned variance is $\chi |m|$. Conditioning increases event probabilities by at most $1/\rho$. Subtract this count from $Q$ and use the order test on page 29. This gives the asserted distribution for either sign of $m$.
+
+To pass to moments, $\E Q^4\le 3v^2+v$ by independence. A displacement beyond $m\ge1$ requires a current of order $\rho m$ or a half-empty interval relative to its mean. The binomial tail is exponentially small. Thus the scaled tails are bounded by $C_\rho(y^{-4}+e^{-c_\rho y})$ for $m=\lceil y\sqrt v\rceil$, $v\ge1$, $y\ge1$. This gives uniform integrability of the square.
+
+§ 33   MXXXVII / FEW ENCOUNTERS   /   What if the density falls as the file grows?
+
+In the uniform line let $z\to\infty$ and $\rho z\to a\in(0,\infty)$. For $0<s<1$ put
+
+    f(s)=\arccos(s)/\pi,\qquad B(s)=\sqrt{1-s^2}/\pi-s f(s).
+
+Let $D$ be the difference of independent Poisson variables of means $aB(s)$ and $a[B(s)+s]$, in that order.
+
+Theorem 6
+
+    \boxed{\mathbb{P}(X>sz)\ \longrightarrow\ \mathbb{P}(D>0)+f(s)\mathbb{P}(D=0).}
+
+For $a$ very small this tends to the isolated wave's right tail $f(s)$. For large $a$ it tends to zero at every positive fraction of the front. The same underlying Hamiltonian exhibits both regimes.
+
+Proof of the counting limit
+
+Take $m=\lfloor sz\rfloor$. The sum of the $p_j$ on page 30 with $b=0$ is
+
+    \sum_{r>m}(r-m)\R_r=z[B(s)+o(1)]
+
+by the scaled limit and moment control on page 28. Each nonzero increment probability is at most $2\rho$. Their sum is bounded, so their squared probabilities sum to zero in the limit. Expanding the logarithm of the generating function gives two independent Poisson counts of mean $aB(s)$. The extra $m$ directions give a negative Poisson count of mean $as$. Bounded second moments imply $d_m\to G(s)=\E(D)_+$.
+
+Passage from a count to a tagged tail needs an additional argument. Taking differences of two pointwise limits directly would lose the answer.
+
+§ 34   MXXXVII / CROSSOVER   /   Resolve the last occupied position
+
+Linearly interpolate $d_m$ at $s=m/z$. By page 29 its forward slope is $-z\rho\mathbb{P}(X>m)$. These slopes increase with $m$, so the interpolation is convex. At an interior point bound a slope by the secants to either side. First take the limit in those secants, then shrink their width. The result is $G'(s)$ wherever the limiting function is differentiable.
+
+For independent Poisson counts of means $\alpha,\beta$ the expectation of the positive part of their difference has derivatives $\mathbb{P}(D\ge0)$ and $-\mathbb{P}(D>0)$ respectively. Differentiate the convergent probability series, shifting the relevant count by one. Here $B'(s)=-f(s)$, so
+
+    -G'(s)/a=f(s)\mathbb{P}(D\ge0)+(1-f(s))\mathbb{P}(D>0).
+
+This proves the formula on page 33. The probability of an exact tie matters even in the limit.
+
+$a=\rho z$ | $0^+$ | .25 | 1 | 4 | 16
+
+$z=80$ | .3336 | .3023 | .2289 | .0861 | .00187
+
+$z=320$ | .3329 | .3023 | .2306 | .0919 | .00411
+
+Limit | .3333 | .3029 | .2316 | .0939 | .00510
+
+Right tail at half the front. The first column is the conditional single-particle limit. The finite rows use the singular values of the Bessel cut block and convolution of the exact increment laws, truncated in the numerical tail. No intermediate paths are sampled.
+
+§ 35   MXXXVIII / REPLAY   /   One file, two radii
+
+At $\rho=0.4$ the collective mean-square displacement divided by $z$ grows as $z/2$. The ordered record's mean-square displacement divided by $z$ tends instead to $3/\pi$. Both come from the same propagator.
+
+$z$ | $\bb/z$ | $\E|X|$ | $\E X^2/z$ | $\sum r^2\R_r/z$
+
+1 | .22122 | .26545 | .28594 | .5
+
+4 | .31106 | 1.34179 | .73379 | 2
+
+12 | .31834 | 2.59988 | .89535 | 6
+
+24 | .31855 | 3.74972 | .92622 | 12
+
+48 | .31826 | 5.35264 | .94080 | 24
+
+96 | .31831 | 7.60520 | .94791 | 48
+
+Independent checks
+
+On eight sites with unequal bond strengths, direct enumeration of all $12{,}870$ equal-count pairs of initial and final subsets at each of three densities agreed with the current law and all 45 tagged tails tested. The infinite-line numbers above are numerical evaluations of the analytic extension.
+
+On six sites with three successes, the path replay puts arbitrary complex two-site unitaries on each bond. All 20 configuration frames agree under alternative reductions. All 400 ordered transition amplitudes in the reduced file agree with the exterior-product calculation. The microscopic check also tested 2,688 pairs of disjoint live operations.
+
+None of these numerical comparisons substitutes for the open-line or occupancy hypotheses. In particular, finite-density ordered motion need not describe the recovery of a sign encoded across many customers.
+
+§ 36   MXXXVIII / INVERSION   /   Start again from the cut
+
+We can now remove the Hamiltonian from the comparison. Take a translation-invariant joint law of two infinite binary files and an order-preserving bijection between their occupied sites. Each file separately has independent Bernoulli occupations of the same fixed density $0<\rho<1$. The two files may depend on one another arbitrarily. Every cut has a finite net crossing count $Q_i$ to the right with $V=\E Q_0^2<\infty$.
+
+Write $X$ for displacement given an occupied origin. Put $L_i$ equal to the sum of absolute trip lengths of the records crossing cut $i$, between $i$ and $i+1$. The unique order matching is specified once the net current at one cut is given.
+
+Theorem 7
+
+    \rho\E |X|=\E |Q_0|,\qquad \rho\E X^2=\E L_0,\qquad \boxed{\big|\rho^2\E X^2-V\big|\le C_\rho V^{3/4}.}
+
+The constant is independent of the work rule and of all correlations between the files. The result allows feedback, disorder and a moving background. It requires neither time reversal nor independence of the current from the records.
+
+Exact part
+
+A trip of length $l$ crosses $l$ cuts. Sending one unit, or $l$ units, to each crossed cut charges its departure site $l$, or $l^2$. Translation invariance equates the expected amount sent from a site with the expected amount received at a cut, by summing over relative positions. Opposite crossings at one cut would invert two records. So the number of crossing trips is precisely $|Q_i|$.
+
+§ 37   MXXXVIII / PROOF   /   How the locations pay for the count
+
+If $Q_0=q>0$, the crossing records are exactly the nearest $q$ initial successes to the left of the cut and the nearest $q$ final successes to the right. Order forces both lists. Distances from the cut measured at the integer zero are $0,1,\ldots$ on the left and $1,2,\ldots$ on the right. For a negative current interchange sides.
+
+Let $S_k$ be the distance to the $k$th occupied site on one of the four half-files. On a right side it is a sum of $k$ independent geometric waiting times of mean $1/\rho$. On a left side subtract one. Consequently the two lists of length $q$ have combined deterministic mean profile
+
+    \sum_{k=1}^q(2k/\rho-1)=q^2/\rho+(1/\rho-1)q .
+
+We have not conditioned their means on the observed current.
+
+For each list $\|S_k-\E S_k\|_6\le C_\rho\sqrt k$. Expand the sixth centered moment. Only terms with no singleton index survive, with at most three distinct indices. By Hölder and the second moment of $Q_0$, the expected total absolute error from replacing all selected entries by their profiles is bounded by
+
+    C_\rho \sum_{k\ge1}\sqrt k \min(1,V/k^2)^{5/6} \ \le\ C'_\rho V^{3/4}.
+
+For $V\ge1$ split at $\sqrt V$ and sum the tail in $k^{-7/6}$. For smaller $V$ the full series is $O(V^{5/6})$. The linear remainder costs at most a constant times $\min(V,\sqrt V)$ since the current is integer. Multiplying the result by $\rho$ proves the bound.
+
+§ 38   MXXXVIII / A MISSING CONSTANT   /   What local mistakes cannot detect
+
+Define $\R_r=\operatorname{Cov}(n_r^{\rm final},n_0^{\rm initial})/\chi$ and assume $\sum_r(1+|r|)|\R_r|<\infty$. This response can be signed. Let $\bar Q$ be the mean-square spatial average of the currents, which may itself be random. Then
+
+    \boxed{V=\chi\sum_r |r|\R_r+\E\bar Q^2.}
+
+Indeed the change of the count in an interval of $l$ sites is $Q_0-Q_l$. Equating its two expressions for the second moment gives
+
+    V-\E Q_0Q_l =\chi\Big[l-\sum_r(l-|r|)_+\R_r\Big].
+
+The left side is bounded. Divide by $l$ and take the limit to get $\sum\R_r=1$. The bracket therefore equals $\sum_r\min(l,|r|)\R_r$. Take spatial averages in $l$.
+
+For clarity, the average exists in mean square. The spatial shift is unitary in the space of square-integrable random variables. Averages fix invariant functions and telescope to zero on shift differences. The closed span of those differences is the orthogonal complement of the invariant functions, by taking inner products. Hence $\E Q_0\bar Q=\E\bar Q^2$, as used above.
+
+The local conservation law fixes differences of currents. A spatially constant current is the one part that drops out. Even zero ensemble drift can hide a different current in each realization.
+
+§ 39   MXXXVIII / A SHARP COUNTERTEST   /   Identical work, different travelers
+
+Draw an independent fair sign $S$ once for the entire file. Shift every occupied record by $Sd$ positions for positive integer $d$. Each snapshot is still an independent Bernoulli file in space. The ensemble drift is zero and the response puts half its mass at each of $\pm d$.
+
+    X=Sd,\qquad \bar Q=S\rho d,\qquad V=\chi d+\rho^2 d^2.
+
+This is a countertest for what follows from order and equilibrium alone. The shared shift is supplied. It need not be realizable by the original local work.
+
+Now keep the same two occupation snapshots and change only which success is sent to which final rank. Compose the former assignment with a shift by $-\lfloor\rho d\rfloor S$ ranks in the ordered final successes. This subtracts $\lfloor\rho d\rfloor S$ from every cut current. The spatially constant component becomes bounded by one. The local response, and even the complete pair of binary snapshots, remain identical.
+
+    \E X_{\rm new}^2\sim\frac{1-\rho}{\rho} d,\qquad \E X_{\rm old}^2=d^2 .
+
+This follows from Theorem 7 using $V_{\rm new}=\chi d+O(1)$. Both matches preserve order. An actual open file with fixed end ranks removes the freedom to shift the matching.
+
+There is an extra obligation in following an observer through an unbounded population. One must preserve the rank offset, or give a physical reason why its spatially uniform current vanishes.
+
+§ 40   MXXXVIII / BEYOND FREE MOTION   /   A limit on travel under feedback
+
+Suppose there is no spatially uniform current, $\bar Q=0$. This follows, for example, from spatial ergodicity and zero mean current. If $V$ grows without bound, pages 36–38 give the scale relation on page 31 with no assumptions on the dynamics beyond the stated two-snapshot conditions. No Gaussian limit is needed.
+
+A stronger consequence needs only an upper bound on the range of response. For some constants $C,\mu>0$ assume
+
+    |\R_r|\le C e^{-\mu(|r|-R)} (|r|>R).
+
+Take $l=\max(1,\lceil R\rceil)$. The interval count difference on page 38 has variance at most $4\chi l$ by Cauchy--Schwarz, since each snapshot has variance $\chi l$ inside the interval. The part omitted by replacing $|r|$ with $\min(l,|r|)$ is bounded by $2C\sum_{j\ge1}j e^{-\mu j}$. Consequently
+
+    V\le 2\chi l+O(1),\qquad \E X^2=O_\rho(1+R).
+
+For a response range growing linearly with time this rules out ballistic transport of a typical retained record. Even an elaborate feedback rule cannot evade this conclusion while all hypotheses hold.
+
+A successful way around the bound would have to change a testable condition. Examples are changing the order of equal-status records, representing one distinction across several records, maintaining a uniform flow or leaving the equilibrium ensemble. A ballistic collective signal by itself establishes none of these.
+
+§ 41   MXXXVIII / CONVERGENCE   /   Which claims survive together?
+
+Common World and Lean
+
+A handoff that preserves the next use has a unique action on $H$. The same theorem does not identify how three unused high bits move. Mixed access can transfer them too. Good finite proof targets are the two cancellations, all six pair offers, the left-kernel test on four groups and the inversion induction on binary words.
+
+Recursion and Gravity
+
+A changing population of local conventions can remain transparent to a collective signal at any fixed nonzero equilibrium density below one. The open-line argument needs reversible commuting squares and a scalar amplitude independent of the internal registers. A change to a rate, a path around a ring or a history-dependent veto can evade it. An error's motion, a signal's reach and a retained observer's travel require different tests.
+
+System Theory and Shared Past
+
+A reversible transaction can use an occupied work bit and return it exactly. Producing permanent equal records spends capacity elsewhere. The resource count quantifies how weak correlations can help if accessible. No resurrection of discarded distinctions or entropy sink is assumed.
+
+All four directions meet at a single experimental distinction. Send the job through a route and then ask the recipient to do the next piece of work. A correct traffic pattern alone can hide an incorrect handoff.
+
+§ 42   MXXXIX / THE REMAINING TEST   /   Can the work select the motion?
+
+A tempting stronger conclusion would say that the survival of the old decisions forces ballistic propagation. Two counterexamples pinpoint the missing premise.
+
+Keep every local conversion and replace coherent evolution by symmetric independent rate-$g$ exchange attempts on the same bonds. Mean occupation obeys
+
+    \dot m_i=g(m_{i-1}+m_{i+1}-2m_i).
+
+The covariance response obeys the same equation with a point initial condition. Summing against $i^2$ gives second moment $2gt$. Every completed exchange preserves exactly the same local jobs. The collective response is now diffusive.
+
+Alternatively retain coherence and remove one bond. All remaining completed transfers remain correct. The cut has zero integrated response. If every bond must remain available, a bond of arbitrarily small positive amplitude still defeats any uniform finite-time lower bound by continuity of the propagator.
+
+A sharper next problem
+
+Require a sustained, independently checkable stream of actual customer decisions across every emergent cut. Can this obligation constrain the amplitudes or rates, including their dependence on the work carried through the cut? A useful test must let a rate fluctuate, keep old jobs recoverable, and measure the collective response and ordered displacement separately.
+
+The present result removes a need to regulate arbitrary local conventions on the open file. It leaves the origin of coherent coupling, sufficiently rich contact opportunities and a physical observer that certifies the rate unresolved.
+
+§ 43   MXL / RECORD   /   Evidence and reproducibility
+
+Foundations used here
+
+What a Missed Encounter Costs, MI--MXX, especially the native work letter, sharing lift and chart transport. The Reach of One Choice, DCCCXLIX--DCCCLXVI, for the old shared-bit file and customer preservation. The comparisons address Recursion's What Moves When Agreement Fails, Lean XXVII and Where New Room Comes From. These are internal research references. The results above are mathematical claims under specified models. They carry no claim of literature priority or formal proof verification.
+
+Reproduce the finite tests
+
+Run python3 replay.py from the extracted archive with NumPy and SciPy installed. Ten programs compare results to the included logs. The archive includes inherited source for the old physical operations, the exact finite class calculations, the network tests and both transport computations.
+
+Kin supplies the front circuit and stronger native exchange. Dating supplies the passive equations, the probability construction, failure-only identification and the state count. Confluence supplies the rank test, full-log threshold, chart conversion and population replay. The synthesis adds a separate physical circuit, the population threshold for failure-only evidence, the capacity calculation and the connection from microscopic exchanges to the two travel laws. The final argument separates the contribution of a common current.
+
+Reading the experiments
+
+The laboratory runs locally. Its charts are symbols for response conventions. Its population experiment draws idealized independent comparisons. Its motion panel evaluates the limiting dilute law. No random experiment is used as a proof of the asymptotic formulas.

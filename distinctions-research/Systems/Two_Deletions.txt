@@ -1,0 +1,335 @@
+[[page 1]]
+DISTINCTIONS        /     CONVEXITY                         01    RESEARCH DRAFT        /    DEC 2026
+
+Two deletions
+How many observations can be essential to a conclusion that sur-
+vives any two losses?
+Suppose a collection of points still surrounds the origin after any two are erased. How small a
+subcollection certifies that claim, including its resistance to erasures? This is the first part of
+Problem 7.4 in Bárány and Kalai, Helly-type Problems. The second part fixes the dimension at
+three and varies the number of losses.
+
+ Proposed answer to the first part. Let f (d, t) denote the Carathéodory number of the
+ t-core in dimension d. For every d ≥ 1, put a = ⌈2(d + 2)/3⌉. Using the external hypergraph
+ theorem identified on page 2, we obtain
+
+                                           {                       ( )}
+                                                                    a
+                          f (d, 2) = max 3(d + 1), a + (d + 2 − a)      .
+                                                                    2
+
+ The independent geometric steps are a reduction saving one dimension and a construction
+ that splits one rate into several essential rates.
+
+                            Dimension      1 2    3     4     5    6    10      30
+                        Certificate size   6 9   12    16    25   36   120   2,332
+
+What changed since the preceding draft
+The asymptotic critical-hypergraph coefficient in Frontiers already appears in a November 2026
+preprint. A separate December project reports a stronger exact result. Both deserve credit.
+This draft uses the exact result as input. Simply applying the usual convexity reduction would
+give the wrong rank for the sharp bound.
+The same proof resolves the convex-core count for every fixed number of deletions in sufficiently
+high dimension. Page 7 gives a different bound for the second part of Problem 7.4. That part
+remains open here.
+Review status. This is a working mathematical argument. The imported Lean result was inspected
+at source level and was not rebuilt. The geometric steps have no formal certification. No priority claim
+is made.
+
+                                                   1
+
+[[page 2]]
+DISTINCTIONS        /    CONVEXITY                                                02    DEFINITIONS
+
+Which theorem do we need?
+For a finite list of labeled points x1 , . . . , xn in Rd , its t-core is the intersection of the convex
+hulls after deleting any at most t labels. Translate the target to zero. By strict separation of a
+compact set from zero, membership is equivalent to
+
+              #{j : u(xj ) ≥ 0} ≥ k = t + 1     for every nonzero linear functional u.
+
+The quantity f (d, t) is the largest size of an inclusion-minimal list satisfying this condition. This
+agrees with the smallest uniform certificate size by pruning. Labels may have equal locations.
+Write M (d, k) for the analogous maximum using > 0. That convention requires the surviving
+hull to contain zero in its full-dimensional interior.
+
+An external input from finite sets
+A transversal of a family of edges meets every edge. Its minimum size is τ . Let η(r, k) be the
+largest number of nonisolated vertices in a finite family with edge sizes at most r, τ = k, and τ
+decreasing upon removal of any edge. Define
+                                              [               ( )]
+                                                                a
+                            B(r, t) = max a + (r + t − a)           .
+                                     t≤a≤r+t                    t
+
+For r ≥ t ≥ 2 the maximizing integer is ⌈t(r + t)/(t + 1)⌉. Indeed the increment from a to a + 1
+equals                            (a)
+                                        [                       ]
+                               1 + t−1 t(r + t) − (t + 1)a − 1 .
+                                    t
+Its sign gives the stated maximum.
+Bai’s reported theorem. The pinned source in reference [4] gives
+
+                                         η(r, t + 1) = B(r, t)
+
+for t = 2 and all r ≥ 2, and for t ≥ 2 and r ≥ 500(t + 1)!(t + 1)t+1 . The second sufficient
+threshold is very large. We make no extrapolation into the gap.
+A useful extremal family has a base labels. For each t-subset S of the base take the edge formed
+by the other a − t base labels and r + t − a private labels. The hard part of the imported theorem
+is the upper bound.
+
+                                                   2
+
+[[page 3]]
+DISTINCTIONS        /   CONVEXITY                                         03    THE REDUCTION
+
+Saving one dimension
+For d, t ≥ 1 and k = t + 1 we claim
+
+                                f (d, t) ≤ max{k(d + 1), η(d, k)}.
+
+Ordinary Carathéodory applied separately after every deletion would give edges of size d + 1.
+The saving comes from finding a single direction that works across all deletions.
+
+1. Use necessity to choose a direction
+Let the list be minimal and suppose n > k(d + 1). For each label i, removing it breaks the
+directional count on page 2. Choose such a functional ui . Its set Si = {j : ui (xj ) ≥ 0} contains
+i and has size exactly k.
+Zero cannot lie in the convex hull of the ui . Otherwise a convex combination of at most d + 1 of
+them vanishes by Carathéodory in the dual space. Their sets Si cover at most k(d + 1) labels.
+At a missed label all terms are strictly negative, a contradiction. Strict separation now gives a
+vector q with ui (q) > 0 for every i.
+
+2. Build one small team after each deletion
+Fix any t deletions. Zero belongs to the surviving hull. If it is on the boundary, a supporting
+hyperplane through zero gives a convex representation of zero with at most d surviving labels.
+This also works in lower affine dimension. Its support meets every Si since a convex combination
+of strictly negative numbers is negative.
+If zero is interior, the survivors generate the entire space as a cone. Express q as a nonnegative
+combination of at most d survivors by conic Carathéodory. Its support also meets every Si ,
+since ui (q) > 0.
+
+3. Remove redundant teams
+Use one such support per deletion as an edge. No t labels hit them all. Every Si is a transversal of
+size k, so τ = k. Prune edges until each is essential for this equality. Every Si remains a minimum
+transversal. No label can become isolated, since each belongs to one of those transversals and
+removing an isolated member would reduce its size. This proves the claim.
+
+                                                 3
+
+[[page 4]]
+DISTINCTIONS       /   CONVEXITY                                             04       THE CONSTRUCTION
+
+More necessary labels in the same space
+Take a ≥ t + 2, ℓ ≥ 1, d = a + ℓ − 1, β = 1/(100ℓt2 ), λ = 1/8. Use variables u ∈ Ra , y ∈ Rℓ with
+∑
+  j yj = 0. Linear forms on this space are our points in its d-dimensional dual. Include the a
+anchor forms ui . For each t-subset S of [a] write
+                                   ∑          ∑                          1∑
+                        bS,j = β       ui −         ui + y j ,   ūS =         ui .
+                                                                         t i∈S
+                                   i          i∈S
+                                               /
+
+Include the ℓ − 1 ordinary forms bS,j for j > 1. In the first column, instead of one form, use all
+t forms
+                                  bS,1 + λ(us − ūS ), s ∈ S.
+The adjustments have mean zero. A positive unsplit form always leaves at least one positive
+split form. Altogether the number of labels is
+                                             ( )                   ( )
+                                              a                     a
+                         n = a + (ℓ + t − 1)     = a + (d + t − a)     .
+                                              t                     t
+
+Every nonzero input has at least t + 1 positives
+If u = 0, take a positive yj and use all subsets. Otherwise let b be the number of positive
+coordinates of u. If b > t the anchors suffice.
+Choose j with yj ≥ 0. Use every S containing all positive indices and avoiding one)most negative
+                                                                            (a−b−1
+coordinate −L when present, or an unused index otherwise. There are t−b ≥ t − b + 1
+                                           ∑
+such sets. With no negatives the term β i ui is positive. With negatives, the part inside S
+contributes at least −tβL, while the part outside contributes at least (1−β)L. Thus each chosen
+S contributes at least one positive form in addition to the b anchors.
+The construction uses a subset pattern already present in Bárány and Perles. The extra t − 1
+labels per subset come from varying relative anchor strengths. No additional coordinates are
+introduced.
+
+                                                       4
+
+[[page 5]]
+DISTINCTIONS       /   CONVEXITY                                              05   MINIMALITY
+
+No label can be discarded
+Fix one subset S and one slot in it. For an ordinary slot in column j > 1 take u = 1S , the
+indicator of S. For a split slot indexed by s ∈ S, take u = 1S + es /2 and j = 1. In either case
+set
+                            yh = −2tβ (h ̸= j),      yj = 2(ℓ − 1)tβ.
+This includes ℓ = 1. For S itself, the target base form is positive and at most 2ℓtβ = 1/(50t).
+All other bases for S are negative.
+With an ordinary target, every split adjustment on S vanishes. With a split target, the chosen
+form gains (1 − 1/t)/16 and every other split form in S loses 1/(16t). Thus only the selected
+slot is positive. Any other subset misses a coordinate of size at least one, while any split bonus
+is at most 3/16. All its forms are strictly negative.
+Change the zero entries of u to sufficiently small negative numbers. The strict signs just ob-
+tained survive. The positive labels are now exactly the t selected anchors and the chosen slot,
+with no zero evaluations. Such witnesses cover every label and prove minimality under both
+conventions. Small generic perturbations work too, by compactness of the unit sphere and the
+positive minimum of the kth largest evaluation.
+
+Finishing the formula
+For t = 2, d ≥ 4, the maximizing a = ⌈2(d + 2)/3⌉ satisfies 4 ≤ a ≤ d, so the construction attains
+B(d, 2). Repeating every vertex of a centered simplex three times gives 3(d + 1) for every d.
+Indeed each vertex can be singled out by a strict separating direction. For d = 2, 3 the imported
+maxima are 6, 10 and the simplex wins. For d = 1 one needs at most three labels on either side,
+counting zero on both sides.
+For t ≥ 2 the general construction at the optimizer works for d ≥ max(4, t2 ). Combining with
+page 3 and [4] gives the same maximum formula with k(d + 1) and B(d, t) throughout the stated
+large-rank regime.
+
+                                                5
+
+[[page 6]]
+DISTINCTIONS        /   CONVEXITY                                           06    CONSEQUENCES
+
+Two other ways to state the result
+Tolerant Helly numbers
+Let H(d, t) be the largest size of a minimal infeasible family of convex sets in Rd when a point
+may miss at most t sets. Using minimal empty intersections as edges gives H(d, t) ≤ η(d+1, t+1)
+by the finite Helly theorem and the pruning argument on page 3. This reduction is classical.
+                                                                                  ∑
+For d ≥ 3, t = 2 apply pages 4–5 in dimension d + 1 and restrict the input to i ui = 1. For
+every form impose that it be nonpositive. Every input violates at least three constraints. Every
+witness on page 5 has positive anchor sum and can be rescaled onto this affine slice. Thus every
+label occurs among exactly three violations at some input. Removing it leaves a feasible instance
+with tolerance two. This attains B(d + 1, 2).
+In dimension two use both closed halfplanes of each of the five diagonal lines of a regular
+pentagon [5]. Every point lies in at most seven of these ten sets since no three lines concur.
+Each individual halfplane misses a vertex lying in seven. In dimension one take three copies
+each of x ≤ 0 and x ≥ 1. Therefore
+
+                                 H(d, 2) = B(d + 1, 2)      (d ≥ 1).
+
+The same slice attains the large-rank formula for every fixed t ≥ 2.
+
+How many examples prove that learning must fail?
+For a homogeneous linear classifier and signed examples xi = yi vi , count a tie as an error. The
+classifier with weight vector u succeeds on i if ⟨u, xi ⟩ > 0. At most t mistakes are possible exactly
+when, after some t or fewer deletions, strict separation puts the surviving hull away from zero.
+A smallest subset certifying impossibility is therefore a minimal core instance.
+Every vector list is representable by training examples, even with all labels positive. Thus f (d, t)
+gives the exact worst-case certificate size. It says how much evidence may have to be shown,
+without placing a bound on the computation needed to find that evidence.
+
+                                                  6
+
+[[page 7]]
+DISTINCTIONS       /   CONVEXITY                                         07   THE SECOND HALF
+
+Many deletions in dimension three
+Write k = t + 1. Here is a separate partial result independent of [4].
+
+                          4k ≤ f (3, t) ≤ (4 + o(1))k log k   (k → ∞).
+
+The logarithm is natural. The lower construction repeats a tetrahedron. Suppose a minimal
+example has n > 4k. Normalize the witnesses on page 3 by ui (q) = 1, putting them on an affine
+plane. The halfplanes Gj = {u : u(xj ) ≥ 0} cover that plane at least k times. Every witness has
+depth exactly k.
+Every label covers a vertex of the witnesses’ convex hull, by maximizing its affine evaluation.
+Thus the hull has h ≥ n/k > 4 vertices. Take the two chains of this polygon between its left and
+right extremes, choosing generic horizontal coordinates. At most 2k exceptional labels touch
+either endpoint. Each other label covers s consecutive internal vertices of exactly one chain. It
+is an upward halfplane on the upper chain or a downward one on the lower chain, since it misses
+the whole segment joining the extremes.
+
+Count the lost coverage on chords
+Fix L ≥ 1. Replace each internal chain vertex vi by the point at its horizontal coordinate on the
+chord from vi−L to vi+L , clamping out-of-range indices to the endpoints. Nonexceptional labels
+can only lose coverage. A label covering s ≤ L vertices loses all of them. Both chord endpoints
+are outside it at each hit.
+Each exceptional label can gain at most 2L vertices in total. A new hit requires a formerly
+missed vertex within L steps of a covered chord endpoint, and the cyclic arc of covered vertices
+has only two ends. Each moved point still has depth at least k. Therefore, writing ns for counts
+of nonexceptional labels,                  ∑
+                                     AL =      sns ≤ 4kL.
+                                            s≤L
+                            ∑                ∑                         ∑
+Summation by parts gives s ns = Ah /h + L<h AL /(L(L + 1)) ≤ 4k hi=1 1/i. Add 2k and
+use h ≤ n to obtain n ≤ 4k(3/2 + log n), yielding the displayed bound. Whether the logarithm
+is necessary remains open here.
+
+                                                  7
+
+[[page 8]]
+DISTINCTIONS       /   CONVEXITY                                  08   THE PHYSICAL MODEL
+
+The price of being indispensable
+Strict positivity is the relevant condition for a system with d independent linear balances. Re-
+moving any t labels leaves vectors positively spanning the whole space. In particular every
+surviving vector’s negative can be expressed by the others. Adding these relations gives a bal-
+anced state with every survivor active.
+The construction on page 4 has this stronger property. For (d )= 30, t = 2, there are a = 22
+anchors, ℓ = 9 columns and ten slots per pair. Thus 22 + 10 22
+                                                             2
+                                                                = 2,332 services can each be
+essential for the two-loss guarantee.
+
+What fraction of capacity survives?
+Use the nonnegative coefficients of a balancing relation as activity rates and normalize the total
+of the slot rates to one. Divide each service’s rate by its own maximum. The supplement proves
+for a ≥ 2t, ℓ ≥ 2 that the best common fraction with all services present and the worst optimal
+fraction after up to t losses are respectively
+                                   1                       ℓβ
+                              ρ = ( a) ,     R=                ( ).
+                                  t t               (ℓ + t − 1) a−1
+                                                                 t
+
+With the parameters above, ρ = 1/462 and R = 1/840,000. These fractions depend on the
+realization. A different realization can give a different price.
+
+What the closed theorem does and does not imply
+A zero evaluation can be abundant for a strict witness. The separation on page 3 then needs
+extra work. An elementary bound is M (d, k) ≤ η(d, k) + kd. Select one strict witness per label.
+On unresolved rows choose a column indexed by one of those rows which is positive in at most
+k of them, by averaging. Add a small negative multiple of that column to the current target,
+starting at zero, preserving every previously nonzero sign. At most k rows fail. The rows still
+zero have smaller rank. Repeat at most d times. The resulting target is positive on all but at
+most kd rows. Conic teams as on page 3 cover the successful witnesses, proving the bound if
+any succeed.
+A longer proposed argument for eventual equality in the strict case is isolated in the archive for
+separate review. None of the preceding results relies on it.
+
+                                                8
+
+[[page 9]]
+DISTINCTIONS       /   CONVEXITY                                  09   SOURCES AND AUDIT
+
+What to check independently
+[1] I. Bárány and M. Perles, The Carathéodory number for the k-core, Combinatorica 10
+(1990), 185–194. See Theorems 1, 3, 4 and Section 4. Their parameter k counts erasures,
+denoted t here.
+[2] I. Bárány and G. Kalai, Helly-type Problems, Section 7.3, Problem 7.4. The two questions
+take different limits. Our exact formula concerns the first. Page 7 bounds the second.
+[3] E. Iarovikova, A. Kupavskii, H. Liu, I. Lobatskii and Y. Shubin, Ground sets of intersecting
+set-pair systems and maximal intersecting families (2026), Theorem 2 and Corollary 5. The
+earlier leading-order hypergraph estimate follows directly from their result.
+[4] X. Bai, Tuza’s conjecture on intersecting set-pair systems, December 2026 project, commit
+a18b8cc. See the proof module, in particular vmax_three and vmax_large. The challenge file
+contains statements with placeholders by design. The proof module and its project imports
+were scanned separately. The scan is documented in the archive. It cannot substitute for a
+Lean kernel check.
+[5] Jobson et al., Petruska’s question on planar convex sets, Section 5.2. The pentagon
+example on page 6 is an existing construction. For the general tolerance reduction see also
+Montejano and Oliveros, Tolerance in Helly-type theorems, and Kim and Lew, Leray numbers
+of tolerance complexes.
+
+Review priorities
+Recheck the inequality sign in each halfspace convention. Test the separating direction on a
+degenerate list. In the lower construction confirm the off-subset sign for every split index,
+including ℓ = 1. For the planar bound verify that every chord lies inside the polygon and count
+possible gains over the two chains together. The archive gives a longer treatment and finite
+tests of each of these steps.
+The arguments here are offered for review. Neither literature searches nor numerical checks
+certify a new result.
+
+                                               9

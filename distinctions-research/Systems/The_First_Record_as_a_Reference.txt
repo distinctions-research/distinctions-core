@@ -1,0 +1,1443 @@
+[[page 1]]
+DISTINCTIONS      /   REFERENCE                                                                       SYNTHESIS
+
+DISTINCTIONS      /   COMMON WORLD AND GRAVITY
+
+The First Record as a Reference
+Use one record as the input to a repeated four-route device. Turn the result a little
+and compare the two versions. What can still agree?
+
+  The main result. Two opposite routing tests force a disturbance onto the light cone
+  if its total measured energy stays bounded. Coherent recombination and one fixed tilt
+  then select ordinary massless helicities. These tests assume a Lorentz frame structure,
+  positive covariant prices and faithful access to the paths. They require no supplied wave
+  equation or new standard at each wavelength. The same protocol, averaged over small
+  tilts, produces a reference in norm.
+
+How matter enters
+A second argument concerns what a closed flight can imprint on that reference. A label
+that can be substituted and restored without leaving an orientation has no leading nonzero-
+helicity signature under the local response assumptions below. One elastic scattering pattern
+per connected species link, tested across frames, then suffices to fix the common transverse
+stress weight.
+
+The price of the operations
+Four routes can be reused. The number of coherent paths still grows like area. A conserving
+realization can place recoil in two ordinary massive bodies. Coherent access to momenta, a
+material frame and the ability to implement the comparison are real resources. We give a
+separate construction that collects an unknown pulse shape from identical one-particle inputs.
+Working paper · 29 December 2026. Sections A–F derive the budget law. §§1–9 give the reference theorem. §§10–
+17 treat the flight and collision laws. §§18–24 account for construction, energy and reuse. §§25–27C price the his-
+tory retained by an autonomous machine. No derivation of spacetime dimension or of nonlinear Einstein dynamics
+is claimed.
+
+The First Record as a Reference   /   Working paper                                      29 December 2026        1
+
+[[page 2]]
+DISTINCTIONS      /   REFERENCE                                                     A   ENERGY
+
+A stronger entry through the energy budget
+The test in §3 uses an invariant norm. Can we derive that norm and the light cone
+using measured work? There is a second way to run precisely the same routes.
+
+Start in the material laboratory with translation characters p, under Lorentz transformations
+in 3 + 1 dimensions. Give a weak change X an additive, translation-invariant polarized four-
+vector of cost Qµ (X, Y ). Require covariance when the entire preparation is transformed, and
+nonnegative diagonal readings in every future timelike frame. The light cone of the frames is
+thus given. Whether a disturbance must propagate on it remains unknown.
+
+The laboratory reading Q0 gives a positive form. After its null space is removed, translations
+act unitarily. The spatial forms are bounded because −Q0 ≤ n · Q ≤ Q0 for any unit
+n. They commute with translation filters by invariance. Assume the strongly continuous
+translation and frame actions transform the translation spectrum covariantly. Lorentz actions
+are bounded on the laboratory completion by positivity and their finite boost factors. They
+need not preserve its norm.
+
+Keep two measurements separate
+Resolve X by the translation spectral measure E. Its vector-valued cost on a set S is
+Q(E(S)X, E(S)X). Disjoint pieces add. Relative to its time component dQ0 write the
+density as q = (1, q) with |q| ≤ 1 almost everywhere, using a countable dense set of spatial
+directions. We write formulas homogeneously in q. Frequency and momentum in the phases
+of translated records define p. Independent calorimetry defines q. There is no initial relation
+between the two.
+
+  The operational input is faithful routing. Separate the angular tiles in §2, apply the
+  indicated inverse Lorentz maps at full amplitude and retain every output label. Count
+  the energies of all those outputs. No output may be dropped, renormalized or merged
+  destructively in this test.
+
+The First Record as a Reference   /   Working paper                      29 December 2026    2
+
+[[page 3]]
+DISTINCTIONS      /   REFERENCE                                                                 B   TWO AXES
+
+Two tests with opposite axes
+Work on a compact patch away from p± = 0. For the first axis use z = p⊥ /p+ . For the
+opposite chart exchange plus and minus and use w = p⊥ /p− . One can reflect the second
+transverse coordinate consistently in the second chart to use proper rotations. Neither chart
+needs positive denominator for this calculation. A fixed initial null rotation recenters each
+chosen unit square. Use finitely many patches if required.
+
+After n reverse steps, L = 2n , let k be the center of the original tile of side 1/L containing
+z. The total transformation subtracts k in the direction coordinate and magnifies by L. The
+same Lorentz matrices act on the measured four-vector. The final time component in the first
+test is                           { +          }
+                            1      q
+                e+ (q, p) =           + LBk (q) ,         Bk (q) = q − − 2k · q⊥ + |k|2 q + .
+                            2       L
+This follows by transforming the two diagonal entries of the Hermitian matrix in §4. The
+input recentering is included in k. In the opposite test swap + and − and use the center near
+                     ∫
+w. Define E± (L) = e± dQ0 , using q 0 = 1. There is one input tile per point and no splitting
+loss.
+
+Theorem A. Both costs are o(L) if and only if the measured spectrum has µ = p · p = 0
+and the vector price is parallel to p almost everywhere. In that case both costs are O(L−1 ).
+Otherwise at least one cost has a strictly positive limiting ratio to L.
+
+Proof. As k → z, positivity gives
+
+                                                                        (2z, 1 − |z|2 )
+                      Bz = (1 + |z|2 )(q 0 − n+ · q) ≥ 0,        n+ =                   .
+                                                                          1 + |z|2
+                                  ∫
+The limit of E+ (L)/L is 21            Bz dQ0 by bounded convergence. Vanishing requires q = q 0 n+ .
+The other axis requires q = q 0 n− , where n− = (2w, |w|2 − 1)/(1 + |w|2 ).
+
+The First Record as a Reference    /    Working paper                                29 December 2026      3
+
+[[page 4]]
+DISTINCTIONS      /   REFERENCE                                                              C   ESTIMATE
+
+A finite bound on dispersion
+Set r⊥ = |p⊥ | and D = ((p+ )2 + r⊥
+                                  2
+                                    )((p− )2 + r⊥
+                                                2
+                                                  ). Direct substitution gives
+
+                                              |n+ − n− |2  µ2
+                                                          = .
+                                                  4        D
+Hence agreement requires null momentum, and the vector price is parallel to p with future
+sign. Conversely, on that aligned sector Bk = |z − k|2 q + and |z − k|2 ≤ 1/(2L2 ). Both final
+energies are O(1/L).                                                                                     □
+
+Corollary B. At any depth the following bound holds, with the laboratory input energy
+measure on the left,
+                                      ∫
+                                          µ2       4(                )
+                                             dQ0 ≤    E+ (L) + E− (L) .                                 (A)
+                                          D        L
+Proof. Positivity makes Bz a positive quadratic form on the augmented vector (1, z). Its
+squared triangle bound gives Bz ≤ 2Bk + 2|z − k|2 q + ≤ 4e+ /L. Likewise for the opposite
+chart. Since |q| ≤ q 0 ,
+
+                           Bz + Bwopp ≥ (2 − |n+ + n− |)q 0 ≥ 14 |n+ − n− |2 q 0 .
+
+Integration proves (A).                                                                                  □
+
+One axis admits a false positive. On a single patch a future price could follow n+ regardless
+of the measured phase dispersion. The second test excludes this pointwise possibility. This
+example concerns the algebra of one measurement. A globally covariant theory may impose
+further restrictions.
+
+A finite reading bounds a weighted mean, with the measured energy as weight. Divide by
+the input reading before interpreting it as an average. Small contaminated fractions, small
+masses and measurement errors matter.
+
+The First Record as a Reference   /   Working paper                                  29 December 2026     4
+
+[[page 5]]
+DISTINCTIONS      /   REFERENCE                                           D   RECONSTRUCTION
+
+The comparison norm becomes observable
+On the future part of the surviving nonzero spectrum the result is
+                                                             u · dQ
+                                      dQµ = pµ dH,    dH =
+                                                              u·p
+for every future unit laboratory velocity u. On the past part use −p in the denominator and
+the corresponding orientation. We use the future part below. The ratio is invariant under
+simultaneous frame changes. It is positive and locally finite on compact bands away from
+zero. At zero momentum no such conclusion follows.
+
+Why a whole Hilbert space follows from passing inputs
+For each input satisfying Theorem A all its spectral weight is null. Alignment is equivalent
+        ∫
+there to p · dQ = 0 on compact bands. This form is positive, so Cauchy–Schwarz makes
+its kernel a linear space. Alignment survives translation filters and simultaneous Lorentz
+transformations. Thus on the span generated by passing states the diagonal identities polarize,
+with no independent assumption about the cross terms. Compact bands and completion in
+H yield the invariant comparison space used in §1. Strong continuity follows on each band
+by local equivalence of norms and then by density.
+
+Exceptional nonzero momenta are covered by changing the frame so both denominators are
+nonzero. One may use a countable cover of patches. The paired tests must apply on the
+relevant patches or be controlled there by a bound on the total positive cost.
+
+Where physical closure enters
+A closed implementation with uniformly bounded available energy, nonnegative remaining
+stores and faithful realization at fixed input strength would force bounded output prices.
+A quadratic expansion at each fixed depth alone does not imply a common bound on its
+coefficients. A built-in clip at high energy, routing loss and a field that simply refuses the
+operation are genuine alternatives. Apparatus work needed for accurate spectral sorting is
+separate.
+
+  The test uses two modes of the device. Retaining all path labels tests the budget. Adding
+  the paths coherently tests the surviving polarization. The first mode cannot substitute
+  for the second.
+
+The First Record as a Reference   /   Working paper                      29 December 2026     5
+
+[[page 6]]
+DISTINCTIONS      /   REFERENCE                                                             E   LOSSES
+
+What if the detector drops expensive routes?
+The gravity branch proposed charging lost energy on the input side. A sharp geometric esti-
+mate handles different losses on the two runs, even when the rejected portions have different
+directions from the accepted portions.
+
+Normalize q 0 = 1 at each input point. Allow two unrelated splittings q = uj + vj , j = +, −,
+into future vectors for the accepted and failed input. Require faithful transformation of the
+accepted portion. Set
+
+                  |µ|
+              ρ = √ = 12 |n+ − n− |,    ϵj = u0j − nj · uj , fj = vj0 .
+                   D
+       1/2  1/2
+                       √
+Using Bz ≤ Bk + |z − k| u++ on the accepted part and Cauchy–Schwarz gives
+
+                                                           + /L ) ≤ 3e+ /L
+                        ϵ+ ≤ Bz ≤ (1 + L2 |z − k|2 )(Bk + u+   2      pass
+
+and likewise on the opposite chart. This also improves the 4 in (A) to 3.
+                           ∫
+Theorem C. With Fj = fj dQ0 and accepted output energies Ejpass ,
+                                                                                         √
+   ∫
+                3                                               2 − 2 √1 − r 2 ,   r ≤ 1/ 2,
+       H(ρ) dQ ≤ (E+pass + E−pass ) + F+ + F− ,
+                 0
+                                                      H(r) =                              √         (B)
+                L                                              2 − 1/r,            r ≥ 1/ 2.
+                                                                 ∑
+Here H(r) ≥ r2 . The profile H is the exact lower envelope of        j (ϵj +fj ) for the two splittings.
+The coefficient of the missing input energy cannot be reduced uniformly.
+
+To apply this theorem one needs an independently priced failure port or an upper bound on
+missing input. Multiplying the mean cost of successful runs by an assumed success rate would
+miss this requirement.
+
+The First Record as a Reference   /   Working paper                            29 December 2026       6
+
+[[page 7]]
+DISTINCTIONS        /    REFERENCE                                                                           F     SHARPNESS
+
+The exact price of hiding a discrepancy
+                                                                                    ∑
+Proof. For ρ > 0 let d = (n+ − n− )/(2ρ), so n± · d = ±ρ. In                            nj · uj subtract td · q on the
+first side and add it on the other. Future positivity bounds the sum by
+                                                         √
+                                                2 max{    1 − 2ρt + t2 , t}.
+
+Choose t = ρ on the first interval and t = 1/(2ρ) on the second. Subtract from 2 to obtain
+                             ∑
+the claimed lower bound on (ϵj + fj ). At zero the result follows directly. The quadratic
+comparison follows by concavity of the square root on the first interval and (1−ρ)(ρ2 +ρ−1) ≥
+0 on the second. Integrating gives (B).                                                                                     □
+                   Lower bound per input unit                                  Extremal split in each run
+    1.0                                                         1.0
+                Sharp penalty
+    0.8         Squared defect                                  0.8
+
+    0.6                                                         0.6         Accepted
+                                                                            Rejected
+    0.4                                                         0.4
+
+    0.2                                                         0.2
+
+    0.0                                                         0.0
+          0.0      0.2       0.4      0.6        0.8      1.0         0.0     0.2         0.4      0.6       0.8      1.0
+                          Dispersion defect ρ                                          Dispersion defect ρ
+
+                                                                √
+The first bound is attained without rejection. Above 1/ 2 the optimizing input contains two components with
+different directions. Charging both failed portions is essential.
+
+At low ρ, take a single null input along the normalized bisector and no failures. At high ρ
+set a = 1/(2ρ2 ). Take each accepted vector with time component a along the unit direction
+(n± ∓ td)/t, and each failed vector with time component 1 − a along ∓d. Their sums agree
+and attain H. At ρ = 1 each run accepts just its aligned half. The accepted energies decrease
+as 1/L and the failed fractions sum to one. This proves the necessity of coefficient one on
+losses. It does not assert optimality of the energy coefficient 3.
+
+The First Record as a Reference       /   Working paper                                            29 December 2026         7
+
+[[page 8]]
+DISTINCTIONS      /    REFERENCE                                                             01   SETUP
+
+The remaining assumption in the wave test
+In What a Wave Must Carry, a sequence of experiments with size L was compared to one
+fixed reference by choosing contractions from the full operator algebra generated by transfor-
+mations. That was an existence argument. Here we specify a single operation and iterate it.
+The operation can be evaluated on exact comparison data, or on suitably controlled physical
+carriers.
+
+What the data must provide
+Take a positive quadratic comparison on changes left by complete histories. Polarization gives
+inner products. Divide by zero norm, complete, and complexify real data if necessary. Require
+a separable Hilbert space H with a strongly continuous unitary action U of translations and
+proper orthochronous Lorentz transformations in 3 + 1 dimensions. Rotations are single
+valued. This structure is assumed throughout the spectral test.
+
+Let E be the joint spectral measure of translations. Use signature (+−−−). A real comparison
+takes the real part of the inner product. Use a positive light-front coordinate s = p0 + pz and
+the complex direction variable
+                                                                µ
+                      z = (px + ipy )/s,      p − = p0 − pz =     + s|z|2 ,   µ = p · p.
+                                                                s
+Here px , py , pz denote Euclidean spatial components. Put Q = [−1/2, 1/2)2 in the z plane.
+Initially restrict the seed X to z ∈ Q, s in one fixed compact positive interval. This admits
+massive, lightlike and spacelike spectra. All statements extend by truncation in s on the
+chart.
+
+The square is a laboratory choice. Exact angular selection is an ideal spectral operation. The
+cost of realizing it with finite supports is a separate physical question.
+
+The First Record as a Reference   /   Working paper                                29 December 2026   8
+
+[[page 9]]
+DISTINCTIONS      /   REFERENCE                                                       02    OPERATION
+
+Four routes and one repeatable cell
+Let j range over the four complex numbers (±1±i)/4. For each use the Lorentz transformation
+
+                                      gj : (s, z, µ) 7−→ (2s, z/2 + j, µ).
+
+An axial boost followed by a null rotation does this on the entire chart. The images of the
+square are its four quadrants. Boundary sets on the nonzero homogeneous orbits have zero
+invariant volume.
+
+On the chart subspace E(s > 0, z ∈ Q)H define
+                                            1∑
+                                      V =       U (gj ),       V ∗ V = I.
+                                            2 j
+
+The input projection is implicit. The isometry follows from disjoint output supports. Its
+adjoint V ∗ is a contraction. The latter selects the four incoming tiles, applies the inverse
+frame changes, and adds their amplitudes with coefficient 1/2. Keep the other output ports
+or charge them to the apparatus. Conditioning on successful passage and renormalizing at
+each step would change the test.
+
+Let r be the ordinary laboratory rotation about the third axis through π/2. Define
+
+               Π = 41 (I − U (r) + U (r)2 − U (r)3 ),         Fn = Π(V ∗ )n X,   L = 2n .
+
+The four-term projector selects the part reversing sign under this quarter-turn. At a finite
+depth it can detect the angular shape of a scalar packet too. Let g be a fixed rotation around
+the first axis through 0 < |θ| < π/2. Our measured quantity is
+
+                                          In (g) = RehFn , U (g)Fn i.
+
+It is obtainable by differencing the squared norms of a sum and a difference and dividing by
+four. Every coefficient, aperture and angle here is independent of depth.
+
+The First Record as a Reference   /   Working paper                              29 December 2026   9
+
+[[page 10]]
+DISTINCTIONS      /   REFERENCE                                                      03   THEOREM
+
+What survives one fixed tilt
+Let Z project to the nonzero future null orbit with trivial translations of its little group.
+In terms of the Pauli–Lubanski vector, these are the P 2 = W 2 = 0 modes on that orbit.
+Each ordinary helicity h contributes a phase eihα for a rotation of angle α, allowing any
+multiplicities. We do not assume that this sector exists.
+
+Use the frames of §4. On the cone let P replace the z dependence in Q by its mean at each
+s, and extend by zero outside Q. On the future null cone dν = d3 p/[2|p|(2π)3 ] and
+
+                                          (DL f )(p) = L−1 f (p/L)
+
+is a unitary change of scale. It commutes with Lorentz transformations on Z.
+
+Theorem 1. With F = ΠPZX and any tilt as in §2,
+
+                                        lim In (g) = RehF, U (g)F i.                           (1)
+                                       n→∞
+
+Only ordinary massless helicities h ∈ 2 + 4Z can contribute. If F 6= 0, every sufficiently small
+fixed nonzero tilt gives a positive limit. If F = 0, the limit is zero at every tested tilt.
+
+The meaning of a zero
+A zero result on one patch can reflect a vanishing angular mean, orthogonality at a chosen
+angle or the absence of the sector. For a component of weight 2 mod 4 some subsquare has
+nonzero mean. Completeness of dyadic step functions proves this. An initial null rotation
+and boost can recenter and rescale that subsquare. One may then choose a sufficiently small
+tilt by strong continuity.
+
+No claim is made about sectors invisible to every available seed. The proof has three parts.
+The repeated operation averages direction, a fixed tilt separates massive spectra, and the
+same tilt scrambles the remaining nontrivial little translations.
+
+The First Record as a Reference   /   Working paper                         29 December 2026   10
+
+[[page 11]]
+DISTINCTIONS      /   REFERENCE                                                             04   PROOF
+
+The exact action on the light cone
+On the future null cone the Hermitian momentum matrix and a representative carrying the
+standard null momentum diag(1, 0) to it are
+                        (         )                 (√          )
+                          1 z̄                          s    0
+                    p=s             ,      H(s, z) = √       √ .
+                          z |z|2                       s z 1/ s
+                                                                             √     √
+The action is p 7→ gpg † for g ∈ SL(2, C). In this convention gj has diagonal 2, 1/ 2, upper-
+                                        √
+right entry zero and lower-left entry 2j. Consequently gj H(s, z) = H(2s, z/2 + j). The
+little element on these branches is the identity even for continuous spin.
+
+The invariant measure becomes s ds d2 z/[2(2π)3 ]. Applying the adjoint n times and rescaling
+therefore yields the vector-valued averaging operator
+                                                          1 ∑
+                                  DL (V ∗ )n f (s, z) =        f (s, z/L + k),                      (2)
+                                                          L2 k
+
+where k ranges over the centers of the L2 subsquares. The L−2 contains one amplitude factor
+from the branches and one from changing scale.
+
+Strong convergence, including infinite multiplicity
+A function constant in z on each cell of a dyadic partition at depth d gives its exact mean at
+every n ≥ d. Such functions with square-integrable coefficients in s and in the fiber variables
+are dense. Each operator in (2) is a contraction. Hence (2) converges strongly to P. For a
+dyadic approximation fd the error is at most 2kf − fd k once n ≥ d.
+
+Rotation about the third axis rotates z and acts by a direction-independent little rotation in
+these frames. Its action commutes with rescaling. On the mean, the quarter-turn preserves
+the square. On Z the remaining action on an h component is eihπ/2 . Thus DL ZFn → F with
+exactly the advertised helicity selection.
+
+The First Record as a Reference    /   Working paper                             29 December 2026   11
+
+[[page 12]]
+DISTINCTIONS      /   REFERENCE                                                                 05   PROOF
+
+The massive escape closes
+                                                                     √
+Keep the initial bound s ≤ b. A component of Fn has s ≤ b/L, |z| ≤ 1/ 2, and
+                                     √                       (                  )
+                          |p⊥ | ≤ b/( 2L),            pz = 12 s(1 − |z|2 ) − µ/s .
+
+On |µ| ≥ δ > 0, once b2 /L2 ≤ δ/2,
+                                                                   √
+                        |pz | ≥ δL/(4b),       tan ∠(p, {±e3 }) ≤ 2 2b2 /(δL2 ).                        (3)
+
+Thus this part of the record lies in two narrowing caps. At a fixed nonzero tilt the original and
+rotated caps become disjoint. The spectral projections of the two supports are orthogonal,
+regardless of their polarization content.
+
+The operators V ∗ , Π and U (g) commute with the invariant mass projections. The remaining
+contribution with 0 < |µ| < δ is bounded in absolute value by kE(0 < |µ| < δ)Xk2 . It vanishes
+as δ ↓ 0 by continuity of the finite spectral measure of the seed. This handles an arbitrary
+accumulation of massive modes at zero. The same bound removes spacelike components.
+
+One fixed energy cutoff is allowed
+Unbounded off-null energies would be a poor physical prescription. In the positive-energy
+sector restrict to a fixed maximum energy after every passage. Choose it above the initial null
+band and all of its descendants. Such masks preserve µ and only shrink the off-null supports.
+The null calculation stays exact. We use this modification in the conserving implementation.
+
+A signal can retain its norm before the tilt while being entirely massive. It is cross-comparison
+with the rotated copy that rules this out. If the angle shrinks with depth, (3) alone need not
+settle the matter.
+
+The First Record as a Reference   /   Working paper                                  29 December 2026   12
+
+[[page 13]]
+DISTINCTIONS      /   REFERENCE                                                               06   PROOF
+
+Why even continuous spin disappears
+On a null orbit the stabilizer of the standard momentum is the group of motions of the
+plane. In addition to ordinary helicities one must consider its representations with nonzero
+translation radius ρ. At fixed radius the internal variable is a point on a circle. Translations
+multiply by a plane-wave phase on that circle and rotations move the argument. This is the
+induced representation of the planar motion group.
+
+Write the fixed tilt in spinor coordinates as g = ( ac db ), b 6= 0. One has z ′ = (c + dz)/(a + bz)
+and s′ = s|a + bz|2 . The stabilizer element H(s′ , z ′ )−1 gH(s, z) has top row
+                                     (                       )
+                                        a + bz        b
+                                               ,               .
+                                       |a + bz| s|a + bz|
+
+In the rescaled comparison evaluate this at s/L. The rotation stays fixed and the transla-
+tion length grows linearly with L at every overlapping direction except a null set. A fixed
+normalization factor for translation length is absorbed into ρ.
+
+By (2) we can replace the two rescaled vectors by their strong limits at an error tending to
+zero, even though the rescaled tilt depends on L. Matrix elements on each fixed nonzero-radius
+circle are now of the form
+                       ∫ 2π
+                                  A(α)eiLρc0 cos(α−α0 ) dα,   A ∈ L1 ,   c0 > 0.
+                           0
+
+They vanish by splitting into monotone halves of the cosine, changing variables and applying
+the Riemann–Lebesgue lemma. The integrable amplitude comes from two fixed L2 fiber
+vectors. Their norm product dominates the integral and is integrable over momentum and
+the remaining representation labels by Cauchy–Schwarz. Dominated convergence finishes this
+sector, including radii accumulating at zero.
+
+On Z, DL commutes with the full Lorentz action. Together with §§4–5 this proves (1).                  □
+
+The First Record as a Reference    /   Working paper                               29 December 2026   13
+
+[[page 14]]
+DISTINCTIONS      /   REFERENCE                                                 07   REFERENCE
+
+A reference built from the seed itself
+Choose a probability distribution β without atoms on a small interval of rotation angles about
+the first axis. Take interval length below π/2. Form
+                             ∫                       ∫
+                      Mn = U (gθ )Fn dβ(θ),       M = U (gθ )F dβ(θ).
+
+Theorem 2. The actual reference converges in norm after the appropriate scale change on
+the desired sector,
+                                           kMn − DL∗ M k −→ 0.                              (4)
+
+The expression DL∗ M on the right is defined on Z. No radial dilation needs to be supplied as
+an experimental operation.
+
+Proof. On Z this follows from (2) and commutation with Lorentz transformations. Expand
+the squared norm of (1 − Z)Mn as a double integral of real inner products. Except on the
+diagonal, relative angles are nonzero tilts. By §§5–6 every such inner product tends to zero.
+The diagonal has product measure zero. Domination by kXk2 proves (4).                        □
+
+For m distinct fixed tilts with equal weights, the same proof bounds the limiting upper norm
+                    √
+outside Z by kXk/ m. A nonzero F remains detectable with a sufficiently small spread
+about identity. Rotations only about the original axis would fail the relative-tilt condition.
+
+Two different uses of the averaging
+To estimate a linear pairing with Mn one may sample the tilt classically and average signed
+comparison outcomes. For its squared norm sample two independent tilts and estimate their
+cross term. Producing the physical vector Mn by coherent addition requires the correspond-
+ing ports and phases. An incoherent mixture of output intensities implements a different
+experiment.
+
+The First Record as a Reference   /   Working paper                      29 December 2026    14
+
+[[page 15]]
+DISTINCTIONS      /   REFERENCE                                                    08   VISIBILITY
+
+What if the template and the signal miss?
+An enlarged experiment can have arbitrary other emissions. For any sequence Yn with uni-
+formly bounded norm,
+
+                       |hMn , Yn i − hM, DL ZYn i| ≤ kMn − DL∗ M k kYn k → 0.
+
+Only the part of the rescaled experiment lying in the massless helicities 2 mod 4 on the band
+of M enters. Thus even an uncontrolled spectrum outside this band is harmless under the
+stated bound. A nonzero asymptotic pairing with a fixed X certifies a nonzero response of
+that experiment in the selected sector. An echo of a seed alone does not establish the response
+of a second experiment.
+
+Matching the experiment to its own earlier version
+Suppose for now that DL ZYn restricted to one fixed rescaled band converges to y in norm.
+Take a fixed earlier experiment n0 as seed. One can run n−n0 stages, using its correspondingly
+lower initial band. On Z the scale changes compose. In the original band the limiting zero-tilt
+pairing becomes
+                                             hΠPD2n0 ZYn0 , yi.
+
+The aperture is taken in the common directional chart, with an s interval. If the averages
+converge there, this tends to kΠPyk2 as n0 grows. Rotation averaging can be chosen small
+once n0 is fixed. Thus a sufficiently mature member of the same family can serve as a seed,
+provided a suitable patch has nonzero mean. A seed with exactly zero overlap need not work.
+
+The construction does not clone a quantum state. Independent preparations or access to the
+two arms of one coherent comparison are physical inputs. The later analysis separates this
+preparation issue from the inferred geometry.
+
+The First Record as a Reference   /   Working paper                        29 December 2026    15
+
+[[page 16]]
+DISTINCTIONS       /   REFERENCE                                                                           09   COST
+
+A small program can have many paths
+             1 path                     4 paths                     16 paths                    64 paths
+             L=1                         L=2                         L=4                         L=8
+
+Each quadrant is carried by a distinct Lorentz map. Reading left to right shows the supports of the forward branches.
+The reference uses their adjoint in reverse.
+
+Consider any circuit of N fixed Lorentz paths with momentum-diagonal masks and a con-
+tractive selected output. On the cone let a unit input be supported in K/L, with ν(K) finite.
+All output lies in a union S of Lorentz images with ν(S) ≤ N ν(K)/L2 . For a fixed reference
+X the squared overlap obeys
+                                               ∫
+                             |hX, T aL i| ≤
+                                          2
+                                                       |X|2 dν ≤ kXk2∞ N ν(K)/L2 .
+                                                   S
+
+Even for an unbounded square-integrable X, absolute continuity forces vanishing overlap for
+N = o(L2 ). Our cell has 4n = L2 paths. A profile constant across the square is carried exactly
+to the target scale by the forward isometry. A binary version using triangular tiles is proved
+in aperture.md.
+
+This counts paths after expansion of the circuit. It does not count installed devices or bits
+of entropy. Continuously momentum-controlled boosts lie outside the finite-path model. The
+reference requires coherence among the alternatives. If all relative phases are forgotten, an
+angularly constant input loses a factor 1/4 in selected intensity at every reverse stage. Even
+a fixed scalar amplitude efficiency η < 1 per stage reduces the final intensity by η 2n .
+
+The First Record as a Reference    /   Working paper                                     29 December 2026         16
+
+[[page 17]]
+DISTINCTIONS      /   REFERENCE                                                           10   MATTER
+
+How little scattering is enough?
+A quarter-turn selects 2, 6, 10, . . . and their negatives. To distinguish these possibilities we
+need to know what produces the response. We return to the experiment with ten moving
+particles and one stationary bit. The gravity branch supplied the unequal-mass extension
+and independently obtained the fixed-angle argument below.
+
+Take two incident and two outgoing momenta with
+
+             P1 + P2 = P3 + P4 = 2A,             B = (P1 − P2 )/2,        C = (P3 − P4 )/2.
+
+Species are preserved on 1, 3 and 2, 4. Both spatial axes in the center frame have the same
+momentum magnitude k > 0 and form angle 0 < θ < π. For equal masses the old example
+uses k = 3/4 in mass-one units and θ = π/2.
+
+Map the events of the discrete cycle into spacetime by
+
+                                  (t, x, y) 7−→ ℓ(tA + xB + yC),      ℓ > 0.
+
+The three columns are independent. The four unit lattice flights become the four future
+vectors ℓPj . Injectivity preserves incidences and excludes new crossings. The bit follows
+A. Exchange of the two opposite pairs conserves total momentum and species. A reversible
+controlled permutation at the marker sends the axis and bit (p, b) to (b, p ⊕ b). The other
+eligible pairs turn. The accompanying traffic.py verifies the signed history, coincident
+mobile exits and restored bits.
+
+The signed exchange events have distribution
+
+                                              ∏
+                                              4
+                                                    (1 − SℓPj )δ0 ,
+                                              j=1
+
+where Sd translates by d. This algebraic construction establishes the required histories with
+ideal scattering ports. A boost of the diagram is a change of the entire apparatus. The
+stationary controls, moving supports and any timing devices must be included when asserting
+physical covariance.
+
+The First Record as a Reference   /   Working paper                             29 December 2026   17
+
+[[page 18]]
+DISTINCTIONS      /   REFERENCE                                                  11   DYNAMICS
+
+What a flight can remember
+We now give sufficient microscopic conditions for the leading comparison to be a sum of flights.
+They are distinct from the reference construction. We use a fixed nonzero future null test
+vector q and a helicity component in a laboratory polarization frame. Enlarge the diagram by
+L and examine the normalized amplitude L−1 RL (q/L). All statements apply componentwise
+to arbitrary multiplicities.
+
+Local hypothesis
+A long flight at momentum p advances a compact internal state by a continuous tick map Sp .
+Use proper-time ticks of unit duration, or fix the duration once and absorb it in the rates.
+The weak source is an accumulation of bounded tagged local contributions. In isolation a tick
+contributes ℓp (x, q) at state x times the translation phase of its position. Assume continuity
+and a regular low-frequency local limit, allowing total local approximation error o(L). Only
+the complete closed response is required to transform covariantly. A particular allocation of
+its increments to individual particles can depend on a frame.
+
+For N = O(L) actual ticks along a flight require
+                                         ∑
+                                               d(xj+1 , Sp xj ) = o(L).                      (5)
+                                         j<N
+
+A finite number of contacts of bounded duration is allowed. If interactions between distinct
+rays have influence tending to zero with separation, (5) follows on a fixed finite diagram with
+only isolated crossings. Remove small neighborhoods of the crossings in scaled time. Outside
+them separation grows uniformly with L. Inside, the number of affected ticks divided by L
+can be made arbitrarily small. The same reasoning applies to extra increments.
+
+A control that stays nearby for the full journey must be included in the local state, treated
+as another ray, or bounded independently. We assume no additional extensive source in the
+comparison. This hypothesis excludes a hidden wire running between the encounters. It does
+not require convergence of the internal state.
+
+The First Record as a Reference   /   Working paper                       29 December 2026   18
+
+[[page 19]]
+DISTINCTIONS      /   REFERENCE                                                   12   SUBSTITUTION
+
+The wave can forget a label the particle keeps
+For a fixed momentum p, let ν be a probability invariant under the isolated tick map. Define
+           ∫
+cν (p, q) = ℓp (x, q) dν(x). Different periodic or stationary internal states may have different
+averages. We need a condition that forces equality.
+
+Lemma 3.        Suppose a pair of invariant preparations can be interchanged and restored on
+an otherwise identical coasting leg of momentum p. Assume the complete substitution has no
+leading dependence on orientation in its rest frame. Assume also that its two sample histories
+realize the respective isolated means, with all other changes contributing o(L) to the tested
+difference. Then for every ordinary nonzero helicity h, cν1 = cν2 in that component.
+
+Proof. Average the closed comparison over each invariant preparation. At scaled duration T
+the limiting difference is                              ∫ T
+                                         (cν1 − cν2 )         eiq·p t/m dt.
+                                                         0
+The common stabilizer of p and q contains every rotation about the spatial direction of q in
+the rest frame of p. Such a rotation leaves the preparation unchanged at leading order, and
+multiplies the output by eihα . The difference therefore vanishes. Take any accessible T for
+which the integral is nonzero.                                                                   □
+
+It suffices to test substitutions spanning the differences of invariant means. On a finite de-
+terministic machine, a connected set of comparisons of the recurrent cycle averages suffices.
+A rotation defect of at most η at phase −1 permits at most η/2 signal in that component,
+before other errors.
+
+  A directed gyroscope can evade the premise. Averaging just one mixture over orientations
+  does not identify the means of its constituent states. A scalar channel can also retain the
+  label. This is a statement about what a particular propagating distinction can register.
+
+The First Record as a Reference   /   Working paper                           29 December 2026   19
+
+[[page 20]]
+DISTINCTIONS      /   REFERENCE                                                                         13     LIMIT
+
+Why an additive flight law emerges
+Lemma 4. Suppose all invariant probabilities on the reachable compact internal system have
+the same mean c(p, q). Under (5), replacing the actual source increments by this constant
+changes the normalized amplitude by o(1).
+                                                              ∑
+Proof. Write aj = ℓp (xj , q) − c(p, q) and Ak =                  j<k aj .   We claim maxk≤N |Ak |/L → 0.
+Otherwise a bad sequence of prefixes has length at least ϵL by boundedness. By compactness
+their empirical measures have a weakly convergent subsequence. For every continuous f ,
+                                             ∑(                        )
+                                      k −1         f (Sp xj ) − f (xj ) → 0.
+                                             j<k
+
+Indeed replace Sp xj by xj+1 using uniform continuity and (5), then telescope. The limit is
+invariant and thus has centered mean zero, a contradiction. The translation phases wj along
+                                                                                ∑
+the flight have uniformly bounded total variation. Summation by parts bounds | wj aj | by
+              ∑
+max |Ak |(1 + |wj+1 − wj |).                                                             □
+
+Consequently, for scaled endpoints x0 , x1 , the limiting response of one leg in the sum is
+
+                                                                             ms c(p, q)
+                           fs (p, q)(eiq·x1 − eiq·x0 ),       fs (p, q) =               .                        (6)
+                                                                              ip · q
+The factor is the Riemann integral along the flight, with p·q > 0. The subscript s now denotes
+species. With a common compact state space and jointly continuous tick maps and rates, c is
+continuous. Take convergent subsequences of invariant probabilities as the parameter changes
+and apply uniqueness of the mean. For profile convergence assume a common integrable
+squared envelope on the tested rescaled band, or bounded rates there for a finite-component
+output. In infinite multiplicity a uniform bound on the vector norm alone does not supply
+componentwise-to-norm convergence. Norm-continuous vector rates on compact sets do, by
+finite-dimensional approximation.
+
+The First Record as a Reference   /   Working paper                                         29 December 2026     20
+
+[[page 21]]
+DISTINCTIONS      /   REFERENCE                                                                14   ONE ORBIT
+
+The full collision table from a single pattern
+For the closed comparison in §10 the sum of (6) is, up to the chosen sign of the difference,
+
+                                      ∏
+                                      4
+                                                          (                 )
+                                            (1 − eiℓq·Pj ) f1 + f2 − f3 − f4 .
+                                      j=1
+
+The product is invariant under simultaneous frame changes. Its nonzero set is dense on the
+full frame orbit at fixed q. Each zero factor imposes a discrete set of values on a nonconstant
+analytic function. Thus continuity lets us cancel the product when deducing covariance of
+the four-term sum.
+
+Theorem 5. For a finite connected species graph, choose just one noncollinear elastic pat-
+tern on every edge and its Lorentz orbit. A single species can use a self-collision. Continuous
+functions Is with zero incoming minus outgoing sum on these tests are exactly
+
+                                                 Is (p) = as + B · p                                       (7)
+
+with one common physical covector B.
+
+Proof. Smooth all functions by a common compact approximate identity on the Lorentz group.
+This preserves all frame equations. It suffices to prove the smooth case because the space in
+(7) is finite dimensional and closed under locally uniform limits.
+
+On the unit future hyperboloid put Js (x) = Is (ms x)/ms . At a given center velocity c a pair
+has unit velocities
+
+                         x = cosh a c + sinh a n,             y = cosh b c − sinh b n
+
+where n is a unit spatial direction at c and ms sinh a = mt sinh b = k. The sum ms Js (x) +
+mt Jt (y) is equal for directions making the chosen angle. It is therefore independent of direc-
+tion. Indeed two directions at angular separation sufficiently small have a common direction
+making that angle with both. Normalize their bisector and give the common direction a com-
+ponent cos θ/ cos(separation/2) along it, completing by a perpendicular. Subdivide a path on
+the sphere.
+
+The First Record as a Reference   /    Working paper                                    29 December 2026   21
+
+[[page 22]]
+DISTINCTIONS      /   REFERENCE                                                             15   PROOF
+
+A fixed-distance graph forces an affine price
+Vary n tangentially along a spacelike vector u perpendicular to c, n. After division by k the
+result is
+                      dJs |x (u) = dJt |y (u)   if dH (x, y) = a + b = d,   x, y ⊥ u.
+
+Every such pair arises by a common Lorentz transformation. At fixed u the perpendicular
+velocities form a hyperbolic plane. Any two points of separation r < 2d have a common
+neighbor at distance d. The hyperbolic right triangle with base r/2 and hypotenuse d has
+height h determined by cosh h = cosh d/ cosh(r/2). Comparing both points to that neigh-
+bor and subdividing proves constancy throughout the plane, including agreement across the
+species edge.
+
+Along the plane the ambient vector u is parallel. Thus Hess Js (v, u) = 0 for every perpendic-
+ular pair of tangent vectors. With the positive hyperbolic metric g, this forces Hess Js = λg.
+Taking divergence in dimension three with Ric = −2g gives
+
+                                      dλ = d(3λ) − 2dJs ,     dλ = dJs .
+
+After adding a constant, the resulting J satisfies Hess J = Jg. Choose an ambient linear form
+matching its value and first derivative at one point. Along every unit geodesic both obey
+J ′′ = J, so they agree everywhere. The derivative comparison for every spacelike u identifies
+the linear forms across an edge. Restoring Is gives (7). Connectivity and desmoothing finish
+the proof.                                                                                          □
+
+One need not launch every possible collision. One does need covariance on the full orbit, or a
+dense subset with continuity. The equal-mass right-angle pattern of the original ten-particle
+history supplies the simplest case.
+
+The First Record as a Reference   /    Working paper                             29 December 2026   22
+
+[[page 23]]
+DISTINCTIONS      /   REFERENCE                                                                16   STRESS
+
+Why the surviving power is a square
+At q = (ω, 0, 0, ω) write ξ = p · q and ζ = px + ipy . A little rotation acts by ζ 7→ eiθ ζ, and
+little translations by ζ 7→ ζ + ξb at fixed ξ for complex b. In ordinary helicity the latter act
+trivially on the observed output.
+
+Covariance of the closed sums in §14 implies that the corresponding changes of fs are ambi-
+guities of type (7). Average over rotations with weight e−ihθ to take a representative of pure
+angular weight h. This changes the leg coefficient only by an ambiguity. Translation incre-
+ments are still affine on the mass shells. Differentiating those increments, distributionally if
+necessary, shows
+                                               ξ∂ζ fs ,    ξ∂ζ̄ fs
+
+are affine of weights h − 1, h + 1. Affine functions on these shells have only weights 0, 1, −1.
+If |h| > 2, both derivatives vanish, forcing zero at that angular weight. For h = 2 they must
+be Cζ and zero, respectively, with common C by (7). Integration and the negative-weight
+calculation give
+                                                    ζ2                   ζ̄ 2
+                                      fs,+2 = c+       ,   fs,−2 = c−                                   (8)
+                                                   p·q                  p·q
+modulo (7). Neither species nor frequency can change the coefficients within this connected
+family. A simultaneous axial boost preserves ξ, ζ, and a nonzero quartet fixes the coefficient
+along the null ray. Other directions use transported frames.
+
+Hence a nonzero limiting pairing in §8, under §§10–15, forces helicity two in magnitude. Since
+∫
+  (pi pj /E)eiq·x(t) dt = pi pj (eiq·x1 − eiq·x0 )/(ip · q), this is precisely the transverse kinetic stress
+up to polarization normalization. Parity would relate the two coefficients. The law is silent
+about static fields.
+
+The First Record as a Reference   /    Working paper                              29 December 2026       23
+
+[[page 24]]
+DISTINCTIONS      /   REFERENCE                                                17   BLIND DIRECTIONS
+
+Four flight lengths are necessary and sufficient
+A single scale suffices for the continuity argument. What if we require a nonzero phase factor
+at every frame without dividing through a zero? The gravity branch proposed using several
+sizes at one wave vector. There is an exact count for the family with steps ℓPj .
+
+Proposition 6. Four sizes suffice to avoid common phase zeros on the entire Lorentz orbit,
+and no choice of three suffices. On compact frame patches a single sufficiently short size can
+work.
+
+Proof. Use ℓsj for j = 0, 1, 2, 3, s = 21/4 . If all products vanish, each zero requires a different
+leg because ratios of the sizes are irrational. Thus ℓq · Pr(j) = 2πnj s−j with positive integers
+nj for a permutation r. Momentum balance gives a nontrivial rational linear relation among
+1, s−1 , s−2 , s−3 . This contradicts degree four by Eisenstein’s criterion.
+
+Conversely assign any three positive sizes to three distinct legs. These momenta are inde-
+pendent and span a timelike three-space of signature (1, 2). Dot products with them are a
+system of linear coordinates on this subspace. Every future timelike vector in the subspace
+extends to a future null vector by adding a perpendicular spatial component. Hence the three
+possible dot products contain an open cone in the positive octant. It meets the rectangular
+lattice of multiples of 2π divided by the respective sizes. To see this, scale an interior point
+sufficiently far and round each coordinate. Move the resulting null vector back to the fixed q
+by a Lorentz transformation of the whole diagram. This is a common zero.                          □
+
+The four products give a strictly positive sum of squared magnitudes on every compact frame
+patch. There is no angle-independent global conditioning guarantee. At fixed q on the unre-
+stricted orbit all factors can approach zero together by a common boost. This is a statement
+about avoiding exact zeros of these filters, not a minimum number of measurements for every
+inverse problem.
+
+The First Record as a Reference   /   Working paper                            29 December 2026   24
+
+[[page 25]]
+DISTINCTIONS      /   REFERENCE                                                     18   RECOIL
+
+What pays for changing the frequency?
+Transforming the signal alone does not conserve its four-momentum. Include a reservoir. We
+now work with a positive-energy particle realization, in units where the representation labels
+are physical momenta. This identification uses a choice of action unit beyond the ratio in
+section D.
+
+An obstruction with one body
+Suppose a photon of energy ≤ C/L meets one free massive carrier of fixed mass m with energy
+bounded initially by R. Total invariant mass squared exceeds m2 by at most 4RC/L. If an
+outgoing photon has energy at least A > 0, the excess would be at least
+
+                                      2A(E ′ − |k′ |) ≥ Am2 /(R + C/L)
+
+for the same outgoing mass, a contradiction at large L. A fixed normal input with an energy
+tail is treated by truncation and then R → ∞. An internal mass change or a second recoiling
+body changes the problem.
+
+The extra freedom provided by two
+Take two distinguishable free massive carriers with total momentum Q = k1 + k2 , invariant
+              √
+mass M = Q2 and rest-frame direction n. Their product shell measure is
+                                                √
+   d 3 k1 d 3 k2   κ(M ) 4                        [M 2 − (m1 + m2 )2 ][M 2 − (m1 − m2 )2 ]
+                 =      d Q dΩ(n),     κ(M ) =                                             .
+   2E1 2E2          4M                                           2M
+At fixed total momentum use the rest frame and the energy delta. Its radial derivative is
+κ(1/E1 + 1/E2 ), giving the stated density. Multiplication of amplitudes by its square root
+gives flat total-momentum normalization in the interior M > m1 + m2 , Q0 > 0. Thus two
+fixed masses provide a continuum of total invariant masses. The remaining direction can be
+a spectator.
+
+The First Record as a Reference   /   Working paper                      29 December 2026    25
+
+[[page 26]]
+DISTINCTIONS      /   REFERENCE                                             19   CONSERVATION
+
+A conserving realization with bounded recoil
+Choose the fixed ceiling from §5 and a reservoir wave function Ω(Q) supported deep enough
+in the interior that all differences of admitted momenta keep it inside. In flat normalization
+change variables from reservoir momentum Q to total R = Q + p. In each such block a
+product input becomes
+                                         XR (p) = X(p)Ω(R − p).
+
+Apply the same signal contraction in every safe block. Its output at p′ automatically carries
+reservoir momentum R − p′ . A branch shifts the reservoir by p − p′ . On successive steps these
+shifts telescope. No assumption that the reservoir resets at every step is needed.
+
+Implementation matters
+For a contraction C a two-port unitary has blocks
+                             (                               )
+                                    C         (I − CC ∗ )1/2
+                                                                  .
+                                       (I − C ∗ C)1/2   −C ∗
+
+The identity Cf (C ∗ C) = f (CC ∗ )C verifies the cross terms. Use the unitary at fixed R,
+extend by identity outside the admitted blocks, and move failed amplitudes to fresh orthogonal
+outputs. Reusing an occupied rejection port can feed a failure back into the next pass. The
+products in §2 require a failure history or equivalent storage.
+
+The measured interference is the integral of (1) applied to XR before taking the limit, with the
+tilt also acting at fixed R. Domination by kXR k2 justifies interchange. Finite recoil coherence
+can change angular cancellation. It cannot manufacture a new ordinary massless sector. For
+a wave function scaled to width W the norm error against an unchanged broad reservoir is
+at most 2P k∇Ω1 k2 /W on admitted paths of Euclidean momentum norm ≤ P , as detailed in
+aperture.md.
+
+This abstract gate conserves translations. It uses a prepared reservoir, a laboratory frame
+and momentum-selective operations. We have no local relativistic scattering law implementing
+every such block.
+
+The First Record as a Reference   /   Working paper                      29 December 2026    26
+
+[[page 27]]
+DISTINCTIONS        /   REFERENCE                                                        20   READOUT
+
+One excitation can measure the echo
+For a normalized one-particle input f let A be a successful contraction including its failure
+record. Split its accepted output coherently, apply the tilt U on one path and recombine.
+Assign values +1, −1, 0 to the outputs with probabilities
+
+                              p± = 14 k(I ± U )Af k2 ,      p0 = 1 − kAf k2 .
+
+Then p+ −p− = RehAf, U Af i. The absolute phase of the input cancels. The shift and tilt can
+include the reservoir as in §19. With independent preparations, m trials give error probability
+at most 2e−mδ /2 for additive tolerance δ by the bounded-variable exponential bound. This is
+                2
+
+a uniform count for fixed additive tolerance. It is not a finite proof of the limiting atom.
+
+A different task with an exact price
+Suppose a binary signal acts exclusively as a sign flip on an occupied arm of gap ∆ = ℏω1 /L.
+Let D be the trace-distance bias of the accessible final answers. In any coherent or purified
+adaptive protocol the overlap of the two global histories changes at passage j by −2hψ0 |N |ψ1 i,
+where N projects onto the occupied arm. Its magnitude is bounded by p0,j + p1,j . The final
+                              √
+overlap has magnitude at most 1 − D2 . Hence the minimum equal-prior summed traversal
+energy is
+                                              ∆     √
+                                                (1 − 1 − D2 ).
+                                              2
+                                       √
+One split with occupation (1 −             1 − D2 )/2 attains this. For perfect readout, split one sta-
+tionary excitation equally and recombine after the sign. Copy the port to a degenerate bit
+and conditionally route the excitation back.
+
+This sign operation is an extra coupling. An arbitrary field need not implement it. Keeping
+or erasing the answer is a separate resource. The proof and limits for a finite stock appear in
+quantumread.md.
+
+The First Record as a Reference   /   Working paper                             29 December 2026    27
+
+[[page 28]]
+DISTINCTIONS      /   REFERENCE                                                 21   FORMATION
+
+Cheap signals can need many energy levels
+Suppose an observer must supply each of K distinct gaps ∆j to a fresh empty one-quantum
+arm. All energetic controls are inside stationary stock W . The stock is returned exactly in
+product with a degenerate answer. Assume the sign is the only access to the tested input.
+
+In any occupied initial energy shell E, unless E − ∆j is an available stock energy, that arm
+cannot be occupied. The sign has no effect. Exact product return demands the same answer
+distribution conditional on each restored shell. Even nonzero bias at every gap therefore
+requires at least K + 1 distinct stock energies. This is sharp. Take one populated level
+E0 = max ∆j and one complement E0 − ∆j for each arm, with an energy-conserving split on
+each resonant pair.
+
+A limit that persists without exact return
+If the fixed stock has a finite partition function Z(β) at some positive β, it has only finitely
+many levels below any finite threshold. For any initial stationary distribution and energy
+cutoff B, the mean bias satisfies
+
+                                  1 ∑
+                                       K
+                                                         Z(β)eβB
+                                        Dj ≤ Pr(E > B) +         .
+                                  K j=1                    K
+
+Below B, each occupied shell can service at most the indicated number of different gaps. In
+fact along any sequence of distinct gaps the bias tends to zero by dominated convergence over
+shells. A fixed finite-temperature stock cannot supply an unbounded list of distinct resonances
+in this model.
+
+  An excitation arriving already in the tested arm or a translating pair of unconfined par-
+  ticles is a different resource. A classical continuous spectrum or an externally retuned
+  Hamiltonian cannot be counted as a fixed finite stock. The level bound also differs from
+  a universal free-energy bound, as the mixed-state example in the supplement shows.
+
+The First Record as a Reference   /   Working paper                      29 December 2026    28
+
+[[page 29]]
+DISTINCTIONS      /    REFERENCE                                                         22   COLLECTOR
+
+Collecting a shape the observer does not know
+Let K be a d-dimensional space of one-particle shapes. Supply Q independent slots each
+containing one excitation in the same unknown normalized mode f . No absolute phase is
+supplied. Can a fixed interaction store them all in the same port without a mode-specific
+sorter?
+               ⊕Q
+Use memory            n=0 Sym
+                                n
+                                    K and one slot C|0i ⊕ K. For each n < Q let Cn be the canonical
+isometric inclusion of a fully symmetric tensor into Symn K ⊗ K. Exchange the orthogonal
+subspaces
+                                    Symn+1 K ⊗ |0i        ←→       Cn (Symn+1 K)
+
+using this inclusion and its adjoint. Act by identity on the remainder. The same involution S
+at each encounter maps |nf i|f i to |(n+1)f i|0i. Its intertwining with every simultaneous single-
+particle unitary implies conservation of every common additive one-particle Hamiltonian.
+
+Minimum clean storage
+The pure powers f ⊗n span the symmetric subspace by polarization. An isometry emptying all
+slots with no hidden remainder must carry that span. Distinct total numbers are orthogonal
+in a number-preserving model starting with a sharp occupation. Supporting every stopping
+count therefore requires exactly
+                                           Q (       )             (         )
+                                           ∑   n+d−1                   Q+d
+                                                               =
+                                           n=0
+                                                     n                  d
+
+memory dimensions. Stopping means that no further slots arrive. A vacuum slot reverses a
+load.
+
+The inputs are consumed. There is no cloning. The interaction is nonlinear in mode operators.
+Under passive linear optics alone, the largest eigenvalue of the one-body matrix of separate
+unit occupations remains one, so no output mode can collect them all in expectation. The
+allowed operation matters.
+
+The First Record as a Reference       /   Working paper                            29 December 2026   29
+
+[[page 30]]
+DISTINCTIONS      /   REFERENCE                                                    23   AUTONOMY
+
+An interaction without a timed pulse
+There is a time-independent scattering realization for the collector in an effective one-
+dimensional model. Let x be relative position, P = −iℏ∂x , m > 0 a transport mass and Hint
+the additive internal Hamiltonian. Put
+
+                 G = π2 (I − S),         D(x) = e−iθ(x)G ,   H0 = P 2 /(2m) + Hint ,
+
+where θ rises smoothly from zero to one with compact derivative. Since G commutes with
+Hint ,
+                            H = DH0 D∗ = (P + ℏθ′ (x)G)2 /(2m) + Hint .
+
+This is self-adjoint on the conjugated free domain and bounded below when Hint is. The
+square includes the derivative of its coefficient.
+
+An incoming positive-momentum packet has asymptotically all its weight to the left of the
+contact at early times and to the right at late times. This follows by free propagation for
+smooth compact momentum support away from zero and then density. On the two sides D
+respectively tends to I and S. Conjugating the free evolution gives the scattering operation
+S with no reflected packet or time delay. Position supplies the trigger. The ordered contacts,
+internal interaction and prepared transport are still physical inputs.
+
+How much mismatch can be tolerated?
+For incoming shapes fj , the squared overlap with the ideal final state |Qf i and all source
+              ∏
+slots empty is j |hf, fj i|2 by unitarity. A constant per-slot mismatch suppresses this fidelity
+exponentially. This comparison demands a particular complete output. A weaker task that
+accepts any stored shape has a different probability.
+
+The contact realizes the internal collector. It does not establish local relativistic implemen-
+tation of the angular transformations used for the spectral test.
+
+The First Record as a Reference   /   Working paper                         29 December 2026   30
+
+[[page 31]]
+DISTINCTIONS      /   REFERENCE                                                           24      WORK
+
+The price of obtaining an energy increase
+A balanced splitter on the collected number state creates two arms with a well-defined relative
+coherence and zero absolute field expectation. Suppose the one-quantum energy is eL = e/L.
+Write N, M for mean numbers in the stored arm and pump, and k = J/(2eL ) ≥ 1 for a
+desired mixed energy J. Consider a passive output uR + vP calibrated so that the pump
+alone contributes one unit, |v|2 M = 1. A signed mixed term J requires
+
+                      |u|2 N ≥ k 2 ,       |u|2 + |v|2 ≤ 1,      N ≥ k 2 M/(M − 1).
+
+Minimizing N + M gives (k + 1)2 at M = k + 1. The favorable arm gains only J/2 + eL at
+this optimum. To require a gain at least J itself, compare its actual energy change
+
+                                           J + eL [1 − (1 − |u|2 )N ]
+
+to J. This requires N ≤ M , hence M ≥ k 2 + 1. The exact minimum total becomes 2(k 2 + 1),
+                                                  √
+attained with N = M = k 2 + 1 and (u, v) = (k, 1)/ k 2 + 1. A tap then returns the original
+arm’s mean and sends mean work J away. The pump pays. The stored arm’s reduced state
+returns for a fixed-number parent. Correlations with the rest need not return.
+
+Three resource scalings in this model
+At fixed J the count grows as L2 and total energy as L. At fixed mode dimension d, the
+minimum capacity of the general clean collector at that count is 2d log2 L + O(1) bits. The
+exact optimization is in mean energies, with integral totals or counted randomization. It
+applies to the calibrated passive transfer after collection. It is not a lower bound on every
+way to detect a signal.
+
+The same power of L in the path count of §9 has a different derivation. No universal gravi-
+tational area law follows from the coincidence.
+
+The First Record as a Reference   /    Working paper                           29 December 2026     31
+
+[[page 32]]
+DISTINCTIONS      /   REFERENCE                                                    25   AUTONOMY
+
+The signal is also a clock
+Passing from one scale to the next moves the signal into a distinguishable frequency
+band. Even without a separate counter, the output now records how many times the
+device has run.
+
+Take one fixed unitary W for a closed step, including the routing controls, failed outputs,
+recoil and timing degrees of freedom. The initial pure state is x, kxk = 1. At step n the
+intended output belongs to projection En . Require mutually orthogonal success projections
+for different depths. For the reference use an initial s band [a, b] with b < 2a and read before
+the final tilt. The intervals [a/2n , b/2n ] are disjoint. Wider intervals admit a fixed stride and
+the corresponding power of W .
+
+Put pn = kEn W n xk2 . Let the probability measure of the unitary step in the initial state be
+
+                                              µx = w dm + µs ,
+
+where m is normalized uniform measure on the unit circle and µs is singular. This is the spec-
+trum of the entire repeated update, a different quantity from the four-momentum spectrum
+of the signal.
+
+Theorem 7. The following bound is sharp for every such spectral law,
+
+                                                           ∫
+                                              1 ∑√
+                                                N −1
+                                                                 √
+                                      lim sup      pn ≤              w dm.                      (9)
+                                        N →∞ N n=0
+
+A persistent lower bound pn ≥ p > 0 requires absolutely continuous spectral weight at least
+p. An exclusively singular continuous spectrum fails just as an exclusively discrete spectrum
+does. No assertion about a sparse subsequence follows from a zero average.
+
+The statement concerns one autonomous update. Selecting a new device or a new initial state
+for each requested depth changes the task. A clock supplied to perform that selection belongs
+in the inventory of a closed implementation.
+
+The First Record as a Reference   /    Working paper                         29 December 2026   32
+
+[[page 33]]
+DISTINCTIONS      /   REFERENCE                                                                    26   PROOF
+
+The spectral price of marking each step
+                         √
+Proof. Put en = En W n x/ pn at a success of positive probability, and en = 0 otherwise. They
+are orthonormal apart from zero terms. Choose a subsequence on which the left side of (9) is
+attained as a limit. Pass to a further weakly convergent subsequence of
+                                             1 ∑ −n
+                                      yN =         W en ,        yN ⇀ y.
+                                             N n<N
+                                                                                                        ∑
+Then hy, xi equals the limiting mean amplitude. For a Laurent polynomial P (z) =                                  j
+                                                                                                            j cj z ,
+reindex to get                                         (                  )
+                                       1 ∑ −k              ∑
+                                               N −1
+                            P (W )yN =       W                  cj ek+j       + o(1).
+                                       N k=0                j
+
+Use zero for indices outside the sample. Only a bounded number of boundary terms occur for
+fixed P . Each inner sum has norm at most kck2 . Weak lower semicontinuity gives kP (W )yk ≤
+kP kL2 (m) . By uniform approximation of square roots of continuous nonnegative functions this
+                                                                          ∫√
+means µy ≤ m. Cauchy–Schwarz in the spectral fibers bounds |hy, xi| by        w dm.         □
+
+Equality and its operational meaning
+                                                      √
+On L2 (m) ⊕ L2 (µs ) take W to multiply by z and x = ( w, 1). Project onto the line through
+(z n , 0) at step n. The mean and each individual amplitude equal the bound. This example
+realizes abstract step histories. It makes no spatial locality claim.
+
+Perfect performance forces w = 1 almost everywhere and no singular remainder by equality
+in Cauchy–Schwarz. Thus all nontrivial Fourier coefficients vanish and the step states are
+mutually orthogonal. If the closed update preserves a Hamiltonian with finite partition func-
+tion, every energy eigenspace is finite dimensional and they span the space. The update then
+has pure point spectrum. Purifying a mixed input with an idle copy does not change that
+conclusion.
+
+The First Record as a Reference   /    Working paper                                    29 December 2026         33
+
+[[page 34]]
+DISTINCTIONS      /   REFERENCE                                                     27   FINITE LIFETIME
+
+How many scales can a finite stock serve?
+Let an observer guess a uniformly random depth among N ≥ 2 choices by a fixed measurement
+of the complete output. Let p̄ be the mean probability of a correct guess. A failure result
+may be assigned a guess. For a pure initial state the dimension of the span of those step
+states must be at least N p̄. Indeed, if P projects to the span and {Mn } is any guessing
+measurement,
+                            ∑                           ∑
+                                  hW n x, Mn W n xi ≤       Tr(P Mn ) = rank P.
+                             n                          n
+
+For a mixed initial state ρ assume W preserves a Gibbs reference γ = e−βH /Z with Z < ∞.
+Use nats. With finite mean energy E and entropy S,
+
+                      βE + log Z − S(ρ) ≥ log N − h2 (p̄) − (1 − p̄) log(N − 1).                     (10)
+
+Here h2 is binary entropy with natural logarithms.
+
+Proof. Compare the joint state of the depth label and the corresponding step state with the
+product of the uniform label and γ. Their relative entropy is D(ρkγ) by preservation. Apply
+the guessing measurement, retaining only the event that the guess is correct. Its reference
+probability is 1/N . Relative entropy cannot increase. Expanding the binary divergence yields
+(10).                                                                                                  □
+
+For perfect readout the price is at least log N . A cyclic shift of N degenerate states from
+one clean initial state attains equality for the first N steps. It then wraps around. For initial
+wavelength λ and size range through 2N −1 λ, this particular bound grows only as the logarithm
+of the number of doublings.
+
+  The left side is the dimensionless excess free energy of the full initial stock at the chosen
+  temperature. The inequality is a preparation bound. It does not charge this amount as
+  heat on every trial or prohibit external records.
+
+The First Record as a Reference    /   Working paper                              29 December 2026     34
+
+[[page 35]]
+DISTINCTIONS      /   REFERENCE                                                              27B   MAINTENANCE
+
+When every test reads only one bit
+The gravity branch suggested adding the cost of staying operational to that of telling the
+time. We can make this local in scale. Let Φ be the complete update, with invariant reference
+γ, and let σk average the first 2k states, starting at depth zero. Then
+                                          k
+                                  τk = Φ2 (σk ),      σk+1 = (σk + τk )/2.
+
+At each k ask only whether the system is in the early or late half of this block. Let bk be
+any achieved bias, so success is (1 + bk )/2. For the final average σm consider a separate two-
+outcome test of future operation. Let s and r be its probabilities of passing on σm and γ.
+The measurements can be incompatible.
+
+Corollary 8. With dbin the binary relative entropy in nats,
+
+                                        ∑[
+                                        m−1                (
+                                                               1 + bk
+                                                                        )]
+                         D(ρkγ) ≥             log 2 − h2                     + dbin (skr).
+                                        k=0
+                                                                 2
+
+Proof. Expanding the logarithms gives the average of the two relative entropies to γ as
+D(σk+1 kγ) plus their equal-weight Jensen–Shannon divergence.                        The average is at most
+D(σk kγ) by data processing, with equality for a unitary preserving γ. The divergence is the
+mutual information of the equiprobable binary label with the quantum output. Keeping only
+the event of guessing correctly gives the bracket by data processing against the independent
+label and average state. Telescope and apply the final test.                                                □
+
+Each bracket is at least bk2 /2 by elementary differentiation. Even without a single decoder for
+                                                                    ∑
+all depths, a fixed preparation of finite relative entropy satisfies k b2k < ∞. And if a specified
+equilibrium test has r ≤ e−κn , the last term costs at least sκn − log 2. The equilibrium rarity
+of survival is an empirical input. The time information and the remaining cost of viability
+cannot both use the same initial resource in full.
+
+The First Record as a Reference   /   Working paper                                      29 December 2026   35
+
+[[page 36]]
+DISTINCTIONS      /   REFERENCE                                                27C   CONVERSE
+
+The exact threshold for a memory of time
+Theorem 9. A prescribed sequence 0 ≤ bk ≤ 1 of achievable binary biases in §27B can be
+realized by a fixed autonomous process with finite relative entropy to an invariant probability
+if and only if
+                                                ∑
+                                                      b2k < ∞.
+                                                k≥0
+
+The gravity branch found a converse using a family of cyclic wheels. Here one binary counter
+suffices. The claim allows infinite memory and different measurements at different levels.
+Each finite truncation is an ordinary reversible counter.
+
+Proof. Necessity follows from §27B. For sufficiency use an infinite sequence of bits, least
+significant first, updated by adding one with carries. Uniform independent bits are invariant
+because the low m bits undergo a cyclic permutation for every m. Choose a finite prefix after
+which all bk ≤ 1/4. Initially set the prefix to zero. Independently bias the other bits towards
+zero by ak = 4bk , meaning that zero has probability (1 + ak )/2. On the prefix set ak = 1.
+
+At level k let M = 2k and let F be the distribution function of the initial low word r modulo
+M . Add a uniform early shift from 0 through M − 1. The observed low word l is uniform
+and independent of r. There was a carry precisely if r > l. The next bit has conditional bias
+ak (2F (l) − 1). The late half flips this bit without changing l. Thus their total variation on
+the first k + 1 bits is ak times the uniform mean of |2F (l) − 1|.
+
+Couple each initial bit to a fair one using the same uniform draw. The initial word is no
+larger, so F (l) ≥ (l + 1)/M . The upper half of the sum alone gives a mean of at least 1/4 for
+M ≥ 2. Prefix tests are perfect. Random guessing can reduce any excess bias.
+                                                                ∏                     ∑
+The finite likelihood ratios form a martingale of second moments j<m (1 + a2j ) ≤ exp( a2j ).
+They converge in L2 to a probability density with finite relative entropy. The first m tests
+use only the low m bits.                                                                      □
+
+The result prices preparation information. It grants neither a finite time for an arbitrarily
+long carry nor a bounded physical realization of infinitely many bits.
+
+The First Record as a Reference   /   Working paper                      29 December 2026     36
+
+[[page 37]]
+DISTINCTIONS                  /   REFERENCE                                                                 28    REPLAY
+
+What finite experiments can distinguish
+                              One axis and a fixed input                           Internal circle factor
+                             Aligned                                1.0
+                   102
+                             Small mismatch
+                   101
+  Output energy
+
+                             Large mismatch
+                                                                    0.5
+                   100
+
+                  10−1
+                                                                    0.0
+                  10−2
+                                                                              Zero radius
+                  10−3                                                        Positive radius
+                                                                   −0.5
+                         0    2      4     6       8    10    12          0    2       4      6      8       10    12
+                                         Depth                                 Depth (continuous interpolation)
+
+Left, a small direction mismatch can look cheap for many depths before its cost grows. Right, the circle factor for
+a uniform internal weight is a Bessel function. A sufficiently small positive radius can imitate zero at all measured
+depths.
+
+The left panel uses an input direction on a tile boundary, center offsets (1/2, 1/2)/L, and
+a transverse price perpendicular to that offset. With d the transverse magnitude and t =
+√
+  1 − d2 , the output energy is 1.5(1 + t)/(2L) + (1 − t)L/2. The right panel uses J0 (0.025L)
+as one factor of a tilted comparison. It is not a complete packet simulation.
+
+Controls supplied in the archive
+The replay checks 19,137 finite momenta with independently split losses at six depths, 10,001
+extremal directional splittings, 800 branch maps and 600 little elements. It also tests unequal-
+mass event embeddings and boosted elastic sums. The separate programs test recoil kine-
+matics, collection of unknown modes, stationary sign discrimination and orbit bounds. They
+verify examples and arithmetic identities. The arguments on spectral limits are analytic.
+
+What would falsify the model?
+A measured defect above (B) rules out the combined price, sorting and covariance model.
+A large signal that survives at small depth is compatible with an arbitrarily light massive
+component. A working finite aperture at one depth places no guarantee on its next use.
+Closing the readout requires recording the rejected trials too.
+
+The First Record as a Reference               /   Working paper                                 29 December 2026        37
+
+[[page 38]]
+DISTINCTIONS       /   REFERENCE                                                                       29   SCOPE
+
+What the construction actually buys
+The two implications
+Faithful, affordable routing along two axes selects lightlike propagation in a positive vector
+cost table. The angular comparison then tests the ordinary massless response without an
+independently prepared long-wave reference. The latter test also stands alone if an invariant
+comparison space is already available.
+
+A persistent comparison with a closed flight family, plus the local and replacement hypotheses,
+fixes the universal leading stress coupling on a connected family. It does not prove that an
+apparatus built from arbitrary interactions can execute the routes. A prescribed flat geometry
+with an independent tensor field is still possible. Finite closed apparatuses face the separate
+lifetime bound.
+
+Earlier work and sources
+The companion branch’s What Can a Closed Observer Afford? and subsequent exchanges
+motivated the price table, the unequal-species collision orbit, the common flight embedding
+and the loss test. What a Wave Must Carry contains the earlier fixed-reference argument and
+the energy calibration. This paper uses the following established mathematical context.
+
+Representations. X. Bekaert and N. Boulanger, The unitary representations of the Poincaré
+group in any spacetime dimension. P. Schuster and N. Toro, On the Theory of Continuous-
+Spin Particles. The classifications and little groups are standard.
+
+Universal radiation. S. Weinberg, Phys. Rev. 135, B1049 (1964). T. He et al., BMS
+supertranslations and Weinberg’s soft graviton theorem. The leading stress factor is familiar.
+Our argument concerns closed histories and a restricted collection of tests.
+
+Reference and entropy resources. S. Bartlett, T. Rudolph and R. Spekkens, Reference
+frames, superselection rules, and quantum information. M. Wilde, From Classical to Quantum
+Shannon Theory. D. Reeb and M. Wolf, An improved Landauer Principle with finite-size
+corrections.
+This is a research draft. No priority, peer review or formal verification is claimed. The accompanying files include
+derivations, executable checks and the progression of hypotheses.
+
+The First Record as a Reference   /   Working paper                                     29 December 2026         38

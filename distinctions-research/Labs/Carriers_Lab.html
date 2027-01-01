@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carriers Lab · Common World</title>
+<style>
+:root{--navy:#142f45;--sea:#00685d;--clay:#ad3b12;--fog:#e5f2ef;--s:#466071;--border:#c5d6d7}
+*{box-sizing:border-box}body{margin:0;color:var(--navy);background:#f5f7f5;font:17px/1.5 system-ui,Arial,sans-serif}
+header{background:var(--navy);color:white}header>div,main{max-width:980px;margin:auto;padding:32px 4%}main{padding-top:20px}h1,h2,h3,p{margin:0 0 13px}h1,h2{font:normal clamp(2.1rem,5vw,3.5rem)/1.16 Georgia,serif;letter-spacing:-.025em}
+h2{font-size:clamp(1.63rem,3.4vw,2.1rem)}h3{font-size:1.2rem}p{max-width:44em}header p{color:#cee4e5}header small,.k{font-weight:750;letter-spacing:.11em;font-size:.76rem;color:#96dcd3;display:block;margin-bottom:10px}.k{color:var(--sea)}
+section{background:white;border:1px solid var(--border);border-radius:15px;padding:clamp(14px,3.3vw,32px);margin:0 0 22px}
+.controls,.pair,.legend{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px}.controls{margin:14px 0}.controls label{font-size:1rem}
+button,select{font:inherit;color:inherit;line-height:1.4;min-height:40px;border-radius:7px;padding:6px 11px;background:white;border:1px solid #9fb9b7;cursor:pointer}select{appearance:none;min-height:42px;line-height:normal;padding:5px 9px;background:#e5f2ef;color:#00594f;text-decoration:underline;text-underline-offset:3px}button:hover{background:var(--fog)}button:focus-visible,select:focus-visible{outline:3px solid #ce631b;outline-offset:2px}
+button.main{color:white;background:var(--sea);border-color:var(--sea)}input{accent-color:var(--sea);height:18px;width:18px;vertical-align:middle}
+#words{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0}#words button{font:700 1.35rem/1.3 ui-monospace,monospace;color:var(--sea);padding:10px 4px}#words span{display:block;color:var(--s);font:500 .84rem/1.4 system-ui}
+.board{border-radius:11px;background:#f1f6f6;padding:16px}.source{text-align:center;font-size:1.06rem}strong{font-weight:700}svg{display:block;max-height:138px;margin:0 auto;width:100%}.pair{gap:10px;align-items:stretch}.pair>div{background:white;border-radius:9px;flex:1 1 200px;padding:15px;line-height:1.8}.right{border-top:4px solid var(--clay)}.left{border-top:4px solid var(--sea)}
+code,.num{font-family:ui-monospace,monospace;font-weight:700}#msg{padding:14px;border-radius:7px;background:var(--fog);color:#005447;margin:14px 0}#msg.fail{background:#fff0e7;color:#943510}
+.muted,small,.legend{color:var(--s);font-size:.91rem}.muted{margin-bottom:0}.legend{display:flex;gap:8px 18px;margin:14px 0}.legend span:before{content:"";display:inline-block;background:var(--c);width:.82em;height:.82em;margin-right:5px;border-radius:2px}
+#trace{display:grid;grid-template-columns:repeat(16,1fr);gap:4px;margin:16px 0}
+#trace button{border:0;min-height:0;aspect-ratio:1.1;padding:0;font-size:.85rem;color:var(--navy);font-variant-numeric:tabular-nums;background:#e1ebea;border-radius:4px}#trace button[data-t="A"]{background:#ad3b12;color:white}#trace button[data-t="B"]{background:#683b64;color:white}#trace button[data-t="G"]{background:var(--sea);color:white}#trace button.now{outline:2px solid var(--navy);outline-offset:1px}
+#stepinfo{border-left:3px solid var(--sea);background:#f4f8f7;padding:12px 15px;min-height:80px}.plot{margin:20px 0}.row{display:grid;grid-template-columns:5.4em 1fr 4.5em;gap:10px;align-items:center;margin:9px 0;font-variant-numeric:tabular-nums;font-size:.95rem}.bar{background:#eef2f2;height:20px;border-radius:4px;overflow:hidden}.fill{height:100%;background:#72b2a9}.chosen .fill{background:var(--sea)}.chosen{font-weight:700}.row span:last-child{text-align:right}
+footer{color:var(--s);font-size:.88rem;margin-bottom:30px}summary{font-weight:700;cursor:pointer}details{margin:16px 0}details p{margin:10px 0}
+@media(max-width:610px){#trace{grid-template-columns:repeat(8,1fr)}#words{grid-template-columns:repeat(2,1fr)}.board{padding:10px}body{font-size:16px}.controls{gap:8px 12px}.pair>div{flex-basis:120px;padding:9px;font-size:.91rem}#trace button{font-size:.8rem}.row{gap:6px}.pair>div{overflow-wrap:anywhere}}
+input[type=range]{width:100%;margin:9px 0;height:24px}label{font-weight:600}output{font-variant-numeric:tabular-nums;font-weight:650;color:var(--sea)}.cap{display:flex;justify-content:space-between;gap:6px;align-items:center;flex-wrap:wrap}.marks{display:grid;gap:4px;margin:6px 0 16px}.marks>span{text-align:center;font-weight:750;background:var(--fog);color:var(--sea);padding:6px 0;border-radius:5px}.marks .neg{background:#fbe9e1;color:var(--clay)}.measure{color:var(--navy);font:normal 2.05rem/1.2 Georgia,serif;margin:3px 0}.explain{border-left:4px solid var(--sea);padding:12px 14px;background:#eff6f6;margin:15px 0}.explain.fail{background:#fff0e9;border-color:var(--clay)}.board>.pair div{min-width:0}.mark{background:var(--sea);margin:1px;height:1em;border-radius:2px;flex:1}.score{display:flex;margin:8px 0}.muted{font-size:.92rem}.linear{margin:8px 0 16px}svg{max-height:none}footer{padding:0 4px}button[aria-pressed=true]{background:var(--navy);color:white}.row{grid-template-columns:4.7em 1fr 4.3em}.pair small{line-height:1.25;display:block;margin-bottom:4px}.ruler{display:flex;justify-content:space-between;font-size:.84rem;color:var(--s)}.bar{height:15px}.stats{font-size:.95rem;margin-top:9px}.tile{font-size:.9rem;color:var(--s);margin:12px 0 3px}summary{color:var(--sea)}.c{color:var(--clay)}.c .fill{background:var(--clay)}
+
+.slotline{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin-top:7px}
+.owner{font:normal 1.72rem Georgia;text-align:center;background:#fff;border:1px solid #bed6d0;padding:10px 0;border-radius:8px}
+.owner>div{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin:10px 2px 0}
+.owner span{background:#e3eaeb;padding:5px 0;text-align:center;border-radius:4px;font:650 .9rem system-ui;color:var(--s)}
+.owner .a{background:var(--sea);color:white}.owner .b{background:#b74c1c;color:white}
+#jumps{width:83.333%;margin:10px auto 0;display:grid;gap:6px;grid-template-columns:repeat(5,1fr)}
+#jumps button{font-weight:bold;padding:3px 0;font-size:1.28rem;min-width:0}.marks{gap:2px;grid-template-columns:repeat(13,1fr)}.marks button{font-size:.91rem;min-width:0;padding:0}
+#orbits{display:grid;gap:3px;grid-template-columns:repeat(12,1fr);margin:18px 0}
+#orbits div{border:1px solid #bed6d0;background:white;border-radius:5px;display:flex;padding:5px 2px;gap:2px}
+#orbits span{height:26px;border-radius:3px;flex:1;background:#dbe6e5}
+#orbits span.on{background:var(--sea)}#orbits span.root{background:var(--clay)}
+#cuts{display:grid;grid-template-columns:repeat(11,1fr);width:91.666%;gap:2px;margin:auto}
+#cuts button{padding:4px 0;font-weight:700;min-width:0}
+#cuts button[aria-pressed=true]{background:var(--clay)}#cuts button:disabled{opacity:.6;cursor:not-allowed}
+@media(max-width:570px){.owner{font-size:1.34rem}.owner span{font-size:.67rem}.owner>div{margin:8px 1px 0;gap:1px}.slotline{gap:2px}#orbits{gap:1px}#orbits div{padding:3px 1px;gap:1px}.measure{font-size:1.6rem}#cuts{width:98%}.board>.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.pair small{font-size:.83rem}button{font-size:1rem}}
+
+.labs-bar{display:flex;justify-content:space-between;align-items:center;padding:0 max(5%,(100% - 1120px)/2);color:#c1e5da;background:#102d38;font:600 14px/1.3 system-ui,sans-serif}
+.labs-bar a{display:inline-flex;align-items:center;min-height:44px;color:#fff;text-decoration:underline;text-underline-offset:4px}
+.labs-bar a:focus-visible{outline:3px solid #ffc362;outline-offset:1px}
+</style>
+<div class="labs-bar"><a href="index.html">← All labs</a><span>Distinctions</span></div>
+<header><div><small>COMMON WORLD &nbsp; / &nbsp; INTERACTIVE PROOFS</small><h1>What outlives its carriers?</h1>
+<p>Replace the people holding a sign. Lose their meeting history. Then change a single rule and see where the evidence can go.</p></div></header>
+<main>
+<section><span class="k">01 &nbsp; / &nbsp; MEMORY IN MOTION</span><h2>The owners leave. The answer stays.</h2>
+<p>Six carriers each have a left and a right signal. One unknown sign starts in C’s right slot. At every crossing the facing signals take one half-step of exchange. The outside signals take two. Everyone turns their slots as they cross.</p>
+<div class="board"><small>Letters identify carriers. The highlighted slots face the original gap.</small>
+<div id="carriers" class="slotline"></div><div id="jumps"></div>
+<div class="controls"><button id="change" class="main">Replace both owners</button><button id="run">20 random crossings</button><button id="reset">Restart</button></div>
+<div id="stepinfo" aria-live="polite"></div>
+<div id="pair" class="pair" style="margin-top:14px"></div></div>
+<p class="muted" style="margin-top:14px">Use the arrows to cross any neighbors. Scores are for alternative readouts of the initial sign, with the other signals independently unbiased. The display does not measure a continuing quantum state.</p>
+<details><summary>Why does one local reading still work?</summary><p>The facing pair at this gap follows a four-step cycle. The initial sign can be on the left, on the right, or partly on both and partly in the correlation. Its two local biases always sum to one. A fair choice gives bias one half and success three quarters. No knowledge of the step is needed.</p></details></section>
+<section><span class="k">02 &nbsp; / &nbsp; WHICH FAILURE MATTERS?</span><h2>A fixed flaw or a fresh error</h2>
+<p>Each small box is one rank with two slots. The marked sign starts in orange. Teal slots belong to the same group after the unobserved motion has mixed. Switch individual cuts from the normal 45° interaction to a 30° defect.</p>
+<div class="board">
+<div id="orbits"></div><div id="cuts"></div>
+<div class="controls"><button id="none">Clean</button><button id="holes">Fixed flaws</button><button id="all">All flawed</button><button id="fresh">Fresh errors</button></div>
+<div class="pair" id="survival"></div><div class="explain" id="why"></div>
+</div>
+<p class="muted" style="margin-top:14px">Scores use the late limit at 12 ranks. The local reader samples the original two slots. The best joint score assumes the fixed pattern is known. With fresh errors, each passage independently has a positive chance of being defective. The mixing time can be very long.</p></section>
+<section><span class="k">03 &nbsp; / &nbsp; A GAS WITHOUT SPATIAL ORDER</span><h2>How much of the past can go missing?</h2>
+<p>Now any two carriers can meet. A complete log permits perfect recovery. Move the sliders to omit contacts at random and change the average number of meetings. The calculation takes the large-population limit first.</p>
+<div class="board">
+<div class="cap"><label for="t">Mean meetings per carrier</label><output id="time"></output></div>
+<input type="range" id="t" min="0" max="30" step=".25" value="20">
+<div class="cap"><label for="e">Contacts missing</label><output id="loss"></output></div>
+<input type="range" id="e" min="-7" max="0" step=".05" value="-2">
+<div class="ruler"><span>None</span><span>Logarithmic scale</span><span>All</span></div>
+<div class="controls"><button id="complete">Full log</button><button id="ninety">99% kept</button><button id="lost">No log</button></div>
+<div class="pair" id="posterior"></div>
+<svg viewBox="0 0 520 210" role="img" aria-label="Upper and lower limits on success as the population accumulates contacts" id="curve"></svg>
+<div class="legend"><span style="--c:var(--sea)">Upper bound</span><span style="--c:var(--clay)">Lower bound</span><span style="--c:var(--navy)">Chosen time</span></div>
+<div class="stats" id="extra"></div></div>
+<details><summary>How to interpret the bounds</summary><p>R is the mean squared norm of the initial sign after averaging over all contact histories compatible with the log. Even the best collective measurement has success between (1 + R)/2 and (1 + √R)/2. The graph shows the interval, not the performance of a particular decoder. The formula uses the balanced interaction.</p></details></section>
+<section><span class="k">04 &nbsp; / &nbsp; LINEAGE SAMPLING</span><h2>How rare are the routes carrying the sign?</h2>
+<p>At every fork let the old carrier retain fraction <em>a</em> of the original local bias. The new one takes the rest. Sample an end by following either successor with equal probability at every fork. Compare that sample with one weighted by the sign itself.</p>
+<div class="board">
+<div class="cap"><label for="a">Fraction retained by the old carrier</label><output id="fa"></output></div>
+<input type="range" id="a" min="0" max="100" value="75">
+<div class="cap"><label for="n">Depth of this cut</label><output id="fn"></output></div>
+<input type="range" id="n" min="1" max="160" value="40">
+<div class="controls"><button id="balanced">Equal shares</button><button id="skewed">Three to one</button></div>
+<div id="dist" class="plot"></div>
+<div id="route"></div></div>
+<p class="muted" style="margin-top:14px">This panel compares ends at equal encounter depth. It uses a different sampling rule from choosing uniformly among everyone alive at a fixed time. The latter rule excludes even the balanced law on the growing tree.</p>
+</section>
+<footer>Companion to <i>What Outlives Its Carriers?</i> &nbsp; · &nbsp; Common World DCXCI–DCXCVI &nbsp; · &nbsp; 30 December 2026</footer></main>
+<script>
+const $=id=>document.getElementById(id),pct=(v,p=1)=>(100*v).toFixed(p).replace(/\.0+$/,'')+'%',card=(l,v,k='left')=>'<div class="'+k+'"><small>'+l+'</small><div class="measure">'+v+'</div></div>'
+let owners,passes,steps
+function cross(i){[owners[i],owners[i+1]]=[owners[i+1],owners[i]];passes+=+(i===2);steps++}
+function display(){
+$('carriers').innerHTML=owners.map((z,i)=>'<div class="owner">'+z+'<div><span class="'+(i===3?'b':'')+'">L</span><span class="'+(i===2?'a':'')+'">R</span></div></div>').join('')
+const x=[1,.5,0,.5][passes%4]
+$('stepinfo').innerHTML='<strong>'+owners[2]+' and '+owners[3]+' hold the pair.</strong> '+steps+' total crossings, '+passes+' at this gap. '+['The initial local sign is on the left.','Both sides share the bias.','The initial local sign is on the right.','The local biases are equal again.'][passes%4]
+$('pair').innerHTML=card('Read the left slot',pct((1+x)/2))+card('Read the right slot',pct(1-x/2),'right')+card('Pick either fairly','75%')
+}
+for(let i=0;i<5;i++){let b=document.createElement('button');b.textContent='↔';b.setAttribute('aria-label','Cross ranks '+(i+1)+' and '+(i+2));b.onclick=()=>{cross(i);display()};$('jumps').appendChild(b)}
+$('reset').onclick=()=>{owners=[...'ABCDEF'];steps=passes=0;display()};$('reset').click()
+$('change').onclick=()=>{cross(1);cross(3);display()}
+$('run').onclick=()=>{for(let i=0;i<20;i++)cross(Math.floor(Math.random()*5));display()}
+let fresh=false,defects=Array(11).fill(false)
+function orbits(){
+let s=new Set([11])
+for(let i=0;i<12;i++)for(let k=0;k<11;k++){
+let a=2*k
+for(let [v,w] of [[a+1,a+2],...((defects[k]||fresh)?[[a,a+3]]:[])])if(s.has(v)||s.has(w)){s.add(v);s.add(w)}
+}
+$('orbits').innerHTML=Array.from({length:12},(_,k)=>'<div>'+[2*k,2*k+1].map(v=>'<span class="'+(v===11?'root':s.has(v)?'on':'')+'"></span>').join('')+'</div>').join('')
+Array.from($('cuts').children).forEach((u,i)=>{u.disabled=fresh;u.setAttribute('aria-pressed',String(defects[i]||fresh));u.textContent=fresh?'?':defects[i]?'×':'·'})
+let b=1;for(let i=1;i<=Math.floor(s.size/2);i++)b*=(2*i-1)/(2*i)
+$('survival').innerHTML=card('Connected slots',s.size)+card('Read locally',pct(.5+.5/s.size))+card('Best joint score',pct(.5+.5*b),'right')
+$('why').textContent=fresh?'Over enough time, every cut can leak. The sign is averaged over one slot per rank.':s.size===2?'The marked pair stays together. Flaws outside its possible bridges may leave this group untouched.':'Only bridges reachable from the marked pair matter. Any unbroken boundary stops the spread.'
+}
+for(let i=0;i<11;i++){let b=document.createElement('button');b.setAttribute('aria-label','Toggle fault at cut '+(i+1));b.onclick=()=>{defects[i]=!defects[i];orbits()};$('cuts').appendChild(b)}
+for(let id of ['none','holes','all','fresh'])$(id).onclick=()=>{fresh=id==='fresh';defects=defects.map((_,k)=>id==='all'||id==='holes'&&[2,4,6,9].includes(k));orbits()};orbits()
+
+function posterior(){
+let t=+$('t').value,e=+$('e').value===-7?0:10**+$('e').value
+$('time').textContent=t;$('loss').textContent=(100*e).toLocaleString('en',{maximumSignificantDigits:4})+'%'
+const R=x=>(1+e)/(1-e+2*e*Math.exp((1+e)*x/2)),lo=x=>(1+R(x))/2,hi=x=>(1+Math.sqrt(R(x)))/2
+$('posterior').innerHTML=card('Best score ≤',pct(hi(t),2))+card('Best score ≥',pct(lo(t),2),'right')
+const X=x=>68+14.45*x,Y=y=>168-(y-.5)*292,line=f=>Array.from({length:121},(_,k)=>X(k/4)+','+Y(f(k/4))).join(' ')
+$('curve').innerHTML='<g font-size="15" fill="#385669">'+[.5,.75,1].map(y=>'<path stroke="#bdcdd0" d="M68 '+Y(y)+'h435"/><text text-anchor="end" x="60" y="'+(Y(y)+5)+'">'+pct(y)+'</text>').join('')+[0,5,10,15,20,25,30].map(x=>'<text text-anchor="middle" x="'+X(x)+'" y="192">'+x+'</text>').join('')+'</g><g fill="none"><polyline stroke="#00685d" stroke-width="3.2" points="'+line(hi)+'"/><polyline stroke="#ad3b12" stroke-width="2.1" stroke-dasharray="6 3" points="'+line(lo)+'"/><path stroke="#142f45" d="M'+X(t)+' 17 V169"/></g><circle r="4.6" fill="#142f45" cx="'+X(t)+'" cy="'+Y(hi(t))+'"/>'
+$('extra').innerHTML='Squared posterior norm <strong>'+R(t).toPrecision(5)+'</strong> &nbsp;·&nbsp; Mean correlation order with a complete log <strong>'+Math.exp(t/2).toLocaleString('en',{maximumFractionDigits:1})+'</strong>'
+}
+for(let id of ['t','e'])$(id).oninput=posterior
+for(let [id,v] of [['complete',-7],['ninety',-2],['lost',0]])$(id).onclick=()=>{$('e').value=v;posterior()};posterior()
+function routes(){
+let a=+$('a').value/100,n=+$('n').value
+$('fa').textContent=pct(a);$('fn').textContent=n
+let f=0,m=0,q=0
+for(let k=0,u=1;k<=n;k++,u*= (n-k+1)/k){
+let r=u*2**-n,p=u*a**k*(1-a)**(n-k)
+if(p>r*(1+1e-12)){f+=r;m+=p}
+q+=Math.sqrt(r*p)
+}
+function row(l,v,z=''){return '<div class="row '+z+'"><span>'+l+'</span><div class="bar"><div class="fill" style="width:'+Math.min(100,v*100)+'%"></div></div><span>'+pct(v,1)+'</span></div>'}
+$('dist').innerHTML='<strong>Routes carrying more than their fair share</strong>'+row('Fair share',f)+row('Bias held',m,'chosen')+'<div class="tile">Overlap across all routes, measured by Hellinger affinity</div>'+row('Affinity',q,'c')
+$('route').textContent=a===.5?'Every end gets exactly its fair share. The exceptional set is empty.':'At this split the affinity is '+q.toPrecision(4)+'. It keeps shrinking with depth. Eventually a vanishing share of routes carries nearly all the bias.'
+}
+for(let id of ['a','n'])$(id).oninput=routes
+for(let [id,v] of [['balanced',50],['skewed',75]])$(id).onclick=()=>{$('a').value=v;routes()};routes()
+</script></html>

@@ -1,0 +1,558 @@
+[[page 1]]
+     DISTINCTIONS / RESEARCH NOTES                                         01 / THE ENTRY POINT
+
+Interventions from distinctions
+What does it mean to change one answer and keep everything else the same?
+Even a world with four possibilities can force us to decide what “everything
+else” means.
+
+Four worlds, two ways to describe them
+Start with two freely varying bits a and b. From 00, request a = 1. The obvious edit gives 10.
+Now record c, the answer to “do a and b differ?” There are still exactly four possible worlds.
+This time protect all three answers when comparing edits.
+
+                                                                        101
+                                                                Keep b. Change a and c.
+           000
+      a, b and c all zero
+                                                                        110
+                                                                Keep c. Change a and b.
+
+Neither outcome preserves everything the other preserves. Exchanging b and c preserves the
+possible triples, the start and the goal, but exchanges the two answers. A deterministic
+choice would break a symmetry of the problem.
+
+  THE FOUNDATIONAL CHOICE
+  A family of protected distinctions and their joint consistency determine a menu of
+  minimal changes. A particular mechanism for choosing and executing one of them
+  can carry additional information.
+
+What follows from that choice?
+Parts. Reverse the order of two edits. The pattern of disagreements recovers the finest
+independent factors of the world. Pages 2–3.
+Identity. In the case where every elementary edit has a unique least change, its composition
+table recovers the points and primitive cuts. Pages 4–5.
+Emergence. A two-class boundary can be compressed recursively while retaining every goal
+stated at the surviving scale. Finer access changes the result. Pages 6–9.
+Operations as objects. A single question about records distinguishes both states and
+procedures. Putting procedures inside procedures yields a second hierarchy. Pages 10–12.
+
+18 DECEMBER 2026    /   FINITE SYSTEMS                                                    01 / 13
+
+[[page 2]]
+      DISTINCTIONS / RESEARCH NOTES                                       02 / A CALCULUS OF CHANGE
+
+Keep every defensible alternative
+We need a way to compare edits before choosing probabilities, costs or
+transition rules. Inclusion gives a partial order using the distinctions
+themselves.
+
+The frame
+Take a finite family D of binary questions and a nonempty family X of possible complete
+answer profiles. Equivalently, specify which partial answers have a completion. A literal is a
+question together with one answer. A goal G is a nonempty subset of X.
+
+                                 Δₓ(y) = { i in D | xᵢ ≠ yᵢ }
+
+For a start x, keep y in G exactly when no z in G changes a strict subset of those answers. Call
+the resulting set R(x,G). A goal already true returns just x. A least change is contained in
+every successful change. A minimal change merely admits no strict improvement.
+This is Winslett’s possible models update for one start, with legality in the target [1]. The
+relation itself is a binary question on a pair of profiles. Its diagonal recovers G exactly, since x
+belongs to R(x,G) iff x belongs to G.
+
+Theorem 1 / Constraints determine minimal repairs
+Ask for a feasible literal l on coordinate i that is false at x. A conflict is an inclusion-minimal
+set of other old answers that cannot all be kept together with l. Each conflict together with l
+is a minimal forbidden partial profile.
+A set H of other coordinates is enough to release exactly when it meets every conflict.
+Necessity follows because otherwise some intact conflict remains. Conversely, failure after
+releasing H would contain a minimal conflict entirely outside H.
+Thus the extra change sets of minimal repairs are precisely the inclusion-minimal sets hitting
+all conflicts. Every coordinate of such a set must actually change, or a smaller release works.
+Binary answers then fix the output.
+
+  THE CONVERSE
+  The minimal hitting sets determine the conflicts, too. Every conflict meets every
+  hitting set. If a set contains no conflict, its complement hits all conflicts and contains
+  a minimal hitting set. Taking minimal sets on each side recovers the other family [2].
+
+Varying x and l finds every nonunary minimal forbidden profile. Remove one literal l from it and choose
+x realizing the remainder. Impossible individual answers are identified separately.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                          02 / 13
+
+[[page 3]]
+      DISTINCTIONS / RESEARCH NOTES                                         03 / DISCOVERING PARTS
+
+Which edits can change each other?
+Give every feasible literal its entire minimal repair relation. To run two edits in
+sequence, take the union of all results of the second edit over all results of the
+first.
+
+Theorem 2 / Parts from order dependence
+Make a graph with one vertex per question. Join two questions if some choice of their target
+answers gives different possible outcomes in opposite orders, for at least one start. The
+connected components are exactly the finest Cartesian product factors of X on the given
+coordinates.
+
+            X = projection onto block 1 × … × projection onto block r
+
+First, find the constraints. Join coordinates that share a minimal forbidden partial profile.
+No obstruction crosses components, so any combination of legal component assignments is
+legal. No product partition can split a minimal forbidden profile. Its pieces would each
+extend, and those extensions could be combined.
+Next, show each of those edges causes order dependence. Let literals l and k be in such a
+profile. Take a start realizing every literal in the profile except l. A conflict for setting l
+contains k. Release k and all coordinates outside that conflict, apart from the target. This hits
+every conflict because distinct minimal conflicts cannot contain one another.
+Prune to a minimal hitting set. It must still contain k. Hence setting l can destroy k. Setting k
+first has no effect at this start. Setting k last guarantees k, so the two orders differ. This also
+proves that direct possible disruption is symmetric under exchanging l and k.
+Finally, exclude spurious mergers. Across true product factors an edit only touches its own
+factor. Any change elsewhere can be reverted, and the options within its own factor are
+independent of the rest. Thus all cross-factor orders commute.
+
+  WHY COMPONENTS MATTER
+  Two answers can interact indirectly. For example, impose i implies k, and j implies k
+  or l. From 0000 in order i,j,k,l, setting i then j gives 1110. The reverse order allows
+  1110 and 1111. No irreducible constraint contains both i and j.
+
+The statement concerns the full menus. A physical tie breaker may hide an edge. An independent
+product factor is a stronger condition than an object that exchanges information through a boundary.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                        03 / 13
+
+[[page 4]]
+      DISTINCTIONS / RESEARCH NOTES                                    04 / THE DETERMINISTIC CASE
+
+When does the change choose itself?
+Sometimes retaining every individually preservable answer is jointly possible.
+There is an exact test for when this happens throughout a binary world.
+
+Theorem 3 / Equivalent conditions
+1. Every feasible one-answer goal has a unique minimal edit from every start.
+2. Every minimal forbidden partial profile uses at most two questions. Equivalently,
+individual and pairwise consistency suffice for any partial assignment.
+3. The coordinatewise majority of every three worlds is a world.
+4. There exist total successful settings that leave already satisfied starts alone and commute
+whenever their two goals can coexist.
+Proof. Under 2, every conflict on page 2 is a singleton. Set the target and all the answers it
+forces, retaining the rest. These are exactly the changes shared by all successful outcomes.
+Two compatible settings write identical values wherever their forced coordinates overlap.
+This proves 1 and 4.
+If a minimal forbidden profile has at least three literals, choose one as target and a start
+realizing the others. Each of the others can individually be retained, but the whole collection
+cannot. No least change exists. In a finite binary space a unique minimal outcome would be
+least. This proves 1 implies 2.
+Condition 4 would preserve each of those old answers. Indeed, applying its own setting
+before the target has no effect. Commuting that setting to the end ensures the answer
+survives. This contradiction gives 4 implies 2, even for nonempty set-valued settings.
+Under 2 a majority satisfies every unary and binary constraint, as a majority on each of two
+coordinates has a common witness. Conversely, for a minimal forbidden profile of size at
+least three, take three witnesses each omitting a different one of its literals. Their majority
+would realize it. This proves 2 iff 3 [3].
+
+  INTERVENTIONS DISTINGUISH COMPATIBILITY
+  In this regime two elementary settings commute exactly when their goals can
+  coexist. Incompatible settings have disjoint final answer sets in opposite orders.
+  Therefore the table of which named settings commute recovers which answer
+  profiles are possible.
+
+The theorem concerns the stated stability and minimality conditions. Deterministic programs can
+always impose additional preferences among alternatives.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                       04 / 13
+
+[[page 5]]
+      DISTINCTIONS / RESEARCH NOTES                                              05 / RECONSTRUCTION
+
+Erase the names of the interventions
+Keep only the multiplication table of distinct composite edits, including the
+empty edit. In a world satisfying Theorem 3, even the original points and
+questions can be recovered.
+
+Why the table is enough
+Let AB mean A followed by B. Each elementary edit overwrites a fixed set of coordinates and
+leaves all other values alone. A word writes the union of those sets, with the last value
+winning wherever they overlap. Every word is idempotent. In particular, ABA = BA.
+The fixed points of a word are precisely the worlds matching its final written values.
+Conversely, for any feasible partial assignment, setting its literals in any order has exactly the
+worlds extending that assignment as fixed points. Two words with the same fixed points act
+identically. Each unwritten nonconstant coordinate takes both values in the image. Each
+written one is fixed there.
+
+Theorem 4 / A reconstruction algorithm
+Step 1. Recover points. Find every table element c with Ac = c for every A. Each constant
+map qualifies, and a complete assignment can be written by the preceding argument.
+Conversely, choosing A constant shows that c itself must be constant.
+
+            Points = { c : Ac = c for all A }            •      Fix(B) = { c : cB = c }
+
+Step 2. Recover questions. Form the fixed sets of all elements. Pair up those nonempty sets
+that are exact complements in the recovered points. Every nonconstant primitive question
+occurs in this list, in both orientations.
+Step 3. Exclude invented questions. Suppose two complementary fixed sets come from
+partial assignments P and Q. Their union of requirements is impossible. By pairwise
+sufficiency, some p in P conflicts with q in Q. Every point in the first set satisfies p. No point in
+the other set does, because it satisfies q. Therefore the first set is exactly the side p of a
+primitive question.
+
+  WHAT HAS BEEN RECOVERED
+  Read each recovered cut at each point to recover all profiles up to renaming and
+  exchanges of sides. Repeated or complemented copies and constant questions
+  remain invisible.
+
+This reconstruction needs the full composition table. A partial run log can leave many possibilities.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                           05 / 13
+
+[[page 6]]
+      DISTINCTIONS / RESEARCH NOTES                                          06 / RECURSIVE EMERGENCE
+
+Does an edit survive compression?
+Return to the original definition of an emergent object. Two interiors count as
+the same whenever exactly the same exteriors can accompany them.
+
+         C(s) = { e : (s, e) belongs to X }               •    π(s, e) = (label of C(s), e)
+
+Suppose there are two distinct nonempty rows C(s). Name them 0 and 1, obtaining a
+compressed world Y. Within a label every interior combines with every exterior allowed for
+that label. This rectangle property is the entire reason the following result works.
+
+Theorem 5 / Exact preservation of every macro goal
+Let G be any nonempty subset of Y. Starting at any x in X, require only that the resulting
+compressed profile belong to G. Then the two routes below give exactly the same set of
+macro outcomes.
+
+                   x                               edit                      R(x, π⁻¹G)
+             Detailed start                                                  All minimal repairs
+
+                        compress                                                        compress
+
+                π(x)                               edit                      R(π(x), G)
+           Compressed start                                                Same resulting menu
+
+Proof, down the right. A minimal detailed edit leaves the interior untouched if its label is
+unchanged. Otherwise we could restore the old interior without losing legality. Suppose a
+smaller macro change reached G. Keep the edited interior if the label must still change, or
+restore the old one if it need not. With two labels, every change from the start has the same
+destination label. The rectangle property makes this a legal strict improvement, a
+contradiction.
+Proof, across the bottom. Lift any minimal macro result by choosing an interior of its label
+with inclusion-minimal internal changes, keeping the old interior whenever possible. A strict
+improvement among detailed realizations would either improve the macro result or improve
+this internal choice. Both are impossible.
+Apply the equality one step at a time to any sequence of such compressions. It also iterates over
+successive edits whose goals only use the final vocabulary. Multiplicities, probabilities, and the cost of
+carrying out the edit are separate questions.
+
+18 DECEMBER 2026    /    FINITE SYSTEMS                                                            06 / 13
+
+[[page 7]]
+      DISTINCTIONS / RESEARCH NOTES                                                 07 / TWO LIMITS
+
+A definite effect with no definite repair
+A macro operation can be completely determined even when no individual
+microscopic outcome is preferred by the distinctions.
+
+Exponential ambiguity inside one object
+Take k pairs of bits, with k at least one. Let P mean that every pair disagrees. Add one
+exterior bit e. The only rule is that P and e cannot both be true. The pattern of external
+compatibility picks out P as the unique interior question up to flipping its label.
+Start with every pair equal to 00 and e = 1. Demand P = 1. Every solution turns e off and flips
+exactly one bit per pair. There are exactly 2 to the power k minimal outcomes,
+interchangeable under swaps within pairs. All give the same macro profile.
+
+ Number of pairs                              Detailed options                  Macro result (P, e)
+
+ 1                                                            2                              (1, 0)
+
+ 10                                                      1,024                               (1, 0)
+
+ 30                                            1,073,741,824                                 (1, 0)
+
+The macro world has three profiles, 00, 01 and 10. Theorem 3 applies there. Every
+elementary macro edit is deterministic even though the original system can have extensive
+ambiguity.
+
+Why three exterior identities change the problem
+For two interior bits and one exterior bit, take just five worlds. Require e = 1.
+
+ Interior                Allowed e       Class                       Minimal result if e starts at 0
+
+ 00                              0           A                                      011 (class B)
+ 10                              0           A                                      111 (class C)
+ 01                              1           B                                       Already true
+ 11                         0 or 1           C                                      111 (class C)
+
+Both 000 and 100 compress to (A, 0). From 000 the two candidates 011 and 111 change
+{2,3} and {1,2,3}. From 100 the inclusion reverses. Thus identical exterior possibilities can
+conceal different future effects even when only e is targeted.
+No rule on (A, 0) alone can give the correct singleton menu for both starts. Treating A, B, C as one
+categorical coordinate predicts both outcomes. Some other three-label systems do work. Page 8 tests
+exactly when.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                        07 / 13
+
+[[page 8]]
+      DISTINCTIONS / RESEARCH NOTES                                           08 / THE GENERAL TEST
+
+Which abstractions preserve every goal?
+For any proposed compression π from X onto Y, we can test all goals without
+enumerating every subset of Y. Each space must have a specified family of
+protected coordinates.
+
+Theorem 6 / Compare strict improvements
+Fix x and a possible coarse destination v. Let L(v) be all coarse destinations changing a strict
+subset of the coordinates changed by v from π(x). For each detailed z over v let B(z) be the
+projected destinations of all strict improvements on z from x.
+
+                               B(z) = { π(t) : Δₓ(t) ⊊ Δₓ(z) }
+
+Repair and compression agree for every starting point and every macro goal exactly when,
+for each x and v, both of the following hold.
+Coverage. Every B(z) over v contains L(v). All genuinely smaller macro changes must be
+available as improvements on every detailed realization.
+Attainment. At least one B(z) over v is exactly L(v). At least one realization must have no
+hidden competitor outside the smaller macro changes.
+Proof. If coverage fails for w in L(v), the goal {v,w} exposes a detailed minimal result
+projecting to v even though w dominates it. For attainment, choose the goal of all outcomes
+outside L(v). The coarse result v is minimal, so some detailed lift has no improvement
+projecting to this goal. Coverage gives equality.
+Conversely, consider any goal containing v. If it intersects L(v), coverage excludes every
+detailed lift of v. Otherwise the lift attaining equality survives. This proves both inclusions.
+Finite lists of candidates suffice, though the explicit spaces can be exponentially large.
+
+Exhaustive checks on three and four bits
+ Labels                            Tested cuts                     Exact                     Failed
+
+ 1                                        4,545                   4,545                            0
+ 2                                      104,550                 104,550                            0
+ 3                                      350,460                      432                  350,028
+ 4                                      196,560                       48                  196,512
+
+Every nonempty named world, every interior of at least two bits with nonempty exterior. The row label
+counts as one categorical coordinate. Cuts can be injective recodings. Counts describe this
+enumeration only. On three bits, 24,672 direct start-and-goal comparisons also tested the criterion.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                        08 / 13
+
+[[page 9]]
+      DISTINCTIONS / RESEARCH NOTES                                             09 / INTERNAL ACCESS
+
+When a hidden distinction returns
+A goal on an object differs from permission to edit its constituents. Exposing
+internal settings can force an observer to remember details that the exterior
+originally erased.
+
+Theorem 7 / Exact memory under fine control
+Take a pairwise-determined interior Y as on page 4. Drop constant bits and bundle always
+equal or opposite answers, keeping one representative per bundle. Let f be any output, such
+as the exterior row. Allow all least edits of individual interior answers within Y. Ask for f after
+any sequence, including the empty one.
+Call a bundle active when some two feasible interiors differing only there give different
+outputs. Then two interiors have identical futures exactly when they agree on all active
+bundles. The number of required states is the number of feasible patterns on those bundles.
+Necessity. To expose a differing active bundle, take its witness pair. Set the other bundles to
+their common values. Both values of the target bundle are compatible with every setting, so
+it remains unchanged. The two resulting outputs differ.
+Sufficiency. Two interiors agreeing on active bundles can be connected by changing one
+inactive bundle at a time. Among the still mismatched target answers, pick one whose least
+edit changes the fewest bundles. It can only change mismatches. If it also changes another,
+the latter answer is implied by the first, so setting it changes a subset. That subset is strict,
+since mutual implication would have put them in the same bundle. This is a contradiction.
+Iterate to reach the target. Each step preserves f by inactivity. All edits write fixed masks, so
+agreement on the active bundles survives every future edit as well.
+
+  EXAMPLE / ONE PASSIVE BIT, n BITS UNDER INTERNAL WRITES
+  Let e = 1 be allowed only when all n interior bits are zero. The exterior sees just the
+  OR of the bits through its compatibility row. Every single bit is active. Clearing all
+  other bits exposes it. In the worst case n − 1 writes are necessary, comparing all
+  ones with all ones except one zero.
+
+The active projection is again closed under majority. Its literal settings lift to the same settings
+upstairs, and the restriction of every word is a least edit of its final retained mask. Thus the
+projected edit algebra can be reconstructed at the next level.
+The experiment here operates on the projected interior and asks for its row each time. It does not
+require a previously fixed exterior value to remain physically attached.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                         09 / 13
+
+[[page 10]]
+      DISTINCTIONS / RESEARCH NOTES                                        10 / A SECOND DERIVATION
+
+What distinguishes two interventions?
+A single binary question about records, plus a way to join them, determines
+both states and operations.
+
+States and operations use different contexts
+Let O give the answer on a finite string. Juxtaposition joins strings and the empty string
+leaves them unchanged.
+
+             States         h~k         iff     O(hv) = O(kv) for every future v
+
+          Operations           u≈w            iff    O(puv) = O(pwv) for every p, v
+
+Appending u takes the state of p to the state of pu, independent of the representative by the
+first rule. Two pieces act identically exactly when they pass every two-sided test. This is the
+syntactic monoid of automata theory [4].
+
+Example / Has 101 ever occurred?
+As histories, 0 and 00 have no useful match or suffix. As procedures, a 1 on each side
+separates them.
+
+ Preparation              Piece inserted            Future      Completed record             Answer
+
+ 1                                       0              1                      101               Yes
+
+ 1                                      00              1                    1001                 No
+
+ 1                                  000                 1                   10001                 No
+
+The pieces 00 and 000 act identically. Both erase any unfinished match and neither can
+finish one. Four states suffice and are necessary. Track no useful suffix, a final 1, a final 10,
+or success. The futures 1, 01 and the empty string distinguish them.
+
+  THE ADDITIONAL DATA
+  We have assumed pieces can be joined in specified slots. Static alternatives alone
+  leave this open. On one bit, “stay or flip” and “write 0 or write 1” allow both
+  successors from either start. They disagree on how a command carries across starts.
+
+For n fixed named states with k distinct successors each and k shared deterministic command names
+using each alternative once, the support permits (k!) raised to the power (n − 1) distinct assignments
+up to a common renaming. Fix the first row and freely permute each remaining row.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                         10 / 13
+
+[[page 11]]
+      DISTINCTIONS / RESEARCH NOTES                                      11 / OPERATIONS AS OBJECTS
+
+A hierarchy inside a one-bit machine
+What if an intervention itself becomes the thing we can manipulate? Wrap an
+unknown procedure by placing fixed procedures before and after it. Identify
+wrappers by their effects on all arguments.
+
+         B(M) = { x ↦ axb : a, b in M }                •      M₀ = M, Mₖ₊₁ = B(Mₖ)
+
+Start with a finite set M closed under composition, including identity. Count distinct functions
+at each new level. We permit procedures as arguments and allow all intervening probes to
+vary.
+
+Theorem 8 / Counts for one bit at depth k
+
+  n = 2ᵏ        •        Toggle 2         •      Write 2n + 1            •      Both 3 · 2ⁿ − 2
+
+ Depth                       Slots n              Toggle             Write                      Both
+ 0                                1                    2                 3                          4
+ 1                                2                    2                 5                        10
+ 2                                4                    2                 9                        46
+ 3                                8                    2                17                       766
+ 4                               16                    2                33                  196,606
+
+Reduction to gaps. At depth k a description consists of n fixed operations interleaved with n
+− 1 independently variable probes. Equality asks if all fillings give the same product. Use the
+convention that multiplication of wrappers is ordinary composition, right argument first. Base
+words run left to right. In the tuple product odd slots multiply in order and even slots in
+reverse.
+This holds for one slot. Evaluate u x v at an arbitrary argument x and old gaps y. Expanding
+gives u1 x1 v1 y1 v2 x2 u2 y2 u3 x3 v3 and so on. The 2n constants are free and the n entries
+of x plus n − 1 old gaps are independent. Composing two wrappers multiplies their left
+constants in order and their right constants in reverse, giving exactly the alternating rule
+again.
+Counting. Toggles commute, leaving only parity. For writes, only the last nonidentity slot and
+its value matter, or all slots are empty. Different positions are exposed by an opposing write
+in a gap between them. The mixed case is proved on page 12.
+Depth four is a deduction from the formula. Levels zero through three were independently
+enumerated. These counts concern open procedures. The final closed register still stores a single bit.
+
+18 DECEMBER 2026    /   FINITE SYSTEMS                                                         11 / 13
+
+[[page 12]]
+      DISTINCTIONS / RESEARCH NOTES                                            12 / PROBE COMPLEXITY
+
+How many experiments find an operation?
+Completing the count for writes plus toggles
+A tuple with no fixed write consists entirely of identities and flips. Its 2 to the power n
+choices are distinguishable. A tuple with a last fixed write at j is specified by j, its written bit,
+and each subsequent flip choice. Earlier operations are erased. Thus the total number of
+descriptions is
+
+                       2ⁿ + 2 ( 2ⁿ⁻¹ + 2ⁿ⁻² + … + 1 ) = 3 · 2ⁿ − 2
+
+To see that all these descriptions differ, empty gaps distinguish bijective from constant
+products. Varying a gap write between different last-write positions is erased for one
+description and survives for the other. Once j is known, writing zero in a gap at or after j reads
+the parity of the remaining suffix. Differences reveal each flip, and the empty-gap product
+reveals the written bit. Without a fixed write, use the same suffix tests and the total parity.
+
+Theorem 9 / Same hidden object, different discovery cost
+Restrict the n hidden slots to identity or writing either bit. The 2n + 1 possibilities on page 11
+remain the same when probes gain the ability to flip. Each experiment chooses a start bit and
+gap commands, and reads one final bit. Require all experiments to be chosen in advance.
+
+ For 8 hidden slots                                 Hidden classes               Minimum fixed tests
+
+ Write probes only                                               17                                   16
+
+ Add flip probes                                                 17                                   5
+
+Writes only. Exactly 2n tests. Compare a final write of value c at j and j + 1. Only a last probe
+write at gap j with value opposite to c distinguishes them. At j = 0 compare all empty to a
+write at slot 1, using the initial value as the probe. Both values of c are needed at every gap.
+In this set of 2n tests the paired answers coincide before the last write and disagree
+thereafter. The common answer reveals its value.
+With flips. Exactly k + 2 tests for n = 2 to the power k. With no probes try both initial
+values. This detects all empty or gives the written bit. Assign each position a different k-bit
+code, ending in the all-zero code at n. For each code bit flip in exactly the gaps where that bit
+changes between adjacent codes. Flips after the last write telescope to its code bit. XOR with
+the written bit to read it. Counting 2n + 1 possibilities proves optimality.
+The fixed slots are identical in these experiments. The observer’s new power lets it discover their
+equivalence class with exponentially fewer fixed tests in k. Adaptive write probes can also
+binary-search the position.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                           12 / 13
+
+[[page 13]]
+      DISTINCTIONS / RESEARCH NOTES                                          13 / SCOPE AND EVIDENCE
+
+Which commitments should we keep?
+I would retain a small static foundation and state the extra rules alongside the
+claims that use them. A conclusion about possible changes is weaker than a
+prediction of physical dynamics.
+
+Proposed commitments
+Static. Mark the primitive distinctions and give their joint compatibility. A compatibility rule
+can itself be read as a distinction on partial profiles. Its answers still carry information. A
+bare list of question names does not determine them.
+Counterfactual. Compare candidates by inclusion of changed primitive answers. Keep all
+minimal realizations. This is a chosen rule for counterfactual questions, independent of a
+metric. Giving equal protection to every derived Boolean question would make all distinct
+alternatives to x incomparable, as their singleton indicators witness.
+Operational. Specify which slots can be composed and what evidence can separate effects.
+The same contextual identity rule then applies to objects and actions. A selection policy,
+physical access, noise, sampling law, time and costs require further assumptions.
+
+Checks / All small worlds with named bits
+The scripts enumerate 65,808 nonempty worlds on one through four coordinates. The first
+checks minimal edits, interference and 459,525 bipartitions. Exactly 4,352 worlds meet
+Theorem 3. Reconstruction worked on their scrambled tables, covering 1,758,280 products. Of
+59,386 proper interiors there, internal access strictly refined the static identity in 8,720 cases.
+These are exhaustive finite counts, with no sampling interpretation.
+The companion archive includes the scripts and captured outputs. Independent enumerations check
+pages 8 and 11–12. Finite checks supplement the proofs. No machine-checked proof or claim of
+novelty is made.
+
+Connections and reading / Click to open
+[1] Andreas Herzig. Belief Change Operations, section on the semantics of the possible models
+approach. Minimal change by inclusion.
+[2] Alexander Schrijver. Combinatorial Optimization, Part VIII, Theorem 77.1. Duality between minimal
+hitting sets and conflicts.
+[3] Gopalan, Kolaitis, Maneva and Papadimitriou. The Connectivity of Boolean Satisfiability (2009).
+Majority closure and binary constraints.
+[4] Deepak D’Souza. Algebraic Approach to Automata Theory (2016). Syntactic congruence and the
+transition monoid.
+[5] Amarilli, Labbe and Paperman. Out-Of-Order Membership in Regular Languages (2026). Related
+work on filling gaps in products, with a different computational model.
+
+18 DECEMBER 2026   /   FINITE SYSTEMS                                                           13 / 13

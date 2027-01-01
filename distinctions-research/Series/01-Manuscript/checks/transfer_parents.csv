@@ -1,0 +1,2161 @@
+study,task,encoding,arm,window,parent,runs,estimate,carried,delta
+ablate,recency,default,+fields+trust,early,501,48,64.20898438,62.38606771,1.82291667
+ablate,recency,default,+fields+trust,early,502,48,68.94531250,65.15299479,3.79231771
+ablate,recency,default,+fields+trust,early,503,48,67.20377604,59.65983073,7.54394531
+ablate,recency,default,+fields+trust,early,504,48,70.49967448,59.37500000,11.12467448
+ablate,recency,default,+fields+trust,early,505,48,70.86588542,62.41048177,8.45540365
+ablate,recency,default,+fields+trust,early,506,48,68.21289062,63.31380208,4.89908854
+ablate,recency,default,+fields+trust,early,507,48,66.49576823,63.65559896,2.84016927
+ablate,recency,default,+fields+trust,early,508,48,63.93229167,58.47981771,5.45247396
+ablate,recency,default,+fields+trust,mean,501,48,89.66979980,82.40865072,7.26114909
+ablate,recency,default,+fields+trust,mean,502,48,90.30151367,87.48474121,2.81677246
+ablate,recency,default,+fields+trust,mean,503,48,90.78267415,89.08691406,1.69576009
+ablate,recency,default,+fields+trust,mean,504,48,92.76733398,84.88260905,7.88472493
+ablate,recency,default,+fields+trust,mean,505,48,92.75309245,84.90397135,7.84912109
+ablate,recency,default,+fields+trust,mean,506,48,92.30448405,91.25467936,1.04980469
+ablate,recency,default,+fields+trust,mean,507,48,91.22823079,87.35860189,3.86962891
+ablate,recency,default,+fields+trust,mean,508,48,90.27201335,85.03214518,5.23986816
+ablate,recency,default,+history,early,501,48,66.47135417,62.38606771,4.08528646
+ablate,recency,default,+history,early,502,48,70.36946615,65.15299479,5.21647135
+ablate,recency,default,+history,early,503,48,67.17122396,59.65983073,7.51139323
+ablate,recency,default,+history,early,504,48,71.32975260,59.37500000,11.95475260
+ablate,recency,default,+history,early,505,48,70.01953125,62.41048177,7.60904948
+ablate,recency,default,+history,early,506,48,68.81510417,63.31380208,5.50130208
+ablate,recency,default,+history,early,507,48,67.37467448,63.65559896,3.71907552
+ablate,recency,default,+history,early,508,48,65.86100260,58.47981771,7.38118490
+ablate,recency,default,+history,mean,501,48,90.93221029,82.40865072,8.52355957
+ablate,recency,default,+history,mean,502,48,91.87520345,87.48474121,4.39046224
+ablate,recency,default,+history,mean,503,48,91.69820150,89.08691406,2.61128743
+ablate,recency,default,+history,mean,504,48,93.62182617,84.88260905,8.73921712
+ablate,recency,default,+history,mean,505,48,92.57914225,84.90397135,7.67517090
+ablate,recency,default,+history,mean,506,48,93.18644206,91.25467936,1.93176270
+ablate,recency,default,+history,mean,507,48,92.33703613,87.35860189,4.97843424
+ablate,recency,default,+history,mean,508,48,91.73889160,85.03214518,6.70674642
+ablate,recency,default,+splits only,early,501,48,62.17447917,62.38606771,-0.21158854
+ablate,recency,default,+splits only,early,502,48,66.72363281,65.15299479,1.57063802
+ablate,recency,default,+splits only,early,503,48,67.17122396,59.65983073,7.51139323
+ablate,recency,default,+splits only,early,504,48,67.60253906,59.37500000,8.22753906
+ablate,recency,default,+splits only,early,505,48,65.82031250,62.41048177,3.40983073
+ablate,recency,default,+splits only,early,506,48,68.18033854,63.31380208,4.86653646
+ablate,recency,default,+splits only,early,507,48,63.82649740,63.65559896,0.17089844
+ablate,recency,default,+splits only,early,508,48,63.51725260,58.47981771,5.03743490
+ablate,recency,default,+splits only,mean,501,48,82.13399251,82.40865072,-0.27465820
+ablate,recency,default,+splits only,mean,502,48,86.16536458,87.48474121,-1.31937663
+ablate,recency,default,+splits only,mean,503,48,91.69820150,89.08691406,2.61128743
+ablate,recency,default,+splits only,mean,504,48,90.47546387,84.88260905,5.59285482
+ablate,recency,default,+splits only,mean,505,48,86.74723307,84.90397135,1.84326172
+ablate,recency,default,+splits only,mean,506,48,93.28002930,91.25467936,2.02534993
+ablate,recency,default,+splits only,mean,507,48,88.88854980,87.35860189,1.52994792
+ablate,recency,default,+splits only,mean,508,48,88.71561686,85.03214518,3.68347168
+ablate,recency,default,"+table,buffer,splits",early,501,48,64.05436198,62.38606771,1.66829427
+ablate,recency,default,"+table,buffer,splits",early,502,48,64.73795573,65.15299479,-0.41503906
+ablate,recency,default,"+table,buffer,splits",early,503,48,60.02604167,59.65983073,0.36621094
+ablate,recency,default,"+table,buffer,splits",early,504,48,60.27832031,59.37500000,0.90332031
+ablate,recency,default,"+table,buffer,splits",early,505,48,63.30566406,62.41048177,0.89518229
+ablate,recency,default,"+table,buffer,splits",early,506,48,63.01269531,63.31380208,-0.30110677
+ablate,recency,default,"+table,buffer,splits",early,507,48,63.88346354,63.65559896,0.22786458
+ablate,recency,default,"+table,buffer,splits",early,508,48,60.97819010,58.47981771,2.49837240
+ablate,recency,default,"+table,buffer,splits",mean,501,48,84.28141276,82.40865072,1.87276204
+ablate,recency,default,"+table,buffer,splits",mean,502,48,86.62414551,87.48474121,-0.86059570
+ablate,recency,default,"+table,buffer,splits",mean,503,48,89.96988932,89.08691406,0.88297526
+ablate,recency,default,"+table,buffer,splits",mean,504,48,85.71879069,84.88260905,0.83618164
+ablate,recency,default,"+table,buffer,splits",mean,505,48,84.80631510,84.90397135,-0.09765625
+ablate,recency,default,"+table,buffer,splits",mean,506,48,91.53137207,91.25467936,0.27669271
+ablate,recency,default,"+table,buffer,splits",mean,507,48,88.30464681,87.35860189,0.94604492
+ablate,recency,default,"+table,buffer,splits",mean,508,48,85.19694010,85.03214518,0.16479492
+ablate,recency,default,-all (closure),early,501,48,66.47135417,62.38606771,4.08528646
+ablate,recency,default,-all (closure),early,502,48,70.36946615,65.15299479,5.21647135
+ablate,recency,default,-all (closure),early,503,48,67.17122396,59.65983073,7.51139323
+ablate,recency,default,-all (closure),early,504,48,71.32975260,59.37500000,11.95475260
+ablate,recency,default,-all (closure),early,505,48,70.01953125,62.41048177,7.60904948
+ablate,recency,default,-all (closure),early,506,48,68.81510417,63.31380208,5.50130208
+ablate,recency,default,-all (closure),early,507,48,67.37467448,63.65559896,3.71907552
+ablate,recency,default,-all (closure),early,508,48,65.86100260,58.47981771,7.38118490
+ablate,recency,default,-all (closure),mean,501,48,90.93221029,82.40865072,8.52355957
+ablate,recency,default,-all (closure),mean,502,48,91.87520345,87.48474121,4.39046224
+ablate,recency,default,-all (closure),mean,503,48,91.69820150,89.08691406,2.61128743
+ablate,recency,default,-all (closure),mean,504,48,93.62182617,84.88260905,8.73921712
+ablate,recency,default,-all (closure),mean,505,48,92.57914225,84.90397135,7.67517090
+ablate,recency,default,-all (closure),mean,506,48,93.18644206,91.25467936,1.93176270
+ablate,recency,default,-all (closure),mean,507,48,92.33703613,87.35860189,4.97843424
+ablate,recency,default,-all (closure),mean,508,48,91.73889160,85.03214518,6.70674642
+ablate,recency,default,-fields,early,501,48,63.86718750,62.38606771,1.48111979
+ablate,recency,default,-fields,early,502,48,65.27506510,65.15299479,0.12207031
+ablate,recency,default,-fields,early,503,48,58.31705729,59.65983073,-1.34277344
+ablate,recency,default,-fields,early,504,48,58.64257812,59.37500000,-0.73242188
+ablate,recency,default,-fields,early,505,48,62.60579427,62.41048177,0.19531250
+ablate,recency,default,-fields,early,506,48,63.04524740,63.31380208,-0.26855469
+ablate,recency,default,-fields,early,507,48,62.90690104,63.65559896,-0.74869792
+ablate,recency,default,-fields,early,508,48,61.27929688,58.47981771,2.79947917
+ablate,recency,default,-fields,mean,501,48,84.78291829,82.40865072,2.37426758
+ablate,recency,default,-fields,mean,502,48,87.85400391,87.48474121,0.36926270
+ablate,recency,default,-fields,mean,503,48,89.31579590,89.08691406,0.22888184
+ablate,recency,default,-fields,mean,504,48,86.43188477,84.88260905,1.54927572
+ablate,recency,default,-fields,mean,505,48,85.16133626,84.90397135,0.25736491
+ablate,recency,default,-fields,mean,506,48,91.23229980,91.25467936,-0.02237956
+ablate,recency,default,-fields,mean,507,48,88.58846029,87.35860189,1.22985840
+ablate,recency,default,-fields,mean,508,48,86.87744141,85.03214518,1.84529622
+ablate,recency,default,-fields+trust,early,501,48,64.05436198,62.38606771,1.66829427
+ablate,recency,default,-fields+trust,early,502,48,64.73795573,65.15299479,-0.41503906
+ablate,recency,default,-fields+trust,early,503,48,60.02604167,59.65983073,0.36621094
+ablate,recency,default,-fields+trust,early,504,48,60.27832031,59.37500000,0.90332031
+ablate,recency,default,-fields+trust,early,505,48,63.30566406,62.41048177,0.89518229
+ablate,recency,default,-fields+trust,early,506,48,63.01269531,63.31380208,-0.30110677
+ablate,recency,default,-fields+trust,early,507,48,63.88346354,63.65559896,0.22786458
+ablate,recency,default,-fields+trust,early,508,48,60.97819010,58.47981771,2.49837240
+ablate,recency,default,-fields+trust,mean,501,48,84.28141276,82.40865072,1.87276204
+ablate,recency,default,-fields+trust,mean,502,48,86.62414551,87.48474121,-0.86059570
+ablate,recency,default,-fields+trust,mean,503,48,89.96988932,89.08691406,0.88297526
+ablate,recency,default,-fields+trust,mean,504,48,85.71879069,84.88260905,0.83618164
+ablate,recency,default,-fields+trust,mean,505,48,84.80631510,84.90397135,-0.09765625
+ablate,recency,default,-fields+trust,mean,506,48,91.53137207,91.25467936,0.27669271
+ablate,recency,default,-fields+trust,mean,507,48,88.30464681,87.35860189,0.94604492
+ablate,recency,default,-fields+trust,mean,508,48,85.19694010,85.03214518,0.16479492
+ablate,recency,default,-history,early,501,48,62.38606771,62.38606771,0.00000000
+ablate,recency,default,-history,early,502,48,65.15299479,65.15299479,0.00000000
+ablate,recency,default,-history,early,503,48,59.65983073,59.65983073,0.00000000
+ablate,recency,default,-history,early,504,48,59.37500000,59.37500000,0.00000000
+ablate,recency,default,-history,early,505,48,62.41048177,62.41048177,0.00000000
+ablate,recency,default,-history,early,506,48,63.31380208,63.31380208,0.00000000
+ablate,recency,default,-history,early,507,48,63.65559896,63.65559896,0.00000000
+ablate,recency,default,-history,early,508,48,58.47981771,58.47981771,0.00000000
+ablate,recency,default,-history,mean,501,48,82.40865072,82.40865072,0.00000000
+ablate,recency,default,-history,mean,502,48,87.48474121,87.48474121,0.00000000
+ablate,recency,default,-history,mean,503,48,89.08691406,89.08691406,0.00000000
+ablate,recency,default,-history,mean,504,48,84.88260905,84.88260905,0.00000000
+ablate,recency,default,-history,mean,505,48,84.90397135,84.90397135,0.00000000
+ablate,recency,default,-history,mean,506,48,91.25467936,91.25467936,0.00000000
+ablate,recency,default,-history,mean,507,48,87.35860189,87.35860189,0.00000000
+ablate,recency,default,-history,mean,508,48,85.03214518,85.03214518,0.00000000
+ablate,recency,default,-splits (rekey),early,501,48,62.27213542,62.38606771,-0.11393229
+ablate,recency,default,-splits (rekey),early,502,48,64.50195312,65.15299479,-0.65104167
+ablate,recency,default,-splits (rekey),early,503,48,59.09830729,59.65983073,-0.56152344
+ablate,recency,default,-splits (rekey),early,504,48,64.16015625,59.37500000,4.78515625
+ablate,recency,default,-splits (rekey),early,505,48,64.31477865,62.41048177,1.90429688
+ablate,recency,default,-splits (rekey),early,506,48,62.41048177,63.31380208,-0.90332031
+ablate,recency,default,-splits (rekey),early,507,48,61.55598958,63.65559896,-2.09960938
+ablate,recency,default,-splits (rekey),early,508,48,60.20507812,58.47981771,1.72526042
+ablate,recency,default,-splits (rekey),mean,501,48,87.84281413,82.40865072,5.43416341
+ablate,recency,default,-splits (rekey),mean,502,48,88.65051270,87.48474121,1.16577148
+ablate,recency,default,-splits (rekey),mean,503,48,89.67285156,89.08691406,0.58593750
+ablate,recency,default,-splits (rekey),mean,504,48,87.21720378,84.88260905,2.33459473
+ablate,recency,default,-splits (rekey),mean,505,48,89.29138184,84.90397135,4.38741048
+ablate,recency,default,-splits (rekey),mean,506,48,90.95357259,91.25467936,-0.30110677
+ablate,recency,default,-splits (rekey),mean,507,48,90.76029460,87.35860189,3.40169271
+ablate,recency,default,-splits (rekey),mean,508,48,88.98518880,85.03214518,3.95304362
+ablate,recency,default,-table+buffer,early,501,48,62.80110677,62.38606771,0.41503906
+ablate,recency,default,-table+buffer,early,502,48,67.30143229,65.15299479,2.14843750
+ablate,recency,default,-table+buffer,early,503,48,67.20377604,59.65983073,7.54394531
+ablate,recency,default,-table+buffer,early,504,48,66.84570312,59.37500000,7.47070312
+ablate,recency,default,-table+buffer,early,505,48,65.58430990,62.41048177,3.17382813
+ablate,recency,default,-table+buffer,early,506,48,67.61067708,63.31380208,4.29687500
+ablate,recency,default,-table+buffer,early,507,48,63.16731771,63.65559896,-0.48828125
+ablate,recency,default,-table+buffer,early,508,48,62.10937500,58.47981771,3.62955729
+ablate,recency,default,-table+buffer,mean,501,48,84.28344727,82.40865072,1.87479655
+ablate,recency,default,-table+buffer,mean,502,48,86.42679850,87.48474121,-1.05794271
+ablate,recency,default,-table+buffer,mean,503,48,90.78267415,89.08691406,1.69576009
+ablate,recency,default,-table+buffer,mean,504,48,90.39611816,84.88260905,5.51350911
+ablate,recency,default,-table+buffer,mean,505,48,87.02189128,84.90397135,2.11791992
+ablate,recency,default,-table+buffer,mean,506,48,92.19665527,91.25467936,0.94197591
+ablate,recency,default,-table+buffer,mean,507,48,87.50000000,87.35860189,0.14139811
+ablate,recency,default,-table+buffer,mean,508,48,88.82141113,85.03214518,3.78926595
+ablate,recency,default,"-table,buffer,splits",early,501,48,64.20898438,62.38606771,1.82291667
+ablate,recency,default,"-table,buffer,splits",early,502,48,68.94531250,65.15299479,3.79231771
+ablate,recency,default,"-table,buffer,splits",early,503,48,67.20377604,59.65983073,7.54394531
+ablate,recency,default,"-table,buffer,splits",early,504,48,70.49967448,59.37500000,11.12467448
+ablate,recency,default,"-table,buffer,splits",early,505,48,70.86588542,62.41048177,8.45540365
+ablate,recency,default,"-table,buffer,splits",early,506,48,68.21289062,63.31380208,4.89908854
+ablate,recency,default,"-table,buffer,splits",early,507,48,66.49576823,63.65559896,2.84016927
+ablate,recency,default,"-table,buffer,splits",early,508,48,63.93229167,58.47981771,5.45247396
+ablate,recency,default,"-table,buffer,splits",mean,501,48,89.66979980,82.40865072,7.26114909
+ablate,recency,default,"-table,buffer,splits",mean,502,48,90.30151367,87.48474121,2.81677246
+ablate,recency,default,"-table,buffer,splits",mean,503,48,90.78267415,89.08691406,1.69576009
+ablate,recency,default,"-table,buffer,splits",mean,504,48,92.76733398,84.88260905,7.88472493
+ablate,recency,default,"-table,buffer,splits",mean,505,48,92.75309245,84.90397135,7.84912109
+ablate,recency,default,"-table,buffer,splits",mean,506,48,92.30448405,91.25467936,1.04980469
+ablate,recency,default,"-table,buffer,splits",mean,507,48,91.22823079,87.35860189,3.86962891
+ablate,recency,default,"-table,buffer,splits",mean,508,48,90.27201335,85.03214518,5.23986816
+ablate,recency,default,-trust,early,501,48,63.60677083,62.38606771,1.22070312
+ablate,recency,default,-trust,early,502,48,64.74609375,65.15299479,-0.40690104
+ablate,recency,default,-trust,early,503,48,60.35156250,59.65983073,0.69173177
+ablate,recency,default,-trust,early,504,48,60.32714844,59.37500000,0.95214844
+ablate,recency,default,-trust,early,505,48,62.83365885,62.41048177,0.42317708
+ablate,recency,default,-trust,early,506,48,62.48372396,63.31380208,-0.83007812
+ablate,recency,default,-trust,early,507,48,62.98014323,63.65559896,-0.67545573
+ablate,recency,default,-trust,early,508,48,59.96907552,58.47981771,1.48925781
+ablate,recency,default,-trust,mean,501,48,84.16951497,82.40865072,1.76086426
+ablate,recency,default,-trust,mean,502,48,85.00162760,87.48474121,-2.48311361
+ablate,recency,default,-trust,mean,503,48,89.60469564,89.08691406,0.51778158
+ablate,recency,default,-trust,mean,504,48,84.99654134,84.88260905,0.11393229
+ablate,recency,default,-trust,mean,505,48,83.27026367,84.90397135,-1.63370768
+ablate,recency,default,-trust,mean,506,48,91.02681478,91.25467936,-0.22786458
+ablate,recency,default,-trust,mean,507,48,87.91707357,87.35860189,0.55847168
+ablate,recency,default,-trust,mean,508,48,83.94775391,85.03214518,-1.08439128
+ablate,recency,default,carried,early,501,48,62.38606771,62.38606771,0.00000000
+ablate,recency,default,carried,early,502,48,65.15299479,65.15299479,0.00000000
+ablate,recency,default,carried,early,503,48,59.65983073,59.65983073,0.00000000
+ablate,recency,default,carried,early,504,48,59.37500000,59.37500000,0.00000000
+ablate,recency,default,carried,early,505,48,62.41048177,62.41048177,0.00000000
+ablate,recency,default,carried,early,506,48,63.31380208,63.31380208,0.00000000
+ablate,recency,default,carried,early,507,48,63.65559896,63.65559896,0.00000000
+ablate,recency,default,carried,early,508,48,58.47981771,58.47981771,0.00000000
+ablate,recency,default,carried,mean,501,48,82.40865072,82.40865072,0.00000000
+ablate,recency,default,carried,mean,502,48,87.48474121,87.48474121,0.00000000
+ablate,recency,default,carried,mean,503,48,89.08691406,89.08691406,0.00000000
+ablate,recency,default,carried,mean,504,48,84.88260905,84.88260905,0.00000000
+ablate,recency,default,carried,mean,505,48,84.90397135,84.90397135,0.00000000
+ablate,recency,default,carried,mean,506,48,91.25467936,91.25467936,0.00000000
+ablate,recency,default,carried,mean,507,48,87.35860189,87.35860189,0.00000000
+ablate,recency,default,carried,mean,508,48,85.03214518,85.03214518,0.00000000
+ablate,recency,default,clock,early,501,48,66.47135417,62.38606771,4.08528646
+ablate,recency,default,clock,early,502,48,70.36946615,65.15299479,5.21647135
+ablate,recency,default,clock,early,503,48,67.17122396,59.65983073,7.51139323
+ablate,recency,default,clock,early,504,48,71.32975260,59.37500000,11.95475260
+ablate,recency,default,clock,early,505,48,70.01953125,62.41048177,7.60904948
+ablate,recency,default,clock,early,506,48,68.81510417,63.31380208,5.50130208
+ablate,recency,default,clock,early,507,48,67.37467448,63.65559896,3.71907552
+ablate,recency,default,clock,early,508,48,65.86100260,58.47981771,7.38118490
+ablate,recency,default,clock,mean,501,48,90.93221029,82.40865072,8.52355957
+ablate,recency,default,clock,mean,502,48,91.87520345,87.48474121,4.39046224
+ablate,recency,default,clock,mean,503,48,91.69820150,89.08691406,2.61128743
+ablate,recency,default,clock,mean,504,48,93.62182617,84.88260905,8.73921712
+ablate,recency,default,clock,mean,505,48,92.57914225,84.90397135,7.67517090
+ablate,recency,default,clock,mean,506,48,93.18644206,91.25467936,1.93176270
+ablate,recency,default,clock,mean,507,48,92.33703613,87.35860189,4.97843424
+ablate,recency,default,clock,mean,508,48,91.73889160,85.03214518,6.70674642
+ablate,recency,default,fresh,early,501,48,64.48567708,62.38606771,2.09960938
+ablate,recency,default,fresh,early,502,48,65.96679688,65.15299479,0.81380208
+ablate,recency,default,fresh,early,503,48,66.82942708,59.65983073,7.16959635
+ablate,recency,default,fresh,early,504,48,65.59244792,59.37500000,6.21744792
+ablate,recency,default,fresh,early,505,48,66.14583333,62.41048177,3.73535156
+ablate,recency,default,fresh,early,506,48,63.70442708,63.31380208,0.39062500
+ablate,recency,default,fresh,early,507,48,65.34830729,63.65559896,1.69270833
+ablate,recency,default,fresh,early,508,48,65.73893229,58.47981771,7.25911458
+ablate,recency,default,fresh,mean,501,48,85.63232422,82.40865072,3.22367350
+ablate,recency,default,fresh,mean,502,48,85.95581055,87.48474121,-1.52893066
+ablate,recency,default,fresh,mean,503,48,85.59570312,89.08691406,-3.49121094
+ablate,recency,default,fresh,mean,504,48,86.29150391,84.88260905,1.40889486
+ablate,recency,default,fresh,mean,505,48,85.81542969,84.90397135,0.91145833
+ablate,recency,default,fresh,mean,506,48,85.05249023,91.25467936,-6.20218913
+ablate,recency,default,fresh,mean,507,48,86.65364583,87.35860189,-0.70495605
+ablate,recency,default,fresh,mean,508,48,86.26302083,85.03214518,1.23087565
+ablate,relation,default,+fields+trust,early,501,48,68.78255208,61.70247396,7.08007813
+ablate,relation,default,+fields+trust,early,502,48,73.62467448,70.71126302,2.91341146
+ablate,relation,default,+fields+trust,early,503,48,70.27994792,72.07845052,-1.79850260
+ablate,relation,default,+fields+trust,early,504,48,67.91178385,61.79199219,6.11979167
+ablate,relation,default,+fields+trust,early,505,48,69.63704427,71.96451823,-2.32747396
+ablate,relation,default,+fields+trust,early,506,48,70.12532552,68.92089844,1.20442708
+ablate,relation,default,+fields+trust,early,507,48,71.90755208,74.22688802,-2.31933594
+ablate,relation,default,+fields+trust,early,508,48,67.39908854,61.66178385,5.73730469
+ablate,relation,default,+fields+trust,mean,501,48,89.65861003,84.77274577,4.88586426
+ablate,relation,default,+fields+trust,mean,502,48,90.78776042,86.79606120,3.99169922
+ablate,relation,default,+fields+trust,mean,503,48,91.34419759,91.06852214,0.27567546
+ablate,relation,default,+fields+trust,mean,504,48,89.75219727,85.78999837,3.96219889
+ablate,relation,default,+fields+trust,mean,505,48,88.91194661,87.25992839,1.65201823
+ablate,relation,default,+fields+trust,mean,506,48,90.72469076,88.09712728,2.62756348
+ablate,relation,default,+fields+trust,mean,507,48,90.23335775,85.86629232,4.36706543
+ablate,relation,default,+fields+trust,mean,508,48,89.01570638,85.79711914,3.21858724
+ablate,relation,default,+history,early,501,48,68.52213542,61.70247396,6.81966146
+ablate,relation,default,+history,early,502,48,73.90950521,70.71126302,3.19824219
+ablate,relation,default,+history,early,503,48,73.03059896,72.07845052,0.95214844
+ablate,relation,default,+history,early,504,48,69.68587240,61.79199219,7.89388021
+ablate,relation,default,+history,early,505,48,67.87109375,71.96451823,-4.09342448
+ablate,relation,default,+history,early,506,48,70.71126302,68.92089844,1.79036458
+ablate,relation,default,+history,early,507,48,70.84147135,74.22688802,-3.38541667
+ablate,relation,default,+history,early,508,48,68.28613281,61.66178385,6.62434896
+ablate,relation,default,+history,mean,501,48,89.86714681,84.77274577,5.09440104
+ablate,relation,default,+history,mean,502,48,90.78572591,86.79606120,3.98966471
+ablate,relation,default,+history,mean,503,48,91.82128906,91.06852214,0.75276693
+ablate,relation,default,+history,mean,504,48,90.33711751,85.78999837,4.54711914
+ablate,relation,default,+history,mean,505,48,87.89164225,87.25992839,0.63171387
+ablate,relation,default,+history,mean,506,48,90.80912272,88.09712728,2.71199544
+ablate,relation,default,+history,mean,507,48,89.73388672,85.86629232,3.86759440
+ablate,relation,default,+history,mean,508,48,89.64233398,85.79711914,3.84521484
+ablate,relation,default,+splits only,early,501,48,66.38183594,61.70247396,4.67936198
+ablate,relation,default,+splits only,early,502,48,67.37467448,70.71126302,-3.33658854
+ablate,relation,default,+splits only,early,503,48,73.03059896,72.07845052,0.95214844
+ablate,relation,default,+splits only,early,504,48,67.49674479,61.79199219,5.70475260
+ablate,relation,default,+splits only,early,505,48,63.10221354,71.96451823,-8.86230469
+ablate,relation,default,+splits only,early,506,48,69.19759115,68.92089844,0.27669271
+ablate,relation,default,+splits only,early,507,48,66.07259115,74.22688802,-8.15429688
+ablate,relation,default,+splits only,early,508,48,67.00032552,61.66178385,5.33854167
+ablate,relation,default,+splits only,mean,501,48,87.68717448,84.77274577,2.91442871
+ablate,relation,default,+splits only,mean,502,48,87.03613281,86.79606120,0.24007161
+ablate,relation,default,+splits only,mean,503,48,91.82128906,91.06852214,0.75276693
+ablate,relation,default,+splits only,mean,504,48,88.63321940,85.78999837,2.84322103
+ablate,relation,default,+splits only,mean,505,48,82.66092936,87.25992839,-4.59899902
+ablate,relation,default,+splits only,mean,506,48,88.94348145,88.09712728,0.84635417
+ablate,relation,default,+splits only,mean,507,48,85.36173503,85.86629232,-0.50455729
+ablate,relation,default,+splits only,mean,508,48,87.37691243,85.79711914,1.57979329
+ablate,relation,default,"+table,buffer,splits",early,501,48,63.03710938,61.70247396,1.33463542
+ablate,relation,default,"+table,buffer,splits",early,502,48,70.82519531,70.71126302,0.11393229
+ablate,relation,default,"+table,buffer,splits",early,503,48,71.78548177,72.07845052,-0.29296875
+ablate,relation,default,"+table,buffer,splits",early,504,48,62.59765625,61.79199219,0.80566406
+ablate,relation,default,"+table,buffer,splits",early,505,48,67.52115885,71.96451823,-4.44335938
+ablate,relation,default,"+table,buffer,splits",early,506,48,69.02669271,68.92089844,0.10579427
+ablate,relation,default,"+table,buffer,splits",early,507,48,72.27376302,74.22688802,-1.95312500
+ablate,relation,default,"+table,buffer,splits",early,508,48,61.53971354,61.66178385,-0.12207031
+ablate,relation,default,"+table,buffer,splits",mean,501,48,86.24776204,84.77274577,1.47501628
+ablate,relation,default,"+table,buffer,splits",mean,502,48,87.97098796,86.79606120,1.17492676
+ablate,relation,default,"+table,buffer,splits",mean,503,48,90.85795085,91.06852214,-0.21057129
+ablate,relation,default,"+table,buffer,splits",mean,504,48,87.53865560,85.78999837,1.74865723
+ablate,relation,default,"+table,buffer,splits",mean,505,48,86.06770833,87.25992839,-1.19222005
+ablate,relation,default,"+table,buffer,splits",mean,506,48,88.78275553,88.09712728,0.68562826
+ablate,relation,default,"+table,buffer,splits",mean,507,48,87.70345052,85.86629232,1.83715820
+ablate,relation,default,"+table,buffer,splits",mean,508,48,86.34643555,85.79711914,0.54931641
+ablate,relation,default,-all (closure),early,501,48,68.52213542,61.70247396,6.81966146
+ablate,relation,default,-all (closure),early,502,48,73.90950521,70.71126302,3.19824219
+ablate,relation,default,-all (closure),early,503,48,73.03059896,72.07845052,0.95214844
+ablate,relation,default,-all (closure),early,504,48,69.68587240,61.79199219,7.89388021
+ablate,relation,default,-all (closure),early,505,48,67.87109375,71.96451823,-4.09342448
+ablate,relation,default,-all (closure),early,506,48,70.71126302,68.92089844,1.79036458
+ablate,relation,default,-all (closure),early,507,48,70.84147135,74.22688802,-3.38541667
+ablate,relation,default,-all (closure),early,508,48,68.28613281,61.66178385,6.62434896
+ablate,relation,default,-all (closure),mean,501,48,89.86714681,84.77274577,5.09440104
+ablate,relation,default,-all (closure),mean,502,48,90.78572591,86.79606120,3.98966471
+ablate,relation,default,-all (closure),mean,503,48,91.82128906,91.06852214,0.75276693
+ablate,relation,default,-all (closure),mean,504,48,90.33711751,85.78999837,4.54711914
+ablate,relation,default,-all (closure),mean,505,48,87.89164225,87.25992839,0.63171387
+ablate,relation,default,-all (closure),mean,506,48,90.80912272,88.09712728,2.71199544
+ablate,relation,default,-all (closure),mean,507,48,89.73388672,85.86629232,3.86759440
+ablate,relation,default,-all (closure),mean,508,48,89.64233398,85.79711914,3.84521484
+ablate,relation,default,-fields,early,501,48,63.12662760,61.70247396,1.42415365
+ablate,relation,default,-fields,early,502,48,70.58105469,70.71126302,-0.13020833
+ablate,relation,default,-fields,early,503,48,68.51399740,72.07845052,-3.56445312
+ablate,relation,default,-fields,early,504,48,64.32291667,61.79199219,2.53092448
+ablate,relation,default,-fields,early,505,48,70.76822917,71.96451823,-1.19628906
+ablate,relation,default,-fields,early,506,48,69.67773438,68.92089844,0.75683594
+ablate,relation,default,-fields,early,507,48,73.41308594,74.22688802,-0.81380208
+ablate,relation,default,-fields,early,508,48,61.02701823,61.66178385,-0.63476562
+ablate,relation,default,-fields,mean,501,48,86.39424642,84.77274577,1.62150065
+ablate,relation,default,-fields,mean,502,48,87.59053548,86.79606120,0.79447428
+ablate,relation,default,-fields,mean,503,48,90.27913411,91.06852214,-0.78938802
+ablate,relation,default,-fields,mean,504,48,88.12561035,85.78999837,2.33561198
+ablate,relation,default,-fields,mean,505,48,86.88863118,87.25992839,-0.37129720
+ablate,relation,default,-fields,mean,506,48,88.69628906,88.09712728,0.59916178
+ablate,relation,default,-fields,mean,507,48,87.01477051,85.86629232,1.14847819
+ablate,relation,default,-fields,mean,508,48,86.67399089,85.79711914,0.87687174
+ablate,relation,default,-fields+trust,early,501,48,63.03710938,61.70247396,1.33463542
+ablate,relation,default,-fields+trust,early,502,48,70.82519531,70.71126302,0.11393229
+ablate,relation,default,-fields+trust,early,503,48,71.78548177,72.07845052,-0.29296875
+ablate,relation,default,-fields+trust,early,504,48,62.59765625,61.79199219,0.80566406
+ablate,relation,default,-fields+trust,early,505,48,67.52115885,71.96451823,-4.44335938
+ablate,relation,default,-fields+trust,early,506,48,69.02669271,68.92089844,0.10579427
+ablate,relation,default,-fields+trust,early,507,48,72.27376302,74.22688802,-1.95312500
+ablate,relation,default,-fields+trust,early,508,48,61.53971354,61.66178385,-0.12207031
+ablate,relation,default,-fields+trust,mean,501,48,86.24776204,84.77274577,1.47501628
+ablate,relation,default,-fields+trust,mean,502,48,87.97098796,86.79606120,1.17492676
+ablate,relation,default,-fields+trust,mean,503,48,90.85795085,91.06852214,-0.21057129
+ablate,relation,default,-fields+trust,mean,504,48,87.53865560,85.78999837,1.74865723
+ablate,relation,default,-fields+trust,mean,505,48,86.06770833,87.25992839,-1.19222005
+ablate,relation,default,-fields+trust,mean,506,48,88.78275553,88.09712728,0.68562826
+ablate,relation,default,-fields+trust,mean,507,48,87.70345052,85.86629232,1.83715820
+ablate,relation,default,-fields+trust,mean,508,48,86.34643555,85.79711914,0.54931641
+ablate,relation,default,-history,early,501,48,61.70247396,61.70247396,0.00000000
+ablate,relation,default,-history,early,502,48,70.71126302,70.71126302,0.00000000
+ablate,relation,default,-history,early,503,48,72.07845052,72.07845052,0.00000000
+ablate,relation,default,-history,early,504,48,61.79199219,61.79199219,0.00000000
+ablate,relation,default,-history,early,505,48,71.96451823,71.96451823,0.00000000
+ablate,relation,default,-history,early,506,48,68.92089844,68.92089844,0.00000000
+ablate,relation,default,-history,early,507,48,74.22688802,74.22688802,0.00000000
+ablate,relation,default,-history,early,508,48,61.66178385,61.66178385,0.00000000
+ablate,relation,default,-history,mean,501,48,84.77274577,84.77274577,0.00000000
+ablate,relation,default,-history,mean,502,48,86.79606120,86.79606120,0.00000000
+ablate,relation,default,-history,mean,503,48,91.06852214,91.06852214,0.00000000
+ablate,relation,default,-history,mean,504,48,85.78999837,85.78999837,0.00000000
+ablate,relation,default,-history,mean,505,48,87.25992839,87.25992839,0.00000000
+ablate,relation,default,-history,mean,506,48,88.09712728,88.09712728,0.00000000
+ablate,relation,default,-history,mean,507,48,85.86629232,85.86629232,0.00000000
+ablate,relation,default,-history,mean,508,48,85.79711914,85.79711914,0.00000000
+ablate,relation,default,-splits (rekey),early,501,48,61.44205729,61.70247396,-0.26041667
+ablate,relation,default,-splits (rekey),early,502,48,72.94108073,70.71126302,2.22981771
+ablate,relation,default,-splits (rekey),early,503,48,67.35839844,72.07845052,-4.72005208
+ablate,relation,default,-splits (rekey),early,504,48,64.35546875,61.79199219,2.56347656
+ablate,relation,default,-splits (rekey),early,505,48,67.28515625,71.96451823,-4.67936198
+ablate,relation,default,-splits (rekey),early,506,48,68.30240885,68.92089844,-0.61848958
+ablate,relation,default,-splits (rekey),early,507,48,68.18847656,74.22688802,-6.03841146
+ablate,relation,default,-splits (rekey),early,508,48,65.30761719,61.66178385,3.64583333
+ablate,relation,default,-splits (rekey),mean,501,48,87.58036296,84.77274577,2.80761719
+ablate,relation,default,-splits (rekey),mean,502,48,90.44494629,86.79606120,3.64888509
+ablate,relation,default,-splits (rekey),mean,503,48,89.76542155,91.06852214,-1.30310059
+ablate,relation,default,-splits (rekey),mean,504,48,88.03202311,85.78999837,2.24202474
+ablate,relation,default,-splits (rekey),mean,505,48,87.97709147,87.25992839,0.71716309
+ablate,relation,default,-splits (rekey),mean,506,48,89.50907389,88.09712728,1.41194661
+ablate,relation,default,-splits (rekey),mean,507,48,88.73697917,85.86629232,2.87068685
+ablate,relation,default,-splits (rekey),mean,508,48,88.23445638,85.79711914,2.43733724
+ablate,relation,default,-table+buffer,early,501,48,65.45410156,61.70247396,3.75162760
+ablate,relation,default,-table+buffer,early,502,48,67.24446615,70.71126302,-3.46679688
+ablate,relation,default,-table+buffer,early,503,48,70.27994792,72.07845052,-1.79850260
+ablate,relation,default,-table+buffer,early,504,48,66.91894531,61.79199219,5.12695312
+ablate,relation,default,-table+buffer,early,505,48,67.26888021,71.96451823,-4.69563802
+ablate,relation,default,-table+buffer,early,506,48,68.02571615,68.92089844,-0.89518229
+ablate,relation,default,-table+buffer,early,507,48,67.50488281,74.22688802,-6.72200521
+ablate,relation,default,-table+buffer,early,508,48,67.11425781,61.66178385,5.45247396
+ablate,relation,default,-table+buffer,mean,501,48,85.91512044,84.77274577,1.14237467
+ablate,relation,default,-table+buffer,mean,502,48,85.96598307,86.79606120,-0.83007812
+ablate,relation,default,-table+buffer,mean,503,48,91.34419759,91.06852214,0.27567546
+ablate,relation,default,-table+buffer,mean,504,48,87.80110677,85.78999837,2.01110840
+ablate,relation,default,-table+buffer,mean,505,48,85.28137207,87.25992839,-1.97855632
+ablate,relation,default,-table+buffer,mean,506,48,88.13171387,88.09712728,0.03458659
+ablate,relation,default,-table+buffer,mean,507,48,84.01692708,85.86629232,-1.84936523
+ablate,relation,default,-table+buffer,mean,508,48,87.74312337,85.79711914,1.94600423
+ablate,relation,default,"-table,buffer,splits",early,501,48,68.78255208,61.70247396,7.08007813
+ablate,relation,default,"-table,buffer,splits",early,502,48,73.62467448,70.71126302,2.91341146
+ablate,relation,default,"-table,buffer,splits",early,503,48,70.27994792,72.07845052,-1.79850260
+ablate,relation,default,"-table,buffer,splits",early,504,48,67.91178385,61.79199219,6.11979167
+ablate,relation,default,"-table,buffer,splits",early,505,48,69.63704427,71.96451823,-2.32747396
+ablate,relation,default,"-table,buffer,splits",early,506,48,70.12532552,68.92089844,1.20442708
+ablate,relation,default,"-table,buffer,splits",early,507,48,71.90755208,74.22688802,-2.31933594
+ablate,relation,default,"-table,buffer,splits",early,508,48,67.39908854,61.66178385,5.73730469
+ablate,relation,default,"-table,buffer,splits",mean,501,48,89.65861003,84.77274577,4.88586426
+ablate,relation,default,"-table,buffer,splits",mean,502,48,90.78776042,86.79606120,3.99169922
+ablate,relation,default,"-table,buffer,splits",mean,503,48,91.34419759,91.06852214,0.27567546
+ablate,relation,default,"-table,buffer,splits",mean,504,48,89.75219727,85.78999837,3.96219889
+ablate,relation,default,"-table,buffer,splits",mean,505,48,88.91194661,87.25992839,1.65201823
+ablate,relation,default,"-table,buffer,splits",mean,506,48,90.72469076,88.09712728,2.62756348
+ablate,relation,default,"-table,buffer,splits",mean,507,48,90.23335775,85.86629232,4.36706543
+ablate,relation,default,"-table,buffer,splits",mean,508,48,89.01570638,85.79711914,3.21858724
+ablate,relation,default,-trust,early,501,48,62.44303385,61.70247396,0.74055990
+ablate,relation,default,-trust,early,502,48,70.80078125,70.71126302,0.08951823
+ablate,relation,default,-trust,early,503,48,71.82617188,72.07845052,-0.25227865
+ablate,relation,default,-trust,early,504,48,62.10937500,61.79199219,0.31738281
+ablate,relation,default,-trust,early,505,48,67.48860677,71.96451823,-4.47591146
+ablate,relation,default,-trust,early,506,48,68.74186198,68.92089844,-0.17903646
+ablate,relation,default,-trust,early,507,48,72.31445312,74.22688802,-1.91243490
+ablate,relation,default,-trust,early,508,48,61.08398438,61.66178385,-0.57779948
+ablate,relation,default,-trust,mean,501,48,84.75036621,84.77274577,-0.02237956
+ablate,relation,default,-trust,mean,502,48,86.79199219,86.79606120,-0.00406901
+ablate,relation,default,-trust,mean,503,48,90.81726074,91.06852214,-0.25126139
+ablate,relation,default,-trust,mean,504,48,86.56209310,85.78999837,0.77209473
+ablate,relation,default,-trust,mean,505,48,85.65368652,87.25992839,-1.60624186
+ablate,relation,default,-trust,mean,506,48,88.35449219,88.09712728,0.25736491
+ablate,relation,default,-trust,mean,507,48,85.16438802,85.86629232,-0.70190430
+ablate,relation,default,-trust,mean,508,48,84.54793294,85.79711914,-1.24918620
+ablate,relation,default,carried,early,501,48,61.70247396,61.70247396,0.00000000
+ablate,relation,default,carried,early,502,48,70.71126302,70.71126302,0.00000000
+ablate,relation,default,carried,early,503,48,72.07845052,72.07845052,0.00000000
+ablate,relation,default,carried,early,504,48,61.79199219,61.79199219,0.00000000
+ablate,relation,default,carried,early,505,48,71.96451823,71.96451823,0.00000000
+ablate,relation,default,carried,early,506,48,68.92089844,68.92089844,0.00000000
+ablate,relation,default,carried,early,507,48,74.22688802,74.22688802,0.00000000
+ablate,relation,default,carried,early,508,48,61.66178385,61.66178385,0.00000000
+ablate,relation,default,carried,mean,501,48,84.77274577,84.77274577,0.00000000
+ablate,relation,default,carried,mean,502,48,86.79606120,86.79606120,0.00000000
+ablate,relation,default,carried,mean,503,48,91.06852214,91.06852214,0.00000000
+ablate,relation,default,carried,mean,504,48,85.78999837,85.78999837,0.00000000
+ablate,relation,default,carried,mean,505,48,87.25992839,87.25992839,0.00000000
+ablate,relation,default,carried,mean,506,48,88.09712728,88.09712728,0.00000000
+ablate,relation,default,carried,mean,507,48,85.86629232,85.86629232,0.00000000
+ablate,relation,default,carried,mean,508,48,85.79711914,85.79711914,0.00000000
+ablate,relation,default,clock,early,501,48,68.52213542,61.70247396,6.81966146
+ablate,relation,default,clock,early,502,48,73.90950521,70.71126302,3.19824219
+ablate,relation,default,clock,early,503,48,73.03059896,72.07845052,0.95214844
+ablate,relation,default,clock,early,504,48,69.68587240,61.79199219,7.89388021
+ablate,relation,default,clock,early,505,48,67.87109375,71.96451823,-4.09342448
+ablate,relation,default,clock,early,506,48,70.71126302,68.92089844,1.79036458
+ablate,relation,default,clock,early,507,48,70.84147135,74.22688802,-3.38541667
+ablate,relation,default,clock,early,508,48,68.28613281,61.66178385,6.62434896
+ablate,relation,default,clock,mean,501,48,89.86714681,84.77274577,5.09440104
+ablate,relation,default,clock,mean,502,48,90.78572591,86.79606120,3.98966471
+ablate,relation,default,clock,mean,503,48,91.82128906,91.06852214,0.75276693
+ablate,relation,default,clock,mean,504,48,90.33711751,85.78999837,4.54711914
+ablate,relation,default,clock,mean,505,48,87.89164225,87.25992839,0.63171387
+ablate,relation,default,clock,mean,506,48,90.80912272,88.09712728,2.71199544
+ablate,relation,default,clock,mean,507,48,89.73388672,85.86629232,3.86759440
+ablate,relation,default,clock,mean,508,48,89.64233398,85.79711914,3.84521484
+ablate,relation,default,fresh,early,501,48,78.82486979,61.70247396,17.12239583
+ablate,relation,default,fresh,early,502,48,81.57552083,70.71126302,10.86425781
+ablate,relation,default,fresh,early,503,48,80.40364583,72.07845052,8.32519531
+ablate,relation,default,fresh,early,504,48,81.13606771,61.79199219,19.34407552
+ablate,relation,default,fresh,early,505,48,78.71093750,71.96451823,6.74641927
+ablate,relation,default,fresh,early,506,48,80.22460938,68.92089844,11.30371094
+ablate,relation,default,fresh,early,507,48,77.79947917,74.22688802,3.57259115
+ablate,relation,default,fresh,early,508,48,77.91341146,61.66178385,16.25162760
+ablate,relation,default,fresh,mean,501,48,89.80305990,84.77274577,5.03031413
+ablate,relation,default,fresh,mean,502,48,90.13061523,86.79606120,3.33455404
+ablate,relation,default,fresh,mean,503,48,89.07267253,91.06852214,-1.99584961
+ablate,relation,default,fresh,mean,504,48,90.26692708,85.78999837,4.47692871
+ablate,relation,default,fresh,mean,505,48,89.73795573,87.25992839,2.47802734
+ablate,relation,default,fresh,mean,506,48,89.33105469,88.09712728,1.23392741
+ablate,relation,default,fresh,mean,507,48,90.33203125,85.86629232,4.46573893
+ablate,relation,default,fresh,mean,508,48,89.24153646,85.79711914,3.44441732
+mech,recency,default,carried,early,501,48,62.38606771,62.38606771,0.00000000
+mech,recency,default,carried,early,502,48,65.15299479,65.15299479,0.00000000
+mech,recency,default,carried,early,503,48,59.65983073,59.65983073,0.00000000
+mech,recency,default,carried,early,504,48,59.37500000,59.37500000,0.00000000
+mech,recency,default,carried,early,505,48,62.41048177,62.41048177,0.00000000
+mech,recency,default,carried,early,506,48,63.31380208,63.31380208,0.00000000
+mech,recency,default,carried,early,507,48,63.65559896,63.65559896,0.00000000
+mech,recency,default,carried,early,508,48,58.47981771,58.47981771,0.00000000
+mech,recency,default,carried,mean,501,48,82.40865072,82.40865072,0.00000000
+mech,recency,default,carried,mean,502,48,87.48474121,87.48474121,0.00000000
+mech,recency,default,carried,mean,503,48,89.08691406,89.08691406,0.00000000
+mech,recency,default,carried,mean,504,48,84.88260905,84.88260905,0.00000000
+mech,recency,default,carried,mean,505,48,84.90397135,84.90397135,0.00000000
+mech,recency,default,carried,mean,506,48,91.25467936,91.25467936,0.00000000
+mech,recency,default,carried,mean,507,48,87.35860189,87.35860189,0.00000000
+mech,recency,default,carried,mean,508,48,85.03214518,85.03214518,0.00000000
+mech,recency,default,"carried, back off to raw word",early,501,48,63.68815104,62.38606771,1.30208333
+mech,recency,default,"carried, back off to raw word",early,502,48,66.28417969,65.15299479,1.13118490
+mech,recency,default,"carried, back off to raw word",early,503,48,60.45735677,59.65983073,0.79752604
+mech,recency,default,"carried, back off to raw word",early,504,48,61.97916667,59.37500000,2.60416667
+mech,recency,default,"carried, back off to raw word",early,505,48,66.31673177,62.41048177,3.90625000
+mech,recency,default,"carried, back off to raw word",early,506,48,65.82845052,63.31380208,2.51464844
+mech,recency,default,"carried, back off to raw word",early,507,48,67.40722656,63.65559896,3.75162760
+mech,recency,default,"carried, back off to raw word",early,508,48,61.30371094,58.47981771,2.82389323
+mech,recency,default,"carried, back off to raw word",mean,501,48,85.95784505,82.40865072,3.54919434
+mech,recency,default,"carried, back off to raw word",mean,502,48,88.13781738,87.48474121,0.65307617
+mech,recency,default,"carried, back off to raw word",mean,503,48,89.06453451,89.08691406,-0.02237956
+mech,recency,default,"carried, back off to raw word",mean,504,48,86.78690592,84.88260905,1.90429688
+mech,recency,default,"carried, back off to raw word",mean,505,48,87.15616862,84.90397135,2.25219727
+mech,recency,default,"carried, back off to raw word",mean,506,48,91.96980794,91.25467936,0.71512858
+mech,recency,default,"carried, back off to raw word",mean,507,48,90.95153809,87.35860189,3.59293620
+mech,recency,default,"carried, back off to raw word",mean,508,48,88.05948893,85.03214518,3.02734375
+mech,recency,default,"carried, both repairs",early,501,48,63.50097656,62.38606771,1.11490885
+mech,recency,default,"carried, both repairs",early,502,48,66.45507812,65.15299479,1.30208333
+mech,recency,default,"carried, both repairs",early,503,48,59.99348958,59.65983073,0.33365885
+mech,recency,default,"carried, both repairs",early,504,48,61.79199219,59.37500000,2.41699219
+mech,recency,default,"carried, both repairs",early,505,48,66.63411458,62.41048177,4.22363281
+mech,recency,default,"carried, both repairs",early,506,48,65.47037760,63.31380208,2.15657552
+mech,recency,default,"carried, both repairs",early,507,48,65.95052083,63.65559896,2.29492188
+mech,recency,default,"carried, both repairs",early,508,48,61.81640625,58.47981771,3.33658854
+mech,recency,default,"carried, both repairs",mean,501,48,85.80627441,82.40865072,3.39762370
+mech,recency,default,"carried, both repairs",mean,502,48,87.61596680,87.48474121,0.13122559
+mech,recency,default,"carried, both repairs",mean,503,48,88.72578939,89.08691406,-0.36112467
+mech,recency,default,"carried, both repairs",mean,504,48,86.23860677,84.88260905,1.35599772
+mech,recency,default,"carried, both repairs",mean,505,48,88.57116699,84.90397135,3.66719564
+mech,recency,default,"carried, both repairs",mean,506,48,91.92708333,91.25467936,0.67240397
+mech,recency,default,"carried, both repairs",mean,507,48,90.77962240,87.35860189,3.42102051
+mech,recency,default,"carried, both repairs",mean,508,48,87.74210612,85.03214518,2.70996094
+mech,recency,default,"carried, buffer blanked only",early,501,48,62.38606771,62.38606771,0.00000000
+mech,recency,default,"carried, buffer blanked only",early,502,48,65.15299479,65.15299479,0.00000000
+mech,recency,default,"carried, buffer blanked only",early,503,48,59.65983073,59.65983073,0.00000000
+mech,recency,default,"carried, buffer blanked only",early,504,48,61.08398438,59.37500000,1.70898438
+mech,recency,default,"carried, buffer blanked only",early,505,48,64.89257812,62.41048177,2.48209635
+mech,recency,default,"carried, buffer blanked only",early,506,48,62.90690104,63.31380208,-0.40690104
+mech,recency,default,"carried, buffer blanked only",early,507,48,63.65559896,63.65559896,0.00000000
+mech,recency,default,"carried, buffer blanked only",early,508,48,58.47981771,58.47981771,0.00000000
+mech,recency,default,"carried, buffer blanked only",mean,501,48,82.40865072,82.40865072,0.00000000
+mech,recency,default,"carried, buffer blanked only",mean,502,48,87.48881022,87.48474121,0.00406901
+mech,recency,default,"carried, buffer blanked only",mean,503,48,89.08996582,89.08691406,0.00305176
+mech,recency,default,"carried, buffer blanked only",mean,504,48,87.80008952,84.88260905,2.91748047
+mech,recency,default,"carried, buffer blanked only",mean,505,48,87.74414062,84.90397135,2.84016927
+mech,recency,default,"carried, buffer blanked only",mean,506,48,91.58833822,91.25467936,0.33365885
+mech,recency,default,"carried, buffer blanked only",mean,507,48,87.40539551,87.35860189,0.04679362
+mech,recency,default,"carried, buffer blanked only",mean,508,48,85.69234212,85.03214518,0.66019694
+mech,recency,default,"carried, plan only on new states",early,501,48,61.88964844,62.38606771,-0.49641927
+mech,recency,default,"carried, plan only on new states",early,502,48,64.55078125,65.15299479,-0.60221354
+mech,recency,default,"carried, plan only on new states",early,503,48,59.54589844,59.65983073,-0.11393229
+mech,recency,default,"carried, plan only on new states",early,504,48,59.13899740,59.37500000,-0.23600260
+mech,recency,default,"carried, plan only on new states",early,505,48,62.48372396,62.41048177,0.07324219
+mech,recency,default,"carried, plan only on new states",early,506,48,62.59765625,63.31380208,-0.71614583
+mech,recency,default,"carried, plan only on new states",early,507,48,62.66276042,63.65559896,-0.99283854
+mech,recency,default,"carried, plan only on new states",early,508,48,58.13802083,58.47981771,-0.34179688
+mech,recency,default,"carried, plan only on new states",mean,501,48,81.79423014,82.40865072,-0.61442057
+mech,recency,default,"carried, plan only on new states",mean,502,48,86.29150391,87.48474121,-1.19323730
+mech,recency,default,"carried, plan only on new states",mean,503,48,88.93839518,89.08691406,-0.14851888
+mech,recency,default,"carried, plan only on new states",mean,504,48,84.60998535,84.88260905,-0.27262370
+mech,recency,default,"carried, plan only on new states",mean,505,48,83.66902669,84.90397135,-1.23494466
+mech,recency,default,"carried, plan only on new states",mean,506,48,90.72367350,91.25467936,-0.53100586
+mech,recency,default,"carried, plan only on new states",mean,507,48,87.59969076,87.35860189,0.24108887
+mech,recency,default,"carried, plan only on new states",mean,508,48,86.04227702,85.03214518,1.01013184
+mech,recency,default,clock,early,501,48,66.47135417,62.38606771,4.08528646
+mech,recency,default,clock,early,502,48,70.36946615,65.15299479,5.21647135
+mech,recency,default,clock,early,503,48,67.17122396,59.65983073,7.51139323
+mech,recency,default,clock,early,504,48,71.32975260,59.37500000,11.95475260
+mech,recency,default,clock,early,505,48,70.01953125,62.41048177,7.60904948
+mech,recency,default,clock,early,506,48,68.81510417,63.31380208,5.50130208
+mech,recency,default,clock,early,507,48,67.37467448,63.65559896,3.71907552
+mech,recency,default,clock,early,508,48,65.86100260,58.47981771,7.38118490
+mech,recency,default,clock,mean,501,48,90.93221029,82.40865072,8.52355957
+mech,recency,default,clock,mean,502,48,91.87520345,87.48474121,4.39046224
+mech,recency,default,clock,mean,503,48,91.69820150,89.08691406,2.61128743
+mech,recency,default,clock,mean,504,48,93.62182617,84.88260905,8.73921712
+mech,recency,default,clock,mean,505,48,92.57914225,84.90397135,7.67517090
+mech,recency,default,clock,mean,506,48,93.18644206,91.25467936,1.93176270
+mech,recency,default,clock,mean,507,48,92.33703613,87.35860189,4.97843424
+mech,recency,default,clock,mean,508,48,91.73889160,85.03214518,6.70674642
+mech,recency,default,"clock, both repairs",early,501,48,66.47135417,62.38606771,4.08528646
+mech,recency,default,"clock, both repairs",early,502,48,70.36946615,65.15299479,5.21647135
+mech,recency,default,"clock, both repairs",early,503,48,67.17122396,59.65983073,7.51139323
+mech,recency,default,"clock, both repairs",early,504,48,71.59830729,59.37500000,12.22330729
+mech,recency,default,"clock, both repairs",early,505,48,71.59830729,62.41048177,9.18782552
+mech,recency,default,"clock, both repairs",early,506,48,69.30338542,63.31380208,5.98958333
+mech,recency,default,"clock, both repairs",early,507,48,67.37467448,63.65559896,3.71907552
+mech,recency,default,"clock, both repairs",early,508,48,65.86100260,58.47981771,7.38118490
+mech,recency,default,"clock, both repairs",mean,501,48,90.93221029,82.40865072,8.52355957
+mech,recency,default,"clock, both repairs",mean,502,48,91.87316895,87.48474121,4.38842773
+mech,recency,default,"clock, both repairs",mean,503,48,91.69820150,89.08691406,2.61128743
+mech,recency,default,"clock, both repairs",mean,504,48,93.73982747,84.88260905,8.85721842
+mech,recency,default,"clock, both repairs",mean,505,48,93.04809570,84.90397135,8.14412435
+mech,recency,default,"clock, both repairs",mean,506,48,93.38073730,91.25467936,2.12605794
+mech,recency,default,"clock, both repairs",mean,507,48,92.42858887,87.35860189,5.06998698
+mech,recency,default,"clock, both repairs",mean,508,48,91.73889160,85.03214518,6.70674642
+mech,recency,default,fresh,early,501,48,64.48567708,62.38606771,2.09960938
+mech,recency,default,fresh,early,502,48,65.96679688,65.15299479,0.81380208
+mech,recency,default,fresh,early,503,48,66.82942708,59.65983073,7.16959635
+mech,recency,default,fresh,early,504,48,65.59244792,59.37500000,6.21744792
+mech,recency,default,fresh,early,505,48,66.14583333,62.41048177,3.73535156
+mech,recency,default,fresh,early,506,48,63.70442708,63.31380208,0.39062500
+mech,recency,default,fresh,early,507,48,65.34830729,63.65559896,1.69270833
+mech,recency,default,fresh,early,508,48,65.73893229,58.47981771,7.25911458
+mech,recency,default,fresh,mean,501,48,85.63232422,82.40865072,3.22367350
+mech,recency,default,fresh,mean,502,48,85.95581055,87.48474121,-1.52893066
+mech,recency,default,fresh,mean,503,48,85.59570312,89.08691406,-3.49121094
+mech,recency,default,fresh,mean,504,48,86.29150391,84.88260905,1.40889486
+mech,recency,default,fresh,mean,505,48,85.81542969,84.90397135,0.91145833
+mech,recency,default,fresh,mean,506,48,85.05249023,91.25467936,-6.20218913
+mech,recency,default,fresh,mean,507,48,86.65364583,87.35860189,-0.70495605
+mech,recency,default,fresh,mean,508,48,86.26302083,85.03214518,1.23087565
+mech,recency,default,"fresh, both repairs",early,501,48,64.48567708,62.38606771,2.09960938
+mech,recency,default,"fresh, both repairs",early,502,48,65.96679688,65.15299479,0.81380208
+mech,recency,default,"fresh, both repairs",early,503,48,66.82942708,59.65983073,7.16959635
+mech,recency,default,"fresh, both repairs",early,504,48,65.59244792,59.37500000,6.21744792
+mech,recency,default,"fresh, both repairs",early,505,48,66.14583333,62.41048177,3.73535156
+mech,recency,default,"fresh, both repairs",early,506,48,63.70442708,63.31380208,0.39062500
+mech,recency,default,"fresh, both repairs",early,507,48,65.34830729,63.65559896,1.69270833
+mech,recency,default,"fresh, both repairs",early,508,48,65.73893229,58.47981771,7.25911458
+mech,recency,default,"fresh, both repairs",mean,501,48,85.63232422,82.40865072,3.22367350
+mech,recency,default,"fresh, both repairs",mean,502,48,85.95581055,87.48474121,-1.52893066
+mech,recency,default,"fresh, both repairs",mean,503,48,85.59570312,89.08691406,-3.49121094
+mech,recency,default,"fresh, both repairs",mean,504,48,86.29150391,84.88260905,1.40889486
+mech,recency,default,"fresh, both repairs",mean,505,48,85.81542969,84.90397135,0.91145833
+mech,recency,default,"fresh, both repairs",mean,506,48,85.05249023,91.25467936,-6.20218913
+mech,recency,default,"fresh, both repairs",mean,507,48,86.65364583,87.35860189,-0.70495605
+mech,recency,default,"fresh, both repairs",mean,508,48,86.26302083,85.03214518,1.23087565
+mech,relation,default,carried,early,501,48,61.70247396,61.70247396,0.00000000
+mech,relation,default,carried,early,502,48,70.71126302,70.71126302,0.00000000
+mech,relation,default,carried,early,503,48,72.07845052,72.07845052,0.00000000
+mech,relation,default,carried,early,504,48,61.79199219,61.79199219,0.00000000
+mech,relation,default,carried,early,505,48,71.96451823,71.96451823,0.00000000
+mech,relation,default,carried,early,506,48,68.92089844,68.92089844,0.00000000
+mech,relation,default,carried,early,507,48,74.22688802,74.22688802,0.00000000
+mech,relation,default,carried,early,508,48,61.66178385,61.66178385,0.00000000
+mech,relation,default,carried,mean,501,48,84.77274577,84.77274577,0.00000000
+mech,relation,default,carried,mean,502,48,86.79606120,86.79606120,0.00000000
+mech,relation,default,carried,mean,503,48,91.06852214,91.06852214,0.00000000
+mech,relation,default,carried,mean,504,48,85.78999837,85.78999837,0.00000000
+mech,relation,default,carried,mean,505,48,87.25992839,87.25992839,0.00000000
+mech,relation,default,carried,mean,506,48,88.09712728,88.09712728,0.00000000
+mech,relation,default,carried,mean,507,48,85.86629232,85.86629232,0.00000000
+mech,relation,default,carried,mean,508,48,85.79711914,85.79711914,0.00000000
+mech,relation,default,"carried, back off to raw word",early,501,48,67.83854167,61.70247396,6.13606771
+mech,relation,default,"carried, back off to raw word",early,502,48,76.64388021,70.71126302,5.93261719
+mech,relation,default,"carried, back off to raw word",early,503,48,71.78548177,72.07845052,-0.29296875
+mech,relation,default,"carried, back off to raw word",early,504,48,67.92805990,61.79199219,6.13606771
+mech,relation,default,"carried, back off to raw word",early,505,48,75.10579427,71.96451823,3.14127604
+mech,relation,default,"carried, back off to raw word",early,506,48,71.52506510,68.92089844,2.60416667
+mech,relation,default,"carried, back off to raw word",early,507,48,83.43912760,74.22688802,9.21223958
+mech,relation,default,"carried, back off to raw word",early,508,48,69.42545573,61.66178385,7.76367187
+mech,relation,default,"carried, back off to raw word",mean,501,48,88.76241048,84.77274577,3.98966471
+mech,relation,default,"carried, back off to raw word",mean,502,48,90.92508952,86.79606120,4.12902832
+mech,relation,default,"carried, back off to raw word",mean,503,48,90.43070475,91.06852214,-0.63781738
+mech,relation,default,"carried, back off to raw word",mean,504,48,88.86617025,85.78999837,3.07617188
+mech,relation,default,"carried, back off to raw word",mean,505,48,90.07975260,87.25992839,2.81982422
+mech,relation,default,"carried, back off to raw word",mean,506,48,90.45613607,88.09712728,2.35900879
+mech,relation,default,"carried, back off to raw word",mean,507,48,93.36140951,85.86629232,7.49511719
+mech,relation,default,"carried, back off to raw word",mean,508,48,88.77156576,85.79711914,2.97444661
+mech,relation,default,"carried, both repairs",early,501,48,65.12044271,61.70247396,3.41796875
+mech,relation,default,"carried, both repairs",early,502,48,71.72851562,70.71126302,1.01725260
+mech,relation,default,"carried, both repairs",early,503,48,68.99414062,72.07845052,-3.08430990
+mech,relation,default,"carried, both repairs",early,504,48,65.90169271,61.79199219,4.10970052
+mech,relation,default,"carried, both repairs",early,505,48,67.08984375,71.96451823,-4.87467448
+mech,relation,default,"carried, both repairs",early,506,48,69.93815104,68.92089844,1.01725260
+mech,relation,default,"carried, both repairs",early,507,48,73.82812500,74.22688802,-0.39876302
+mech,relation,default,"carried, both repairs",early,508,48,65.51920573,61.66178385,3.85742187
+mech,relation,default,"carried, both repairs",mean,501,48,88.32906087,84.77274577,3.55631510
+mech,relation,default,"carried, both repairs",mean,502,48,89.76338704,86.79606120,2.96732585
+mech,relation,default,"carried, both repairs",mean,503,48,89.63521322,91.06852214,-1.43330892
+mech,relation,default,"carried, both repairs",mean,504,48,88.44299316,85.78999837,2.65299479
+mech,relation,default,"carried, both repairs",mean,505,48,87.20296224,87.25992839,-0.05696615
+mech,relation,default,"carried, both repairs",mean,506,48,90.05635579,88.09712728,1.95922852
+mech,relation,default,"carried, both repairs",mean,507,48,90.16927083,85.86629232,4.30297852
+mech,relation,default,"carried, both repairs",mean,508,48,87.80924479,85.79711914,2.01212565
+mech,relation,default,"carried, buffer blanked only",early,501,48,61.70247396,61.70247396,0.00000000
+mech,relation,default,"carried, buffer blanked only",early,502,48,70.71126302,70.71126302,0.00000000
+mech,relation,default,"carried, buffer blanked only",early,503,48,72.07845052,72.07845052,0.00000000
+mech,relation,default,"carried, buffer blanked only",early,504,48,62.54882812,61.79199219,0.75683594
+mech,relation,default,"carried, buffer blanked only",early,505,48,72.04589844,71.96451823,0.08138021
+mech,relation,default,"carried, buffer blanked only",early,506,48,69.05110677,68.92089844,0.13020833
+mech,relation,default,"carried, buffer blanked only",early,507,48,74.22688802,74.22688802,0.00000000
+mech,relation,default,"carried, buffer blanked only",early,508,48,61.66178385,61.66178385,0.00000000
+mech,relation,default,"carried, buffer blanked only",mean,501,48,84.77274577,84.77274577,0.00000000
+mech,relation,default,"carried, buffer blanked only",mean,502,48,87.04223633,86.79606120,0.24617513
+mech,relation,default,"carried, buffer blanked only",mean,503,48,91.06953939,91.06852214,0.00101725
+mech,relation,default,"carried, buffer blanked only",mean,504,48,86.84082031,85.78999837,1.05082194
+mech,relation,default,"carried, buffer blanked only",mean,505,48,87.59867350,87.25992839,0.33874512
+mech,relation,default,"carried, buffer blanked only",mean,506,48,88.75325521,88.09712728,0.65612793
+mech,relation,default,"carried, buffer blanked only",mean,507,48,85.89986165,85.86629232,0.03356934
+mech,relation,default,"carried, buffer blanked only",mean,508,48,85.89477539,85.79711914,0.09765625
+mech,relation,default,"carried, plan only on new states",early,501,48,60.62825521,61.70247396,-1.07421875
+mech,relation,default,"carried, plan only on new states",early,502,48,64.89257812,70.71126302,-5.81868490
+mech,relation,default,"carried, plan only on new states",early,503,48,69.82421875,72.07845052,-2.25423177
+mech,relation,default,"carried, plan only on new states",early,504,48,61.15722656,61.79199219,-0.63476562
+mech,relation,default,"carried, plan only on new states",early,505,48,65.80403646,71.96451823,-6.16048177
+mech,relation,default,"carried, plan only on new states",early,506,48,67.83040365,68.92089844,-1.09049479
+mech,relation,default,"carried, plan only on new states",early,507,48,66.87825521,74.22688802,-7.34863281
+mech,relation,default,"carried, plan only on new states",early,508,48,58.95182292,61.66178385,-2.70996094
+mech,relation,default,"carried, plan only on new states",mean,501,48,84.04744466,84.77274577,-0.72530111
+mech,relation,default,"carried, plan only on new states",mean,502,48,84.85616048,86.79606120,-1.93990072
+mech,relation,default,"carried, plan only on new states",mean,503,48,90.27608236,91.06852214,-0.79243978
+mech,relation,default,"carried, plan only on new states",mean,504,48,85.73506673,85.78999837,-0.05493164
+mech,relation,default,"carried, plan only on new states",mean,505,48,84.63338216,87.25992839,-2.62654622
+mech,relation,default,"carried, plan only on new states",mean,506,48,87.73193359,88.09712728,-0.36519368
+mech,relation,default,"carried, plan only on new states",mean,507,48,83.83178711,85.86629232,-2.03450521
+mech,relation,default,"carried, plan only on new states",mean,508,48,84.26717122,85.79711914,-1.52994792
+mech,relation,default,clock,early,501,48,68.52213542,61.70247396,6.81966146
+mech,relation,default,clock,early,502,48,73.90950521,70.71126302,3.19824219
+mech,relation,default,clock,early,503,48,73.03059896,72.07845052,0.95214844
+mech,relation,default,clock,early,504,48,69.68587240,61.79199219,7.89388021
+mech,relation,default,clock,early,505,48,67.87109375,71.96451823,-4.09342448
+mech,relation,default,clock,early,506,48,70.71126302,68.92089844,1.79036458
+mech,relation,default,clock,early,507,48,70.84147135,74.22688802,-3.38541667
+mech,relation,default,clock,early,508,48,68.28613281,61.66178385,6.62434896
+mech,relation,default,clock,mean,501,48,89.86714681,84.77274577,5.09440104
+mech,relation,default,clock,mean,502,48,90.78572591,86.79606120,3.98966471
+mech,relation,default,clock,mean,503,48,91.82128906,91.06852214,0.75276693
+mech,relation,default,clock,mean,504,48,90.33711751,85.78999837,4.54711914
+mech,relation,default,clock,mean,505,48,87.89164225,87.25992839,0.63171387
+mech,relation,default,clock,mean,506,48,90.80912272,88.09712728,2.71199544
+mech,relation,default,clock,mean,507,48,89.73388672,85.86629232,3.86759440
+mech,relation,default,clock,mean,508,48,89.64233398,85.79711914,3.84521484
+mech,relation,default,"clock, both repairs",early,501,48,68.52213542,61.70247396,6.81966146
+mech,relation,default,"clock, both repairs",early,502,48,73.90950521,70.71126302,3.19824219
+mech,relation,default,"clock, both repairs",early,503,48,73.03059896,72.07845052,0.95214844
+mech,relation,default,"clock, both repairs",early,504,48,69.68587240,61.79199219,7.89388021
+mech,relation,default,"clock, both repairs",early,505,48,67.87109375,71.96451823,-4.09342448
+mech,relation,default,"clock, both repairs",early,506,48,70.71126302,68.92089844,1.79036458
+mech,relation,default,"clock, both repairs",early,507,48,70.84147135,74.22688802,-3.38541667
+mech,relation,default,"clock, both repairs",early,508,48,68.28613281,61.66178385,6.62434896
+mech,relation,default,"clock, both repairs",mean,501,48,89.86714681,84.77274577,5.09440104
+mech,relation,default,"clock, both repairs",mean,502,48,90.78572591,86.79606120,3.98966471
+mech,relation,default,"clock, both repairs",mean,503,48,91.82128906,91.06852214,0.75276693
+mech,relation,default,"clock, both repairs",mean,504,48,90.33711751,85.78999837,4.54711914
+mech,relation,default,"clock, both repairs",mean,505,48,87.89164225,87.25992839,0.63171387
+mech,relation,default,"clock, both repairs",mean,506,48,90.80912272,88.09712728,2.71199544
+mech,relation,default,"clock, both repairs",mean,507,48,89.73388672,85.86629232,3.86759440
+mech,relation,default,"clock, both repairs",mean,508,48,89.64233398,85.79711914,3.84521484
+mech,relation,default,fresh,early,501,48,78.82486979,61.70247396,17.12239583
+mech,relation,default,fresh,early,502,48,81.57552083,70.71126302,10.86425781
+mech,relation,default,fresh,early,503,48,80.40364583,72.07845052,8.32519531
+mech,relation,default,fresh,early,504,48,81.13606771,61.79199219,19.34407552
+mech,relation,default,fresh,early,505,48,78.71093750,71.96451823,6.74641927
+mech,relation,default,fresh,early,506,48,80.22460938,68.92089844,11.30371094
+mech,relation,default,fresh,early,507,48,77.79947917,74.22688802,3.57259115
+mech,relation,default,fresh,early,508,48,77.91341146,61.66178385,16.25162760
+mech,relation,default,fresh,mean,501,48,89.80305990,84.77274577,5.03031413
+mech,relation,default,fresh,mean,502,48,90.13061523,86.79606120,3.33455404
+mech,relation,default,fresh,mean,503,48,89.07267253,91.06852214,-1.99584961
+mech,relation,default,fresh,mean,504,48,90.26692708,85.78999837,4.47692871
+mech,relation,default,fresh,mean,505,48,89.73795573,87.25992839,2.47802734
+mech,relation,default,fresh,mean,506,48,89.33105469,88.09712728,1.23392741
+mech,relation,default,fresh,mean,507,48,90.33203125,85.86629232,4.46573893
+mech,relation,default,fresh,mean,508,48,89.24153646,85.79711914,3.44441732
+mech,relation,default,"fresh, both repairs",early,501,48,78.82486979,61.70247396,17.12239583
+mech,relation,default,"fresh, both repairs",early,502,48,81.57552083,70.71126302,10.86425781
+mech,relation,default,"fresh, both repairs",early,503,48,80.40364583,72.07845052,8.32519531
+mech,relation,default,"fresh, both repairs",early,504,48,81.13606771,61.79199219,19.34407552
+mech,relation,default,"fresh, both repairs",early,505,48,78.71093750,71.96451823,6.74641927
+mech,relation,default,"fresh, both repairs",early,506,48,80.22460938,68.92089844,11.30371094
+mech,relation,default,"fresh, both repairs",early,507,48,77.79947917,74.22688802,3.57259115
+mech,relation,default,"fresh, both repairs",early,508,48,77.91341146,61.66178385,16.25162760
+mech,relation,default,"fresh, both repairs",mean,501,48,89.80305990,84.77274577,5.03031413
+mech,relation,default,"fresh, both repairs",mean,502,48,90.13061523,86.79606120,3.33455404
+mech,relation,default,"fresh, both repairs",mean,503,48,89.07267253,91.06852214,-1.99584961
+mech,relation,default,"fresh, both repairs",mean,504,48,90.26692708,85.78999837,4.47692871
+mech,relation,default,"fresh, both repairs",mean,505,48,89.73795573,87.25992839,2.47802734
+mech,relation,default,"fresh, both repairs",mean,506,48,89.33105469,88.09712728,1.23392741
+mech,relation,default,"fresh, both repairs",mean,507,48,90.33203125,85.86629232,4.46573893
+mech,relation,default,"fresh, both repairs",mean,508,48,89.24153646,85.79711914,3.44441732
+collide,recency,as shipped,carried,early,501,48,62.38606771,62.38606771,0.00000000
+collide,recency,as shipped,carried,early,502,48,65.15299479,65.15299479,0.00000000
+collide,recency,as shipped,carried,early,503,48,59.65983073,59.65983073,0.00000000
+collide,recency,as shipped,carried,early,504,48,59.37500000,59.37500000,0.00000000
+collide,recency,as shipped,carried,early,505,48,62.41048177,62.41048177,0.00000000
+collide,recency,as shipped,carried,early,506,48,63.31380208,63.31380208,0.00000000
+collide,recency,as shipped,carried,early,507,48,63.65559896,63.65559896,0.00000000
+collide,recency,as shipped,carried,early,508,48,58.47981771,58.47981771,0.00000000
+collide,recency,as shipped,carried,mean,501,48,82.40865072,82.40865072,0.00000000
+collide,recency,as shipped,carried,mean,502,48,87.48474121,87.48474121,0.00000000
+collide,recency,as shipped,carried,mean,503,48,89.08691406,89.08691406,0.00000000
+collide,recency,as shipped,carried,mean,504,48,84.88260905,84.88260905,0.00000000
+collide,recency,as shipped,carried,mean,505,48,84.90397135,84.90397135,0.00000000
+collide,recency,as shipped,carried,mean,506,48,91.25467936,91.25467936,0.00000000
+collide,recency,as shipped,carried,mean,507,48,87.35860189,87.35860189,0.00000000
+collide,recency,as shipped,carried,mean,508,48,85.03214518,85.03214518,0.00000000
+collide,recency,as shipped,"carried, back off to raw word",early,501,48,63.68815104,62.38606771,1.30208333
+collide,recency,as shipped,"carried, back off to raw word",early,502,48,66.28417969,65.15299479,1.13118490
+collide,recency,as shipped,"carried, back off to raw word",early,503,48,60.45735677,59.65983073,0.79752604
+collide,recency,as shipped,"carried, back off to raw word",early,504,48,61.97916667,59.37500000,2.60416667
+collide,recency,as shipped,"carried, back off to raw word",early,505,48,66.31673177,62.41048177,3.90625000
+collide,recency,as shipped,"carried, back off to raw word",early,506,48,65.82845052,63.31380208,2.51464844
+collide,recency,as shipped,"carried, back off to raw word",early,507,48,67.40722656,63.65559896,3.75162760
+collide,recency,as shipped,"carried, back off to raw word",early,508,48,61.30371094,58.47981771,2.82389323
+collide,recency,as shipped,"carried, back off to raw word",mean,501,48,85.95784505,82.40865072,3.54919434
+collide,recency,as shipped,"carried, back off to raw word",mean,502,48,88.13781738,87.48474121,0.65307617
+collide,recency,as shipped,"carried, back off to raw word",mean,503,48,89.06453451,89.08691406,-0.02237956
+collide,recency,as shipped,"carried, back off to raw word",mean,504,48,86.78690592,84.88260905,1.90429688
+collide,recency,as shipped,"carried, back off to raw word",mean,505,48,87.15616862,84.90397135,2.25219727
+collide,recency,as shipped,"carried, back off to raw word",mean,506,48,91.96980794,91.25467936,0.71512858
+collide,recency,as shipped,"carried, back off to raw word",mean,507,48,90.95153809,87.35860189,3.59293620
+collide,recency,as shipped,"carried, back off to raw word",mean,508,48,88.05948893,85.03214518,3.02734375
+collide,recency,as shipped,"carried, splits blanked",early,501,48,62.27213542,62.38606771,-0.11393229
+collide,recency,as shipped,"carried, splits blanked",early,502,48,64.50195312,65.15299479,-0.65104167
+collide,recency,as shipped,"carried, splits blanked",early,503,48,59.09830729,59.65983073,-0.56152344
+collide,recency,as shipped,"carried, splits blanked",early,504,48,64.16015625,59.37500000,4.78515625
+collide,recency,as shipped,"carried, splits blanked",early,505,48,64.31477865,62.41048177,1.90429688
+collide,recency,as shipped,"carried, splits blanked",early,506,48,62.41048177,63.31380208,-0.90332031
+collide,recency,as shipped,"carried, splits blanked",early,507,48,61.55598958,63.65559896,-2.09960938
+collide,recency,as shipped,"carried, splits blanked",early,508,48,60.20507812,58.47981771,1.72526042
+collide,recency,as shipped,"carried, splits blanked",mean,501,48,87.84281413,82.40865072,5.43416341
+collide,recency,as shipped,"carried, splits blanked",mean,502,48,88.65051270,87.48474121,1.16577148
+collide,recency,as shipped,"carried, splits blanked",mean,503,48,89.67285156,89.08691406,0.58593750
+collide,recency,as shipped,"carried, splits blanked",mean,504,48,87.21720378,84.88260905,2.33459473
+collide,recency,as shipped,"carried, splits blanked",mean,505,48,89.29138184,84.90397135,4.38741048
+collide,recency,as shipped,"carried, splits blanked",mean,506,48,90.95357259,91.25467936,-0.30110677
+collide,recency,as shipped,"carried, splits blanked",mean,507,48,90.76029460,87.35860189,3.40169271
+collide,recency,as shipped,"carried, splits blanked",mean,508,48,88.98518880,85.03214518,3.95304362
+collide,recency,as shipped,"carried, table+buffer blanked",early,501,48,62.80110677,62.38606771,0.41503906
+collide,recency,as shipped,"carried, table+buffer blanked",early,502,48,67.30143229,65.15299479,2.14843750
+collide,recency,as shipped,"carried, table+buffer blanked",early,503,48,67.20377604,59.65983073,7.54394531
+collide,recency,as shipped,"carried, table+buffer blanked",early,504,48,66.84570312,59.37500000,7.47070312
+collide,recency,as shipped,"carried, table+buffer blanked",early,505,48,65.58430990,62.41048177,3.17382813
+collide,recency,as shipped,"carried, table+buffer blanked",early,506,48,67.61067708,63.31380208,4.29687500
+collide,recency,as shipped,"carried, table+buffer blanked",early,507,48,63.16731771,63.65559896,-0.48828125
+collide,recency,as shipped,"carried, table+buffer blanked",early,508,48,62.10937500,58.47981771,3.62955729
+collide,recency,as shipped,"carried, table+buffer blanked",mean,501,48,84.28344727,82.40865072,1.87479655
+collide,recency,as shipped,"carried, table+buffer blanked",mean,502,48,86.42679850,87.48474121,-1.05794271
+collide,recency,as shipped,"carried, table+buffer blanked",mean,503,48,90.78267415,89.08691406,1.69576009
+collide,recency,as shipped,"carried, table+buffer blanked",mean,504,48,90.39611816,84.88260905,5.51350911
+collide,recency,as shipped,"carried, table+buffer blanked",mean,505,48,87.02189128,84.90397135,2.11791992
+collide,recency,as shipped,"carried, table+buffer blanked",mean,506,48,92.19665527,91.25467936,0.94197591
+collide,recency,as shipped,"carried, table+buffer blanked",mean,507,48,87.50000000,87.35860189,0.14139811
+collide,recency,as shipped,"carried, table+buffer blanked",mean,508,48,88.82141113,85.03214518,3.78926595
+collide,recency,as shipped,clock,early,501,48,66.47135417,62.38606771,4.08528646
+collide,recency,as shipped,clock,early,502,48,70.36946615,65.15299479,5.21647135
+collide,recency,as shipped,clock,early,503,48,67.17122396,59.65983073,7.51139323
+collide,recency,as shipped,clock,early,504,48,71.32975260,59.37500000,11.95475260
+collide,recency,as shipped,clock,early,505,48,70.01953125,62.41048177,7.60904948
+collide,recency,as shipped,clock,early,506,48,68.81510417,63.31380208,5.50130208
+collide,recency,as shipped,clock,early,507,48,67.37467448,63.65559896,3.71907552
+collide,recency,as shipped,clock,early,508,48,65.86100260,58.47981771,7.38118490
+collide,recency,as shipped,clock,mean,501,48,90.93221029,82.40865072,8.52355957
+collide,recency,as shipped,clock,mean,502,48,91.87520345,87.48474121,4.39046224
+collide,recency,as shipped,clock,mean,503,48,91.69820150,89.08691406,2.61128743
+collide,recency,as shipped,clock,mean,504,48,93.62182617,84.88260905,8.73921712
+collide,recency,as shipped,clock,mean,505,48,92.57914225,84.90397135,7.67517090
+collide,recency,as shipped,clock,mean,506,48,93.18644206,91.25467936,1.93176270
+collide,recency,as shipped,clock,mean,507,48,92.33703613,87.35860189,4.97843424
+collide,recency,as shipped,clock,mean,508,48,91.73889160,85.03214518,6.70674642
+collide,recency,no word seen before,carried,early,501,48,62.84179688,62.84179688,0.00000000
+collide,recency,no word seen before,carried,early,502,48,67.48860677,67.48860677,0.00000000
+collide,recency,no word seen before,carried,early,503,48,62.84993490,62.84993490,0.00000000
+collide,recency,no word seen before,carried,early,504,48,67.58626302,67.58626302,0.00000000
+collide,recency,no word seen before,carried,early,505,48,64.64029948,64.64029948,0.00000000
+collide,recency,no word seen before,carried,early,506,48,67.20377604,67.20377604,0.00000000
+collide,recency,no word seen before,carried,early,507,48,63.30566406,63.30566406,0.00000000
+collide,recency,no word seen before,carried,early,508,48,62.87434896,62.87434896,0.00000000
+collide,recency,no word seen before,carried,mean,501,48,84.15934245,84.15934245,0.00000000
+collide,recency,no word seen before,carried,mean,502,48,86.40136719,86.40136719,0.00000000
+collide,recency,no word seen before,carried,mean,503,48,90.07873535,90.07873535,0.00000000
+collide,recency,no word seen before,carried,mean,504,48,88.57828776,88.57828776,0.00000000
+collide,recency,no word seen before,carried,mean,505,48,85.62520345,85.62520345,0.00000000
+collide,recency,no word seen before,carried,mean,506,48,92.86905924,92.86905924,0.00000000
+collide,recency,no word seen before,carried,mean,507,48,88.79394531,88.79394531,0.00000000
+collide,recency,no word seen before,carried,mean,508,48,88.96993001,88.96993001,0.00000000
+collide,recency,no word seen before,"carried, back off to raw word",early,501,48,64.86002604,62.84179688,2.01822917
+collide,recency,no word seen before,"carried, back off to raw word",early,502,48,70.67871094,67.48860677,3.19010417
+collide,recency,no word seen before,"carried, back off to raw word",early,503,48,62.84993490,62.84993490,0.00000000
+collide,recency,no word seen before,"carried, back off to raw word",early,504,48,68.02571615,67.58626302,0.43945312
+collide,recency,no word seen before,"carried, back off to raw word",early,505,48,69.34407552,64.64029948,4.70377604
+collide,recency,no word seen before,"carried, back off to raw word",early,506,48,68.78255208,67.20377604,1.57877604
+collide,recency,no word seen before,"carried, back off to raw word",early,507,48,67.62695312,63.30566406,4.32128906
+collide,recency,no word seen before,"carried, back off to raw word",early,508,48,64.15201823,62.87434896,1.27766927
+collide,recency,no word seen before,"carried, back off to raw word",mean,501,48,88.15104167,84.15934245,3.99169922
+collide,recency,no word seen before,"carried, back off to raw word",mean,502,48,90.18046061,86.40136719,3.77909342
+collide,recency,no word seen before,"carried, back off to raw word",mean,503,48,90.07873535,90.07873535,0.00000000
+collide,recency,no word seen before,"carried, back off to raw word",mean,504,48,89.80407715,88.57828776,1.22578939
+collide,recency,no word seen before,"carried, back off to raw word",mean,505,48,89.66064453,85.62520345,4.03544108
+collide,recency,no word seen before,"carried, back off to raw word",mean,506,48,92.89347331,92.86905924,0.02441406
+collide,recency,no word seen before,"carried, back off to raw word",mean,507,48,91.35640462,88.79394531,2.56245931
+collide,recency,no word seen before,"carried, back off to raw word",mean,508,48,89.72371419,88.96993001,0.75378418
+collide,recency,no word seen before,"carried, splits blanked",early,501,48,66.67480469,62.84179688,3.83300781
+collide,recency,no word seen before,"carried, splits blanked",early,502,48,68.15592448,67.48860677,0.66731771
+collide,recency,no word seen before,"carried, splits blanked",early,503,48,62.33723958,62.84993490,-0.51269531
+collide,recency,no word seen before,"carried, splits blanked",early,504,48,68.24544271,67.58626302,0.65917969
+collide,recency,no word seen before,"carried, splits blanked",early,505,48,67.25260417,64.64029948,2.61230469
+collide,recency,no word seen before,"carried, splits blanked",early,506,48,67.98502604,67.20377604,0.78125000
+collide,recency,no word seen before,"carried, splits blanked",early,507,48,67.13053385,63.30566406,3.82486979
+collide,recency,no word seen before,"carried, splits blanked",early,508,48,62.83365885,62.87434896,-0.04069010
+collide,recency,no word seen before,"carried, splits blanked",mean,501,48,91.03088379,84.15934245,6.87154134
+collide,recency,no word seen before,"carried, splits blanked",mean,502,48,91.03902181,86.40136719,4.63765462
+collide,recency,no word seen before,"carried, splits blanked",mean,503,48,89.95971680,90.07873535,-0.11901855
+collide,recency,no word seen before,"carried, splits blanked",mean,504,48,90.60058594,88.57828776,2.02229818
+collide,recency,no word seen before,"carried, splits blanked",mean,505,48,91.48152669,85.62520345,5.85632324
+collide,recency,no word seen before,"carried, splits blanked",mean,506,48,92.85481771,92.86905924,-0.01424154
+collide,recency,no word seen before,"carried, splits blanked",mean,507,48,91.62292480,88.79394531,2.82897949
+collide,recency,no word seen before,"carried, splits blanked",mean,508,48,90.36458333,88.96993001,1.39465332
+collide,recency,no word seen before,"carried, table+buffer blanked",early,501,48,63.47656250,62.84179688,0.63476562
+collide,recency,no word seen before,"carried, table+buffer blanked",early,502,48,66.21907552,67.48860677,-1.26953125
+collide,recency,no word seen before,"carried, table+buffer blanked",early,503,48,65.25065104,62.84993490,2.40071615
+collide,recency,no word seen before,"carried, table+buffer blanked",early,504,48,68.15592448,67.58626302,0.56966146
+collide,recency,no word seen before,"carried, table+buffer blanked",early,505,48,65.44596354,64.64029948,0.80566406
+collide,recency,no word seen before,"carried, table+buffer blanked",early,506,48,68.61165365,67.20377604,1.40787760
+collide,recency,no word seen before,"carried, table+buffer blanked",early,507,48,61.43391927,63.30566406,-1.87174479
+collide,recency,no word seen before,"carried, table+buffer blanked",early,508,48,63.50097656,62.87434896,0.62662760
+collide,recency,no word seen before,"carried, table+buffer blanked",mean,501,48,83.45336914,84.15934245,-0.70597331
+collide,recency,no word seen before,"carried, table+buffer blanked",mean,502,48,86.25691732,86.40136719,-0.14444987
+collide,recency,no word seen before,"carried, table+buffer blanked",mean,503,48,90.68806966,90.07873535,0.60933431
+collide,recency,no word seen before,"carried, table+buffer blanked",mean,504,48,90.40222168,88.57828776,1.82393392
+collide,recency,no word seen before,"carried, table+buffer blanked",mean,505,48,87.07275391,85.62520345,1.44755046
+collide,recency,no word seen before,"carried, table+buffer blanked",mean,506,48,92.64831543,92.86905924,-0.22074382
+collide,recency,no word seen before,"carried, table+buffer blanked",mean,507,48,87.60375977,88.79394531,-1.19018555
+collide,recency,no word seen before,"carried, table+buffer blanked",mean,508,48,89.14489746,88.96993001,0.17496745
+collide,recency,no word seen before,clock,early,501,48,66.09700521,62.84179688,3.25520833
+collide,recency,no word seen before,clock,early,502,48,70.23925781,67.48860677,2.75065104
+collide,recency,no word seen before,clock,early,503,48,66.89453125,62.84993490,4.04459635
+collide,recency,no word seen before,clock,early,504,48,71.52506510,67.58626302,3.93880208
+collide,recency,no word seen before,clock,early,505,48,71.03678385,64.64029948,6.39648438
+collide,recency,no word seen before,clock,early,506,48,69.06738281,67.20377604,1.86360677
+collide,recency,no word seen before,clock,early,507,48,67.18750000,63.30566406,3.88183594
+collide,recency,no word seen before,clock,early,508,48,66.25162760,62.87434896,3.37727865
+collide,recency,no word seen before,clock,mean,501,48,90.51005046,84.15934245,6.35070801
+collide,recency,no word seen before,clock,mean,502,48,91.86503092,86.40136719,5.46366374
+collide,recency,no word seen before,clock,mean,503,48,91.61885579,90.07873535,1.54012044
+collide,recency,no word seen before,clock,mean,504,48,93.24951172,88.57828776,4.67122396
+collide,recency,no word seen before,clock,mean,505,48,92.93823242,85.62520345,7.31302897
+collide,recency,no word seen before,clock,mean,506,48,93.21594238,92.86905924,0.34688314
+collide,recency,no word seen before,clock,mean,507,48,92.11120605,88.79394531,3.31726074
+collide,recency,no word seen before,clock,mean,508,48,91.70023600,88.96993001,2.73030599
+collide,relation,as shipped,carried,early,501,48,61.70247396,61.70247396,0.00000000
+collide,relation,as shipped,carried,early,502,48,70.71126302,70.71126302,0.00000000
+collide,relation,as shipped,carried,early,503,48,72.07845052,72.07845052,0.00000000
+collide,relation,as shipped,carried,early,504,48,61.79199219,61.79199219,0.00000000
+collide,relation,as shipped,carried,early,505,48,71.96451823,71.96451823,0.00000000
+collide,relation,as shipped,carried,early,506,48,68.92089844,68.92089844,0.00000000
+collide,relation,as shipped,carried,early,507,48,74.22688802,74.22688802,0.00000000
+collide,relation,as shipped,carried,early,508,48,61.66178385,61.66178385,0.00000000
+collide,relation,as shipped,carried,mean,501,48,84.77274577,84.77274577,0.00000000
+collide,relation,as shipped,carried,mean,502,48,86.79606120,86.79606120,0.00000000
+collide,relation,as shipped,carried,mean,503,48,91.06852214,91.06852214,0.00000000
+collide,relation,as shipped,carried,mean,504,48,85.78999837,85.78999837,0.00000000
+collide,relation,as shipped,carried,mean,505,48,87.25992839,87.25992839,0.00000000
+collide,relation,as shipped,carried,mean,506,48,88.09712728,88.09712728,0.00000000
+collide,relation,as shipped,carried,mean,507,48,85.86629232,85.86629232,0.00000000
+collide,relation,as shipped,carried,mean,508,48,85.79711914,85.79711914,0.00000000
+collide,relation,as shipped,"carried, back off to raw word",early,501,48,67.83854167,61.70247396,6.13606771
+collide,relation,as shipped,"carried, back off to raw word",early,502,48,76.64388021,70.71126302,5.93261719
+collide,relation,as shipped,"carried, back off to raw word",early,503,48,71.78548177,72.07845052,-0.29296875
+collide,relation,as shipped,"carried, back off to raw word",early,504,48,67.92805990,61.79199219,6.13606771
+collide,relation,as shipped,"carried, back off to raw word",early,505,48,75.10579427,71.96451823,3.14127604
+collide,relation,as shipped,"carried, back off to raw word",early,506,48,71.52506510,68.92089844,2.60416667
+collide,relation,as shipped,"carried, back off to raw word",early,507,48,83.43912760,74.22688802,9.21223958
+collide,relation,as shipped,"carried, back off to raw word",early,508,48,69.42545573,61.66178385,7.76367187
+collide,relation,as shipped,"carried, back off to raw word",mean,501,48,88.76241048,84.77274577,3.98966471
+collide,relation,as shipped,"carried, back off to raw word",mean,502,48,90.92508952,86.79606120,4.12902832
+collide,relation,as shipped,"carried, back off to raw word",mean,503,48,90.43070475,91.06852214,-0.63781738
+collide,relation,as shipped,"carried, back off to raw word",mean,504,48,88.86617025,85.78999837,3.07617188
+collide,relation,as shipped,"carried, back off to raw word",mean,505,48,90.07975260,87.25992839,2.81982422
+collide,relation,as shipped,"carried, back off to raw word",mean,506,48,90.45613607,88.09712728,2.35900879
+collide,relation,as shipped,"carried, back off to raw word",mean,507,48,93.36140951,85.86629232,7.49511719
+collide,relation,as shipped,"carried, back off to raw word",mean,508,48,88.77156576,85.79711914,2.97444661
+collide,relation,as shipped,"carried, splits blanked",early,501,48,61.44205729,61.70247396,-0.26041667
+collide,relation,as shipped,"carried, splits blanked",early,502,48,72.94108073,70.71126302,2.22981771
+collide,relation,as shipped,"carried, splits blanked",early,503,48,67.35839844,72.07845052,-4.72005208
+collide,relation,as shipped,"carried, splits blanked",early,504,48,64.35546875,61.79199219,2.56347656
+collide,relation,as shipped,"carried, splits blanked",early,505,48,67.28515625,71.96451823,-4.67936198
+collide,relation,as shipped,"carried, splits blanked",early,506,48,68.30240885,68.92089844,-0.61848958
+collide,relation,as shipped,"carried, splits blanked",early,507,48,68.18847656,74.22688802,-6.03841146
+collide,relation,as shipped,"carried, splits blanked",early,508,48,65.30761719,61.66178385,3.64583333
+collide,relation,as shipped,"carried, splits blanked",mean,501,48,87.58036296,84.77274577,2.80761719
+collide,relation,as shipped,"carried, splits blanked",mean,502,48,90.44494629,86.79606120,3.64888509
+collide,relation,as shipped,"carried, splits blanked",mean,503,48,89.76542155,91.06852214,-1.30310059
+collide,relation,as shipped,"carried, splits blanked",mean,504,48,88.03202311,85.78999837,2.24202474
+collide,relation,as shipped,"carried, splits blanked",mean,505,48,87.97709147,87.25992839,0.71716309
+collide,relation,as shipped,"carried, splits blanked",mean,506,48,89.50907389,88.09712728,1.41194661
+collide,relation,as shipped,"carried, splits blanked",mean,507,48,88.73697917,85.86629232,2.87068685
+collide,relation,as shipped,"carried, splits blanked",mean,508,48,88.23445638,85.79711914,2.43733724
+collide,relation,as shipped,"carried, table+buffer blanked",early,501,48,65.45410156,61.70247396,3.75162760
+collide,relation,as shipped,"carried, table+buffer blanked",early,502,48,67.24446615,70.71126302,-3.46679688
+collide,relation,as shipped,"carried, table+buffer blanked",early,503,48,70.27994792,72.07845052,-1.79850260
+collide,relation,as shipped,"carried, table+buffer blanked",early,504,48,66.91894531,61.79199219,5.12695312
+collide,relation,as shipped,"carried, table+buffer blanked",early,505,48,67.26888021,71.96451823,-4.69563802
+collide,relation,as shipped,"carried, table+buffer blanked",early,506,48,68.02571615,68.92089844,-0.89518229
+collide,relation,as shipped,"carried, table+buffer blanked",early,507,48,67.50488281,74.22688802,-6.72200521
+collide,relation,as shipped,"carried, table+buffer blanked",early,508,48,67.11425781,61.66178385,5.45247396
+collide,relation,as shipped,"carried, table+buffer blanked",mean,501,48,85.91512044,84.77274577,1.14237467
+collide,relation,as shipped,"carried, table+buffer blanked",mean,502,48,85.96598307,86.79606120,-0.83007812
+collide,relation,as shipped,"carried, table+buffer blanked",mean,503,48,91.34419759,91.06852214,0.27567546
+collide,relation,as shipped,"carried, table+buffer blanked",mean,504,48,87.80110677,85.78999837,2.01110840
+collide,relation,as shipped,"carried, table+buffer blanked",mean,505,48,85.28137207,87.25992839,-1.97855632
+collide,relation,as shipped,"carried, table+buffer blanked",mean,506,48,88.13171387,88.09712728,0.03458659
+collide,relation,as shipped,"carried, table+buffer blanked",mean,507,48,84.01692708,85.86629232,-1.84936523
+collide,relation,as shipped,"carried, table+buffer blanked",mean,508,48,87.74312337,85.79711914,1.94600423
+collide,relation,as shipped,clock,early,501,48,68.52213542,61.70247396,6.81966146
+collide,relation,as shipped,clock,early,502,48,73.90950521,70.71126302,3.19824219
+collide,relation,as shipped,clock,early,503,48,73.03059896,72.07845052,0.95214844
+collide,relation,as shipped,clock,early,504,48,69.68587240,61.79199219,7.89388021
+collide,relation,as shipped,clock,early,505,48,67.87109375,71.96451823,-4.09342448
+collide,relation,as shipped,clock,early,506,48,70.71126302,68.92089844,1.79036458
+collide,relation,as shipped,clock,early,507,48,70.84147135,74.22688802,-3.38541667
+collide,relation,as shipped,clock,early,508,48,68.28613281,61.66178385,6.62434896
+collide,relation,as shipped,clock,mean,501,48,89.86714681,84.77274577,5.09440104
+collide,relation,as shipped,clock,mean,502,48,90.78572591,86.79606120,3.98966471
+collide,relation,as shipped,clock,mean,503,48,91.82128906,91.06852214,0.75276693
+collide,relation,as shipped,clock,mean,504,48,90.33711751,85.78999837,4.54711914
+collide,relation,as shipped,clock,mean,505,48,87.89164225,87.25992839,0.63171387
+collide,relation,as shipped,clock,mean,506,48,90.80912272,88.09712728,2.71199544
+collide,relation,as shipped,clock,mean,507,48,89.73388672,85.86629232,3.86759440
+collide,relation,as shipped,clock,mean,508,48,89.64233398,85.79711914,3.84521484
+collide,relation,no word seen before,carried,early,501,48,73.19335938,73.19335938,0.00000000
+collide,relation,no word seen before,carried,early,502,48,74.32454427,74.32454427,0.00000000
+collide,relation,no word seen before,carried,early,503,48,73.13639323,73.13639323,0.00000000
+collide,relation,no word seen before,carried,early,504,48,73.33984375,73.33984375,0.00000000
+collide,relation,no word seen before,carried,early,505,48,75.21158854,75.21158854,0.00000000
+collide,relation,no word seen before,carried,early,506,48,71.94010417,71.94010417,0.00000000
+collide,relation,no word seen before,carried,early,507,48,74.86979167,74.86979167,0.00000000
+collide,relation,no word seen before,carried,early,508,48,74.30013021,74.30013021,0.00000000
+collide,relation,no word seen before,carried,mean,501,48,88.94856771,88.94856771,0.00000000
+collide,relation,no word seen before,carried,mean,502,48,88.64847819,88.64847819,0.00000000
+collide,relation,no word seen before,carried,mean,503,48,91.88435872,91.88435872,0.00000000
+collide,relation,no word seen before,carried,mean,504,48,90.48767090,90.48767090,0.00000000
+collide,relation,no word seen before,carried,mean,505,48,88.14697266,88.14697266,0.00000000
+collide,relation,no word seen before,carried,mean,506,48,88.97399902,88.97399902,0.00000000
+collide,relation,no word seen before,carried,mean,507,48,85.97819010,85.97819010,0.00000000
+collide,relation,no word seen before,carried,mean,508,48,89.60469564,89.60469564,0.00000000
+collide,relation,no word seen before,"carried, back off to raw word",early,501,48,79.58984375,73.19335938,6.39648438
+collide,relation,no word seen before,"carried, back off to raw word",early,502,48,80.32226562,74.32454427,5.99772135
+collide,relation,no word seen before,"carried, back off to raw word",early,503,48,73.13639323,73.13639323,0.00000000
+collide,relation,no word seen before,"carried, back off to raw word",early,504,48,77.51464844,73.33984375,4.17480469
+collide,relation,no word seen before,"carried, back off to raw word",early,505,48,80.06184896,75.21158854,4.85026042
+collide,relation,no word seen before,"carried, back off to raw word",early,506,48,75.61848958,71.94010417,3.67838542
+collide,relation,no word seen before,"carried, back off to raw word",early,507,48,84.70865885,74.86979167,9.83886719
+collide,relation,no word seen before,"carried, back off to raw word",early,508,48,80.61523438,74.30013021,6.31510417
+collide,relation,no word seen before,"carried, back off to raw word",mean,501,48,92.32889811,88.94856771,3.38033040
+collide,relation,no word seen before,"carried, back off to raw word",mean,502,48,92.36246745,88.64847819,3.71398926
+collide,relation,no word seen before,"carried, back off to raw word",mean,503,48,91.88435872,91.88435872,0.00000000
+collide,relation,no word seen before,"carried, back off to raw word",mean,504,48,92.58524577,90.48767090,2.09757487
+collide,relation,no word seen before,"carried, back off to raw word",mean,505,48,92.20174154,88.14697266,4.05476888
+collide,relation,no word seen before,"carried, back off to raw word",mean,506,48,92.18343099,88.97399902,3.20943197
+collide,relation,no word seen before,"carried, back off to raw word",mean,507,48,93.70524089,85.97819010,7.72705078
+collide,relation,no word seen before,"carried, back off to raw word",mean,508,48,93.29020182,89.60469564,3.68550618
+collide,relation,no word seen before,"carried, splits blanked",early,501,48,75.62662760,73.19335938,2.43326823
+collide,relation,no word seen before,"carried, splits blanked",early,502,48,76.99381510,74.32454427,2.66927083
+collide,relation,no word seen before,"carried, splits blanked",early,503,48,73.13639323,73.13639323,0.00000000
+collide,relation,no word seen before,"carried, splits blanked",early,504,48,73.68977865,73.33984375,0.34993490
+collide,relation,no word seen before,"carried, splits blanked",early,505,48,76.87988281,75.21158854,1.66829427
+collide,relation,no word seen before,"carried, splits blanked",early,506,48,75.17903646,71.94010417,3.23893229
+collide,relation,no word seen before,"carried, splits blanked",early,507,48,77.62044271,74.86979167,2.75065104
+collide,relation,no word seen before,"carried, splits blanked",early,508,48,74.05598958,74.30013021,-0.24414062
+collide,relation,no word seen before,"carried, splits blanked",mean,501,48,91.27298991,88.94856771,2.32442220
+collide,relation,no word seen before,"carried, splits blanked",mean,502,48,91.64428711,88.64847819,2.99580892
+collide,relation,no word seen before,"carried, splits blanked",mean,503,48,91.88435872,91.88435872,0.00000000
+collide,relation,no word seen before,"carried, splits blanked",mean,504,48,91.53442383,90.48767090,1.04675293
+collide,relation,no word seen before,"carried, splits blanked",mean,505,48,90.64534505,88.14697266,2.49837240
+collide,relation,no word seen before,"carried, splits blanked",mean,506,48,92.08882650,88.97399902,3.11482747
+collide,relation,no word seen before,"carried, splits blanked",mean,507,48,91.83654785,85.97819010,5.85835775
+collide,relation,no word seen before,"carried, splits blanked",mean,508,48,90.66772461,89.60469564,1.06302897
+collide,relation,no word seen before,"carried, table+buffer blanked",early,501,48,65.29947917,73.19335938,-7.89388021
+collide,relation,no word seen before,"carried, table+buffer blanked",early,502,48,66.45507812,74.32454427,-7.86946615
+collide,relation,no word seen before,"carried, table+buffer blanked",early,503,48,68.00944010,73.13639323,-5.12695312
+collide,relation,no word seen before,"carried, table+buffer blanked",early,504,48,68.75813802,73.33984375,-4.58170573
+collide,relation,no word seen before,"carried, table+buffer blanked",early,505,48,67.03287760,75.21158854,-8.17871094
+collide,relation,no word seen before,"carried, table+buffer blanked",early,506,48,68.37565104,71.94010417,-3.56445312
+collide,relation,no word seen before,"carried, table+buffer blanked",early,507,48,64.67285156,74.86979167,-10.19694010
+collide,relation,no word seen before,"carried, table+buffer blanked",early,508,48,67.68391927,74.30013021,-6.61621094
+collide,relation,no word seen before,"carried, table+buffer blanked",mean,501,48,85.95275879,88.94856771,-2.99580892
+collide,relation,no word seen before,"carried, table+buffer blanked",mean,502,48,85.85510254,88.64847819,-2.79337565
+collide,relation,no word seen before,"carried, table+buffer blanked",mean,503,48,90.85998535,91.88435872,-1.02437337
+collide,relation,no word seen before,"carried, table+buffer blanked",mean,504,48,89.61079915,90.48767090,-0.87687174
+collide,relation,no word seen before,"carried, table+buffer blanked",mean,505,48,84.70458984,88.14697266,-3.44238281
+collide,relation,no word seen before,"carried, table+buffer blanked",mean,506,48,88.10323079,88.97399902,-0.87076823
+collide,relation,no word seen before,"carried, table+buffer blanked",mean,507,48,81.77083333,85.97819010,-4.20735677
+collide,relation,no word seen before,"carried, table+buffer blanked",mean,508,48,87.81840007,89.60469564,-1.78629557
+collide,relation,no word seen before,clock,early,501,48,68.52213542,73.19335938,-4.67122396
+collide,relation,no word seen before,clock,early,502,48,73.90950521,74.32454427,-0.41503906
+collide,relation,no word seen before,clock,early,503,48,73.03059896,73.13639323,-0.10579427
+collide,relation,no word seen before,clock,early,504,48,69.68587240,73.33984375,-3.65397135
+collide,relation,no word seen before,clock,early,505,48,67.87109375,75.21158854,-7.34049479
+collide,relation,no word seen before,clock,early,506,48,70.71126302,71.94010417,-1.22884115
+collide,relation,no word seen before,clock,early,507,48,70.84147135,74.86979167,-4.02832031
+collide,relation,no word seen before,clock,early,508,48,68.28613281,74.30013021,-6.01399740
+collide,relation,no word seen before,clock,mean,501,48,89.86714681,88.94856771,0.91857910
+collide,relation,no word seen before,clock,mean,502,48,90.78572591,88.64847819,2.13724772
+collide,relation,no word seen before,clock,mean,503,48,91.82128906,91.88435872,-0.06306966
+collide,relation,no word seen before,clock,mean,504,48,90.33711751,90.48767090,-0.15055339
+collide,relation,no word seen before,clock,mean,505,48,87.89164225,88.14697266,-0.25533040
+collide,relation,no word seen before,clock,mean,506,48,90.80912272,88.97399902,1.83512370
+collide,relation,no word seen before,clock,mean,507,48,89.73388672,85.97819010,3.75569661
+collide,relation,no word seen before,clock,mean,508,48,89.64233398,89.60469564,0.03763835
+dilute,recency,default,carried,early,501,48,62.84179688,62.84179688,0.00000000
+dilute,recency,default,carried,early,502,48,67.48860677,67.48860677,0.00000000
+dilute,recency,default,carried,early,503,48,62.84993490,62.84993490,0.00000000
+dilute,recency,default,carried,early,504,48,67.58626302,67.58626302,0.00000000
+dilute,recency,default,carried,early,505,48,64.64029948,64.64029948,0.00000000
+dilute,recency,default,carried,early,506,48,67.20377604,67.20377604,0.00000000
+dilute,recency,default,carried,early,507,48,63.30566406,63.30566406,0.00000000
+dilute,recency,default,carried,early,508,48,62.87434896,62.87434896,0.00000000
+dilute,recency,default,carried,mean,501,48,84.15934245,84.15934245,0.00000000
+dilute,recency,default,carried,mean,502,48,86.40136719,86.40136719,0.00000000
+dilute,recency,default,carried,mean,503,48,90.07873535,90.07873535,0.00000000
+dilute,recency,default,carried,mean,504,48,88.57828776,88.57828776,0.00000000
+dilute,recency,default,carried,mean,505,48,85.62520345,85.62520345,0.00000000
+dilute,recency,default,carried,mean,506,48,92.86905924,92.86905924,0.00000000
+dilute,recency,default,carried,mean,507,48,88.79394531,88.79394531,0.00000000
+dilute,recency,default,carried,mean,508,48,88.96993001,88.96993001,0.00000000
+dilute,recency,default,"carried, back off",early,501,48,64.86002604,62.84179688,2.01822917
+dilute,recency,default,"carried, back off",early,502,48,70.67871094,67.48860677,3.19010417
+dilute,recency,default,"carried, back off",early,503,48,62.84993490,62.84993490,0.00000000
+dilute,recency,default,"carried, back off",early,504,48,68.02571615,67.58626302,0.43945312
+dilute,recency,default,"carried, back off",early,505,48,69.34407552,64.64029948,4.70377604
+dilute,recency,default,"carried, back off",early,506,48,68.78255208,67.20377604,1.57877604
+dilute,recency,default,"carried, back off",early,507,48,67.62695312,63.30566406,4.32128906
+dilute,recency,default,"carried, back off",early,508,48,64.15201823,62.87434896,1.27766927
+dilute,recency,default,"carried, back off",mean,501,48,88.15104167,84.15934245,3.99169922
+dilute,recency,default,"carried, back off",mean,502,48,90.18046061,86.40136719,3.77909342
+dilute,recency,default,"carried, back off",mean,503,48,90.07873535,90.07873535,0.00000000
+dilute,recency,default,"carried, back off",mean,504,48,89.80407715,88.57828776,1.22578939
+dilute,recency,default,"carried, back off",mean,505,48,89.66064453,85.62520345,4.03544108
+dilute,recency,default,"carried, back off",mean,506,48,92.89347331,92.86905924,0.02441406
+dilute,recency,default,"carried, back off",mean,507,48,91.35640462,88.79394531,2.56245931
+dilute,recency,default,"carried, back off",mean,508,48,89.72371419,88.96993001,0.75378418
+dilute,recency,default,"carried, table+buffer blanked",early,501,48,63.47656250,62.84179688,0.63476562
+dilute,recency,default,"carried, table+buffer blanked",early,502,48,66.21907552,67.48860677,-1.26953125
+dilute,recency,default,"carried, table+buffer blanked",early,503,48,65.25065104,62.84993490,2.40071615
+dilute,recency,default,"carried, table+buffer blanked",early,504,48,68.15592448,67.58626302,0.56966146
+dilute,recency,default,"carried, table+buffer blanked",early,505,48,65.44596354,64.64029948,0.80566406
+dilute,recency,default,"carried, table+buffer blanked",early,506,48,68.61165365,67.20377604,1.40787760
+dilute,recency,default,"carried, table+buffer blanked",early,507,48,61.43391927,63.30566406,-1.87174479
+dilute,recency,default,"carried, table+buffer blanked",early,508,48,63.50097656,62.87434896,0.62662760
+dilute,recency,default,"carried, table+buffer blanked",mean,501,48,83.45336914,84.15934245,-0.70597331
+dilute,recency,default,"carried, table+buffer blanked",mean,502,48,86.25691732,86.40136719,-0.14444987
+dilute,recency,default,"carried, table+buffer blanked",mean,503,48,90.68806966,90.07873535,0.60933431
+dilute,recency,default,"carried, table+buffer blanked",mean,504,48,90.40222168,88.57828776,1.82393392
+dilute,recency,default,"carried, table+buffer blanked",mean,505,48,87.07275391,85.62520345,1.44755046
+dilute,recency,default,"carried, table+buffer blanked",mean,506,48,92.64831543,92.86905924,-0.22074382
+dilute,recency,default,"carried, table+buffer blanked",mean,507,48,87.60375977,88.79394531,-1.19018555
+dilute,recency,default,"carried, table+buffer blanked",mean,508,48,89.14489746,88.96993001,0.17496745
+dilute,recency,default,"carried, table+buffer blanked, diluted",early,501,48,62.74414062,62.84179688,-0.09765625
+dilute,recency,default,"carried, table+buffer blanked, diluted",early,502,48,67.35839844,67.48860677,-0.13020833
+dilute,recency,default,"carried, table+buffer blanked, diluted",early,503,48,62.90690104,62.84993490,0.05696615
+dilute,recency,default,"carried, table+buffer blanked, diluted",early,504,48,69.23828125,67.58626302,1.65201823
+dilute,recency,default,"carried, table+buffer blanked, diluted",early,505,48,66.78873698,64.64029948,2.14843750
+dilute,recency,default,"carried, table+buffer blanked, diluted",early,506,48,66.90266927,67.20377604,-0.30110677
+dilute,recency,default,"carried, table+buffer blanked, diluted",early,507,48,63.53352865,63.30566406,0.22786458
+dilute,recency,default,"carried, table+buffer blanked, diluted",early,508,48,63.07779948,62.87434896,0.20345052
+dilute,recency,default,"carried, table+buffer blanked, diluted",mean,501,48,83.46354167,84.15934245,-0.69580078
+dilute,recency,default,"carried, table+buffer blanked, diluted",mean,502,48,87.09716797,86.40136719,0.69580078
+dilute,recency,default,"carried, table+buffer blanked, diluted",mean,503,48,90.41035970,90.07873535,0.33162435
+dilute,recency,default,"carried, table+buffer blanked, diluted",mean,504,48,91.12141927,88.57828776,2.54313151
+dilute,recency,default,"carried, table+buffer blanked, diluted",mean,505,48,88.20597331,85.62520345,2.58076986
+dilute,recency,default,"carried, table+buffer blanked, diluted",mean,506,48,92.81209310,92.86905924,-0.05696615
+dilute,recency,default,"carried, table+buffer blanked, diluted",mean,507,48,88.79801432,88.79394531,0.00406901
+dilute,recency,default,"carried, table+buffer blanked, diluted",mean,508,48,89.16320801,88.96993001,0.19327799
+dilute,recency,default,clock,early,501,48,66.09700521,62.84179688,3.25520833
+dilute,recency,default,clock,early,502,48,70.23925781,67.48860677,2.75065104
+dilute,recency,default,clock,early,503,48,66.89453125,62.84993490,4.04459635
+dilute,recency,default,clock,early,504,48,71.52506510,67.58626302,3.93880208
+dilute,recency,default,clock,early,505,48,71.03678385,64.64029948,6.39648438
+dilute,recency,default,clock,early,506,48,69.06738281,67.20377604,1.86360677
+dilute,recency,default,clock,early,507,48,67.18750000,63.30566406,3.88183594
+dilute,recency,default,clock,early,508,48,66.25162760,62.87434896,3.37727865
+dilute,recency,default,clock,mean,501,48,90.51005046,84.15934245,6.35070801
+dilute,recency,default,clock,mean,502,48,91.86503092,86.40136719,5.46366374
+dilute,recency,default,clock,mean,503,48,91.61885579,90.07873535,1.54012044
+dilute,recency,default,clock,mean,504,48,93.24951172,88.57828776,4.67122396
+dilute,recency,default,clock,mean,505,48,92.93823242,85.62520345,7.31302897
+dilute,recency,default,clock,mean,506,48,93.21594238,92.86905924,0.34688314
+dilute,recency,default,clock,mean,507,48,92.11120605,88.79394531,3.31726074
+dilute,recency,default,clock,mean,508,48,91.70023600,88.96993001,2.73030599
+dilute,recency,default,"clock, planning diluted as in carried",early,501,48,65.86100260,62.84179688,3.01920573
+dilute,recency,default,"clock, planning diluted as in carried",early,502,48,68.81510417,67.48860677,1.32649740
+dilute,recency,default,"clock, planning diluted as in carried",early,503,48,66.91080729,62.84993490,4.06087240
+dilute,recency,default,"clock, planning diluted as in carried",early,504,48,67.83040365,67.58626302,0.24414062
+dilute,recency,default,"clock, planning diluted as in carried",early,505,48,69.77539062,64.64029948,5.13509115
+dilute,recency,default,"clock, planning diluted as in carried",early,506,48,68.87207031,67.20377604,1.66829427
+dilute,recency,default,"clock, planning diluted as in carried",early,507,48,65.50292969,63.30566406,2.19726562
+dilute,recency,default,"clock, planning diluted as in carried",early,508,48,64.30664062,62.87434896,1.43229167
+dilute,recency,default,"clock, planning diluted as in carried",mean,501,48,90.88541667,84.15934245,6.72607422
+dilute,recency,default,"clock, planning diluted as in carried",mean,502,48,92.09493001,86.40136719,5.69356283
+dilute,recency,default,"clock, planning diluted as in carried",mean,503,48,91.71549479,90.07873535,1.63675944
+dilute,recency,default,"clock, planning diluted as in carried",mean,504,48,92.21496582,88.57828776,3.63667806
+dilute,recency,default,"clock, planning diluted as in carried",mean,505,48,92.67476400,85.62520345,7.04956055
+dilute,recency,default,"clock, planning diluted as in carried",mean,506,48,93.60555013,92.86905924,0.73649089
+dilute,recency,default,"clock, planning diluted as in carried",mean,507,48,92.30550130,88.79394531,3.51155599
+dilute,recency,default,"clock, planning diluted as in carried",mean,508,48,91.62089030,88.96993001,2.65096029
+dilute,relation,default,carried,early,501,48,73.19335938,73.19335938,0.00000000
+dilute,relation,default,carried,early,502,48,74.32454427,74.32454427,0.00000000
+dilute,relation,default,carried,early,503,48,73.13639323,73.13639323,0.00000000
+dilute,relation,default,carried,early,504,48,73.33984375,73.33984375,0.00000000
+dilute,relation,default,carried,early,505,48,75.21158854,75.21158854,0.00000000
+dilute,relation,default,carried,early,506,48,71.94010417,71.94010417,0.00000000
+dilute,relation,default,carried,early,507,48,74.86979167,74.86979167,0.00000000
+dilute,relation,default,carried,early,508,48,74.30013021,74.30013021,0.00000000
+dilute,relation,default,carried,mean,501,48,88.94856771,88.94856771,0.00000000
+dilute,relation,default,carried,mean,502,48,88.64847819,88.64847819,0.00000000
+dilute,relation,default,carried,mean,503,48,91.88435872,91.88435872,0.00000000
+dilute,relation,default,carried,mean,504,48,90.48767090,90.48767090,0.00000000
+dilute,relation,default,carried,mean,505,48,88.14697266,88.14697266,0.00000000
+dilute,relation,default,carried,mean,506,48,88.97399902,88.97399902,0.00000000
+dilute,relation,default,carried,mean,507,48,85.97819010,85.97819010,0.00000000
+dilute,relation,default,carried,mean,508,48,89.60469564,89.60469564,0.00000000
+dilute,relation,default,"carried, back off",early,501,48,79.58984375,73.19335938,6.39648438
+dilute,relation,default,"carried, back off",early,502,48,80.32226562,74.32454427,5.99772135
+dilute,relation,default,"carried, back off",early,503,48,73.13639323,73.13639323,0.00000000
+dilute,relation,default,"carried, back off",early,504,48,77.51464844,73.33984375,4.17480469
+dilute,relation,default,"carried, back off",early,505,48,80.06184896,75.21158854,4.85026042
+dilute,relation,default,"carried, back off",early,506,48,75.61848958,71.94010417,3.67838542
+dilute,relation,default,"carried, back off",early,507,48,84.70865885,74.86979167,9.83886719
+dilute,relation,default,"carried, back off",early,508,48,80.61523438,74.30013021,6.31510417
+dilute,relation,default,"carried, back off",mean,501,48,92.32889811,88.94856771,3.38033040
+dilute,relation,default,"carried, back off",mean,502,48,92.36246745,88.64847819,3.71398926
+dilute,relation,default,"carried, back off",mean,503,48,91.88435872,91.88435872,0.00000000
+dilute,relation,default,"carried, back off",mean,504,48,92.58524577,90.48767090,2.09757487
+dilute,relation,default,"carried, back off",mean,505,48,92.20174154,88.14697266,4.05476888
+dilute,relation,default,"carried, back off",mean,506,48,92.18343099,88.97399902,3.20943197
+dilute,relation,default,"carried, back off",mean,507,48,93.70524089,85.97819010,7.72705078
+dilute,relation,default,"carried, back off",mean,508,48,93.29020182,89.60469564,3.68550618
+dilute,relation,default,"carried, table+buffer blanked",early,501,48,65.29947917,73.19335938,-7.89388021
+dilute,relation,default,"carried, table+buffer blanked",early,502,48,66.45507812,74.32454427,-7.86946615
+dilute,relation,default,"carried, table+buffer blanked",early,503,48,68.00944010,73.13639323,-5.12695312
+dilute,relation,default,"carried, table+buffer blanked",early,504,48,68.75813802,73.33984375,-4.58170573
+dilute,relation,default,"carried, table+buffer blanked",early,505,48,67.03287760,75.21158854,-8.17871094
+dilute,relation,default,"carried, table+buffer blanked",early,506,48,68.37565104,71.94010417,-3.56445312
+dilute,relation,default,"carried, table+buffer blanked",early,507,48,64.67285156,74.86979167,-10.19694010
+dilute,relation,default,"carried, table+buffer blanked",early,508,48,67.68391927,74.30013021,-6.61621094
+dilute,relation,default,"carried, table+buffer blanked",mean,501,48,85.95275879,88.94856771,-2.99580892
+dilute,relation,default,"carried, table+buffer blanked",mean,502,48,85.85510254,88.64847819,-2.79337565
+dilute,relation,default,"carried, table+buffer blanked",mean,503,48,90.85998535,91.88435872,-1.02437337
+dilute,relation,default,"carried, table+buffer blanked",mean,504,48,89.61079915,90.48767090,-0.87687174
+dilute,relation,default,"carried, table+buffer blanked",mean,505,48,84.70458984,88.14697266,-3.44238281
+dilute,relation,default,"carried, table+buffer blanked",mean,506,48,88.10323079,88.97399902,-0.87076823
+dilute,relation,default,"carried, table+buffer blanked",mean,507,48,81.77083333,85.97819010,-4.20735677
+dilute,relation,default,"carried, table+buffer blanked",mean,508,48,87.81840007,89.60469564,-1.78629557
+dilute,relation,default,"carried, table+buffer blanked, diluted",early,501,48,72.75390625,73.19335938,-0.43945312
+dilute,relation,default,"carried, table+buffer blanked, diluted",early,502,48,74.56868490,74.32454427,0.24414062
+dilute,relation,default,"carried, table+buffer blanked, diluted",early,503,48,73.13639323,73.13639323,0.00000000
+dilute,relation,default,"carried, table+buffer blanked, diluted",early,504,48,73.32356771,73.33984375,-0.01627604
+dilute,relation,default,"carried, table+buffer blanked, diluted",early,505,48,75.18717448,75.21158854,-0.02441406
+dilute,relation,default,"carried, table+buffer blanked, diluted",early,506,48,72.07031250,71.94010417,0.13020833
+dilute,relation,default,"carried, table+buffer blanked, diluted",early,507,48,74.53613281,74.86979167,-0.33365885
+dilute,relation,default,"carried, table+buffer blanked, diluted",early,508,48,74.29199219,74.30013021,-0.00813802
+dilute,relation,default,"carried, table+buffer blanked, diluted",mean,501,48,88.68611654,88.94856771,-0.26245117
+dilute,relation,default,"carried, table+buffer blanked, diluted",mean,502,48,88.90584310,88.64847819,0.25736491
+dilute,relation,default,"carried, table+buffer blanked, diluted",mean,503,48,91.88537598,91.88435872,0.00101725
+dilute,relation,default,"carried, table+buffer blanked, diluted",mean,504,48,90.52225749,90.48767090,0.03458659
+dilute,relation,default,"carried, table+buffer blanked, diluted",mean,505,48,88.44807943,88.14697266,0.30110677
+dilute,relation,default,"carried, table+buffer blanked, diluted",mean,506,48,89.09810384,88.97399902,0.12410482
+dilute,relation,default,"carried, table+buffer blanked, diluted",mean,507,48,85.65572103,85.97819010,-0.32246908
+dilute,relation,default,"carried, table+buffer blanked, diluted",mean,508,48,89.75219727,89.60469564,0.14750163
+dilute,relation,default,clock,early,501,48,68.52213542,73.19335938,-4.67122396
+dilute,relation,default,clock,early,502,48,73.90950521,74.32454427,-0.41503906
+dilute,relation,default,clock,early,503,48,73.03059896,73.13639323,-0.10579427
+dilute,relation,default,clock,early,504,48,69.68587240,73.33984375,-3.65397135
+dilute,relation,default,clock,early,505,48,67.87109375,75.21158854,-7.34049479
+dilute,relation,default,clock,early,506,48,70.71126302,71.94010417,-1.22884115
+dilute,relation,default,clock,early,507,48,70.84147135,74.86979167,-4.02832031
+dilute,relation,default,clock,early,508,48,68.28613281,74.30013021,-6.01399740
+dilute,relation,default,clock,mean,501,48,89.86714681,88.94856771,0.91857910
+dilute,relation,default,clock,mean,502,48,90.78572591,88.64847819,2.13724772
+dilute,relation,default,clock,mean,503,48,91.82128906,91.88435872,-0.06306966
+dilute,relation,default,clock,mean,504,48,90.33711751,90.48767090,-0.15055339
+dilute,relation,default,clock,mean,505,48,87.89164225,88.14697266,-0.25533040
+dilute,relation,default,clock,mean,506,48,90.80912272,88.97399902,1.83512370
+dilute,relation,default,clock,mean,507,48,89.73388672,85.97819010,3.75569661
+dilute,relation,default,clock,mean,508,48,89.64233398,89.60469564,0.03763835
+dilute,relation,default,"clock, planning diluted as in carried",early,501,48,75.51269531,73.19335938,2.31933594
+dilute,relation,default,"clock, planning diluted as in carried",early,502,48,78.48307292,74.32454427,4.15852865
+dilute,relation,default,"clock, planning diluted as in carried",early,503,48,78.45052083,73.13639323,5.31412760
+dilute,relation,default,"clock, planning diluted as in carried",early,504,48,73.42936198,73.33984375,0.08951823
+dilute,relation,default,"clock, planning diluted as in carried",early,505,48,73.56770833,75.21158854,-1.64388021
+dilute,relation,default,"clock, planning diluted as in carried",early,506,48,76.27766927,71.94010417,4.33756510
+dilute,relation,default,"clock, planning diluted as in carried",early,507,48,76.70084635,74.86979167,1.83105469
+dilute,relation,default,"clock, planning diluted as in carried",early,508,48,73.60026042,74.30013021,-0.69986979
+dilute,relation,default,"clock, planning diluted as in carried",mean,501,48,91.84977214,88.94856771,2.90120443
+dilute,relation,default,"clock, planning diluted as in carried",mean,502,48,92.19258626,88.64847819,3.54410807
+dilute,relation,default,"clock, planning diluted as in carried",mean,503,48,92.94331868,91.88435872,1.05895996
+dilute,relation,default,"clock, planning diluted as in carried",mean,504,48,91.57307943,90.48767090,1.08540853
+dilute,relation,default,"clock, planning diluted as in carried",mean,505,48,90.01668294,88.14697266,1.86971029
+dilute,relation,default,"clock, planning diluted as in carried",mean,506,48,92.50284831,88.97399902,3.52884928
+dilute,relation,default,"clock, planning diluted as in carried",mean,507,48,91.60868327,85.97819010,5.63049316
+dilute,relation,default,"clock, planning diluted as in carried",mean,508,48,91.30859375,89.60469564,1.70389811
+familiar,cache,default,back off to raw word,early,501,6,0.05911458,0.07135417,-0.01223958
+familiar,cache,default,back off to raw word,early,502,6,-0.02539062,-0.00996094,-0.01542969
+familiar,cache,default,back off to raw word,early,503,6,0.02630208,0.00169271,0.02460938
+familiar,cache,default,back off to raw word,early,504,6,0.02272135,0.01399740,0.00872396
+familiar,cache,default,back off to raw word,early,505,6,0.10761719,0.10097656,0.00664063
+familiar,cache,default,back off to raw word,early,506,6,0.07832031,0.08098958,-0.00266927
+familiar,cache,default,back off to raw word,early,507,6,0.02102865,0.07317708,-0.05214844
+familiar,cache,default,back off to raw word,early,508,6,0.00403646,-0.01184896,0.01588542
+familiar,cache,default,back off to raw word,mean,501,6,0.06636963,0.06669515,-0.00032552
+familiar,cache,default,back off to raw word,mean,502,6,0.05226237,0.03076579,0.02149658
+familiar,cache,default,back off to raw word,mean,503,6,0.02796631,0.03738200,-0.00941569
+familiar,cache,default,back off to raw word,mean,504,6,0.06319987,0.05840658,0.00479329
+familiar,cache,default,back off to raw word,mean,505,6,0.10551758,0.09754232,0.00797526
+familiar,cache,default,back off to raw word,mean,506,6,0.09532878,0.09092611,0.00440267
+familiar,cache,default,back off to raw word,mean,507,6,0.05640055,0.05121257,0.00518799
+familiar,cache,default,back off to raw word,mean,508,6,0.04688314,0.05655924,-0.00967611
+familiar,cache,default,carried,early,501,6,0.07135417,0.07135417,0.00000000
+familiar,cache,default,carried,early,502,6,-0.00996094,-0.00996094,0.00000000
+familiar,cache,default,carried,early,503,6,0.00169271,0.00169271,0.00000000
+familiar,cache,default,carried,early,504,6,0.01399740,0.01399740,0.00000000
+familiar,cache,default,carried,early,505,6,0.10097656,0.10097656,0.00000000
+familiar,cache,default,carried,early,506,6,0.08098958,0.08098958,0.00000000
+familiar,cache,default,carried,early,507,6,0.07317708,0.07317708,0.00000000
+familiar,cache,default,carried,early,508,6,-0.01184896,-0.01184896,0.00000000
+familiar,cache,default,carried,mean,501,6,0.06669515,0.06669515,0.00000000
+familiar,cache,default,carried,mean,502,6,0.03076579,0.03076579,0.00000000
+familiar,cache,default,carried,mean,503,6,0.03738200,0.03738200,0.00000000
+familiar,cache,default,carried,mean,504,6,0.05840658,0.05840658,0.00000000
+familiar,cache,default,carried,mean,505,6,0.09754232,0.09754232,0.00000000
+familiar,cache,default,carried,mean,506,6,0.09092611,0.09092611,0.00000000
+familiar,cache,default,carried,mean,507,6,0.05121257,0.05121257,0.00000000
+familiar,cache,default,carried,mean,508,6,0.05655924,0.05655924,0.00000000
+familiar,cache,default,clock,early,501,6,-0.07356771,0.07135417,-0.14492188
+familiar,cache,default,clock,early,502,6,-0.05319010,-0.00996094,-0.04322917
+familiar,cache,default,clock,early,503,6,-0.08242187,0.00169271,-0.08411458
+familiar,cache,default,clock,early,504,6,-0.05332031,0.01399740,-0.06731771
+familiar,cache,default,clock,early,505,6,0.01178385,0.10097656,-0.08919271
+familiar,cache,default,clock,early,506,6,-0.05664062,0.08098958,-0.13763021
+familiar,cache,default,clock,early,507,6,-0.07278646,0.07317708,-0.14596354
+familiar,cache,default,clock,early,508,6,-0.05234375,-0.01184896,-0.04049479
+familiar,cache,default,clock,mean,501,6,0.03444010,0.06669515,-0.03225505
+familiar,cache,default,clock,mean,502,6,0.04464518,0.03076579,0.01387939
+familiar,cache,default,clock,mean,503,6,0.03879395,0.03738200,0.00141195
+familiar,cache,default,clock,mean,504,6,0.03731283,0.05840658,-0.02109375
+familiar,cache,default,clock,mean,505,6,0.05349935,0.09754232,-0.04404297
+familiar,cache,default,clock,mean,506,6,0.03703206,0.09092611,-0.05389404
+familiar,cache,default,clock,mean,507,6,0.03033854,0.05121257,-0.02087402
+familiar,cache,default,clock,mean,508,6,0.02909749,0.05655924,-0.02746175
+familiar,cache,default,gates+trust blanked,early,501,6,0.07278646,0.07135417,0.00143229
+familiar,cache,default,gates+trust blanked,early,502,6,-0.01256510,-0.00996094,-0.00260417
+familiar,cache,default,gates+trust blanked,early,503,6,-0.03873698,0.00169271,-0.04042969
+familiar,cache,default,gates+trust blanked,early,504,6,0.01809896,0.01399740,0.00410156
+familiar,cache,default,gates+trust blanked,early,505,6,0.07526042,0.10097656,-0.02571615
+familiar,cache,default,gates+trust blanked,early,506,6,0.08098958,0.08098958,0.00000000
+familiar,cache,default,gates+trust blanked,early,507,6,0.07695312,0.07317708,0.00377604
+familiar,cache,default,gates+trust blanked,early,508,6,0.03346354,-0.01184896,0.04531250
+familiar,cache,default,gates+trust blanked,mean,501,6,0.06819661,0.06669515,0.00150146
+familiar,cache,default,gates+trust blanked,mean,502,6,0.03050537,0.03076579,-0.00026042
+familiar,cache,default,gates+trust blanked,mean,503,6,0.03738200,0.03738200,0.00000000
+familiar,cache,default,gates+trust blanked,mean,504,6,0.06302083,0.05840658,0.00461426
+familiar,cache,default,gates+trust blanked,mean,505,6,0.09078776,0.09754232,-0.00675456
+familiar,cache,default,gates+trust blanked,mean,506,6,0.09108073,0.09092611,0.00015462
+familiar,cache,default,gates+trust blanked,mean,507,6,0.04915771,0.05121257,-0.00205485
+familiar,cache,default,gates+trust blanked,mean,508,6,0.06967773,0.05655924,0.01311849
+familiar,cache,default,splits blanked,early,501,6,0.05299479,0.07135417,-0.01835938
+familiar,cache,default,splits blanked,early,502,6,-0.03300781,-0.00996094,-0.02304688
+familiar,cache,default,splits blanked,early,503,6,0.01555990,0.00169271,0.01386719
+familiar,cache,default,splits blanked,early,504,6,0.03678385,0.01399740,0.02278646
+familiar,cache,default,splits blanked,early,505,6,0.06132813,0.10097656,-0.03964844
+familiar,cache,default,splits blanked,early,506,6,0.04967448,0.08098958,-0.03131510
+familiar,cache,default,splits blanked,early,507,6,0.01334635,0.07317708,-0.05983073
+familiar,cache,default,splits blanked,early,508,6,0.02213542,-0.01184896,0.03398437
+familiar,cache,default,splits blanked,mean,501,6,0.07098796,0.06669515,0.00429281
+familiar,cache,default,splits blanked,mean,502,6,0.00359701,0.03076579,-0.02716878
+familiar,cache,default,splits blanked,mean,503,6,0.02501628,0.03738200,-0.01236572
+familiar,cache,default,splits blanked,mean,504,6,0.04263102,0.05840658,-0.01577555
+familiar,cache,default,splits blanked,mean,505,6,0.02600098,0.09754232,-0.07154134
+familiar,cache,default,splits blanked,mean,506,6,0.07771403,0.09092611,-0.01321208
+familiar,cache,default,splits blanked,mean,507,6,-0.00895589,0.05121257,-0.06016846
+familiar,cache,default,splits blanked,mean,508,6,0.04720866,0.05655924,-0.00935059
+familiar,cache,default,table+buffer+splits blanked,early,501,6,-0.04505208,0.07135417,-0.11640625
+familiar,cache,default,table+buffer+splits blanked,early,502,6,-0.05950521,-0.00996094,-0.04954427
+familiar,cache,default,table+buffer+splits blanked,early,503,6,-0.03528646,0.00169271,-0.03697917
+familiar,cache,default,table+buffer+splits blanked,early,504,6,-0.04596354,0.01399740,-0.05996094
+familiar,cache,default,table+buffer+splits blanked,early,505,6,0.02825521,0.10097656,-0.07272135
+familiar,cache,default,table+buffer+splits blanked,early,506,6,-0.05605469,0.08098958,-0.13704427
+familiar,cache,default,table+buffer+splits blanked,early,507,6,-0.03763021,0.07317708,-0.11080729
+familiar,cache,default,table+buffer+splits blanked,early,508,6,-0.05507812,-0.01184896,-0.04322917
+familiar,cache,default,table+buffer+splits blanked,mean,501,6,0.02801107,0.06669515,-0.03868408
+familiar,cache,default,table+buffer+splits blanked,mean,502,6,0.04358724,0.03076579,0.01282145
+familiar,cache,default,table+buffer+splits blanked,mean,503,6,0.04003499,0.03738200,0.00265299
+familiar,cache,default,table+buffer+splits blanked,mean,504,6,0.00839030,0.05840658,-0.05001628
+familiar,cache,default,table+buffer+splits blanked,mean,505,6,0.04586995,0.09754232,-0.05167236
+familiar,cache,default,table+buffer+splits blanked,mean,506,6,0.03037516,0.09092611,-0.06055094
+familiar,cache,default,table+buffer+splits blanked,mean,507,6,0.03328451,0.05121257,-0.01792806
+familiar,cache,default,table+buffer+splits blanked,mean,508,6,-0.01457113,0.05655924,-0.07113037
+familiar,diagnosis,default,back off to raw word,early,501,6,0.02340495,0.00641276,0.01699219
+familiar,diagnosis,default,back off to raw word,early,502,6,0.09563802,0.10576172,-0.01012370
+familiar,diagnosis,default,back off to raw word,early,503,6,0.13375651,0.12177734,0.01197917
+familiar,diagnosis,default,back off to raw word,early,504,6,0.16637370,0.18883464,-0.02246094
+familiar,diagnosis,default,back off to raw word,early,505,6,0.14892578,0.09622396,0.05270182
+familiar,diagnosis,default,back off to raw word,early,506,6,0.15638021,0.08160807,0.07477214
+familiar,diagnosis,default,back off to raw word,early,507,6,0.06214193,0.01210938,0.05003255
+familiar,diagnosis,default,back off to raw word,early,508,6,0.05709635,0.02757161,0.02952474
+familiar,diagnosis,default,back off to raw word,mean,501,6,0.08537869,0.05978461,0.02559408
+familiar,diagnosis,default,back off to raw word,mean,502,6,0.12557509,0.10204807,0.02352702
+familiar,diagnosis,default,back off to raw word,mean,503,6,0.16896973,0.14188639,0.02708333
+familiar,diagnosis,default,back off to raw word,mean,504,6,0.19136827,0.18809408,0.00327420
+familiar,diagnosis,default,back off to raw word,mean,505,6,0.16664225,0.10667589,0.05996636
+familiar,diagnosis,default,back off to raw word,mean,506,6,0.18597548,0.14558648,0.04038900
+familiar,diagnosis,default,back off to raw word,mean,507,6,0.10568305,0.03260362,0.07307943
+familiar,diagnosis,default,back off to raw word,mean,508,6,0.10696886,0.09661187,0.01035699
+familiar,diagnosis,default,carried,early,501,6,0.00641276,0.00641276,0.00000000
+familiar,diagnosis,default,carried,early,502,6,0.10576172,0.10576172,0.00000000
+familiar,diagnosis,default,carried,early,503,6,0.12177734,0.12177734,0.00000000
+familiar,diagnosis,default,carried,early,504,6,0.18883464,0.18883464,0.00000000
+familiar,diagnosis,default,carried,early,505,6,0.09622396,0.09622396,0.00000000
+familiar,diagnosis,default,carried,early,506,6,0.08160807,0.08160807,0.00000000
+familiar,diagnosis,default,carried,early,507,6,0.01210938,0.01210938,0.00000000
+familiar,diagnosis,default,carried,early,508,6,0.02757161,0.02757161,0.00000000
+familiar,diagnosis,default,carried,mean,501,6,0.05978461,0.05978461,0.00000000
+familiar,diagnosis,default,carried,mean,502,6,0.10204807,0.10204807,0.00000000
+familiar,diagnosis,default,carried,mean,503,6,0.14188639,0.14188639,0.00000000
+familiar,diagnosis,default,carried,mean,504,6,0.18809408,0.18809408,0.00000000
+familiar,diagnosis,default,carried,mean,505,6,0.10667589,0.10667589,0.00000000
+familiar,diagnosis,default,carried,mean,506,6,0.14558648,0.14558648,0.00000000
+familiar,diagnosis,default,carried,mean,507,6,0.03260362,0.03260362,0.00000000
+familiar,diagnosis,default,carried,mean,508,6,0.09661187,0.09661187,0.00000000
+familiar,diagnosis,default,clock,early,501,6,-0.05104167,0.00641276,-0.05745443
+familiar,diagnosis,default,clock,early,502,6,-0.05696615,0.10576172,-0.16272786
+familiar,diagnosis,default,clock,early,503,6,-0.04895833,0.12177734,-0.17073568
+familiar,diagnosis,default,clock,early,504,6,-0.07548828,0.18883464,-0.26432292
+familiar,diagnosis,default,clock,early,505,6,-0.09775391,0.09622396,-0.19397786
+familiar,diagnosis,default,clock,early,506,6,-0.08365885,0.08160807,-0.16526693
+familiar,diagnosis,default,clock,early,507,6,-0.07486979,0.01210938,-0.08697917
+familiar,diagnosis,default,clock,early,508,6,-0.06103516,0.02757161,-0.08860677
+familiar,diagnosis,default,clock,mean,501,6,0.02396918,0.05978461,-0.03581543
+familiar,diagnosis,default,clock,mean,502,6,0.02942166,0.10204807,-0.07262641
+familiar,diagnosis,default,clock,mean,503,6,0.03903809,0.14188639,-0.10284831
+familiar,diagnosis,default,clock,mean,504,6,0.03667263,0.18809408,-0.15142144
+familiar,diagnosis,default,clock,mean,505,6,0.01701660,0.10667589,-0.08965929
+familiar,diagnosis,default,clock,mean,506,6,0.02558322,0.14558648,-0.12000326
+familiar,diagnosis,default,clock,mean,507,6,0.02909614,0.03260362,-0.00350749
+familiar,diagnosis,default,clock,mean,508,6,0.01800944,0.09661187,-0.07860243
+familiar,diagnosis,default,gates+trust blanked,early,501,6,-0.00777995,0.00641276,-0.01419271
+familiar,diagnosis,default,gates+trust blanked,early,502,6,0.10595703,0.10576172,0.00019531
+familiar,diagnosis,default,gates+trust blanked,early,503,6,0.12460938,0.12177734,0.00283203
+familiar,diagnosis,default,gates+trust blanked,early,504,6,0.18053385,0.18883464,-0.00830078
+familiar,diagnosis,default,gates+trust blanked,early,505,6,0.08668620,0.09622396,-0.00953776
+familiar,diagnosis,default,gates+trust blanked,early,506,6,0.06126302,0.08160807,-0.02034505
+familiar,diagnosis,default,gates+trust blanked,early,507,6,0.02171224,0.01210938,0.00960286
+familiar,diagnosis,default,gates+trust blanked,early,508,6,0.03772786,0.02757161,0.01015625
+familiar,diagnosis,default,gates+trust blanked,mean,501,6,0.06297201,0.05978461,0.00318739
+familiar,diagnosis,default,gates+trust blanked,mean,502,6,0.10407986,0.10204807,0.00203179
+familiar,diagnosis,default,gates+trust blanked,mean,503,6,0.12200792,0.14188639,-0.01987847
+familiar,diagnosis,default,gates+trust blanked,mean,504,6,0.19336480,0.18809408,0.00527072
+familiar,diagnosis,default,gates+trust blanked,mean,505,6,0.10415582,0.10667589,-0.00252007
+familiar,diagnosis,default,gates+trust blanked,mean,506,6,0.14299859,0.14558648,-0.00258789
+familiar,diagnosis,default,gates+trust blanked,mean,507,6,0.04298231,0.03260362,0.01037869
+familiar,diagnosis,default,gates+trust blanked,mean,508,6,0.08543294,0.09661187,-0.01117893
+familiar,diagnosis,default,splits blanked,early,501,6,0.04244792,0.00641276,0.03603516
+familiar,diagnosis,default,splits blanked,early,502,6,0.10664063,0.10576172,0.00087891
+familiar,diagnosis,default,splits blanked,early,503,6,0.17467448,0.12177734,0.05289714
+familiar,diagnosis,default,splits blanked,early,504,6,0.15325521,0.18883464,-0.03557943
+familiar,diagnosis,default,splits blanked,early,505,6,0.18063151,0.09622396,0.08440755
+familiar,diagnosis,default,splits blanked,early,506,6,0.11201172,0.08160807,0.03040365
+familiar,diagnosis,default,splits blanked,early,507,6,0.09339193,0.01210938,0.08128255
+familiar,diagnosis,default,splits blanked,early,508,6,0.03059896,0.02757161,0.00302734
+familiar,diagnosis,default,splits blanked,mean,501,6,0.11853841,0.05978461,0.05875380
+familiar,diagnosis,default,splits blanked,mean,502,6,0.14901259,0.10204807,0.04696452
+familiar,diagnosis,default,splits blanked,mean,503,6,0.17454156,0.14188639,0.03265516
+familiar,diagnosis,default,splits blanked,mean,504,6,0.18108995,0.18809408,-0.00700412
+familiar,diagnosis,default,splits blanked,mean,505,6,0.17975803,0.10667589,0.07308214
+familiar,diagnosis,default,splits blanked,mean,506,6,0.19346246,0.14558648,0.04787598
+familiar,diagnosis,default,splits blanked,mean,507,6,0.14184570,0.03260362,0.10924208
+familiar,diagnosis,default,splits blanked,mean,508,6,0.09856771,0.09661187,0.00195584
+familiar,diagnosis,default,table+buffer+splits blanked,early,501,6,-0.04547526,0.00641276,-0.05188802
+familiar,diagnosis,default,table+buffer+splits blanked,early,502,6,-0.06399740,0.10576172,-0.16975911
+familiar,diagnosis,default,table+buffer+splits blanked,early,503,6,0.04365234,0.12177734,-0.07812500
+familiar,diagnosis,default,table+buffer+splits blanked,early,504,6,-0.00126953,0.18883464,-0.19010417
+familiar,diagnosis,default,table+buffer+splits blanked,early,505,6,-0.04635417,0.09622396,-0.14257812
+familiar,diagnosis,default,table+buffer+splits blanked,early,506,6,-0.01575521,0.08160807,-0.09736328
+familiar,diagnosis,default,table+buffer+splits blanked,early,507,6,-0.07086589,0.01210938,-0.08297526
+familiar,diagnosis,default,table+buffer+splits blanked,early,508,6,-0.01643880,0.02757161,-0.04401042
+familiar,diagnosis,default,table+buffer+splits blanked,mean,501,6,0.06152615,0.05978461,0.00174154
+familiar,diagnosis,default,table+buffer+splits blanked,mean,502,6,0.04576280,0.10204807,-0.05628526
+familiar,diagnosis,default,table+buffer+splits blanked,mean,503,6,0.06885308,0.14188639,-0.07303331
+familiar,diagnosis,default,table+buffer+splits blanked,mean,504,6,0.04499512,0.18809408,-0.14309896
+familiar,diagnosis,default,table+buffer+splits blanked,mean,505,6,0.03397624,0.10667589,-0.07269965
+familiar,diagnosis,default,table+buffer+splits blanked,mean,506,6,0.06320801,0.14558648,-0.08237847
+familiar,diagnosis,default,table+buffer+splits blanked,mean,507,6,0.04956868,0.03260362,0.01696506
+familiar,diagnosis,default,table+buffer+splits blanked,mean,508,6,0.07193468,0.09661187,-0.02467719
+familiar,evolution,default,back off to raw word,early,501,6,0.22623698,0.14306641,0.08317057
+familiar,evolution,default,back off to raw word,early,502,6,0.19075521,0.18717448,0.00358073
+familiar,evolution,default,back off to raw word,early,503,6,0.14339193,0.13899740,0.00439453
+familiar,evolution,default,back off to raw word,early,504,6,0.16878255,0.16194661,0.00683594
+familiar,evolution,default,back off to raw word,early,505,6,0.12711589,0.16813151,-0.04101562
+familiar,evolution,default,back off to raw word,early,506,6,0.16650391,0.20084635,-0.03434245
+familiar,evolution,default,back off to raw word,early,507,6,0.25813802,0.19661458,0.06152344
+familiar,evolution,default,back off to raw word,early,508,6,0.22867839,0.16780599,0.06087240
+familiar,evolution,default,back off to raw word,mean,501,6,0.35967882,0.31050347,0.04917535
+familiar,evolution,default,back off to raw word,mean,502,6,0.37313368,0.36996528,0.00316840
+familiar,evolution,default,back off to raw word,mean,503,6,0.35082465,0.34696181,0.00386285
+familiar,evolution,default,back off to raw word,mean,504,6,0.36210938,0.32282986,0.03927951
+familiar,evolution,default,back off to raw word,mean,505,6,0.32395833,0.35460069,-0.03064236
+familiar,evolution,default,back off to raw word,mean,506,6,0.38376736,0.37699653,0.00677083
+familiar,evolution,default,back off to raw word,mean,507,6,0.42699653,0.34605035,0.08094618
+familiar,evolution,default,back off to raw word,mean,508,6,0.43485243,0.32282986,0.11202257
+familiar,evolution,default,carried,early,501,6,0.14306641,0.14306641,0.00000000
+familiar,evolution,default,carried,early,502,6,0.18717448,0.18717448,0.00000000
+familiar,evolution,default,carried,early,503,6,0.13899740,0.13899740,0.00000000
+familiar,evolution,default,carried,early,504,6,0.16194661,0.16194661,0.00000000
+familiar,evolution,default,carried,early,505,6,0.16813151,0.16813151,0.00000000
+familiar,evolution,default,carried,early,506,6,0.20084635,0.20084635,0.00000000
+familiar,evolution,default,carried,early,507,6,0.19661458,0.19661458,0.00000000
+familiar,evolution,default,carried,early,508,6,0.16780599,0.16780599,0.00000000
+familiar,evolution,default,carried,mean,501,6,0.31050347,0.31050347,0.00000000
+familiar,evolution,default,carried,mean,502,6,0.36996528,0.36996528,0.00000000
+familiar,evolution,default,carried,mean,503,6,0.34696181,0.34696181,0.00000000
+familiar,evolution,default,carried,mean,504,6,0.32282986,0.32282986,0.00000000
+familiar,evolution,default,carried,mean,505,6,0.35460069,0.35460069,0.00000000
+familiar,evolution,default,carried,mean,506,6,0.37699653,0.37699653,0.00000000
+familiar,evolution,default,carried,mean,507,6,0.34605035,0.34605035,0.00000000
+familiar,evolution,default,carried,mean,508,6,0.32282986,0.32282986,0.00000000
+familiar,evolution,default,clock,early,501,6,0.21923828,0.14306641,0.07617188
+familiar,evolution,default,clock,early,502,6,0.16731771,0.18717448,-0.01985677
+familiar,evolution,default,clock,early,503,6,0.10465495,0.13899740,-0.03434245
+familiar,evolution,default,clock,early,504,6,0.08186849,0.16194661,-0.08007813
+familiar,evolution,default,clock,early,505,6,0.09228516,0.16813151,-0.07584635
+familiar,evolution,default,clock,early,506,6,0.19824219,0.20084635,-0.00260417
+familiar,evolution,default,clock,early,507,6,0.17903646,0.19661458,-0.01757812
+familiar,evolution,default,clock,early,508,6,0.11279297,0.16780599,-0.05501302
+familiar,evolution,default,clock,mean,501,6,0.32777778,0.31050347,0.01727431
+familiar,evolution,default,clock,mean,502,6,0.30794271,0.36996528,-0.06202257
+familiar,evolution,default,clock,mean,503,6,0.24179688,0.34696181,-0.10516493
+familiar,evolution,default,clock,mean,504,6,0.23997396,0.32282986,-0.08285590
+familiar,evolution,default,clock,mean,505,6,0.24014757,0.35460069,-0.11445312
+familiar,evolution,default,clock,mean,506,6,0.27894965,0.37699653,-0.09804687
+familiar,evolution,default,clock,mean,507,6,0.29809028,0.34605035,-0.04796007
+familiar,evolution,default,clock,mean,508,6,0.25937500,0.32282986,-0.06345486
+familiar,evolution,default,gates+trust blanked,early,501,6,0.16552734,0.14306641,0.02246094
+familiar,evolution,default,gates+trust blanked,early,502,6,0.21354167,0.18717448,0.02636719
+familiar,evolution,default,gates+trust blanked,early,503,6,0.11360677,0.13899740,-0.02539063
+familiar,evolution,default,gates+trust blanked,early,504,6,0.16324870,0.16194661,0.00130208
+familiar,evolution,default,gates+trust blanked,early,505,6,0.11344401,0.16813151,-0.05468750
+familiar,evolution,default,gates+trust blanked,early,506,6,0.14241536,0.20084635,-0.05843099
+familiar,evolution,default,gates+trust blanked,early,507,6,0.20035807,0.19661458,0.00374349
+familiar,evolution,default,gates+trust blanked,early,508,6,0.12337240,0.16780599,-0.04443359
+familiar,evolution,default,gates+trust blanked,mean,501,6,0.36493056,0.31050347,0.05442708
+familiar,evolution,default,gates+trust blanked,mean,502,6,0.37799479,0.36996528,0.00802951
+familiar,evolution,default,gates+trust blanked,mean,503,6,0.32990451,0.34696181,-0.01705729
+familiar,evolution,default,gates+trust blanked,mean,504,6,0.35125868,0.32282986,0.02842882
+familiar,evolution,default,gates+trust blanked,mean,505,6,0.25295139,0.35460069,-0.10164931
+familiar,evolution,default,gates+trust blanked,mean,506,6,0.32934028,0.37699653,-0.04765625
+familiar,evolution,default,gates+trust blanked,mean,507,6,0.32356771,0.34605035,-0.02248264
+familiar,evolution,default,gates+trust blanked,mean,508,6,0.32999132,0.32282986,0.00716146
+familiar,evolution,default,splits blanked,early,501,6,0.21842448,0.14306641,0.07535807
+familiar,evolution,default,splits blanked,early,502,6,0.15071615,0.18717448,-0.03645833
+familiar,evolution,default,splits blanked,early,503,6,0.16617839,0.13899740,0.02718099
+familiar,evolution,default,splits blanked,early,504,6,0.15657552,0.16194661,-0.00537109
+familiar,evolution,default,splits blanked,early,505,6,0.07958984,0.16813151,-0.08854167
+familiar,evolution,default,splits blanked,early,506,6,0.20458984,0.20084635,0.00374349
+familiar,evolution,default,splits blanked,early,507,6,0.22949219,0.19661458,0.03287760
+familiar,evolution,default,splits blanked,early,508,6,0.17382812,0.16780599,0.00602214
+familiar,evolution,default,splits blanked,mean,501,6,0.37999132,0.31050347,0.06948785
+familiar,evolution,default,splits blanked,mean,502,6,0.29422743,0.36996528,-0.07573785
+familiar,evolution,default,splits blanked,mean,503,6,0.37569444,0.34696181,0.02873264
+familiar,evolution,default,splits blanked,mean,504,6,0.38732639,0.32282986,0.06449653
+familiar,evolution,default,splits blanked,mean,505,6,0.25312500,0.35460069,-0.10147569
+familiar,evolution,default,splits blanked,mean,506,6,0.42573785,0.37699653,0.04874132
+familiar,evolution,default,splits blanked,mean,507,6,0.41753472,0.34605035,0.07148438
+familiar,evolution,default,splits blanked,mean,508,6,0.32209201,0.32282986,-0.00073785
+familiar,evolution,default,table+buffer+splits blanked,early,501,6,0.16910807,0.14306641,0.02604167
+familiar,evolution,default,table+buffer+splits blanked,early,502,6,0.16129557,0.18717448,-0.02587891
+familiar,evolution,default,table+buffer+splits blanked,early,503,6,0.21354167,0.13899740,0.07454427
+familiar,evolution,default,table+buffer+splits blanked,early,504,6,0.06722005,0.16194661,-0.09472656
+familiar,evolution,default,table+buffer+splits blanked,early,505,6,0.09814453,0.16813151,-0.06998698
+familiar,evolution,default,table+buffer+splits blanked,early,506,6,0.14729818,0.20084635,-0.05354818
+familiar,evolution,default,table+buffer+splits blanked,early,507,6,0.20979818,0.19661458,0.01318359
+familiar,evolution,default,table+buffer+splits blanked,early,508,6,0.08854167,0.16780599,-0.07926432
+familiar,evolution,default,table+buffer+splits blanked,mean,501,6,0.26892361,0.31050347,-0.04157986
+familiar,evolution,default,table+buffer+splits blanked,mean,502,6,0.28394097,0.36996528,-0.08602431
+familiar,evolution,default,table+buffer+splits blanked,mean,503,6,0.34262153,0.34696181,-0.00434028
+familiar,evolution,default,table+buffer+splits blanked,mean,504,6,0.22404514,0.32282986,-0.09878472
+familiar,evolution,default,table+buffer+splits blanked,mean,505,6,0.19561632,0.35460069,-0.15898437
+familiar,evolution,default,table+buffer+splits blanked,mean,506,6,0.32131076,0.37699653,-0.05568576
+familiar,evolution,default,table+buffer+splits blanked,mean,507,6,0.29921875,0.34605035,-0.04683160
+familiar,evolution,default,table+buffer+splits blanked,mean,508,6,0.19978299,0.32282986,-0.12304688
+familiar,language,default,back off to raw word,early,501,6,0.23873698,0.23873698,0.00000000
+familiar,language,default,back off to raw word,early,502,6,0.24785156,0.24785156,0.00000000
+familiar,language,default,back off to raw word,early,503,6,0.23251953,0.23251953,0.00000000
+familiar,language,default,back off to raw word,early,504,6,0.20862630,0.20862630,0.00000000
+familiar,language,default,back off to raw word,early,505,6,0.30026042,0.30026042,0.00000000
+familiar,language,default,back off to raw word,early,506,6,0.28346354,0.28346354,0.00000000
+familiar,language,default,back off to raw word,early,507,6,0.23024089,0.23024089,0.00000000
+familiar,language,default,back off to raw word,early,508,6,0.21813151,0.21813151,0.00000000
+familiar,language,default,back off to raw word,mean,501,6,0.30631714,0.30631714,0.00000000
+familiar,language,default,back off to raw word,mean,502,6,0.33508911,0.33508911,0.00000000
+familiar,language,default,back off to raw word,mean,503,6,0.29614258,0.29614258,0.00000000
+familiar,language,default,back off to raw word,mean,504,6,0.29454956,0.29454956,0.00000000
+familiar,language,default,back off to raw word,mean,505,6,0.37197469,0.37197469,0.00000000
+familiar,language,default,back off to raw word,mean,506,6,0.36591593,0.36591593,0.00000000
+familiar,language,default,back off to raw word,mean,507,6,0.34775391,0.34775391,0.00000000
+familiar,language,default,back off to raw word,mean,508,6,0.29611003,0.29611003,0.00000000
+familiar,language,default,carried,early,501,6,0.23873698,0.23873698,0.00000000
+familiar,language,default,carried,early,502,6,0.24785156,0.24785156,0.00000000
+familiar,language,default,carried,early,503,6,0.23251953,0.23251953,0.00000000
+familiar,language,default,carried,early,504,6,0.20862630,0.20862630,0.00000000
+familiar,language,default,carried,early,505,6,0.30026042,0.30026042,0.00000000
+familiar,language,default,carried,early,506,6,0.28346354,0.28346354,0.00000000
+familiar,language,default,carried,early,507,6,0.23024089,0.23024089,0.00000000
+familiar,language,default,carried,early,508,6,0.21813151,0.21813151,0.00000000
+familiar,language,default,carried,mean,501,6,0.30631714,0.30631714,0.00000000
+familiar,language,default,carried,mean,502,6,0.33508911,0.33508911,0.00000000
+familiar,language,default,carried,mean,503,6,0.29614258,0.29614258,0.00000000
+familiar,language,default,carried,mean,504,6,0.29454956,0.29454956,0.00000000
+familiar,language,default,carried,mean,505,6,0.37197469,0.37197469,0.00000000
+familiar,language,default,carried,mean,506,6,0.36591593,0.36591593,0.00000000
+familiar,language,default,carried,mean,507,6,0.34775391,0.34775391,0.00000000
+familiar,language,default,carried,mean,508,6,0.29611003,0.29611003,0.00000000
+familiar,language,default,clock,early,501,6,0.20035807,0.23873698,-0.03837891
+familiar,language,default,clock,early,502,6,0.21481120,0.24785156,-0.03304036
+familiar,language,default,clock,early,503,6,0.20559896,0.23251953,-0.02692057
+familiar,language,default,clock,early,504,6,0.17151693,0.20862630,-0.03710938
+familiar,language,default,clock,early,505,6,0.19651693,0.30026042,-0.10374349
+familiar,language,default,clock,early,506,6,0.20921224,0.28346354,-0.07425130
+familiar,language,default,clock,early,507,6,0.19459635,0.23024089,-0.03564453
+familiar,language,default,clock,early,508,6,0.23291016,0.21813151,0.01477865
+familiar,language,default,clock,mean,501,6,0.29170939,0.30631714,-0.01460775
+familiar,language,default,clock,mean,502,6,0.33193156,0.33508911,-0.00315755
+familiar,language,default,clock,mean,503,6,0.30474040,0.29614258,0.00859782
+familiar,language,default,clock,mean,504,6,0.30759888,0.29454956,0.01304932
+familiar,language,default,clock,mean,505,6,0.31624349,0.37197469,-0.05573120
+familiar,language,default,clock,mean,506,6,0.33108724,0.36591593,-0.03482869
+familiar,language,default,clock,mean,507,6,0.31578166,0.34775391,-0.03197225
+familiar,language,default,clock,mean,508,6,0.33098755,0.29611003,0.03487752
+familiar,language,default,gates+trust blanked,early,501,6,0.23818359,0.23873698,-0.00055339
+familiar,language,default,gates+trust blanked,early,502,6,0.26191406,0.24785156,0.01406250
+familiar,language,default,gates+trust blanked,early,503,6,0.23759766,0.23251953,0.00507812
+familiar,language,default,gates+trust blanked,early,504,6,0.24137370,0.20862630,0.03274740
+familiar,language,default,gates+trust blanked,early,505,6,0.30026042,0.30026042,0.00000000
+familiar,language,default,gates+trust blanked,early,506,6,0.29912109,0.28346354,0.01565755
+familiar,language,default,gates+trust blanked,early,507,6,0.26549479,0.23024089,0.03525391
+familiar,language,default,gates+trust blanked,early,508,6,0.21448568,0.21813151,-0.00364583
+familiar,language,default,gates+trust blanked,mean,501,6,0.30709432,0.30631714,0.00077718
+familiar,language,default,gates+trust blanked,mean,502,6,0.33622843,0.33508911,0.00113932
+familiar,language,default,gates+trust blanked,mean,503,6,0.30654704,0.29614258,0.01040446
+familiar,language,default,gates+trust blanked,mean,504,6,0.29780070,0.29454956,0.00325114
+familiar,language,default,gates+trust blanked,mean,505,6,0.37197266,0.37197469,-0.00000203
+familiar,language,default,gates+trust blanked,mean,506,6,0.36377970,0.36591593,-0.00213623
+familiar,language,default,gates+trust blanked,mean,507,6,0.36811727,0.34775391,0.02036336
+familiar,language,default,gates+trust blanked,mean,508,6,0.28881836,0.29611003,-0.00729167
+familiar,language,default,splits blanked,early,501,6,0.25481771,0.23873698,0.01608073
+familiar,language,default,splits blanked,early,502,6,0.16175130,0.24785156,-0.08610026
+familiar,language,default,splits blanked,early,503,6,0.18496094,0.23251953,-0.04755859
+familiar,language,default,splits blanked,early,504,6,0.20755208,0.20862630,-0.00107422
+familiar,language,default,splits blanked,early,505,6,0.10598958,0.30026042,-0.19427083
+familiar,language,default,splits blanked,early,506,6,0.22141927,0.28346354,-0.06204427
+familiar,language,default,splits blanked,early,507,6,0.22167969,0.23024089,-0.00856120
+familiar,language,default,splits blanked,early,508,6,0.17744141,0.21813151,-0.04069010
+familiar,language,default,splits blanked,mean,501,6,0.34600423,0.30631714,0.03968709
+familiar,language,default,splits blanked,mean,502,6,0.25460409,0.33508911,-0.08048503
+familiar,language,default,splits blanked,mean,503,6,0.28902384,0.29614258,-0.00711873
+familiar,language,default,splits blanked,mean,504,6,0.30721029,0.29454956,0.01266073
+familiar,language,default,splits blanked,mean,505,6,0.28321126,0.37197469,-0.08876343
+familiar,language,default,splits blanked,mean,506,6,0.27558594,0.36591593,-0.09033000
+familiar,language,default,splits blanked,mean,507,6,0.22834676,0.34775391,-0.11940715
+familiar,language,default,splits blanked,mean,508,6,0.24771932,0.29611003,-0.04839071
+familiar,language,default,table+buffer+splits blanked,early,501,6,0.21357422,0.23873698,-0.02516276
+familiar,language,default,table+buffer+splits blanked,early,502,6,0.21611328,0.24785156,-0.03173828
+familiar,language,default,table+buffer+splits blanked,early,503,6,0.19514974,0.23251953,-0.03736979
+familiar,language,default,table+buffer+splits blanked,early,504,6,0.18346354,0.20862630,-0.02516276
+familiar,language,default,table+buffer+splits blanked,early,505,6,0.22389323,0.30026042,-0.07636719
+familiar,language,default,table+buffer+splits blanked,early,506,6,0.19625651,0.28346354,-0.08720703
+familiar,language,default,table+buffer+splits blanked,early,507,6,0.16832682,0.23024089,-0.06191406
+familiar,language,default,table+buffer+splits blanked,early,508,6,0.20065104,0.21813151,-0.01748047
+familiar,language,default,table+buffer+splits blanked,mean,501,6,0.30147705,0.30631714,-0.00484009
+familiar,language,default,table+buffer+splits blanked,mean,502,6,0.33189697,0.33508911,-0.00319214
+familiar,language,default,table+buffer+splits blanked,mean,503,6,0.30516154,0.29614258,0.00901896
+familiar,language,default,table+buffer+splits blanked,mean,504,6,0.30672404,0.29454956,0.01217448
+familiar,language,default,table+buffer+splits blanked,mean,505,6,0.34674886,0.37197469,-0.02522583
+familiar,language,default,table+buffer+splits blanked,mean,506,6,0.31473185,0.36591593,-0.05118408
+familiar,language,default,table+buffer+splits blanked,mean,507,6,0.29004720,0.34775391,-0.05770671
+familiar,language,default,table+buffer+splits blanked,mean,508,6,0.30653890,0.29611003,0.01042887
+familiar,relay,default,back off to raw word,early,501,6,0.08857422,0.08857422,0.00000000
+familiar,relay,default,back off to raw word,early,502,6,0.19065755,0.19326172,-0.00260417
+familiar,relay,default,back off to raw word,early,503,6,0.19355469,0.19355469,0.00000000
+familiar,relay,default,back off to raw word,early,504,6,0.21136068,0.21136068,0.00000000
+familiar,relay,default,back off to raw word,early,505,6,0.16097005,0.16601562,-0.00504557
+familiar,relay,default,back off to raw word,early,506,6,0.19824219,0.19824219,0.00000000
+familiar,relay,default,back off to raw word,early,507,6,0.14137370,0.14137370,0.00000000
+familiar,relay,default,back off to raw word,early,508,6,0.22330729,0.20797526,0.01533203
+familiar,relay,default,back off to raw word,mean,501,6,0.11501465,0.11501465,0.00000000
+familiar,relay,default,back off to raw word,mean,502,6,0.21212565,0.21301270,-0.00088704
+familiar,relay,default,back off to raw word,mean,503,6,0.22196452,0.22196452,0.00000000
+familiar,relay,default,back off to raw word,mean,504,6,0.23701986,0.23701986,0.00000000
+familiar,relay,default,back off to raw word,mean,505,6,0.20566406,0.20673014,-0.00106608
+familiar,relay,default,back off to raw word,mean,506,6,0.23478190,0.23478190,0.00000000
+familiar,relay,default,back off to raw word,mean,507,6,0.21020508,0.21020508,0.00000000
+familiar,relay,default,back off to raw word,mean,508,6,0.21873372,0.22820638,-0.00947266
+familiar,relay,default,carried,early,501,6,0.08857422,0.08857422,0.00000000
+familiar,relay,default,carried,early,502,6,0.19326172,0.19326172,0.00000000
+familiar,relay,default,carried,early,503,6,0.19355469,0.19355469,0.00000000
+familiar,relay,default,carried,early,504,6,0.21136068,0.21136068,0.00000000
+familiar,relay,default,carried,early,505,6,0.16601562,0.16601562,0.00000000
+familiar,relay,default,carried,early,506,6,0.19824219,0.19824219,0.00000000
+familiar,relay,default,carried,early,507,6,0.14137370,0.14137370,0.00000000
+familiar,relay,default,carried,early,508,6,0.20797526,0.20797526,0.00000000
+familiar,relay,default,carried,mean,501,6,0.11501465,0.11501465,0.00000000
+familiar,relay,default,carried,mean,502,6,0.21301270,0.21301270,0.00000000
+familiar,relay,default,carried,mean,503,6,0.22196452,0.22196452,0.00000000
+familiar,relay,default,carried,mean,504,6,0.23701986,0.23701986,0.00000000
+familiar,relay,default,carried,mean,505,6,0.20673014,0.20673014,0.00000000
+familiar,relay,default,carried,mean,506,6,0.23478190,0.23478190,0.00000000
+familiar,relay,default,carried,mean,507,6,0.21020508,0.21020508,0.00000000
+familiar,relay,default,carried,mean,508,6,0.22820638,0.22820638,0.00000000
+familiar,relay,default,clock,early,501,6,0.14182943,0.08857422,0.05325521
+familiar,relay,default,clock,early,502,6,0.16910807,0.19326172,-0.02415365
+familiar,relay,default,clock,early,503,6,0.15755208,0.19355469,-0.03600260
+familiar,relay,default,clock,early,504,6,0.13776042,0.21136068,-0.07360026
+familiar,relay,default,clock,early,505,6,0.11777344,0.16601562,-0.04824219
+familiar,relay,default,clock,early,506,6,0.12373047,0.19824219,-0.07451172
+familiar,relay,default,clock,early,507,6,0.11015625,0.14137370,-0.03121745
+familiar,relay,default,clock,early,508,6,0.19752604,0.20797526,-0.01044922
+familiar,relay,default,clock,mean,501,6,0.20135091,0.11501465,0.08633626
+familiar,relay,default,clock,mean,502,6,0.23589681,0.21301270,0.02288411
+familiar,relay,default,clock,mean,503,6,0.21524251,0.22196452,-0.00672201
+familiar,relay,default,clock,mean,504,6,0.20705566,0.23701986,-0.02996419
+familiar,relay,default,clock,mean,505,6,0.18862305,0.20673014,-0.01810710
+familiar,relay,default,clock,mean,506,6,0.19756673,0.23478190,-0.03721517
+familiar,relay,default,clock,mean,507,6,0.18453776,0.21020508,-0.02566732
+familiar,relay,default,clock,mean,508,6,0.22989909,0.22820638,0.00169271
+familiar,relay,default,gates+trust blanked,early,501,6,0.09078776,0.08857422,0.00221354
+familiar,relay,default,gates+trust blanked,early,502,6,0.19381510,0.19326172,0.00055339
+familiar,relay,default,gates+trust blanked,early,503,6,0.21692708,0.19355469,0.02337240
+familiar,relay,default,gates+trust blanked,early,504,6,0.21533203,0.21136068,0.00397135
+familiar,relay,default,gates+trust blanked,early,505,6,0.20979818,0.16601562,0.04378255
+familiar,relay,default,gates+trust blanked,early,506,6,0.20390625,0.19824219,0.00566406
+familiar,relay,default,gates+trust blanked,early,507,6,0.18011068,0.14137370,0.03873698
+familiar,relay,default,gates+trust blanked,early,508,6,0.20963542,0.20797526,0.00166016
+familiar,relay,default,gates+trust blanked,mean,501,6,0.11801758,0.11501465,0.00300293
+familiar,relay,default,gates+trust blanked,mean,502,6,0.21302897,0.21301270,0.00001628
+familiar,relay,default,gates+trust blanked,mean,503,6,0.23866374,0.22196452,0.01669922
+familiar,relay,default,gates+trust blanked,mean,504,6,0.23806966,0.23701986,0.00104980
+familiar,relay,default,gates+trust blanked,mean,505,6,0.23870443,0.20673014,0.03197428
+familiar,relay,default,gates+trust blanked,mean,506,6,0.23534342,0.23478190,0.00056152
+familiar,relay,default,gates+trust blanked,mean,507,6,0.22670898,0.21020508,0.01650391
+familiar,relay,default,gates+trust blanked,mean,508,6,0.21319987,0.22820638,-0.01500651
+familiar,relay,default,splits blanked,early,501,6,-0.01210937,0.08857422,-0.10068359
+familiar,relay,default,splits blanked,early,502,6,0.13017578,0.19326172,-0.06308594
+familiar,relay,default,splits blanked,early,503,6,0.11451823,0.19355469,-0.07903646
+familiar,relay,default,splits blanked,early,504,6,0.07399089,0.21136068,-0.13736979
+familiar,relay,default,splits blanked,early,505,6,0.08102214,0.16601562,-0.08499349
+familiar,relay,default,splits blanked,early,506,6,0.16113281,0.19824219,-0.03710938
+familiar,relay,default,splits blanked,early,507,6,0.05582682,0.14137370,-0.08554688
+familiar,relay,default,splits blanked,early,508,6,0.14602865,0.20797526,-0.06194661
+familiar,relay,default,splits blanked,mean,501,6,0.03006999,0.11501465,-0.08494466
+familiar,relay,default,splits blanked,mean,502,6,0.15047201,0.21301270,-0.06254069
+familiar,relay,default,splits blanked,mean,503,6,0.12791341,0.22196452,-0.09405111
+familiar,relay,default,splits blanked,mean,504,6,0.11523438,0.23701986,-0.12178548
+familiar,relay,default,splits blanked,mean,505,6,0.09604492,0.20673014,-0.11068522
+familiar,relay,default,splits blanked,mean,506,6,0.18650716,0.23478190,-0.04827474
+familiar,relay,default,splits blanked,mean,507,6,0.10928548,0.21020508,-0.10091960
+familiar,relay,default,splits blanked,mean,508,6,0.17294108,0.22820638,-0.05526530
+familiar,relay,default,table+buffer+splits blanked,early,501,6,0.12633464,0.08857422,0.03776042
+familiar,relay,default,table+buffer+splits blanked,early,502,6,0.17324219,0.19326172,-0.02001953
+familiar,relay,default,table+buffer+splits blanked,early,503,6,0.15748698,0.19355469,-0.03606771
+familiar,relay,default,table+buffer+splits blanked,early,504,6,0.13216146,0.21136068,-0.07919922
+familiar,relay,default,table+buffer+splits blanked,early,505,6,0.13655599,0.16601562,-0.02945964
+familiar,relay,default,table+buffer+splits blanked,early,506,6,0.10895182,0.19824219,-0.08929036
+familiar,relay,default,table+buffer+splits blanked,early,507,6,0.15856120,0.14137370,0.01718750
+familiar,relay,default,table+buffer+splits blanked,early,508,6,0.17871094,0.20797526,-0.02926432
+familiar,relay,default,table+buffer+splits blanked,mean,501,6,0.18462728,0.11501465,0.06961263
+familiar,relay,default,table+buffer+splits blanked,mean,502,6,0.22838542,0.21301270,0.01537272
+familiar,relay,default,table+buffer+splits blanked,mean,503,6,0.21952311,0.22196452,-0.00244141
+familiar,relay,default,table+buffer+splits blanked,mean,504,6,0.19487305,0.23701986,-0.04214681
+familiar,relay,default,table+buffer+splits blanked,mean,505,6,0.20305990,0.20673014,-0.00367025
+familiar,relay,default,table+buffer+splits blanked,mean,506,6,0.18138021,0.23478190,-0.05340169
+familiar,relay,default,table+buffer+splits blanked,mean,507,6,0.21896973,0.21020508,0.00876465
+familiar,relay,default,table+buffer+splits blanked,mean,508,6,0.21754557,0.22820638,-0.01066081
+familiar2,cache,default,"blanked table, diluted",early,501,6,-0.05149740,0.07135417,-0.12285156
+familiar2,cache,default,"blanked table, diluted",early,502,6,-0.04563802,-0.00996094,-0.03567708
+familiar2,cache,default,"blanked table, diluted",early,503,6,-0.02011719,0.00169271,-0.02180990
+familiar2,cache,default,"blanked table, diluted",early,504,6,-0.03945312,0.01399740,-0.05345052
+familiar2,cache,default,"blanked table, diluted",early,505,6,0.05214844,0.10097656,-0.04882812
+familiar2,cache,default,"blanked table, diluted",early,506,6,-0.03743490,0.08098958,-0.11842448
+familiar2,cache,default,"blanked table, diluted",early,507,6,-0.02454427,0.07317708,-0.09772135
+familiar2,cache,default,"blanked table, diluted",early,508,6,-0.03476563,-0.01184896,-0.02291667
+familiar2,cache,default,"blanked table, diluted",mean,501,6,0.03937581,0.06669515,-0.02731934
+familiar2,cache,default,"blanked table, diluted",mean,502,6,0.04366455,0.03076579,0.01289876
+familiar2,cache,default,"blanked table, diluted",mean,503,6,0.05229492,0.03738200,0.01491292
+familiar2,cache,default,"blanked table, diluted",mean,504,6,0.03349609,0.05840658,-0.02491048
+familiar2,cache,default,"blanked table, diluted",mean,505,6,0.07214355,0.09754232,-0.02539876
+familiar2,cache,default,"blanked table, diluted",mean,506,6,0.04626465,0.09092611,-0.04466146
+familiar2,cache,default,"blanked table, diluted",mean,507,6,0.03840332,0.05121257,-0.01280924
+familiar2,cache,default,"blanked table, diluted",mean,508,6,0.00100098,0.05655924,-0.05555827
+familiar2,cache,default,carried,early,501,6,0.07135417,0.07135417,0.00000000
+familiar2,cache,default,carried,early,502,6,-0.00996094,-0.00996094,0.00000000
+familiar2,cache,default,carried,early,503,6,0.00169271,0.00169271,0.00000000
+familiar2,cache,default,carried,early,504,6,0.01399740,0.01399740,0.00000000
+familiar2,cache,default,carried,early,505,6,0.10097656,0.10097656,0.00000000
+familiar2,cache,default,carried,early,506,6,0.08098958,0.08098958,0.00000000
+familiar2,cache,default,carried,early,507,6,0.07317708,0.07317708,0.00000000
+familiar2,cache,default,carried,early,508,6,-0.01184896,-0.01184896,0.00000000
+familiar2,cache,default,carried,mean,501,6,0.06669515,0.06669515,0.00000000
+familiar2,cache,default,carried,mean,502,6,0.03076579,0.03076579,0.00000000
+familiar2,cache,default,carried,mean,503,6,0.03738200,0.03738200,0.00000000
+familiar2,cache,default,carried,mean,504,6,0.05840658,0.05840658,0.00000000
+familiar2,cache,default,carried,mean,505,6,0.09754232,0.09754232,0.00000000
+familiar2,cache,default,carried,mean,506,6,0.09092611,0.09092611,0.00000000
+familiar2,cache,default,carried,mean,507,6,0.05121257,0.05121257,0.00000000
+familiar2,cache,default,carried,mean,508,6,0.05655924,0.05655924,0.00000000
+familiar2,cache,default,clock,early,501,6,-0.07356771,0.07135417,-0.14492188
+familiar2,cache,default,clock,early,502,6,-0.05319010,-0.00996094,-0.04322917
+familiar2,cache,default,clock,early,503,6,-0.08242187,0.00169271,-0.08411458
+familiar2,cache,default,clock,early,504,6,-0.05332031,0.01399740,-0.06731771
+familiar2,cache,default,clock,early,505,6,0.01178385,0.10097656,-0.08919271
+familiar2,cache,default,clock,early,506,6,-0.05664062,0.08098958,-0.13763021
+familiar2,cache,default,clock,early,507,6,-0.07278646,0.07317708,-0.14596354
+familiar2,cache,default,clock,early,508,6,-0.05234375,-0.01184896,-0.04049479
+familiar2,cache,default,clock,mean,501,6,0.03444010,0.06669515,-0.03225505
+familiar2,cache,default,clock,mean,502,6,0.04464518,0.03076579,0.01387939
+familiar2,cache,default,clock,mean,503,6,0.03879395,0.03738200,0.00141195
+familiar2,cache,default,clock,mean,504,6,0.03731283,0.05840658,-0.02109375
+familiar2,cache,default,clock,mean,505,6,0.05349935,0.09754232,-0.04404297
+familiar2,cache,default,clock,mean,506,6,0.03703206,0.09092611,-0.05389404
+familiar2,cache,default,clock,mean,507,6,0.03033854,0.05121257,-0.02087402
+familiar2,cache,default,clock,mean,508,6,0.02909749,0.05655924,-0.02746175
+familiar2,cache,default,clock diluted,early,501,6,-0.06217448,0.07135417,-0.13352865
+familiar2,cache,default,clock diluted,early,502,6,-0.03450521,-0.00996094,-0.02454427
+familiar2,cache,default,clock diluted,early,503,6,-0.06113281,0.00169271,-0.06282552
+familiar2,cache,default,clock diluted,early,504,6,-0.03033854,0.01399740,-0.04433594
+familiar2,cache,default,clock diluted,early,505,6,0.02526042,0.10097656,-0.07571615
+familiar2,cache,default,clock diluted,early,506,6,-0.06282552,0.08098958,-0.14381510
+familiar2,cache,default,clock diluted,early,507,6,-0.05852865,0.07317708,-0.13170573
+familiar2,cache,default,clock diluted,early,508,6,-0.06230469,-0.01184896,-0.05045573
+familiar2,cache,default,clock diluted,mean,501,6,0.02947998,0.06669515,-0.03721517
+familiar2,cache,default,clock diluted,mean,502,6,0.04192301,0.03076579,0.01115723
+familiar2,cache,default,clock diluted,mean,503,6,0.03817139,0.03738200,0.00078939
+familiar2,cache,default,clock diluted,mean,504,6,0.06235758,0.05840658,0.00395101
+familiar2,cache,default,clock diluted,mean,505,6,0.05850423,0.09754232,-0.03903809
+familiar2,cache,default,clock diluted,mean,506,6,0.05149740,0.09092611,-0.03942871
+familiar2,cache,default,clock diluted,mean,507,6,0.02945557,0.05121257,-0.02175700
+familiar2,cache,default,clock diluted,mean,508,6,0.02553711,0.05655924,-0.03102214
+familiar2,cache,default,gates only blanked,early,501,6,0.07135417,0.07135417,0.00000000
+familiar2,cache,default,gates only blanked,early,502,6,-0.00970052,-0.00996094,0.00026042
+familiar2,cache,default,gates only blanked,early,503,6,0.01927083,0.00169271,0.01757812
+familiar2,cache,default,gates only blanked,early,504,6,0.02057292,0.01399740,0.00657552
+familiar2,cache,default,gates only blanked,early,505,6,0.06953125,0.10097656,-0.03144531
+familiar2,cache,default,gates only blanked,early,506,6,0.08098958,0.08098958,0.00000000
+familiar2,cache,default,gates only blanked,early,507,6,0.07545573,0.07317708,0.00227865
+familiar2,cache,default,gates only blanked,early,508,6,0.01653646,-0.01184896,0.02838542
+familiar2,cache,default,gates only blanked,mean,501,6,0.06642253,0.06669515,-0.00027262
+familiar2,cache,default,gates only blanked,mean,502,6,0.03107096,0.03076579,0.00030518
+familiar2,cache,default,gates only blanked,mean,503,6,0.03798014,0.03738200,0.00059814
+familiar2,cache,default,gates only blanked,mean,504,6,0.05739746,0.05840658,-0.00100911
+familiar2,cache,default,gates only blanked,mean,505,6,0.09171143,0.09754232,-0.00583089
+familiar2,cache,default,gates only blanked,mean,506,6,0.09093831,0.09092611,0.00001221
+familiar2,cache,default,gates only blanked,mean,507,6,0.04971110,0.05121257,-0.00150146
+familiar2,cache,default,gates only blanked,mean,508,6,0.06539714,0.05655924,0.00883789
+familiar2,diagnosis,default,"blanked table, diluted",early,501,6,-0.00468750,0.00641276,-0.01110026
+familiar2,diagnosis,default,"blanked table, diluted",early,502,6,-0.02102865,0.10576172,-0.12679036
+familiar2,diagnosis,default,"blanked table, diluted",early,503,6,0.09091797,0.12177734,-0.03085937
+familiar2,diagnosis,default,"blanked table, diluted",early,504,6,0.07809245,0.18883464,-0.11074219
+familiar2,diagnosis,default,"blanked table, diluted",early,505,6,0.02190755,0.09622396,-0.07431641
+familiar2,diagnosis,default,"blanked table, diluted",early,506,6,0.06061198,0.08160807,-0.02099609
+familiar2,diagnosis,default,"blanked table, diluted",early,507,6,-0.01559245,0.01210938,-0.02770182
+familiar2,diagnosis,default,"blanked table, diluted",early,508,6,0.01914063,0.02757161,-0.00843099
+familiar2,diagnosis,default,"blanked table, diluted",mean,501,6,0.09149034,0.05978461,0.03170573
+familiar2,diagnosis,default,"blanked table, diluted",mean,502,6,0.09383138,0.10204807,-0.00821669
+familiar2,diagnosis,default,"blanked table, diluted",mean,503,6,0.10853407,0.14188639,-0.03335232
+familiar2,diagnosis,default,"blanked table, diluted",mean,504,6,0.11177300,0.18809408,-0.07632107
+familiar2,diagnosis,default,"blanked table, diluted",mean,505,6,0.07923177,0.10667589,-0.02744412
+familiar2,diagnosis,default,"blanked table, diluted",mean,506,6,0.11365831,0.14558648,-0.03192817
+familiar2,diagnosis,default,"blanked table, diluted",mean,507,6,0.09739312,0.03260362,0.06478950
+familiar2,diagnosis,default,"blanked table, diluted",mean,508,6,0.09951443,0.09661187,0.00290256
+familiar2,diagnosis,default,carried,early,501,6,0.00641276,0.00641276,0.00000000
+familiar2,diagnosis,default,carried,early,502,6,0.10576172,0.10576172,0.00000000
+familiar2,diagnosis,default,carried,early,503,6,0.12177734,0.12177734,0.00000000
+familiar2,diagnosis,default,carried,early,504,6,0.18883464,0.18883464,0.00000000
+familiar2,diagnosis,default,carried,early,505,6,0.09622396,0.09622396,0.00000000
+familiar2,diagnosis,default,carried,early,506,6,0.08160807,0.08160807,0.00000000
+familiar2,diagnosis,default,carried,early,507,6,0.01210938,0.01210938,0.00000000
+familiar2,diagnosis,default,carried,early,508,6,0.02757161,0.02757161,0.00000000
+familiar2,diagnosis,default,carried,mean,501,6,0.05978461,0.05978461,0.00000000
+familiar2,diagnosis,default,carried,mean,502,6,0.10204807,0.10204807,0.00000000
+familiar2,diagnosis,default,carried,mean,503,6,0.14188639,0.14188639,0.00000000
+familiar2,diagnosis,default,carried,mean,504,6,0.18809408,0.18809408,0.00000000
+familiar2,diagnosis,default,carried,mean,505,6,0.10667589,0.10667589,0.00000000
+familiar2,diagnosis,default,carried,mean,506,6,0.14558648,0.14558648,0.00000000
+familiar2,diagnosis,default,carried,mean,507,6,0.03260362,0.03260362,0.00000000
+familiar2,diagnosis,default,carried,mean,508,6,0.09661187,0.09661187,0.00000000
+familiar2,diagnosis,default,clock,early,501,6,-0.05104167,0.00641276,-0.05745443
+familiar2,diagnosis,default,clock,early,502,6,-0.05696615,0.10576172,-0.16272786
+familiar2,diagnosis,default,clock,early,503,6,-0.04895833,0.12177734,-0.17073568
+familiar2,diagnosis,default,clock,early,504,6,-0.07548828,0.18883464,-0.26432292
+familiar2,diagnosis,default,clock,early,505,6,-0.09775391,0.09622396,-0.19397786
+familiar2,diagnosis,default,clock,early,506,6,-0.08365885,0.08160807,-0.16526693
+familiar2,diagnosis,default,clock,early,507,6,-0.07486979,0.01210938,-0.08697917
+familiar2,diagnosis,default,clock,early,508,6,-0.06103516,0.02757161,-0.08860677
+familiar2,diagnosis,default,clock,mean,501,6,0.02396918,0.05978461,-0.03581543
+familiar2,diagnosis,default,clock,mean,502,6,0.02942166,0.10204807,-0.07262641
+familiar2,diagnosis,default,clock,mean,503,6,0.03903809,0.14188639,-0.10284831
+familiar2,diagnosis,default,clock,mean,504,6,0.03667263,0.18809408,-0.15142144
+familiar2,diagnosis,default,clock,mean,505,6,0.01701660,0.10667589,-0.08965929
+familiar2,diagnosis,default,clock,mean,506,6,0.02558322,0.14558648,-0.12000326
+familiar2,diagnosis,default,clock,mean,507,6,0.02909614,0.03260362,-0.00350749
+familiar2,diagnosis,default,clock,mean,508,6,0.01800944,0.09661187,-0.07860243
+familiar2,diagnosis,default,clock diluted,early,501,6,-0.02597656,0.00641276,-0.03238932
+familiar2,diagnosis,default,clock diluted,early,502,6,0.01559245,0.10576172,-0.09016927
+familiar2,diagnosis,default,clock diluted,early,503,6,0.02786458,0.12177734,-0.09391276
+familiar2,diagnosis,default,clock diluted,early,504,6,0.00488281,0.18883464,-0.18395182
+familiar2,diagnosis,default,clock diluted,early,505,6,-0.05774740,0.09622396,-0.15397135
+familiar2,diagnosis,default,clock diluted,early,506,6,-0.04570312,0.08160807,-0.12731120
+familiar2,diagnosis,default,clock diluted,early,507,6,-0.01555990,0.01210938,-0.02766927
+familiar2,diagnosis,default,clock diluted,early,508,6,-0.00641276,0.02757161,-0.03398437
+familiar2,diagnosis,default,clock diluted,mean,501,6,0.10335558,0.05978461,0.04357096
+familiar2,diagnosis,default,clock diluted,mean,502,6,0.07603353,0.10204807,-0.02601454
+familiar2,diagnosis,default,clock diluted,mean,503,6,0.07744141,0.14188639,-0.06444499
+familiar2,diagnosis,default,clock diluted,mean,504,6,0.08854438,0.18809408,-0.09954970
+familiar2,diagnosis,default,clock diluted,mean,505,6,0.07059191,0.10667589,-0.03608398
+familiar2,diagnosis,default,clock diluted,mean,506,6,0.06124946,0.14558648,-0.08433702
+familiar2,diagnosis,default,clock diluted,mean,507,6,0.06180284,0.03260362,0.02919922
+familiar2,diagnosis,default,clock diluted,mean,508,6,0.08386230,0.09661187,-0.01274957
+familiar2,diagnosis,default,gates only blanked,early,501,6,0.01416016,0.00641276,0.00774740
+familiar2,diagnosis,default,gates only blanked,early,502,6,0.11197917,0.10576172,0.00621745
+familiar2,diagnosis,default,gates only blanked,early,503,6,0.12252604,0.12177734,0.00074870
+familiar2,diagnosis,default,gates only blanked,early,504,6,0.18981120,0.18883464,0.00097656
+familiar2,diagnosis,default,gates only blanked,early,505,6,0.09511719,0.09622396,-0.00110677
+familiar2,diagnosis,default,gates only blanked,early,506,6,0.09527995,0.08160807,0.01367188
+familiar2,diagnosis,default,gates only blanked,early,507,6,0.00625000,0.01210938,-0.00585938
+familiar2,diagnosis,default,gates only blanked,early,508,6,0.05703125,0.02757161,0.02945964
+familiar2,diagnosis,default,gates only blanked,mean,501,6,0.06515842,0.05978461,0.00537381
+familiar2,diagnosis,default,gates only blanked,mean,502,6,0.10859104,0.10204807,0.00654297
+familiar2,diagnosis,default,gates only blanked,mean,503,6,0.14584418,0.14188639,0.00395779
+familiar2,diagnosis,default,gates only blanked,mean,504,6,0.19425727,0.18809408,0.00616319
+familiar2,diagnosis,default,gates only blanked,mean,505,6,0.10849067,0.10667589,0.00181478
+familiar2,diagnosis,default,gates only blanked,mean,506,6,0.15194499,0.14558648,0.00635851
+familiar2,diagnosis,default,gates only blanked,mean,507,6,0.04529351,0.03260362,0.01268989
+familiar2,diagnosis,default,gates only blanked,mean,508,6,0.09350586,0.09661187,-0.00310601
+familiar2,evolution,default,"blanked table, diluted",early,501,6,0.16455078,0.14306641,0.02148438
+familiar2,evolution,default,"blanked table, diluted",early,502,6,0.16878255,0.18717448,-0.01839193
+familiar2,evolution,default,"blanked table, diluted",early,503,6,0.26904297,0.13899740,0.13004557
+familiar2,evolution,default,"blanked table, diluted",early,504,6,0.08984375,0.16194661,-0.07210286
+familiar2,evolution,default,"blanked table, diluted",early,505,6,0.15673828,0.16813151,-0.01139323
+familiar2,evolution,default,"blanked table, diluted",early,506,6,0.15934245,0.20084635,-0.04150391
+familiar2,evolution,default,"blanked table, diluted",early,507,6,0.21402995,0.19661458,0.01741536
+familiar2,evolution,default,"blanked table, diluted",early,508,6,0.15120443,0.16780599,-0.01660156
+familiar2,evolution,default,"blanked table, diluted",mean,501,6,0.26914062,0.31050347,-0.04136285
+familiar2,evolution,default,"blanked table, diluted",mean,502,6,0.26927083,0.36996528,-0.10069444
+familiar2,evolution,default,"blanked table, diluted",mean,503,6,0.38589410,0.34696181,0.03893229
+familiar2,evolution,default,"blanked table, diluted",mean,504,6,0.29405382,0.32282986,-0.02877604
+familiar2,evolution,default,"blanked table, diluted",mean,505,6,0.23684896,0.35460069,-0.11775174
+familiar2,evolution,default,"blanked table, diluted",mean,506,6,0.28146701,0.37699653,-0.09552951
+familiar2,evolution,default,"blanked table, diluted",mean,507,6,0.29309896,0.34605035,-0.05295139
+familiar2,evolution,default,"blanked table, diluted",mean,508,6,0.24114583,0.32282986,-0.08168403
+familiar2,evolution,default,carried,early,501,6,0.14306641,0.14306641,0.00000000
+familiar2,evolution,default,carried,early,502,6,0.18717448,0.18717448,0.00000000
+familiar2,evolution,default,carried,early,503,6,0.13899740,0.13899740,0.00000000
+familiar2,evolution,default,carried,early,504,6,0.16194661,0.16194661,0.00000000
+familiar2,evolution,default,carried,early,505,6,0.16813151,0.16813151,0.00000000
+familiar2,evolution,default,carried,early,506,6,0.20084635,0.20084635,0.00000000
+familiar2,evolution,default,carried,early,507,6,0.19661458,0.19661458,0.00000000
+familiar2,evolution,default,carried,early,508,6,0.16780599,0.16780599,0.00000000
+familiar2,evolution,default,carried,mean,501,6,0.31050347,0.31050347,0.00000000
+familiar2,evolution,default,carried,mean,502,6,0.36996528,0.36996528,0.00000000
+familiar2,evolution,default,carried,mean,503,6,0.34696181,0.34696181,0.00000000
+familiar2,evolution,default,carried,mean,504,6,0.32282986,0.32282986,0.00000000
+familiar2,evolution,default,carried,mean,505,6,0.35460069,0.35460069,0.00000000
+familiar2,evolution,default,carried,mean,506,6,0.37699653,0.37699653,0.00000000
+familiar2,evolution,default,carried,mean,507,6,0.34605035,0.34605035,0.00000000
+familiar2,evolution,default,carried,mean,508,6,0.32282986,0.32282986,0.00000000
+familiar2,evolution,default,clock,early,501,6,0.21923828,0.14306641,0.07617188
+familiar2,evolution,default,clock,early,502,6,0.16731771,0.18717448,-0.01985677
+familiar2,evolution,default,clock,early,503,6,0.10465495,0.13899740,-0.03434245
+familiar2,evolution,default,clock,early,504,6,0.08186849,0.16194661,-0.08007813
+familiar2,evolution,default,clock,early,505,6,0.09228516,0.16813151,-0.07584635
+familiar2,evolution,default,clock,early,506,6,0.19824219,0.20084635,-0.00260417
+familiar2,evolution,default,clock,early,507,6,0.17903646,0.19661458,-0.01757812
+familiar2,evolution,default,clock,early,508,6,0.11279297,0.16780599,-0.05501302
+familiar2,evolution,default,clock,mean,501,6,0.32777778,0.31050347,0.01727431
+familiar2,evolution,default,clock,mean,502,6,0.30794271,0.36996528,-0.06202257
+familiar2,evolution,default,clock,mean,503,6,0.24179688,0.34696181,-0.10516493
+familiar2,evolution,default,clock,mean,504,6,0.23997396,0.32282986,-0.08285590
+familiar2,evolution,default,clock,mean,505,6,0.24014757,0.35460069,-0.11445312
+familiar2,evolution,default,clock,mean,506,6,0.27894965,0.37699653,-0.09804687
+familiar2,evolution,default,clock,mean,507,6,0.29809028,0.34605035,-0.04796007
+familiar2,evolution,default,clock,mean,508,6,0.25937500,0.32282986,-0.06345486
+familiar2,evolution,default,clock diluted,early,501,6,0.23274740,0.14306641,0.08968099
+familiar2,evolution,default,clock diluted,early,502,6,0.25472005,0.18717448,0.06754557
+familiar2,evolution,default,clock diluted,early,503,6,0.17578125,0.13899740,0.03678385
+familiar2,evolution,default,clock diluted,early,504,6,0.09912109,0.16194661,-0.06282552
+familiar2,evolution,default,clock diluted,early,505,6,0.12809245,0.16813151,-0.04003906
+familiar2,evolution,default,clock diluted,early,506,6,0.22086589,0.20084635,0.02001953
+familiar2,evolution,default,clock diluted,early,507,6,0.19580078,0.19661458,-0.00081380
+familiar2,evolution,default,clock diluted,early,508,6,0.16813151,0.16780599,0.00032552
+familiar2,evolution,default,clock diluted,mean,501,6,0.28146701,0.31050347,-0.02903646
+familiar2,evolution,default,clock diluted,mean,502,6,0.38732639,0.36996528,0.01736111
+familiar2,evolution,default,clock diluted,mean,503,6,0.30833333,0.34696181,-0.03862847
+familiar2,evolution,default,clock diluted,mean,504,6,0.27907986,0.32282986,-0.04375000
+familiar2,evolution,default,clock diluted,mean,505,6,0.25581597,0.35460069,-0.09878472
+familiar2,evolution,default,clock diluted,mean,506,6,0.31119792,0.37699653,-0.06579861
+familiar2,evolution,default,clock diluted,mean,507,6,0.29197049,0.34605035,-0.05407986
+familiar2,evolution,default,clock diluted,mean,508,6,0.29440104,0.32282986,-0.02842882
+familiar2,evolution,default,gates only blanked,early,501,6,0.20817057,0.14306641,0.06510417
+familiar2,evolution,default,gates only blanked,early,502,6,0.15869141,0.18717448,-0.02848307
+familiar2,evolution,default,gates only blanked,early,503,6,0.16650391,0.13899740,0.02750651
+familiar2,evolution,default,gates only blanked,early,504,6,0.22770182,0.16194661,0.06575521
+familiar2,evolution,default,gates only blanked,early,505,6,0.18310547,0.16813151,0.01497396
+familiar2,evolution,default,gates only blanked,early,506,6,0.16113281,0.20084635,-0.03971354
+familiar2,evolution,default,gates only blanked,early,507,6,0.15722656,0.19661458,-0.03938802
+familiar2,evolution,default,gates only blanked,early,508,6,0.18652344,0.16780599,0.01871745
+familiar2,evolution,default,gates only blanked,mean,501,6,0.36844618,0.31050347,0.05794271
+familiar2,evolution,default,gates only blanked,mean,502,6,0.31883681,0.36996528,-0.05112847
+familiar2,evolution,default,gates only blanked,mean,503,6,0.32725694,0.34696181,-0.01970486
+familiar2,evolution,default,gates only blanked,mean,504,6,0.40711806,0.32282986,0.08428819
+familiar2,evolution,default,gates only blanked,mean,505,6,0.33723958,0.35460069,-0.01736111
+familiar2,evolution,default,gates only blanked,mean,506,6,0.35177951,0.37699653,-0.02521701
+familiar2,evolution,default,gates only blanked,mean,507,6,0.29427083,0.34605035,-0.05177951
+familiar2,evolution,default,gates only blanked,mean,508,6,0.38320313,0.32282986,0.06037326
+familiar2,language,default,"blanked table, diluted",early,501,6,0.21357422,0.23873698,-0.02516276
+familiar2,language,default,"blanked table, diluted",early,502,6,0.21611328,0.24785156,-0.03173828
+familiar2,language,default,"blanked table, diluted",early,503,6,0.19514974,0.23251953,-0.03736979
+familiar2,language,default,"blanked table, diluted",early,504,6,0.18346354,0.20862630,-0.02516276
+familiar2,language,default,"blanked table, diluted",early,505,6,0.22389323,0.30026042,-0.07636719
+familiar2,language,default,"blanked table, diluted",early,506,6,0.19625651,0.28346354,-0.08720703
+familiar2,language,default,"blanked table, diluted",early,507,6,0.16832682,0.23024089,-0.06191406
+familiar2,language,default,"blanked table, diluted",early,508,6,0.20065104,0.21813151,-0.01748047
+familiar2,language,default,"blanked table, diluted",mean,501,6,0.30147705,0.30631714,-0.00484009
+familiar2,language,default,"blanked table, diluted",mean,502,6,0.33189697,0.33508911,-0.00319214
+familiar2,language,default,"blanked table, diluted",mean,503,6,0.30516154,0.29614258,0.00901896
+familiar2,language,default,"blanked table, diluted",mean,504,6,0.30672404,0.29454956,0.01217448
+familiar2,language,default,"blanked table, diluted",mean,505,6,0.34674886,0.37197469,-0.02522583
+familiar2,language,default,"blanked table, diluted",mean,506,6,0.31473185,0.36591593,-0.05118408
+familiar2,language,default,"blanked table, diluted",mean,507,6,0.29004720,0.34775391,-0.05770671
+familiar2,language,default,"blanked table, diluted",mean,508,6,0.30653890,0.29611003,0.01042887
+familiar2,language,default,carried,early,501,6,0.23873698,0.23873698,0.00000000
+familiar2,language,default,carried,early,502,6,0.24785156,0.24785156,0.00000000
+familiar2,language,default,carried,early,503,6,0.23251953,0.23251953,0.00000000
+familiar2,language,default,carried,early,504,6,0.20862630,0.20862630,0.00000000
+familiar2,language,default,carried,early,505,6,0.30026042,0.30026042,0.00000000
+familiar2,language,default,carried,early,506,6,0.28346354,0.28346354,0.00000000
+familiar2,language,default,carried,early,507,6,0.23024089,0.23024089,0.00000000
+familiar2,language,default,carried,early,508,6,0.21813151,0.21813151,0.00000000
+familiar2,language,default,carried,mean,501,6,0.30631714,0.30631714,0.00000000
+familiar2,language,default,carried,mean,502,6,0.33508911,0.33508911,0.00000000
+familiar2,language,default,carried,mean,503,6,0.29614258,0.29614258,0.00000000
+familiar2,language,default,carried,mean,504,6,0.29454956,0.29454956,0.00000000
+familiar2,language,default,carried,mean,505,6,0.37197469,0.37197469,0.00000000
+familiar2,language,default,carried,mean,506,6,0.36591593,0.36591593,0.00000000
+familiar2,language,default,carried,mean,507,6,0.34775391,0.34775391,0.00000000
+familiar2,language,default,carried,mean,508,6,0.29611003,0.29611003,0.00000000
+familiar2,language,default,clock,early,501,6,0.20035807,0.23873698,-0.03837891
+familiar2,language,default,clock,early,502,6,0.21481120,0.24785156,-0.03304036
+familiar2,language,default,clock,early,503,6,0.20559896,0.23251953,-0.02692057
+familiar2,language,default,clock,early,504,6,0.17151693,0.20862630,-0.03710938
+familiar2,language,default,clock,early,505,6,0.19651693,0.30026042,-0.10374349
+familiar2,language,default,clock,early,506,6,0.20921224,0.28346354,-0.07425130
+familiar2,language,default,clock,early,507,6,0.19459635,0.23024089,-0.03564453
+familiar2,language,default,clock,early,508,6,0.23291016,0.21813151,0.01477865
+familiar2,language,default,clock,mean,501,6,0.29170939,0.30631714,-0.01460775
+familiar2,language,default,clock,mean,502,6,0.33193156,0.33508911,-0.00315755
+familiar2,language,default,clock,mean,503,6,0.30474040,0.29614258,0.00859782
+familiar2,language,default,clock,mean,504,6,0.30759888,0.29454956,0.01304932
+familiar2,language,default,clock,mean,505,6,0.31624349,0.37197469,-0.05573120
+familiar2,language,default,clock,mean,506,6,0.33108724,0.36591593,-0.03482869
+familiar2,language,default,clock,mean,507,6,0.31578166,0.34775391,-0.03197225
+familiar2,language,default,clock,mean,508,6,0.33098755,0.29611003,0.03487752
+familiar2,language,default,clock diluted,early,501,6,0.20035807,0.23873698,-0.03837891
+familiar2,language,default,clock diluted,early,502,6,0.21481120,0.24785156,-0.03304036
+familiar2,language,default,clock diluted,early,503,6,0.20559896,0.23251953,-0.02692057
+familiar2,language,default,clock diluted,early,504,6,0.17151693,0.20862630,-0.03710938
+familiar2,language,default,clock diluted,early,505,6,0.19651693,0.30026042,-0.10374349
+familiar2,language,default,clock diluted,early,506,6,0.20921224,0.28346354,-0.07425130
+familiar2,language,default,clock diluted,early,507,6,0.19459635,0.23024089,-0.03564453
+familiar2,language,default,clock diluted,early,508,6,0.23291016,0.21813151,0.01477865
+familiar2,language,default,clock diluted,mean,501,6,0.29170939,0.30631714,-0.01460775
+familiar2,language,default,clock diluted,mean,502,6,0.33193156,0.33508911,-0.00315755
+familiar2,language,default,clock diluted,mean,503,6,0.30474040,0.29614258,0.00859782
+familiar2,language,default,clock diluted,mean,504,6,0.30759888,0.29454956,0.01304932
+familiar2,language,default,clock diluted,mean,505,6,0.31624349,0.37197469,-0.05573120
+familiar2,language,default,clock diluted,mean,506,6,0.33108724,0.36591593,-0.03482869
+familiar2,language,default,clock diluted,mean,507,6,0.31578166,0.34775391,-0.03197225
+familiar2,language,default,clock diluted,mean,508,6,0.33098755,0.29611003,0.03487752
+familiar2,language,default,gates only blanked,early,501,6,0.22021484,0.23873698,-0.01852214
+familiar2,language,default,gates only blanked,early,502,6,0.24130859,0.24785156,-0.00654297
+familiar2,language,default,gates only blanked,early,503,6,0.22288411,0.23251953,-0.00963542
+familiar2,language,default,gates only blanked,early,504,6,0.22568359,0.20862630,0.01705729
+familiar2,language,default,gates only blanked,early,505,6,0.30026042,0.30026042,0.00000000
+familiar2,language,default,gates only blanked,early,506,6,0.27044271,0.28346354,-0.01302083
+familiar2,language,default,gates only blanked,early,507,6,0.20979818,0.23024089,-0.02044271
+familiar2,language,default,gates only blanked,early,508,6,0.22350260,0.21813151,0.00537109
+familiar2,language,default,gates only blanked,mean,501,6,0.30453898,0.30631714,-0.00177816
+familiar2,language,default,gates only blanked,mean,502,6,0.33460897,0.33508911,-0.00048014
+familiar2,language,default,gates only blanked,mean,503,6,0.29308268,0.29614258,-0.00305990
+familiar2,language,default,gates only blanked,mean,504,6,0.29574178,0.29454956,0.00119222
+familiar2,language,default,gates only blanked,mean,505,6,0.37197266,0.37197469,-0.00000203
+familiar2,language,default,gates only blanked,mean,506,6,0.34538778,0.36591593,-0.02052816
+familiar2,language,default,gates only blanked,mean,507,6,0.33386434,0.34775391,-0.01388957
+familiar2,language,default,gates only blanked,mean,508,6,0.29793498,0.29611003,0.00182495
+familiar2,relay,default,"blanked table, diluted",early,501,6,0.12633464,0.08857422,0.03776042
+familiar2,relay,default,"blanked table, diluted",early,502,6,0.17324219,0.19326172,-0.02001953
+familiar2,relay,default,"blanked table, diluted",early,503,6,0.15748698,0.19355469,-0.03606771
+familiar2,relay,default,"blanked table, diluted",early,504,6,0.13216146,0.21136068,-0.07919922
+familiar2,relay,default,"blanked table, diluted",early,505,6,0.13655599,0.16601562,-0.02945964
+familiar2,relay,default,"blanked table, diluted",early,506,6,0.10895182,0.19824219,-0.08929036
+familiar2,relay,default,"blanked table, diluted",early,507,6,0.15856120,0.14137370,0.01718750
+familiar2,relay,default,"blanked table, diluted",early,508,6,0.17871094,0.20797526,-0.02926432
+familiar2,relay,default,"blanked table, diluted",mean,501,6,0.18462728,0.11501465,0.06961263
+familiar2,relay,default,"blanked table, diluted",mean,502,6,0.22838542,0.21301270,0.01537272
+familiar2,relay,default,"blanked table, diluted",mean,503,6,0.21952311,0.22196452,-0.00244141
+familiar2,relay,default,"blanked table, diluted",mean,504,6,0.19487305,0.23701986,-0.04214681
+familiar2,relay,default,"blanked table, diluted",mean,505,6,0.20305990,0.20673014,-0.00367025
+familiar2,relay,default,"blanked table, diluted",mean,506,6,0.18138021,0.23478190,-0.05340169
+familiar2,relay,default,"blanked table, diluted",mean,507,6,0.21896973,0.21020508,0.00876465
+familiar2,relay,default,"blanked table, diluted",mean,508,6,0.21754557,0.22820638,-0.01066081
+familiar2,relay,default,carried,early,501,6,0.08857422,0.08857422,0.00000000
+familiar2,relay,default,carried,early,502,6,0.19326172,0.19326172,0.00000000
+familiar2,relay,default,carried,early,503,6,0.19355469,0.19355469,0.00000000
+familiar2,relay,default,carried,early,504,6,0.21136068,0.21136068,0.00000000
+familiar2,relay,default,carried,early,505,6,0.16601562,0.16601562,0.00000000
+familiar2,relay,default,carried,early,506,6,0.19824219,0.19824219,0.00000000
+familiar2,relay,default,carried,early,507,6,0.14137370,0.14137370,0.00000000
+familiar2,relay,default,carried,early,508,6,0.20797526,0.20797526,0.00000000
+familiar2,relay,default,carried,mean,501,6,0.11501465,0.11501465,0.00000000
+familiar2,relay,default,carried,mean,502,6,0.21301270,0.21301270,0.00000000
+familiar2,relay,default,carried,mean,503,6,0.22196452,0.22196452,0.00000000
+familiar2,relay,default,carried,mean,504,6,0.23701986,0.23701986,0.00000000
+familiar2,relay,default,carried,mean,505,6,0.20673014,0.20673014,0.00000000
+familiar2,relay,default,carried,mean,506,6,0.23478190,0.23478190,0.00000000
+familiar2,relay,default,carried,mean,507,6,0.21020508,0.21020508,0.00000000
+familiar2,relay,default,carried,mean,508,6,0.22820638,0.22820638,0.00000000
+familiar2,relay,default,clock,early,501,6,0.14182943,0.08857422,0.05325521
+familiar2,relay,default,clock,early,502,6,0.16910807,0.19326172,-0.02415365
+familiar2,relay,default,clock,early,503,6,0.15755208,0.19355469,-0.03600260
+familiar2,relay,default,clock,early,504,6,0.13776042,0.21136068,-0.07360026
+familiar2,relay,default,clock,early,505,6,0.11777344,0.16601562,-0.04824219
+familiar2,relay,default,clock,early,506,6,0.12373047,0.19824219,-0.07451172
+familiar2,relay,default,clock,early,507,6,0.11015625,0.14137370,-0.03121745
+familiar2,relay,default,clock,early,508,6,0.19752604,0.20797526,-0.01044922
+familiar2,relay,default,clock,mean,501,6,0.20135091,0.11501465,0.08633626
+familiar2,relay,default,clock,mean,502,6,0.23589681,0.21301270,0.02288411
+familiar2,relay,default,clock,mean,503,6,0.21524251,0.22196452,-0.00672201
+familiar2,relay,default,clock,mean,504,6,0.20705566,0.23701986,-0.02996419
+familiar2,relay,default,clock,mean,505,6,0.18862305,0.20673014,-0.01810710
+familiar2,relay,default,clock,mean,506,6,0.19756673,0.23478190,-0.03721517
+familiar2,relay,default,clock,mean,507,6,0.18453776,0.21020508,-0.02566732
+familiar2,relay,default,clock,mean,508,6,0.22989909,0.22820638,0.00169271
+familiar2,relay,default,clock diluted,early,501,6,0.14182943,0.08857422,0.05325521
+familiar2,relay,default,clock diluted,early,502,6,0.16910807,0.19326172,-0.02415365
+familiar2,relay,default,clock diluted,early,503,6,0.15755208,0.19355469,-0.03600260
+familiar2,relay,default,clock diluted,early,504,6,0.13776042,0.21136068,-0.07360026
+familiar2,relay,default,clock diluted,early,505,6,0.11777344,0.16601562,-0.04824219
+familiar2,relay,default,clock diluted,early,506,6,0.12373047,0.19824219,-0.07451172
+familiar2,relay,default,clock diluted,early,507,6,0.11015625,0.14137370,-0.03121745
+familiar2,relay,default,clock diluted,early,508,6,0.19752604,0.20797526,-0.01044922
+familiar2,relay,default,clock diluted,mean,501,6,0.20135091,0.11501465,0.08633626
+familiar2,relay,default,clock diluted,mean,502,6,0.23589681,0.21301270,0.02288411
+familiar2,relay,default,clock diluted,mean,503,6,0.21524251,0.22196452,-0.00672201
+familiar2,relay,default,clock diluted,mean,504,6,0.20705566,0.23701986,-0.02996419
+familiar2,relay,default,clock diluted,mean,505,6,0.18862305,0.20673014,-0.01810710
+familiar2,relay,default,clock diluted,mean,506,6,0.19756673,0.23478190,-0.03721517
+familiar2,relay,default,clock diluted,mean,507,6,0.18453776,0.21020508,-0.02566732
+familiar2,relay,default,clock diluted,mean,508,6,0.22989909,0.22820638,0.00169271
+familiar2,relay,default,gates only blanked,early,501,6,0.09550781,0.08857422,0.00693359
+familiar2,relay,default,gates only blanked,early,502,6,0.19827474,0.19326172,0.00501302
+familiar2,relay,default,gates only blanked,early,503,6,0.21783854,0.19355469,0.02428385
+familiar2,relay,default,gates only blanked,early,504,6,0.20703125,0.21136068,-0.00432943
+familiar2,relay,default,gates only blanked,early,505,6,0.19270833,0.16601562,0.02669271
+familiar2,relay,default,gates only blanked,early,506,6,0.17809245,0.19824219,-0.02014974
+familiar2,relay,default,gates only blanked,early,507,6,0.13655599,0.14137370,-0.00481771
+familiar2,relay,default,gates only blanked,early,508,6,0.19720052,0.20797526,-0.01077474
+familiar2,relay,default,gates only blanked,mean,501,6,0.12377930,0.11501465,0.00876465
+familiar2,relay,default,gates only blanked,mean,502,6,0.22143555,0.21301270,0.00842285
+familiar2,relay,default,gates only blanked,mean,503,6,0.24456380,0.22196452,0.02259928
+familiar2,relay,default,gates only blanked,mean,504,6,0.23547363,0.23701986,-0.00154622
+familiar2,relay,default,gates only blanked,mean,505,6,0.22854004,0.20673014,0.02180990
+familiar2,relay,default,gates only blanked,mean,506,6,0.22289225,0.23478190,-0.01188965
+familiar2,relay,default,gates only blanked,mean,507,6,0.20541178,0.21020508,-0.00479329
+familiar2,relay,default,gates only blanked,mean,508,6,0.20689290,0.22820638,-0.02131348

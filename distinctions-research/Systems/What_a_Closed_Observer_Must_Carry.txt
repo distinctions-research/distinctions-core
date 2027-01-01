@@ -1,0 +1,1855 @@
+[[page 1]]
+DISTINCTIONS      /   CLOSED OBSERVERS                                                             SYNTHESIS
+
+What a Closed Observer Must Carry
+A reversible device can forget a distinction at its visible ports. How much of the rest
+of its world must change for that to be possible?
+
+A two-state experiment
+On a zero, reset a bit to zero. On a one, toggle it. Return the input unchanged. The visible
+machine has only two states. At any fixed sequence of commands there are at most two
+possible initial states to lose track of. Yet a single reusable reversible implementation that
+can accept any next command needs precisely FT +3 internal states to run for T contacts from
+either start. Here F1 = F2 = 1.
+The difference is the requirement to remain ready for the alternatives at every contact. The
+                                                           √
+memory needed for those alternatives grows at log2 ((1 + 5)/2) bits per use. The optimum
+needs neither a clock signal nor an initial copy of the command word.
+
+What else the same calculation buys
+In the general law a backward ambiguity entropy charges for what disappeared, and a prepa-
+ration cost charges for the instruments the device must deliver. When those instruments
+must sense differences, optimizing over all possible contacts produces a network. A three-
+dimensional family of demands sits at a sharp threshold for sparsity and redundancy.
+Separate constructions show how a ready apparatus can act with unknown program phase,
+and how adding one dynamical field can remove instantaneous spatial tails from the gravity
+branch’s scalar step. The latter is a repair of the finite rule.
+
+  The central result is the joint variational formula in §12. It is an exact resource law for a
+  specified family of experiments. Its assumptions and its counterexamples matter as much
+  as the formula.
+
+Research draft · 29 December 2026. Natural logarithms unless bits are specified. Figures and checkable examples
+accompany the source.
+
+What a Closed Observer Must Carry     /   Working paper                               29 December 2026       1
+
+[[page 2]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                 01   MODEL
+
+Where does a closed observer begin?
+Begin with the possible continuations of an interaction. Identify two pasts if every future word
+produces the same required responses. When arbitrary words are allowed and the response
+is deterministic, appending a letter preserves this equivalence. Its classes are the minimal
+predictive states. Any internal state sufficient to predict all future responses refines them. If
+different continuations are legal after different pasts, include legality among the responses or
+specify an input constraint separately.
+
+The additional physical question
+A predictive state can lose information. The underlying evolution may have to retain it.
+We ask how much physical material is needed to implement the predictive states as readable
+records. If the states are supplied labels, this is a requirement. In the exact classical case,
+two reachable microscopic configurations producing different future responses are already
+distinguishable. For exact quantum readout, a continuation distinguishing with certainty
+forces orthogonality of their input supports.
+A contact has logical rule
+
+                                (i, x) 7−→ (j, y) = (f (i, x), g(i, x)).
+
+There are finitely many states i ∈ S and letters x ∈ X, y ∈ Y , with |X| = |Y |. Every
+command is possible after every prefix. Retaining a command corresponds to y = x. A fresh
+letter arrives, and its output leaves permanently. An unreported environmental channel must
+be counted if present.
+
+Meaning of closure
+One fixed permutation or unitary acts on the internal carrier and the current port. A stream
+can be realized as an advancing tape with a reversible shift. Counting encounters does not
+require an external counter. All preparations of the carrier must be independent of future
+letters. The tape and its admissible states are part of the world. No probability law on the
+future is presumed.
+
+  A universe with only an identity interaction need never form a writer. Existence of a
+  question, freedom of the indicated inputs and availability of physical reversible maps are
+  premises. We derive restrictions conditional on the services a subsystem actually supplies.
+
+What a Closed Observer Must Carry   /   Working paper                      29 December 2026     2
+
+[[page 3]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                      02   RESOURCE
+
+From an interaction to a volume requirement
+At each use allow an additional fresh port of dimension a, entering maximally mixed. Given
+visible output (j, y), the outgoing port must lie in a specified subspace of rank bjy ∈ [1, a]. It
+may leave correlated with the carrier. The restriction costs
+
+                                             cjy = log(a/bjy ).
+
+A blank bit prepared from a disordered one has a = 2, b = 1. No such obligation means
+a = b = 1. A carrier of dimension D includes all internal scratch, program and memory used
+by the abstract update. No constraints on its gate complexity are made yet.
+For each state i require an initial support of rank at least di ≥ 1. These may be pure starts
+with di = 1. An implementation must work on every continuation of length at most T ,
+reading the logical state by fixed orthogonal sectors at each contact. The rank lower bound
+also applies to mixed initial states of that rank. A support claim for a positive output holds
+on the whole input support by positivity.
+
+The reverse counting operator
+For nonnegative m let                                       X
+                               Fj (m) = max ecjy                             mi .
+                                               y
+                                                     i,x: (f,g)(i,x)=(j,y)
+
+Start at m0 = d and iterate
+                                        mt+1
+                                         j   = max{dj , dFj (mt )e}.                                   (1)
+Here increasing t means counting another layer of possible predecessors. Equal outgoing
+public letters force their predecessors into disjoint physical slots. Different public letters can
+reuse an internal slot.
+Theorem 1. The minimum internal dimension is exactly
+                                       X
+                                 DT =      mTj .
+                                                      j
+
+A fixed permutation in suitable bases achieves the minimum. Arbitrary unitary implemen-
+tations with the same ports and exact records have the identical lower bound. No step-
+dependent update, readable time register or clean external scratch is needed.
+
+What a Closed Observer Must Carry   /     Working paper                             29 December 2026    3
+
+[[page 4]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                 03   RESOURCE
+
+The reversible implementation
+Proof. For a given realization let Vit be the span of internal supports reached in state i at any
+of the first t + 1 instants, including the initial one. The Vit are nested in t, and orthogonal
+across i. For fixed (j, y), distinct input pairs occupy orthogonal spaces Vit ⊗ |xi ⊗ Ca . This
+uses fresh independent letters and the full support of the extra port. Their images lie in
+Vjt+1 ⊗ |yi ⊗ Cbjy by taking spans of the reachable images. Correlations with old outputs do
+not affect this argument. Hence
+                                                    X
+                              bjy dim Vjt+1 ≥ a              dim Vit .
+                                                 i,x: (f,g)(i,x)=(j,y)
+
+Together with the initial ranks this implies (1) inductively.
+
+Sufficiency with a single rule
+Allocate mTi slots in each sector, using initial segments of lengths mti . For each output (j, y)
+separately, list all required input triples of state slot, letter and extra port value through layer
+T − 1. Order by the first layer at which each triple appears. Once listed, a triple is never
+listed again.
+Assign the list in order to distinct output slots, using the bjy allowed port values at each
+slot before moving to the next. The prefix through layer t fits within the first mt+1
+                                                                                   j   slots by
+(1). Different output pairs have disjoint targets. This is a partial injection on a finite set
+with equally many inputs and outputs. Complete it arbitrarily to a permutation. Use a fixed
+controlled change of basis at output if the prescribed subspaces require it. The new fresh port
+at the next step is independent. Induction on elapsed contacts gives the required run.       □
+
+  The implementation is designed for the advertised horizon. It has no information about
+  which word will arrive. The unused part of a completed permutation can behave arbi-
+  trarily beyond the guarantee.
+
+What a Closed Observer Must Carry   /   Working paper                        29 December 2026     4
+
+[[page 5]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                       04   EXAMPLES
+
+The price of remaining ready
+For a read-only binary command, no extra port and d = (1, 1), write m = (u, v). The following
+are exact.
+
+                       On zero      On one       Next counts on the orbit   DT
+                       Keep         Toggle       (u, v)                     2
+                       Reset to 0   Reset to 0   (u + v, 1)                 T +2
+                       Reset to 0   Toggle       (u + v, u)                 FT +3
+                       Reset to 0   Reset to 1   (u + v, u + v)             2T +1
+
+The second line is a useful trap. The asymptotic expenditure per contact vanishes, but an
+apparatus that must also accept state 1 at launch needs a growing number of physical slots.
+It has to distinguish a recently arrived 1 from the older histories that have already collapsed
+to 0. A finite reversible trajectory cannot enter an invariant cycle irreversibly.
+The third line follows because a 0 can have come from either old state under reset, whereas
+a 1 can only have come from a 0 under toggle. With a known word and a different time-
+dependent implementation for each word, two initial trajectories can simply keep two distinct
+identities. Those controls provide a missing resource. The reversible implementation of §3
+has to respond to alternatives on the same device.
+
+How output interfaces change the cost
+Overwrite with the current input. If the outgoing letter is the input as well, the last line
+applies. If the outgoing letter is the old state, the rule is a swap. Two internal slots suffice
+forever. The same visible memory update has an entirely different resource requirement.
+
+  When an old distinction leaves through a declared record, it no longer has to occupy the
+  internal carrier. That does not establish that the record was freely reset elsewhere.
+
+What a Closed Observer Must Carry   /   Working paper                               29 December 2026   5
+
+[[page 6]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                                 05     RATE
+
+A stationary law without a source prior
+Write e = (i, x) for an edge with target o(e) = (j, y). Let P consist of probability laws ν on
+edges with equal marginal distributions of I = i and J = j. This balances visits to each state.
+Finite total dynamics always admits at least one such law. Define
+
+                       H(ν) = Hν (I, X | J, Y ) = Hν (X | I) − Hν (Y | J).                                   (2)
+
+The second identity follows from determinism and equal state marginals.
+Theorem 2. For fixed positive initial ranks and nonnegative prices,
+
+                                         log DT
+                            h = lim             = max{H(ν) + Eν cJY }.                                       (3)
+                                    T →∞    T     ν∈P
+
+The maximizing law witnesses a worst-case requirement without a postulated distribution of
+histories.
+
+Proof of the dual formula
+For real storage potentials zi , consider
+                                       h                       X                    i
+                              inf max cjy + log                           e zi − z j ,                       (4)
+                                z        j,y
+                                                          e: o(e)=(j,y)
+
+omitting empty fibers. The entropy formula for log-sum-exp, obtained by subtracting a rela-
+tive entropy, gives the inner maximum as
+
+                                    max H(ν) + Eν [cJY + zI − zJ ]
+                                     ν
+
+over all edge laws. Conditional entropy is continuous and concave. Minimax applies with the
+probability simplex compact and the other variable affine. Taking the infimum in z eliminates
+every unbalanced flow. This proves equality of (4) and the right side of (3). The proof also
+handles reducible graphs and unattained infima in (4).
+
+What a Closed Observer Must Carry    /         Working paper                             29 December 2026      6
+
+[[page 7]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                   06     RATE
+
+Why the stationary price is attainable
+Lower bound
+For any balanced law, the row inequalities in (1) and log-sum-exp imply
+
+                            Eν log mt+1
+                                    J   ≥ Eν log mtI + H(ν) + Eν cJY .
+
+The potentials cancel upon summing over contacts. Thus log DT dominates T times the
+maximum in (3), up to the initial term.
+
+Upper bound
+Let that maximum be h. For any ϵ > 0 take vi = ezi > 0 in (4) with F (v) ≤ eh+ϵ v. Choose K
+large enough that Kv ≥ d and K(eh+2ϵ −eh+ϵ ) mini vi ≥ 1. By homogeneity and monotonicity,
+
+                                           mt ≤ Ke(h+2ϵ)t v.
+
+The slack absorbs integer rounding at every step, including h = 0. Taking the limit superior
+then sending ϵ to zero proves (3).                                                        □
+
+Indefinite service
+A finite device lasts indefinitely exactly when a positive integer vector m ≥ d satisfies F (m) ≤
+m. Necessity follows by stabilization of the bounded integer iteration. Sufficiency is §3 on
+a stationary set. With equal alphabets and b ≤ a, sum the actual row inequalities over all
+j, y. Equality of total volumes forces every row tight and every bjy = a. Each logical output
+pair must have a predecessor. Equal cardinalities now imply the logical rule is a permutation.
+Conversely a logical permutation with no fresh obligation uses constant multiplicities.
+
+  The asymptotic rate and indefinite feasibility are different tests. Removing the require-
+  ment that all states be allowed at launch can remove a transient obstruction.
+
+What a Closed Observer Must Carry   /   Working paper                      29 December 2026      7
+
+[[page 8]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                           07   ACCOUNTING
+
+An entropy balance that survives quantum encoding
+Let R be retained material, O the extra outgoing port, X the fresh command and Y its
+emitted public symbol. Use a balanced witness with initial marginal νI and draw each X
+conditionally on the intended current state, independently of internal microscopic details
+given that state. No observation of an actual quantum register is required to generate this
+process. The intended state is calculated from the word.
+Write st = S(Rt | I) for the average entropy of the conditional density matrices. Exact
+readable records make the conditional input supports orthogonal for distinct (i, x). After
+a unitary, conditioned on (j, y) the joint entropy of retained and outgoing extra material is
+therefore
+                                  st + log a + H(I, X | J, Y )
+after averaging over (j, y). Subadditivity and dropping the extra conditioning on Y give
+
+                            st+1 − st ≥ H(ν) + log a − S(O | J, Y ).                          (5)
+
+The current readout basis for Y is exact and its letter sectors have rank one. All other degrees
+belong to R or O.
+
+Where slack goes
+The difference between the left and right sides is exactly I(Rt+1 : O | J, Y ) + I(Rt+1 : Y | J).
+A pure launch of a hidden buffer is a resource. For a mixed launch, T h ≤ log dim R − s0
+when the output deficits meet the prices in (3). A supply of independent fresh clean material
+reverses the sign of its input deficit in (5).
+
+  The port can be specified by an entropy bound on its conditional average. Bounds only
+  on individual microscopic branches do not suffice. Mixing pure but different states can
+  make a completely disordered output.
+
+What a Closed Observer Must Carry   /   Working paper                      29 December 2026    8
+
+[[page 9]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                          08   ACCOUNTING
+
+What a small amount of error can buy
+Keep the exact ideal labels I, X, J, Y in a mathematical ledger. Suppose one fixed decoder
+estimates I from Rt with average error at most ϵ and the public output system P of dimension
+|Y | yields Y by a fixed basis measurement with error at most η. Use these guarantees under
+the witness process at every step. No decoder is physically applied to the retained register
+during evolution.
+Write ld (e) = h2 (e) + e log(d − 1) for binary entropy h2 in nats and 0 ≤ e ≤ 1 − 1/d. Extend
+by log d beyond that threshold and set l1 = 0. Then
+
+                             st+1 − st ≥ H(ν) + log a − S(O | J, Y )
+                                                                                             (6)
+                                            − l|S| (ϵ) − l|Y | (η).
+
+Proof. Condition on the ideal pair (J, Y ). The decoder of the old sector and the untouched
+input letter recover (I, X) from the pre-unitary system within the stated old-sector error. Fano
+and data processing give a lower bound H−l|S| (ϵ) on the Holevo information of that conditional
+ensemble. The unitary preserves this information and its average component entropy st +log a.
+On output, S(P | J, Y ) ≤ l|Y | (η) by dephasing in the public basis, conditioning and Fano’s
+error-counting inequality. Apply subadditivity to the three outputs.                          □
+
+A guard against a hidden observer
+If the reader can also query a history tape, the retained space in the proof must include it. If
+an intervention projects the apparatus after every step, its outcome record and reset cannot
+be omitted. Equation (6) rules out evasion by approximately readable quantum encodings in
+the stated interface as the errors vanish.
+
+What a Closed Observer Must Carry   /   Working paper                     29 December 2026    9
+
+[[page 10]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                   09   BOUNDARIES
+
+What if the launch knows the future?
+Allow the initial retained system R0 to be correlated with the entire classical word. Keep
+the witness word distribution of §7 and all independent extra ports. Repeating the proof
+subtracts I(Rt : Xt | It ) at each step because the component entropy before the contact is
+now st − I(Rt : Xt | It ) + log a. By data processing and the Markov generation of the word
+given its ideal state,
+
+                             I(Rt : Xt | It ) ≤ I(R0 , I0 , X<t : Xt | It )
+                                               = I(R0 : Xt | I0 , X<t ).
+
+In the last equality It is a deterministic function of the prefix. Thus with exact records
+
+                     T (H + Ec) ≤ log dim R − S(R0 | I0 ) + I(R0 : X T | I0 ) .                     (7)
+                                  |         {z         } |         {z      }
+                                             initial order       advance information
+
+The sum is at most log dim R since the word is classical. A perfect prediction can replace
+initial order in this account. It cannot remove the need to represent alternatives physically if
+the same closed update must still carry every word.
+
+A stronger counting statement
+Fix the entire remaining suffix at an intermediate cut. Span all physical supports over all
+possible earlier prefixes and starts ending at state i there. To obtain the lower bound for
+a given suffix one step later, use the corresponding earlier bound separately for each suffix
+with its actual incoming letter prepended. Distinct pairs have orthogonal input sectors. This
+proves the same propagation lower bound as (1) without the floor d after launch, even for
+word-specific initial supports of rank at least di . This suffices for the exponential lower bound.
+Supplying a different external unitary at every word changes the experiment.
+
+What a Closed Observer Must Carry   /   Working paper                            29 December 2026   10
+
+[[page 11]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                           10   BOUNDARIES
+
+Time, discharge and the missing boundary
+When there is no agreed tick
+Assign a positive additive cost τe to traversing a contact. It may count local exchanges on a
+serial path. The least γ admitting positive volume potentials with arbitrarily small slack in
+                                       X
+                                              ecjy −γτe vi ≤ vj
+                                        e: o(e)=(j,y)
+
+is
+                                                    H(ν) + Eν c
+                                        γ∗ = max                .
+                                                ν∈P    Eν τ
+Apply (4) with edge-specific prices and locate the unique zero. This is an amortized inequality.
+It neither selects a physical second nor permits unnoticed timing signals. Distinguishable
+arrival times are public outputs and must be included as such.
+
+Opening a discharge port
+Add a fresh pure register of dimension K per contact, allowed to leave unrestricted. The in-
+coming multiplicity in this factor is one and the allowed outgoing multiplicity is K. Complete
+the permutation on the unused input states. Equation (1) now uses F/K, so the internal
+volume exponent is exactly
+                                          (h − log K)+ .
+The proof of §6 works with the positive part and the floor. If log K > h, a finite carrier
+suffices forever by rounding a strict positive supersolution after scaling it up. At equality use
+the exact feasibility test. A known periodic supply schedule can be incorporated by a phase
+register.
+
+Thermodynamic interpretation
+At zero Hamiltonian relative to the fully mixed state, each nat of deficit corresponds to kB Θ
+of nonequilibrium free energy at temperature Θ. An isothermal reversible reservoir model is
+additional input for a work interpretation. The volume inequality alone is a constraint on
+capacity. It supplies no bath temperature, heat current or cosmological time direction.
+
+What a Closed Observer Must Carry   /   Working paper                    29 December 2026    11
+
+[[page 12]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                             11   COMPOSITION
+
+What the machine must manufacture
+At visible event (j, y) ask for a fresh probe with local squared trace-distance sensitivity at least
+the quadratic form Qjy   0, where Qjy 1 = 0. There are n initially unconnected comparison
+                                                                P
+ports. Choose weights wab ≥ 0 over all possible pairs, with        wab = W > 0. Define
+                          X
+                   Lw =        wab (ea − eb )(ea − eb )⊤ ,  Cw (Q) = 12 Tr L+
+                                                                            w Q.
+                          a<b
+
+Set Cw = +∞ unless ran Q ⊆ ran Lw . The task is a small-displacement requirement in the
+limiting experiment. The norm of physical parameter changes is fixed by the test.
+
+What is imported from the preceding paper
+Under the quadratic weak-exposure assumptions in Which Distinctions Survive, §§2–12, the
+minimum scaled entropy deficit is Cw (Q). For example assign the fraction wab /W of many
+                              √
+independent spins to the phase W (ta − tb )hN Z. Then the normalized covariance is Lw , with
+Λ = 1/(N h2N ) → ∞ and N hN → ∞.
+
+Why a rank condition is achievable
+For every fixed Q of finite price there are probe subspaces of rank
+
+                                        aN exp[−Λ(Cw (Q) + o(1))]
+
+on which every density matrix attains the requested limiting geometry. To see it diagonalize
+                  P                                1/2 P √
+                     c i ui u ⊤
+  +1/2   +1/2
+Lw QLw =                      i . Use frequencies Lw       ci ui si with independent fair signs. Each
+          P                                             i
+has price     ci /2. Match equally sized orthogonal bands and take the same coherent sign
+superposition in each copy. Exposure acts on that subspace as the desired pure orbit tensored
+with the copy label up to uniform vanishing norm error by §§6–7 of the preceding paper.
+Reading the active factor ignores that label, including coherences between copies.
+
+What a Closed Observer Must Carry   /    Working paper                       29 December 2026     12
+
+[[page 13]]
+DISTINCTIONS    /    CLOSED OBSERVERS                                                               12   SYNTHESIS
+
+The joint constraint
+Run k copies of the logical rule in parallel, on a single common carrier with a single shared
+comparison network. One outgoing instrument is required per batch. If the public events are
+                                                                        P
+(jl , yl ) its required squared sensitivity is the average Qbatch = k −1 l Qjl yl . Use weak material
+with scale Λ = k. The requirement concerns one pooled instrument.
+Theorem 3. For fixed w, in the order of limits T → ∞ followed by k → ∞, the optimal
+asymptotic log carrier dimension per elementary use is
+                                                                      X
+                    h(w) = max H(ν) + 12 Tr L+
+                                             w Qν ,         Qν =            νix Qf (i,x),g(i,x) .              (8)
+                           ν∈P
+                                                                      i,x
+
+Assume the demanded subspaces are accessible. The protocol has exact classical labels, a fresh
+independent maximally mixed instrument port at each contact, unrestricted unitary synthesis
+and no later access to issued instruments. A declared event must supply its geometry on every
+reachable conditional mixture. Uniform limiting performance on compact sets is understood
+in the sense specified in §13.
+
+The consequence after optimizing the network
+Let Dν Dν⊤ = Qν and write Dν,i for its rows. Then
+                                                                                       !2 
+                                                 1                    X
+                     inf h(w) = max H(ν) +               max               Dν,i · Ui      .                  (9)
+                     w           ν∈P            2W      ∥Ui −Uj ∥≤1
+                                                                      i
+
+Here the inner indices are comparison ports. The design and the state machine can have
+different cardinalities. Equations (8)–(9) relate discarded history, available contact strength
+and manufactured sensitivity in one optimization. The maximization occurs after adding the
+two demands.
+
+What a Closed Observer Must Carry   /   Working paper                                    29 December 2026       13
+
+[[page 14]]
+DISTINCTIONS       /   CLOSED OBSERVERS                                                           13      SYNTHESIS
+
+Why the two costs really add
+Uniformity and interpretation
+Fix a connected design, or one passing the range tests for every event. The service require-
+ment applies along any sequence of reachable output mixtures conditional on public events,
+including mixtures over contact times with the same public label. For any subsequence on
+which the demandedp matrices converge to Q, every resulting limiting family must have local
+distances at least t⊤ Qt to first order along t from the null. Equivalently impose that lower
+first-order bound on the limiting distance functions. The comparison theorem gives compact
+subsequences at bounded scaled cost. Derivatives are taken after passing to the limit.
+Proof. For achievability, the band construction of §11 has uniform o(k) excess log cost for the
+compact family of average demands. One explicit diagonal argument rounds coefficients in
+convex combinations to a finite mesh with vanishing error, first constructing all subspaces for
+a fixed mesh and then refining slowly. The subspaces for different public events may overlap.
+Use (1) with these outgoing ranks. For any balanced distribution of batch edges,
+                                                       X
+                           H(I k , X k | J k , Y k ) ≤   H(Il , Xl | Jl , Yl ).
+                                                            l
+                                                                             P
+Each marginal is balanced. The linear rank prices add up to                      l Cw (Qjl yl ) + o(k).   Theorem
+2 bounds the achievable rate above by kh(w) + o(k).
+For necessity take k independent copies of a maximizing stationary witness. Their conditional
+ambiguities add exactly. Applied to the joint system, (5) charges the actual port entropy
+deficit as well. If any conditional averaged output had a deficit smaller than kCw (Qbatch )
+by a fixed fraction of k along a subsequence, compactness of the demands and the prior
+sensing converse would contradict the service condition. Thus the lower bound is uniform to
+o(k). Sum over contacts. The argument bounds a limit inferior for arbitrary schemes and a
+matching limit superior for the constructed family.                                        □
+The sharp resource is log dimension with a suitably prepared launch. Pricing only deficit while granting free, arbi-
+trarily large pure scratch is a different task. For preparations of higher entropy use (5).
+
+What a Closed Observer Must Carry      /   Working paper                                29 December 2026         14
+
+[[page 15]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                               14   GEOMETRY
+
+How the contacts are chosen
+Write DD⊤ = Q with D centered in its rows and of full column rank when possible. Define
+                                                                                     P
+H(D) by the following equal quantities, where a vector flow Fij = −Fji has divergence j Fij :
+                                              X                             X
+                         H(D) = min                 kFij k =         max        Di · Ui .                      (10)
+                                    divF =D                    diam(U )≤1
+                                              i<j                           i
+
+Finite-dimensional norm duality gives the second formula by pairing a flow with Ui − Uj . Fix
+the mean of U to remove translation. Both optima are attained.
+
+Derivation of (9)
+Thomson’s least-energy identity gives
+                                                              X kFij k2
+                                    Tr L+
+                                        w Q = min                           .
+                                                    divF =D
+                                                               i<j
+                                                                      wij
+
+                                                                                         w D)i −
+Zero weight requires zero flow. For the proof subtract the feasible gradient flow wij [(L+
+  +
+(Lw D)j ] and expand. The cross term is zero by divergence. Optimizing weights gives we =
+          P
+W kFe k/ kF k by Cauchy–Schwarz for nonzero demand. Thus minw Cw (Q) = H(D)2 /(2W ).
+For positive weights, the price is affine in Q and convex in w, as follows by completing the
+square in supV [2 Tr D⊤ V −Tr V ⊤ Lw V ]. Minimax exchanges the infimum over strictly positive
+weights with the maximum over compact balanced laws. For a finite-price boundary design
+mix in fraction ϵ of uniform complete weights. Prices increase by at most a factor 1/(1 − ϵ) by
+the same supremum formula. Hence the infimum is unchanged. This proves (9) and specifies
+its meaning even if the optimal sparse limit drops a transient direction.
+
+  An optimal flow lives only on unit-distance pairs in a maximizing U . Equality in the
+  duality estimate forces Fij = kFij k(Ui − Uj ) wherever the flow is nonzero.
+
+What a Closed Observer Must Carry   /   Working paper                                       29 December 2026     15
+
+[[page 16]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                    15   GEOMETRY
+
+When the dynamics removes a contact
+Use the reset-or-toggle machine of §4. Put p = P(J = 1). The price is c0 in state 0 and c1
+in state 1, independent of the returned command. In (4) the zero row chooses reset since
+it includes both predecessor states. The one row chooses toggle. The maximizing balanced
+reverse flow has
+                       0 ≤ p ≤ 21 ,   Hmax (p) = (1 − p)h2 (p/(1 − p)) .
+Indeed probability p must move from 0 to 1 and p must return. Conditional on J = 0,
+hiding both possible predecessors under reset maximizes entropy, while J = 1 has only one
+predecessor. The spectral price is consequently
+                                                                   p∗
+                    h = log r,        r2 = ec0 r + ec0 +c1 ,            = 1 − ec0 /r.               (11)
+                                                                 1 − p∗
+This also follows by matching both rows at a positive eigenvector.
+
+Three possible comparison sites
+                                                                 √                     √
+Set W = 1. The demands are uu⊤ and A2 vv ⊤ , with u = (1, −1, 0)/ 2 and v = (1, 1, −2)/ 6.
+By symmetry and convexity an optimal design has w12 = s, w13 = w23 = (1 − s)/2. The two
+Laplacian eigenvalues give
+
+                                           1                     A2
+                                    c0 =        ,        c1 =          .
+                                         1 + 3s               3(1 − s)
+
+For A > 0 the objective is strictly convex in s by (8) and these prices. Differentiate at s = 0.
+That contact disappears exactly when p∗ /(1 − p∗ ) ≥ 9/A2 there. Thus the threshold is the
+unique A > 3 satisfying
+                               exp(A2 /3 − 1) = 9A2 /(A2 − 9)2 .                            (12)
+The two sides increase and decrease respectively. The input probabilities have never been
+postulated.
+
+What a Closed Observer Must Carry    /   Working paper                           29 December 2026     16
+
+[[page 17]]
+DISTINCTIONS       /   CLOSED OBSERVERS                                                                16   GEOMETRY
+
+A change in the service changes the network
+                Share of contact strength                                          Nats per use
+ 1.0                                                            5
+                                       Contact 1 2                      Erased history
+                                       Each other contact               Manufactured probe
+ 0.8                                                            4
+
+ 0.6                                                            3
+
+ 0.4                                                            2
+
+ 0.2                                                            1
+
+ 0.0                                                            0
+       0       1           2          3         4           5       0     1         2          3            4     5
+                       Required amplitude A                                     Required amplitude A
+
+Left, the two remaining contacts split the unit budget after the direct contact disappears. Right, the cost of erased
+history and the instrument cost under the same maximizing witness. Their separate worst cases generally over-
+charge.
+
+A reproducible threshold
+Equation (12) has opposite signs at 3.387464972680 and 3.387464972700 after subtracting its
+right side, checked by real ball arithmetic. The threshold is specific to this choice of parameter
+units and total conductance. The threshold is computed for the symmetric design. In fact
+this optimum is unique. The maximizing flow at that design has 0 < p∗ < 1/2. Its average
+demand is positive definite on the centered plane. For that fixed flow Tr L−1 Q is strictly
+convex there as a function of the positive definite centered L. To see this differentiate twice
+along B = B ⊤ 6= 0 to obtain 2 Tr[(L−1/2 QL−1/2 )(L−1/2 BL−1/2 )2 ] > 0, with the trace taken
+over the entire product. Symmetrization and the derivative in §15 minimize that witness’s
+price at the displayed weights, including the one-sided derivative at zero. No other design can
+attain its value.
+
+  The machine’s state updates have not changed. The service expected on one branch has
+  changed. A direct link becomes unnecessary at a definite point even though the ability
+  to compare sites 1 and 2 survives through site 3.
+
+What a Closed Observer Must Carry        /    Working paper                                  29 December 2026     17
+
+[[page 18]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                   17   FORMATION
+
+Can the contacts form without a solver?
+For a fixed nonzero load D, give each port a local variable Ui and each possible pair a positive
+initial strength. Let gij (U ) = (kUi − Uj k2 − 1)/2. For any positive constants αi , βe use
+                                    X
+                     U̇i = αi Di −      wij (Ui − Uj ) ,    ẇe = βe we ge (U ).             (13)
+                                          j
+
+These are local coupled equations on the set of possible contacts. No matching of local
+relaxation rates is needed. Zero initial strength cannot grow.
+Theorem 4. If there is a connected optimal support in (10), this dynamics converges to an
+optimal pair with total strength H(D). A fixed rescaling then gives the desired budget W .
+Proof. Choose a dual optimizer U∗ and a connected optimal flow. Put w∗e = kF∗e k. Thus
+                                                                           P
+Lw∗ U∗ = D, g∗ ≤ 0, w∗ g∗ = 0 edgewise. Translate U∗ to match the conserved i Ui /αi . With
+the continuous convention for w∗ = 0, put
+                          X kUi − U∗i k2          X we − w∗e + w∗e log(w∗e /we )
+                    V =                       +                                    .
+                           i
+                                    2αi               e
+                                                                 βe
+
+Direct differentiation, writing ∆e U = Ui − Uj , gives
+                         X                    X
+                    V̇ =     we ge (U∗ ) − 12   (we + w∗e )k∆e (U − U∗ )k2 ≤ 0.
+                           e                      e
+
+Sublevels bound the orbit and keep every positive comparator edge away from zero. Every
+limit trajectory has constant V . Connectivity and the conserved mean force U = U∗ there.
+Only tight edges survive and invariance requires Lw U∗ = D. These are the optimality condi-
+tions. Reuse a cluster pair as comparator. Along its convergent subsequence the new V tends
+to zero, hence it tends to zero along the full trajectory. This proves convergence.      □
+
+What a Closed Observer Must Carry   /   Working paper                        29 December 2026      18
+
+[[page 19]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                           18   FORMATION
+
+What must supply the load?
+Equation (13) is dissipative. A finite closed permutation cannot exhibit genuine attraction
+to a proper subset from outside that subset. One can approximate relaxation for a finite
+duration, use an open sink, or speak of convergence after a coarse observation. Exact finite
+rules implementing such an update are themselves subject to (1). The continuous model
+presupposes variables, interactions and a maintained load. It need not respect a hard total
+conductance during its transient.
+
+Two feedback laws with opposite conclusions
+For a nonzero demand Q with Q1 = 0 one has
+                                                             p 2
+                                        Tr L+ Q Tr L ≥ (Tr    Q) .
+                                               √
+This is matrix Cauchy–Schwarz on L1/2 and L+1/2 Q, assuming the range condition. Equality
+                          √
+requires L proportional to Q. When Q is a graph Laplacian its positive square root is also
+a Laplacian, by                         Z ∞
+                           p        1
+                             Q= √           (I − e−tQ ) t−3/2 dt.
+                                  2 π 0
+The identity follows by scalar integration and spectral calculus. The exponential is stochastic
+by uniformization. Its entries within each connected component are positive for t > 0.
+If the next service simply measures today’s weighted comparisons, set Q = Lt . Repeated
+                                    −r
+optimal redesign then has Lr ∝ L20 at fixed trace. Within a connected population the limit
+is the complete equal-weight graph. If instead the service is the squared norm of the net
+currents, Q = L2t , every present geometry is already optimal.
+
+  Persistence by itself permits both loss of spatial structure and retention of arbitrary
+  structure. A theory of endogenous locality must account for which loads recur. Equation
+  (13) solves a fixed-load problem. It does not solve arbitrary time-varying demand by
+  itself.
+
+What a Closed Observer Must Carry   /    Working paper                  29 December 2026    19
+
+[[page 20]]
+DISTINCTIONS      /   CLOSED OBSERVERS                                                            19   RANK
+
+A sharp change at three
+Call the rank of Q the number of independent demand directions. Take D with exactly that
+many columns. Identify equal dual positions Ui , keep a single edge per used pair of positions,
+and delete isolated positions. This is the resolved graph. It describes contacts in (10), not
+distances in an independently given space.
+          Two · odd cycle                      Three · wheel
+                                                                                  Four · bipartite
+
+Optimal examples at ranks two, three and four. The wheel and bipartite network are drawn schematically. In the
+dual geometry every active edge has length one.
+
+Theorem 5. Among fixed positive ranks, three is the unique one with both of the following
+properties for the design problem of §14.
+
+   1. For arbitrarily many resolved locations there are exact optima whose resolved simple
+      graph remains connected after deletion of any two edges.
+
+   2. Every exact optimum on n resolved locations has O(n) resolved edges, with the bound
+      independent of the demand.
+
+This tests connectivity after failure. It makes no assertion about retaining the original price
+or sensitivity after a failure. It concerns nonzero loads and exact optima, with no surplus
+unused weight.
+
+Why resolution matters
+If duplicate positions are counted as separate ports, even a scalar demand can have arbitrarily
+many physical contacts between two groups. If a minimizing witness of (9) is used, take a
+maximizing ν with nonzero Qν and an attained design of the same value. That design also
+minimizes the price for this ν, so the diameter argument applies to its demand. A witness
+imposing no load gives no geometric rigidity.
+
+What a Closed Observer Must Carry    /   Working paper                              29 December 2026       20
+
+[[page 21]]
+DISTINCTIONS     /   CLOSED OBSERVERS                                                        20   RANK
+
+Why three is a threshold
+Proof. In one dimension there are at most two nonisolated positions. In two dimensions each
+endpoint of a diameter is extreme, since it is on the boundary of a strictly convex unit disk
+containing all positions. Two disjoint diameter edges must cross. Otherwise the sum of the
+diagonals of their convex quadrilateral is strictly larger than two by the triangle inequality.
+Every cycle is odd. In a cycle a, b, c, . . . , d, a of length m ≥ 4, edges bc, da cross, so c, d lie on
+the same side of ab. The m − 3 steps from c to d all cross ab, making that number even. Two
+disjoint cycles are impossible since an edge outside an odd cycle cannot cross all its edges.
+Two cycles meeting in only one vertex likewise leave an edge disjoint from the other cycle.
+Two cycles sharing more vertices yield three internally disjoint paths between two vertices
+and hence an even cycle. Thus there are at most n edges. A connected graph surviving two
+deletions needs minimum degree at least three.
+In three dimensions the classical diameter theorem of Grünbaum, Heppes and Straszewicz
+bounds the count by 2n − 2 for n ≥ 4. For attainment take a regular odd m-gon with longest
+                                                                       √
+chord one, circumradius R = (2 cos(π/2m))−1 , and an apex at height 1 − R2 over its center.
+The longest chords form one cycle since (m−1)/2 is coprime to m. All spokes have length one.
+The wheel survives any two edge failures. With L0 its unweighted Laplacian, set D = L0 U .
+Unit gradient flows on these edges are primal optimal by (10). The demand has rank three.
+At each rim site the two incident rim directions and the spoke are independent, so the positive
+strengths are unique.
+
+Stability of the example
+For the wheel the tight constraint gradients are independent by that same rim argument. On
+centered coordinates the Lagrange Hessian L0 ⊗I3 is positive definite. The bordered derivative
+is invertible by the Schur complement. Strict slack on all other pairs and positivity persist by
+the implicit function theorem. The same optimal support thus survives small centered load
+perturbations.
+
+What a Closed Observer Must Carry   /   Working paper                          29 December 2026      21
+
+[[page 22]]
+DISTINCTIONS       /   CLOSED OBSERVERS                                                        20A    FORMATION
+
+Do the local equations find the wheel?
+Take the seven-point rim and an apex from §20, and use their fixed centered three-component
+load D. Make all 28 pairs available. The update sees the load at its own site, the present
+local values and the coupling strengths. There is no list of wheel edges in its right hand side.
+           All 28 possible contact strengths                                  Lyapunov function
+ 1.2                                                          100
+ 1.0
+                                                          10 3
+ 0.8
+ 0.6                                                      10 6
+ 0.4                                                      10 9
+ 0.2                                                     10 12
+ 0.0
+           10 1        100        101         102                    10 1        100        101        102
+                        Relaxation time                                           Relaxation time
+
+Left, the 14 rim and spoke strengths in teal and the other 14 in rust. Right, the Lyapunov function, displayed with a
+numerical floor of 10−14 . Both horizontal axes are logarithmic. The integration uses continuous relaxation time in
+arbitrary units.
+
+Replay
+Initialize the three-component site variables independently from a centered Gaussian of s-
+tandard deviation 0.4. Draw initial strengths between 0.15 and 1.2, site rates between 0.7
+and 1.3, and edge rates between 0.6 and 1.4. Integrate (13) in log strengths. The archived
+realization has maximum absolute weight error below 10−10 at time 950. The monotonicity
+check allows small integration and rounding errors. This is a consistency check on a finite
+instance, separate from the proof.
+
+What was supplied
+The input loads are constructed from the desired solution. This example tests whether local
+relaxation finds the specified optimum from unrelated initial weights. It gives no explanation
+of why nature would generate those loads. The wheel’s open neighborhood result shows that
+the mechanism tolerates small errors in specifying them.
+
+  There are two different uses of geometry here. A joint task determines the preferred
+  network of comparisons. A physical fabric capable of trying those comparisons has still
+  been supplied.
+
+What a Closed Observer Must Carry         /   Working paper                              29 December 2026         22
+
+[[page 23]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                 21    RANK
+
+Why a fourth direction changes the problem
+                                                                      √
+In R4 put distinct points on two short arcs of circles of radius 1/ 2 centered at zero in
+perpendicular planes. Within each arc all distances are less than one. Every cross distance is
+one. Activate every cross pair and put D = L0 U as before. For at least three points on each
+arc the affine span is four-dimensional. The resulting complete bipartite graph is optimal,
+with quadratically many edges when the two group sizes are comparable.
+                                              √
+For each extra dimension append a point ej / 2 on its own axis and use all new unit edges.
+The rank rises by one per axis. This proves the failure of the linear bound in every fixed
+higher rank and completes Theorem 5.                                                        □
+
+Why this is a conditional dimension test
+The question asks whether every optimum is sparse. For every fixed rank k, a sparse optimum
+always exists. Indeed a dual solution gives D in the positive cone of the tight edge gradients.
+Repeatedly remove a positive coefficient along a dependence until at most nk generators
+remain. The resulting flow still attains the same dual value. Sparsity of one observed design
+would be inadequate evidence for a rank bound.
+
+Connecting to a two-answer memory
+The Lean branch’s Selected theorems and their Lean proofs distinguishes the dimension of
+normalized memory states from that of space. In the Bloch description of a three-direction
+                                                                P                       P
+memory, write a measurement as pi (b) = ai + Di · b. Then          Di = 0, ai ≥ kDi k,    ai =
+1. Conversely scale any nonzero centered three-column load by a sufficiently small positive
+constant and take ai = 1/n. The effects ai I + Di · σ for the scaled rows are positive and sum
+to I.
+An unknown payoff change ti at each outcome induces a change D⊤ t in the linear part of the
+expected payoff. Preserving its norm gives precisely Q = DD⊤ . This is a concrete operational
+task. The existence of that payoff service and the ability to implement such a measurement
+are additional choices.
+
+What a Closed Observer Must Carry   /   Working paper                   29 December 2026     23
+
+[[page 24]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                         22   OBSTRUCTION
+
+A three-direction task cannot carry a cubic bulk
+There is a stronger conclusion than edge counting. An exact optimum of resolved
+rank at most three faces a topological obstruction to three-dimensional local traffic.
+Swanepoel’s projective-plane embedding of three-dimensional diameter graphs applies to every
+subgraph, including our resolved supports. Hence a 4 × 4 × 4 cubic grid cannot even be a
+minor. It is bipartite with 64 vertices and 144 edges, exceeding the projective-plane triangle-
+free bound 2n − 2 = 126 from Euler’s inequality. Embeddability on a given surface is minor-
+closed.
+Theorem 6. Place the m3 vertices of a cube grid injectively at resolved ports of such a
+network with N vertices. Route each nearest-neighbor grid demand by a path. Some resolved
+                                          √
+vertex must participate in at least Ω(m2 / N ) paths, counting endpoints. For N = O(m3 )
+          √
+this is Ω( m).
+Proof. Projective-plane graphs exclude a K7 minor by Euler’s edge bound. The weighted
+                                                            √
+separator theorem of Alon, Seymour and Thomas gives O( N ) vertices whose removal splits
+the grid-port weight into two sides of at most 2m3 /3 each. If the separator already contains
+a fixed positive fraction of grid ports, the stated bound is immediate. Otherwise take one
+side containing between m3 /6 and 2m3 /3 grid vertices. At least cm2 grid edges leave this
+set. One elementary proof routes every ordered pair of grid vertices along the three axes in
+fixed order. There are Ω(m6 ) ordered pairs across the cut, and each grid edge carries at most
+2m4 such paths by counting free endpoint coordinates. Every network route of a leaving edge
+must meet the separator. Divide by its size.                                                □
+
+  The theorem is about routing on the active resolved contacts. It is silent on unused
+  interactions, unresolved multiplicity, long-range buses and near-optimal excess contacts.
+  Calling the three task coordinates physical space would fail this test.
+
+What a Closed Observer Must Carry   /   Working paper                   29 December 2026    24
+
+[[page 25]]
+DISTINCTIONS       /   CLOSED OBSERVERS                                                       23    CONSTRUCTION
+
+Four directions can force a cubic grid
+Theorem 7. For each m ≥ 2 there is a centered rank-four demand on m3 unconnected ports
+with an extreme optimal allocation supported exactly on the open cubic grid. With three
+relay sites per edge, any sufficiently large connected simple graph can be forced as a unique
+subdivided optimum.
+             Two perpendicular planes, shown apart                            Optimal cubic network, 64 ports
+
+                Plane 1                     Plane 2
+
+The two arcs on the left are in orthogonal planes. All cross pairs are eligible. The construction uses only grid edges.
+
+Proof. Split the grid by parity. Place each parity on a separate arc of §21, using distinct
+angles. Let L0 be the ordinary unit grid Laplacian, D = L0 U and M the number of grid
+edges. The rank is four by connectedness and the affine spans of the arcs. Take the unit
+gradient on grid edges and zero elsewhere. It attains (10) with H = M .
+For any optimal flow the dual equality forces every used edge to cross the partition and its
+vector to be a nonnegative multiple of the unit difference. Put these coefficients in a matrix
+B indexed by the two parities. Could non-grid coefficients be positive? Tightness of the
+cross pairs alone leaves that possibility open. Independence on a chosen support suffices for
+extremality. For uniqueness we give a stronger construction with relay sites.
+
+What a Closed Observer Must Carry       /    Working paper                                 29 December 2026         25
+
+[[page 26]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                         24   CONSTRUCTION
+
+Force any connected graph with three relays per edge
+An extreme point for the direct grid
+Any decomposition of the grid allocation into a nontrivial convex combination of optimal
+allocations must use only its edges, by nonnegativity. At each grid site, three or fewer cross
+directions from that site to distinct opposite sites are linearly independent. The component
+in its own plane forces coefficients of any dependence to sum to zero. Three distinct points on
+the opposite circle are affinely independent. In lexicographic order each vertex has at most
+three later neighbors. Successive elimination shows that two solutions supported on these
+edges agree everywhere. This proves extremality. It does not exclude a different optimum
+using extra pairs.
+
+A unique optimum
+Let a connected simple graph have n vertices and m ≥ 2 edges. Replace each edge e = ij by
+
+                                        i − be − ae − b′e − j.
+
+Put all original sites and the ae at distinct positions of the first arc. Put the be , b′e on the
+second arc, arranging each pair consecutively. Use D = L0 U for this subdivided unit network
+as in §23. There are n + 3m ports and 4m active edges. Rank is four and H = 4m.
+For any optimum, the component of Di in its own plane fixes the total incident coefficient
+at each site. The other component fixes the weighted mean of opposite positions. At ae the
+target mean is the midpoint of the designated consecutive pair. That chord is an exposed
+face of the convex hull. No other positions can have positive weight. The two coefficients
+are uniquely one each. Subtract all those edges. Now every site on the second arc must
+realize a single extremal point of the first arc with total coefficient one. This forces exactly
+its remaining designated edge. Hence the flow and the allocated strengths are unique.        □
+
+  Four is the least rank allowing every connected graph of this size as a subdivision of a
+  unique resolved optimum with bounded dilation. The lower bound follows from §22. The
+  prescribed demand encodes the target. This is an expressivity result, with no selection of
+  a preferred graph.
+
+What a Closed Observer Must Carry   /   Working paper                     29 December 2026    26
+
+[[page 27]]
+DISTINCTIONS      /   CLOSED OBSERVERS                                                     25   COMPOSITION
+
+Two three-direction services can cross the threshold
+For either construction set Q = DD⊤ , and let L∗ be the optimal Laplacian at strength W .
+Rotate the four columns of D so that the four diagonal entries of D⊤ L+
+                                                                      ∗ D agree. Diagonalize
+first and then multiply by an orthogonal 4 × 4 Hadamard matrix with entries ±1/2. This
+preserves Q. Denote the new columns by di . Put
+
+                                          Q± = Q ± (d1 d⊤       ⊤
+                                                        1 − d2 d2 ).
+
+Both demands have rank three. Their average is Q and their prices agree at L∗ . At every
+other design their larger price is at least the price of the average. Thus the robust optimum
+is exactly that of Q, including uniqueness for the relay construction.
+
+A single physical service combining all three effects
+Append an independent choice of sign to the reset-or-toggle command and return that sign
+unchanged. Require the issued instrument to test Q+ or Q− according to that sign. Section
+12 gives exactly
+                                                √
+                                            1 + 5 (4m)2
+                             inf h(w) = log        +                                 (14)
+                              w                2       2W
+for the relay version. Indeed conditioning on the sign can only reduce ambiguity compared
+with marginalizing it. A fixed most expensive sign and the Fibonacci witness attain the sum
+for every design. If the loads are all rescaled by δ to realize measurement effects as in §21,
+multiply only the second term by δ 2 .
+The two tasks may be implemented with different measurement frames for a three-direction
+memory. If all demands instead share one fixed three-dimensional column space, then every
+Qν has rank at most three. The obstruction survives averaging. Changing a basis within one
+column space cannot supply the missing direction.
+There is no Lorentzian sign in this derivation. The fourth coordinate counts an additional independent pattern of
+response across ports. It has no assigned temporal meaning.
+
+What a Closed Observer Must Carry     /    Working paper                              29 December 2026        27
+
+[[page 28]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                            26   FORMATION
+
+What survives a small loss of efficiency?
+Let U maximize (10) and let H = H(D) > 0. For any finite-price design set
+                                           1 X
+                                    δw =       we (1 − k∆e U k2 ).
+                                           W e
+
+Pair U with the electrical flow for that design. Weighted Cauchy–Schwarz gives
+                                                X
+                                H 2 ≤ Tr L+ wQ     we k∆e U k2 .
+                                                        e
+
+Hence Cw (Q) ≤ (1 + ϵ)H 2 /(2W ) implies
+
+                                            δw ≤ ϵ/(1 + ϵ).                                  (15)
+
+If the squared-distance slack of all nontight edges is at least γ > 0, they carry at most the
+fraction ϵ/[(1 + ϵ)γ] of total conductance. The slack need not stay positive uniformly with
+system size.
+
+A precise limit of the obstruction
+Mix an optimal design with an arbitrary thin connected network of mass fraction δ > 0.
+The price grows by at most the factor (1 − δ)−1 . Thus exact support topology can change
+drastically for arbitrarily small extra cost. For the cross-circle designs even zero slack leaves
+many possible pairs. The uniqueness proof in §24 uses the balance constraints beyond the
+diameter condition.
+
+Returning to the formation dynamics
+Both the direct grid and the unique relay constructions have connected optimal flows. Theo-
+rem 4 applies from arbitrary positive starting conductances for their fixed combined load. In
+the relay case it selects the unique designed weights up to the stated scale. Rate constants
+can vary by contact. A common reference for the vectors, possible encounters on all pairs
+and a mechanism sustaining the load remain physical inputs.
+
+  A bulk interpretation requires a minimum traffic or a resolution rule. Merely drawing
+  every nonzero connection would defeat any robust inference about dimension.
+
+What a Closed Observer Must Carry   /   Working paper                     29 December 2026     28
+
+[[page 29]]
+DISTINCTIONS      /   CLOSED OBSERVERS                                                       27   PREPARATION
+
+The controller can start at an unknown phase
+The earlier construction paid about log N nats to place a moving program at a known
+anchor. That part of the bill can be reduced to a constant.
+Suppose a cyclic controller has P instruction addresses. It advances its address modulo P
+at each contact and has three modes, waiting, running and ready. At address zero, before
+acting, advance the mode cyclically. Execute the indexed operation only if the resulting mode
+is running. The operation does not modify the controller. Each tick is invertible for reversible
+gates. A designated noisy contact is accounted for separately.
+Start in waiting with the address fully uniform. In 2P contacts every initial address crosses
+zero twice. The entire interval between crossings runs the scheduled operations once in order.
+The address returns to its starting value and the mode is ready for all starts. Adding further
+idle modes gives a longer output window. The initial deficit is log 3 and does not depend on
+P . The mechanism supplies no indication of a unique shared instantaneous firing time.
+
+A distributed launch
+On M packet sites use H instruction labels per mode and an alphabet of size D > 3H per
+site. Condition uniform programs on exactly one waiting label, with every other site inert.
+Both the site and the instruction are unknown. The cost is
+
+                    MH              M −1
+            − log       (1 − 3H/D)         −→ 1 + log 3 (D = 3HM, M → ∞).             (16)
+                     D
+
+The offset is uniform on a cycle of M H positions. A packet advances each contact, and its
+instruction advances on crossing the anchor. The corresponding operation fires at its assigned
+location on that lap in running mode. The first active lap begins at the anchor. Controlled
+gates and the shift are permutations or unitaries even on illegal words by a fixed local coloring
+of conflicting gates. The legal sector has just one active packet.
+A random equilibrium draw supplies such a legal controller with probability tending to 1/(3e). Conditioning, iden-
+tifying a successful draw and constructing the program hardware are distinct resources. The rule still supplies a
+directed update and an anchor.
+
+What a Closed Observer Must Carry      /   Working paper                               29 December 2026        29
+
+[[page 30]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                      28     PREPARATION
+
+Can we build the durable detector?
+Use the scalar experiment of Which Distinctions Survive, §§34–41. The signal is identity
+           P                 √
+or exp(−ih N i=1 Zi ), with h N → 0, N h → ∞ and Λ = 1/(N h ). Independent centered
+                                                                  2
+
+Gaussian phase fluctuations of variance v act on data during the designated hold. A matrix
+element between strings at Hamming distance d acquires factor e−2vd .
+Theorem 8. For 0 < a ≤ π/2 the previous optimal price (a2 /2 + o(1))Λ and limiting trace
+distance sin a are attainable throughout
+
+                                        v = o(min(N −1/2 , Λ−1 )).                                          (17)
+
+One can use a one-dimensional reversible gate schedule with polynomially many auxiliary
+bits, exp(o(N )) operations and one output qubit. A static serial version can run under fixed
+local updates with O(1) additional program deficit. The fixed update can depend on N . The
+asymptotic threshold converse is inherited from the preceding paper for passive storage. Inert
+auxiliaries included in its entropy accounting just multiply the magnetization band dimensions
+by their dimension. The dephasing estimate uses the same data signs tensored by identities.
+
+A choice of scales
+Write x   y for x/y → 0. Choose g, q so
+                                                             √                   √
+      max(1, (v/h)2 )   g   min(Λ, N/Λ),           1 q           g,   q(v/h)         g,        q 2 g   Λ.
+
+The interval for integer g is nonempty by (17). Then increase q slowly. Let A = a/h,
+        √                                           √
+α = q/ g, ϵ = q −1/4 , b the nearest integer to A/(q g), j the nearest integer of parity
+              √                                       √                        √
+g to (1 + 4ϵ)q g, and µ = bj. We have j < g, b   N , gb = o(N ), ϵA   N and
+µ = (1 + 4ϵ + o(ϵ))A by these inequalities.
+
+What a Closed Observer Must Carry   /   Working paper                            29 December 2026             30
+
+[[page 31]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                           29   PREPARATION
+
+Pack the phase into disordered matter
+Start with independent classical signs y of mean µ/N , a root qubit in |+i, g clean controls
+and a clean flag. The deficit of the signs is N I(µ/N ) where I(z) = [(1 + z) log(1 + z) + (1 −
+z) log(1 − z)]/2. This is (a2 /2 + o(1))Λ. Clean extras cost O(g + 1) = o(Λ). The borrowed
+work registers and sampling registers start maximally mixed.
+Apply root-dependent real rotations preparing
+                              √         p         p
+           (|0iu⊗g + |1iw⊗g )/ 2, u = ( (1 + α)/2, (1 − α)/2)⊤ ,            w = Xu.
+                                       P
+Here X swaps the entries. Let M (y) =     yi . With probability 1 − o(1) we have |M (y) − µ| ≤
+                                                             P        √       √
+ϵA. On either branch the control signs s typically satisfy || si | − q g| ≤ ϵq g. Chebyshev
+gives the two failure bounds N/(ϵA)2 and 1/(ϵq)2 .
+
+Pick groups without a stored packing table
+Choose fixed signs l of length g with sum j. For each data string y use a uniformly random
+ranking key per site of length d4 log2 N e bits. Generate each bit as a separate affine function of
+the binary encoding of y, with independent uniform coefficients in unmodified mixed registers.
+For distinct strings the two arrays are independent since the two augmented vectors (1, y) are
+independent over F2 . The seed takes O(N 2 log N ) bits.
+Reject magnetizations outside the window and ties in the keys, the latter of probability
+O(N −2 ). Rank each sign class separately. Allocate successive groups of b positions to labels
+of the same initial sign li . There is room since gb = o(N ) and both classes have order N
+sites. Form Fs (y) by setting group i to si . The groups depend on material and seed but are
+identical for all s.
+
+What a Closed Observer Must Carry   /   Working paper                     29 December 2026     31
+
+[[page 32]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                          30   PREPARATION
+
+The inverse can recover the starting material
+For fixed s, an admissible y with magnetization m maps into the shell
+                                                  X
+                                   m′ = m − µ + b    si .
+                                                        i
+
+For typical s one has m ≥ (1 + 3ϵ + o(ϵ))A and |m′ | ≤ (1 + 2ϵ + o(ϵ))A.
+Isolation bound. Condition on the key array for this particular y. For every other candidate
+z the array at z is independent of the conditioned one. Any rival input to the same output x
+has magnetization m. By a union bound, its probability of existence is at most
+                                         .
+                                 N               N
+                                                           ≤ e−cϵΛ
+                             (N + m)/2       (N + m′ )/2
+
+for a constant c > 0 depending on a. Indeed sum the unconditional probabilities of reaching x
+over the whole input shell, including an unconditioned copy of y. A uniform shell followed by
+independent rankings is permutation invariant, so the successful output mass is uniform over
+the target shell. The ratio bound follows by multiplying successive ratios (N −r)/(N +r+2) ≤
+e−2r/N for nonnegative magnetizations r between |m′ | and m. At least a constant times ϵA of
+these levels have r ≥ A/2.
+
+A reversible rule for all strings
+For each seed and control s transpose (0, y) with (1, Fs (y)) whenever y is admissible and its
+output has no other admissible preimage. Fix everything else. These disjoint transpositions
+define an involution Us including the flag. The averaged bad mass is o(1) since ϵΛ → ∞.
+That statement averages over the coherent controls in the computational basis. There is no
+union bound over 2g words.
+
+  The slight excess bias makes the source shell smaller than each relevant target shell.
+  This vanishing relative price replaces an externally selected catalogue of mutually disjoint
+  codes.
+
+What a Closed Observer Must Carry   /   Working paper                    29 December 2026    32
+
+[[page 33]]
+DISTINCTIONS     /   CLOSED OBSERVERS                                                     31   PREPARATION
+
+Undo the packing and read one qubit
+Apply the transpositions coherently controlled by s, expose once and undo them. Conditional
+on y and seed, phase and dephasing act diagonally on the data matrix units. Undoing therefore
+restores the data, seed and flag exactly in each classical branch. On good control indices s, t
+the induced coefficient is
+                                  P          P
+                     exp[−iθhb(       si −       ti )] exp[−2vb dH (s, t)],   θ = 0, 1.
+
+The residual magnetization cancels. To replace the actual channel by this ideal one, project
+onto good control words for each fixed material and seed. The channels agree on that com-
+                                                      √
+pression. Projection changes the input by at most 2 pbad in trace norm. Contractivity and
+averaging prove total error o(1).
+                                                                                       √
+The ideal noiseless phase on the branches is e∓iθa up to o(1) in vector norm, since hbq g → a
+and h2 b2 g = O(q −2 ). The noisy one-control cross matrix is, with η = e−2vb ,
+                                         √                   !
+                                           1 −  α 2 η(1 + α)
+                                 C = 21             √           .
+                                         η(1 − α)     1 − α2
+                                                                               √
+                                                                                   1−α2 √ −α
+Undo the root-dependent rotations. Their relative rotation is R =                   α    1−α2
+                                                                                                    . The root
+coherence factor becomes
+
+                       (Tr RC)g = [1 − α2 (1 − η)]g ≥ 1 − 2q 2 vb = 1 − o(1).
+                                         √
+The last estimate uses q 2 vb = O(q(v/h)/ g) + o(1). Thus the root alone has distance tending
+to sin a.                                                                                  □
+There is no need to supply a protected pure reference of macroscopic size. Phase exposure of the O(g) small
+controls as well adds at most O(gh + gv) = o(1) error. The retained material may be correlated with the
+outputs, a relevant issue for reuse.
+
+What a Closed Observer Must Carry     /   Working paper                            29 December 2026         33
+
+[[page 34]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                          32   IMPLEMENTATION
+
+From the permutation to local gates
+Let L = gb = o(N ). Describe a mask E of at most L altered positions using r = O(L log(2 +
+N/L)) = o(N ) bits. Divide the data into blocks of length dN/Le. With at most 2L tokens
+specify within-block positions and one end marker per block. Require increasing positions,
+valid ranges and canonical padding. All validity and membership tests have bounded-fan-in
+depth O(log N ) by prefix sums, comparison and a final disjunction.
+
+A transposition without an inverse table
+Loop over all mask codes. Skip invalid ones. Before and after the following flag toggle, XOR E
+onto the data conditional on flag one. The intervening predicate reads the resulting candidate
+y, computes x = y ⊕ E logically, and tests admissibility and Fs (y) = x. It also demands that
+for every other valid mask E ′ either z = x ⊕ E ′ is inadmissible or Fs (z) 6= x. The predicate is
+independent of the flag. This exchanges exactly the required pairs, since all rivals differ from
+x on at most L sites.
+For fixed masks the affine bits, pairwise comparisons, sums giving ranks and equalities have
+depth O(log N ) by carry-save reduction followed by binary addition. A balanced conjunction
+over rivals adds depth O(r). A formula of depth d has a reversible XOR implementation using
+O(d) borrowed bits and exp(O(d)) gates. For an AND of f, g use two arbitrary borrowed bits
+a, b. Toggle the target by the product at the four configurations
+
+                            (a, b), (a ⊕ f, b), (a ⊕ f, b ⊕ g), (a, b ⊕ g)
+
+and return to the first configuration. The total toggle is f g. Each change uses the corre-
+sponding child recursively. Linearity extends the construction to coherent inputs. Routing
+on a line adds polynomial overhead. All masks together still cost exp(o(N )) gates.
+
+What a Closed Observer Must Carry   /   Working paper                        29 December 2026   34
+
+[[page 35]]
+DISTINCTIONS       /   CLOSED OBSERVERS                                                   33   IMPLEMENTATION
+
+A long computation with a short clean program
+An exponentially long list of gates would hide a large fixed controller. Here the next instruction
+can be computed from its address with polynomial circuitry.
+
+Inner schedule
+Use a maximally mixed counter of O(r + log N ) bits indexing a power-of-two padded cycle.
+Its fields mark the protocol stage, mask code, XOR or predicate operation and a path through
+the balanced conjunction over rival masks. For the latter use one extra root combining the
+main test and the rival conjunction. Pad the main test by repeated leaves. Each borrowed-bit
+AND in §32 consists of eight events alternating direct toggles and child calls. Give them equal
+slots and pad a direct toggle with identities. Thus a string of octal digits selects an event.
+The first direct digit denotes a toggle only on an all-zero remaining suffix. All-child strings
+pick a leaf with address given by the child choices. Scratch pairs may be reused by depth.
+These cases and the indexed leaf tests have polynomial reversible circuits, using the
+logarithmic-depth ingredient tests of §32. An indexed operation can be selected by iter-
+ating polynomially many possible targets, using the unchanged address as control. Increment
+the counter reversibly last. Apply the three-mode protocol of §27 to this counter. It uses
+only constant clean deficit.
+
+Outer schedule
+Compile the polynomial-size update, including all counter operations, into H serial gates on
+M cells. A packet carries just one of the H instruction labels. One lap executes one designated
+gate. The mode and long mixed counter are ordinary stationary data, updated by this same
+circuit. Padding the cyclic list by a constant fraction of inert instructions permits the packet
+to start at a uniformly random position and an unknown instruction in the padding. This
+avoids starting part way through a carry or an AND computation.
+The macrostep includes the mode change conditional on a zero address, controlled execution of the selected event,
+and the final increment even while waiting. The controller does not read a multi-bit counter in one local operation.
+
+What a Closed Observer Must Carry      /   Working paper                                29 December 2026         35
+
+[[page 36]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                       34   IMPLEMENTATION
+
+How two unknown phases stay compatible
+Append H idle instructions to the H active instructions. Each lap moves the packet past
+all M cells. Its instruction advances modulo 2H at the anchor regardless of the inner mode.
+Condition on exactly one packet with an instruction in the idle half, with all other sites inert.
+With alphabet D = 2HM its probability in the uniform reference is
+                                    MH                  1
+                                       (1 − 2H/D)M −1 −→ .
+                                     D                  2e
+The initial deficit tends to log(2e). After 2P (2HM ) local steps this packet is again in the
+same padding position. It has executed exactly 2P complete macrosteps in order. The partial
+laps at the beginning and end are inert. Every initial inner offset has executed each sensing
+slot once, and the inner mode is ready. A longer ready window uses a constant number of
+extra idle modes. No clean P -state register is required.
+
+Readout and locality
+The readout qubit can sit at a specified site. Broadcast of a ready flag to every site is
+unnecessary. An internal recipient can be served by a swap into an output register at the final
+scheduled operation, with the initialization of that register included. To serialize the phase
+step, execute one enabled contact per data site under static θ. The controlled selection is
+classical at the time of exposure. All activations commute on the data. A single packet cell
+has O(log N ) bits, and site-specific recognition of an instruction, reversible shifts and local
+controlled gates are supplied by the fabric. Overlapping candidate gates can be partitioned
+into finitely many substeps. The law need not be homogeneous in space.
+
+  The result is a local program with bounded entropy cost and potentially enormous run-
+  time. It assumes working gates and a held or contact-gated noise process. A background
+  noise rate throughout exp(o(N )) operations would require another proof.
+
+What a Closed Observer Must Carry   /   Working paper                     29 December 2026    36
+
+[[page 37]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                   35    REUSE
+
+A prepared resource and a spent resource
+There is a consequence of the explicit inverse that an existence proof for disjoint subspaces
+does not give. In §31 the data and seed are restored branch by branch, including when a mask
+is rejected. They are classical in a fixed basis at the end. The returned flag is zero. The
+logical controls and root can be taken away or replaced, using O(g + 1) = o(Λ) fresh deficit
+per run. The program can continue cycling. The mode at the next launch must be reset or
+advanced by the fixed rule. This uses at most a constant number of further clean bits in this
+account.
+Corollary 9. For a fixed, finite number of exposures the returned template can be used
+again at the same limiting accuracy. The expected error of each prescribed run against its
+ideal binary decision performance still tends to zero uniformly in the run number for adaptive
+classical choices of the signal, provided no runs are dropped and fresh controls and noise are
+independent. This statement is about the excess error of the specified ideal test.
+Proof. For each fixed data and seed label z, let δz be the maximum trace distance between
+actual and ideal root output over both signal letters, after averaging fresh hold noise. Section
+31 proves Ez δz = o(1) by bounding the branch errors before mixing. Conditional on z, the
+prescribed root measurement in the next trial deviates in any event probability by at most δz ,
+regardless of the chosen letter or earlier answers. Averaging over all pasts restores the original
+marginal of z. For m trials a sequential coupling gives joint discrepancy at most mEz δz . □
+
+Where the extensive price went
+These instruments return their material. In (8) they leave the machine permanently. An
+observer buying a reusable comparison and one buying a fresh transferable detector have
+different physical contracts. Prior records can become correlated with the template. Selection
+on rare prior answers can amplify the error, and joint accuracy for arbitrary growing m does
+not follow. This result supplies no free stream of blank readout registers.
+
+What a Closed Observer Must Carry   /   Working paper                     29 December 2026      37
+
+[[page 38]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                       36   BOUNDARIES
+
+Who can arrange an initial condition?
+Let a past transcript be p, and let K(w) be the acceptable set of launches for each allowed
+continuation w. If the supplier cannot change the launch later, exact readiness without
+advance information requires          \
+                                         K(w) 6= ∅.
+                                            w|p
+
+With a fixed-length message provided by someone who knows the continuation, the least
+number of launch values is the hitting number of this family. Necessity follows by collecting
+the possible preparations. Sufficiency assigns each continuation a compatible value. For closed
+intervals on the line the hitting number equals the maximum number of pairwise disjoint
+intervals for a finite family. Greedily take the smallest right endpoint and remove its hits.
+Each next witness lies strictly to the right.
+
+Recovering the gravity branch's growing-mode test
+In the original scalar model there is a coefficient z = −ρ with ρ > 2 and yt+1 = zyt + κgt .
+                                                                        P
+The front supplies g = A(s, −s) for an arbitrary T -sign word. Although   g = 0, the exact
+launch to finish at zero is
+                                                                 X
+                                                                 T −1
+                                                        −T
+                               y∗ (s) = −κA(1 − z            )          sj z −1−j .
+                                                                 j=0
+
+At first difference j the leading digit dominates the remaining tail by fraction (ρ − 2)/(ρ − 1).
+Terminal tolerance ϵ gives intervals of radius ϵρ−2T . At fixed ϵ, fixed nonzero coupling and
+amplitude they are disjoint for all sufficiently large T . Thus the previous T -bit requirement
+is an instance of a general compatibility test. The precision needed to set a real number is an
+additional cost.
+
+  Equation (7) prices prediction used inside a functioning machine. The intersection test
+  can rule out a machine before storage even matters. Enough blank matter cannot allow
+  an early decision to depend on a later free choice.
+
+What a Closed Observer Must Carry   /   Working paper                                 29 December 2026   38
+
+[[page 39]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                           37   BOUNDARIES
+
+The spatial price of the repaired law
+The parent paper Who Supplies the Boundary?, §§18–20, removes the growing scalar problem
+by modifying the temporal penalty. It leaves a spatial inverse when mixed coefficients are
+present. There is an exact way to price that tail.
+                                      P
+Let a required scalar answer be ui = j Kij gj with absolutely summable row and independent
+admissible choices |gj | ≤ 1. By the decision event the reader has causal access to the entries
+in R. Give it b bits of additional advice about the unavailable entries. The optimal worst-case
+absolute error is                              X
+                                           2−b    |Kij |.                                  (18)
+                                                 j ∈R
+                                                   /
+
+Indeed for each fixed accessible input the omitted sum fills an interval with this half-width
+before the factor 2−b . Covering it by 2b equal intervals attains and proves the minimum. The
+advice is a real communication resource and must have a supplier.
+
+A concrete mixed step
+On a one-way infinite-range response generated by D⊤ = (1 + α)I − αS, α > 0, let S shift
+to the next site of an infinite chain. The inverse is a probability kernel of geometrically
+decreasing weights. If the first L + 1 sites are reachable, the condition is exactly
+
+                           b log 2 + (L + 1) log((1 + α)/α) ≥ log(1/ϵ).
+
+More generally replace S by a stochastic walk. The omitted weight is the probability of ending
+outside the reachable set at a geometric stopping time. No agreement on elapsed seconds is
+needed to define reachability.
+
+  With independent real inputs and zero error a nonvanishing tail defeats every finite advice
+  alphabet. A strictly local completion of the equations changes that premise.
+
+What a Closed Observer Must Carry   /   Working paper                     29 December 2026   39
+
+[[page 40]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                     38   LOCALITY
+
+A strict cone for mixed scalar evolution
+Use a prescribed aligned background of the parent branch. On spatial slices with vt = ut+1 −ut
+the quadratic action uses
+
+                              −hvt , Gt vt i + 2hvt , Ct ut i + hut , At ut i.
+
+Here Gt is positive diagonal, At symmetric spatial, and Ct a small local combination of first
+differences killing constants. With Dt = Gt + Ct , time mesh a and forcing a2 ft , its equation
+is
+                        Dt⊤ vt = Dt−1 vt−1 + (Ct − Ct−1 )ut − At ut + a2 ft .              (19)
+An inverse of Dt⊤ generally has an infinite spatial tail. Add one scalar variable at each site,
+with an ordinary grid mass term on the new component. Suppress t and set Y = G−1 C. For
+any fixed integer r ≥ 2 use
+                                                             
+                                          I +Y        Yr
+                                                 X
+                                                  2r−1        
+                              Er (Y ) =                     ℓ .
+                                           −Y r
+                                                       (−Y )
+                                                            ℓ=0
+
+       e = diag(G, G), D
+Define G               e = GE
+                           e r (Y ), C
+                                     e=D
+                                       e −G
+                                          e and A
+                                                e = diag(A, A + I).
+
+Theorem 10. The physical-physical action block is unchanged. Both velocity solves now
+have a strictly finite radius, including on varying backgrounds. Indeed the entries of Er are
+polynomials of the same operator. Their two-by-two determinant is
+
+                                               X
+                                               2r−1
+                                    (1 + Y )          (−Y )ℓ + Y 2r = I.
+                                               ℓ=0
+
+The polynomial adjugate gives its exact inverse. If C, A have radii RC , RA , a sufficient range
+bound per update is S + max(S, RA ) with S = (2r − 1)RC , for fixed coefficients. The reverse
+step follows by solving (19) for vt−1 from ut , vt .                                         □
+
+What a Closed Observer Must Carry   /   Working paper                            29 December 2026   40
+
+[[page 41]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                 39   LOCALITY
+
+Why the extra field can be necessary
+On an infinite translation-invariant lattice take q fields per site and two time layers as in (19).
+Suppose arbitrary independent additive forces act on all components. A strict finite-radius
+impulse response at the next step requires (D⊤ )−1 to be a Laurent polynomial matrix in the
+shifts. Equivalently
+                              det D(Z) = cZ ℓ , c 6= 0, ℓ ∈ Zd .                               (20)
+The adjugate proves sufficiency. Necessity follows by multiplicativity of the determinant and
+the fact that the only Laurent units are monomials. For the latter choose an integer line
+separating the finitely many exponents in each factor. The extreme powers of the product are
+sums of the extreme powers, so both factors have zero width. This is the usual finite-filter
+invertibility test.
+
+A spatial winding constraint
+When (20) holds, ∇log Z log det D at Z = 1 is an integer vector. A scalar stencil with small
+nonzero fractional drift cannot meet it. In particular a generic single mixed stencil with two
+distinct nonzero coefficients has no exact one-field local solve retaining that block.
+
+How many additional fields?
+At a point of the complex torus (C× )d where the retained physical q-square block has nullity l,
+at least l extra columns are needed to restore full row rank. A nonmonomial scalar symbol has
+a nonzero complex zero by restriction to a separating integer line followed by the fundamental
+theorem of algebra. Thus one extra component is necessary for that scalar class and §38
+proves sufficiency. For q identical uncoupled copies at least q are needed at the common zero.
+Copying the completion suffices.
+
+  The result retains the physical action block and changes the impulse response after elim-
+  inating the new field. Exact preservation of all old responses would leave the tail of §37.
+  Larger time stencils, constrained drives and approximate solves are distinct questions.
+
+What a Closed Observer Must Carry   /   Working paper                      29 December 2026     41
+
+[[page 42]]
+DISTINCTIONS     /   CLOSED OBSERVERS                                                       40   STABILITY
+
+Stability on a prescribed near-flat patch
+Use the hypotheses of the parent §§19–20. Spatial slices are periodic or infinite in ℓ2 . The
+                                                                        √
+background is uniformly close to the aligned flat case β = 6, µ = 1/ 6, with small paired
+coefficients and O(a) temporal increments. The physical spatial form is comparable to k∇s uk2
+and its increments cost O(a) times the product of gradient norms. Each mixed term ends in
+a spatial difference, with the same increment control. Use the lifted matrices of §38, dropping
+tildes.
+For Et = hvt , Dt vt i + hut+1 , At ut i and ūt = (ut+1 + ut )/2 we have
+
+                          Et = hvt , (Gt + sym Ct − At /4)vt i + hūt , At ūt i.
+
+In the flat case C = 0, G = 6µI and the largest spatial eigenvalue is bounded by 12µ +
+2(12/16)p + 1 including the auxiliary mass, with p ≥ 2. This is strictly below 24µ. The
+margin persists for sufficiently small coefficient perturbations and each fixed r. Energy controls
+velocities, gradients on both slices and the auxiliary amplitudes. The constant physical mode
+is handled by summing velocities.
+
+The increment identity
+With ∆Bt = Bt − Bt−1 , pair (19) with vt + vt−1 . Expansion gives
+
+                          Et − Et−1 = hvt + vt−1 , a2 ft + ∆Ct ut i
+                                          + hut , ∆At ut−1 i − hvt , ∆Dt vt−1 i.
+
+Products of powers of Y in C  e remain bounded first-difference operators in the required es-
+timate. Expand a time difference of each power by telescoping. Every term costs O(a)
+times a spatial gradient since its rightmost nontrivial factor is a first difference with bounded
+coefficients.
+
+What a Closed Observer Must Carry   /   Working paper                               29 December 2026   42
+
+[[page 43]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                 41   STABILITY
+
+What the auxiliary field changes
+Cauchy–Schwarz in the identity of §40 bounds the coefficient terms by Ca(Et + Et−1 ) and
+                       √                      √      √
+the source by Ca2 kft k Et + Et−1 . Divide by E t + E t−1 when nonzero, absorb for small
+a and iterate. For (t + 1)a ≤ T ,
+                             √            √                 !
+                                            E −1 X
+                                                   t
+                                Et
+                                   ≤ CT         +     akfj k .                      (21)
+                               a            a     j=0
+
+This gives a two-sided finite-time estimate by the same argument in reverse. Invertibility of a
+supplied evolution does not require invariance of its coefficients or forces under time reversal.
+
+Smooth comparison
+Suppose the original scalar trajectory ϕt and coefficients have uniformly bounded scaled dif-
+ferences of sufficiently high order in space and time on a fixed physical interval. Use volume-
+normalized norms on growing periodic grids. Compare to (ϕ, 0) with two zero initial auxiliary
+slices. The physical equation has zero new residual. The auxiliary residual, up to sign, is
+
+                             e21,t−1 ϕt−1 − C
+                             C              e21,t ϕt + C
+                                                       e12,t
+                                                         ⊤
+                                                             (ϕt+1 − ϕt ).
+
+Each spatial difference on smooth samples gains a factor a and a temporal difference gains
+another, including when adjoints differentiate smooth coefficients. Both terms are O(ar+1 )
+by the discrete product rule. Thus the discrepancy in the scaled force is O(ar−1 ), and (21)
+gives the same order in scaled energy norm over fixed physical times. The argument needs
+smoothness of the original trajectory for this comparison, beyond energy stability alone.
+
+  This is a local auxiliary completion of the scalar sector on a given background. It proves
+  neither a local evolution of the metric nor a coupled constraint propagation theorem. The
+  added scalar has independent initial data. Setting them to zero is a preparation choice.
+
+What a Closed Observer Must Carry   /   Working paper                        29 December 2026   43
+
+[[page 44]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                           42   LIVE BRANCH
+
+The parent branch has moved
+During this calculation the main thread released Can Gravity Evolve? and Gravity to
+the Branches. The scalar tail is now one piece of a larger question.
+
+The parent reports a causal constrained sector, three-dimensional coupled calculations with
+finite constraint error, and an obstruction for a specified finite-stencil soft-exchange model.
+It also gives a physical comparison with two opposite shear contacts. Its prepared pointer,
+coupling and choice of sign are genuine inputs. The determinant completion in §38 concerns
+a prescribed-background scalar equation. The additional massive scalar supplies no second
+massless exchange by this argument. Nothing in §§38–41 resolves that nonlinear obstruction.
+
+Two tractable questions in the new work
+On pages 11–12 the parent prices initial velocity in the presence of unknown displacement.
+The full spatial field is read in mean-square units over all available times. The total price of
+separate tests grows like N 5 for one three-dimensional scalar and N 3 for the reflection-even
+expanding example. It asks what changes when derivative-sensitive meters are permitted.
+On pages 31–32 a linear space of allowed histories is tested for a causal selection. Each event
+has designated free inputs and records that must be settled when that event finishes. A
+suffix test determines whether any legal order exists. The parent explicitly leaves open how
+much an order costs under a common total budget. We answer that question for its squared
+column-norm price, then ask what it costs to implement a causal selection reversibly.
+
+  The three charges are different. A history norm measures the size of the response required
+  by a law. A probe price measures what material must be prepared to see it. A reversible
+  implementation price measures how many histories a device must continue to distinguish.
+
+What a Closed Observer Must Carry   /   Working paper                    29 December 2026    44
+
+[[page 45]]
+DISTINCTIONS     /   CLOSED OBSERVERS                                                    43     LIVE BRANCH
+
+The apparent two extra powers of resolution
+Use the parent’s modal recurrence at mesh h,
+
+               u0 = x,     u1 = cx + hv,     uj+1 = (1 + rj )cuj − rj uj−1 ,         |c| ≤ 1.
+
+Here x is an unknown initial displacement. For the flat wave rj = 1. For the expanding
+                                                                            Q
+example rj is the ratio of successive log-time increments, so 0 < rj ≤ 1 and Mj=1 rj ≥ c0 > 0
+on the fixed strip. Consider the meter norm
+
+                          1 X
+                              M −1
+                                   E(uj , uj+1 ),        E(a, b) = a2 + b2 − 2cab.
+                         M h2 j=0
+
+Zero-norm constant displacement directions are permitted. For a unit kick minimize this
+                                              2
+squared norm over x. Denote the minimum by sE   .
+Theorem 11. For every mode c20 ≤ s2E ≤ 1, with equality s2E = 1 on flat waves. In the meter
+units just defined the sum of separate scaled prices is exactly N 3 /2 for a full flat scalar and
+Θ(N ) in the expanding even sector.
+Proof. E(u0 , u1 ) = (1 − c2 )x2 + h2 v 2 . A step subtracts (1 − rj2 )(uj−1 − cuj )2 from the preceding
+energy and hence retains between rj2 and one times that energy. Use the lower product bound
+for every x and take x = 0 for the upper bound. For a flat wave energy is constant. Apply
+the scalar comparison price 1/(2s2E ) in the chosen port norm.                                        □
+
+Numerical check
+For N = 128 the flat price is 1, 048, 576 in these units. For 64 expanding even modes the
+recurrence gives 39.4554860 and min s2E = 0.6692711. These numbers use a different coupling
+normalization from the position-only costs in the parent paper.
+
+What a Closed Observer Must Carry    /   Working paper                          29 December 2026         45
+
+[[page 46]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                         44   LIVE BRANCH
+
+There is no free gain
+For the flat repaired scalar the meter is realizable with a fixed number of spatially local
+filters per site and pair of times, each with coefficient sum in absolute value O(1/h). Let
+                                                       P
+X denote the spatial lattice Laplacian with symbol l (2 − 2 cos kl ) and C = I − B(X),
+B(X) = X/12 + (X/16)8 /2. The spatial sum of the quadratic form splits as
+
+                           kuj+1 − Cuj k2 + huj , B(X)(2 − B(X))uj i.
+
+Both X and 12I − X are sums of local squares, from differences and sums across adjacent
+sites. Expand 2−B(X) as 2−B(12) plus (12I −X) times a polynomial in X with nonnegative
+coefficients. Products of these commuting translation-invariant sums of squares are sums of
+squared local filters. This implements the exact form. The unpenalized case simply omits the
+eighth power.
+
+An optimal exponent over a much larger meter class
+For either parent model let m = Θ(N d ) be the number of modes and allow arbitrary s-
+calar linear readings of spacetime positions. With weights ωl and row coefficients al , impose
+P
+   l ωl kal k1 ≤ G with nonnegative weights. Real Fourier or standing-wave modes are uni-
+             2    2
+
+formly bounded in spatial mean-square normalization. A fixed fraction of modes have 1 − c2
+bounded below, and on them the unit kick with zero displacement has pointwise amplitude
+O(h) by the energy identity. Hence each such response has squared meter norm at most
+CG2 h2 . Projecting away nuisance only decreases it. The sum of separate unit prices is at
+least cm/(G2 h2 ), including infinite prices.
+Whole-field position readings scaled by G attain this order by the parent estimate. Thus the
+optimum exponent is fixed by Θ(m/(G2 h2 )). A gradient meter operates at gain of order h−1 .
+With a fixed gain budget the earlier exponents remain. A sparse choice of rows cannot beat
+this universal lower bound.
+
+What a Closed Observer Must Carry   /   Working paper                   29 December 2026   46
+
+[[page 47]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                             45   LIVE BRANCH
+
+Choosing the cheapest order is hard
+Let T be a suffix already placed. For unplaced event i, let a(i, T ) be the sum over its
+orthonormal input basis of the least squared norms of full histories with that input, every
+other input zero and outputs supported in {i} ∪ T . Use infinity for infeasibility. For a given
+order the least squared Frobenius norm of a causal linear selection is the sum of these costs
+because basis columns can be minimized separately.
+Theorem 12. Feasibility of an order uses the parent’s greedy test. Minimization of this total
+price is NP-hard even when every order is feasible and the independent constraints use only
+coefficients 0, ±1.
+Proof. Take a directed graph without loops. For each arc i → j supply a separate unit scalar
+input ue at i and two output coordinates at the endpoints, subject only to
+
+                                                ye,i + ye,j = ue .
+
+If j is later, the minimum splits equally, costing 1 + 1/2 including the input. If j is earlier its
+output must vanish, costing 2. The total is
+                                        3
+                                        2
+                                          |E| + 21 #{backward arcs}.
+
+The minimum backward count is the minimum feedback arc set size. Deleting the backward
+arcs leaves an acyclic graph, and a topological order after optimal deletion has no more
+backward arcs than deletions. The classical NP-hardness result gives the claim.       □
+
+An exact finite solver
+Set V (∅) = 0. For a nonempty suffix set S use
+
+                            V (S) = min{a(i, S \ {i}) + V (S \ {i})}.
+                                          i∈S
+
+Pick the first event of that suffix and recurse. This costs O(n2n ) column-price evaluations.
+The archive compares the formula with permutation search on 36 directed examples. Hardness
+concerns the history norm specified above. It need not hold for every price or every contact
+graph.
+
+What a Closed Observer Must Carry   /     Working paper                    29 December 2026     47
+
+[[page 48]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                46   LIVE BRANCH
+
+A reversible price for a causal film
+Fix a causal block lower-triangular law y = Lx on a finite field of order q, with equal input
+and output dimensions dt at each event. All words are legal. Past outputs have exited and
+cannot be revisited. Permit reversible gates specific to each event for now. Define
+
+                                    Vt = im L>t,≤t ,     rt = dim Vt ,
+                     Bt : Vt−1 ⊕ Fdq t −→ Fdq t ⊕ Vt ,    (f, x) 7−→ f + L≥t,t x,
+                                                                X
+                                    ℓt = dim ker Bt ,     bt =      ℓs .
+                                                                s≤t
+
+Here V0 = 0 and the result of addition is split into the current output and later contribution.
+A pending vector f is what the past still owes the future.
+Theorem 13. The minimum carrier dimension needed at cut t on reachable supports is
+q rt +bt . One fixed-size carrier for the whole sequence requires exactly q maxt (rt +bt ) slots with
+event-dependent gates. Even nonlinear reversible implementations or exact unitary encodings
+cannot use less.
+Proof. Distinct pending vectors can be distinguished by the future response to zero inputs.
+Thus their supports are orthogonal. Inductively each old vector has support of dimension
+at least q bt−1 . For each attainable pair of current output and new pending vector, exactly
+q ℓt predecessor pairs occur by linearity. Those orthogonal inputs map to the same public
+output, so at least q bt retained dimensions are needed for that new vector. Each vector is
+attained. Conversely store the pending vector and the accumulated kernel coordinates. A
+linear splitting of Bt gives the current output, new vector and ℓt kernel digits bijectively on
+the image. Retain the old digits, allocate the maximal width and complete each injection to
+a permutation.                                                                                □
+
+What a Closed Observer Must Carry   /   Working paper                         29 December 2026    48
+
+[[page 49]]
+DISTINCTIONS      /   CLOSED OBSERVERS                                                    47   LIVE BRANCH
+
+An invertible movie can demand a growing buffer
+For every pair of input letters use
+
+                                           (a, b) 7−→ (a, a + b).
+
+The complete linear map is invertible. At the first contact the device returns a and has to
+retain its contribution to the second output. At the next contact two free symbols coalesce
+into one reported sum. The old report is out of reach. Hence ℓ2 = 1 for this pair and the
+pending rank returns to zero. After m such pairs the online device requires m retained field
+symbols. Access to the earlier output would change that conclusion.
+Compare the continuous chain yt = xt−1 + xt with x0 = 0. The pending state after every
+nonfinal step is xt , allowing recovery of xt−1 given the just-emitted sum. Only the final cut
+loses one dimension. One field symbol suffices for the whole chain. The two families have full
+global rank and the same maximum pending rank. Their reversible implementation prices
+diverge.
+
+How much clock is implicit?
+A program of T successive event-dependent gates can be put on a reversible rotor of T
+labels, adding at most log T nats at a known launch phase. This changes the resource count if
+subleading contributions matter. The unknown-phase technique of §27 is available for buffered
+inputs, but a real-time stream with a compulsory first deadline cannot in general wait for it.
+For homogeneous repeated rules use the exact clock-free construction of §3.
+
+A finite boundary accounting rule
+For a chosen causal law the usual rank across a cut charges for the pending future. The sum of
+local kernel dimensions charges for distinctions whose consequences have already left through
+inaccessible records. This makes precise an exception to inferring physical reversibility from
+the invertibility of a complete history table.
+All 1,098 binary lower-triangular scalar rules of lengths one through four were enumerated. Direct counting of
+predecessor sets at every step agrees with §46. The paired and continuous examples are checked separately.
+
+What a Closed Observer Must Carry    /   Working paper                              29 December 2026       49
+
+[[page 50]]
+DISTINCTIONS    /   CLOSED OBSERVERS                                                  48     AUDIT
+
+What a single law can and cannot say
+The four problems meet at a cut through the permitted interactions. First specify what later
+changes remain free and what must already be committed. Then test whether one compatible
+preparation covers the continuations. Count the distinguishable predecessor histories that
+have lost their visible differences and price any new material that must leave the cut. Finally
+optimize which interactions sustain those services.
+
+The status of the results
+Equations (1), (3), (7) and (9) are the central restrictions. The finite rank calculation works
+without a stochastic model of the world. The sensing term in (9) imports the previous
+quantum weak-material result. Energy units require a separate reference. The capacity
+account permits arbitrary unitary control and excludes unreported cleanup channels.
+The dimension threshold is conditional on pairwise comparison, quadratic demands, resolved
+dual positions and exact optimization. The conclusion about cubic traffic concerns the active
+graph, not an observer-independent spatial metric. The three-plus-one reading fails a simple
+test. Four independent tasks can also encode graphs of very different spatial character. The
+load selection problem survives.
+
+What remains at the gravity interface
+The sharp next test is a closed feedback model whose actual contacts generate the loads
+used by its observers. The same material must then supply the sign choices, timing and
+backreaction. One should calculate the full constrained tangent space, apply the parent
+causal selection test, and price the selected dynamics with its online records still present. The
+examples here do not meet all of those conditions at once.
+
+  The main physical restriction is that a distinction removed from a visible answer must be
+  accounted for at the next accessible boundary of a reversible implementation. Turning this
+  into a particular law of motion requires the actual allowed interactions, reference material
+  and obligations. No general theorem that arbitrary interactions produce observers follows.
+
+What a Closed Observer Must Carry   /   Working paper                     29 December 2026      50
+
+[[page 51]]
+DISTINCTIONS       /   CLOSED OBSERVERS                                                              49   SOURCES
+
+Provenance and checks
+Earlier research in this program
+The Laws of Forgetting separated a closed film from repeated interventions. Where the Arrow
+Begins supplied the reversible writing front. Which Distinctions Survive, especially §§2–12
+and 34–41, supplies the weak-exposure characterization and passive-noise benchmark used in
+§§11–13 and 28–35. Who Supplies the Boundary?, §§18–20, supplies the particular mixed
+scalar action. Can Gravity Evolve?, pages 11–13 and 31–35, prompted §§42–47. The Lean
+branch’s Selected theorems and their Lean proofs clarifies the assumptions behind a three-
+direction memory. No Lean certificate is asserted here.
+
+Mathematical antecedents
+For nonlinear growth and row selection see Akian et al., The operator approach to entropy
+games, and Kozyakin on independent-row matrix sets. For a different channel capacity based
+on free energy see Faist, Berta and Brandão. Section 5 uses Sion’s minimax theorem. The
+flow problem has close precedents in Physarum-inspired multi-commodity flow dynamics. The
+particular relaxation (13) and its proof are given explicitly here.
+For diameter graphs and the projective-plane result see Swanepoel, A new proof of Vázsonyi’s
+conjecture. For orthogonal circles see Unit distances and diameters in Euclidean spaces. The
+separator application uses Alon, Seymour and Thomas, A separator theorem for nonplanar
+graphs. Section 45 uses Karp’s feedback arc set problem in Reducibility Among Combinatorial
+Problems (1972). The Laurent-unit criterion is elementary polynomial matrix algebra, familiar
+from finite impulse response filter banks.
+This paper is a set of working proofs with a reproducible finite audit. Rank, circuit, stability and asymptotic argu-
+ments require independent review. The code checks examples and identities. The explicitly marked scalar interval
+test is numerical certification. No priority, experimental validation or derivation of quantum gravity is claimed.
+
+What a Closed Observer Must Carry       /   Working paper                                29 December 2026         51

@@ -1,0 +1,16 @@
+file	declaration	dependencies
+SelectedContacts.lean	SelectedContacts.at_most_five	Classical.choice, Quot.sound, propext
+SelectedContacts.lean	SelectedContacts.duplicate_shift	Quot.sound, propext
+SelectedContacts.lean	SelectedContacts.fix_one_site	Quot.sound, propext
+SelectedContacts.lean	SelectedContacts.length_bound	Classical.choice, Quot.sound, propext
+SelectedContacts.lean	SelectedContacts.local_change	none
+SelectedContacts.lean	SelectedContacts.mobile_offset	Quot.sound, propext
+SelectedContacts.lean	SelectedContacts.permanent_offset	Quot.sound, propext
+SelectedContacts.lean	SelectedContacts.permanent_parity	none
+SelectedContacts.lean	SelectedContacts.same_comparisons_iff	Quot.sound, propext
+SelectedContacts.lean	SelectedContacts.same_permanent_records_iff	Quot.sound, propext
+SelectedContacts.lean	SelectedContacts.seven_excludes_duplicates	Classical.choice, Quot.sound, propext
+SelectedContacts.lean	SelectedContacts.three_offsets	Quot.sound, propext
+SelectedContacts.lean	SelectedContacts.two_step	Quot.sound, propext
+SelectedContacts.lean	SelectedContacts.xor_both	none
+SelectedContacts.lean	SelectedContacts.xor_step	none

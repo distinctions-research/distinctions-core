@@ -1,0 +1,14 @@
+3-bit subsets onto full 2-cube: 166,824 surjections, 912 pass all pairs, all of these pass all goals.
+  Full detailed cube subset: 40,824 surjections, 144 pass.
+Component test: 7,200 onto tree instances (5 to 3), 1,096 exact.
+Fixed start: full target m=2..7, restricted target m=2..12.
+Grid and row quotient: all starts m=1..8, smallest failure m+1.
+Tree copies and merged paths k=2: 19 states in merged example, unique failing (start, target), minimum 3.
+Tree copies and merged paths k=3: 40 states in merged example, unique failing (start, target), minimum 4.
+Tree copies and merged paths k=4: 69 states in merged example, unique failing (start, target), minimum 5.
+Tree copies and merged paths k=5: 106 states in merged example, unique failing (start, target), minimum 6.
+Tree copies and merged paths k=6: 151 states in merged example, unique failing (start, target), minimum 7.
+Tree copies and merged paths k=7: 204 states in merged example, unique failing (start, target), minimum 8.
+Parity star: 9 bits, 3 leaves, all 7,680 start-goal pairs, exactly one failure.
+Parity star: 9 bits, 4 leaves, all 15,872 start-goal pairs, exactly one failure.
+All checks passed.

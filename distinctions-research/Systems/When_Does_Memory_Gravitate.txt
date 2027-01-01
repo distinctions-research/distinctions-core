@@ -1,0 +1,1235 @@
+[[page 1]]
+DISTINCTIONS                                  /   GRAVITY                                                                        SYNTHESIS
+
+DISTINCTIONS                                  /   GRAVITY AND COMMON WORLD                 /   WORKING PAPER
+
+When Does Memory Gravitate?
+Can a world keep writing records, repair the machinery that writes them, and still
+have absolutely no gravitational response to matter?
+                                           No response                        Restoring response               Opposite response
+Material energy above threshold
+
+                                  3
+
+                                  2
+
+                                  1
+
+                                  0
+                                           switch unavailable                    switch unavailable              switch unavailable
+
+                                      −2         0              2        −2            0              2   −2           0              2
+                                            Mode velocity                         Mode velocity                   Mode velocity
+
+Five initial conditions, shown as dots. Each curve compares two possible material loads at the same geometric
+configuration. In the middle panel both ends run into the threshold where the switch becomes unavailable. In the
+other panels almost every curve escapes in at least one direction. These are comparison curves, not trajectories in
+time.
+
+The answer has two parts
+Yes, an observer can work forever on a fixed flat background. We build one whose repairs
+change the momentum of real carriers. There is also a class of observers for which the answer
+is no. They repeatedly convert changes of geometry into stored work, with continued access
+to the same alternatives as the store fills.
+
+                     Main result. For an explicit class of closed contact dynamics, positive occupation of
+                     a bounded working range forces a symmetric, strictly restoring response on every active
+                     direction. With adequate moments and independent loads, the return distribution deter-
+                     mines the response matrix. When matched to an Einstein tensor mode this selects the
+                     positive sign of the coupling.
+
+The contact theorem is exact. The gravitational identification has additional premises. A homogeneous Einstein
+example, a hidden-bit counterexample and a finite experiment delimit what has been proved. No claim of priority
+or experimental confirmation.
+
+When Does Memory Gravitate? /                                       Working paper                                29 December 2026         1
+
+[[page 2]]
+DISTINCTIONS      /   GRAVITY                                                                       01   GUIDE
+
+Three meanings of coming back
+Imagine a machine whose pointer returns to zero every so often. Does it still have a
+working memory? How long do we have to wait for the next useful reading?
+
+A repeated event
+A circuit can recycle its damage, its repairs and its energy in a closed orbit. On page 3 we let
+the record determine how two particles scatter. The intrinsic geometry remains exactly flat.
+There is no external reset.
+
+An event that happens infinitely often
+On pages 4–5 the observer also has access to work. Its store can accept energy from a moving
+part of the geometry. The device returns to its initial operating range infinitely often with
+probability one. Yet its waiting times have infinite mean. After a long run a randomly selected
+visit is very unlikely to find it there.
+
+A sustained fraction of useful encounters
+Pages 6–13 ask for a positive fraction of encounters in a bounded operating range. We show
+why, under explicit access conditions, this forces the geometry to respond. We never assume
+a stationary preparation, a gravitational energy, an inverse temperature or a sign for the
+response.
+
+Which part is gravity?
+Pages 14–17 compare the result with an Einstein source law and construct an expanding
+example. The rest of the paper checks the conclusion using a finite scattering experiment,
+measurements on two cuts, resonance, gravitational confinement and the cost of common
+references.
+
+  Prior result used. In the collision and passive-preparation papers the conditional output
+  was a family G + Λg = χT , with χ = 0 allowed. Throughout we use + − −−, c = 1, and
+  this placement of Λ. We impose conservation separately where needed. At zero coupling
+  it is not a consequence of the contracted Bianchi identity.
+
+The sign of the constant in the companion paper with the cosmological term on the right is reversed. We use “ge-
+ometry” for physical propagation or shape data. A changing internal wiring diagram need not change those data.
+
+When Does Memory Gravitate? /        Working paper                                    29 December 2026        2
+
+[[page 3]]
+DISTINCTIONS   /   GRAVITY                                                02   COUNTEREXAMPLE
+
+A working observer in a flat universe
+On a flat spatial torus of circumferences L, L, Z, send two unit masses out with opposite
+momenta along either transverse axis. Their energy is 5/4 each and their speeds are 3/5. An
+observer takes the third circle at speed Z/P < 1 where P = 5L/3. All three meet again. Only
+a triple meeting can redirect the pair. The observer counts encounters. It never consults a
+time coordinate.
+
+Repair is allowed to change the world
+Write the three data lanes as xxx ⊕ Ee , where E0 = 000 and the other masks have weight one.
+The pair (x, e) is unique. A bijective interaction with a blank four-state register exchanges
+
+                             (xxx ⊕ Ee , 0) ←→ (xxx, e),       e 6= 0.
+
+The corrected lane controls which axis the pair takes. The fault source receives its syndrome
+back. A reversible exchange temporarily lends a material excitation and recovers it. The
+complete local permutation, delays and energy accounts appear in An observer that repairs
+itself in flat spacetime.
+
+What the exhaustive replay says
+On the three-lane return section there are 64 states, in two cycles of length 8 and two of length
+24. Bypassing repair changes the selected exchange on one quarter of the section. The pair’s
+integrated T xx − T yy changes from 9/10 to −9/10 or conversely. This changes the pressure
+contrast by 9/5 with Riemann curvature zero everywhere.
+
+  The layout scales with L, Z. More lanes handle more substitutions. Independent fresh
+  faults for n returns in the three-lane design use 2n bits of syndrome space. A fixed device
+  running forever reuses correlated damage.
+
+The counterexample assumes a tuned orbit, stable interaction laws and prepared reserves. It
+proves neither spontaneous assembly nor stability against generic trajectory changes. A claim
+about every autonomous observer already has to survive this example.
+
+When Does Memory Gravitate? /    Working paper                             29 December 2026     3
+
+[[page 4]]
+DISTINCTIONS    /   GRAVITY                                                      03   EXACT WALK
+
+A switch that can harvest motion
+Take a zero-response shape q obeying q ′′ = −q. A material choice i = ±1 carries energy
+
+                     Ei (q) = E∗ + 21 dq 2 + iaq,   a, d > 0,   E∗ > a2 /(2d).
+
+The total material energy is e = Ei (q) + r. The store r ≥ 0 remains fixed during flight. A
+contact can swap the labels at fixed q, v = q ′ , e if the new store would remain nonnegative.
+Attempt the swap with probability 1/2. Otherwise keep the label. A free half-period takes
+(q, v) to (−q, −v).
+
+The whole operation reduces to one integer
+At successive contacts δ = 2a|q| > 0 is constant, while the higher label alternates. Let h = 1
+if the present label is higher and 0 otherwise. Before the contact put
+
+                                           j = br/δc + h.
+
+The fractional part of r/δ is conserved. When j > 0, both options fit. The selected height h∗
+is a fair bit. The store index becomes j − h∗ . During flight the label changes height to 1 − h∗ .
+Therefore
+                         j ′ = j + 1 − 2h∗ (j > 0),      j ′ = 1 (j = 0).
+This is exactly the absolute value in law of a simple symmetric random walk starting at zero.
+It holds on a continuum of oscillator amplitudes, phases and initial balances. The working
+energy range depends on the particular orbit.
+
+Who supplies the coin and the delay?
+The contact clock is an assumed recurrent material phase matched to the half-period. A
+deterministic invertible version uses a uniform point in a unit square. Read b = b2xc, apply
+the corresponding involution and advance (x, y) 7→ (2x − b, (y + b)/2). The past digits remain
+in y. This idealization consumes arbitrarily fine initial information. For n contacts an n-bit
+tape suffices.
+
+When Does Memory Gravitate? /     Working paper                             29 December 2026    4
+
+[[page 5]]
+DISTINCTIONS             /   GRAVITY                                                                                   04     EXACT WALK
+
+Recurrence can be almost useless
+At 512 contacts the probability of being back at index zero is already down to about
+3.52 percent. Every fixed bounded band eventually occupies a vanishing fraction of
+the visits.
+                        The distribution spreads                                                   The time fraction vanishes
+                                                   16 contacts                                                         Exactly empty
+              0.3                                  64 contacts                                                         Mean over even visits
+                                                   256 contacts
+Probability
+
+                                                                      Probability
+              0.2                                                                   10−1
+
+              0.1
+
+                                                                                    10−2
+              0.0
+                    0   10         20         30         40                                        101       102            103          104
+                         Store index j (even values)                                                        Contacts
+
+Exact binomial probabilities. The average on the right includes even visits from 2 to the indicated count. The simu-
+lation package checks all decision histories by a counting recurrence through 512 contacts.
+
+For initial index zero,
+                                                                 −n          2n
+                                          P(j2n = 0) = 4                                   ∼ (πn)−1/2 .
+                                                                              n
+Every fixed band has probability O(n−1/2 ) at step n. The expected fraction of visits in it up
+to N is O(N −1/2 ). Markov’s inequality on dyadic N , summability and monotonicity of the
+accumulated visits imply almost sure convergence of the fraction to zero.
+
+Why infinitely many returns still occur
+Starting at index one the probability of hitting zero before m is 1 − 1/m, by the linear hitting-
+probability recurrence. Let m grow and restart after each return. The expected exit time
+from 1, . . . , m − 1 starting at one is m − 1, by the same recurrence with a unit time cost.
+Hence the mean return time to zero is infinite.
+
+       A precise reverse question. Can a whole population of such devices spend a positive
+       fraction of contacts in an operating band where they still have a choice, even when their
+       store has no built-in ceiling?
+
+When Does Memory Gravitate? /                Working paper                                                     29 December 2026                5
+
+[[page 6]]
+DISTINCTIONS    /   GRAVITY                                                     05   CONTACT MODEL
+
+What the theorem actually assumes
+Use a flat coordinate patch for q (globally Rd or a flat torus), velocity v, a finite load label i, and
+total material energy e. With Ei (q) smooth, the state space on sheet i has r = e − Ei (q) ≥ 0.
+Between contacts the complete smooth flow is
+
+                                    Xi = (v, Fi (q), v · ∇Ei (q)).                                 (1)
+
+No relation between the forces Fi and the energies has been imposed. The last component
+says that a fixed label does work at the rate obtained by changing its energy at fixed internal
+state. The reserve r is frozen during a flight. This is a work law and a restriction on hidden
+channels.
+
+What the switches preserve
+At fixed (q, v, e) a stochastic contact kernel C changes the label. Write
+
+                       wi = 1e>Ei (q) Ωi (e − Ei (q)),     dµi = wi dq dv de.
+
+Take smooth positive Ωi on the interior, locally integrable at zero, bounded below away from
+                                           P
+zero on every tail [s, ∞), s > 0. Assume i wi Cij = wj . On the open overlap e > Emax (q) =
+maxi Ei (q) require irreducibility. Allow a missed contact Cii > 0 everywhere in the interior.
+This permits circulating probability currents. With two labels the balance relation already
+implies equality of the two weighted flows.
+
+An autonomous encounter law
+Apply the contact and then one free flight. For the differential theorem allow two positive
+delays of irrational ratio with nonzero probabilities, independently of the label and current
+state. A continuous distribution with interval support also works. These are internal flight
+durations. Only encounter indices enter the persistence criterion. Page 12 treats one fixed
+delay separately.
+
+  Phase volume, accessible switches, a closed work account and a repeatable flight law are
+  physical inputs. The result does not derive these from the mere existence of records.
+
+When Does Memory Gravitate? /     Working paper                                 29 December 2026     6
+
+[[page 7]]
+DISTINCTIONS   /   GRAVITY                                                      06   MAIN THEOREM
+
+What sustained operation forces
+                                                   P
+Start with any probability density relative to µ = i µi . Let P be the encounter transition
+and B a finite-µ region of the overlap. Require only
+
+                                        1 X
+                                          N −1
+                                lim sup       P(Xkstate ∈ B) > 0.                             (2)
+                                  N →∞  N k=0
+
+Probability is over the preparation and its subsequent contacts. Transient visits of a specially
+selected orbit do not suffice.
+
+Theorem 1. A positive matrix on the working directions
+There exists a finite invariant ensemble with mass in B. At almost every configuration q it
+occupies in the overlap, select a reference label 0 and form
+
+                    fi = Fi − F0 ,     gi = ∇(Ei − E0 ),     Dij = −gi · fj .
+
+Then D is symmetric positive semidefinite. Its only null combinations are simultaneous
+redundancies,                      X                     X
+                c⊤ Dc = 0 ⇐⇒            ci fi = 0 ⇐⇒        ci gi = 0.
+In particular, for a nonzero work contrast the acceleration must change. On the span of the gi ,
+the projection of gi 7→ −fi back to that span is symmetric positive definite. If the gradients
+span Rd , a unique symmetric K > 0 satisfies fi = −Kgi . Components outside the tested span
+are not determined by work pairings alone.
+
+  One load suffices for the sign. If on the whole proposed operating band f = −bg with
+  g 6= 0, then (2) requires b > 0 somewhere on the occupied part, indeed almost everywhere
+  there. A universal constant b must therefore be positive.
+
+The converse needs a global confinement mechanism. A positive matrix at one configuration
+does not ensure that an observer forms or remains there.
+
+When Does Memory Gravitate? /   Working paper                              29 December 2026     7
+
+[[page 8]]
+DISTINCTIONS   /   GRAVITY                                                          07   PROOF I
+
+Recover an ensemble from returns
+Invariant volume. In coordinates (q, v, r), free flight is divergence free and leaves r fixed.
+Each flight preserves µ. The balance equation on page 6 gives the same for the contact.
+Hence P preserves this possibly infinite reference volume. The existence of a finite invariant
+distribution has yet to be shown.
+
+Extract only the mass that comes back
+Let p0 be the initial density. Truncate it to a bounded nonnegative density of mass at most
+one, losing less than half the positive limsup in (2) in L1 . That loss cannot grow under
+the evolution of measures. The truncation is in L2 (µ). Denote it by p. The operator on
+observables P and its density adjoint P ∗ are contractions on L2 , by Jensen and invariance.
+Set
+                            1 X ∗ k
+                      aN =        (P ) p,      kP ∗ aN − aN k2 ≤ 2kpk2 /N.
+                            N k<N
+
+Here and below kpk2 means the L2 norm. Along a weakly convergent subsequence retaining
+                                                 R
+the positive occupation, obtain a ≥ 0, P ∗ a = a, B a dµ > 0. Testing on an exhaustion by
+                        R
+finite-volume sets gives a dµ ≤ 1. This allows some probability to escape forever.
+
+The crucial equality
+For a transition x → y we have
+                 ZZ
+                     (a(y) − a(x))2 P (x, dy) dµ(x) = 2kak22 − 2hP ∗ a, ai = 0.
+
+Consequently a(y) = a(x) for almost every allowed transition. This is a statement about an
+invariant density, even for a nonreversible contact kernel with a circulating current. It does
+not require the initial preparation to have this property.
+
+When Does Memory Gravitate? /   Working paper                              29 December 2026    8
+
+[[page 9]]
+DISTINCTIONS    /   GRAVITY                                                             08   PROOF II
+
+Two possible flights at the same event
+For a missed contact the previous equality says ai ◦Φit = ai for each supported delay, where Φi is
+the flow of (1). An inverse is permitted in this equality of functions. No physical observer runs
+a flight backwards. The two delays generate a dense additive subgroup. Volume preservation
+and smooth completeness give strong continuity on L2 , first on compact smooth functions,
+then by density. Thus ai is invariant under every flight time.
+
+Remove the common motion
+Now apply the equality to a successful switch and cancel its subsequent flight. Irreducibility
+gives a common density ai = a on the overlap, relative to the respective phase weights. In
+local unweighted distributions we have Xi a = 0. The weights are smooth and positive there.
+Subtracting the equations eliminates v · ∂q exactly,
+
+                              Yi a = 0,    Yi = fi · ∂v + (v · gi )∂e .                            (3)
+
+These equations hold at almost every fixed q. To justify the slice, cover the overlap by
+countably many product boxes and use a countable dense set of compact test functions in
+(v, e) on each. Then take arbitrary linear combinations at that q.
+
+The curve that matters
+For any such combination (f, g), the local flow of (3) is
+
+                         v(t) = v + tf,     e(t) = e + t v · g + 21 t2 f · g.                      (4)
+
+The parameter t here is mathematical. This curve compares alternatives at the same shape.
+It need not be a physical free flight. It preserves ordinary (v, e) volume. Distributional
+invariance implies equality almost everywhere along it until the overlap ends, by testing with
+transported compact functions.
+
+When Does Memory Gravitate? /   Working paper                                   29 December 2026    9
+
+[[page 10]]
+DISTINCTIONS      /   GRAVITY                                                                    09   PROOF III
+
+An infinite route cannot carry finite mass
+Fix an occupied slice where the weighted density is integrable. Above any threshold Emax (q)+ϵ
+the ordinary density is integrable too. Some such threshold has positive mass. A countable
+sequence of positive thresholds decreasing to zero suffices. Suppose (f, g) 6= (0, 0) but f ·g ≥ 0.
+
+Escape without assuming finite energy moments
+If f 6= 0, choose a bounded positive-mass subset on which v · g has one weak sign. Translate
+it along (4) in that time direction. Energy never decreases along any of these paths. The
+component of v along f advances linearly, so sufficiently separated images are disjoint. Each
+has the same ordinary mass. This contradicts integrability.
+If f = 0 and g 6= 0, the hyperplane v · g = 0 has zero volume. Along all other lines the density
+is constant in e from threshold to infinity. It must vanish by integrability. This rules out the
+remaining case.
+
+Why the response is symmetric
+Commuting any two equations in (3) gives
+
+                                   [Yi , Yj ]a = (fi · gj − fj · gi ) ∂e a = 0.
+
+A nonzero coefficient would again force a constant tail. This proves symmetry. For every linear
+combination the preceding escape argument gives −f · g > 0 unless both vectors vanish. It
+proves the kernel and positivity assertions. Project −f onto the span of the gradients to
+obtain the operator on that span. Its definition is independent of the combination chosen. □
+
+  Where the sign enters. A wrong sign opens an infinite sequence of equally weighted
+  possibilities above the operating threshold. A positive response bends the curves back
+  down. An imposed upper cutoff interrupts the argument. A dynamical bound on the
+  occupied energies is fully allowed.
+
+For continuous-time jumps of bounded rate preserving the same phase weights, use continuous Cesàro averages.
+No-jump paths give flight invariance. A single jump bracketed by two flights then gives label equality for almost
+every positive-rate edge.
+
+When Does Memory Gravitate? /        Working paper                                    29 December 2026        10
+
+[[page 11]]
+DISTINCTIONS    /   GRAVITY                                                       10   CALIBRATION
+
+Measure the size of the return
+At an occupied q, divide the invariant physical density on one sheet by its known phase
+weight. Call the result a(v, e) as before. Define an unnormalized count, its upper tail and an
+uncentered second moment
+                      Z                   Z ∞                  Z
+              n(e) = a dv, M (e) =            n(s) ds, C(e) = vv ⊤ a(v, e) dv.
+                                             e
+
+Assume finite second moment integrated above each interior threshold. Multiply (3) by v and
+integrate over velocities. Cut off at large |v| first. The cutoff error in the velocity derivative is
+bounded by a constant times the mass on the receding shell. The energy derivative is justified
+distributionally by the second moment. This yields
+
+                         ∂e (C(e)gi ) = n(e)fi ,     M (e)fi = −C(e)gi .                         (5)
+
+The integration constant at infinity vanishes along a sequence by moment integrability. No
+derivative needs to be measured. At almost every threshold with M > 0 the ratio C/M gives
+exactly the return on every tested direction.
+
+A check with a nondiagonal inertia
+In two dimensions take a density uniform on e + v ⊤ Zv/2 < c, where Z = ( 31 12 ). Then
+                                                                                   !
+                 2π(c − e)                                 C(e)     1  2       −1
+          n(e) =    √      , C(e) = 12 (c − e)n(e)Z −1 ,         =
+                      5                                    M (e)    5 −1 3
+
+for Emax < e < c. The threshold cancels. Varying it in actual return data tests the model.
+This example verifies the slice identity and does not posit a particular gravitational back-
+ground.
+
+  Unknown phase weights, postselection on a label or omitted parts of the energy distribu-
+  tion can invalidate the calibration. The proof of the sign uses no second moment.
+
+When Does Memory Gravitate? /    Working paper                               29 December 2026     11
+
+[[page 12]]
+DISTINCTIONS   /   GRAVITY                                                     11   FINITE DATA
+
+A finite bound with one flight duration
+Use two labels and flat store weights Ωi = 1. The missed contact followed by a flight is
+a volume-preserving bijection U . A feasible swap followed by that same flight prescription
+is V = U S, with S the involution that fixes infeasible states. Choose the two maps with
+probabilities p, 1 − p > 0. Let aN be the average from page 8 with normalized initial density
+a0 ∈ L2 .
+
+The two-step comparison
+At zero response the geometric path is independent of the label. Write D = E1 − E0 . On
+label zero where both swaps fit, W = U −2 V 2 fixes q, v, i and sends
+
+                        e 7−→ e + δ(q, v),      δ = D(qnext ) − D(q).
+
+This follows by subtracting two flight energy changes. Choose a finite-volume test bin B with
+δ ≥ d0 > 0 and energy width less than d0 on each fibre. Assume feasibility throughout B.
+Increasing e preserves feasibility, so W j B, j ≥ 0, are disjoint.
+
+A bound for a finite history
+Let LR a = a ◦ R−1 . The branch-weighted mean of the squared norms of LU aN − aN and
+LV aN − aN is 2haN , aN − P ∗ aN i ≤ 4ka0 k22 /N . Hence
+
+                                          4ka0 k2 −1/2
+                     kLW aN − aN k2 ≤ ϵN = √     (p    + (1 − p)−1/2 ).
+                                             N
+Consecutive translated bin masses differ by integrals of one defect over disjoint bins. Cauchy–
+                                                                 p
+Schwarz gives a cumulative difference through j of at most jµ(B) ϵN . Averaging over
+0 ≤ j < m proves
+                              Z
+                                             1 p
+                                  aN dµ ≤      + mµ(B) ϵN .
+                                B           m
+Optimizing gives O(N −1/3 ). One delay suffices here because the work gap changes. This is a
+population bound, without a sampling confidence claim.
+
+When Does Memory Gravitate? /   Working paper                           29 December 2026    12
+
+[[page 13]]
+DISTINCTIONS   /   GRAVITY                                                      12   FAILURE MODES
+
+How one hidden bit beats the inference
+Suppose every laboratory test says the switch works in both directions, even at high
+energy. Could the observer still be living inside a small sealed part of a much larger
+store?
+Take q on a circle with constant velocity, F0 = F1 = 0, E0 = 0 and E1 = 1 + 21 sin q. Add a
+hidden bit h. For b = h ⊕ i define
+
+                             kb (r) = b(r + 2b)/4c ,      ri = e − Ei (q).
+
+An attempted move toggles both bits, provided both options fit and kb (r0 ) = kb (r1 ). The two
+partitions have boundaries separated by two units. Since |E1 − E0 | < 2, at least one partition
+allows the exchange at every point of the overlap. Averaging uniformly over the bit makes
+the observed rates look symmetric and strictly positive.
+
+The memory that survives
+Every actual history preserves b and the band number. Free flight preserves ri , and an allowed
+contact never crosses a band boundary. Consequently
+
+                                      aih ∝ 2−kb (ri ) exp(−v 2 )
+
+is a normalizable invariant density with active switching and zero feedback. The history
+changes which hidden states occur. A kernel measured by repeatedly randomizing h is the
+wrong kernel for the continuing observer.
+
+ A sufficient repair. If every full contact component above threshold contains every
+ visible load, take the maximum of the invariant density over a finite hidden fibre. It
+ is then common across the loads. Invertible hidden relabeling in flight preserves this
+ maximum. With comparable weights, the escape proof applies to it.
+
+A finite store, disconnected access, locked phases, external work and singular preparations
+require their own analysis. The supplement gives the exact hidden-bit replay. A positive
+response is conditional on continued access. There is no fixed cost per remembered bit in the
+proof.
+
+When Does Memory Gravitate? /     Working paper                              29 December 2026   13
+
+[[page 14]]
+DISTINCTIONS    /   GRAVITY                                                  13   IDENTIFICATION
+
+When the moving coordinate is a wave
+Consider a regular tensor perturbation on a flat patch. Write the spatial metric as γij =
+δij + qeij , so gij = −γij . Take a real transverse trace-free mode eij with −∆eij = ω 2 eij and
+R
+   e : e d3 x = 1 in a normalization volume. Here the indexed tensor is a mode profile. The
+material energy on earlier pages is a scalar.
+
+One contrast, two independently computed coefficients
+At fixed canonical covector p, ordinary mass-shell dispersion gives
+                                p                         eij pi pj
+                              ∂q m2 + γ ij pi pj     =−  p          .
+                                                   0    2 m2 + |p|2
+
+Thus for a material contrast at fixed positions and momenta, ∆E ′ = −∆Te /2, where Te =
+R
+  eij T ij d3 x. Include compensating store stresses or require them to have zero projected
+contrast. For the old opposite pairs, a unit local xx = −yy strain gives ∆E ′ = −9/10 for the
+x pair minus the y pair.
+On the same normalization, the linearized spatial Einstein tensor has TT part 12 (q̈ + ω 2 q)eij .
+Therefore
+                                ∆F = 2χ∆Te = −4χ∆E ′ .                                       (6)
+On a regular scalar contact reduction obeying this matching, Theorem 1 forces χ > 0. Under
+(5), 4χ = C/M . A canonical oscillator with inertia Z = M/C would have 4χZ = 1.
+
+  A projected equation alone does not give a closed oscillator. Other modes, constraints
+  and moving cuts can spoil (1). A match only at one zero-measure configuration requires
+  continuity and occupied shapes accumulating there. The next example imposes the grav-
+  itational constraint directly.
+
+When Does Memory Gravitate? /    Working paper                            29 December 2026     14
+
+[[page 15]]
+DISTINCTIONS   /   GRAVITY                                                    14   CONSTRAINTS
+
+What fails if the whole universe must recur?
+Suppose a common constraint fixes e = −Hg (Q, P ), with Hg = P ⊤ A(Q)P/2 + U (Q) and the
+canonical flight generated by Hg + Ei (Q). This is a separate model. There is no independent
+integration over e. Each flight preserves the internal store e − Ei and the reduced volume
+Ωi (e − Ei ) dQ dP .
+
+A stronger test on the constrained fibre
+For ϕ = Ei − Ej the common stationary density is constant along P − t∇ϕ within the overlap.
+Along this line,
+                      e(t) = e(0) + t g ⊤ AP − 12 t2 g ⊤ Ag, g = ∇ϕ.
+Hence g ⊤ Ag > 0 for every nonzero tested gradient. There are additional tests. Commuting a
+pair of vertical variations through a flight makes ∇(∇ϕ⊤ A∇ψ) another tested direction. This
+follows by the double bracket of the three Hamiltonian vector fields.
+
+The dangerous direction is volume
+                                                             P
+On a diagonal homogeneous torus put βj = log aj , V = exp( βj ). The gravitational kinetic
+matrix in proper time is A = (χ/V )(I − 11⊤ /2) with 1 = (1, 1, 1)⊤ . For two orthogonal pairs
+with a pressureless store the work difference has gradient (−a, b, 0) with a, b > 0. Its square
+for the matrix in parentheses is (a + b)2 /2.
+The additional gradient of χ(a + b)2 /(2V ) supplies, in combination, a direction (x, x, 1) with
+x > 1. Its square is 1/2 − 2x < 0. The constrained supplement derives both statements. For
+this example full recurrence with the stated access excludes both nonzero signs.
+
+  A clock that advances through the history should not automatically be included among
+  the variables required to return. Its removal has to respect the constraint.
+
+When Does Memory Gravitate? /   Working paper                            29 December 2026    15
+
+[[page 16]]
+DISTINCTIONS    /     GRAVITY                                                          15   EINSTEIN EXAMPLE
+
+Let the volume keep the time
+Change the matter constitutive law. Consider the exact homogeneous metric
+
+               X
+               3                                 X                                               p
+      dτ −
+         2
+                     e2βj ( dxj )2 ,   log V =       βj = bα,    qj = βj − 13 log V,        b=    3/2.
+               j=1                               j
+
+The xj are periodic of unit period. Shape q is a two-dimensional vector in the zero-sum plane.
+Work in fixed reference units and set Λ = 0. Pick a load potential Wi (q), a comoving store
+R ≥ 0 and D = D0 + c0 log V . This section uses a rescaled energy e = Wi + R. The physical
+total material energy is (e + D)/V .
+
+Check the stress before solving the field equation
+At fixed R, i take the negative derivative of material energy with respect to βj , divided by
+volume. This gives
+
+                         ρ = (e + D)/V 2 ,           pj = (e + D − c0 − ∂βj Wi )/V 2 .
+
+At a switch preserve q, β ′ , e by exchanging the load difference with R. There is no jump of
+energy density or momentum. The pressure can jump. The metric is continuously differen-
+tiable at a switch, with the field equation holding on the open flights and weakly across the
+interface.
+
+Direct reduction
+Use ds = dτ /V and primes in s. The spatial equations give βj′′ = χ(c0 /2 − ∂βj Wi ). The
+                           P        P
+normal constraint is V 2 [( β̇j )2 − β̇j2 ] = 2χ(e + D), with proper-time dots. Thus exactly
+
+                                   q ′ = v,   v ′ = −χ∇Wi ,     e′ = v · ∇Wi ,
+
+                                  α′2 = |v|2 + 2χ(e + D),          α′′ = bχc0 .
+Here q describes logarithmic lengths. Its normalization differs from page 14. No weak-field
+approximation was made.
+
+When Does Memory Gravitate? /          Working paper                                   29 December 2026   16
+
+[[page 17]]
+DISTINCTIONS    /   GRAVITY                                                   16   EINSTEIN EXAMPLE
+
+An operating distribution in an expanding world
+                                                  p
+Choose distinct centers bi and Wi = M0 + A 1 + |q − bi |2 . For χ > 0, the quantity E =
+|v|2 /(2χ) + e is conserved during flights and contacts. At fixed E, the store on each label sheet
+is
+                                   Ri = E − |v|2 /(2χ) − Wi (q).
+Pick E large enough that both options fit somewhere. The allowed domains are compact.
+Each free flight preserves d2 q d2 v and Ri . Swap at symmetric rate νh(R0 )h(R1 ) per unit s,
+where h(x) = x+ /(1+x+ ). The uniform probability on the two domains is stationary in shape
+variables, with strictly positive mean activity. Arbitrary ergodicity is unnecessary.
+
+An internal reading and a stress check
+For V0 ≥ 1, c0 ≥ A > 0, D0 ≥ 0, 2(M0 + D0 ) > c0 + A, we have 0 ≤ c0 + ∂βj Wi ≤ 2(e + D),
+so −ρ ≤ pj ≤ ρ. On the expanding branch
+                                        p
+                          α(s) = α0 +       2χ(E + D(V0 )) s + 12 bχc0 s2 .
+
+The volume reading fixes s monotonically and permits infinitely many units of it. For χ = 0,
+a moving volume requires constant nonzero v and shape drifts away. For χ < 0, a translating
+velocity line has an unlimited accessible end. Also c0 > 0 prevents indefinite expansion for
+that sign.
+
+  The model has a homogeneous load and a specified switching law. It exhibits recurrence
+  of reduced shapes, with a continually advancing volume. It does not construct a localized
+  apparatus capable of switching a whole universe.
+
+The physical energy (e+D)/V tends to zero. A fixed positive rest mass cannot be maintained
+from this budget indefinitely. The supplement also derives a dilution bound for nonzero
+quantum modes. This distinction matters for the original observer question.
+
+When Does Memory Gravitate? /   Working paper                                 29 December 2026   17
+
+[[page 18]]
+DISTINCTIONS      /   GRAVITY                                                            17   SECOND ROUTE
+
+Ten particles and one persistent bit
+The companion investigation found a finite experiment where the mobile particles
+finish in exactly the same state for both values of a bit. Their work against an incident
+wave can differ.
+In flight units use directions +x, −x, +y, −y of speed v0 = 3/5, energy E = 5/4. Call the
+two opposite pairs X = 0, Y = 1. At a coincidence interchange isolated opposite pairs,
+passing other configurations through. At a stationary memory replace the pair rule by the
+permutation
+                                    (p, m) 7→ (m, p ⊕ m).
+Start an X pair at the memory, four inward particles at the axis points of radius 2 and four
+inward horizontal particles at (±3, ±1). Change only the memory bit. Exact replay gives the
+following origin histories.
+
+                Initial bit     First       Third       Fifth      Final bit    Mobile ends
+                      0        X→X         Y →X        Y →Y            0             same
+                      1        X→Y         X→Y         X→Y             1             same
+
+Why the replay needs no physical grid
+All initial positions have even coordinate sum. After n flight units every coordinate sum has
+parity n. Collinear opponents begin each interval an even distance apart. Perpendicular paths
+can meet only at integer elapsed distances since their fixed coordinates are integral. The same
+reasoning applies to the stationary memory. Hence no unrecorded intermediate coincidence
+exists in the continuous straight-line realization.
+
+  The initial positions are tuned. The interaction plane, the memory frame and the scat-
+  tering rules are physical inputs. A device that supports the gate can also carry stress. Its
+  contribution must be included in a gravitational experiment.
+
+Branch notes XVI--XVIII supply the circuit. The independent Python replay checks all mobile positions and momen-
+ta, both memory endpoints and the complete signed collision history.
+
+When Does Memory Gravitate? /        Working paper                                   29 December 2026        18
+
+[[page 19]]
+DISTINCTIONS   /   GRAVITY                                                                  18   SECOND ROUTE
+
+Why the pressure has a fourth difference
+Let Si delay a packet by h and translate its center by hvi in space. For a compact unit-integral
+spacetime profile ρ0 , the signed excess of X → Y events in the second history is the smoothed
+version of the replay,
+
+                             Y
+                             4                                    Y
+                       c=          (1 − Si )ρ0 ,    δni = σi Li          (1 − Sj )ρ0 ,
+                             i=1                                  j̸=i
+
+where σ = (−1, −1, 1, 1), Di = ∂t + vi · ∇, and Li integrates delays along the i-th flight from
+0 to h. Since Di Li = 1 − Si , we get Di δni = σi c. The signed stress F = δT is conserved by
+four-momentum balance, and all mobile differences have compact support.
+
+Matter work fixes the work vector
+Use the half-strain convention γ = I + 2u in this section. Work delivered by matter to a free
+                R
+probe u is J = F : u̇ d4 x. Let u = diag(1, −1, 0)g(t − z) on the relevant region. Integrating
+by parts along all four segments gives
+                                           Z
+                                 J = 4Ev0 c g(t − z) d4 x.
+                                         2
+
+For the unsmeared history the five samples have coefficients (9/5)(1, −4, 6, −4, 1). A probe
+supported at the first layer realizes 9/5. A broad smooth pulse instead sees a fourth-order can-
+cellation. A finite-energy probe can agree on the local region by the compact TT construction
+in the branch notes.
+
+Use an auxiliary equation to represent a functional
+For smooth finite-energy tests define r by (r, u)w = J, using the free-wave inner product
+R
+  (ṙ : u̇ + ∇r : ∇u) d3 x. Equivalently solve the auxiliary retarded equation □r = F TT and
+take its outgoing data. The measured outgoing difference w is still arbitrary. Defining r does
+not impose an equation on w.
+
+When Does Memory Gravitate? /       Working paper                                        29 December 2026   19
+
+[[page 20]]
+DISTINCTIONS    /   GRAVITY                                                       19   SECOND ROUTE
+
+Different devices must balance each other
+Assume the same closed weak-field accounting for each device i, with work vector ri and
+emitted difference wi . Let x denote freely varied baseline outgoing data and Hϵ the actual
+radiation cost at amplitude ϵ, divided by ϵ2 . Take Hϵ (0) = 0, Hϵ ≥ 0. The substantive mixed
+endpoint hypothesis is
+
+                        Hϵ (x + wi ) − Hϵ (x) − Hϵ (wi ) = (ri , x)w + o(1).                      (7)
+
+It follows if changing the incident wave adds x to both outputs at the relevant order, the cor-
+responding mixed material energy loss is (ri , x)w , and no boundary, controller or hidden field
+absorbs any of that difference. Require this for each fixed baseline used below. Conservation
+with an unspecified environment is insufficient.
+
+Theorem 2. Reciprocity and positivity
+Evaluate (7) at x = wj and interchange i, j. Then
+
+                                       (ri , wj )w = (rj , wi )w .
+
+If each mixed residual is at most δ, the mismatch here is at most 2δ. With uncalibrated
+constant offsets, subtract two parallelogram paths at cost 4δ.
+                                    P                 P
+For integer coefficients n, set Rn =    n i ri , W n =   ni wi . Telescope (7) forward or backward
+for each fixed word, subtracting the same word with baseline zero. Put x = −W n in the
+resulting identity. Then
+
+                           Hϵ (W n) + Hϵ (−W n) −→ (Rn, W n)w ≥ 0.
+
+The quadratic inequality extends to real finite lists by rational scaling. If wi = 0, (7) forces
+ri = 0 by varying x.
+
+  For scalar responses wi = χi ri , each detectable device has χi > 0. Any two with (ri , rj )w 6=
+  0 must share the same coefficient. They need never collide.
+
+When Does Memory Gravitate? /    Working paper                                 29 December 2026   20
+
+[[page 21]]
+DISTINCTIONS   /   GRAVITY                                                  20   SECOND ROUTE
+
+From tested packets to a wave response
+Can one drop even the assumption that an emitted wave is proportional to the work
+packet? The following route uses a bound on gain and the timing of the first possible
+response.
+
+How much regularity enters?
+Assume kW zkw ≤ BkRzkw on real finite lists. One sufficient operational condition is a
+common energy floor lim inf Hϵ (y) ≥ c∗ kyk2w for both signs of every integer combination of
+outputs, with c∗ > 0. Page 20 then gives
+
+                         2c∗ kW nk2w ≤ (Rn, W n)w ≤ kRnkw kW nkw .
+
+Extend the norm bound by rational scaling. Mere positivity supplies no such uniform floor.
+
+Translate and rotate the device
+Include ordinary time and space translates and spatial rotations of the experiment, with both
+r, w transforming as free TT radiation. The assignment Rz 7→ W z is well defined by the norm
+bound. Page 20 makes it symmetric and positive. We use the ordinary finite-energy space,
+without a separate zero-frequency mode.
+The translates span densely once the positive-frequency work amplitudes span the two po-
+larizations almost everywhere. Indeed orthogonality to all translates says that the Fourier
+transform of their product with any proposed orthogonal field vanishes. This product is inte-
+grable by Cauchy–Schwarz. The two frequency cones are disjoint off zero. Fourier uniqueness
+proves the claim.
+Along the normal to the circuit the two rotations separated by π/4 give independent polar-
+izations except at isolated radial zeros. The fixed pulse of page 22 has continuous amplitudes.
+Nearby directions therefore work, and countably many rotations cover almost all frequencies
+and directions.
+
+ The assignment extends to a bounded positive self-adjoint operator on the wave space.
+ This derives linearity on the comparison data. It does not assert linearity of the entire
+ material dynamics.
+
+When Does Memory Gravitate? /   Working paper                           29 December 2026    21
+
+[[page 22]]
+DISTINCTIONS   /   GRAVITY                                                   21   SECOND ROUTE
+
+A single pulse shape is enough
+The operator commutes with translations. In Fourier space it is a measurable bounded Her-
+mitian multiplier on the two transverse polarizations. Indeed translations generate the scalar
+spectral projections, so the operator preserves every spectral subset and acts by matrices on
+the multiplicity fibres. Rotation covariance gives a representative in transported real trans-
+verse frames, with the same radial matrix M (s) in every direction.
+More explicitly, one can average the equivariant multiplier over the compact rotation group,
+transporting back both slots. Fubini gives the same multiplier almost everywhere, now equiv-
+ariant at almost every radius. Stabilizer rotations act as planar rotations through twice the
+frame angle. For signed frequency s, reality and self-adjointness give
+
+                             M (−s) = M (s),       M (s)∗ = M (s).
+
+Use the first possible arrival
+Use a fixed compact nonnegative smoothing of the point experiment. In each spacetime
+coordinate convolve ten unit-mass interval densities of width d. Shift the normal retarded
+coordinate τ = t − z so that its support starts at zero. The marginal in τ is the convolution
+of twenty boxes. This finite regularity suffices for the wave norm.
+Use the derivative of outgoing radiation in τ as wave data. For the retarded wave the far-field
+profile is a constant times the transverse projection of the integral of F on t − n · x = τ .
+This follows by taking the large-radius limit in the retarded 3 + 1 wave kernel. In the normal
+direction the projection of Li integrates a delay from 0 to h. Its one time derivative gives
+1 − Sh . Together the two rotated work columns, up to constant normalization, thus have
+transfer function                                           20
+                                        −ish 4   1 − e−isd
+                                 (1 − e     )                  I.
+                                                    isd
+One further derivative, equivalently a radiative curvature reading, multiplies both slots by is.
+Assume the emitted profiles have no signal before zero. A statement on interior rays needs
+regularity. Directional continuity of the measured profiles as distributions suffices, since the
+radial multiplier is bounded and the input profiles are continuous in the wave norm along the
+directions used.
+
+When Does Memory Gravitate? /    Working paper                           29 December 2026    22
+
+[[page 23]]
+DISTINCTIONS     /   GRAVITY                                                        22   SECOND ROUTE
+
+The front excludes memory in the response
+Theorem 3. Under (7), bounded gain, the indicated copy symmetries, fixed smoothing and
+front condition, the emitted differences obey w = χrad r with a single χrad > 0 on the tested
+free radiation space.
+
+Proof by removing one delay at a time
+Let m be the one-dimensional inverse Fourier transform of M , in the convention that Sa delays
+by a > 0. Differentiate the two observed wave-derivative profiles twenty times in distributions.
+Differentiation cannot make a signal arrive earlier. Page 22 gives
+
+                                supp(1 − Sh )4 (1 − Sd )20 m ⊆ [0, ∞).
+
+For any intermediate matrix distribution B, suppose (1 − Sa )B vanishes before zero. Then
+B has the same pairing with any smooth compact pre-front test as with every translate of
+                                                                                  b is bounded
+that test to earlier times by multiples of a. These pairings tend to zero. Indeed B
+times a finite trigonometric polynomial and the transformed test is rapidly decreasing, so the
+Riemann–Lebesgue lemma applies. Thus B vanishes before zero. Strip all 24 differences.
+Reality and Hermitian symmetry give m(−t) = m(t)⊤ . The kernel therefore has support
+only at zero. A distribution supported at a point is a finite sum of derivatives of the delta
+distribution. Its Fourier transform is a polynomial. Boundedness makes it constant. The
+constant is real symmetric and commutes with planar rotations, hence scalar. Positivity and
+the nonzero work test fix its sign.                                                        □
+
+  What would survive? Without the gain bound, M (s) = (1 + ℓ2 s2 )I preserves fronts
+  and positivity. On regular data (7) holds with H(x) = (x, M −1 x)w /2. Without the front
+  test, M = (2 + cos(sℓ))I is bounded and reciprocal but has an advanced copy.
+
+Using only curvature gives the same support argument for m′ . Boundedness removes a possible 1/s term. No
+boost, parity or scale covariance is used on this route.
+
+When Does Memory Gravitate? /      Working paper                                29 December 2026      23
+
+[[page 24]]
+DISTINCTIONS   /   GRAVITY                                                 23   NORMALIZATION
+
+The energy scale follows the same coefficient
+Let G0 denote the additive group of integer combinations of the emitted packets and their
+spacetime translates. The previous theorem gives wi = χrad ri . On G0 put
+
+                                                          kyk2w
+                                      Lϵ (y) = Hϵ (y) −         .
+                                                          2χrad
+
+Telescoping (7) gives Lϵ (y + z) = Lϵ (y) + Lϵ (z) + o(1) for each fixed pair. Applying this at
+z = −y, nonnegativity of both radiation costs bounds lim sup |Lϵ (y)| ≤ kyk2w /(2χrad ).
+
+Why integer combinations suffice
+For a regular emitted packet w, n(Tt/n w − w) belongs to G0 and converges in wave norm
+to t∂t w for every real t. Our fixed smoothing permits that derivative. These differentiated
+translates still span densely, since nonzero frequency preserves polarization rank. Thus the
+group closure contains the whole space.
+Choose z in the group arbitrarily close to y/n. By asymptotic additivity,
+
+                                                  nkzk2w + ky − nzk2w
+                             lim sup |Lϵ (y)| ≤                       .
+                                ϵ→0                      2χrad
+
+Take the approximation limit at fixed n and then n → ∞. Thus Hϵ (y) → kyk2w /(2χrad ) on the
+group. A continuous limiting assignment extends this to all packets. Density alone cannot
+justify the latter step.
+                                              R
+ For the full strain h = 2u, the coefficient of (|ḣ|2 + |∇h|2 ) is 1/(8χrad ). The resulting
+ mode inertia is 1/(4χrad ), in agreement with page 14 if both experiments measure the
+ same field.
+
+This identifies an outgoing wave law. A term invisible on the light cone can still change
+the static field, the constraints or the near field. The collision argument for local curvature
+remains a separate premise.
+
+When Does Memory Gravitate? /    Working paper                            29 December 2026   24
+
+[[page 25]]
+DISTINCTIONS         /   GRAVITY                                                               24    RESONANCE
+
+A passive detector at resonance
+                                                                         ′′
+Consider
+           a closed two-coordinate linear comparison with z = (q, x), z = −Az and A =
+  ω −β
+   2
+
+  −α ν 2
+          . The wave drives the reading through α 6= 0. Allow any conserved strictly positive
+quadratic form, including position–velocity terms. Write its velocity block as B = ( Zc mc ).
+
+A calibration independent of the unknown cross term
+                       0 I
+
+The flow matrix is −A    0 . In the conservation equation for the quadratic form the mixed
+block sets the position block to A⊤ B = BA. Hence
+                                                            √
+                           Zβ − mα = c(ν 2 − ω 2 ),   |c| < Zm.
+
+At resonance, Zβ = mα exactly. If the independent stress calibration gives β = 4χmα,
+then 4χZ = 1. The sign at resonance also follows directly from boundedness. A zero return
+produces a Jordan block and a negative product αβ gives a complex squared frequency. Full
+positive stability requires 0 < αβ < ω 4 there.
+                         One-way drive                                        Mutual response
+           Wave
+                                                           1.0
+   5       Reading
+                                                           0.5
+
+   0                                                       0.0
+
+                                                         −0.5
+ −5
+                                                         −1.0
+       0          20          40        60         80            0       20          40        60            80
+                    Phase of uncoupled mode                                Phase of uncoupled mode
+
+Unit frequencies, initial wave displacement one and all other initial data zero. Left, α = 0.18, β = 0. Right, both
+equal 0.18. Vertical scales differ. These are exact solutions of the displayed model.
+
+Off resonance a zero return is possible. Set y = x − αq/(ν 2 − ω 2 ). For β = 0 the two free
+oscillators q, y have a positive conserved energy. Its cross term hides the one-way drive. Real
+damping, additional modes and a pumped detector require their own accounts.
+
+When Does Memory Gravitate? /         Working paper                                    29 December 2026           25
+
+[[page 26]]
+DISTINCTIONS    /   GRAVITY                                                        25   INFORMATION
+
+How much of a wave must a record disturb?
+Let U be a closed comparison of two relational cuts. On a reduced classical phase space, let
+Gi , Gf be an initial geometric quantity and its proposed vacuum continuation. For a future
+record B, bracket preservation gives
+
+                        {U ∗ B, Gi } − U ∗ {B, Gf } = {U ∗ B, Gi − U ∗ Gf }.
+
+A mismatch excludes exact autonomous propagation of even this one quantity. A reading
+of a commuting coordinate alone can miss the change. For instance the canonical shear
+x′ = x + gq, P ′ = P − gp, q ′ = q, p′ = p writes a record while changing only the conjugate
+geometric momentum.
+
+A quantitative version
+For a unitary comparison at an input state consider the corrected family eiθGf /ℏ U e−iθGi /ℏ . At
+θ = 0 its pulled-back tangent generator is K = Gi − U † Gf U . For any fixed readout with
+classical Fisher information I,
+                                              Z
+                         I ≤ 4 Var(K)/ℏ ,
+                                       2
+                                                 σK,θ dθ ≥ ℏ arcsin d.
+
+The second expression integrates the local speed bound between two family members with
+readout total variation d. Use the input state advanced by e−iθGi /ℏ to evaluate the variance
+of K.
+Proof. Purify the state. For a pulled-back effect Mj , centering K and applying Cauchy–
+                                                                         √
+Schwarz gives ℏ2 (p′j )2 ≤ 4pj h∆KMj ∆Ki. Sum and use the arc length of ( pj )j , whose speed
+  √                                      √
+is I/2. Its endpoint overlap is at most 1 − d2 by Cauchy–Schwarz. Use continuous limits
+at zeros.                                                                                  □
+
+  Assume finite dimensions or regular common domains. This measures conjugate distur-
+  bance. The actual energy increase can vanish. A classical control parameter with no
+  physical conjugate can evade the argument altogether.
+
+When Does Memory Gravitate? /   Working paper                                  29 December 2026   26
+
+[[page 27]]
+DISTINCTIONS    /   GRAVITY                                                      26   BRANCH CHECK
+
+A geometric reading on two cuts
+The branch supplied an explicit choice of G. Here hij = δgij denotes the perturbation of
+the spacetime components, with the opposite sign to the spatial strain. Take a compactly
+supported free TT test f in a flat diamond, with A = ∆f . Spatial loop data give
+                                 Z                    Z
+                        C[f ] = δ Rkilj fij d x = − 2 h : A d3 x.
+                                     kl       3     1
+
+The derivative ∂t C[f ] below holds f fixed. The combination
+                                                    Z
+                       G = −2(∂t C[f ] − C[∂t f ]) = (A : ḣ − Ȧ : h) d3 x
+                              R
+satisfies K = Gi − U ∗ Gf = 2χ A : T d4 x by integration against the linearized equation. The
+test has no boundary flux. The construction uses neither a full physical tensor factor nor an
+independent operation on every mode.
+
+A one-input bound from note XV
+In an operator model require the same identity as a form on the tested vectors. For a
+reflected answer Y = Y † = Y −1 , let Z = U † Y U , c = |=hZψ, Kψi|. Bound the speed of
+                                                                    R
+all charged kinetic carriers by v∗ . Write a(t) = supx kAkop , L = a dt, H = |χ|LhEiψ and
+         R
+X = |χ| a htr Tsp iψ d4 x. Assume conserved total energy and hEiZψ ≤ κhEiψ .
+                                                                      p
+The form bound ±A : T ≤ a tr Tsp and Cauchy–Schwarz give c ≤ 2 Xκv∗2 H, 0 ≤ X ≤ v∗2 H.
+Consequently
+                                     c                       (3 + v∗2 )c
+                        |χ| ≥ 2 √           ,    3H + X ≥          √ .
+                              2v∗ κLhEiψ                       2v∗2 κ
+These are total weighted bounds. They assume positive kinetic forms and calibrated tan-
+gents. The operator identity does not follow from a classical metric equation sourced only by
+expectation values.
+
+When Does Memory Gravitate? /   Working paper                                 29 December 2026   27
+
+[[page 28]]
+DISTINCTIONS   /   GRAVITY                                                    27   CONFINEMENT
+
+What holds a working observer together?
+The moving carriers of a localized observer have to turn around. In a regular isolated spherical
+region set g = e2µ dt2 − e2λ dr2 − r2 dΩ2 . Let ρ, j, p, p⊥ be local energy, outward flux, radial
+pressure and each transverse pressure. Put
+                                   Z r                      Z R
+                                        2
+                       E(r) = 4π       s ρ ds,     V = 4π        r3 e2λ j dr.
+                                    0                       0
+                                  R
+With dW = 4πr2 eµ+λ dr dt and P = (p + 2p⊥ ) dW , radial stress conservation gives, when
+the boundary pressure vanishes,
+                                Z
+                                             χE(r) Λr2
+                      P − ∆V = e (ρ + p)
+                                  2λ
+                                                    +        dW.
+                                              8πr      3
+
+Multiply the radial divergence equation by 4πr3 in undensitized form and substitute the two
+radial Einstein constraints. The detailed cancellation and the boundary term are in Traffic.
+Thus for ρ ≥ 0, ρ + p ≥ 0, Λ ≤ 0, a single return with ∆V = 0, P > 0 forces χ > 0.
+For χ ≤ 0, Λ = 0, |j| ≤ ρ one has e2λ ≤ 1 and |V | ≤ REmax . Hence P ≤ 2REmax over the
+entire history considered. Kinetic comparison carriers charge |p| dℓ to this integral. Sustained
+positive net traffic exhausts it.
+
+  Count the walls. A photon cavity in flat spacetime supplies negative stresses in the
+  walls. Their tension cancels the positive integrated pressure. A compact spatial quotient
+  can return carriers with no wall. A confining cosmological term can also do the job.
+
+For stationary isolated systems the supplement removes spherical symmetry by applying
+positive-mass rigidity to an auxiliary three-metric. It supplies a second sign test using t-
+wo orbital frequencies when Λ is unknown.
+
+When Does Memory Gravitate? /   Working paper                             29 December 2026    28
+
+[[page 29]]
+DISTINCTIONS   /   GRAVITY                                             28   SHARED REFERENCES
+
+Can an observer price the same coupling?
+The capacity calculation in the earlier spatial paper gives an independent comparison if its
+metric and clock match the actual ones. Let h = r4 h̄, N = ∂τ log r the unit-mean response
+to a change of volume budget, and λ the volume multiplier. Use marginal service α + βE per
+particle in local units. Here P is the spatial trace of stress and n the particle density.
+
+Why that price and why pressure?
+Conservation of a continuous isotropic marginal price w(E) in the same right-angle collision,
+under all boosts and orientations, gives w(x + y) + w(x − y) = 2w(x) over open midpoint
+intervals. Local affinity extends down to the rest energy by boosting one incoming particle to
+rest. The remaining particle-number term need not vanish in an elastic collision.
+Redshifting canonical momenta at fixed reference populations gives ∂log r (r6 ρ) = −2r6 P . If N
+is also the lapse on a constant-mean-curvature foliation with trace K, eliminating the shear
+norm between the Hamiltonian constraint, the lapse equation and the capacity derivative
+gives
+
+                 K̇ + λ′ = N K 2 + 3Λ − 12λ + 21 (4κβ − χ)(3ρ − P ) + 6καn .
+Here κ > 0 is the service coefficient and the prime is a budget derivative, distinct from the
+time derivative. The supplement derives each input and gives nondegenerate examples for the
+rank test.
+
+  If 1, N, N (3ρ − P ), N n have rank four across the tested slice, the identity forces α =
+  0, χ = 4κβ. The service price selects a positive sign precisely when its energy slope is
+  positive.
+
+The agreement of marginal response and physical lapse is the hard assumption. Intrinsic
+curvature from shared costs can occur on a bent slice of flat spacetime. The companion
+calculation exhibits such a slice and a pointwise test that can exclude ambient flatness despite
+unknown extrinsic curvature.
+
+When Does Memory Gravitate? /   Working paper                            29 December 2026    29
+
+[[page 30]]
+DISTINCTIONS   /   GRAVITY                                                      29   STABILITY
+
+How exact is the pulse experiment?
+A smooth version from branch note XXIV
+The fixed finite convolution on page 22 can be replaced by a single infinitely smooth pulse.
+                           P
+Choose widths dj > 0 with j dj < ∞. The sum of independent uniforms on [0, dj ] converges
+to a compactly supported probability measure. Every finite prefix contributes polynomial
+Fourier decay of its own order. Thus the full measure and every infinite tail have smooth
+densities.
+Use this construction in time and reflected longitudinal position, interleaving their box se-
+quences. After removing the four flight differences, m convolved with the entire sequence
+has no earlier support. Differentiate once. The first box yields (1 − Sd1 )/d1 . Page 23 re-
+moves that difference and proves the same support for the tail convolution. Repeat. The
+remaining supports of the smoothing kernels shrink to zero, so their convolutions tend to m
+in distributions.
+
+A small precursor is weaker than no precursor
+Let b be any one finite-energy input profile and let the comparison multiplier be
+
+                             MS (s) = (1 + η1|s|>S )I,   0 < η ≤ 1.
+
+It is bounded, positive, real and reciprocal. With a unitary Fourier convention the norm of
+the additional output is
+                                      Z                 1/2
+                                   η          b
+                                             |b(s)| ds
+                                                   2
+                                                            .
+                                          |s|>S
+
+The size before the front is bounded by this same quantity. It tends to zero, even for a fixed
+finite list of pulses. Yet the multiplier remains at least η/2 away from every constant in
+uniform operator norm. Use H(x) = (x, MS−1 x)w /2 for an exact mixed ledger.
+
+ The front theorem is an exact identifiability result. An experimental error bar on a single
+ pulse cannot certify universal frequency independence. A quantitative claim must specify
+ a bandwidth, a family of probes, or further regularity.
+
+The same caution applies to the return theorem. Very high but finite store ceilings can hide
+beyond the longest observation.
+
+When Does Memory Gravitate? /    Working paper                         29 December 2026    30
+
+[[page 31]]
+DISTINCTIONS    /   GRAVITY                                                        30   SYNTHESIS
+
+What the two arguments have in common
+A load can change what the world does. There are two ways of comparing that
+change with the work the load can take from the world.
+
+                        Repeated contacts                    Outgoing radiation
+    Work data           Energy gradient gi                   Wave functional ri
+    Response            Acceleration change fi               Emission change wi
+    Pairing             −gi · fj                             (ri , wj )w
+    Symmetry            Two comparisons cannot translate     Two orders of the same increments
+                        a finite density up an endless en-   have the same endpoint cost.
+                        ergy axis.
+    Sign                A bounded operating range must       Opposite outgoing waves have
+                        retain mass.                         nonnegative total cost.
+    Main risk           History can close an apparently      The controller can absorb the
+                        open switch.                         mixed part of the work.
+
+An experimentally meaningful disagreement
+When the same physical TT coordinate, source, units and full energy budget validate all three
+calibrations, they must satisfy
+                                  C
+                                      = 4χrad = 16κβ.
+                                  M
+Here C/M is the scalar full-strain return statistic, and κβ is independently obtained from
+the spatial capacity experiment. Equating the radiative and local couplings requires the prior
+universal source identification. The equality tests consistency. It leaves the numerical value
+of Newton’s constant open.
+
+What would close the remaining gap?
+Build a localized, energy-conserving controller for the ten-particle history in a variable ge-
+ometry. Include its return signals and supporting stresses. Compute the mixed work with a
+separately prepared wave while tracking the controller on both final cuts. An uncompensated
+term in another sector would identify exactly which assumption in (7) fails. A proof of closure
+there would connect active memory to the radiation calculation within one apparatus.
+
+When Does Memory Gravitate? /      Working paper                           29 December 2026      31
+
+[[page 32]]
+DISTINCTIONS    /   GRAVITY                                                              31   RECORD
+
+Proofs, precedents and verification
+Internal record
+The comparison starts with One Collision and the Field Equation, especially the zero-response
+example, and the companion The Collision That Chooses Itself. The capacity starting point is
+Before There Is Space, pp. 19–23. In the packet, the paired branch notes preserve the division
+of work. Incoming XIII–XV supply the two-cut test. XVI–XX supply the moving-particle
+circuit, work filter and endpoint comparison. XXI–XXIV give the radiation argument using
+symmetries and the smooth pulse extension. Outgoing VII–XVI develop the work, reciprocity
+and front tests. The paper uses a direct bounded-operator version throughout.
+
+Selected literature
+Bakhtin and Hurth, Invariant densities for dynamical systems with random switching. Background
+for switched flows and bracket methods. Our argument directly extracts the common density under
+a specified invariant reference measure.
+Baym, Patil and Pethick, Damping of gravitational waves by matter. Kinetic wave response and
+collisions. Giovannini, Assigning Quantum-Mechanical Initial Conditions to Cosmological Perturba-
+tions, for comparison with the conventional quadratic tensor normalization.
+Calogero, Calvo, Sánchez and Soler, Virial inequalities for steady states in relativistic galactic dy-
+namics, Lemma 3. Agostiniani, Mazzieri and Oronzio, A Green’s function proof of the Positive Mass
+Theorem, for Riemannian mass rigidity.
+Beckman, Gottesman, Nielsen and Preskill, Causal and localizable quantum operations. Escher and
+collaborators, Quantum Metrological Limits via a Variational Approach. These give context for
+one-way channels and bounds using environment generators.
+
+What was checked
+The packet includes exact arithmetic, symbolic checks, a numerical lab, source and six technical
+supplements. Ten Lean lemmas check algebra used in the sign, calibration, echo, constraint and
+virial arguments. The measure theory, Fourier support, physical reductions and full paper are
+human-readable derivations. None has an end-to-end machine certificate. The data are constructed
+examples. No outside peer review is implied.
+
+When Does Memory Gravitate? /     Working paper                               29 December 2026     32

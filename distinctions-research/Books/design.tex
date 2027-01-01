@@ -1,0 +1,60 @@
+\documentclass[11pt,oneside]{article}
+\usepackage[paperwidth=7.15in,paperheight=9.55in,left=.83in,right=.83in,top=.88in,bottom=.85in,headheight=15pt,headsep=20pt,footskip=31pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,xcolor,fontspec,needspace,fancyhdr,tikz,xurl}
+\usepackage[unicode,hidelinks,bookmarksopen=false,pdfencoding=auto]{hyperref}
+\usetikzlibrary{arrows.meta,calc}
+\setmainfont{Liberation Serif}[Ligatures=TeX,Scale=1.055]
+\setsansfont{Lato}[Scale=.89]
+\setmonofont{Liberation Mono}[Scale=.81]
+\newfontfamily\displayfamily{Noto Serif Display}
+\newfontfamily\labelfamily{Lato}[LetterSpace=8]
+\definecolor{ink}{HTML}{132F36}
+\definecolor{night}{HTML}{0B3038}
+\definecolor{wave}{HTML}{006E6A}
+\definecolor{reed}{HTML}{9F4625}
+\definecolor{grey}{HTML}{425F66}
+\definecolor{cream}{HTML}{FAF4E4}
+\definecolor{linecol}{HTML}{BCCFCA}
+\definecolor{jade}{HTML}{9DD4BD}
+\definecolor{orange}{HTML}{F3AD61}
+\definecolor{light}{HTML}{ECF5F1}
+\definecolor{burnt}{HTML}{943B1D}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{1.9pt plus .7pt minus .6pt}
+\renewcommand{\baselinestretch}{1.105}
+\setlength{\emergencystretch}{2.3em}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\lefthyphenmin=3\relax\righthyphenmin=3\relax\hyphenpenalty=1800\relax
+\raggedbottom
+\widowpenalty=10000\clubpenalty=10000\displaywidowpenalty=10000
+\newcommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{1pt}}
+\newcommand{\passthrough}[1]{#1}
+\newcommand{\smallcap}[1]{{\labelfamily\bfseries\fontsize{8}{10}\selectfont #1}}
+\newcommand{\headtext}{}
+\newcommand{\bookname}{}
+\newcommand{\series}{}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\color{wave}\smallcap{DISTINCTIONS}}
+\fancyhead[R]{\color{grey}\sffamily\small\headtext}
+\fancyfoot[L]{\color{grey}\sffamily\footnotesize\bookname}
+\fancyfoot[R]{\color{ink}\sffamily\small\bfseries\thepage}
+\fancypagestyle{opening}{\fancyhead{}}
+\newcommand{\opener}[4]{%
+ \clearpage\thispagestyle{opening}\renewcommand{\headtext}{#2}
+ \phantomsection\label{#1}\pdfbookmark[1]{#2}{m#1}%
+ \noindent{\color{wave}\smallcap{#3}}\hfill{\color{reed}\smallcap{#4}}\par
+ \vspace{2pt}\noindent{\color{linecol}\rule{\linewidth}{.65pt}}\par
+ \vspace{12pt}{\color{ink}\displayfamily\bfseries\fontsize{26}{30}\selectfont\raggedright\noindent #2\par}\vspace{13pt}\noindent\ignorespaces}
+\newcommand{\subhead}[1]{\par\Needspace{5\baselineskip}\vspace{11pt}%
+ {\sffamily\bfseries\color{wave}\fontsize{14}{17}\selectfont\raggedright\noindent #1\par}\nobreak\vspace{3pt}\noindent\ignorespaces}
+\newcommand{\evidence}{\par\Needspace{6\baselineskip}\vspace{11pt}\noindent{\color{linecol}\rule{\linewidth}{.6pt}}\par\nobreak
+ \noindent{\smallcap{EVIDENCE AND FURTHER READING}}\par\nobreak\vspace{2pt}\color{grey}\sffamily\fontsize{9.4}{12.4}\selectfont\setlength{\parindent}{0pt}\raggedright}
+\newcommand{\topic}[1]{\vspace{7pt}\noindent{\color{reed}\smallcap{#1}}\par\nobreak\vspace{2pt}}
+\newcommand{\tocitem}[3]{\noindent{\sffamily\fontsize{10.8}{13.5}\selectfont\makebox[.33in][l]{\color{wave}\bfseries #2}#3\hfill\textbf{\pageref*{#1}}}\par}
+\newcommand{\chartnote}[1]{\par\vspace{2pt}{\sffamily\fontsize{9.6}{12}\selectfont\raggedright\color{grey}\noindent #1\par}\vspace{6pt}}
+\newenvironment{chart}{\par\vspace{6pt}\noindent\begin{minipage}{\linewidth}\centering\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small]}{\end{tikzpicture}\end{minipage}\par}
+\begin{document}
+\color{ink}

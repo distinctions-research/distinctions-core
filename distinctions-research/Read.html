@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'self' file: 'unsafe-inline';script-src 'self' file:;img-src 'self' file:;object-src 'none';base-uri 'none'">
+<title>Reading room · Distinctions</title>
+<link rel="stylesheet" href="Reader/style.css">
+<link rel="stylesheet" href="Reader/reading.css">
+</head>
+<body>
+<a class="skip" href="#reading">Skip to text</a>
+<div class="frame">
+<nav class="mast" aria-label="Collection"><a class="name" href="index.html">Distinctions</a>
+<a href="index.html#books">Books</a><a href="#Guide/README.md">Guide</a><a href="#maps/PROBLEMS.md">Problems</a><a href="Explore.html">Theorem finder</a></nav>
+<div id="bar">
+<label for="shelf">Read</label><select id="shelf" aria-label="Books and guides"></select>
+<div class="size"><button id="less" aria-label="Smaller type">A−</button><button id="more" aria-label="Larger type">A+</button></div>
+<a id="pdf" hidden>PDF</a><a id="raw" hidden>Source</a>
+</div>
+<div class="spread">
+<aside><details id="menu" open><summary id="title">On this page</summary><nav aria-label="Contents" id="toc"></nav></details></aside>
+<main id="reading" tabindex="-1">
+<noscript>The screen edition uses JavaScript to read local files. The <a href="Books/What_a_World_Must_Remember.pdf">monograph</a>, <a href="Books/How_the_Question_Changed.pdf">journey</a> and <a href="Guide/README.md">guide</a> are available separately.</noscript>
+<article id="copy"></article>
+</main>
+</div>
+<footer class="colophon"><span>Distinctions · Reading room</span><a href="index.html">Home</a><a href="#Books/README.md">Chapter guide</a><a href="Explore.html">Search</a></footer>
+</div>
+<script src="Reader/data/contents.js"></script><script src="Reader/reading.js"></script>
+</body></html>

@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>What the Clock Gives Back · Interactive lab</title>
+<style>
+:root{--ink:#152e47;--mute:#466276;--sea:#00665d;--mist:#e1f3ec;--rule:#cfdfdd;--paper:#f8f9f5;--rust:#aa4421;--sand:#fbecdf;--blue:#3f5291;--white:#fff;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.56 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}main,header>div{width:min(1160px,94%);margin:auto}
+header{background:var(--ink);color:#fff}header>div{min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;padding-block:12px}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}header a{text-decoration:none;color:#deefec;font-size:.85rem}header nav{display:flex;gap:20px;flex-wrap:wrap}
+.kicker,.sectionno,.mini,.tag{font-weight:750;font-size:.73rem;letter-spacing:.135em;text-transform:uppercase}
+.kicker{color:#c4e8de}.kicker span{color:white;padding-right:10px}
+.hero{padding:36px 0 24px;display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:center}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.04;letter-spacing:-.032em}h1{font-size:clamp(2.3rem,5vw,3.95rem);max-width:700px}
+h2{font-size:clamp(1.8rem,3.4vw,2.7rem)}h3{font-size:1.09rem;line-height:1.27}p+p{margin-top:.65em}.sub,.caption,.small{color:var(--mute)}.sub{font-size:1.03rem;line-height:1.57}.caption{font-size:.84rem;line-height:1.5}.small{font-size:.91rem}.mini,.sectionno{color:var(--sea)}.sectionno{margin:0 0 10px}
+.panel,.metrics{border:1px solid var(--rule);background:#fff;border-radius:13px;overflow:hidden;min-width:0}
+button,input,select{font:inherit;accent-color:var(--sea);cursor:pointer}button,select{line-height:1.2;border:1px solid #abc5c5;border-radius:6px;background:white;color:var(--ink);padding:9px 13px;font-size:.85rem;font-weight:650}
+button:hover,button[aria-pressed=true]{background:var(--mist);border-color:var(--sea);color:var(--sea)}
+:focus-visible{outline:3px solid #dc8d2c;outline-offset:4px}input[type=range]{display:block;width:100%;margin:10px 0 0;height:23px}input[type=checkbox]{width:19px;height:19px;flex-shrink:0;margin:2px 0}
+fieldset{border:0;margin:0;padding:0}
+.world{display:grid;grid-template-columns:34% 66%;align-items:stretch}
+.settings{padding:22px 23px 20px;background:#f0f6f3;border-right:1px solid var(--rule)}
+.line,.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.row{align-items:center}.row button{font-size:.8rem;padding:7px 10px}.controls{margin-top:19px}.line label{font-weight:650;font-size:.93rem}.line output{color:var(--sea);font-weight:750;font-size:1.1rem}
+.extrema{color:var(--mute);display:flex;justify-content:space-between;font-size:.74rem}
+.choices{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}.choices button{flex:1;padding:8px 6px}
+.check{display:flex;gap:10px;align-items:flex-start;border-top:1px solid #cbdcd6;margin-top:18px;padding-top:17px;font-size:.92rem;line-height:1.3;cursor:pointer}
+.check strong{display:block;margin-bottom:6px}.check .caption{display:block}.mainchart{padding:22px 24px}
+.tag{color:var(--rust);background:var(--sand);border-radius:20px;letter-spacing:.05em;font-size:.69rem;padding:6px 11px}.tag.in{background:var(--mist);color:var(--sea)}
+svg{width:100%;height:auto;display:block;overflow:visible;font-family:inherit}svg text{font-family:inherit;font-size:12px}svg .tiny{font-size:11px}svg .bold{font-weight:700}
+#sky{margin:12px auto 6px}#sky,#curve,#relay{touch-action:pan-y}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:16px}
+.meas{padding:16px 20px;border-right:1px solid var(--rule);min-width:0}.meas:last-child{border-right:0}
+.meas small,.meas span{display:block;color:var(--mute);font-size:.8rem;font-weight:550}.meas output,.bignum{display:block;letter-spacing:-.025em;line-height:1.25;font-weight:700;font-size:clamp(1.35rem,2.8vw,2rem);white-space:nowrap;overflow-wrap:normal}
+.meas strong,.teal{color:var(--sea)}.rust{color:var(--rust)}.meas span{font-weight:400}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:4px 0 17px}.tiles div{padding:12px 10px;border-top:2px solid var(--rule);font-size:.81rem;color:var(--mute)}.tiles b{display:block;color:var(--ink);font-size:1.12rem}
+.note{padding:15px 17px;background:var(--mist);font-size:.93rem;line-height:1.5;border-radius:8px}.note.warn{background:var(--sand)}.note strong{color:var(--sea)}.note.warn strong{color:var(--rust)}
+.grid{display:grid;grid-template-columns:1.53fr 1fr;gap:23px;align-items:center;padding:23px}.grid>*{min-width:0}
+.gap{margin-top:16px}.pad{padding:21px 23px}.block{margin-top:42px;scroll-margin-top:15px}.block>.sub{max-width:820px;margin-top:13px;margin-bottom:20px}.sep{border-top:1px solid var(--rule);padding-top:16px;margin-top:17px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.81rem;color:var(--mute);margin:11px 0 3px}.legend i{width:19px;display:inline-block;border-top:3px solid var(--sea);vertical-align:middle;margin-right:6px}.legend .dash{border-color:var(--blue);border-top-style:dashed}.legend .red{border-color:var(--rust)}
+.details{border-bottom:1px solid var(--rule);margin-top:10px;padding:0 0 8px}.details p,.details li{font-size:.91rem;max-width:900px}.details>div{padding:4px 0 13px}summary{cursor:pointer;padding:10px 0;font-size:.93rem;font-weight:650;color:var(--sea)}
+.math{font-family:var(--mono);font-size:.85rem;padding:13px 16px;color:#17374e;background:#eff4f2;overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.75;border-radius:5px;margin:10px 0}
+kbd{font:inherit;color:var(--sea);font-weight:700}.foot{font-size:.83rem;margin:30px 0;padding:20px 0;color:var(--mute);border-top:1px solid var(--rule)}
+.echo{display:grid;grid-template-columns:1.1fr 1fr;gap:25px}.echo .line{font-size:.88rem;border-bottom:1px solid var(--rule);padding:8px 0}.echo .line span{color:var(--mute)}.echo .line b{font-family:var(--mono);font-size:.9rem}
+#echoNum{font-size:2.3rem}.relayrow{display:flex;gap:20px;align-items:baseline;flex-wrap:wrap}.relayrow .bignum{font-size:1.56rem}.relayrow small{font-size:.8rem}
+@media(max-width:850px){.world{grid-template-columns:1fr}.settings{border-right:0;border-bottom:1px solid var(--rule)}.inputs{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 25px}.hero,.grid{grid-template-columns:1fr;gap:15px}.hero{padding-top:25px}.meas{padding:14px}.meas span{font-size:.73rem}}
+@media(max-width:620px){.metrics{grid-template-columns:1fr 1fr}.meas:nth-child(even){border-right:0}.meas:nth-child(-n+2){border-bottom:1px solid var(--rule)}.inputs,.echo{grid-template-columns:1fr;gap:7px}.controls{margin-top:12px}.mainchart,.pad,.grid,.settings{padding:16px}.hero{padding-bottom:18px}header>div{gap:7px}.tiles{gap:6px}.tiles div{padding:7px 0;font-size:.74rem}.tiles b{font-size:.94rem}.check{margin-top:11px}.sub{font-size:.96rem}.grid{gap:12px}.block{margin-top:32px}.meas output{font-size:1.58rem}.mainchart .row{gap:6px}}
+@media print{body,header{background:white;color:var(--ink)}nav,.choices,button,input,.extrema{display:none!important}.kicker,.kicker span{color:var(--ink)}.panel,.metrics{break-inside:avoid}.hero{padding-top:12px}}
+</style>
+<style>svg text{font-size:14px;fill:#466276}svg{margin-top:10px}.mini{color:var(--sea)}.block h2{margin-top:9px}.caption{font-size:.89rem}.sectionno{color:var(--sea);margin-bottom:12px}.meas output{margin:.22em 0}.controls p{font-size:.89rem}.settings h3{color:#152E47}#status{margin-top:13px}.mainchart,.settings{min-width:0} @media(max-width:480px){.meas output{font-size:1.35rem}svg text{font-size:17px}.mainchart{padding:12px}} </style>
+
+<style>
+:root{--sage:#d9eee7;--rule:#c8d9d8}
+h1{max-width:680px}h2{max-width:950px}.block>.sub{max-width:890px}
+summary{padding:13px 0}.kicker{letter-spacing:.115em}
+button{line-height:1.3}input,button{touch-action:manipulation}
+section{scroll-margin-top:12px}.mainchart svg,.settings svg{margin-bottom:4px}
+.indicators{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:17px 0 0}
+.indicators article{border:1px solid var(--rule);border-radius:9px;padding:13px 15px;background:white}
+.indicators h3{font-size:.95rem}.indicators output{font-size:1.13rem;font-weight:700;color:var(--sea)}
+.indicators svg{height:72px;margin:3px 0 8px}.indicators .caption{font-size:.8rem}
+svg .node{fill:var(--sea);stroke:#fff;stroke-width:2}
+svg .edge{fill:none;stroke:var(--ink);stroke-width:2.3;stroke-linecap:round}
+svg .alt{stroke:var(--rust);stroke-dasharray:4 4}
+.note{margin-top:15px}.caption+.note{margin-top:13px}.mainchart .note+.caption{margin-top:12px}
+table{border-collapse:collapse;text-align:right;width:100%;margin:12px 0;font-size:.92rem}
+th,td{padding:9px;border-bottom:1px solid var(--rule);vertical-align:middle}th:first-child{text-align:left;padding-left:0}thead{color:var(--mute)}tbody td:last-child{color:var(--sea);font-weight:750}
+.controls+.line{margin-top:14px}.settings .caption{margin-top:13px}.row+.small{margin-top:12px}
+.fine{font-family:var(--mono);font-size:.86rem}
+.formula{font-family:Georgia,serif;font-size:1.19rem;text-align:center;padding:8px 0;line-height:1.4}
+svg text{font-size:14px;fill:#405965}svg .focus{font-weight:750;fill:var(--ink)}
+#slopeRange{letter-spacing:-.015em;font-size:clamp(1.18rem,2.17vw,1.73rem)}.metrics{align-items:stretch}
+#priceHint,#splitHint{line-height:1.48}.block .legend{margin-top:0}
+.note p{margin-top:8px}.wide{max-width:850px}
+@media(max-width:690px){.indicators{grid-template-columns:1fr 1fr;gap:8px}.indicators article{padding:10px}th,td{font-size:.81rem;padding:7px 4px}.tag{font-size:.64rem}}
+@media(max-width:480px){svg text{font-size:17px}.meas output{font-size:1.3rem}#slopeRange{font-size:1.03rem}.meas{padding:12px}.meas small{font-size:.76rem}.indicators h3{font-size:.87em}.indicators .caption{font-size:.75rem}.indicators svg{height:63px}.choices{flex-wrap:wrap}.meas span{white-space:normal}.settings{padding:16px}.formula{font-size:1.04rem}th,td{font-size:.75rem}table{line-height:1.25}}
+@media print{.world{display:block}.settings{background:#f5f9f7}.block{break-before:page}.panel{break-inside:auto}.mainchart,.indicators,.metrics{break-inside:avoid}}
+</style>
+<style>
+.title{margin:39px auto 25px}.title h1{max-width:none}.title p{margin-top:17px;max-width:870px}.subtitle{font-size:1.08rem}
+#reset{background:transparent;color:#e7f5ef;border-color:#94b4b0}
+#reset:hover{color:white;border-color:white}.row .tag{max-width:100%}.mids{font-variant-numeric:tabular-nums}
+nav{align-items:center}section{scroll-margin-top:14px}.sectionno{letter-spacing:.15em}
+.svgAxis{font-size:15px}.legend .dash{border-color:var(--rust)}.key{width:12px;height:12px;display:inline-block;border-radius:50%;margin-right:5px;background:var(--sea)}.key.r{background:var(--rust)}
+.chartTitle{line-height:1.26}.meas output{font-size:clamp(1.19rem,2.3vw,1.82rem)}
+.controls label em{font-weight:400}.note{overflow-wrap:anywhere}.legend{line-height:1.34}
+@media(max-width:620px){header nav{gap:10px}.title{margin-top:22px}header a{font-size:.82rem}.wide{font-size:.96rem}.meas output{font-size:1.17rem}h1{font-size:2.16rem}}
+@media(max-width:360px){.meas output{font-size:1.03rem}.meas{padding:9px}.tiles b{font-size:.9rem}}
+</style>
+</head>
+<body>
+<header><div><div class="kicker"><span>Distinctions</span> / Gravity lab</div><nav aria-label="Experiments"><a href="#resetting">Clock</a><a href="#record">Memory</a><a href="#switching">Switch</a><a href="#spring">Spring</a><a href="#turns">Rotor</a><button id="reset">Reset all</button></nav></div></header>
+<main>
+<noscript>Enable JavaScript for the local calculations. No network access is required.</noscript>
+<div class="title"><div class="sectionno">Five linked experiments &nbsp; / &nbsp; 29 December 2026</div><h1>What the Clock Gives Back</h1>
+<p class="sub subtitle">A controller can end with an empty register and still leave a mark on its clock. Follow that mark into the memory budget. Then release two machines with identical operating costs and watch their geometry respond differently.</p></div>
+<section id="resetting" class="block">
+<div class="sectionno">01 &nbsp;/&nbsp; A canonical register</div><h2>Does it matter when we reset?</h2>
+<p class="sub">Write a number into a register. Let the register control a short clock advance. Both ways of clearing it send the same energy to the receiver. One way also moves the clock. Try cancelling the difference, then change only the clock momentum.</p>
+<div class="metrics" aria-live="polite">
+<div class="meas"><small>Written value n</small><output id="valueN"></output><span>From clock momentum</span></div>
+<div class="meas"><small>Register kick p</small><output id="kick"></output><span>Before clearing</span></div>
+<div class="meas"><small>Energy received</small><output id="heat"></output><span>Same in both orders</span></div>
+<div class="meas"><small>Clock difference ΔT</small><output id="difference" class="rust"></output><span>Unwrite first minus reset first</span></div>
+</div>
+<div class="panel world"><div class="settings">
+<div class="row"><h3>Prepare the clock</h3><button id="cancel">Set C = 0</button></div>
+<div class="controls"><div class="line"><label for="P">Clock momentum P</label><output id="Pval" for="P"></output></div><input id="P" type="range" min="-1.5" max="1.5" step=".05" value=".8"><div class="extrema"><span>−1.5</span><span>+1.5</span></div></div>
+<div class="controls"><div class="line"><label for="step">Advance s</label><output id="stepVal" for="step"></output></div><input id="step" type="range" min="0" max="1" step=".01" value=".35"><div class="extrema"><span>0</span><span>1</span></div></div>
+<div class="controls"><div class="line"><label for="offset">Advance offset b</label><output id="offsetVal" for="offset"></output></div><input id="offset" type="range" min="-1.25" max="1.25" step=".00125" value=".25"><div class="extrema"><span>−1.25</span><span>+1.25</span></div>
+<div class="choices"><button id="zeroOffset">Zero offset</button><button id="zeroP">Start at rest</button></div></div>
+<p class="caption">The clock and register begin at zero, apart from the chosen P. The receiver mass is 1. The reset removes the kick without shifting the clock.</p></div>
+<div class="mainchart"><div class="row"><h3>Clock reading after each operation</h3><span id="kickStatus" class="tag"></span></div>
+<svg id="clockPlot" viewBox="0 0 600 272" role="img" aria-label="Clock readings after writing, advancing and clearing in the two orders"></svg>
+<div class="legend"><span><i></i>Reset, then unwrite</span><span><i class="dash"></i>Unwrite, then reset</span></div>
+<div class="tiles gap"><div>Reset first<b id="before"></b></div><div>Unwrite first<b id="after"></b></div><div>Generator C(P)<b id="generator"></b></div></div>
+<p class="note" id="clockText"></p></div></div>
+<details class="details"><summary>Follow the three canonical moves</summary><div>
+<p>The conjugate pairs are (T, P) for the clock and (a, p) for the controller. A unit flow generated by p n(P) writes n(P) into a. The advance is generated by a C(P). Throughout these moves P is constant. The receiver takes p²/2 and resets p to zero.</p>
+<div class="math">n(P) = exp(P)       C(P) = P²/2 + b
+Write      a ← a + n      T ← T + p n
+Advance    p ← p − s C    T ← T + s a P
+Unwrite    a ← a − n      T ← T − p n
+ΔT = s n C</div>
+<p>Only the reset is irreversible on the displayed variables. The other moves are canonical flows. The finite formula here is exact. A field analogue with evolving generators requires a separate expansion and may hold only to first order.</p></div></details>
+</section>
+<section id="record" class="block">
+<div class="sectionno">02 &nbsp;/&nbsp; One shared final record</div><h2>How many order choices can survive?</h2>
+<p class="sub">Keep the clock settings above. Suppose each return has two equally likely orders, and a single final memory can still distinguish their effects. Demand a minimum total variation distance of γ |ΔT| after every possible prior history. Compare the necessary bits with the actual capacity.</p>
+<div class="metrics" aria-live="polite">
+<div class="meas"><small>Requested separation</small><output id="tv"></output><span>Between final laws</span></div>
+<div class="meas"><small>Bits per return</small><output id="perStep"></output><span>Binary entropy bound</span></div>
+<div class="meas"><small>Total bits needed</small><output id="sharp" class="teal"></output><span>Lower bound</span></div>
+<div class="meas"><small>Quadratic estimate</small><output id="weak"></output><span>Weaker lower bound, bits</span></div></div>
+<div class="panel world"><div class="settings"><div class="row"><h3>Set the requirement</h3><a class="small" href="#resetting">Adjust ΔT</a></div>
+<div class="controls"><div class="line"><label for="returns">Returns N</label><output id="returnsVal" for="returns"></output></div><input id="returns" type="range" min="1" max="2000" step="1" value="600"><div class="extrema"><span>1</span><span>2,000</span></div></div>
+<div class="controls"><div class="line"><label for="gain">Readout gain γ</label><output id="gainVal" for="gain"></output></div><input id="gain" type="range" min="0" max="2" step=".01" value=".8"><div class="extrema"><span>0</span><span>2</span></div></div>
+<div class="controls"><div class="line"><label for="capacity">Memory B in bits</label><output id="capacityVal" for="capacity"></output></div><input id="capacity" type="range" min="1" max="256" step="1" value="32"><div class="extrema"><span>1</span><span>256</span></div></div>
+<div class="choices"><button id="few">16 bits</button><button id="many">128 bits</button></div>
+<p class="caption">Total variation ranges from 0 to 1. A request above 1 fails even for one choice. The calculation assumes one common final record, with no extra transcript outside it.</p></div>
+<div class="mainchart"><div class="row"><h3>Required bits at a fixed separation</h3><span class="tag" id="recordStatus"></span></div>
+<svg id="recordPlot" viewBox="0 0 600 272" role="img" aria-label="Lower bounds for required bits against number of fair returns and available memory"></svg>
+<div class="legend"><span><i></i>Binary entropy</span><span><i class="dash"></i>Quadratic</span><span><i style="border-color:#3f5291"></i>Capacity</span></div>
+<p class="caption">Horizontal axis in returns. Vertical axis in bits. The horizontal line marks memory capacity.</p><p class="note" id="recordText"></p></div></div>
+<details class="details"><summary>Why the bits add up</summary><div>
+<p>At each history, a fair binary choice with final-law separation v has optimal guessing error at most (1 − v)/2. Its contribution to mutual information is at least 1 − H₂((1 + v)/2) bits. The chain rule adds these conditional contributions. The single final record has entropy at most B.</p>
+<div class="math">v = γ |ΔT| ≤ 1
+H₂(x) = −x log₂ x − (1 − x) log₂(1 − x)
+B ≥ N [1 − H₂((1 + v)/2)] ≥ N v² / (2 ln 2)</div>
+<p>For stochastic transitions within a return, condition on the full earlier trajectory and apply the chain rule to the successive innovations. Their contributions include those of the order choices. An assumption about separability only at the immediate output cannot supply this bound. A compressed net count can retain a different, weaker task. This inequality makes no claim about heat per bit.</p></div></details>
+</section>
+<section id="switching" class="block">
+<div class="sectionno">03 &nbsp;/&nbsp; A finite autonomous machine</div><h2>Two switches keep the same records</h2>
+<p class="sub">Now try a different physical model. A short link has sign g = +1. A long one misses its deadline and costs one extra slot. Chemical fuel drives crossings between the two lengths. Both devices forget the gate order exactly. They differ in which chemical paths engage the movable link early.</p>
+<div class="metrics" aria-live="polite">
+<div class="meas"><small>Drive work at zero load</small><output id="work"></output><span>Per crossing, in kBT</span></div>
+<div class="meas"><small>Pending fraction at zero</small><output id="pending"></output><span>Both devices</span></div>
+<div class="meas"><small>Selected slope</small><output class="teal" id="slope"></output><span>Mean g per unit charge</span></div>
+<div class="meas"><small>Reversed slope</small><output class="rust" id="otherSlope"></output><span>Only the wiring changes</span></div></div>
+<div class="panel world"><div class="settings">
+<div class="row"><h3>Compare the paths</h3><button id="passive">No drive</button></div>
+<div class="controls"><div class="line"><label for="drive">Chemical drive b</label><output id="driveVal" for="drive"></output></div><input id="drive" type="range" min="0" max="2" step=".05" value="1"><div class="extrema"><span>0</span><span>2</span></div></div>
+<div class="controls"><div class="line"><label for="wiring">Path bias a</label><output id="wiringVal" for="wiring"></output></div><input id="wiring" type="range" min="-.95" max=".95" step=".05" value=".75"><div class="extrema"><span>−0.95</span><span>+0.95</span></div>
+<div class="choices"><button id="flip">Reverse bias</button><button id="neutral">Balance paths</button></div></div>
+<div class="controls"><div class="line"><label for="load">Slot charge e</label><output id="loadVal" for="load"></output></div><input id="load" type="range" min="-3" max="3" step=".05" value=".8"><div class="extrema"><span>−3</span><span>+3</span></div>
+<div class="choices"><button id="unload">Remove charge</button><button id="apply">Apply +1</button></div></div>
+<p class="caption">The drive b is separate from the advance offset in experiment 1. Energies use kBT = 1. A negative incremental charge favors occupation. The chart includes travel through intermediate positions.</p></div>
+<div class="mainchart"><div class="row"><h3>Mean geometry sign under load</h3><span class="tag" id="switchStatus"></span></div>
+<svg id="switchPlot" viewBox="0 0 600 272" role="img" aria-label="Two response curves that agree at zero load and can have different initial slopes"></svg>
+<div class="legend"><span><i></i>Selected bias a</span><span><i class="dash"></i>Reversed bias −a</span></div>
+<p class="caption">Horizontal axis, slot charge e. Vertical axis, mean geometry sign at all physical times.</p>
+<div class="tiles gap"><div>Selected mean<b id="g1"></b></div><div>Reversed mean<b id="g2"></b></div><div>Early link on track +<b id="early"></b></div></div>
+<p class="note" id="switchText"></p></div></div>
+<details class="details"><summary>Which piece of the apparatus changes?</summary><div>
+<p>Each track c = ±1 has two equally frequent gate orders. The intermediate link sign h has probability (1 + a c h)/2 conditional on c at zero load, independently of that order. On a crossing from long to short, h = +1 means early engagement. Measuring h together with c reveals a. The ordinary latched records, fuel payments and transit times agree in law at zero load.</p>
+<p>The occupied slot costs e(1 − g)/2 in every physical position. Both the fixed reader and the pending recorder are subject to damage and powered repair. In the mechanical appendix set ρ = 0, f ≡ −1, β = 1 and take the ratio of transit time to well time at zero load to be r = 0.08.</p>
+<div class="math">u = a tanh b        η = (u − r u²)/(1 + r)
+G(e) = (1 + η) tanh(e/2) / [1 + η tanh²(e/2)]
+G′(0) = (1 + η)/2</div>
+<p>Gate order and the position of the link during transit are separate physical variables. The comparison fixes the cost law and changes the correlation with the chemical track. If the positions themselves are monitored, the unloaded machines become distinguishable.</p></div></details>
+</section>
+<section id="spring" class="block">
+<div class="sectionno">04 &nbsp;/&nbsp; A slow mechanical degree of freedom</div><h2>Release the same spring in both devices</h2>
+<p class="sub">Let a moving spring set the slot charge through its displacement X. A common preload cancels the force of half occupancy. With the same mass and stiffness, a centered spring can be stable in one machine and unstable in the other. The limit here has rapid switching compared with mechanical motion.</p>
+<div class="metrics" aria-live="polite">
+<div class="meas"><small>Common stiffness</small><output id="stiffness">0.250</output><span>In scaled units</span></div>
+<div class="meas"><small>Selected net stiffness</small><output id="k1" class="teal"></output><span>At the center</span></div>
+<div class="meas"><small>Reversed net stiffness</small><output id="k2" class="rust"></output><span>At the center</span></div>
+<div class="meas"><small>Off-center minima</small><output id="minima"></output><span>In the unstable device</span></div></div>
+<div class="panel world"><div class="settings"><div class="row"><h3>Release from rest</h3><a class="small" href="#switching">Change bias</a></div>
+<div class="controls"><div class="line"><label for="start">Initial X</label><output id="startVal" for="start"></output></div><input id="start" type="range" min="0" max="2" step=".01" value=".18"><div class="extrema"><span>At center</span><span>2</span></div>
+<div class="choices"><button id="center">Exactly centered</button><button id="nudge">Nudge to 0.1</button></div></div>
+<div class="controls"><div class="line"><label for="mass">Scaled mass m</label><output id="massVal" for="mass"></output></div><input id="mass" type="range" min=".5" max="3" step=".1" value="1"><div class="extrema"><span>0.5</span><span>3</span></div></div>
+<div class="controls"><h3>Choose a view</h3><div class="choices"><button id="energyView" aria-pressed="true">Potential</button><button id="trajectoryView" aria-pressed="false">Motion</button></div></div>
+<p class="caption">The bias and drive come from experiment 3. The charge now moves freely. A perfectly centered initial state stays there even when unstable. Give it a nudge to see the difference.</p></div>
+<div class="mainchart"><div class="row"><h3 id="springTitle">Effective potential</h3><span class="tag" id="springStatus"></span></div>
+<svg id="springPlot" viewBox="0 0 600 272" role="img" aria-label="Selected and reversed spring potentials or release trajectories"></svg>
+<div class="legend"><span><i></i>Selected bias a</span><span><i class="dash"></i>Reversed bias −a</span></div>
+<p class="caption" id="springCaption"></p>
+<p class="note" id="springText"></p></div></div>
+<details class="details"><summary>Inspect the slow-motion limit and its assumptions</summary><div>
+<p>With a large physical inertia, the spring sees the average of the force −X/4 + g/2 on fixed intervals of slow time. The force follows by differentiating the same loaded energy as in experiment 3, with e = X and a common linear preload −X/2. The spring potential below is an integral of this average force.</p>
+<div class="math">m X″ = −X/4 + G(X)/2
+V(X) = X²/8 − ½ ln[1 + (1 + η) sinh²(X/2)]
+V″(0) = −η/4</div>
+<p>For η &gt; 0 the potential has two minima. For η &lt; 0 the center is its only minimum. At η = 0 the center has vanishing quadratic stiffness and a positive quartic term. The motion view uses fourth-order Runge–Kutta integration with step 0.01. There is no damping in this limit. A finite machine fluctuates around this approximation. These are response tests of an explicit device, with no spacetime field equation assumed or established.</p></div></details>
+</section>
+<section id="turns" class="block">
+<div class="sectionno">05 &nbsp;/&nbsp; A closed energy test</div><h2>Everything comes back except the kick</h2>
+<p class="sub">Two components exchange a load. Their sum is exactly zero, and both return to their initial values every turn. A tuned oscillator follows just one component. Increase the number of turns to see what the rotor must supply.</p>
+<div class="metrics" aria-live="polite">
+<div class="meas"><small>Net load</small><output id="netLoad"></output><span>At every instant</span></div>
+<div class="meas"><small>Impulse per turn</small><output id="impulse"></output><span>One component</span></div>
+<div class="meas"><small>Energy required</small><output id="required" class="rust"></output><span>At selected turn</span></div>
+<div class="meas"><small>Turn limit</small><output id="turnLimit"></output><span>From energy at returns</span></div></div>
+<div class="panel world"><div class="settings">
+<div class="row"><h3>Set the internal drive</h3><button id="noTransfer">No exchange</button></div>
+<div class="controls"><div class="line"><label for="initialLoad">Initial imbalance</label><output id="initialVal" for="initialLoad"></output></div><input id="initialLoad" type="range" min="0" max=".2" step=".005" value="0"><div class="extrema"><span>0</span><span>0.2</span></div></div>
+<div class="controls"><div class="line"><label for="transfer">Exchange strength λ</label><output id="transferVal" for="transfer"></output></div><input id="transfer" type="range" min="0" max=".6" step=".01" value=".32"><div class="extrema"><span>0</span><span>0.6</span></div></div>
+<div class="controls"><div class="line"><label for="rotorTurns">Turns k</label><output id="turnVal" for="rotorTurns"></output></div><input id="rotorTurns" type="range" min="1" max="16" step="1" value="8"><div class="extrema"><span>1</span><span>16</span></div>
+<div class="choices"><button id="balanced">Start in balance</button><button id="transferOn">Restore exchange</button></div></div>
+<p class="caption">The rotor has 12 usable energy units. The sensor mass and angular frequency are 1. The excursion gain s is 0.25.</p></div>
+<div class="mainchart"><div class="row"><h3>Energy the sensor demands</h3><span class="tag" id="rotorStatus"></span></div>
+<svg id="rotorPlot" viewBox="0 0 600 272" role="img" aria-label="Required sensor energy and the available rotor reserve over sixteen turns"></svg>
+<div class="legend"><span><i></i>Required energy</span><span><i class="dash"></i>Reserve</span></div>
+<p class="caption">Horizontal axis, turns. The curve above the dashed line shows the energy that would be needed to keep operating.</p>
+<p class="note" id="rotorText"></p></div></div>
+<details class="details"><summary>Read the exact solution</summary><div>
+<p>Let b be the magnitude of the initial imbalance. In §41 of the paper start with p₁ = −b, p₂ = b, q₁ = q₂ = 0. The field advances to a maximum excursion and retraces it. The sensor momentum L adds with the same sign on both legs.</p>
+<div class="math">C₁ = −b − λ s (1 − cos θ)        C₂ = −C₁
+L = b θ + λ s (θ − sin θ)        E = L²/2
+E at turn k = 2π² k² (b + λ s)²</div>
+<p>This is a deliberately phase-locked, reversible measurement. A detuned sensor can have bounded response even under a constant load. No part of the curve measures a gravitational constant.</p></div></details>
+</section>
+<div class="note gap"><strong>What the comparison establishes</strong><p class="wide">A controller can give its clock an order-dependent kick. Long-lived distinguishability of many independent kicks would demand memory. Even perfect loss of the order record leaves room for different mechanical responses when the path of the loaded part is free to vary.</p></div>
+<footer class="foot">Distinctions · 29 December 2026 · All calculations run locally. The canonical controller and the powered switch are separate models. See the mechanical appendix for the rate law and the proof of the spring limit.</footer>
+</main>
+<script>
+'use strict';
+const {abs,tanh,exp,sinh,log1p,min,max}=Math;
+function resonator(b,l,k){
+ const t=2*Math.PI*k,p=b*t+l*.25*(t-Math.sin(t)),I=2*Math.PI*(b+.25*l);
+ return {p,I,E:p*p/2,limit:I>0?Math.floor(Math.sqrt(24)/I):null}
+}
+function clock(P,s,b){
+ const y=P*P/2+b,C=abs(y)<1e-14?0:y,n=exp(P),p=-s*C,before=s*n*P,delta=-p*n;
+ return {C,n,p,delta,before,after:before+delta,heat:p*p/2};
+}
+function bound(v,N,B){
+ if(v>1+1e-14)return null;
+ v=min(1,v);
+ const rate=(v===1?1:v<.0001?(v*v/2+v**4/12+v**6/30)/Math.LN2:
+ ((1+v)*log1p(v)+(1-v)*log1p(-v))/(2*Math.LN2));
+ const floor=N*v*v/(2*Math.LN2);
+ return {rate,total:N*rate,floor,fits:N*rate<=B+1e-12};
+}
+function device(a,b,r=.08){
+ const u=a*tanh(b),eta=(u-r*u*u)/(1+r),G=e=>{const t=tanh(e/2);return (1+eta)*t/(1+eta*t*t)};
+ const potential=x=>x*x/8-log1p((1+eta)*sinh(x/2)**2)/2;
+ const force=x=>G(x)/2-x/4;
+ let left=0,right=2;
+ if(eta>0)for(let i=0;i<60;i++){const x=(left+right)/2;if(force(x)>0)left=x;else right=x}
+ return {u,eta,G,potential,force,slope:(1+eta)/2,k:-eta/4,minX:eta>0?(left+right)/2:0,work:2*b*tanh(b)};
+}
+function motion(model,x,m){
+ let p=0;
+ const h=.01,F=y=>model.force(y)/m,trace=[[x,p]];
+ for(let i=1;i<=3200;i++){
+  const a1=F(x),v2=p+h*a1/2,a2=F(x+h*p/2),v3=p+h*a2/2,a3=F(x+h*v2/2),v4=p+h*a3,a4=F(x+h*v3);
+  x+=h*(p+2*v2+2*v3+v4)/6;p+=h*(a1+2*a2+2*a3+a4)/6;
+  if(i%10===0)trace.push([x,p]);
+ }
+ return trace;
+}
+</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),v=id=>Number($(id).value),show=(id,s)=>$(id).textContent=s;
+const teal='#00665D',rust='#AA4421',muted='#607B8F',ink='#152E47',blue='#3f5291';
+const fixed=(x,n=3)=>(abs(x)<.5*10**(-n)?0:x).toFixed(n).replace('-','−');
+const smart=x=>x===0?'0':abs(x)<.001?x.toExponential(2).replace('-','−'):fixed(x,abs(x)<.1?5:3);
+function flag(id,s,ok){show(id,s);$(id).className='tag'+(ok?' in':'')}
+function say(id,s,ok){show(id,s);$(id).className=ok?'note':'note warn'}
+function line(x,y,a,b,col,dash=''){return '<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+col+'" stroke-width="1.3" stroke-dasharray="'+dash+'"/>'}
+function label(x,y,t,anchor='middle',cl=''){return '<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" class="'+cl+'">'+t+'</text>'}
+function dot(x,y,c,r=5.5){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="white" stroke-width="1.8"/>'}
+function chart(id,series,ticks,marker,limits){
+ const all=series.flat(),low=min(0,...all),high=max(0,...all),span=max(.01,high-low);
+ const a=limits?limits[0]:low-.08*span,b=limits?limits[1]:high+.08*span;
+ const X=i=>81+464*i,Y=y=>227-209*(y-a)/(b-a);
+ let t='';
+ for(let i=0;i<5;i++){
+  const y=a+i*(b-a)/4,fy=Y(y);
+  t+=line(81,fy,545,fy,'#d5e1df')+label(70,fy+5,fixed(y,b-a>100?0:b-a>1?2:b-a>.01?3:4),'end');
+ }
+ ticks.forEach((name,i)=>{t+=label(X(i/(ticks.length-1)),256,name)});
+ t+=line(81,Y(0),545,Y(0),muted);
+ if(marker!==null)t+=line(X(marker),18,X(marker),227,muted,'4 4');
+ series.forEach((s,i)=>{
+  const color=[teal,rust,blue][i],p=s.map((y,k)=>X(k/(s.length-1))+','+Y(y)).join(' L');
+  t+='<path d="M'+p+'" stroke="'+color+'" stroke-width="'+(i===0?3.7:2.4)+'" fill="none" stroke-dasharray="'+(i===1?'8 5':'')+'" stroke-linejoin="round"/>';
+  if(s.length===4)s.forEach((y,k)=>{t+=dot(X(k/3),Y(y),color,i===0?7:4.4)});
+  else if(marker!==null&&i<2){
+   const u=marker*(s.length-1),k=min(s.length-2,Math.floor(u));
+   t+=dot(X(marker),Y(s[k]+(s[k+1]-s[k])*(u-k)),color,i===0?7:4.4);
+  }
+ });
+ $(id).innerHTML=t;
+}
+const sample=(f,l,r)=>Array.from({length:321},(_,i)=>f(l+(r-l)*i/320));
+function renderClock(){
+ const P=v('P'),s=v('step'),b=v('offset'),c=clock(P,s,b);
+ show('Pval',fixed(P,2));show('stepVal',fixed(s,2));show('offsetVal',fixed(b,5));
+ for(const [id,x] of Object.entries({valueN:c.n,kick:c.p,heat:c.heat,difference:c.delta,before:c.before,after:c.after,generator:c.C}))show(id,smart(x));
+ flag('kickStatus',c.delta===0?'Agreement':'Clock shifted',c.delta===0);
+ chart('clockPlot',[[0,c.before,c.before,c.before],[0,c.before,c.after,c.after]],['Write','Advance','First clear','Last clear'],null,null);
+ say('clockText',c.delta===0?(s===0?'With no advance, there is no kick to remove.':'C vanishes. The two orders agree even with a nonzero advance. Change P to test this calibration.'):'Unwriting while p still carries the kick shifts T by '+smart(c.delta)+'. Resetting first removes that contribution. Experiment 2 uses the magnitude of this difference.',c.delta===0);
+ renderBound();
+}
+function renderBound(){
+ const gain=v('gain'),N=v('returns'),B=v('capacity'),z=gain*abs(clock(v('P'),v('step'),v('offset')).delta),m=bound(z,N,B);
+ show('returnsVal',N);show('gainVal',fixed(gain,2));show('capacityVal',B);show('tv',smart(z));
+ show('perStep',m?smart(m.rate):'—');show('sharp',m?smart(m.total):'—');show('weak',m?smart(m.floor):'—');
+ const end=max(4,Math.ceil(N/4)*4),ticks=Array.from({length:5},(_,i)=>i*end/4);
+ if(!m){
+  flag('recordStatus','Impossible',false);
+  $('recordPlot').innerHTML=line(55,135,545,135,muted)+label(300,106,'Requested separation exceeds 1','middle','focus')+label(300,167,'Lower γ or reduce the clock difference.');
+  say('recordText','Even two perfectly distinguishable final laws have total variation 1. No amount of extra memory can meet this request.',false);
+  return;
+ }
+ const ymax=max(B,end*m.rate)*1.05;
+ chart('recordPlot',[[0,m.rate*end],[0,m.floor*end/N],[B,B]],ticks,N/end,[0,ymax]);
+ flag('recordStatus',m.fits?'Within bound':'Too few bits',m.fits);
+ say('recordText',z===0?'No separation was requested. This experiment forces no bits to survive.':m.fits?'The necessary bound fits. Building a memory that achieves it is a separate problem.':'The bound exceeds capacity by '+smart(m.total-B)+' bits. At least one of these conditional distinctions must fail, or the reader has another source of information.',m.fits);
+}
+function renderRotor(){
+ const b=v('initialLoad'),l=v('transfer'),k=v('rotorTurns'),r=resonator(b,l,k);
+ show('initialVal',fixed(b,3));show('transferVal',fixed(l,2));show('turnVal',String(k));
+ show('netLoad','0');show('impulse',smart(r.I));show('required',smart(r.E));show('turnLimit',r.limit===null?'Unbounded':String(r.limit));
+ flag('rotorStatus',r.E>12?'Out of reserve':'Within reserve',r.E<=12);
+ const data=sample(x=>resonator(b,l,x).E,0,16);
+ chart('rotorPlot',[data,data.map(()=>12)],[0,4,8,12,16],k/16,[0,1.06*max(12,...data)]);
+ say('rotorText',r.I===0?'The sensor sees no force anywhere along the path.':b===0?'Both components start at zero. Their failure to stay at zero fills the sensor. Doubling the number of turns quadruples the energy required.':'The sensor detects the initial imbalance and the transfer during motion. The sum of the two components hides both effects.',r.E<=12);
+}
+for(const id of ['initialLoad','transfer','rotorTurns'])$(id).oninput=renderRotor;
+$('noTransfer').onclick=()=>change('transfer',0);$('balanced').onclick=()=>change('initialLoad',0);$('transferOn').onclick=()=>change('transfer',.32);
+let moving=false;
+function renderSwitch(){
+ const a=v('wiring'),b=v('drive'),e=v('load'),m=device(a,b),q=device(-a,b);
+ show('driveVal',fixed(b,2));show('wiringVal',fixed(a,2));show('loadVal',fixed(e,2));show('work',fixed(m.work));show('pending','50%');
+ show('slope',fixed(m.slope,4));show('otherSlope',fixed(q.slope,4));show('g1',fixed(m.G(e),4));show('g2',fixed(q.G(e),4));show('early',fixed(50*(1+a),1)+'%');
+ flag('switchStatus',m.u===0?'Same response':'Different slopes',m.u===0);
+ chart('switchPlot',[sample(m.G,-3,3),sample(q.G,-3,3)],['−3','−1.5','0','1.5','3'],(e+3)/6,[-1,1]);
+ say('switchText',m.u===0?'The curves coincide. Both a drive and an imbalance of paths are needed here.':e===0?'At zero charge both means vanish. The slopes already differ. Apply a load to see the separation.':'Reversing the bias leaves the unloaded drive work and record statistics intact. The gap between mean signs at this charge is '+smart(abs(m.G(e)-q.G(e)))+'.',true);
+ renderSpring();
+}
+function renderSpring(){
+ const a=v('wiring'),b=v('drive'),m=device(a,b),q=device(-a,b),mass=v('mass'),x=v('start');
+ show('startVal',fixed(x,2));show('massVal',fixed(mass,1));show('k1',fixed(m.k,4));show('k2',fixed(q.k,4));
+ show('minima',m.u===0?'None':'±'+fixed(max(m.minX,q.minX),3));
+ flag('springStatus',m.u===0?'Quartic center':m.k<0?'Selected unstable':'Reversed unstable',m.u===0);
+ $('energyView').setAttribute('aria-pressed',String(!moving));$('trajectoryView').setAttribute('aria-pressed',String(moving));
+ if(moving){
+  show('springTitle','Motion from rest');
+  chart('springPlot',[m,q].map(o=>motion(o,x,mass).map(v=>v[0])),[0,8,16,24,32],null,null);
+  show('springCaption','Horizontal axis, slow time. Vertical axis, spring displacement X. Both trajectories start from the same point at zero speed.');
+ }else{
+  show('springTitle','Effective potential');
+  chart('springPlot',[m,q].map(o=>sample(o.potential,-2.4,2.4)),['−2.4','−1.2','0','1.2','2.4'],(x+2.4)/4.8,null);
+  show('springCaption','Horizontal axis, spring displacement X. Vertical axis, effective potential relative to the center. The dots mark the starting displacement. Mass changes the motion only.');
+ }
+ say('springText',m.u===0?'Both potentials have a single flat-bottomed minimum at zero. Set a nonzero bias and drive in experiment 3.':x===0?'Both remain at the center when released exactly there. Nudge the spring to test the instability.':'The '+(m.k<0?'selected':'reversed')+' machine amplifies a small displacement from the center. The other machine pulls it back. The two energy curves come from the same spring and slot charge law.',true);
+}
+for(const id of ['P','step','offset'])$(id).oninput=renderClock;
+for(const id of ['gain','capacity','returns'])$(id).oninput=renderBound;
+for(const id of ['drive','wiring','load'])$(id).oninput=renderSwitch;
+for(const id of ['start','mass'])$(id).oninput=renderSpring;
+function change(id,x){$(id).value=String(x);$(id).oninput()}
+for(const [id,name,x] of [['zeroOffset','offset',0],['zeroP','P',0],['few','capacity',16],['many','capacity',128],['passive','drive',0],['neutral','wiring',0],['unload','load',0],['apply','load',1],['center','start',0],['nudge','start',.1]])$(id).onclick=()=>change(name,x);
+$('cancel').onclick=()=>change('offset',(-(v('P')**2)/2).toFixed(5));
+$('flip').onclick=()=>change('wiring',-v('wiring'));
+$('energyView').onclick=()=>{moving=false;renderSpring()};
+$('trajectoryView').onclick=()=>{moving=true;renderSpring()};
+$('reset').onclick=()=>{
+ for(const [id,x] of Object.entries({P:.8,step:.35,offset:.25,gain:.8,returns:600,capacity:32,drive:1,wiring:.75,load:.8,start:.18,mass:1,transfer:.32,rotorTurns:8,initialLoad:0}))$(id).value=String(x);
+ moving=false;renderClock();renderSwitch();renderRotor();
+};
+renderClock();renderSwitch();renderRotor();
+</script>
+</body></html>

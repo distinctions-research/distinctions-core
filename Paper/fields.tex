@@ -1,0 +1,219 @@
+\section{Two wave speeds and one readable sign}
+\label{sec:fields}
+
+The chart of Theorem~\ref{thm:formation} specifies which sites touch.
+To measure a speed we must also specify what travels and what the receiver
+can do. A sign at one site gives a useful example. Its two constituent
+fields can propagate at different speeds, and an experiment that needs
+both can report a single sharp front.
+
+\subsection{A pairing interaction on the chart}
+
+Place one fermionic mode at each junction. Write its two Hermitian
+Majorana coordinates as $X_i,Y_i$. Each squares to $I$ and distinct
+coordinates anticommute. The visible sign $Z_i=-\mathrm iX_iY_i$ selects
+one of two internal connections, straight or shifted. Orient the bonds
+from black to white, fix a common pairing phase and use the work term
+\[
+ H_{ij}=\frac{\mathrm i}{2}
+   \big[(J+h)X_iX_j+(J-h)Y_iY_j\big]
+ =\frac{\mathrm i}{2}X_iX_j
+   \big[(J+h)-(J-h)Z_iZ_j\big] .
+\]
+The last equality follows by moving the two $Y$ coordinates past the
+$X$ coordinates. Both signs flip. The transition magnitude is $|h|$
+on equal signs and $|J|$ on opposite signs. We call these operations
+pair conversion and exchange.
+
+Let $K$ be the real skew adjacency matrix, with $K_{ij}=1$ on oriented
+edges and $K_{ji}=-1$. Write $O(u)=\exp(uK)$ and $\gamma_\pm=J\pm h$.
+The Heisenberg equations for the two coordinate columns are
+$\dot X=\gamma_+ K X$ and $\dot Y=\gamma_- K Y$. Indeed
+$[X_iX_j,X_i]=-2X_j$, while a product of two $Y$ coordinates commutes
+with every $X_i$. The reduction to two linear equations uses the
+coherent signs in $H_{ij}$ \cite[pp.~48--50]{lxv}.
+
+\begin{theorem}[Envelope propagation and partitioned readout]\label{thm:fields}
+Develop a honeycomb chart in the plane with unit bonds at angles
+$120^\circ$ to each other. Take a wave packet near either band zero,
+on length scale $\ell\to\infty$. In this section $s$ denotes rescaled time,
+with physical time $t=\ell s$ and $s$ bounded.
+On the infinite chart the rescaled envelopes converge in $L^2$ to
+solutions of
+\[
+ \partial_s^2\psi_\pm=c_\pm^2\Delta\psi_\pm,\qquad
+ c_\pm=\tfrac32|J\pm h| .
+\]
+The same limit holds for packets centred in a chart of
+radius $R$ fixed during the flight if $R/\ell\to\infty$ and the full
+one-particle generator is Hermitian, uniformly bounded and of bounded
+range in contact hops, agreeing with the honeycomb generator
+throughout the interior. The speeds coincide exactly
+when $Jh=0$. A common positive speed and the ability to change a
+straight pair together force $J=0$ and $h\ne0$.
+
+For a separate experiment on a finite chart, write one of two
+equiprobable signs at the origin $o$ with independent normalized trace
+elsewhere. At a single date let $u=O(\gamma_+t)e_o$,
+$v=O(\gamma_-t)e_o$. Partition the accessible sites in advance into
+disjoint blocks $E_j$ and put $p_j=\|u_{E_j}\|^2$,
+$q_j=\|v_{E_j}\|^2$. With arbitrary even tests in each block, classical
+communication and independent local ancillas
+without parity coherence, the optimum bias is
+\[
+ \mathcal D_{\rm blocks}
+ =\mathbb E\left|\sum_j\varepsilon_j\sqrt{p_jq_j}\right|,
+ \qquad
+ \mathcal D_{\rm blocks}^2\le\sum_j p_jq_j ,
+\]
+where the $\varepsilon_j$ are independent fair signs. One joint
+measurement on the union achieves bias
+$\mathcal D_{\rm joint}=\sqrt{(\sum_j p_j)(\sum_j q_j)}$.
+Bias here is twice success probability minus one.
+\end{theorem}
+
+\begin{proof}
+\emph{The linear term.}
+For either strength $\gamma$, pass to the Hermitian generator
+$\mathrm i\gamma K$ and absorb a constant phase on the white sublattice.
+In a Fourier basis using the developed positions the symbol is
+\[
+ A_\gamma(\xi)=\gamma
+ \begin{pmatrix}0&F(\xi)\\\overline{F(\xi)}&0\end{pmatrix},
+ \qquad
+ F(\xi)=\sum_{a=0}^2 e^{\mathrm i\xi\cdot n_a},
+\]
+with $n_0=(1,0)$ and $n_{1,2}=(-1/2,\pm\sqrt3/2)$.
+At a zero, three unit complex numbers sum to zero. Removing their common
+phase leaves $1,\omega,\bar\omega$ in one of the two orders, with
+$\omega=e^{2\pi\mathrm i/3}$. At either representative $\xi_*$ the
+derivative, up to a constant phase, is
+\[
+ \mathrm i\sum_a e^{\mathrm i \xi_*\cdot n_a}(p\cdot n_a)
+ =\tfrac{3\mathrm i}{2}(p_1\pm\mathrm i p_2).
+\]
+Hence $B_\gamma(p)=\mathrm D A_\gamma(\xi_*)[p]$ satisfies
+$B_\gamma(p)^2=(9/4)\gamma^2|p|^2 I$.
+
+\emph{The scaling limit.}
+Use rescaled momentum $p=\ell(\xi-\xi_*)$. For an envelope with Fourier
+amplitude $g$ supported on $|p|\le M$, launch the lattice amplitude
+$\ell g(\ell(\xi-\xi_*))$ in a local momentum cell, using Lebesgue measure
+in both representations. The prefactor preserves the norm. On that
+support Taylor's formula gives
+\[
+ \big\|\ell A_\gamma(\xi_*+p/\ell)-B_\gamma(p)\big\|
+ \le C|\gamma|M^2/\ell .
+\]
+Integrating the difference of the two unitary evolutions gives
+$L^2$ error at most $C|s\gamma|M^2\|g\|_2/\ell$. The limit is
+$e^{-\mathrm i s B_\gamma(p)}g(p)$. Differentiating twice proves the
+wave equation with the initial derivative fixed by this first-order
+evolution. Approximation by compact momentum cutoffs gives the
+$L^2$ limit for general envelopes and the equation in distributions.
+The continuum honeycomb wave-packet problem of \cite{fw} provides a
+comparison. Here the finite matrix symbol gives the estimate directly.
+
+For smooth compactly supported $g$, Fourier inversion gives lattice
+samples of a rapidly decreasing function on scale $\ell$, multiplied
+by a unit phase and a factor of order $\ell^{-1}$. Thus the norm outside
+radius $R/2$ vanishes in the limit. For the remaining packet the two
+evolutions agree term by term until a path can reach the boundary.
+With common range bound $d$ and norm bound $C_0$, the discrepancy is
+at most twice the input norm times
+$\sum_{j\ge R/(2d)}(C_0|s|\ell)^j/j!$, which tends to zero.
+Density finishes the argument. Finally,
+$(J+h)^2-(J-h)^2=4Jh$, and creating a change from equal signs requires
+$h\ne0$.
+
+\emph{The receiver.}
+Write $X(u)=\sum_i u_iX_i$ and likewise for $Y(v)$. Relative to normalized
+trace the initial densities are $I\pm Z_o$. Conjugating forward gives
+$I\pm L$, where $L=-\mathrm i X(u)Y(v)$. Restriction to the union $E$
+drops every Majorana monomial with a factor outside $E$. The resulting
+operator $-\mathrm iX(u_E)Y(v_E)$ squares to
+$\|u_E\|^2\|v_E\|^2 I$, giving the joint bias by the binary trace-distance
+formula.
+
+Every permitted effect commutes with every block parity. Averaging the
+two states under these parities therefore preserves every permitted
+statistic. The average removes cross terms between different blocks.
+The half-difference becomes $\sum_j\sqrt{p_jq_j}\,L_j$, where $L_j$
+is the local bilinear formed from the two normalized restrictions.
+Omit zero coefficients. The $L_j$ are commuting Hermitian involutions.
+Every nonempty product has normalized trace zero, since each factor is
+traceless on its own block. Expanding their joint spectral projections
+now gives independent fair signs under normalized trace. Taking the
+normalized trace norm proves the expectation formula, and the second
+moment gives the inequality. Measuring each $L_j$ locally and reporting
+the sign of the weighted sum attains it. The finite check is
+\code{receivers()} in \code{replay.py}.
+\end{proof}
+
+
+\subsection{Identical states can hide a change in signal speed}
+
+For $d$ sites start the fixed graph in the diagonal product state
+$\rho_m=2^{-d}\prod_i(I+mZ_i)$, $|m|\le 1$, including the completely
+straight case $m=1$. On each site only the
+identity and the local pair can have nonzero expectation. Collecting
+coordinates site by site gives the pairing rule for all moments, which
+persists by multilinearity under orthogonal evolution. The entire state
+at each date is therefore determined by the cross covariance
+\[
+ M_{ij}=-\mathrm i\langle X_iY_j\rangle,\qquad
+ M(t)=O(\gamma_+t)\,mI\,O(\gamma_-t)^T=mO(2ht).
+\]
+Even complete tomography on fresh copies at every chosen date leaves
+$J$ undetermined. Writing a sign $\eta$ at $o$ instead changes the
+covariance by $(\eta-m)uv^T$, which can depend on both strengths.
+
+To see the size of the effect, consider the rebuilt distances of
+\cite[pp.~5--6, 14--19, 22--23, 50--52]{lxv}. A sign selects an internal
+traversal of four or six hops, followed by one external hop. The
+large-scale distance in the current graph converges after rescaling to
+the passage norm $\mu$ of the independent fair comparison model.
+Write either of two equiprobable signs at the origin, leaving the
+other signs independent with common mean $m$. An exterior receiver
+chooses its sites from the chart in advance. For either input, a
+hypothetical photograph of the signs at time $t$ must place every
+chosen centre at current distance at least $vt$ with probability
+tending to one. The receiver has coherent access to the chosen modes.
+No intervening photograph is taken, and the receiver is given no
+record of the interior. For positive $J,h$ on a wide sheet ($t\to\infty$ with $t/R_{\rm unwrap}\to0$, where
+$R_{\rm unwrap}$ is the radius before any identifications) the sharp
+speed is
+\[
+ \mathcal V=\mu_1|J-h|,\qquad \mu_1=\mu(1,0),\qquad 10<\mu_1<12 .
+\]
+Below this speed some receivers retain a strictly positive lower limit of their bias.
+Above it every such bias vanishes. At $J=h$ a whole field stays at the
+source. At $J=2h$ the speed is $\mu_1 h$ despite identical unperturbed
+states. The calculation uses the full band, whose velocity support in
+cell coordinates is $\max(|x|,|y|,|x+y|)\le|\gamma|$ for each field.
+The circles in Theorem~\ref{thm:fields} describe only packets near the
+zeros in the regular planar development \cite[pp.~47--48]{lxvi}.
+
+\subsection{Two numerical controls}
+
+In the tracial experiment the partition bound gives
+$\mathcal D_{\rm blocks}^2\le\max_j p_j$. On a wide sheet with
+$\gamma_+\ne0$ the right side vanishes if the largest block contains
+$o(t^2)$ sites \cite[pp.~12--13]{lxv}. For a $512\times512$ cell sheet,
+$J=7/8$, $h=1/8$, $t=128$ and a region at least 128 external honeycomb hops from the origin, a Fourier
+calculation gives about $90.99\%$ joint success against at most
+$50.12\%$ for separate junctions with classical pooling.
+See \code{fields()} in \code{replay.py}. Both tests use the same date
+and omit intermediate inspections.
+
+A different experiment adds two work layers and a calibrated static
+gradient on an available linear patch \cite[pp.~25--32, 50]{lxvi}.
+For slope $b=2048$, ramp period $P=832256$, ramp height $V_0=16$
+and hopping strength $g=1/4$, separate mode
+occupation readers pooling their answers halfway through the flight
+achieve at most $51.032\%$. In an uninterrupted trial one partner mode
+in the original cell achieves about $99.962\%$ at the scheduled return
+$\tau=2\pi P/(V_0|b|)$. These rounded numerical estimates condition on
+the patch and compare alternative experiments. They exclude the cost
+and probability of preparing the patch.
+

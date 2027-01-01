@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' file:; script-src 'self' file:; base-uri 'none'">
+<title>Can opposite readers keep agreeing? · Distinctions</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="arrow.css">
+<script src="arrow.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the experiment</a>
+<div class="frame">
+<nav class="mast" aria-label="Collection">
+<a class="name" href="../index.html">Distinctions</a>
+<a href="../Read.html#Guide/SharedArrow.md">The argument</a>
+<a href="../Explore.html">Find a result</a>
+</nav>
+<main id="main">
+<header>
+<div class="flag">Shared records &nbsp; / &nbsp; Experiment</div>
+<h1>Can opposite readers keep agreeing?</h1>
+<p>Two readers start at opposite ends of a tape. Each looks at the two bits nearest the gap on their own side. Do those bits differ? Either pair can justify an answer. To pass, both readers must give the <em>same</em> justified answer.</p>
+</header>
+<noscript>Enable JavaScript to flip the bits and count every tape. On 01 and 11 the readers can each describe their own pair correctly and still disagree.</noscript>
+<div id="lab" hidden>
+<section class="paper" aria-labelledby="one">
+<div class="row">
+<h2 id="one">One tape</h2>
+<label for="length">Number of gaps <select id="length"></select></label>
+<button type="button" id="reset">Reset example</button>
+</div>
+<p class="hint" id="help">Flip any bit. The four solid tiles mark the two pairs at this gap.</p>
+<div id="tape" role="group" aria-label="Editable bits" aria-describedby="help"></div>
+<div class="slide">
+<label for="gap" id="place">Gap</label>
+<input id="gap" type="range" min="1" max="6" value="1">
+</div>
+<div class="readers">
+<section class="left">
+<label for="left">Left reader →</label>
+<select id="left"></select>
+<p id="leftPair"></p>
+</section>
+<section class="right">
+<label for="right">← Right reader</label>
+<select id="right"></select>
+<p id="rightPair"></p>
+</section>
+</div>
+<div class="feedback" aria-live="polite" aria-atomic="true">
+<strong id="status"></strong>
+<span id="reason"></span>
+</div>
+<div class="row summary">
+<strong id="count" aria-live="polite"></strong>
+<div id="trace" role="group" aria-label="Inspect a gap"></div>
+</div>
+<p class="hint">Each reader sees only the bits on its side. “First bit” starts at its own end. “Odd count” counts every 1 it has seen. Choose a numbered gap to inspect it. A check mark means both readers passed together.</p>
+<div class="challenge">
+<button id="swap" type="button">Both always say no</button>
+<span id="suggest"></span>
+</div>
+</section>
+<section class="population" aria-labelledby="all">
+<div class="flag">Every possible tape</div>
+<h2 id="all">How often does it work?</h2>
+<p id="population" aria-live="polite"></p>
+<div class="scale"><span>Pass every gap</span><strong id="observed"></strong></div>
+<progress id="successBar" max="1" aria-label="Fraction passing every gap"></progress>
+<div class="scale"><span>Opposite readers’ ceiling</span><strong id="ceiling"></strong></div>
+<progress id="limitBar" max="1" aria-label="Theoretical upper bound"></progress>
+<p class="hint">Both scales run from 0 to 100%. Flipping a bit changes one tape. Changing a rule changes the count across all tapes.</p>
+<hr>
+<h3>Try to move these averages</h3>
+<p>Each reader earns a score at every gap. Multiply along the tape, then average over all equally likely tapes.</p>
+<dl>
+<div><dt>Left mean</dt><dd id="leftMean"></dd></div>
+<div><dt>Right mean</dt><dd id="rightMean"></dd></div>
+<div><dt>Bound (φ/2)<sup id="power"></sup></dt><dd id="bound"></dd></div>
+</dl>
+<a href="#scores">Where the scores come from ↓</a>
+</section>
+</div>
+<section id="scores">
+<div>
+<h2>Two scores for one gap</h2>
+<p>Let φ = (1 + √5)/2. Take a reader’s report and compare it with the truth about each pair. Use the reader’s own side for the row and the opposite side for the column.</p>
+<table>
+<caption>Score for a single report</caption>
+<thead><tr><th scope="col">Own pair</th><th scope="col">Fits other</th><th scope="col">Misses other</th></tr></thead>
+<tbody><tr><th scope="row">Fits</th><td>1</td><td>φ − 1</td></tr>
+<tr><th scope="row">Misses</th><td>φ</td><td>0</td></tr></tbody>
+</table>
+<p id="pairScores"></p>
+</div>
+<div>
+<h2>Why the ceiling holds</h2>
+<p>Flip the far bit of the opposite pair. The reader keeps the same row and earlier scores, but the column switches. Each row sums to φ. Pairing tapes this way gives a factor of φ/2 in the mean at each gap.</p>
+<p>On a passing tape the readers agree everywhere. Their two scores at each gap multiply to one, since φ(φ − 1) = 1. Their whole-tape products are therefore reciprocals. Their arithmetic mean is at least one.</p>
+<p>All other tapes contribute a nonnegative amount. The fraction passing every gap can never exceed the mean score.</p>
+<a href="../Read.html#Guide/SharedArrow.md">Read the theorem and its assumptions →</a>
+</div>
+</section>
+</main>
+<footer class="colophon"><span>Distinctions · Opposite launches</span><a href="../index.html">Collection</a><a href="../Explore.html">Find a result</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,125 @@
+\section{When recovery leaves a second witness}
+\label{sec:witness}
+
+The preceding reader tries to catch a sign after it travels.
+A repair presents a different opportunity to read the past.
+The evidence may be left behind, in the parts that retire.
+
+Two displays once held the answers $x$ and $y$. After a disturbance each
+display is useless for guessing its own old bit, yet the pair still says
+correctly whether the old bits agreed. On a particular basis input there
+are just two possibilities. Both displays kept their answers or both
+flipped. Can two separated repairers recover the answers without retaining
+any way to tell these possibilities apart?
+
+For a quantum input, reading the old answers to check the repair could
+destroy the state being protected. We require recovery to preserve arbitrary
+superpositions, including entanglement with an outside reference. This
+makes it possible to ask where evidence of the change resides without
+performing that check \cite[\S\S 2--5]{obligations}.
+
+\subsection{The comparison and the repair}
+
+Let $X,Y$ be independently variable qubits. Write $Z_X,Z_Y$ for their
+computational signs, with eigenvalue $(-1)^x$ on bit $x$. A disturbance
+is an isometry $V$ into two local systems and a possible inaccessible
+environment. The displayed observables $D_L,D_R$ are local Hermitian
+involutions. We suppress identities on untouched factors. Assume
+\[
+ D_LD_R V=V Z_X Z_Y .
+\]
+For independent uniform computational inputs, assume that observing
+either display alone gives no advantage over chance in predicting its own
+old bit. This test concerns just the displayed observable. The repairer
+has access to the rest of the local system as well.
+
+Each side applies a fixed local recovery channel without communication.
+The two output qubits must jointly reproduce every input. Dilate these
+channels to isometries $W_L,W_R$ and keep their local environments as
+part of the retiring residues. Write $W=W_L\otimes W_R$, with the
+inaccessible environment left untouched. Identifying the recovered qubits
+with the inputs, there is a fixed unit vector $\phi$ such that
+\[
+ WV\psi=\psi\otimes\phi .
+\]
+Indeed each basis input has pure logical output, hence a product with
+some residual vector. Applying the same requirement to superpositions of
+each pair of basis inputs forces their residual vectors to coincide.
+
+\begin{theorem}[Local witnesses of a common change]\label{thm:witness}
+Under these hypotheses there are binary observables $F_L,F_R$ on the
+respective local residues. Their readings agree with certainty, each sign
+has probability $1/2$, and the record is independent of the recovered
+logical state. More precisely, for $e\in\{0,1\}$ define
+\[
+ V_e=\tfrac12\bigl(V+(-1)^e D_L V Z_X\bigr)
+     =\tfrac12\bigl(V+(-1)^e D_R V Z_Y\bigr).
+\]
+Then for every input $\psi$,
+\[
+ WV_e\psi
+ =\psi\otimes \frac{I+(-1)^eF_L}{2}\phi
+ =\psi\otimes \frac{I+(-1)^eF_R}{2}\phi .
+\]
+For basis inputs $e=1$ selects exactly the branch on which both answers
+changed.
+\end{theorem}
+
+\begin{proof}
+Multiply the comparison identity by $D_R$ on the left and $Z_X$ on the
+right to obtain the equality defining $V_e$. For a basis input the left
+expression projects the display onto sign $(-1)^{x+e}$, which proves the
+branch interpretation.
+
+Transport each display through its own recovery. Write
+$A_L=W_LD_LW_L^\dagger$ on the image of $W_L$, extending it by the
+identity on the orthogonal complement, and define $A_R$ likewise.
+These are local reflections. With $\iota\psi=\psi\otimes\phi$ the common
+map satisfies
+\[
+ A_L\iota Z_X=A_R\iota Z_Y .
+\]
+The left side acts trivially on $Y$ and the right side acts trivially on
+$X$. To see what this implies even for entangled residues, expand the map
+in products of Pauli matrices on the logical qubits, with a residue vector
+as each coefficient. The left expansion contains only terms
+$P\otimes I$ and the right expansion only $I\otimes P$. By uniqueness of
+the expansion the common map sends $\psi$ to $\psi\otimes\chi$ for one
+vector $\chi$. It has norm one because the map is isometric.
+
+Taking the identity coefficient gives
+\[
+ G_L=\tfrac12\operatorname{Tr}_X(A_L Z_X),\qquad
+ G_R=\tfrac12\operatorname{Tr}_Y(A_R Z_Y),\qquad
+ G_L\phi=G_R\phi=\chi .
+\]
+Each $G$ is half the difference of the two diagonal blocks of a
+reflection, hence a Hermitian contraction on its own residue. Since
+$\|G\phi\|=1$, the positive operator $I-G^2$ annihilates $\phi$.
+Replace $G$ by its spectral sign, assigning either sign at zero. This
+gives local reflections $F_L,F_R$ with $F_L\phi=F_R\phi=\chi$. They
+commute and their product fixes $\phi$, so their readings agree.
+
+On input $x,y$ the mean left display before recovery is
+$(-1)^x\langle\phi,F_L\phi\rangle$. A nonzero coefficient would let a
+reader guess $x$ better than chance by keeping or reversing the displayed
+sign. Thus the common sign has zero mean. Substitution in the definition
+of $V_e$ proves the branch identities. The fixed factor $\phi$ gives
+independence from the logical state, also in the presence of a reference.
+\end{proof}
+
+\subsection{What survives the repair}
+
+The proof locates two readings of one event. Either retiring side can
+select the same branch without consulting the recovered qubits. The
+amplitudes can still interfere if the whole operation is reversed. The
+theorem assigns no earlier classical outcome to an unmeasured display.
+
+If the two local residues are qubits and together pure, each common-sign
+sector is one-dimensional on each side. Equal branch weights then give a
+Bell pair up to local bases. An inaccessible environment can instead
+carry orthogonal tags for the two branches, leaving the local pair in the
+equal mixture of $|00\rangle$ and $|11\rangle$. The same witness test
+succeeds in that case. Discarding the recovery environments can remove
+access to the witnesses. How long either record remains readable under
+further interactions is a separate dynamical question.

@@ -1,0 +1,137 @@
+\thispagestyle{plain}
+\noindent\mhead{DISTINCTIONS \quad / \quad MATHEMATICAL PHYSICS}
+\vspace{13pt}
+
+{\noindent\color{ink}\LARGE\bfseries Geometry, Phase, and Operational Time\\[4pt]
+from Local Reversible Service\par}
+\vspace{9pt}
+\noindent Matthew Houston \hfill 1 January 2027\par
+\vspace{8pt}
+\hrule
+\vspace{10pt}
+\noindent\mhead{Abstract}\quad
+Can a physical record remain in use while the paths that carry it
+are being rebuilt? We consider $N$ cells on a ring. Each cell has
+two permanent contacts. All but one have a mobile contact whose
+recipient can change by a local transfer into the one vacant place.
+
+At time $cN^{3/2}$, for fixed $c>0$, a reversible quantum walk on
+the matchings produces a honeycomb neighbourhood of any radius
+$R=o(\sqrt N)$ about a uniformly chosen root with probability tending
+to one. For $N=n^4$ with $n$ even, we construct a single excitation
+that changes and restores a logical bit $n$ times on the moving ring.
+With probability tending to one, all scheduled parity checks succeed,
+every mobile claimant ends with a recipient different from its first, and the excitation
+lies in a growing honeycomb patch. This joint test uses initial
+order, a coherent preparation and a decreasing work rate.
+
+At finite density, two preparations of the same charge under the
+same Hamiltonian give sharply different outcomes. One permits growing
+honeycomb patches. In the other, the probability of even one such
+patch of radius two is exponentially small. Further results describe
+what a relay must remember, how a sign travels on a fixed chart,
+and what evidence survives a local repair.
+
+\section{A second direction on a ring}
+
+Imagine a ring of ten thousand cells. From cell $5{,}000$ a
+traveller follows a contact to its recipient and returns along
+another contact to cell $5{,}001$. At first, two contacts can take
+the traveller no farther.
+
+Let a single vacancy move around the ring by local transfers.
+The cells keep their places. After a suitable number of transfers,
+the traveller can still reach $5{,}001$ in two contacts. In two
+contacts the traveller can also reach $5{,}100$.
+
+A single shortcut would do that much. The beginning of a geometry
+is that the same long step is available one cell over. Take the
+short step and then the long one, or take them in the opposite
+order. Either route arrives at $5{,}101$.
+
+More generally, in a region where the long step has length $b$,
+count the short and long steps by $u$ and $v$, allowing negative
+counts for the reverse directions. From cell $i$ we reach
+\[
+                         i+u+bv\pmod N .
+\]
+Where distinct pairs $(u,v)$ give distinct endpoints, a traveller
+can count two displacements independently. The ring has acquired
+a second local direction.
+
+What becomes of a message that was already travelling when those
+contacts began to change? A photograph of the final network could
+reveal the new paths. It could tell us very little about the message.
+To follow it we need physical evidence of what happened along the way.
+
+We call a finite system carrying a local state a \emph{holder}.
+A \emph{contact} permits a joint operation. A \emph{service} specifies
+what an input must become, for example a signal leaving a relay
+by the opposite port or a comparison restored after use.
+A \emph{comparison} tests a relation between answers.
+A \emph{reader} has access to particular systems and operations
+and a rule for deciding what they say. Reversibility concerns the
+full dynamics, including records beyond the reader's reach.
+
+Two questions will recur. Which parts of the past must a successful
+operation preserve? Which parts of that past can another system read?
+
+\subsection{Results and their dependencies}
+
+\noindent
+{\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.055\linewidth}>{\raggedright\arraybackslash}p{.31\linewidth}>{\raggedright\arraybackslash}p{.315\linewidth}>{\raggedright\arraybackslash}p{.25\linewidth}@{}}
+\toprule
+\mhead{No.}&\mhead{Conclusion}&\mhead{Supplied}&\mhead{Finite checks}\\
+\midrule
+1 & Exact continuation cost and stability. Perfect conjugation blocks are even.
+& Stationary inspection, reversal pairing and a faithful trace.
+& \code{ContinuationBound}, sign and plane tests.\\
+2 & A growing honeycomb around a typical root and replacement of all mobile recipients.
+& Ordered ring, one vacancy, movable bonds, coherent hopping.
+& \code{VacancyOrbit}, \code{VacancySheet}, orbit tests.\\
+3 & Two envelope speeds and the exact bias for separated blocks.
+& Fixed chart, two fermionic fields, specified readout.
+& \code{ConeSymbol}, \code{ConeAlgebra}, Fourier tests.\\
+4 & Two retiring sides can each read the same fair sign.
+& Exact comparison, hidden individual answers and local coherent recovery.
+& \code{SharedEvidence} checks the binary reduction.\\
+5 & Repeated work and a growing chart in one evolving system.
+& The ring of Theorem 2, registered conversion, dressed input, timed audits.
+& \code{UniformService}, \code{R67Use}, \code{Headline}, joint evolution tests.\\
+\bottomrule
+\end{tabular}\par}
+\smallskip
+\noindent The numerical tests use \code{replay.py}. Section~\ref{sec:verify}
+identifies the scope of the Lean proofs. The $D_4$ classification in
+Section~\ref{sec:continuation} is a separate proposition about allowed
+mistakes.
+
+\paragraph{Which results compose?}
+For the shortest path to the moving ring, read
+Sections~\ref{sec:formation} and~\ref{sec:service}.
+Theorem~\ref{thm:service} uses the matching and estimates of
+Theorem~\ref{thm:formation} and one member of the interaction
+family in Theorem~\ref{thm:fields}. The fixed-chart limit in
+Theorem 3 does not describe a signal riding on the forming ring.
+Theorems 1 and 4 are necessity results for two other specifications.
+Neither supplies the preparation in Theorem 5. A record of a flip,
+a periodic phase and an accumulating history answer three different
+operational questions.
+
+\paragraph{Context.}
+Dynamical graphs have been studied as models of emergent locality
+\cite{graphity}. Here the initial cyclic order is a resource. The
+walk limit on a line \cite{konno} and Dirac propagation on honeycomb
+structures \cite{fw} give useful points of comparison. The issue
+specific to this construction is how one vacancy changes a \emph{contact}
+metric, and whether a job can remain legible while that metric changes.
+
+\noindent{\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}ll@{\qquad}ll@{}}
+\toprule
+$N,D$ & cells, mobile claims & $\kappa$ & vacancy hopping rate\\
+$k=Ds+r$ & signed table coordinate & $J,h$ & exchange, conversion strengths\\
+$R,\ell$ & chart radius, packet width & $t,T$ & physical time, final date ($\hbar=1$)\\
+\bottomrule
+\end{tabular}}

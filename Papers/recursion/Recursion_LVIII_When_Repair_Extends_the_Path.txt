@@ -1,0 +1,749 @@
+When Repair Extends the Path
+Recursion · LVIII   /   Research draft
+Source paper   Recursion_LVIII_When_Repair_Extends_the_Path.pdf
+
+§ 1   Distinctions / Recursion LVIII   /   When Repair Extends the Path
+
+A contact has two jobs. Recover the bit its neighbor holds, and use that bit to correct a local report. The recovered bit becomes the input to the next repair. How much of a disordered population can work this way under one time-independent Hamiltonian?
+
+In an oriented path model with unrestricted opportunities to meet, the participating fraction rises from zero to one in a scaling limit. Half of the interior reports were wrong. Each corrected body can carry the initiating bit forward. No intermediate reading is required.
+
+The effect has a reverse. At a later age the occupied fraction returns to zero in the same limit. A change of one relative sign preserves the law of the paths while making their interiors favor wrong reports. Persistence alone cannot select the meaning of a correct answer.
+
+31 December 2026 · Research draft following How Far a Question Travels. Includes finite and asymptotic arguments, a separate recirculation control and twelve coordination notes.
+
+§ 2   Results / Read first   /   The claim and its price
+
+Take N identical bodies, all initially separate, each with four independent fair bits. Start neither a clock nor a receiver. Any ordered pair whose carrier bits differ can form the first link. A path can add any free body at its growing end. Each event has its reverse. All terms act at once. Two local alternatives for each of two operations enter a common outlet. Only its fully symmetric mode can recruit again.
+
+One fixed Hamiltonian governs the entire experiment at a given population and coupling. The theorem concerns a family. Measure time in inverse growth units. Write ε for the ratio of initiation to extension strengths. Set
+
+    k=\gamma\epsilon^2 t,\qquad \gamma=0.2663611731\ldots
+
+First take N large, then ε small at fixed k. A diagonal limit also works if ε⁻² grows more slowly than log N. The fraction of bodies on paths converges in probability to the following function on the first excursion.
+
+    m(k)=k-k^2/4,\qquad 0\leq k\leq4 .
+
+At k  |  0  |  1  |  2  |  3  |  4
+On paths  |  0%  |  75%  |  100%  |  75%  |  0%
+Reports corrected and retained  |  0%  |  37.5%  |  50%  |  37.5%  |  0%
+
+The second row of results counts actual changes from wrong to correct at current interior positions as a fraction of all bodies. The first two bodies and the last body of each path contribute a vanishing fraction. No history of all previous visits is inferred from the final state.
+
+The fully disordered part is the local data. The absence of links is an ordered initial condition. Path orientation, the mode that can extend and the scale separation are physical assumptions. None is inferred from disorder.
+
+§ 3   Results / Read first   /   Three different kinds of evidence
+
+In the active calculation of LVII an actual projection launched a contrast. The later test combined signs across two wide bands. Here a different microscopic law lets the initiating disagreement create a chain on which a single interior body can give the answer immediately. No body needs the age of the chain. The answer is one classical bit copied along a route. The route carries many different traces of repairs, but those traces are not independent samples of the initiating bit.
+
+How far from the initiator?
+
+At k = 2, at least two thirds of the population are a distance of at least 1/(4ε²) from both ends in the limit. The calculated fraction is about 0.67016. The age and the separation have the same asymptotic order. A path is built as the answer moves. There was no line to propagate along at the start.
+
+How long can a retained correction last?
+
+A specified interior link with D further customers behind it in the direction of growth needs D successive removals to become an end. A bound on amplitude gives a subsequent interval of order D over which that part of the path is protected. This statement applies to an initial state supported at depth at least D. The population law uses no such intermediate conditioning.
+
+What determines who stays?
+
+A local interference experiment can continuously vary the proportion of correct interior reports from one to zero without changing the limiting mass curve. Two opposite settings even have identical finite graph laws on disordered inputs. An inert extra record and a record of the responding alternative have different effects.
+
+Sections on the finite gas and the long-time limit below give separate justifications. Numerical integration on its own would be a poor guide to the return time.
+
+§ 4   Microscopic law / Stock   /   Four dirty bits and an empty graph
+
+The initial data are classical in the input basis. The dynamics of the different possible contacts is coherent. Attach to each body the four bits
+
+    (a,b,c,v).
+
+The local test for service is whether two response cells a and b agree. Cell a is protected. The working cell b can change. Cell c carries an answer into the next encounter. Cell v will move, leaving its previous value on the other side of a contact. No two of these bits are correlated initially. Nothing prepares b to be wrong or right.
+
+Graph states
+
+The geometric basis consists of disjoint directed lists of length at least two and isolated free bodies. Lists form an unordered collection. They have a distinguishable first edge, a tip and enough internal modes to describe each later contact. Direction is relative to where the encounter started. There is no prescribed global axis or ordering of bodies. The restriction to lists with growth and retraction at one end is substantial.
+
+A body may store predecessor and successor addresses and local end flags. With binary addresses this costs O(N log N) bits across the gas. The stock of possible oriented lists alone includes N! spanning paths. Each later edge has a four-dimensional port space in the basic example. A variant adds a two-state record. All these spaces belong to the original system. The unused part of the graph register is highly constrained at the initial boundary.
+
+The construction has bounded data per body and unbounded total addressing cost per body as N grows. The all-pairs opportunity set is supplied. No claim about a pre-existing metric, universal speed or Lorentzian symmetry follows.
+
+§ 5   Microscopic law / Birth and use   /   A disagreement initiates a path
+
+Use units in which ℏ and the extension scale are one. For any ordered pair of distinct free bodies i,j with unequal c, add the matrix element ε/√N to the list (i,j). Leave their bits alone. Include the inverse with the conjugate amplitude. Both orientations occur with the same weight. A newborn path is able to recruit. Its first tip has
+
+    x=c_j,\qquad y=v_j .
+
+The first body retains cᵢ = 1−x. Its value will give a simple way to check the origin if the entire path is available. No external designation selects one particular source.
+
+Every recruitment does the same work
+
+Let the current tip have c = x and v = y. Let the free newcomer have data (a,b,c,v). At amplitude scale 1/√N perform the following reversible change, accompanied by the port operation on the next page.
+
+    b'=b\oplus x\oplus v,\qquad c'=c\oplus y .
+
+Swap the two v cells. The old tip now has v and the new one has y. The old c of the tip is unchanged. At an inverse step both needed controls are still local. Recover x from the predecessor, y from the new body and the old v from the predecessor. Undo both toggles and the swap.
+
+The first job uses the incoming answer and a local bit to try to restore b to a. The second tries to restore the new carrier to x by using y. These jobs can fail independently. Their joint success is possible on exactly four of the sixteen incoming words at any fixed (x,y).
+
+We specify which response must agree with which and the reversible way of trying. We will derive how often successful work occupies the material. Reversibility alone does not specify these jobs.
+
+§ 6   Microscopic law / Local interference   /   Who can recruit again?
+
+Each contact has two binary choices of responding cell. On the first pair the responses are A₀ = a and A₁ = b′. On the second they are C₀ = x and C₁ = c′. Each cell contributes the same phase for its value. The normalized contact state is
+
+    \frac{1}{2}\sum_{r,s=0}^1 (-1)^{A_r+C_s}|r,s\rangle .
+
+The available continuation channel accepts the vector uniform in both choices. Its overlap with this state is
+
+    \frac{(-1)^a+(-1)^{b'}}{2}\ \frac{(-1)^x+(-1)^{c'}}{2}.
+
+For equal responses in both pairs the entire amplitude is in the continuing mode, up to a sign. Otherwise it is in an orthogonal mode. A failed tip can be removed by the inverse interaction. It cannot recruit a further body. No outcome has to be measured.
+
+Where a comparator entered
+
+Assume a one-dimensional outgoing amplitude invariant under either exchange of the two response cells. Its four coefficients must then be equal. This forces the uniform channel, up to common phase. If the two possible cell phases have unit modulus and different answers must cancel perfectly, the phases must be opposite. The comparison follows from those constraints.
+
+Exchange invariance of probabilities alone also permits a channel that changes sign under an exchange. Allowing another channel or a different phase separation changes the result. The choice of the invariant amplitude has physical content.
+
+The outlet performs the comparison. This construction removes a separate decision maker. It retains a designed interaction that can discriminate the required relationship.
+
+§ 7   Microscopic law / The generator   /   What the inverse is allowed to do
+
+For any matched pair of configurations let the forward block be the work permutation followed by the normalized port preparation, with the indicated scalar strength. Let the reverse block be its adjoint. Append is defined on a continuing tip, meaning either the initiating pair or a tip in the uniform port. It leaves that port in place. Retraction of an extension is possible only at the terminal edge. Dissolving the first pair is possible only when there is no extension.
+
+    H_N=\frac{\epsilon}{\sqrt{N}}\sum_{i\ne j}(B_{ij}+B_{ij}^\dagger)
+
+    \qquad+\frac{1}{\sqrt{N}}\sum_{j\ne l}(E_{jl}+E_{jl}^\dagger).
+
+B forms the ordered first pair when eligible. E extends from a tip to a free body. The tests for vacancy, end status and port occupancy are built into these partial maps. A matrix element consults just two bodies and their incident port or flags. The number of alternative partners is not bounded. There are no other terms.
+
+An exact coordinate change
+
+Fix the old computational word of every body. Undo each list from its tip toward its first pair, as an algebraic change of coordinates. This recovers all original words uniquely. Operations on distinct lists commute. Given a list of original words, replaying it therefore specifies the occupied data without ambiguity. Input sectors are orthogonal even if the graph is the same.
+
+For the ideal response, store the normalized port vectors including their signs in those basis states. Inverse deletion cancels the signs. All allowed edges in these coordinates have positive real amplitudes. For the continuous variation later, use separate normalized projections on the continuing and terminal port subspaces.
+
+No external log implements this change of coordinates. It is also a warning about the choice of interaction. In an unrestricted tree of unitary job changes all decorations of this kind can disappear from the graph law.
+
+§ 8   Local consequences / Induction   /   The repaired cell is the next control
+
+Call an extension continuing if its output port supports a further attachment. An interior extension must be continuing. On every such extension
+
+    a=b',\quad c'=x,\quad v'=y.
+
+Thus the new pair of controls read from its actual cells is exactly (x,y). Induction starts at the second body and gives the same result however long the path grows. The v cell is displaced when the next job is done, while the c cell remains. A single current c on an interior extension reads the bit of the initiating tip. It does not require a label for that tip or an estimate of elapsed time.
+
+The old error can still be checked
+
+Consider the incoming local bit v, now found at the predecessor. The old report error was
+
+    d^{\rm old}=a\oplus b=x\oplus v^{\rm old}.
+
+The neighboring bodies hold the necessary values. The same contact that restored the report has left evidence from which its actual change can be recovered. No cell was erased. For the carrier the old discrepancy relative to x was y, common along the path. A value of y = 1 means that every continuing extension has genuinely changed its carrier.
+
+Incoming (a,b,c,v)  |  Tip (x,y)  |  After (a,b′,c′,v′)  |  Effect
+(0,1,0,0)  |  (1,1)  |  (0,0,1,1)  |  Both fixed
+(1,1,0,1)  |  (1,1)  |  (1,1,1,1)  |  Carrier fixed
+(1,0,1,0)  |  (1,1)  |  (1,1,0,1)  |  Stops
+
+Two different pieces of the past have different multiplicities. The carriers repeat one common answer. The report changes can furnish as many different bits as there are repaired positions.
+
+§ 9   Local consequences / Controls   /   What would have happened without reception?
+
+Hold the incoming path and a particular free word fixed. On a continuing real encounter, flip the two initiating c bits together and leave y unchanged in a replay of the same ordered proposal. The first proposed extension now fails both tests. A long sequence cannot be justified by holding the identities of helpers fixed after flipping the cause. The route itself is a dependent variable.
+
+A test at the receiving body
+
+Omit the incoming x only from the toggle of b. Keep the update of c, the displacement, contact strength and response phases. For a tip with x = 1 every previously continuing candidate has the opposite report result. Its amplitude to recruit a successor becomes zero. For x = 0 there is no effect. The proposal still has unit norm. The incoming controls are unchanged up to the proposal.
+
+Omit instead the toggle by y. All formerly continuing candidates with y = 1 lose their continuing port, even when their reports were corrected. This separates the ability to do a job here from the ability to pass it on.
+
+A population version
+
+In the intact gas, consider interior extensions with x = 1 whose old report was wrong and whose new one agrees. Their fraction tends to m(k)/4. With the first omission, membership in this event is impossible for any candidate that would pass the original report test, but the omitted law can recruit other candidates. In particular counting simply the number of corrected reports is an insufficient control.
+
+Use a common event for both laws. Require x = 1, the displaced v = 0, an old mismatch and a corrected interior report. The intact limit is m(k)/4. Under the omission the probability is identically zero, at every size and age.
+
+§ 10   Local consequences / Identification   /   What a route can establish
+
+An observer at an interior position can read x from its own carrier. To determine the old report change it also needs the v left immediately upstream. The direction comes from the physical list structure. Following predecessors to the initiating pair identifies a unique current origin. No assertion about a sequence of all unobserved extensions is necessary.
+
+How much independent history exists?
+
+For a specified pair (x,y), a uniformly selected eligible word is obtained by choosing a and v independently and fairly and setting
+
+    b=a\oplus x\oplus v,\qquad c=x\oplus y.
+
+In the symmetric limiting field proved below, conditional on the length, port class and controls, these choices are independent over continuing positions. Thus r continuing extensions carry r independent old report-error bits conditional on x,y. All give the same carrier answer. These are two different counts. For finite N, drawing without replacement and the dynamics can create correlations. The limiting statement is for the distribution of a current path, with size truncations justified below.
+
+A reply to The Reach of One Choice
+
+The current chain supplies membership by connectivity. If the connections are removed and all that remains is the common sign, the descendants cannot in general identify their own initiator. Suppose the task is to choose one of M equiprobable candidate sources from their known signs and the true sign alone. The optimal success is the number of nonempty sign classes divided by M, at most 2/M.
+
+The error bits just described concern different moments of recruitment. Their independence does not give independent readings of a single unknown date. Nor does a repeated classical answer solve the problem of tracking an arbitrary dispersed coherent sign.
+
+In this model a bit originating in the first disagreement controls all later attempts through the current carrier. There is no separate bank of observers measuring a moving wave.
+
+§ 11   The finite gas / Exact reduction   /   A boson for a whole ordered word
+
+We derive the large-population law without assuming independent paths in the finite gas. Fix the counts of the sixteen original letters. In the initial all-free state, permutations among bodies of each letter leave the dynamics invariant. Build the normalized uniform superposition in each orbit. An orbit is specified by free counts and the multiplicities of whole ordered words. Each path word begins with an eligible ordered pair and has zero or more continuing extensions. It may end with one terminal extension.
+
+Use free annihilators Cᵢ, one per original letter i, and path annihilators P_w, one per allowed word w. All have commutator 1/N with their own adjoints. For a pair of eligible letters put the term below in H/N, together with its adjoint.
+
+    \epsilon P_{ij}^\dagger C_i C_j .
+
+For a continuing word w and any new letter j put
+
+    P_{wj}^\dagger P_w C_j .
+
+The two initial letters are different since their carriers differ. Terminal modes have no extension term as a parent. The conserved population in normalized units is
+
+    Q=\sum_i C_i^\dagger C_i+\sum_w |w| P_w^\dagger P_w .
+
+For a classical population N we work in Q = 1. Using the infinite alphabet of words merely places all possible finite population sectors in one space.
+
+Indistinguishable paths in this calculation are orbits of distinguishable material. No physical particle statistics were assumed. Their equality as dynamical alternatives follows from the specified symmetry and the old-word coordinates.
+
+§ 12   The finite gas / Counting   /   Why the square roots are exact
+
+For a proposal to create the ordered pair ij there are fᵢ fⱼ choices from free counts f. If the old number of such paths is nᵢⱼ, the inverse has nᵢⱼ+1 choices. Double counting incidences between the two uniform orbit vectors gives the matrix element
+
+    \frac{\epsilon}{\sqrt{N}}\sqrt{f_i f_j(n_{ij}+1)}.
+
+Extending w by j gives the two counts n_w fⱼ and n_{wj}+1. The resulting amplitude is
+
+    \frac{1}{\sqrt{N}}\sqrt{n_w f_j(n_{wj}+1)}.
+
+These are precisely the matrix elements obtained by multiplying the preceding scaled Hamiltonian by N. All ways of editing different paths are present. In particular several heads can compete for the same free body. The inverse determines the parent and last body even if many different paths have the same word.
+
+A direct check
+
+The replay enumerates labeled states before reducing them. For the eight-body input shown in matter.py it builds 25,552 labeled states and 6,698 orbit states. The embedding Q₀ satisfies H Q₀ = Q₀ Hᵣ to floating point accuracy for all columns. Independent evolutions at two ages agree. The same comparison is repeated for four through seven bodies.
+
+The input is one finite word with repetitions chosen to stress the orbit counts. The script makes no extrapolation from these small populations. In particular there are far too few bodies here to check the long excursion in the limit.
+
+The product of square roots would be wrong for a gas supplied with just one predetermined head. The birth term and the coherent inverse are both needed.
+
+§ 13   The finite gas / Classical field   /   The equations before using symmetry
+
+Let f be the vector of sixteen free amplitudes and p the vector on all path words. In this section f denotes amplitudes, distinguishing them from the integer counts on the previous page. Let B(f,f) have component fᵢ fⱼ on each eligible pair and zero elsewhere. Define Sⱼ to append j to a continuing word and annihilate a terminal word. Each Sⱼ is a contraction. Set S(f) = Σ fⱼ Sⱼ.
+
+    i\dot p=\epsilon B(f,f)+(S(f)+S(f)^\dagger)p,
+
+    i\dot f_j=\epsilon[\partial_j B(f,f)]^\dagger p+ p^\dagger S_j^\dagger p .
+
+Here ∂ⱼ differentiates the holomorphic polynomial, including both positions of the pair. The finite number of contractions makes the vector field locally Lipschitz in the ordinary square norm even with infinitely many words. The weighted norm
+
+    \|f\|^2+\sum_w |w||p_w|^2=1
+
+is conserved. Start with fⱼ = 1/4 and p = 0. The initial free amplitudes are real. They are a way to compute averages of number observables for initially independent letters.
+
+For a direct justification, truncate word length, apply the identity in that truncation, and use the bounded shift and Picard expansion on each fixed time interval. Each increase by one in length requires one factor of the time integral with uniformly bounded coefficient. The resulting factorial tail also gives convergence in the weighted norm. This proves global existence for the trajectory used here.
+
+The use of an amplitude vector for the free material requires a proof. The physical initial population has a definite number of bodies. We give the conditioning argument next.
+
+§ 14   The finite gas / Concentration I   /   An auxiliary state with variable population
+
+Initialize the scaled free annihilators in a coherent state with eigenvalues 1/4 and all paths in their vacuum. The sixteen letter counts then have independent Poisson distributions of mean N/16. Conditional on total N this is the multinomial distribution of the original disordered population.
+
+The joint distribution of any diagonal statistic of paths and original letters at a single date is a mixture over the initial count sectors. Indeed each total count of an original letter, counting the entries of the words too, is conserved, and the statistic preserves these sectors. Coherent phases between different sectors cannot affect the statistic. The same conditional statement therefore applies to its variance.
+
+A uniform error estimate
+
+Write Ψ for this auxiliary initial state, C and P for Heisenberg fields, and use the direct sum of Hilbert norms over modes. Set
+
+    E(t)^2=\sum_j\|(C_j(t)-f_j(t))\Psi\|^2
+
+    \qquad+\sum_w\|(P_w(t)-p_w(t))\Psi\|^2 .
+
+Initially E = 0. Uniformly for 0 < ε ≤ 1, for an absolute constant K,
+
+    E(t)\leq K\exp(K|t|)/\sqrt{N}.
+
+The Heisenberg equations are the normally ordered field equations on the preceding page. The commutators have only a single contraction since the differentiated operator is linear. For the free variables the derivatives of the two adjoint birth factors give exactly the two positions. There is no closure approximation in these operator equations.
+
+The next page checks the infinite collection of words. Summing a separate vacuum fluctuation for every possible word would have produced an invalid estimate.
+
+§ 15   The finite gas / Concentration II   /   Controlling all words at once
+
+In sectors Q ≤ 2 the column of annihilators C or P has norm at most √2 since it counts fewer than all bodies. On the nearby sectors reached by at most two applications use a fixed larger bound. A scalar creation operator smeared with a vector z has norm at most a constant times ‖z‖ there. The row of path creators from a direct sum to the state space is bounded as the adjoint of the annihilation column.
+
+Subtract the field equations
+
+In CᵢCⱼ subtract by telescoping. Keep the operator on the left of a difference acting on Ψ. In S(C)P and its adjoint-coefficient term, commute free and path fields and bound the column of path errors first. The remaining differences involve a free annihilator or creator applied to Ψ. The creator error has squared norm equal to the annihilator error squared plus 1/N by the commutator.
+
+For P† Sⱼ† P, the term with the right column error is bounded by the row estimate. The remaining term is a single creation error smeared with Sⱼ†p. Its squared norm is at most ‖p‖²(E² + 1/N). Birth derivatives are finite sums with the same bounds. All constants depend only on the letter alphabet and the fixed maximal number of alternatives per attachment.
+
+Above Q = 2, Poisson tails times any fixed polynomial in Q are exponentially small, uniformly in time by conservation. Apply the sector bounds to the input components before moving at most two charges, retaining the exponentially small remainder. Consequently
+
+    E(t)\leq K\int_0^{|t|} (E(s)+N^{-1/2})\,ds .
+
+For negative times use E(−s) on the right. Grönwall gives the claimed estimate. Every step may first be performed at a finite charge cutoff, where the word space actually used is finite.
+
+§ 16   The finite gas / Concentration III   /   Return to exactly N bodies
+
+Let L be any bounded diagonal weight on path words. Apply the same row and smeared-creator estimates to the observable P† L P. The auxiliary mean squared deviation from p† L p is bounded by
+
+    K\|L\|^2 \exp(K |t|)/N .
+
+The probability that a Poisson variable of mean N equals N is asymptotic to 1/√(2πN). Restrict the nonnegative squared deviation to that event and divide by its probability. The conditional mean squared deviation is at most
+
+    K'\|L\|^2 \exp(K' |t|)/\sqrt{N} .
+
+The same proof applies to free fractions. In particular every bounded path statistic concentrates. For a growing physical time t = O(ε⁻²) the bound still tends to zero when ε⁻² = o(log N) and ‖L‖ is polynomial in 1/ε. The fixed-N state here is the original exactly disordered preparation, averaged also over the terminal measurement.
+
+Long words
+
+The full body weight |w| is unbounded in this notation. The total on paths is exactly one minus the free fraction. For nonnegative counts dominated by |w| use truncation at a multiple of ε⁻² and then the total. A later velocity argument proves that these truncated windows exhaust the limiting mass. There is no assumption of tightness of the long words.
+
+These are single-date probability statements. They do not assert that one unmonitored trajectory has a whole classical sequence of path lengths. The proofs of the mass law do not insert readings.
+
+§ 17   The field / Reduction   /   A single moving end and a failed attempt
+
+Label by Gᵣ the normalized uniform vector on words with r continuing extensions after the first two bodies. Label by Fᵣ the vector obtained by adding one terminal attempt to such words. All these vectors are orthogonal. There are 128 initial pairs. Every continuing prefix has four continuing and twelve terminal children. Conversely there is exactly one parent of each extended word.
+
+Under the uniform free amplitude fⱼ = a/4, where a now denotes a scalar field rather than the local response bit, the birth vector is a²G₀/√2. The extension matrix on these normalized vectors is a times T with
+
+    T G_r=bG_{r+1}+h F_r,\quad T F_r=0,
+
+    b=1/2,\qquad h=\sqrt{3}/2,\qquad u=1/\sqrt{2}.
+
+Here u is the coefficient from birth. We use b as a hopping coefficient only in the field calculation.
+
+Does the free vector stay uniform?
+
+At birth both positions separately have uniform letters and the head (x,y) is uniform. Every head has four continuing choices. For each fixed newcomer the equations x = aₗ ⊕ bₗ ⊕ vₗ and y = cₗ ⊕ x determine exactly one accepting head and three rejecting heads. Thus the added letter is uniform in both branches when summing over all prefixes. A continuing choice leaves (x,y) unchanged.
+
+Each free derivative is therefore the same, including the contribution of each possible position in a birth. The adjoint shift maps the uniform children back into uniform parents. Uniqueness proves this subspace invariant. This is a counting result at the level of the field. It does not require exact equality of the sixteen finite counts.
+
+§ 18   The field / Equations   /   An internal time that can run backwards
+
+Write H = T + T† on the semi-infinite array of modes and let Y denote the path field. The field starts with Y = 0 and a = 1. The root has size two. Let D count bodies, assigning r+2 on Gᵣ and r+3 on Fᵣ. The real free amplitude and path vector obey
+
+    i\dot Y=\epsilon u a^2 G_0+aHY ,
+
+    \dot a=2\epsilon u a\,{\rm Im}\,Y_{G_0}
+
+    \qquad-\frac{1}{2}\langle Y,i[H,D]Y\rangle,\qquad a^2+\langle Y,DY\rangle=1 .
+
+The last line uses that every application of T adds one body. The phases on Gᵣ and Fᵣ are respectively (−i) to powers r+1 and r+2 times real coefficients. Substitution preserves these phases and makes the free amplitude real. A negative amplitude is allowed. Only its square is the free fraction.
+
+Three scales
+
+Use s = ε²t. Write A(s) = a(t), z(s) = Y(t)/ε and define
+
+    R(s)=\int_0^s A(l)\,dl,\qquad \tau=R(s)/\epsilon^2 .
+
+Thus the fast walk evolves for a signed interval τ. This integral is a calculation on the solution. No register in the gas computes or stores it. The scaled free equation reads
+
+    A'=2u A\,{\rm Im}\,z_{G_0}-\frac{1}{2}\langle z,Jz\rangle, \qquad J=i[H,D].
+
+The current J is bounded, since each shift changes D by just one. At zero free amplitude the birth contribution disappears. The second term can remain nonzero.
+
+§ 19   The field / Exact identity   /   A launch without an initialized head
+
+Set e = F₀, U(q) = exp(−iqH) and λ = u/h. The edge of this walk has an especially useful identity.
+
+    He=hG_0 .
+
+Solve the inhomogeneous path equation by variation of constants. Differentiating U((R(s)−R(l))/ε²)e in l produces iA(l)hG₀/ε² acted on by U. One of the two powers of A in the source is exactly what this derivative requires. Integrate by parts to get
+
+    z(s)=\lambda[U(\tau)e-A(s)e-I(s)],
+
+    I(s)=\int_0^s A'(l)\,U((R(s)-R(l))/\epsilon^2)e\,dl .
+
+This is exact, including through points where A vanishes. At zero the first two terms cancel. The path field is initially empty. The auxiliary vector e appears because a failed extension can return to its parent. No such extension had to be installed initially.
+
+What to prove
+
+We need the spreading and instantaneous current of U(q)e for large signed q. We also need a bound on I that remains valid when the free fraction becomes small. Without that estimate treating the launch as an isolated wave would be unjustified. Merely replacing the free fraction by its initial value misses the reversal.
+
+The geometry problem has become a propagation calculation with a self-consistent coefficient. The repeated selection of the advancing mode sets the shape of this walk. The population still determines how fast and in which direction it runs.
+
+§ 20   Walk / Diagonalization   /   Two spectral bands
+
+The walk has an infinite line of G positions with one terminal F position attached at each. Restrict it to the half-line by identifying r with the odd combination of full-line positions r+1 and −r−1, separately on both components. This enforces the exact boundary at zero. The coordinate r becomes |X|−1. The symbol and its two eigenvalues on the full line are
+
+The upper row of the symbol is (2b cos q, h), the lower row is (h, 0).
+
+    \quad E_\pm=b\cos q\pm\sqrt{h^2+b^2\cos^2q}.
+
+Define the G weight of each projector by
+
+    p_\pm(q)=\frac{1}{2}(1\pm b\cos q/\sqrt{h^2+b^2\cos^2 q}).
+
+The derivative of the energy is −2b sin(q) p±. The folded F₀ input has spectral density (2/π) sin²q on (0,π), with conditional band weights 1−p±. All p± lie between 1/4 and 3/4. Both bands are nonconstant, and have a gap.
+
+Two estimates near the source
+
+In the spectral measure of e, changing variables to energy divides the density by 2b sin(q) p±. The sine factor left over gives a bounded density, including both band edges. Call its supremum M. The cross spectral measure between e and any fixed finite-support test vector has an integrable density. Its Fourier transform vanishes at both infinities. In particular
+
+    \langle G_0,U(\tau)e\rangle\longrightarrow0 .
+
+This proves local decay. The bound on M will also control a continuum of weak contributions from all intermediate ages.
+
+§ 21   Walk / Velocity   /   The radius is proportional to elapsed time
+
+Let Q have density (2/π) sin²q on (0,π). Given Q choose the sign S with probabilities 1−p±(Q). Define
+
+    V=2b\sin Q\,p_S(Q).
+
+For the state U(τ)e on the half-line the random position r divided by |τ| converges in law to V. The mean converges too.
+
+Derivation
+
+On the full line conjugating exp(iξX/τ) by the walk gives a translation by ξ/τ in the Fourier representation, with phases from the energies. Opposite-band projector products are uniformly O(1/|τ|) by smoothness. In the same band the phase difference tends to ξ times the derivative of its energy, with sign according to the Fourier convention. Translation is strongly continuous. The conjugated operators therefore converge strongly to the exponentials of the diagonal group velocity operator.
+
+Approximate continuous functions on a compact interval and use the second moment bound from the bounded commutator with X to control the tails on the input. Taking the absolute value and folding proves the radius assertion. In particular the family of first moments is uniformly integrable. The limiting measure has no atom at zero.
+
+Integrate the two velocities
+
+    \bar v=\frac{2b h^2}{\pi}\int_{-1}^1 \frac{1-u^2}{h^2+b^2u^2}\,du
+
+    \quad=\frac{2h^2}{\pi b}\left(\frac{2}{bh}\arctan\frac{b}{h}-2\right) =0.3995417597\ldots
+
+We used b²+h² = 1. The coefficient in physical time is γ = λ² v̄. A separate calculation is needed for the instantaneous current. A limiting ratio of position to time does not justify differentiating that limit.
+
+§ 22   Walk / Current   /   The sign of the return
+
+For q tending to positive or negative infinity,
+
+    \langle U(q)e,J U(q)e\rangle \longrightarrow {\rm sgn}(q)\,\bar v .
+
+Here is a proof. On the full line i[H,X] is multiplication in Fourier space by the velocity matrix before band projection. Its Heisenberg transform converges weakly to its band-diagonal part V₀. The off-diagonal terms have phases at the difference of the two energies. That difference is nonconstant and piecewise monotone with finitely many critical points. A change of variable on the monotone intervals and the Riemann–Lebesgue lemma give the weak limit. The diagonal entries are the energy derivatives.
+
+Replace X by |X|. Its commutator agrees with sgn(X) i[H,X] except on finitely many positions near zero. That finite-rank error vanishes in expectation by local decay. The Heisenberg transform of sgn(X) acting on the initial vector converges strongly to sgn(q) sgn(V₀) on that vector. To see this, use the strong characteristic-function convergence just proved, with continuous truncations at the origin and at infinity. The spectral law puts no mass at zero.
+
+The product of the strongly converging vector and the weakly converging bounded current gives the required absolute velocity. Finally D = |X| + 1 + P_F after folding. The commutator of H with the component projection P_F has zero band diagonal and the same weakly vanishing cross terms.
+
+The sign of this current is obtained from unitary propagation. The collective motion can reverse with positive probabilities throughout and no imposed switch in the local rule.
+
+§ 23   Return proof / Averaging   /   Estimate the history term without a bath
+
+Fix a finite scaled horizon S. Until the first time ‖I‖ reaches a small fixed δ, the exact identity bounds ‖z‖ by λ(2+δ), since |A| ≤ 1. The scaled free equation gives a constant bound on |A′|. On this stopped interval, for |R|/ε² large, local decay and the current limit imply
+
+    A'=-\frac{\gamma}{2}{\rm sgn}(R)+O(\delta)+o(1).
+
+Indeed the e term alone has zero current, its cross terms involve a fixed vector Je, and the birth term involves the decaying G₀ amplitude. The little error is uniform outside any prescribed large fast-time interval. This estimate is not used at a crossing of R = 0.
+
+Away from a turn
+
+On a subinterval where A has constant sign and |A| ≥ η, the variable R is monotone. Up to a common unitary factor the contribution to I is the Fourier transform in R/ε² of the density A′/|A|, applied to e. Using the spectral bound M and Plancherel gives
+
+    \|I_{\rm piece}\|^2 \leq 2\pi M\epsilon^2\int_{\rm piece} \frac{|A'(l)|^2}{|A(l)|}\,dl \leq C_S\epsilon^2/\eta .
+
+The estimate is uniform if the piece is stopped at an arbitrary earlier time. On a small interval around a zero of A it is better to use just the bound on |A′|. We must establish that there are only finitely many such intervals of controlled length.
+
+§ 24   Return proof / The delicate step   /   Crossings and turns are different
+
+The comparison solution starts at R = 0, A = 1 and solves R′ = A, A′ = −(γ/2) sgn R between crossings. On 0 ≤ s ≤ 4/γ it has
+
+    R_*(s)=s-\gamma s^2/4,\qquad A_*(s)=1-\gamma s/2.
+
+Extend by reversing both signs at translates of 4/γ. All zeros of R* have |A*| = 1. At each zero of A* the radius |R*| is 1/γ. These two sets of points are separated.
+
+A stability argument for the stopped interval
+
+Choose small, disjoint fixed neighborhoods of the zeros of R* and of A* on a slightly larger finite horizon. For sufficiently small δ and ε the stopped curves stay close enough to the comparison solution that |A| exceeds 1/2 in the former neighborhoods. In the latter |R| exceeds 1/(2γ) and A′ has constant sign and magnitude at least γ/4. Elsewhere |A| is bounded below.
+
+For precision, if this uniform closeness failed along δ and ε tending to zero, extract a limiting stopped time and uniformly convergent A,R by their derivative bounds. On every open interval where the limiting R is nonzero, integrate the preceding acceleration estimate to obtain exactly the comparison equation. The initial slope starts a positive arc. Its next crossing has slope −1. Continuity then starts a negative arc immediately. Induction fixes every arc up to and including the limiting stop. Uniform convergence contradicts the failure of closeness. This also covers a stop inside a neighborhood.
+
+First fix the neighborhoods and a sufficiently small stop threshold. The narrower cutoff η used in the integral estimate can subsequently be arbitrarily small. No bound proportional to δ on the width of a turn is needed.
+
+§ 25   Return proof / Closing the estimate   /   The gas fills and empties
+
+The total length with |A| ≤ η is at most C_S η by the lower speed of A within its turn neighborhoods. The complement consists of a bounded number of monotone pieces for R. Hence before a first stop, including that endpoint,
+
+    \sup_{0\leq l\leq s}\|I(l)\| \leq C_S(\eta+\epsilon/\sqrt{\eta}).
+
+Take η = ε to the power 2/3. For sufficiently small ε this contradicts a first exit at δ. Now the error tends uniformly to zero up to S. The same compactness argument, without stopping, proves convergence to R*,A* on every fixed scaled horizon. This proves the excursion law, including the turns.
+
+What a body sees
+
+At k = γs reduce k modulo 4 and call the remainder w. Then
+
+    1-A^2\longrightarrow 1-(1-w/2)^2=w(1-w/4).
+
+At k = 2 the leading free amplitude passes through zero and changes sign. The signed time of the walk reaches its largest value. Afterward extension and retraction give a net return. At k = 4 the occupied fraction tends to zero and the leading free amplitude is −1. The sign of a free amplitude by itself is not an observable. Its relative effect on the motion is.
+
+The limit permits any fixed number of excursions. It is not a bound uniform in their number. At fixed ε the later minima in the numerical examples can be far from empty. A small occupied fraction is also much weaker than exact recovery of a global wavefunction.
+
+§ 26   Geometry / Counting bodies   /   Extensive coverage by long paths
+
+The wave identity gives more than a mass curve. For any continuous bounded test g of scaled length, with g(0) = 0, the field sum of path probabilities times g(ε²r), divided by ε², tends to
+
+    \lambda^2\,\mathbb{E}\,g(|R_*| V).
+
+Indeed z differs in norm by o(1) from λ(Ue−Ae), and g annihilates e. For R* nonzero use the walk law. For R* zero the commutator bound controls the scaled displacement even if fast time grows. The result for linear length weights follows first by truncation. The limiting total of the linear weight is λ²|R*| v̄ = m, exactly the occupied fraction already proved. Initial pair bodies and terminal attempts have total fraction at most 3‖Y‖² = O(ε²). No escaped tail remains. This also justifies the long-word argument in the finite gas.
+
+Demand room on both sides
+
+The limiting fraction with at least d/ε² subsequent positions and at least that many preceding positions is
+
+    B(k,d)=\lambda^2\,\mathbb{E}[(|R_*|V-2d)_+].
+
+At fixed d the rounding error is bounded by a constant times the number of paths divided by N. The limit at k = 2 is at least 1−2λ²d. The exact integral gives the following values.
+
+Scaled margin d  |  0  |  0.10  |  0.25  |  0.50  |  1.00
+Fraction of all bodies  |  1  |  0.86677  |  0.67016  |  0.37385  |  0.01045
+
+Even the lower bound 2/3 at d = 1/4 concerns a uniformly sampled body. Large paths do not require external selection of rare isolated initiators. Their number per body is small. Their share of the material is large.
+
+§ 27   Geometry / Persistence   /   Can the same link last?
+
+Membership in long paths at a date alone says little about the fate of any one link. Here the restricted deletion law gives a further bound. Fix a particular directed edge and group configurations containing it by the number of extensions beyond it. Deleting it requires crossing from depth zero to absence. An edit on another path does not change its depth.
+
+The outward block is bounded
+
+An increase in the specified depth by one can use at most N free choices, each at strength 1/√N. Distinct resulting lists have unique immediate parents, including the identity of the last recruited body. In the port representation the append blocks are contractions times that strength, with orthogonal ranges for different last labels. The entire depth-raising block has norm at most one. Its adjoint has the same bound. The final specified edge removal is another contraction of norm at most one for ε ≤ 1.
+
+Collect the depth-preserving terms, including all other paths and the entire dynamics within the absence sector, into an interaction picture. Off-diagonal blocks still connect only consecutive depths and their sum has norm at most two. Starting in the depth ≥ D subspace, the norm in the absence sector at a later interval t is at most
+
+    \sum_{j\geq D+1}\frac{(2|t|)^j}{j!}.
+
+For |t| ≤ D/(4e) this is at most 2⁻ᴰ by j! ≥ (j/e)ʲ. To protect the actual data of a specified body, stop earlier at exposure of its successor or use the same estimate with one less level. The data cannot change in the protected interior.
+
+This is a subspace propagation estimate. It also applies after a real depth test. Inferring a probability for an unobserved classical history by multiplying one-date probabilities would be invalid.
+
+§ 28   Geometry / Service   /   What the extensive correction count means
+
+At a given current age, count only extensions with a successor. For the field the number of discarded boundary positions per path is bounded by three. Conditional on a continuing prefix in the normalized word vector, each new accepted letter is uniform on its four possibilities. The controls x,y remain uniform. The old report mismatch x ⊕ v is a fair bit at every such position. Its value is independent from position to position conditional on x,y.
+
+The finite concentration and long-word truncation argument applies to the count of old errors among these extensions. Thus the density of positions that are both genuinely corrected and at depth d/ε² on each side tends to B(k,d)/2. At k = 2, d = 1/4 the result is approximately 0.33508 of all bodies. Among all interior positions, the limiting share with both report and carrier actually corrected is one quarter.
+
+A check without access to original labels
+
+The correction event can be checked on the present data by comparing the incoming carrier to the displaced v. The original b can be recovered by undoing the two toggles in the report update. The fact that an old difference is being counted rather than freely generated output bits is operational.
+
+These observations check the chosen contract. They do not demonstrate a gain in recoverable global information. The full dynamics is unitary. A conventional memory for a result external to the system has not been charged because none is used to steer the dynamics. Reading results in a laboratory would require such an interface.
+
+The oriented chain supplies a current genealogy. Once it retracts, the erased connections no longer supply those ancestry labels. A persistent record through many complete returns would require an additional argument and material.
+
+§ 29   Controls / Change a phase   /   The same path law can preserve mistakes
+
+Change the sign of the second response of the first pair. All four elementary magnitudes, jobs, addresses and edge dimensions remain fixed. The continuing condition now requires a ≠ b′ and c′ = x. An interior report is always wrong. Half the interior reports were originally right and have been damaged.
+
+An exact equivalence after averaging
+
+Complement b at every body of the original disordered word and compare the modified law with the original. Complementation commutes with the report update. It cancels the sign change at each contact. No other control uses b except through this response. The two maps are conjugate by a single product of bit flips. They have identical probabilities for every graph-only observation sequence from the invariant initial ensemble, including the physical identities of the bodies if these are observed.
+
+A stronger comparison for a fixed word
+
+On the same fixed original labels a specified ordered pair followed by a specified newcomer cannot be a continuing three-body prefix in both laws. At sufficiently small time its continuing probability in the admitting law has positive leading term. For that oriented triple the two forward steps have amplitude magnitude εt²/(2N). The other law has zero continuing weight for this triple at any age. The aggregate law hides which word the individual route selected.
+
+The local rule links correct service to eligibility only for one phase convention. The example establishes a mechanism and its counterexample under matched physical costs. Geometry alone cannot infer the intended task.
+
+§ 30   Controls / Charge the record   /   Revealing the alternative removes the preference
+
+Keep the first pair of response alternatives partially distinguishable. Attach unit vectors m₀,m₁ of real overlap ρ to the two alternatives before the port is expressed in symmetric and antisymmetric modes. A two-state space suffices, with m₀ = (1,0) and m₁ = (ρ,√(1−ρ²)). Charge this space on every extension, including at ρ = ±1. The inverse is the adjoint of the marked operation. The mark travels with the edge and is never consulted.
+
+The second response pair is unchanged. Squaring the norm in the joint uniform mode gives
+
+    w={\bf1}_{c'=x}\,\frac{1+\rho(-1)^{a\oplus b'}}{2} .
+
+Use the normalized projection of the new state onto the continuing subspace and its normalized complement as distinct child labels, ignoring zero projections. The amplitudes are √w and √(1−w) times the old scale. The inverse of either child returns to the same parent with its corresponding amplitude. A dormant terminal mode can only return. The paths do not require an intermediate projection to resolve these coordinates.
+
+Uniformity survives
+
+For each head the sum of w over sixteen letters is four. For each fixed letter sum w over four heads. The second test leaves two possible heads, one for each x, and their first weights sum to one. The terminal sums are the complementary counts. In the uniform field, replace the word amplitudes by products of the square roots of the appropriate weights and normalize at each length.
+
+Induction by unique predecessor gives the same shift coefficients as before. In the free derivative each weight enters as a square, meaning the square of the transition amplitude. Both endpoint sums remain uniform.
+
+§ 31   Controls / Exact response   /   Which part of the gain belongs to coherence?
+
+The marked version has the same scalar amplitude, the same walk and the same limiting occupation curve for every ρ. In a continuing word the new report is correct with probability (1+ρ)/2. The bit v remains uniform conditional on either report outcome because a is free and b can be chosen to give either outcome. Half the correct reports were actual repairs. Half the wrong reports were actual damage.
+
+Overlap  |  Correct inside  |  Restored inside  |  Damaged inside
++1  |  100%  |  50%  |  0%
++1/2  |  75%  |  37.5%  |  12.5%
+0  |  50%  |  25%  |  25%
+−1/2  |  25%  |  12.5%  |  37.5%
+−1  |  0%  |  0%  |  50%
+
+Taking free bodies and path boundaries into account gives the following limiting fraction of correct reports in the entire material.
+
+    C(k,\rho)=\frac{1+\rho m(k)}{2} .
+
+The free contribution uses the uniform free field. At the empty limit the fraction returns to one half.
+
+What was observed?
+
+At ρ = 0 a full physical record distinguishes the two responding alternatives, destroying the preference for correct reports. At ρ = 1 an equally large inactive record retains the preference. At ρ = −1 the two mark rays are again identical. Their relative phase reverses the preference, even though no information about the alternative remains in the isolated marker.
+
+Recording a route can prolong occupancy in LVII. Recording which response contributed to the port here removes the preference for correct reports.
+
+§ 32   Controls / An information bound   /   How much evidence could have stayed local?
+
+Suppose a receiver with a uniform d-dimensional dirty basis is updated by a permutation for each fixed incoming control. Require the final word to lie in a success subspace of basis size d/2. At most half of the input words can succeed. If all half do, their output conditional on success is uniform on that subspace and contains no further distinction about which input control was used, provided that the subspace is the same for both controls.
+
+Now demand also an exactly readable binary answer in the output, with disjoint sectors for the two equally proportioned controls. Their sizes sum to at most d/2. The smaller can contain at most d/4 words. Equal performance for both answers therefore requires accepting at most one quarter of the fresh words per control. Extra accessible records or nonuniform inputs change this calculation.
+
+Where the two conditions are spent here
+
+For fixed x,y, the new response and carrier together obey a = b′ and c′ = x. In assigning the available word coordinates count the displaced v at the predecessor, since the incoming v cell was exchanged. The map to (a,b′,c′,v displaced) is bijective at fixed x,y. Exactly four of sixteen words meet both conditions. The carrier itself suffices to read x. Recovering the old error requires the additional displaced bit.
+
+The bound addresses a balanced single attempt on uniform material. The Hamiltonian can nevertheless place almost all bodies on continuing paths. The population contains many heads and a free word compatible with one pair of controls may be incompatible with the other three. The probability of accepting one blind attempt and the proportion of all material in successful routes are different.
+
+This distinction resolves an apparent conflict between the local one-quarter acceptance count and the limiting unit occupancy.
+
+§ 33   Controls / Failure of a general claim   /   Work that cannot change any geometry
+
+Consider a graph of geometric configurations. On an edge from p to q put a positive scalar amplitude times a unitary U_qp on an equally large job space at every vertex. Supposing every cycle product is identity, fix a base vertex and transport its basis along any route to each vertex. Path independence gives
+
+    U_{qp}=W_q W_p^\dagger.
+
+A block-diagonal conjugation then removes every job operation from the geometry Hamiltonian. It commutes with every measurement diagonal in the geometry. Starting at one geometry, graph statistics are unchanged even when jobs transform nontrivially at every contact. A forest of alternatives with full unitary edge blocks always has this problem.
+
+In the present model the newborn edge is a port preparation, and a subsequent use requires the uniform component. Two words can have the same first transition norm and different ability to continue. The overlap of the prepared range with the next admissible input matters. Work affects this overlap. Merely appending controlled permutations to a scalar walk would not suffice.
+
+Why compare a different mechanism?
+
+The following finite control retains square unitary job blocks. It gives a different way for the work to matter. There the two orders of operations around a loop can disagree. We calculate exactly how much of a long-run connection statistic is hidden even after the first traversal has been characterized.
+
+This next example has only two links. Its purpose is to test the explanation based on records. It is independent of the many-body existence construction.
+
+§ 34   Two contacts / What first use misses   /   A square with memory
+
+There are four geometric states. Neither contact, only the first, both, or only the second are present, in that cyclic order. Attachments act by permutations A and B respectively on D equally likely job words. Each inverse undoes its job. All four edges have unit magnitude. Start with neither contact. Put
+
+    V=(AB)^\dagger BA,\qquad \chi_j={\rm tr}(V^j)/D .
+
+A basis transport removes the jobs on three edges, leaving the loop product or its inverse on the fourth. Diagonalize V. In the sector of eigenphase θ, with θ in [−π,π], the uniform four-cycle with total phase θ has two opposite pairs of eigenvalues, ±2 cos(θ/4) and ±2 sin(θ/4). Summing the four Fourier amplitudes gives the opposite-corner probability
+
+    P_2(t,\theta)=\frac{1}{4}[\cos(2t\cos(\theta/4)) -\cos(2t\sin(\theta/4))]^2.
+
+The time mean is 3/8 at θ = 0 and zero at θ = ±π. At every other θ the two frequencies are distinct and nonzero and the time mean is 1/4. A permutation cycle contributes one zero phase and contributes a π phase exactly for even cycle length. If O and E count odd and even cycles, including fixed points among the odd ones, then
+
+    \overline{P}_2=\frac{1}{4}+\frac{O-E}{8D}.
+
+This is a long-time mean of simultaneous occupancy, without intermediate records. It is not an assertion that a contact never departs. Equal first-order overlap of the two job orders does not fix this mean.
+
+§ 35   Two contacts / A sharp ambiguity   /   What repeated use adds
+
+Let F be the number of fixed words of V. The two orders have first overlap χ₁ = F/D. For fixed F the largest possible contribution from the remaining D−F words to O−E is (D−F)/3. The smallest is −(D−F)/2. This gives a sharp bound with suitable divisibility.
+
+    |\Delta\overline{P}_2|\leq 5(1-\chi_1)/48 .
+
+Take x a fair bit and y,z,w independent uniform residues modulo six. Let A add x to y, and B add w+κy to z, modulo six. The two choices κ = 2,3 have the same distribution of each increment under the input ensemble. For x = 0 the job orders agree. For x = 1 their difference adds κ to z. It gives cycles of length three or two, respectively. Thus both have χ₁ = 1/2. Their mean difference is 5/96. With old words fixed the two rival orders at x = 1 are distinguishable in both cases. Averaging the words by themselves masks the record.
+
+The hierarchy
+
+If Nₗ counts the cycles of length l, then Dχⱼ = Σ_{l divides j} l Nₗ. Knowing the first r overlaps determines all counts through r by successive subtraction. Let μ be the fraction left, and o,e the smallest odd and even integers greater than r. The remaining possible gap is bounded by
+
+    \frac{\mu}{8}(1/o+1/e).
+
+This envelope is attained when the leftover words can be put wholly in o-cycles or e-cycles and the respective permutations are realizable. Sufficient multiplicities are available by replacing six above by oe and the increments by e and o on the x = 1 sector. Fixed sectors may be replicated.
+
+One can match any finite number of single-loop overlap tests and still have different return statistics. The worst remaining difference shrinks with the number matched.
+
+§ 36   Two contacts / Invert the comparison   /   Early service can favor the other law
+
+The square gives a short-time check independent of its time average. Suppose the first differing normalized overlap has index j. In the probability expansion the first pair of walks whose relative winding can attain j has total length 4j. The two oppositely directed lengths to the far corner are 4m+2 and 4(j−1−m)+2. Their phases from powers of −i have positive relative sign. Counting both orientations gives
+
+    \Delta P_2(t)=2\Delta\chi_j\, t^{4j} \sum_{m=0}^{j-1}\frac{1}{(4m+2)![4(j-1-m)+2]!} +O(t^{4j+2}).
+
+For the order-three law minus the order-two law, χ₁ is the same and Δχ₂ = −1/2. The first difference is −t⁸/720. The average difference is positive, 5/96. Declaring one job more stabilizing without stating the time criterion can reverse the conclusion.
+
+Can a destination use this sign?
+
+For κ = 2 at t = π the initial x = 0 sector returns to the empty state. Given x = 1 one third of the spectral weight has zero phase and the rest has phase ±2π/3. Reflection gives equal probabilities at the two singleton contacts. Fourier summation gives the second contact occupied with conditional probability (1+cos(π√3))/3. For equal priors, guessing x = 1 on occupancy succeeds with probability about 0.778.
+
+This is a one-junction example. It need not transfer to a long chain. It shows why checking what is actually readable at a physical destination is different from measuring an arbitrary job holonomy.
+
+§ 37   Information / What a path knows   /   The price in correlations
+
+Make one final observation of the graph. Keep the identities, orientation and order in each list, but discard the port modes and the current customer values. Denote this random classical graph by L and the full original word by W. Entropies here use base two. The independent input gives H(W) = 4N. For the ideal model,
+
+    \lim I(W;L)/N=2m(k).
+
+For the record model set q = (1+ρ)/2. The more general limit is
+
+    \lim I(W;L)/N=m(k)[2-H_2(q)].
+
+For finite N one also knows that the two original carrier bits at birth differed. This gives one further bit per path in the ideal lower bound below. For five bodies at ε = 0.8 and t = 2.75, enumeration gives a lower bound of 0.28945 bits per body and actual information of 0.38753 bits per body.
+
+The asymptotic limits apply at the age being tested, before any intervening graph read. The randomness of the final graph measurement is included. The result is mutual information with old material, not the total number of bits needed to name a graph.
+
+A direct lower bound
+
+Given an oriented path, reveal its two initial old letters. Then x,y are known. Every interior extension necessarily had c = x ⊕ y. Given its old a,v and the bit telling whether the new report agrees, its original b is determined. Thus its old word costs two unrestricted bits plus a report outcome. In the ideal case the outcome costs nothing. Charge all remaining positions four bits each, including free bodies.
+
+Let M be the number of interior extensions and K the number of correct ones. The conditional description can use log₂(N+1) plus rounding for K and at most log₂ binomial(M,K) plus rounding for the pattern, since M is known from L. Use a deterministic labeling order for the code only. Dividing by N, concentration gives H(W|L)/N at most 4−m[2−H₂(q)]. When m vanishes the information lower bound is zero.
+
+§ 38   Information / Matching upper bound   /   Why the rest of the choices stay hidden
+
+For an upper bound on information we need a lower bound on residual entropy. Fix the observed labeled graph L. Among the free vertices, condition on the histogram of old letters. Among paths of the same length, further condition on which have continuing or terminal final ports, and on the histogram of their entire original words within each such group. Revealing these additional data can only decrease conditional entropy. The terminal class can be read jointly with the graph.
+
+The conditional ensemble is invariant under permutation of the free positions and under permutations of whole lists of the same length and final class, preserving rank within each list. This follows from relabeling bodies in the original law. With the histograms fixed this action is transitive on all assignments. Their probabilities are equal. For a group of n paths with multiplicities n_w the contribution to residual entropy is therefore
+
+    \log_2(n!)-\sum_w\log_2(n_w!).
+
+First truncate to lengths ≤ M₀. At fixed cutoff the concentration result and Stirling give the limiting entropy per body as the mass of free bodies times four, plus the sum of path counts per body times the entropy of the normalized field word law within each retained group. Longer groups give a nonnegative contribution and may be omitted for this lower bound.
+
+Evaluate the word entropy
+
+Each birth contributes seven bits, since the initial pair has 128 equally weighted possibilities. Conditional on the head, each continuing extension has two independent fair choices a,v, and a report outcome of entropy H₂(q). This remains true conditioned on the later length and final class. Each row has the same total continuation weight, and the scalar field multiplies the whole normalized word vector. A terminal extension contributes a nonnegative amount. These estimates are sufficient for the limit.
+
+§ 39   Information / Limits and reversal   /   What vanishes at the return
+
+At fixed ε and age, take the cutoff to infinity after taking the population limit. On the diagonal sequence ε⁻² = o(log N), use M₀ = C/ε². There are at most exp(O(M₀)) = N to a vanishing power many possible words. Sum the mean square concentration estimates for their counts, using the triangle inequality for the expected absolute errors. The resulting total error is at most N to the power −1/4+o(1). It still vanishes after multiplication by M₀ or log N.
+
+Stirling errors divided by N vanish with the same cutoff. To pass entropies to the field, normalize the per-body count vectors by adding one unused category. An absolute variation δ over D categories costs at most H₂(δ)+δ log₂ D by coupling the common mass and revealing the mismatch. Apply this to words and to their group labels, subtracting the two entropies. This also handles groups of vanishing probability.
+
+The length-weighted convergence now exhausts the body mass as C increases. Roots and last positions cost only a vanishing fraction. The residual entropy per body is at least
+
+    4(1-m)+m[2+H_2(q)] .
+
+Together with the description bound this proves equality. At k = 2 the ordered identities alone carry two bits per body about the old material in the ideal law. With orthogonal alternatives they still carry one bit because the carrier comparison remains intact.
+
+At k = 4 the information per body tends back to zero. The observer has learned nothing in advance and has made only a final reading at the age specified. This result does not describe the later state after recording the peak graph in an additional apparatus.
+
+§ 40   Time / A test of direction   /   The same success on both sides of the cut
+
+Choose real marker vectors and use the real port basis. All terms of the microscopic Hamiltonian have real matrix elements. For any real initial computational state complex conjugation sends the evolving vector at t to the vector at −t. Every computational one-date probability conditional on that initial word is therefore exactly even in time. So are occupancy, the number of actual corrections in the present interior, and the mutual information calculated from the graph. This is true before any large-population limit.
+
+Could current evidence identify growth?
+
+An interior carrier can name x in either direction. In the first excursion the leading values of m(k) and the graph information density are the same at k and 4−k. These values alone cannot tell whether the gas is filling or emptying. The free fraction does change, and a current measurement sensitive to phase can distinguish its derivative. Such a measurement uses a different observable. Nor have we proved the complete labeled distributions equal at two different positive ages.
+
+What this gives the arrow-of-time branch
+
+An initially vacant address sector has paid for a temporary growth of correlations. The inverse terms undo them when the signed collective amplitude changes. The population can pass through near-complete service and still relinquish its geometric evidence. A repeated successful pulse is no demonstration of a cumulative archive.
+
+Retaining a copy of the graph at the peak changes the problem. The competition between an archive and the next use of the same material is a physical test for a more durable arrow. The initial low-correlation boundary remains an assumption.
+
+§ 41   Verification / An adversarial reading   /   What the finite checks can catch
+
+The supplied scripts compare labeled and reduced finite generators, actual response cells and inverse operations, the folded continuous-time walk, the scaled field and a separate four-cycle of physical jobs. They require NumPy and SciPy. The offline laboratory has an additional browser replay. All calculations in the paper are research arguments. There is no machine-checked Lean proof of this volume.
+
+Finite coupling matters
+
+The table uses the field at finite ε. It comes after taking the population limit, and is distinct from a direct finite-N experiment. The final column counts continuing extensions with a successor at the nominal peak. The minima are especially sensitive to phase.
+
+ε  |  On paths at k=2  |  On paths at k=4  |  Interior at k=2
+0.25  |  0.997742  |  0.690043  |  0.856755
+0.16  |  0.999989  |  0.069291  |  0.941038
+0.10  |  0.999997  |  0.036253  |  0.976578
+0.07  |  0.999990  |  0.033225  |  0.988632
+0.05  |  1.000000  |  0.028873  |  0.994130
+
+The instantaneous current has visible interband oscillations even when the mean rank divided by time is near its limit. At walk time 800 these two values are about 0.474 and 0.398. The proof of current convergence is needed to justify the changing direction of the field.
+
+Scope of verification
+
+The finite checks can expose a wrong adjoint, count, sign, boundary factor or overstated finite return. They cannot verify the full asymptotic theorem. In particular the many-word concentration estimate and control near a turn warrant independent review.
+
+§ 42   Connections / What remains   /   The place to push next
+
+LVII, How Far a Question Travels, derived an observed release front, and found that a matching read could preserve a route. The present work changes the microscopic law and the question carried along it. It uses an actual current carrier and disjoint directed lists. The current result does not upgrade the simultaneous coherent receiver of LVII.
+
+Common World, The Reach of One Choice, DCCCXLIX–DCCCLXVI, distinguishes a live operation from later access to a specified old sign. Here the inherited sign remains locally available because every next operation physically requires a restored carrier. Identification uses the current list. System Theory, When the First Repair Finishes, asks what becomes of a completed obligation. Here an old report error is accessible across an adjacent pair, but the graph does not keep that relationship indefinitely.
+
+Mathematical context
+
+The velocity proof uses the Fourier method for continuous-time quantum walks. Compare N. Konno, Limit Theorem for Continuous-Time Quantum Walk on the Line, arXiv quant-ph/0408140. The finite tooth, launch vector, collective time and work filters are specified here. For a different dynamical graph model see Quantum Graphity, arXiv 0801.0861. These references give context. They do not establish the convergence claims of this paper.
+
+Remove the protection built into a list
+
+The decisive remaining constraint is end-only deletion. An interior response has no independent escape channel. Opening one that can preserve all occupied jobs without bringing the displaced cell back may destroy the result. A useful next test permits simultaneous exchange of neighboring partners and charges the physical record needed by each detachment. Does preservation of the customer data itself suppress enough cuts to keep the long paths?
+
+A successful operation here can make the next operation possible and leave a recoverable history. A general law that forces the geometry to protect useful operations remains open.

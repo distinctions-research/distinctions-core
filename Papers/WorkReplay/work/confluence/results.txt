@@ -1,0 +1,26 @@
+Sharp sweep duration. One enlarged right gap. tau=1.
+k=2, slack=1.0001031, false closes=1
+k=3, slack=2.0001049, false closes=1
+k=4, slack=3.0001071, false closes=1
+k=5, slack=4.0001060, false closes=1
+k=6, slack=5.0001070, false closes=1
+Overlapping turns n=9 m=7 k=2 period=10.040000, duration=14.000677
+  Relative-speed units. Openings {1: 1, 2: 0, 3: 1, 4: 0} closings {0: 0, 1: 1, 2: 0, 3: 1}
+  252 events, every contrast checked, all displays and cargo restored.
+Overlapping turns n=10 m=8 k=3 period=12.040000, duration=16.000917
+  Relative-speed units. Openings {1: 1, 2: 0, 3: 1, 4: 0} closings {0: 0, 1: 1, 2: 0, 3: 1}
+  320 events, every contrast checked, all displays and cargo restored.
+Overlapping turns n=11 m=9 k=4 period=14.040000, duration=18.000816
+  Relative-speed units. Openings {1: 1, 2: 0, 3: 1, 4: 0} closings {0: 0, 1: 1, 2: 0, 3: 1}
+  396 events, every contrast checked, all displays and cargo restored.
+Feedback formation from positive disordered initial spacings.
+  N=14, unique slowest row 9, h=1.000000, guard=2.200000
+  max gap errors t=0,10,30,60,120,240: 1.24 0.707 0.00218 8.44e-15 1.93e-13 5.48e-13
+  N=12, unique slowest row 3, h=1.001300, guard=4.185700
+  max gap errors t=0,10,30,60,120,240: 2.8 1.74 0.317 3.89e-12 3.67e-13 1.08e-12
+  Independent prelimit shape pairs checked over all contact alignments: 49
+Overlapping turns n=14 m=12 k=2 period=15.200000, duration=24.014300
+  Relative-speed units. Openings {1: 1, 2: 0, 3: 1, 4: 0} closings {0: 0, 1: 1, 2: 0, 3: 1}
+  672 events, every contrast checked, all displays and cargo restored.
+Multiple equally slow carriers can keep multiple gaps indefinitely.
+  Two long gaps per train. Local openings [(4, 0), (4, 5), (9, 0), (9, 5)] local closes [(0, 4), (0, 9), (5, 4), (5, 9)]

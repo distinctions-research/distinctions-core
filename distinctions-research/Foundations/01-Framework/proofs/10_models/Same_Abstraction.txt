@@ -1,0 +1,725 @@
+Same Abstraction
+
+Page-indexed text from the original PDF. Diagrams are omitted. Use the main manuscript for typeset formulas and the explanations of figures.
+
+Page 1
+
+DISTINCTIONS / RESEARCH NOTES                                                  01 / FINDINGS
+
+
+
+
+Can two models learn the same thing?
+Yes, for a specified job. We can sometimes prove that two different sets of
+weights implement the same reusable rule. A smaller learner can also acquire
+useful distinctions by asking an existing model questions.
+
+The harder part is deciding what counts as the same. Two networks can agree on every
+answer they were trained to give, then fail when one has to finish a calculation started by the
+other. Conversely, their hidden states can look almost opposite while representing the same
+address.
+
+  FRESH STARTS                      KERNEL STUDENT                    AFTER A HEAD RESET
+
+
+  32 of 32                          94.83%                            +8.29 pp
+  Certified at every depth          Teacher accuracy 95.24%           One label per digit
+
+
+Three experiments, three different conclusions
+Identity. In a small attention system, 32 different initializations learned a single recovered
+lookup rule. Every resulting student passed a mathematical check covering every finite chain
+of supported lookups. Their confidence scores still differed.
+Transfer. A neural teacher compared pairs of handwritten digits. A non-neural student
+learned from 5,500 yes or no answers. Given one labeled reference per digit, it came within
+0.42 percentage points of its teacher while disagreeing on 6.82% of decisions.
+Bootstrapping. We threw away a neural student’s original output layer and trained a fresh
+classifier. With only ten named examples, the pretrained model reached 70.61% accuracy
+after 200 supervised updates. Starting from scratch yielded 62.32%.
+
+  THE MOST USEFUL DISTINCTION
+  Decide whether you want the student to reproduce the teacher’s decisions, preserve
+  a reusable operation, or gain a head start on the next task. Those goals can lead you
+  to different students.
+
+
+Research draft · December 18, 2026. Exact statements apply to the specified finite lookup system.
+Image results are exploratory measurements on one small dataset. The accompanying archive
+contains code, trained lookup matrices, proofs and paired results.
+
+
+
+
+18 DECEMBER 2026   /   TRANSFER AND IDENTITY                                                01 / 14
+
+Page 2
+
+DISTINCTIONS / RESEARCH NOTES                              02 / TEACHING WITH RELATIONSHIPS
+
+
+
+
+Teach a category without naming it
+A teacher can communicate a category by answering “Does this look like that?”
+The student can learn the relationship before it learns the word for either
+example.
+
+The ten reference images chosen in one run
+
+
+
+Actual 8 × 8 samples, enlarged. Seed 0 chose one instance of each digit in this order using only
+previous yes or no answers. The selection policy did not receive digit names.
+
+We trained a neural network on pairs of handwriting samples. The only training target was
+whether the two images depicted the same digit. A label oracle formed balanced pairs from
+750 images. This is strong class supervision in relational form.
+
+How we transferred the relationship
+1 Select a reference. Choose a calibration image, then ask the teacher to compare it with
+each of 550 calibration images. Record one bit for every comparison.
+2 Ask a different question. Choose an unused image with no positive matches so far. Use a
+seeded ordering to break ties or fill the panel when none remain. Repeat until there are ten
+columns of answers.
+3 Train a student. A student sees one image and predicts its ten responses. We try both a
+smaller neural network and kernel ridge regression. The latter learns a weighted combination
+of similarities to calibration images. No teacher weights are copied.
+4 Supply the names. Freeze the student. Give it one labeled example of each digit. For every
+test image, use the name attached to the closest labeled example in the student’s continuous
+output space.
+
+       750 teacher images + 550 calibration + 100 support + 397 test = 1,797
+
+Each split had four disjoint image sets. The 100 support images made ten separate one-shot
+evaluations, each with ten labels. We averaged these within a split, then across 16 seeds. The classes
+are shared across all partitions. The split is by image, with no guarantee of disjoint writers. Splits
+overlap across seeds.
+
+The class count was known. No output coordinate came preassigned to a digit name. Image
+labels were used to construct the splits, generate the teacher’s original pair supervision and
+score the downstream predictions.
+
+
+
+18 DECEMBER 2026   /   TRANSFER AND IDENTITY                                                   02 / 14
+
+Page 3
+
+DISTINCTIONS / RESEARCH NOTES                                             03 / IMAGE RESULTS
+
+
+
+
+Different learners kept the distinction
+The teacher used a shared image encoder with 96 hidden units. The neural student had 48.
+The kernel student compared each input with 550 stored calibration images, using a fixed
+distance scale determined without labels. Its architecture shares no neurons with the
+teacher.
+
+Mean one-shot accuracy on held-out images
+Raw pixel distance                                                                          63.56%
+
+Pixel clusters → MLP                                                                        70.20%
+
+Random references → MLP                                                                     70.45%
+
+Diverse references → MLP                                                                    91.03%
+
+Diverse references → kernel                                                                 94.83%
+
+Original teacher                                                                            95.24%
+
+Bars start at zero. “Diverse” chooses an image that matched none of the earlier references. MLP
+means a feedforward neural network. Pixel clustering uses no teacher.
+
+The choice of question matters
+Ten uniformly sampled reference images covered an average of 6.75 true classes. Choosing
+unmatched references covered 9.88. The gain from that change was 20.59 percentage points
+for the neural student and 21.93 for the kernel student. Both policies spent 5,500 binary
+comparisons.
+
+ Supervision on the same calibration set                   Neural student           Kernel student
+
+ Random reference images                                    70.45 ± 6.80             72.89 ± 7.60
+ Largest unresolved group                                   89.80 ± 2.05             93.80 ± 2.35
+ References near pixel cluster centers                      89.20 ± 2.47             93.90 ± 2.79
+ Previously unmatched references                            91.03 ± 1.64             94.83 ± 1.89
+ Shuffled largest-group targets                             20.49 ± 2.21             12.68 ± 0.68
+
+Our original heuristic chose the largest group with the same answers so far. Simple diversity
+did at least as well here. A neural student trained on random comparison pairs at the same
+query count reached 86.65%. That baseline also changes the training objective.
+Entries are mean accuracy in percent ± sample SD over 16 split means. The kernel learner stores the
+calibration data and 5,500 fitted coefficients. Similar accuracy alone says little about memory or
+compute savings.
+
+
+
+18 DECEMBER 2026   /   TRANSFER AND IDENTITY                                                 03 / 14
+
+Page 4
+
+DISTINCTIONS / RESEARCH NOTES                                                    04 / AGREEMENT
+
+
+
+
+Where equal-looking scores diverge
+The teacher scored 95.24%. Its kernel student scored 94.83%. How often did
+they actually say the same thing?
+
+Across the same 63,520 one-shot predictions, they disagreed 4,335 times. The student was
+correct in 1,731 cases where its teacher was wrong. The teacher was right and the student
+wrong in 1,996 cases. Most of these differences cancel when we compare averages.
+
+       Both right               Teacher right             Student right                Both wrong
+
+
+
+
+  Actual            3        Actual             3      Actual             5         Actual          3
+  Teacher           3        Teacher            3      Teacher            9         Teacher         8
+  Student           3        Student            9      Student            5         Student         9
+
+
+Seed 0, first support set. Each example is the first test image in its respective outcome category. The
+last column selects a case in which the two wrong guesses also differ.
+
+ Joint outcome                                                            Count                 Share
+ Both right                                                             58,503                92.10%
+ Only teacher right                                                       1,996                3.14%
+ Only student right                                                       1,731                2.73%
+ Both wrong with the same prediction                                          682              1.07%
+ Both wrong with different predictions                                        608              0.96%
+
+  THE RESULT
+  Prediction agreement was 93.18%. The accuracy gap was small, yet the learners
+  made different mistakes. The transfer preserves useful structure without
+  establishing that their internal categories are identical.
+
+
+The denominator counts 16 splits × 10 support sets × 397 test images. Test images repeat across
+support sets and may reappear across splits. These are paired decisions, not independent
+observations.
+
+
+
+
+18 DECEMBER 2026    /   TRANSFER AND IDENTITY                                                   04 / 14
+
+Page 5
+
+DISTINCTIONS / RESEARCH NOTES                                                 05 / QUERY COST
+
+
+
+
+How many answers do we need?
+The ten-column protocol spends 5,500 comparisons on 550 images. Often the teacher
+confirms an image matches an existing group on the first try. We tested whether we could
+stop asking at that point.
+
+Use earlier answers to choose the next comparison
+Process calibration images in a fixed random order. Each new image is compared with
+existing representatives until the teacher says yes. If none matches, start another group, up
+to ten. Once full, use an all-zero target for unmatched images. Each student then learns the
+response code from the pixels.
+The simplest policy considers groups in their creation order. The second tries the nearest
+reference image first. The third looks at nearby previously grouped images, then asks about
+their groups in order of pixel distance. This is a deliberate use of image geometry.
+
+ Order of questions                                      Mean calls              One-shot accuracy
+
+ Try groups in order                                       2,934.8                  89.08 ± 4.24%
+
+ Closest reference first                                   1,095.2                  89.51 ± 3.64%
+
+ Nearest prior group first                                   726.3                  89.40 ± 3.63%
+
+ All ten unmatched references                              5,500.0                  91.03 ± 1.64%
+
+A fixed budget, a different allocation
+At a cap of 512 binary comparisons, nearest-first processed 376 images on average,
+compared with 102 for fixed order. We retrained a neural student on each completed prefix,
+holding the optimization step count fixed.
+
+Random pairs                                                                                  63.91%
+Fixed order                                                                                   75.70%
+Closest reference first                                                                       86.09%
+Nearest prior group first                                                                     87.67%
+
+Random pairs used an alternative pairwise objective. Teacher calls were matched at 512. The
+number of distinct examples and the objective were not. The cleanest comparison here
+changes just the question order within the sequential method.
+Descriptive results from seeds 0–15. A call supplies one binary response. Neither geometry, teacher
+pretraining nor local search is charged. “726” is a measured mean for this policy and dataset, not an
+information lower bound.
+
+
+
+
+18 DECEMBER 2026   /   TRANSFER AND IDENTITY                                                   05 / 14
+
+Page 6
+
+DISTINCTIONS / RESEARCH NOTES                                    06 / LEARNING AFTER TRANSFER
+
+
+
+
+Remove the output layer
+If the comparison task taught the hidden layer something useful, the student
+should keep a head start after losing its original output layer.
+
+We switched to 16 additional split seeds on the same digit collection. We kept only the
+64-to-48 input layer and its bias, erased all optimizer state, and installed a new
+zero-initialized ten-class head. Every model then trained both layers on exactly the same
+named examples.
+
+Accuracy with one named example per digit
+     Teacher comparisons                    Pixel clusters                From scratch
+  80%
+
+  70%
+
+  60%
+
+  50%
+
+  40%
+
+  30%
+
+        1                           10                           50                      200
+                        Supervised updates after reset · equally spaced checkpoints
+
+The pretrained model reached 70.51% after one supervised update and 70.61% after 200.
+Scratch reached 29.95% and 62.32%. With the first head initialized to zero, the first
+hidden-layer gradient is exactly zero. That first prediction tests what the preserved features
+already offer.
+
+ Labels per digit                 Scratch       Pixel clusters    Pretrained          Gain vs scratch
+ 1                               62.32%              66.97%           70.61%               +8.29 pp
+ 2                               74.17%              76.86%           79.91%               +5.74 pp
+ 5                               85.31%              86.03%           87.91%               +2.60 pp
+ 10                              90.10%              90.33%           91.61%               +1.51 pp
+
+Table at 200 updates. At one label per digit, the paired gain averaged 8.29 ± 1.16 points and was
+positive in all 16 splits. The sequential protocol used 830 comparisons on average in this cohort. The
+advantage shrank as labels increased. Pretraining costs are additional.
+
+These refits use a newly trained classification head. The higher scores on pages 3–5 used
+nearest-example matching on the original output space. They test different transfer questions.
+
+
+
+18 DECEMBER 2026    /   TRANSFER AND IDENTITY                                                  06 / 14
+
+Page 7
+
+DISTINCTIONS / RESEARCH NOTES                                                  07 / EQUIVALENCE
+
+
+
+
+What does “the same” mean?
+An abstraction is a promise about which differences can safely be ignored.
+Two models can keep that promise using entirely different signals.
+
+Hold an internal state h fixed and try each allowed continuation c. The response profile R(h)
+records each downstream decision D(h, c).
+
+                R(h) = (D(h, c))c ∈ C                   h ≡ h′ ⇔ R(h) = R(h′)
+
+A continuation might be a desk payload, a comparison image, a future prompt or a memory
+read. We must say which interventions are legal and which outputs we observe.
+
+Four distinct questions
+Do the outputs match? This requires pointwise agreement on the tested domain. The digit
+teacher and kernel student already fail the strongest version of that test.
+Do the same differences matter? On aligned inputs, compare which pairs have identical
+response profiles in each system. Equality of those partitions gives a bijection of effective
+classes. The class names and the meanings of the outputs may still differ.
+Can one model finish the other’s computation? Test an internal exchange, first without an
+adapter and then with an explicitly restricted one. A sufficiently powerful adapter could solve
+the task itself.
+Does the correspondence survive further operations? If an encoding map T carries a state
+in A to a corresponding state in B, applying an allowed operation before or after translation
+should agree at the level of the relevant classes.
+
+                                   T(UA(h, a)) ≡ UB(T(h), a)
+
+  THE RECURSIVE TEST
+  For finite deterministic systems, group states by current responses. Split any group
+  whose members move to different groups under the same permitted action. Repeat
+  to stability. A stable partition certifies equivalence under all finite continuations of
+  those actions.
+
+
+For a finite closed state space this takes at most one fewer strict splits than there are states. A sample
+of trajectories cannot substitute for closure. The archive includes this refinement procedure in
+interfaces.py.
+
+
+
+
+18 DECEMBER 2026   /   TRANSFER AND IDENTITY                                                     07 / 14
+
+Page 8
+
+DISTINCTIONS / RESEARCH NOTES                                           08 / MODEL EXCHANGE
+
+
+
+
+One model starts, another finishes
+Return to 16 employees, each at a different desk. Each desk holds a bit. The model is asked
+for the bit at a particular employee’s desk. A lookup weights employees, pools those weights
+by desk, then reuses the same learned matrix to read the desk bits.
+We used all 32 trained models from the earlier study. Seventeen encode the intended desk as
+a peak. Fifteen encode it as the only gap in an otherwise distributed signal. All 32 compute
+the same binary decision for every one-to-one directory and every bit string.
+
+Combine each first read with every possible second read
+                   Raw handoff                                      With translation
+
+
+
+    D                                                    D
+
+
+
+
+    E                                                    E
+
+
+
+               D                  E                                 D                 E
+
+                   514 of 1,024                                      1,024 of 1,024
+Rows give the donor. Columns give the receiver. D uses direct lookup and E uses exclusion. Green cells
+preserve the chosen bit for every payload. Orange cells have a counterexample. The diagonal includes
+32 self-pairings.
+
+For every cross-family pair we inserted a single additional read from an existing exclusion
+model, seed 1. It converts a peak into a gap or a gap into a peak. No adapter training was
+needed. We supplied the family labels used to decide when to insert it.
+
+  THE CAVEAT THAT MAKES THIS TEST USEFUL
+  Move another employee onto the requested desk. The exclusion donor now points to
+  the vacated desk. Translation still preserves all 1,024 donor decisions, including the
+  errors. Only 544 pairings now guarantee the true answer.
+
+
+The counts are exact for the stated inputs. The proof covers all permutations and the specified edit,
+using inequalities on saved weights. The interactive lab runs the original matrices directly.
+
+
+
+
+18 DECEMBER 2026    /   TRANSFER AND IDENTITY                                                  08 / 14
+
+Page 9
+
+DISTINCTIONS / RESEARCH NOTES                                           09 / INFORMATION COST
+
+
+
+
+How many bits would repair the gap?
+Suppose we keep only the desk selected by each model, identified by testing its final binary
+response on every possible payload. The resulting pair of profiles is a pair of desk numbers.
+Can a receiver knowing one number reconstruct the other?
+
+A finite compatibility test
+Let A(x) and B(x) be profile labels for the same input x. A deterministic map from A to B exists
+exactly when each A class lies inside one B class. If two inputs agree under A and differ under
+B, they witness failure. Conversely, when there is no such pair, choose the B value of any
+representative in each A class.
+Form a bipartite graph by joining a left label to a right label whenever that pair occurs. The
+component index is the finest deterministic information they share. A common decoder must
+be constant across every edge, hence throughout each connected component.
+
+A sharp price for extra information
+Give a helper both labels. It sends a single message, and each receiver knows one of the
+labels already. Let Δ be the largest number of distinct neighbors of a vertex. The minimum
+fixed-length message that lets either side recover the other costs
+
+                                     extra bits = ⌈log₂ Δ⌉.
+
+All edges touching a vertex need different messages. For sufficiency, balance the two sides
+with dummy vertices and add edges, allowing repeats, until all degrees equal Δ. A regular
+bipartite multigraph has a perfect matching by Hall’s criterion. Remove one such matching at
+a time. Its index colors each original edge with one of Δ messages.
+
+ Permitted directories                          Possible profile pairs           Δ          Extra bits
+
+ One-to-one only                                                  (t, t)         1                   0
+ Only targeted sharing                          (t, h) with h different         15                   4
+ Both kinds                                                 Every pair          16                   4
+
+On permutations, either observer recovers the full desk index. Allowing all targeted sharing
+joins the components into one. The helper can send the difference of the two desk indices
+modulo 16. For uniform sharing cases and M possible messages, the best joint success is
+min(1, M/15), achieved by covering M cyclic shifts.
+This prices translation of the selected desk labels. A raw floating-point state may carry additional
+details, and the helper sees both labels. A rare edit can change this exact worst-case price abruptly.
+The archive also computes the best empirical success under a message budget.
+
+
+
+
+18 DECEMBER 2026   /   TRANSFER AND IDENTITY                                                    09 / 14
+
+Page 10
+
+DISTINCTIONS / RESEARCH NOTES                                                   10 / EXTRACTION
+
+
+
+
+Recover a rule with 192 yes or no answers
+Can we do more than connect two compatible models? We tried teaching a
+fresh model a hidden address convention from a trained teacher’s final
+decisions alone.
+
+To make the task nontrivial, we secretly permuted the input names at every read of an
+existing teacher. The student knows there are 16 addresses and a fixed lookup rule. It does
+not know which name maps to which address. In an ordinary one-to-one directory P, the
+teacher always reports the bit at a desk MP(i).
+
+Four questions reveal a desk
+Number desks from 0 through 15. First light up all desks whose binary address ends in 1.
+Then repeat with each of the other three bit positions. For one employee, the four answers
+spell out the selected desk number. Do this for all 16 employees.
+
+Three directories reveal the operation
+Use the identity directory I, the one-step cycle R, and the swap S of desks 0 and 1. Each costs
+16 × 4 = 64 answers. Assume the teacher applies an unknown permutation u before the
+directory and v after it. Function composition below applies the rightmost operation first.
+
+                            MP = v ∘ P ∘ u                    MI = v ∘ u
+
+Now remove the effect of u by composing each measured map with the inverse of the
+baseline. The two results are
+
+                 MR ∘ MI⁻¹ = v ∘ R ∘ v⁻¹                MS ∘ MI⁻¹ = v ∘ S ∘ v⁻¹.
+
+The second result swaps v(0) and v(1). The first gives their order and the rest of the cycle. We
+have recovered v. Applying its inverse to the baseline recovers u. Our actual teachers reuse a
+single permutation, so both recovered maps agree.
+
+  WHAT WAS PROVIDED
+  The data are just 192 binary answers. The recovery algorithm also knows the
+  structural form of the puzzle. It already yields a complete discrete solver. This
+  experiment tests whether that recovered rule can be implanted in another
+  architecture.
+
+
+The count is a sufficient query budget. It is not a universal minimum, and it does not price the
+experimenter’s structural knowledge.
+
+
+
+18 DECEMBER 2026   /   TRANSFER AND IDENTITY                                                       10 / 14
+
+Page 11
+
+DISTINCTIONS / RESEARCH NOTES                                     11 / COMPILING THE RULE
+
+
+
+
+A student with 64 learned numbers
+Represent each of 16 addresses by four binary signs in a fixed matrix C. Learn only a 16 × 4
+matrix U. The score matrix U times the transpose of C has rank at most four. The original
+teachers had 256 parameters.
+
+What helped across 32 hidden dictionaries?
+ Training target                          Calls     New tables         8 reads        Certified
+ Random answer bits                       192          54.21%         52.88%             0 / 32
+ Designed answer bits                     192          56.60%         55.08%             1 / 32
+ Final desk profile                       192          56.60%         55.10%             1 / 32
+ Recovered single read                    192            100%           100%           32 / 32
+ Misassigned single read                  192          53.38%         53.10%             0 / 32
+ Random answer bits                       768          69.25%         66.69%             8 / 32
+ Random answer bits                     3,072          81.50%         80.47%           17 / 32
+
+New tables are one-to-one two-read problems. Eight reads allow repeated addresses. Each arm had
+the same initial student within a trial and 600 updates. Query and update counts do not match
+computation. The last two controls use larger fixed datasets.
+
+Why can we guarantee every depth?
+Given at least 80% mass on the right address t, the minimum linear score gap occurs at 80%
+on t and 20% on a single address. We checked all such vertices with exact rational
+comparisons.
+All certified students have gaps of at least 3. The four sign coordinates separate in the
+softmax. Each correct sign has probability at least 1/(1 + exp(−3)). So the total intended
+address probability is bounded below by
+
+                                   (1 + exp(−3))−4 > 0.8.
+
+A one-hot query starts above 80%. Every directory carries the mass to the next address. By
+induction the final bit outweighs all rivals together. Uncertified models may still work.
+
+  SAME RULE, DIFFERENT STARTS
+  With one teacher and one dictionary, 32 fresh random starts all passed. The
+  probabilities differed. We can even use a different certified student for each
+  successive read and retain the same binary answer.
+
+
+
+
+18 DECEMBER 2026   /   TRANSFER AND IDENTITY                                             11 / 14
+
+Page 12
+
+DISTINCTIONS / RESEARCH NOTES                                    12 / WHAT GETS TRANSFERRED
+
+
+
+
+One more question identifies the shortcut
+Both families give the same 192 answers. What could a learner possibly infer
+about which algorithm the teacher actually uses?
+
+On the one-to-one domain, nothing in the binary transcript can separate the families. To see
+this, consider two teachers with the same address convention. For every allowed directory
+and payload they return the same decision. An adaptive investigator sees the same history at
+each round, hence asks the same next question in both worlds.
+
+Question 193
+After recovering the address convention, move another employee to the queried employee’s
+desk. Illuminate only the final address that direct lookup would select. The direct model
+returns one. The exclusion model returns zero, since it follows the vacated desk.
+Under the promise that the teacher belongs to one of these two families, that is both
+sufficient and necessary as an additional binary test once the 192 ordinary answers are
+known. We checked it across all 32 original matrices with each of the 32 hidden dictionaries.
+
+Which student would you want?
+A behavioral replica. Choose the teacher’s identified family and recovered address
+convention. A score matrix with 10 on the diagonal and zero elsewhere gives a direct
+representative. Replacing 10 with −60 gives an exclusion representative. Reorder rows by the
+recovered convention. These representatives preserve the family’s binary decisions in the
+two specified settings.
+A reusable lookup. Compile the recovered address map into the 64-parameter student. This
+deliberately prefers the direct extension, even when the original teacher used exclusion. The
+fixed-teacher experiment on page 11 used an exclusion teacher.
+
+  THE SOURCE OF THE EXTRA GENERALIZATION
+  The student can behave better than its teacher on a new domain because the
+  experimenter supplied a structural assumption about the desired computation. The
+  original binary answers alone could never choose between those extensions.
+
+
+There is a limit even within a family. On a directory with two vacancies, we found two exclusion
+receivers that gave opposite binary decisions on the same hidden message. The exact example
+appears in lookup/METHOD.md. The promise about the two kinds of directory matters.
+
+A model could therefore be a good teacher of a task and a poor prototype for the
+implementation we want the student to keep.
+
+
+
+
+18 DECEMBER 2026   /   TRANSFER AND IDENTITY                                                   12 / 14
+
+Page 13
+
+DISTINCTIONS / RESEARCH NOTES                                      13 / LEARNING DYNAMICS
+
+
+
+
+Identical today, different tomorrow
+There is one more observer worth adding to the framework. What if we
+observe how the model changes after a training step?
+
+Different parameters can give identical probabilities
+In our attention model, add any constant to every entry of one row of W. Do this
+independently for each row. For any query q, the resulting score vector receives one common
+offset. The softmax cancels it.
+
+                W′ = W + c 1T                   softmax(qW′) = softmax(qW)
+
+For this score matrix, the converse also holds when every one-hot query is available. The log
+ratio of two softmax probabilities recovers the difference of their scores. Equal probabilities
+therefore fix all within-row differences. The only remaining freedom is the row constant.
+
+Even the same function can learn differently
+Take one ReLU unit. Its response is f(x) = a max(0, bx). Compare the parameters (a, b) = (1, 1)
+and (10, 0.1). Both compute exactly max(0, x) on the whole real line. The hidden activation
+differs by a positive scale, so it preserves exactly the same input distinctions.
+Give both units the single example x = 1 with desired answer zero. Use squared loss divided
+by two and simultaneous gradient descent at learning rate 0.01. Since the current prediction
+is one, the update is
+
+                        a′ = a − 0.01 b                    b′ = b − 0.01 a.
+
+ Starting weights                               After one update              New answer at x = 1
+
+ (1, 1)                                            (0.99, 0.99)                          0.9801
+
+ (10, 0.1)                                           (9.999, 0)                                0
+
+The two models have identical current functions but take different steps because their
+gradients depend on the scale of the hidden representation.
+
+  A STRONGER TRANSFER TARGET
+  If a student must keep adapting like the teacher, test matched learning episodes.
+  Compare which predictions change, by how much and which earlier distinctions
+  survive. Frozen test accuracy leaves this behavior unconstrained.
+
+
+
+
+18 DECEMBER 2026    /   TRANSFER AND IDENTITY                                              13 / 14
+
+Page 14
+
+DISTINCTIONS / RESEARCH NOTES                                                    14 / PERSPECTIVE
+
+
+
+
+Where to take the research
+The promising next step is to recover useful operations when the model exposes no
+convenient table or pair-comparison interface. Both of our experiments had unusually clear
+ways to ask the teacher questions.
+
+A test for a larger model
+1 Find candidate distinctions. Select an internal state such as a memory slot. Hold its
+surrounding computation fixed and exchange the state across examples. Record which future
+decisions change. Test multiple candidate boundaries.
+2 Separate interchangeable from merely correlated. Reserve unseen combinations, longer
+delays, repeated keys and changed relationships. Require a proposed abstraction to predict
+which interventions preserve behavior and which should break it.
+3 Teach a new learner. Train a model with different internal dimensions to reproduce those
+response profiles. Compare against output distillation, direct features, shuffled targets,
+random representations and a matched-compute baseline.
+4 Test reuse. Remove the teacher and the student’s trained head. Measure new-task learning
+curves and performance at untrained depths. Count teacher calls, student updates, retained
+memory and total compute separately.
+
+Where this fits in prior work
+Park et al. on relational distillation and Ashtiani et al. on clustering with same-class queries provide
+direct precedents for teaching relationships. The images come from scikit-learn’s digits dataset.
+
+Wu et al. on causal distillation, work on transferring mechanisms and circuit distillation address
+training with intervention or internal structure. Smith et al. and Athanasiadis et al. explain why a
+successful handoff alone is weak evidence of a shared mechanism.
+
+Page 9 uses the finite graph construction for Gács–Körner common information and a one-shot
+version of complementary delivery. The archived finite-state routine uses ordinary partition
+refinement. These are established mathematical tools.
+
+  STATUS
+  This is a reproducible exploratory study. The exact arguments are human-readable
+  proofs with executable checks, without formal verification or a claim of priority. The
+  results do not establish a method for copying arbitrary models or matching their
+  future training trajectories.
+
+
+
+
+18 DECEMBER 2026    /   TRANSFER AND IDENTITY                                                     14 / 14

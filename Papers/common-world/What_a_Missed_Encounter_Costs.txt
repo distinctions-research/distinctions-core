@@ -1,0 +1,699 @@
+What a Missed Encounter Costs
+Common World · MI–MXX   /   Research draft
+Source paper   What_a_Missed_Encounter_Costs.pdf
+
+§ 1   MI / MAIN FINDING   /   Which futures would disappear?
+
+A working report trades places with a failing one. On some trades it changes an occupied work bit. On others it leaves the work alone. A later observer needs to know whether its own trade will do work, and if so which record will receive the change.
+
+Suppose the observer has lost all other evidence. Which distinctions between the incoming reports must still survive?
+
+The old trade has exactly three kinds of permission and six kinds of targeting behavior. The trades that actually edit work join those six behaviors in a cycle. The cycle previously assumed as an alphabet of mistakes now follows from the work.
+
+There is a second surprise. Allow each of two holders an arbitrary equal number of these reports. Protect a maximal number of messages against one uncertain edit. Ask for a reversible sharing law preserving the remaining two-edit alternatives while keeping either holder's one-sided changes visible to both. If the law acts on the histories described below, exactly four reports in total are possible.
+
+The same 24 alternatives can be recovered a different way. List the customers' possible decisions before and after sharing. Remove as few of those decisions as possible until two states that disagree about whether work happens can no longer be distinguished. The competitors selected by that test are exactly the same 24.
+
+The complication that matters most
+
+A later ordinary trade can change the geometry. The fraction of judgments that must change has a sharp positive lower bound. To keep using an earlier geometry the population must remember how it moved. In the paired continuation model it costs eight bits to specify the whole transported relation, versus one bit to make the sharing operation well defined at one display.
+
+§ 2   MI / SCOPE   /   Three places to lose a record
+
+Pages | Operational question
+
+3–6 | Can one tell whether an encounter doing work occurred? The response of a success to an incoming failure gives a six-cycle.
+
+7–12 | Which messages and sharing operations are compatible? A dimension obstruction and the physical winding bit.
+
+13–16 | What survives if future answers themselves disappear? A 24-decision code, an exact threshold and a second route to the neighbors.
+
+17–22 | Can the relation survive further work? A six-contact witness, a sharp cut bound and a finite law for transporting the relation.
+
+23–28 | Can the population use it? Two implementations on occupied packets, a stationary calculation and unfiltered replays.
+
+29–36 | Three independent inversions and the limits of the result. The late calibration test is on pages 35–36.
+
+What is being derived
+
+We take the earlier encounter rule as given. We distinguish customers by what they need done. The first calculation identifies a quotient at an interface. An observer who needs to reconstruct the entire supply of incoming partners is asking a different question.
+
+We do not assume a cycle of response values, a numerical metric, a size for the pair of holders, a standard comparison signal or a register initialized to zero. We do assume two holders, a specified kind of reversible use and independent possible challenges. The physical experiment adds a bounded joint operation, with a stated rule for finding eligible packets. Some richer lists of old obligations exclude that operation.
+
+A history may refer to a sequence of legal port inputs. A fixed closed five-site packet cannot supply every sequence of inputs. We identify the precise distinction on pages 5 and 12.
+
+§ 3   MII / THE INHERITED LAW   /   Start with the actual crossing
+
+Each position carries a record bit $r_i$. Neighboring positions share bits $s_i$. The old exact answer and its current public reading are
+
+    x_i=r_i⊕ s_{i-1}s_i,\qquad v_i=r_i⊕(s_{i-1}\lor s_i).
+
+They agree exactly when the two flanking bits agree. Call that position a success. A success can trade with an adjacent failure. At the shared bit $S$ the exterior bits $L,R$ differ. Flip $S$, and add $L,R$ to the two record bits respectively modulo two. The exact answers survive. Just one record changes. Old three-bit customers are carried by the original reversible change of presentation.
+
+There are also occupied trits and work bits. Denote the success trit by $h$, the incoming failure trit by $p$ and put $e=(-1)^S$. At a success both incident bits have sign $e$. In arithmetic modulo three the existing rule is
+
+    q=h-ep,\qquad h'=h+ep,\qquad p'=p,\qquad e'=-e .
+
+The failure keeps its trit while trading positions. For $q=1$ flip the work bit at the changed record. For $q=-1$ flip the bit at the other record. For $q=0$ leave both alone.
+
+Two kinds of answer
+
+A recipient may depend only on whether a work bit changes. A more demanding recipient needs to know which of the two roles receives it. Both questions concern physical effects of the existing rule. The second uses the distinction between the changed record and its partner. A display giving just an absolute site without this role can erase some information.
+
+The reverse trade has the same $q$ since $h'+ep=h+2ep=h-ep$. It undoes the entire operation.
+
+§ 4   MII / CONTINUATIONS   /   What a success must remember
+
+Treat the incoming $p$ as a possible next challenge. Two success states are behaviorally equivalent when every common finite list of challenges produces identical required answers.
+
+Let $c=eh$ modulo three. Substitution gives
+
+    q=e(c-p),\qquad (e,c)\longmapsto(-e,-c-p).
+
+Permission. The work is idle exactly when $p=c$. Thus distinct values of $c$ can be separated in one contact. The next $c$ depends only on $c,p$, so no longer list separates states with the same $c$. The quotient is exactly three states.
+
+Target. After locating the unique idle input, testing either other input reveals $e$ from the relative target. The pair $(e,c)$ predicts its own update and all later answers. There are exactly six states. In fact these are all permutations of the three possible verdicts across the three challenges.
+
+Label used below | $e$ | $c$ | $q(0)$ | $q(1)$ | $q(2)$
+
+0 | $+$ | 0 | 0 | $-$ | $+$
+
+1 | $-$ | 1 | $-$ | 0 | $+$
+
+2 | $+$ | 2 | $-$ | $+$ | 0
+
+3 | $-$ | 0 | 0 | $+$ | $-$
+
+4 | $+$ | 1 | $+$ | 0 | $-$
+
+5 | $-$ | 2 | $+$ | $-$ | 0
+
+The sign and residue in the proof are names for response classes. The experiments do not require a calibrated trit amplitude. A common correspondence between the customer roles is important.
+
+§ 5   MIII / MISSING WORK   /   A cycle with no stipulated neighbors
+
+Consider an unresolved offer. Its challenge and the state just before it are fixed. Was it executed, or did the record stop just before it? Compare the two possible outgoing states. Only ask for discrepancies that could change a later permission.
+
+Equivalence. The two permission classes differ precisely when the proposed encounter actually edits a work bit. Indeed $c'=-c-p=c$ is equivalent to $p=c$. There is no extra classifier of successful encounters.
+
+Each source therefore has two such alternatives. Both reverse $e$ and replace $c$ by one of the other two trits. All six states are connected. An explicit coordinate is the unique $t$ modulo six satisfying
+
+    t\bmod3=c,\qquad (-1)^t=e .
+
+The two alternatives are $t+1,t-1$. The idle encounter sends $t$ to $t+3$. The full contact graph, if all occurrences matter equally, is the complete bipartite graph on the two sign classes of size three. Restricting to discrepancies that can change a permission removes its matching of opposite pairs.
+
+A known later history
+
+A common challenge $p$ acts as a reflection on the six-cycle. Its action on $c$ is a reflection and it reverses the sign. Thus it carries neighbors to neighbors and opposites to opposites. Any common sequence does too.
+
+This describes a single uncertain occurrence in a response record. Two histories each missing their own arbitrary event can be farther apart. If a complete target receipt for the uncertain offer survives, it may tell which case happened. In a closed packet, the visible position may do the same. Neither of those records has been built into this interface.
+
+§ 6   MIII / THE BIT ALREADY THERE   /   Where an entire winding goes
+
+In an old packet of five positions numbered locally from zero, one success moves among four failures. Let $k$ denote its current position. The sign $\kappa=(-1)^k e$ is fixed under every internal crossing. It labels one of two alternating sets of positions. Define
+
+    B=\bigoplus_{a: (-1)^a=\kappa} b_a,
+
+where $b_a$ are the actual occupied work bits. The record changed by a crossing has site parity $-\kappa$ in either direction. To check, when the success goes right the changed site is $k+1$ for $e=+1$ and $k$ for $e=-1$. Going left replaces $k+1$ by $k-1$ in the first case.
+
+Therefore $B$ changes exactly at $q=-1$. The linear mask is forced if this parity of receipts is the required response. Over the different poses each bit can be flipped individually, fixing every coefficient. An arbitrary function of the five work bits alone with those same differences on every possible flip differs by a constant.
+
+Put $m=\mathbf1_{e=-1}$. The richer operational letter $j$ is determined modulo twelve by
+
+    j\bmod3=c,\qquad j\bmod4=m+2B .
+
+For an active trade one checks $j'-j=eq=\pm1$ modulo twelve, representing $q$ by a signed integer. For an idle trade $j'-j=-3e$. Thus six successive positive active steps close the visible display and reverse $B$.
+
+This is an actual stored distinction. If the work bits are inaccessible, ordinary targeting alone does not observe it. Reading or acting jointly on their parity is an additional ability.
+
+§ 7   MIV / SATURATION   /   Leave the number of reports open
+
+Give two holders $d$ independent response ports each, for any $d\ge1$. Put $n=2d$. At a handover, a single uncertain edit means that one port could be either endpoint of an active crossing and the others are exact. The ambiguous pair is available to the recipient. Demand a maximal set of messages with unique recovery.
+
+The graph of potential confusions is the product of $n$ six-cycles, with one coordinate changing at a time. It is connected and $2n$-regular. In an independent set every incident edge leaves the set, so its size is at most half. At equality every edge also leaves its complement. On a connected graph there is at most one such bipartition up to exchange. Even total parity attains equality and contains all agreements of the two holders.
+
+What can still go wrong?
+
+Let $e_i$ now denote integer coordinate vectors. On the cover write
+
+    L_n=\{z\in\Z^n:\textstyle\sum z_i\text{ even}\},\qquad R_n=\{\pm e_i\pm e_j:i<j\}.
+
+The visible messages are $L_n/6\Z^n$. If two distinct ports may each be at either end of one active trade, a competing protected message must differ in both positions. Every displacement in $R_n$ occurs. At the level of simultaneous trades on the richer letters these displacements are literally steps of size one with the indicated signs.
+
+The code is imposed at a handover. Single trades remain available in ordinary traffic and can take a current collection out of that parity class. There is no hidden law forcing all activity to occur in pairs. We will identify a handover opportunity from the current configuration.
+
+§ 8   MIV / RIGIDITY   /   Why a clever nonlinear gate cannot help
+
+Consider histories identified modulo a full-rank lattice $K\subseteq6\Z^n$. Join states in $L_n/K$ by the steps in $R_n$. Require the reversible sharing operation $F$ to preserve the remaining elementary mistakes. We have specified no metric to preserve.
+
+Claim. Every such $F$ is a translation followed by a linear map $U$ permuting $R_n$ and satisfying $UK=K$.
+
+Proof. Each increment $\delta_r(x)=F(x+r)-F(x)$ has a unique representative in $R_n$. The list at each center permutes all the steps. Along a square,
+
+    \delta_r(x+s)-\delta_r(x)=\delta_s(x+r)-\delta_s(x).
+
+This holds in integers since every component of a possible discrepancy is at most four in magnitude. Sum over $s$. The right side is zero. Each component on the left gives the mean-value identity. The graph is connected since the steps generate the even lattice. At a maximum all neighbors attain the maximum too. Each increment is constant.
+
+Reversal negates these constants. Triangle sums of steps are respected exactly. For $n\ge3$ the consecutive differences together with $e_{n-1}+e_n$ form a basis of determinant two. All differences telescope through steps. Obtain $e_i+e_n$ through $e_i-e_{n-1}$ and the last basis element, then $e_i+e_j$ through $e_i+e_n$ and $e_j-e_n$. For $n=2$ the two directions already form a basis. This proves linear extension. It is onto $L_n$ and carries periods into periods, hence onto them by equality of index.
+
+Finally $\sum_{r\in R_n}rr^\top=4(n-1)I$. Permuting the steps therefore forces orthogonality. The ordinary quadratic form arises from the list of possible failures.
+
+§ 9   MV / ARITY   /   Why there have to be four
+
+Require that changing either holder alone in a coordinate by two units is visible at both outputs. This is an admissible protected alternative, attainable as the sum of two steps. A signed permutation of coordinates cannot do this.
+
+Theorem. A sharing law with these properties requires $n=4$.
+
+Proof. Each $U(2e_i)$ is an integer vector of squared length four. Either it has one entry of magnitude two or it has exactly four entries of magnitude one. If the latter happens, column $i$ of $U$ has half-integers on precisely four rows. For every other $j$, $U(e_i+e_j)$ is integral. Every column must therefore have half-integers on those same four rows. Its unit length leaves no room for any other entry. Orthogonality forces the number of columns to be exactly four.
+
+If this never happens all columns are signed coordinate vectors, the case excluded by the visibility test. This argument uses no classification of symmetry groups.
+
+The two holders were stipulated. The number of independently ambiguous responses required per holder was not. It is two.
+
+For $n=4$ there are $\binom42 2^2=24$ remaining alternatives. The lattice $L_4$ is conventionally called $D_4$. Four independent directions of a response space have emerged here. There is no identification with four directions of spacetime.
+
+A method with additional internal states outside these lattice quotients, or one discarding some two-port mistakes, falls outside this theorem. A larger system may also be built from separately obligated four-port blocks. That weaker contract does not protect every independently chosen pair across the larger system.
+
+§ 10   MV / THE TWO OPERATIONS   /   Agreement finishes the selection
+
+Write $L=L_4$, $R=R_4$. Fix every diagonal history $(x,x)$, which includes the origin. The two diagonal basis steps are fixed exactly. Orthogonality then preserves the anti-diagonal. In mean and difference coordinates,
+
+    U(x,y)=(m+Ad,m-Ad), m=(x+y)/2, d=(x-y)/2.
+
+Since $(e_i,-e_i)$ are roots, $A$ is a signed permutation in two dimensions. Diagonal choices fail the axis test of page 9. An exchange with equal signs erases a diagonal direction at one output. Require sensitivity on those one-sided changes $(1,1),(1,-1)$ as well. The survivors are $A=\pm J$ with $J(a,b)=(-b,a)$.
+
+Take the plus sign. The parity condition on $x,y$ guarantees integral outputs. The map preserves total parity, is orthogonal and permutes the roots. The other sign is its inverse. Write $S$ for exchange of holders. Then
+
+    U^2=S,\qquad U^4=I,\qquad \left\|\frac{I\pm J}{2}v\right\|^2=\frac{\|v\|^2}{2}.
+
+The equal response sizes are consequences of the operational requirements.
+
+A finite obstruction
+
+On the 648 visible messages alone this is impossible. The history $6e_1$ has the same visible endpoint as zero. Its image $(3,3,3,-3)$ visibly shifts all four reports. Both signs have the same problem. The only two candidate gates would now have to give two different answers at a single input.
+
+The minimum amount of information that resolves this conflict is precisely one bit. Its physical content follows next.
+
+§ 11   MVI / CLOSURE   /   Which bit has to survive?
+
+At equal periods six, the least information retaining both today's display and the next display is the quotient
+
+    H=L/6L,\qquad z\longmapsto\left(v=z\bmod6, \tau=\sum_i\lfloor z_i/6\rfloor\bmod2\right).
+
+Indeed $U(6k)$ is zero modulo six exactly when $\sum k_i$ is even. Otherwise every entry is three modulo six. The intersection of the two invisible period lattices is $6L$, invariant under $U$. Each visible word has two possible projected futures, so any implementation correct for all histories has to distinguish at least these two. $H$ has 1,296 states.
+
+Write each native letter of page 6 as $j_i=v_i+6b_i^*$ with $0\le v_i<6$. The bit $b_i^*$ is $B_i$ plus a known function of $v_i$ modulo two, because adding six reverses the high bit modulo four. The required $\tau$ is their parity. This rule is forced by the future display on each visible fiber, up to renaming the two alternatives.
+
+What the agreement promise means
+
+For $x=y$ visibly and $\tau=0$ the display is fixed. At $\tau=1$ the two answers remain equal but both shift by a half-period. Fixing every visible coincidence pointwise for every hidden history would rule out the operation.
+
+On $H$ the stronger discrimination promise holds. Hold the second visible answer fixed and subtract a diagonal period from a difference to write it as $(v,0)$. The first response is $a=(I+J)v/2$ and the second $-Ja$. If either vanishes modulo six, then $a=6b$ and $v=(I-J)6b\in6L_2$. So the original difference was zero in $H$. The other holder has the same guarantee.
+
+§ 12   MVI / LITERAL ACCESS   /   When is the history argument physical?
+
+A success walking six steps in one direction can meet failure trits chosen so that $c$ increases by one at every trade. At step $k$ put $p=c-1$ modulo three. Each time the correct sign of $q$ follows from $e$. Six such trades on a long run of failures are a legal sequence of the underlying single-file law. The six-letter response returns and the work parity reverses. For a long run the same alternating-site rule can be evaluated over the whole traversed interval.
+
+A closed five-position packet has only four edges. All its ordinary internal excursions cancel on backtracking. It cannot run that six-step experiment by itself. Nor can a port in such a packet summon a fresh arbitrary $p$ on demand.
+
+A different realization of the alternatives
+
+In the ring experiment we instead use a packet poised at one of two neighboring positions that are both legally available. Either sign $e$ occurs. At a given pose every $h$ is possible at fixed four old verdicts. An independent inner work bit supplies either $B$ with a compensating change elsewhere. Consequently all twelve letters are represented on the actual occupied material. Pages 23–24 give the physical bijections.
+
+The distinction is important. The abstract response graph describes possible encounters across preparations. Its nearest alternatives describe what uncertainty at that interface could cost. The ring realizes the states, the derived operation and work under turnover. It does not make every possible six-step port history a path of a sealed five-position packet.
+
+The work bit already exists. Its availability for a joint operation is paid by access to a block and by the right to change auxiliary work while retaining the older answers. A duty to remember each raw bit separately would disallow this use.
+
+§ 13   MVII / A SECOND INVERSION   /   Erase answers instead of encounters
+
+Forget the list of elementary mistakes. Keep the interaction just obtained. A customer may challenge any one of four ports, either immediately or after one sharing operation. At the chosen port it can meet any of the three failure trits. It needs the relative target $0,+,-$.
+
+There are $2\cdot4\cdot3=24$ such decisions. The responses to all of them form a word $\mathcal A(z)$. We can enumerate it on $H$ without feeding a list of neighbors into the procedure. For an integer $s$ representing a port,
+
+    q_s(p)=(-1)^s(s-p)\pmod3.
+
+Collect these triples on the four entries of $z$ and the four entries of $Uz$. Two trips around the interaction merely exchange ports. The opposite turn is a turn followed by that exchange. Thus these are all the distinct tests from arbitrary repeated turns before one challenge.
+
+What exactly is lost?
+
+The number of coordinates on which two such words differ equals the least number of decisions that have to become inaccessible before the inputs cease to be distinguished. This is a worst-case erasure question with named missing decisions. The words need never be stored together.
+
+The map $\mathcal A$ is injective. Each triple gives the six-state letter. Four current letters and four turned letters give the pair of displays of page 11. The customer ability at stake is the ability to answer any requested challenge. A single passive observation of a random partner does not reveal a whole triple.
+
+This second route is an inverse consistency check. It assumes the operation as an available continuation. The first derivation obtained that operation from uncertain active trades. Neither argument assumes the other's conclusion as an extra independent fact.
+
+§ 14   MVII / MINIMUM LOSS   /   The first eight decisions that can fail
+
+For a difference $v\in H$ write the eight residues
+
+    a(v)=(v\bmod6,\ Uv\bmod6).
+
+A nonzero even residue changes all three decisions on one port, by translating its verdict permutation. An odd residue changes exactly two, by reversing it. A residue divisible by three leaves the permission function unchanged. Every other residue changes that function on exactly two inputs.
+
+Weight bound. Every nonzero $v$ has at least four nonzero entries in $a(v)$. If one half vanishes, the other is $(3,3,3,3)$. If one half has a single nonzero entry, it is even by parity. A representative with just that entry turns into four residues of magnitude one or two up to adding three to all. None vanishes. This works in the other direction since $U^2=S$. Otherwise both halves have weight at least two.
+
+Consequently at least eight target decisions differ. Equality needs exactly four nonzero entries and all four must be odd.
+
+Read the threshold operationally
+
+Seven lost decisions always leave enough information to determine the state. Eight can suffice to hide it. Likewise three arbitrary wrong decisions can be corrected by the unique closest valid response word, and four can make two alternatives equally plausible. This follows by splitting the eight disagreements of a closest pair equally between them.
+
+At threshold, erasure leaves at most two possibilities. A pair differing on exactly eight entries must reverse the sign in each of the same four changed triples. A third possibility at the same erased positions would need a sign different from both. The triples that lose two answers are identifiable from the mask. All remaining triples are fully fixed.
+
+§ 15   MVIII / THE 24 RETURN   /   Which losses can stop future work?
+
+At threshold one half may be zero. Then the four threes in the other half change only targeting. Otherwise each half has two odd nonzero entries. Write the first two nonzero values as $a,b$ on their respective positions. The four rows of $2U$ are sign vectors. Any two columns agree in two rows and disagree in two.
+
+For two turned entries to vanish, $a+b$ or $a-b$ must vanish modulo six. Hence the two residues are equal up to sign. If both are threes then all nonzero residues in both halves are threes. Again every permission survives.
+
+The remaining possibility is a signed unit in each of two positions. Take the corresponding literal root $r$. Its image $Ur$ is another root. The other lift, $r+6e_1$, shifts every turned entry by three, leaving four nonzero entries there. Thus precisely one lift is a threshold competitor for each signed pair.
+
+Among differences capable of changing a future permission, erasing the fewest relative-target decisions picks precisely the 24 active two-crossing alternatives. No coordinate distance is used in this test.
+
+Why there are fourteen more
+
+There are two ways to have one half zero and the other all threes. There are six choices of positions for a pair of threes in the first half. Both lifts give two threes in the second half. This gives $2+6\cdot2=14$ additional threshold competitors that change only targets.
+
+Across all 1,679,616 ordered state pairs the executable check reconstructs the neighbors from the response words and compares them to the elementary alternatives. They agree at every center. The least number of lost decisions is important. Replacing it by inclusion-minimality alone gives 440 minimal permission-changing masks at one center.
+
+§ 16   MVIII / THE METRIC   /   What the two constructions agree on
+
+The two derivations supply the same graph. At one center inspect its 24 neighbors and ask which are themselves neighbors. For roots this tests whether $r-s$ is a root. Every alternative has eight neighbors within that list. The only other alternative with no common neighbor there is $-r$. To see this, shared signs allow a spare position, disjoint supports allow one sign from each, and a single shared position with conflicting signs allows the two unshared signs. The opposite admits no choice.
+
+Assign entries $2,1,0,-1,-2$ to equality, adjacency, neither adjacency, adjacency to the opposite and opposition respectively, with the extremes considered first. These are $r\cdot s$. The previous comparison theorem gives the operational significance of the numbers.
+
+Why there is one unit
+
+For completeness, compare two histories by a reversible customer effect. Allow splitting either argument into successive pieces, cancellation and substitution of triangle paths. Demand idleness on neutral elementary pairs. Expanding both arguments in the two possible orders and cancelling common factors makes all effects commute. The basis on page 8 makes each argument additive on $L$.
+
+For $r=e_1+e_2$, the neutral alternatives $e_1-e_2,e_3\pm e_4$ generate the full integral kernel of $r\cdot s$. Thus the row is a power of one action, with exponent $r\cdot s$. Every row and column has this property. Adjacency equates row and column generators. The link is connected by replacing signed positions one at a time and contains triangles. Its row-to-column double cover is therefore connected.
+
+The only answer is $T^{v\cdot w}$ for one reversible action $T$. The universal length on histories is $\sqrt{v\cdot v}$ up to scale. On a finite quotient one may minimize it over representatives. A finite customer can fold exponents. This comparison contract is stronger than successful recovery.
+
+§ 17   MIX / THE OBSTRUCTION   /   What a later encounter can undo
+
+A common suffix preserves the six-cycle on individual reports. It is tempting to conclude that it also preserves the richer geometry. Consider the exact lifted old response $F_p(j)$ to one challenge $p$.
+
+Let $k_p$ be the unique residue modulo twelve equal to $-p$ modulo three and one modulo four. From $m'=1-m$ and $B'=B⊕\mathbf1_{q=-1}$ we obtain
+
+    F_p(j)=k_p-j+6\mathbf1_{q_j(p)=-1}\pmod{12}.
+
+This is an ordinary reflection with one extra half-turn determined by the real customer edit. On the visible letter that extra term disappears. On four letters, only its total parity matters for $H$.
+
+A witness requiring no silent encounter
+
+Start with four zeros. Challenge the first two ports simultaneously at each of six stages, leaving the other two alone. The first port gets $2,0,1$ twice. The second gets $2$ each time. The first letter moves successively through $1,2,3,4,5,6$. The second alternates between one and zero. Every challenge is active. At the end the display is the original one.
+
+| Before | After six
+
+Visible reports | $(0,0,0,0)$ | $(0,0,0,0)$
+
+Winding bit | 0 | 1
+
+Reports after a turn | $(0,0,0,0)$ | $(3,3,3,3)$
+
+The difference is operationally real. The six stages specify an admissible sequence at the response ports. They are a counterexample to an unrestricted continuation promise. We have not asserted they occur along a sealed packet's trajectory.
+
+§ 18   MIX / IMPOSSIBILITY   /   A fixed geometry cannot do both jobs
+
+Fix the challenged pair and their incoming values. Allow a redesign of the winding update while requiring correct visible responses at every input. The plain affine reflection on the two challenged entries, with constants $k_p,k_{p'}$, is already an automorphism of the graph on $H$. The two odd constants preserve even total parity. Call it $A$.
+
+Every bijection with those visible responses must have the form
+
+    F(z)=A(z)+h f(z\bmod6),\qquad h=6e_1\pmod{6L},
+
+for a binary function $f$. There are exactly two states over a display, so the same choice applies to both. Each edge survives precisely when $f$ agrees at its two visible endpoints. The other lift of a root is never a root. Connectedness now forces $f$ constant for exact preservation.
+
+Two proofs of the conflict
+
+On inputs with both trades active the actual $f$ is the parity of their negative targets. Both values occur equally often over these inputs. Thus any exactly preserving candidate must misrepresent half of the actual winding updates there.
+
+Alternatively each geometrically exact map over the given visible response would be affine with the two signs reversed and the other two unchanged. The word of three paired challenges on page 17 has this same linear part. Repeating it must give the identity. The translations cancel on the two challenged positions and double to multiples of twelve on the others. The actual repeated word changes the winding.
+
+The operation that makes the hidden bit useful also makes it impossible to pretend that every future interaction preserves the original graph. The obstruction persists if the rule is free to change every update involving an idle trade.
+
+§ 19   MX / EXACT PRICE   /   How many judgments have to change?
+
+Count undirected ambiguity edges uniformly on $H$. For any fixed pair of incoming challenges, the fraction broken by ordinary work is $8/27$. Even if we can redesign all cases except simultaneous active trades, every visible-correct bijection breaks at least $11/54$. The latter bound is attainable.
+
+Reduce a large graph to a small one
+
+Relabel the two visible cycles so that each has two silent letters at positions 0 and 3, with one sign on positions 1,2 and the other on 4,5. For the explicit labeling at $p=0$ the negative block is 1,2. Other challenges are obtained by a rotation respecting the signs.
+
+Condition on these two coordinates. They are uniformly distributed on a six-by-six square with cyclic sides. Each root projects to one of the following changes.
+
+Change in the two coordinates | Multiplicity
+
+A step along a specified signed axis | 4
+
+A specified signed diagonal | 1
+
+No change | 4
+
+This counts $4\cdot4+4+4=24$ directed choices. There are $36\cdot24/2=432$ units of undirected weight including changes invisible on the square.
+
+Let $a(x)$ be the mean of the binary choice $f$ over all other entries at square position $x$. Along each root the hidden entries are matched bijectively between the two fibers. The mean disagreement is at least $|a(x)-a(y)|$. Write this absolute difference as the integral of the disagreement of $\mathbf1_{a>t}$ over $0<t<1$. Every such cut respects the prescribed active colors. A minimum binary cut on the square therefore bounds every possible dependence on the other reports. A function of the square alone attains its own cut cost.
+
+§ 20   MX / THE OPTIMUM   /   Why the exact bound is eleven parts in 54
+
+When both challenges act there are sixteen fixed cells in four two-by-two blocks. The blocks have alternating colors given by the parity of the two negative targets. The other twenty cells lie on the two idle rows and two idle columns.
+
+No two adjacent fixed cells disagree. From a free cell bordering fixed cells, the total weight going to each fixed color is identical. At a row or column away from an intersection this follows by reflecting the two sides. At an intersection the four diagonal choices split evenly.
+
+Each fixed cell has weighted degree 20 excluding invisible changes. Within its own block it has two axial neighbors of weight four and a diagonal neighbor of weight one. The other eleven units touch free cells. Hence the fixed-to-free boundary has weight $16\cdot11=176$. Exactly half must break. Giving every free cell one common color attains the bound, with no additional breaks. Thus
+
+    \min \Pr(\text{edge broken})=88/432=11/54.
+
+The free subgraph is connected, so the square has exactly two minimizers.
+
+The unmodified rule
+
+With the actual updates, the bit at one port is the indicator of the two-letter negative block. A uniformly chosen signed step changes it with probability $1/3$. On the square, 16 of 24 root choices move one coordinate. Four move both, independently in sign, and the other four move neither. Thus
+
+    \frac{16}{24}\frac13+ \frac4{24} 2\frac13\frac23=\frac8{27}.
+
+The executable test checks all $2^{20}$ extensions and counts 9,216 broken directed edges out of 31,104 on $H$. The lower bound concerns the menu of possible continuations. Ordinary traffic may sample edges unevenly.
+
+§ 21   MXI / TRANSPORT   /   Let the relation move with the work
+
+We now want the earlier ambiguity relation as carried by a sequence of actual encounters. Its location in the current display can change. At one port define $\nu=c+e\bmod3$, the unique challenge that would give the negative target. Under $p$ it evolves by the permutation
+
+    \pi_p(\nu)=-\nu-p.
+
+In particular $\pi_p$ fixes $p$ and interchanges the other two letters.
+
+Let $\lambda$ assign a bit to each of the three possible negative challenges with even total parity. There are exactly four such assignments. Define a corrected letter and its update by
+
+    \widehat j=j+6\lambda(\nu)\pmod{12},\qquad \lambda'(u)=\lambda(\pi_p u)⊕\mathbf1_{u\ne p}.
+
+The update is an involution preserving even weight. Substitute the actual old update of page 17. Since $\nu'=p$ exactly when $\nu=p$, the two indicator contributions add to one modulo two. Therefore
+
+    \boxed{\ \widehat j'=k_p+6-\widehat j\pmod{12}.\ }
+
+For a specified challenge this is an isometry, independent of the old target. Two such updates on distinct ports preserve even total parity and the entire graph in the corrected coordinates.
+
+The physical meaning
+
+At four ports let $C_\lambda$ apply these corrections. On $H$ it changes just the winding by the parity of the four selected bits. It is well defined, invertible and leaves all visible letters untouched. A later use of the inherited sharing law is $C_\lambda^{-1}UC_\lambda$. Different current reports can now participate in a relation inherited from earlier encounters.
+
+The chart advances on every specified contact. No evaluation of whether some later job will succeed occurs in the rule.
+
+§ 22   MXI / EXACT MEMORY   /   How much history must survive?
+
+Start from one common chart. Let any pair of distinct ports receive independent specified challenges. The update on page 21 shows there can be at most $4^4=256$ transported graphs. Every one occurs, even for histories with the same visible transformation.
+
+Four contacts suffice to change one chart
+
+For a single port the empty word and the following three words act identically on all six visible states. Their effects on a zero chart, indexed by $u=0,1,2$, follow by substitution.
+
+Challenges | Bits set in the final chart
+
+$0,1,0,2$ | $\{0,1\}$
+
+$0,1,2,1$ | $\{1,2\}$
+
+$0,2,0,1$ | $\{0,2\}$
+
+Pair each letter with a constant challenge on a second port. That port's update cancels in pairs. This gives independent changes at all four ports. On a nonzero chart the same words add their masks because their $\pi$ products are the identity.
+
+Two charts could describe the same graph only if their difference, a winding flip depending on the visible letters, is constant by page 18. Vary one visible letter through $0,2,4$, keeping the rest even. Its $\nu$ runs through all three values. A constant difference requires that port's mask to be constant. Even weight on three entries then forces zero. Repeat at every port.
+
+There are exactly 256 graphs. A record identifying the whole relation for arbitrary later queries needs at least eight bits. Two per port attain the bound.
+
+This is a worst-case statement for the whole relation with a common sequence of specified challenges applied across possible inputs. A single realized trajectory, a narrower future query or an input-dependent control policy is a different information problem.
+
+§ 23   MXII / USING OLD MATERIAL   /   Twelve states per packet, all occupied
+
+The original packet has one success in five positions. Transporting it to a reference position is a reversible change of coordinates. Internal backtracking is the identity. Number the four internal edges in order and let $q_0,\ldots,q_3$ be their verdicts in a sweep. For successive success trits and the failure operand at the edge,
+
+    h_{a+1}=-h_a-q_a,\qquad p_a=e_a(h_a-q_a).
+
+These determine every raw trit from the verdicts and one chosen success value. The success value can therefore be altered at fixed verdicts. Every future ordinary traversal of that packet still uses exactly the old verdicts. The identity of each raw failure operand is not separately archived.
+
+A reversible chamber
+
+Take an internal run boundary where a front can move the success between the two adjacent positive positions or the two adjacent negative positions. Either position keeps the boundary legal. The two signs are available there. The free trit selects $c$. Either parity $B$ is available by changing an inner work bit in the alternating set. Thus every twelve-state letter occurs.
+
+The three inner work bits in the center presentation are grouped as a triple. In each fixed group of five packets their XOR is known. This costs three bits of redundancy and protects one missing reference triple at a known position. Compensate any changes by adding their net XOR to an unselected packet of that group. Four selected packets always leave at least one. The outer two reference bits retain their original comparison.
+
+This specifies the price of using the work bits. In particular a five-position packet with its current pose, every raw trit and all work bits locked would have no such freedom. The separate Kin experiment on page 29 shows a stronger raw-erasure contract that also removes much of this freedom.
+
+§ 24   MXII / THE FULL PERMUTATION   /   Make two uses exchange the raw letters
+
+Four twelve-state letters with even total parity give 10,368 possible tuples. Each class in $H$ has eight representatives. A reversible implementation must handle all eight. We can even arrange $F^2=S$ on the four raw letters with $F$ projecting to $U$.
+
+Write the high bits of a representative as $b=(b_1^*,\ldots,b_4^*)$. Their parity is fixed by the class. Use the orbits of $U$ on $H$ to specify a finite operation table.
+
+Four distinct classes. Pick a representative class of the orbit by any fixed convention. From the first fiber to the second use a bijection $D$ correcting the first high bit for the new parity. From the second to the third use $SD^{-1}$. From the opposite two fibers define the maps by conjugating these two by $S$. Every two successive operations now give exchange.
+
+Two classes. These are visibly diagonal with odd winding. In one direction keep the high bits. In the other exchange the halves. The parity stays odd.
+
+One class. The visible diagonal has even winding. Fix high-bit tuples with equal halves. All remaining ones have halves $(a,b)$ and $(1-a,1-b)$. Send the first half to $(1-b,a)$, keeping the other complementary. Two uses exchange them.
+
+Set each target pose by a legal front if necessary, adjust its trits by the reference recurrence, then realize its required $B$ and restore each reference syndrome. The unchanged coordinates together with the desired letters determine the material uniquely within this choice of compensators. Four uses return every physical register.
+
+An arbitrary ordering in the operation table resolves the surplus labels. This choice is supplied. Only the induced operation on $H$ is selected up to sign by the earlier derivation.
+
+§ 25   MXIII / FINDING THE PORTS   /   Let ordinary traffic supply the occasion
+
+Use a ring of $N=4m+2$ five-position packets with $5\mid N$ and $N\ge30$. In each packet let $w$ be the success position minus two. There are nonempty zero gaps and signed groups with three positive-length runs $s,2s,s$ for $s=\pm1$. The ordinary moves are inherited.
+
+A front can replace a boundary position by its other neighbor's value when the two neighbors differ and the center is one of them. A compact group can reverse sign. A collision interchanges
+
+    (s,s,s,0,s,s,s) \longleftrightarrow (s,0,s,2s,s,0,s)
+
+when the old outer-bit witnesses at the two inner flanks agree. The original front comparison also changes a witness in some moves involving a zero. Exact rules are in cells.py.
+
+An additional offer
+
+At a proposed anchor inspect offsets $2,4,\ldots,20$. Take the first four positions whose two neighbors differ, have the same nonzero sign, and whose center equals one of them. Abstain if there are fewer than four or their letters have odd total parity. Otherwise use either sign of the sharing operation.
+
+The neighbors inspected are disjoint from all candidates. Any legal changes of the four centers preserve the candidate list. Each selected front has no extra comparison flip. The sign $\kappa$ at the left of each packet agrees across the ring since each packet has four failures. Therefore the parity test equals parity of the four selected positions. It is unchanged by sharing. The inverse offer finds exactly the same participants.
+
+The bounded window, scan order, assignment of the two holders and equal offer probabilities for inverse gates are supplied. Ordinary moves remain available. Sharing does change the subsequent traffic by moving real positions.
+
+§ 26   MXIII / STATIONARY OPPORTUNITY   /   How often can this happen?
+
+There is an exact count without conditioning on eventual use. Encode the old shape by seven phases. These are a gap and the three ordered runs for each sign. Let $A$ have loops on all seven phases and unit transitions around the two directed four-cycles based at the gap. For an admissible nonconstant cyclic word the phase representation is unique. Thus the number of shapes is $\tr(A^N)-7$.
+
+Let $Y$ equal $A^2$ at a transition from the first to the middle or middle to the last run of the same sign, and zero elsewhere. These entries are two. They are precisely the two possible center choices for a candidate. Put $X=A^2-Y$ and
+
+    P_N(u)=\tr\big((X+uY)^{10} A^{N-20}\big).
+
+For each set of flanks with four or more candidates exactly half the choices on the first four give even parity. Thus the stationary probability of eligibility for the first selector is
+
+    p_N=\frac{\sum_{a=4}^{10}[u^a]P_N(u)}{2(\tr(A^N)-7)} .
+
+It is $0.10260094$ at 30 packets and $0.10262294$ to eight places at 70.
+
+From eligibility to actual change
+
+Use uniform legal shapes and uniform free reference coordinates at fixed old answers, verdicts and syndromes, allowing both exterior orientations. This ensemble is invariant because ordinary moves and the paired extra operations are reversible with equal reverse offers. Conditional on eligibility the selected twelve-state tuples of even parity are uniform. The 144 equal-half tuples are exactly the fixed ones, so the change probability per sharing offer is $71p_N/72$.
+
+The earlier ring result gives recurrence of eligible shapes by ordinary moves alone. Uniformity of every hidden register starting from any preparation is a stronger claim and is unnecessary here.
+
+§ 27   MXIV / FIRST RUN   /   A population with no eligible quartet
+
+Begin with one compact positive group in a ring of 30 packets, all old outer comparisons zero and no eligible four-port window. Initialize the stated reference syndromes. The remaining customer and work values are occupied. Pick the anchor uniformly on every offer. Front, pivot, collision and sharing have probability one quarter each. For sharing, choose either orientation fairly. Count refusals too.
+
+Measure | One seeded trajectory
+
+All offers | 48,000
+
+Sharing offers | 12,129
+
+First sharing operation that changed anything | 24,136th offer
+
+Changed fronts, pivots and collisions | 3,791 / 5 / 3
+
+Changed sharing operations | 211
+
+Of these, moved a success position | 153
+
+Distinct ordered quartets | 110
+
+Distinct packets used | 30
+
+Different projected inputs served | 186
+
+Successive sharing groups with proper overlap | 49
+
+The old dynamics had to produce the occasion before the new rule could act. The long wait matters. Here the observed eligibility fraction per sharing offer is much smaller than the stationary calculation. This is one nonstationary trajectory.
+
+The verifier checks the exact bank, original customer coordinates, all old verdict tables, witness preservation during sharing and the one-loss syndromes. All 4,010 changed operations reversed to the original material. The reverse check uses the saved sequence of offers. The gate has no access to that list.
+
+The separate construction check uses 192 randomly filled physical chambers and 768 forward calls, verifying the inverse each time. The logical enumeration checks all 10,368 tuples, all 1,296 classes and the 31,104 directed elementary edges.
+
+§ 28   MXIV / SECOND RUN   /   The earlier relation changes today's work
+
+Reserve the fifth packet of each syndrome group for compensation. Each of the other four can carry a chart. In its three inner reference bits, one bit can alter $B$. The other two are arbitrary coordinates for the even mask $\lambda$. Specifically take inner positions 1 and 3 for the mask if $\kappa=+1$, positions 2 and 3 if $\kappa=-1$. Adjust position 2 or 1 respectively to preserve $B$ when writing a mask.
+
+Update each mask by page 21 at every old internal crossing. A separate front flip in an outer bit can translate the corrected letter by six when $\kappa=+1$, which preserves the graph for a common such flip. On a sharing offer use only nonreserved candidates and conjugate the operation by the four current masks. During that joint operation the masks remain fixed. Its implementation is one composite gate. The internal pose changes used to realize it are not independent ordinary offers.
+
+Second trajectory | Result
+
+Offers, starting with five groups | 50,000
+
+Changed ordinary fronts / pivots / collisions | 4,648 / 382 / 22
+
+Changed forward / inverse sharing offers | 473 / 465
+
+Individual chart changes during ordinary offers | 2,422
+
+Different projected answer from an uncorrected turn | 683
+
+Changed operations reversed exactly | 5,990
+
+All four mask values occurred. They were read from occupied material at the start. They define which relation is being carried. Recovering a predetermined external chart would require an initial correlation. This run uses a different selector and offer law from page 27. Its counts are not a comparison of efficiency.
+
+The chart identity applies under common specified inputs. Different states that select different partners need not preserve their former relation under a whole adaptive history.
+
+§ 29   MXV / KIN   /   A literal erasure inside one packet
+
+Kin took a different loss question. Demand every one of the $3^4=81$ old verdict tables be recoverable from the raw packet after one located trit erasure at any pose. Keep all five auxiliary bits available as independent work and require ordinary crossings to carry the code into itself. This is stronger than the mutable center-trit contract of the ring runs.
+
+At the leftmost presentation write the four signed failure contributions as $w_i=e_i p_i$ with the signs they meet in an ordered sweep. The unique redundancy up to a constant $C$ is
+
+    h_0=C+\sum_i w_i,\qquad q_j=C+\sum_{i>j}w_i-\sum_{i<j}w_i.
+
+The proof in kin/Kin.md uses the permutation property of each missing symbol, including possible dependence on the work bits. The 388,800 one-erasure checks passed.
+
+What two erased trits can hide
+
+In every pose there are eight persistent rivals changing one failure. There are 24 additional rivals that can disappear in some poses and be exposed in others. The latter change two failures. The two contributions must cancel at a vulnerable pose. Forty-eight remaining rivals never disappear.
+
+Join two of the 24 when they too are sometimes confusable and no one double erasure hides them both together with the original. The second condition removes a ternary wraparound. The surviving eight neighbors per alternative give exactly the local graph on $R$.
+
+The resulting integer histories reduce modulo $3L$ under the specified face rule. But preserving the full five-graph family even up to permuting poses leaves only 324 permutations, obtained from translations, a global sign and order reversal. None shares every one-sided distinction. A turn preserving the selected 24 loses all eight persistent alternatives. This is a real obstruction to combining the two experiments into a stronger service for free.
+
+§ 30   MXVI / DATING   /   The record that changes the neighborhood
+
+Suppose the only old action exchanges two unlike binary statuses and tells the customer whether it traded. The contacts are distinguishable operations. Their endpoints are hidden. Dating shows how to recover their incidence on one nonconstant preparation of a connected simple graph with at least five sites.
+
+For two different contacts $e,f$, offer $e,e,f,e,e,f$. The first pair reads and restores the original trade ability at $e$. The later pair reads it after $f$ acts. The final $f$ restores the input. The difference of the two bits is the activity of $f$ times the indicator of a shared endpoint. A traversal activates silent neighbors temporarily. The whole discovery costs at most $6m^2+4m$ offers for $m$ contacts. The companion tests 21,840 nonconstant initial cases and describes passive and noisy variants.
+
+Two histories of the very same rule
+
+If the past record keeps only the requests, a single omitted transfer can be carried by the common remaining requests to an exchange of any occupied and vacant sites. Arbitrary suffixes generate every permutation. At a fixed occupancy the alternatives therefore form an exchange graph, with complementary configurations identified when required by the observations.
+
+If each surviving request also keeps its trade receipt, the sites of a single discrepancy instead have to stay compatible with those receipts. In the seven-site path with three occupied sites, the number of unordered pairs consistent with one omission falls from 210 to 60. On the ring it falls from 210 to 70.
+
+Even where the exchange graph happens to have 24 directions and degree eight in its neighborhood, the arrangement of alternatives differs from our four-port law. It has a six-element clique and the root link permits at most four. The service and deletion rule both matter. There is no universal reconstruction of a missing historical record from the future action law alone.
+
+§ 31   MXVII / CONFLUENCE   /   Can we identify the size of a step?
+
+Confluence asks what another observer could recover if handed the entire operation algebra with its action on preparations, without being told which letters form a report. Consider the family $L/NL$ for even $N\ge4$. Allow all translations, signed permutations and the sharing operation. A binary customer asks whether the first coordinate is zero, in the proof's hidden realization.
+
+Composing this one customer with the possible actions gives $12N$ different binary duties. Grouping mutually exclusive positive sets recovers twelve partitions into $N$ classes. Three different quartets of these partitions can serve as the reports. The original customer distinguishes one of those quartets. An alternative reconstruction uses assumptions of optimality and symmetry of the partitions instead.
+
+An obstruction at eight that disappears at six
+
+At least twelve binary duties distinguish any two different states. The pairs achieving equality have differences $a r$ for $r\in R$ and nonzero scalar $a$ modulo $N$. Among those, retain the pairs whose translates under all operations generate a connected graph. This selects exactly the unit multiples of the root shell.
+
+For $N=8$ there are two different choices, $R$ and $3R$. Multiplication by three conjugates the entire action algebra into itself and preserves the binary customer. No procedure based on those unlabeled data alone can distinguish the two choices. A known elementary pair suffices.
+
+For $N=6$ the only units are $1,-1$. The two choices coincide. Thus the six-letter response derived here has a special identifiability advantage. Confluence's result relies on a larger set of possible actions than the one-turn inverse test on page 13. The ring replay does not claim independent access to that entire group.
+
+§ 32   MXVIII / ASSUMPTION AUDIT   /   A test for every hidden resource
+
+Resource withheld | Consequence
+
+Relative targeting | The visible success response collapses to three permission states.
+
+The requirement that a lost offer could change permission | The idle transitions join opposite letters. A bipartite graph with three neighbors per letter replaces the six-cycle.
+
+Maximal one-ambiguity use | Parity need no longer describe every legal message. Smaller subsets can have different geometry.
+
+Protection of two-port alternatives | A permutation preserving the one-loss code alone need not be a root isometry.
+
+Use of pooled work parity | Equal displayed messages can require different next answers. The sharing law fails on the visible states alone.
+
+One of the two cuts of the inverse test | Four current reports or four turned reports alone leave an unresolved bit.
+
+Independence of challenges | A fixed sealed packet cannot realize arbitrary port histories.
+
+Permission to alter the free trit at fixed verdicts | The stronger raw-erasure contract eliminates the freedom used in the physical construction.
+
+A record of transported context | The same visible transformation is compatible with 256 different inherited graphs in the paired model.
+
+What calibration means here
+
+No real scale is supplied. The count of lost decisions is a cardinality of named duties, giving each one a single place. Distinguishing customer roles, knowing which challenges are interchangeable and demanding the ability to answer all of them are operational assumptions. Weighting some future answers more heavily can change the preferred alternatives.
+
+§ 33   MXIX / RESEARCH RECORD   /   Which claims the replays test
+
+The archive includes proofs, source, reference logs, thirteen numerical or combinatorial replays and an optional browser check. The main finite tests are summarized below. Numerical enumeration supplements the proofs. The universal results have not been certified in Lean.
+
+Program | Evidence
+
+native.py | 15,552 old packet transitions covering all 36 lifted letter and challenge pairs, reverse execution and old decoded inputs.
+
+errors.py | Link, integral kernels and 1,152 possible linear root symmetries.
+
+closure.py | 10,368 raw tuples and every turn on projected edges.
+
+profiles.py | All ordered pairs, including loss ties, erasure sets and current versus future decisions.
+
+cut.py | Every assignment of twenty free choices, plus direct counting on the projected graph.
+
+frames.py | Single-port group, visible kernel and distinct graph changes for the 256 masks.
+
+physical.py | 768 four-port uses on full packet preparations, checking the inherited duties.
+
+ring.py | Exact opportunity counts and 48,000 unfiltered offers.
+
+carried.py | 50,000 offers with the transported relation written on the old material.
+
+replay.py | Each independent companion has its own tests. The root script checks digests and compares all thirteen logs.
+
+The two physical trajectories check different rules. They provide examples of operation, overlap and complete reversal. They do not certify convergence from arbitrary initial material to a single stationary distribution of all customer and chart fields.
+
+§ 34   MXX / SYNTHESIS   /   What still needs an observer?
+
+The first result is local. The rule for changing a customer's work determines which six responses have different futures. The loss of an edit determines which of them can damage permission. A protection and sharing requirement then selects four responses in a joint task. The old work bits contain exactly the kind of distinction needed to make that operation single-valued.
+
+The second result goes backwards. From future decisions alone, the least erasure that can hide a difference in permission recovers the same local alternatives. A second branch reached their incidence by literal loss of two trits in the moving packet. Those proofs use different assumptions. Their disagreement about global sharing is as informative as their agreement on the neighborhood.
+
+The third result is dynamic. The same edit that records a useful distinction can move the relationship between earlier alternatives. We can carry that relationship with a finite extra record in the actual work material. This costs eight bits for four independent response ports under common specified suffixes. It leaves a sharper question when two previously unrelated groups meet.
+
+If two groups inherit different comparison conventions, which real failure of their joint work would force them to align, and can that failure itself perform the alignment without erasing either group's prior obligations?
+
+Two arbitrary incoming charts need not agree. The construction permits their occupied values and carries them forward. It supplies no universal common starting chart. A successful next result should define the unresolved relative choice by the old customers' actual failures, show exactly what those customers can identify, and account for the discarded distinction if the two conventions are made to agree.
+
+This is a geometry of response histories and possible errors. It establishes neither a preferred direction of physical time nor a metric on physical space.
+
+§ 35   MXX / POSTSCRIPT TO LEAN XXVII AND RECURSION DCCCLX   /   Can the observer read its own chart?
+
+Suppose a quartet has unknown carried masks. Allow specified paired inputs and the corrected sharing call of page 28, with the same four ports throughout. No direct inspection of masks. A reader sees all visible letters. What if it can also read the raw aggregate winding bit at each cut?
+
+Theorem. Visible observations alone leave at least 128 masks indistinguishable, even with adaptive challenges and unlimited calls. With the aggregate reading, seven sharing calls are necessary in the worst case and sufficient. Ordinary paired challenges are free in this count. The same preparation can be used throughout.
+
+Write the raw class as $w$, corrected class as $\widehat w=C_\lambda w$. At a given visible word their winding bits differ by
+
+    \ell=\bigoplus_{i=0}^3\lambda_i(\nu_i).
+
+All corrected dynamics are known independently of the masks. Under ordinary challenges each corrected entry undergoes the reflection of page 21. Under a corrected sharing call the corrected state advances by $U$. Raw and corrected displays agree at all times. Therefore visible transcripts depend on the unknown masks only through the initial corrected winding, one bit. For a fixed raw initial class either value has 128 preimages.
+
+Once a corrected starting value is specified, the entire corrected trajectory is predictable from the offers. Between sharing calls the raw state itself advances independently of the masks, by the actual old update. Only each sharing call can reveal a further raw bit. Hence at most $2^{1+r}$ different complete transcripts exist for $r$ calls, even for adaptive offers with a fixed initial raw class. This gives $r\ge7$.
+
+A subtle sampling failure
+
+Merely varying familiar challenges does not give independent samples of the old chart. Its unknown part is permuted exactly as the tested negative challenge $\nu$. Their evaluation stays fixed up to a known offset. A sharing call changes the tested inputs without advancing the masks. That is why it can expose new information.
+
+§ 36   MXX / SEVEN-CALL WITNESS   /   Read eight bits on one quartet
+
+Drive the visible word to zero by known ordinary inputs, carrying the unknown masks along. Each challenge transposes two values of $c$ and flips $e$. A single challenge or a product of two realizes any desired new letter of the corresponding parity, allowing an empty word. Port parities have even total. Single unmatched requests can be paired, and two on one port can be accompanied by an identical challenge twice on a helper, restoring the helper. The chart transformations are known affine bijections, so earlier masks can be recovered afterwards.
+
+With ports numbered from zero, write $ip$ for challenging $i,i+1$ with $p,0$ respectively. Apply one sharing call after each pair in
+
+    00, 01, 00, 00, 00, 10, 10 .
+
+The first visible output reveals which of the two corrected initial windings was present. Their outputs differ by three in every visible position. Track the corrected trajectory thereafter. Comparing its winding with the measured raw winding at each cut gives one linear equation in the initial mask bits after subtracting the known affine offsets.
+
+Encode a row by the sum of $4^i$ times the coefficient at port $i$, using $1,2,3$ for the first bit, second bit and their XOR. At each cut use the current negative challenge pulled back by the known port permutations. The two lists of rows, including the initial equation, are
+
+    \begin{array}{c|rrrrrrrr} 0&170&187&94&249&87&237&150&235\\ 1&170&238&94&167&87&186&150&125 \end{array}
+
+Both have binary rank eight. The independent direct simulation in teach.py distinguishes all 256 masks at either raw winding, then reverses every tested trajectory. By contrast independent trials with arbitrary preliminary inputs and just one forward turn from the same restored state give rank six including the initial equation.
+
+This test assumes challenge access and retained readings. It does not produce a passive internal decoder, choose a common origin or derive the rate of useful comparisons from the ring.

@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>Can a ring pass for a line? · Distinctions</title>
+<style>
+:root{--ink:#102d38;--teal:#00685d;--green:#ace8cf;--paper:#f5f6ef;--border:#c4d4ce;--muted:#425f68;--rust:#a83c17;--orange:#ffc373;--sky:#dcece7}
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+header{background:var(--ink);color:#fff}
+main,nav,.intro,footer{width:min(91%,1080px);margin:auto}
+nav,footer,.spread{display:flex;align-items:center;justify-content:space-between;gap:10px}
+nav{border-bottom:1px solid #486876;color:var(--green);font-weight:600;font-size:.91rem}
+nav a,footer a{padding:12px 0;display:inline-block;text-underline-offset:4px;color:inherit}
+.intro{padding:40px 0 42px}.intro p{font-size:1.13rem;color:#d8e9e4;max-width:710px;margin:16px 0 0}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3,.big{font-family:Georgia,serif;font-weight:400;letter-spacing:-.03em;line-height:1.1}
+h1{font-size:clamp(2.55rem,5.5vw,4.5rem)}h2{font-size:clamp(2rem,3.7vw,2.8rem);margin:9px 0 14px}
+h3{font-size:clamp(1.45rem,2.35vw,1.9rem)}.big{font-size:2.2rem}.tag{font-weight:700;font-size:.77rem;letter-spacing:.105em;text-transform:uppercase;color:var(--teal)}
+header .tag{color:var(--orange);margin-bottom:12px}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:22px 6%;padding:26px 0 14px}
+label{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:650}
+input[type=range]{width:100%;height:38px;margin:0;display:block;accent-color:var(--teal);cursor:pointer}
+.twins,.compare{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+figure,.board,.scene{padding:clamp(15px,2vw,26px);background:#fffef9;border:1px solid var(--border);border-radius:16px}
+figure:last-child{background:#ecf6ef;border-color:#9cbfb2}
+.measure{font-size:1rem;margin-top:9px;color:var(--muted)}
+.measure b{color:var(--ink);font-size:1.22rem;font-variant-numeric:tabular-nums}
+.diagram{display:block;width:100%;margin:10px auto 12px;overflow:visible}
+figcaption,.small,.explain{font-size:.95rem;color:var(--muted)}
+.key{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;justify-content:center;font-size:.88rem;padding:18px 0;color:var(--muted)}
+.key span:before{content:"";display:inline-block;background:var(--block);width:12px;height:12px;margin-right:7px;border:1px solid #699089;border-radius:2px;vertical-align:-1px}
+.key span:last-child:before{border:2px solid var(--rust);vertical-align:-2px}
+.note{border-left:3px solid var(--teal);padding:3px 15px;max-width:800px;margin:6px auto 0}
+section{border-top:1px solid var(--border);margin-top:36px;padding-top:32px}
+section>p{max-width:790px;margin-bottom:18px}
+button,input,a{touch-action:manipulation}
+button{background:white;border:1px solid var(--teal);border-radius:20px;padding:8px 14px;min-height:42px;font:650 .94rem system-ui;color:var(--teal);cursor:pointer}
+button:disabled{cursor:default;opacity:.5}
+button:hover:not(:disabled),button[aria-pressed=true]{background:#def0e6}
+button.primary{background:var(--teal);color:white}button.primary:hover:not(:disabled){background:#00483f}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px}nav :focus-visible{outline-color:var(--orange)}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#cells{display:grid;grid-template-columns:repeat(auto-fit,minmax(36px,1fr));gap:5px;margin:16px 0}
+#cells button{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:0;border-radius:8px;border-color:var(--border);padding:4px 0 7px;color:var(--ink);font:650 13px/1.25 system-ui}
+#cells button.view{background:#deefe7;border-color:var(--teal)}
+.dot{width:15px;height:15px;background:white;border:1px solid #90a89f;display:block;border-radius:50%}
+.dot.a{background:var(--teal);border-color:var(--teal)}.dot.b{background:var(--rust);border-color:var(--rust)}
+.small .dot{display:inline-block;vertical-align:-2px}
+.scene{margin-top:16px}.scene>.bar{margin:10px 0}
+#event{min-height:3.4em;padding:13px 16px;border-radius:10px;background:#e3f3ea;margin:15px 0;color:#153d37}
+#stage{display:block;width:100%;margin:12px auto 18px}
+h3+ p{margin-top:10px}details{margin:14px 0}summary{cursor:pointer;padding:6px 0;color:var(--teal);font-weight:650}
+details p{max-width:800px;margin:12px 0}.formula{font-family:ui-monospace,monospace;font-size:.92rem}
+.compare{margin-top:22px;gap:24px 6%}
+table{width:100%;border-collapse:collapse;text-align:center;font-variant-numeric:tabular-nums;font-size:1rem}
+td,th{border-bottom:1px solid var(--border);padding:9px 4px}th{text-align:inherit;font-size:.85rem;line-height:1.3}
+td{font-family:ui-monospace,monospace}td:first-child{font-weight:bold}
+tr.live{background:#dcefe5}tr.live td:first-child{color:var(--teal);box-shadow:inset 3px 0 var(--teal)}
+#result{font-size:1.06rem;margin:10px 0 4px;font-weight:650;color:var(--teal)}#result.bad{color:var(--rust)}
+footer{color:var(--muted);padding:18px 0 26px;border-top:1px solid var(--border);margin-top:32px;font-size:.92rem}footer a{white-space:nowrap}
+@media(max-width:730px){.twins,.compare{grid-template-columns:1fr}.controls{gap:8%}label{font-size:.96rem}.controls .big{font-size:1.65rem}.intro{padding:26px 0}.intro p{font-size:1rem}.diagram{max-width:460px}.key{justify-content:start}.scene,.board{padding:14px}.spread{flex-wrap:wrap}#cells{grid-template-columns:repeat(auto-fit,minmax(37px,1fr))}td,th{padding:7px 2px;font-size:clamp(.64rem,2.85vw,.9rem)}#event{font-size:.94rem}#stage{margin:8px auto}button{font-size:.88rem;padding:8px 12px}.intro .tag{font-size:.68rem}h2{font-size:1.95rem}}
+
+#coin .board{max-width:770px}
+#bits{display:flex;gap:8px}
+#bits button{border-radius:10px;font-size:.8rem;line-height:1.3}
+#bits b{display:block;font-size:1.45rem}
+#bits button[aria-pressed=true]{color:#fff;background:var(--teal)}
+#bits button:disabled{opacity:1}
+#coin table{margin:12px 0}
+#coin mark{background:#f9d7bf;color:#7a2507;font-weight:700;text-decoration:underline}
+#coin tr.live{font-weight:700}
+#flip{padding:10px 0;color:var(--teal);font-weight:650}
+#coin h3{margin:24px 0 10px}
+#coin .explain{margin:10px 0}
+#coin ul{padding-left:20px}
+#coin li{padding:3px 0}
+@media(max-width:500px){#coin td,#coin th{font-size:.8rem}#bits button{padding:8px 16px}}
+</style>
+</head>
+<body>
+<header id="top">
+<nav><a href="index.html">← All labs</a><span>Distinctions</span></nav>
+<div class="intro">
+<div class="tag">Experiment 07 / The finite twin</div>
+<h1>Can a ring pass for a line?</h1>
+<p>Watch a few cells on an infinite line. Record everything they show you, then try to spot the same experiment on a finite ring. A reversible rule can let you use a smaller ring. The trick is to copy the middle of the story.</p>
+</div>
+</header>
+<main>
+<div class="controls">
+<div><label for="width">Cells seen, w <output for="width" class="big" id="w"></output></label><input id="width" type="range" min="1" max="5" value="3"></div>
+<div><label for="deadline">Ticks, T <output for="deadline" class="big" id="T"></output></label><input id="deadline" type="range" min="0" max="10" value="10"></div>
+</div>
+<div class="twins">
+<figure>
+<h3>Copy the launch</h3>
+<div class="measure">w + 2T &nbsp; = &nbsp; <b id="ordinary"></b></div>
+<svg class="diagram" id="cone" role="img" aria-label="Agreement contracts one cell at each edge per tick"></svg>
+<figcaption>Copy the entire top row into a ring. Each tick can bring a difference one cell closer from either end. By the deadline the window still agrees.</figcaption>
+</figure>
+<figure>
+<h3>Copy the middle</h3>
+<div class="measure">w + 2⌈T/2⌉ &nbsp; = &nbsp; <b id="short"></b></div>
+<svg class="diagram" id="middle" role="img" aria-label="Agreement extends both backward and forward from the copied row"></svg>
+<figcaption id="construction"></figcaption>
+</figure>
+</div>
+<div class="key"><span style="--block:#00685d">Observed window</span><span style="--block:#b5e1d0">Guaranteed agreement</span><span style="--block:transparent">Copied row</span></div>
+<p class="note" id="saving"></p>
+<noscript>Turn on JavaScript for this offline experiment. The middle copy uses half the time, rounded up, as its margin on each side.</noscript>
+<section>
+<div class="tag">01 / Set up the line</div>
+<h2>Change any starting cell</h2>
+<p>Every cell holds two bits. Tap a cell to cycle through its four settings. The tinted cells form the window. The line continues in both directions, but cells beyond this strip cannot reach the window in time.</p>
+<div class="board">
+<div class="spread"><div class="small"><i class="dot a"></i> A is on &nbsp; <i class="dot b"></i> B is on &nbsp; ○ Off</div>
+<div class="bar"><button id="sample">New pattern</button><button id="pulse">Single bit</button><button id="clear">Clear</button></div></div>
+<div id="cells" role="group" aria-label="Starting cells"></div>
+<p class="small">Each number is a position on the line. The observer watches from position 0 to <span id="edge"></span>.</p>
+</div>
+<details><summary>Which rule is running?</summary>
+<p>The controller has a public bit q, initially 0. At each tick, it flips q if an odd number of A bits in the window are on. Every cell sees that one decision. All other inputs come from the cell and its two immediate neighbors. The ring joins its ends.</p>
+<p class="formula">new A = B<br>new B = A XOR left B XOR right B XOR new q</p>
+<p>With the decision held fixed, undoing the tick also reaches just one cell in either direction. XOR a bit twice and its effect cancels.</p>
+<p class="formula">old B = new A<br>old A = new B XOR left new A XOR right new A XOR new q</p>
+<p>The controller itself need not run backward. The construction uses the original decisions to find a ring launch. During replay each ring chooses again using only its own window and controller.</p>
+</details>
+</section>
+<section>
+<div class="tag">02 / Build and replay</div>
+<h2>Wind the smaller ring back</h2>
+<p>Start at the outlined middle row. Rewind using the line’s recorded choices. Then play forward from the resulting ring launch and compare all three diaries.</p>
+<div class="scene">
+<div class="bar">
+<button id="rewind">↤ Rewind from copy</button><button class="primary" id="play">Play diary</button>
+<div class="bar"><button id="prev" aria-label="Previous tick">−1</button><button id="next" aria-label="Next tick">+1</button></div></div>
+<label for="time">Tick <output class="big" for="time" id="clock"></output></label>
+<input type="range" min="0" max="6" id="time" value="3">
+<div role="status" id="event"></div>
+<svg id="stage" role="img" aria-label="Two bits per cell on the line and both rings at the selected tick"></svg>
+<p class="small">The rings are cut open for display. Their first and last cells are neighbors. The box marks the window. On the line only the cells needed for the remaining ticks are shown.</p>
+<p id="result" role="status"></p>
+<details open><summary>Compare the diary at every tick</summary>
+<p class="small">Each entry starts with the public bit. After the dot, each digit stands for a window cell, from left to right. Its value is 2A + B.</p>
+<table>
+<thead><tr><th>Tick</th><th>Line</th><th>Launch<br>copy</th><th>Middle<br>copy</th></tr></thead>
+<tbody id="diary"></tbody>
+</table>
+</details>
+</div>
+</section>
+<section>
+<div class="tag">03 / Scope</div>
+<h2>What does a match establish?</h2>
+<div class="compare">
+<div><h3>A guarantee for many rules</h3><p class="explain">These are sufficient ring sizes for a radius-one update. The controller may remember the past and broadcast a choice. It must base that choice on its state and the visible window. For the smaller construction, each fixed choice must have an inverse of radius one. A rule of radius r, with inverse of the same radius, needs at most r⌈T/2⌉ cells of margin on either side.</p></div>
+<div><h3>One diary can cost less</h3><p class="explain">The simulation checks one reversible rule. Try clearing the line. Every reading is then zero, and even one ring cell suffices if repeated positions are allowed. The bounds cover every launch. A matching diary through tick T gives no promise about tick T + 1, or about cells outside the window.</p></div>
+</div>
+</section>
+<section id="coin">
+<div class="tag">04 / A private choice</div>
+<h2>Can one launch fool both tests?</h2>
+<p>Try a separate game. On the line only site −2 holds a 1. You build a three-site ring. After you lock its bits, a tester flips a fair coin and reads three sites starting at 0, either left or right. Make the ring pass for the line as often as you can.</p>
+<div class="board">
+<div class="spread">
+<div id="bits" role="group" aria-label="Toggle ring sites">
+<button aria-pressed="false">Site 0<b>0</b></button>
+<button aria-pressed="false">Site 1<b>0</b></button>
+<button aria-pressed="false">Site 2<b>0</b></button>
+</div>
+<button id="commit" class="primary">Lock bits &amp; flip</button>
+</div>
+<div id="flip" role="status"></div>
+<table>
+<thead><tr><th>Sites read</th><th>Line</th><th>Ring</th><th>Tester’s guess<br>on the ring</th></tr></thead>
+<tbody id="outcomes"></tbody>
+</table>
+<p id="score"></p>
+<p class="small">The tester guesses line on an exact match. With equal prior odds the two line trials are always right. Each mismatching ring diary adds one more correct guess among four equally likely trials.</p>
+</div>
+<h3>What can the tester guarantee?</h3>
+<p class="explain">The tester knows the candidate ring size n and chooses the protocol and line launch. The builder commits to one ring launch before the tester draws one of k equally likely private choices. The tester knows that choice. Line and ring have equal prior odds.</p>
+<p class="explain">For a positive window width w, deadline T and radius r in both directions, write M = w + 2r⌈T/2⌉ and L = w + 2rT. The best worst-case probability of a correct guess is</p>
+<ul>
+<li><strong>1</strong> for n &lt; M</li>
+<li><strong>1 − 1/(2k)</strong> for M ≤ n &lt; L</li>
+<li><strong>1/2</strong> for n ≥ L</li>
+</ul>
+<p class="explain">In the middle range the builder can always match one choice. The tester can force every other choice to expose the ring, possibly by giving each cell a larger alphabet. Here M = 3, L = 5 and k = 2. Against the best three-site launch the tester scores <strong>3/4</strong>.</p>
+</section>
+</main>
+<footer><a href="index.html">← Return to all labs</a><a href="#top">Back to top ↑</a></footer>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const list=(n,f)=>Array.from({length:n},(_,i)=>f(i));
+const set=(id,text)=>{$(id).textContent=text};
+let w,T,k,m,n,N,t,timer,seed=228,pattern={},line,large,small,undo,rewinding=false;
+const green='#00685d',dark='#102d38',rust='#a83c17',light='#b5e1d0';
+const rect=(x,y,width,height,fill,stroke='none',r=2)=>'<rect x="'+x+'" y="'+y+'" width="'+width+'" height="'+height+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="1.8" rx="'+r+'"/>';
+const label=(x,y,text,color=dark,size=13,anchor='start')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" fill="'+color+'" font-size="'+size+'" font-family="system-ui,sans-serif" font-weight="600">'+text+'</text>';
+function diagram(id,mid){
+ const cut=mid?k:0, box=$(id), dx=Math.min(28,338/N), dy=23, left=218-N*dx/2;
+ const h=(T+1)*dy+22;
+ box.setAttribute('viewBox','0 0 436 '+h);
+ let s='';
+ for(let j=0;j<=T;j++){
+  const radius=mid?m-Math.abs(j-k):T-j, y=11+j*dy, start=left+(T-radius)*dx;
+  s+=label(2,y+14,'t'+j,j===t?rust:dark,14);
+  for(let i=-radius;i<w+radius;i++)
+   s+=rect(left+(i+T)*dx+1,y+1,dx-2,dy-6,i>=0&&i<w?green:light);
+  if(j===cut)s+=rect(start-2,y-2,dx*(w+2*radius)+4,dy,'none',rust,4);
+  s+=label(430,y+14,j===cut?'copy':j<cut?'↑':'↓',j===cut?rust:green,j===cut?13:17,'end');
+ }
+ box.innerHTML=s;
+}
+// v = 2*A+B. A line row loses its two outer cells. A ring wraps.
+function step(c,q,back=false,ring=true){
+ const n=c.length, value=i=>c[(i+n)%n];
+ return list(ring?n:n-2,j=>{
+  const i=ring?j:j+1,x=value(i),near=value(i-1)^value(i+1);
+  if(back)return (((x&1)^(near>>1)^q)<<1)|(x>>1);
+  return ((x&1)<<1)|((x>>1)^(near&1)^q);
+ });
+}
+function run(initial,margin,ring){
+ const log=[];
+ let c=initial,q=0;
+ for(let j=0;j<=T;j++){
+  const start=ring?margin:margin-j;
+  const visible=c.slice(start,start+w);
+  log.push({c,q,shown:q+'·'+visible.join('')});
+  if(j<T){
+   q=visible.reduce((a,v)=>a^(v>>1),q);
+   c=step(c,q,false,ring);
+  }
+ }
+ return log;
+}
+function compute(){
+ const launch=list(N,i=>pattern[i-T]);
+ line=run(launch,T,false);
+ large=run(launch,T,true);
+ undo=[];
+ undo[k]=line[k].c.slice();
+ for(let j=k;j>0;j--) undo[j-1]=step(undo[j],line[j].q,true);
+ small=run(undo[0],m,true);
+ let matches=0;
+ $('diary').innerHTML=line.map((z,j)=>{
+  if(z.shown===large[j].shown&&z.shown===small[j].shown)matches++;
+  return '<tr><td>'+j+'</td><td>'+z.shown+'</td><td>'+large[j].shown+'</td><td>'+small[j].shown+'</td></tr>';
+ }).join('');
+ const good=matches===T+1&&undo.every((v,j)=>v.every((x,i)=>x===small[j].c[i]));
+ $('result').classList.toggle('bad',!good);
+ set('result',good?'All three diaries agree at every tick, including launch.':'The replay failed a check.');
+}
+function board(){
+ $('cells').innerHTML=list(N,j=>{
+  const i=j-T;
+  return '<button data-i="'+i+'" class="'+(i>=0&&i<w?'view':'')+'"></button>';
+ }).join('');
+ for(const button of $('cells').children){
+  const i=Number(button.dataset.i);
+  function paint(){
+   const a=pattern[i]>>1,b=pattern[i]&1;
+   button.setAttribute('aria-label','Position '+i+', A '+a+', B '+b+'. Change cell');
+   button.innerHTML=i+'<i class="dot '+(a?'a':'')+'"></i><i class="dot '+(b?'b':'')+'"></i>';
+  }
+  paint();
+  button.onclick=()=>{stop();pattern[i]=(pattern[i]+1)%4;paint();compute();display()};
+ }
+}
+function stage(){
+ const box=$('stage'),W=Math.max(308,box.clientWidth),dx=Math.min(43,(W-12)/N);
+ const h=Math.min(17,dx*.38),pitch=2*h+52;
+ box.setAttribute('viewBox','0 0 '+W+' '+(pitch*3+5));
+ let s='';
+ const entries=[['Line',line[t].c],['Launch ring',large[t].c],
+   [rewinding?'Small ring · undo':'Middle ring',rewinding?undo[t]:small[t].c]];
+ entries.forEach(([name,c],row)=>{
+  const margin=(c.length-w)/2,left=(W-c.length*dx)/2,y=row*pitch+29;
+  s+=label(1,y-11,name,dark,14);
+  s+=label(W-2,y-11,(row?'↔  ':'')+c.length+(c.length===1?' cell':' cells'),green,13,'end');
+  s+=rect(left+margin*dx-1,y-4,w*dx+2,2*h+12,'#def0e6',green,4);
+  c.forEach((v,i)=>{
+   const x=left+(i+.5)*dx;
+   for(let j=0;j<2;j++){
+    const color=j?rust:green,lit=v&(2-j);
+    s+='<circle cx="'+x+'" cy="'+(y+(j+.6)*h+2)+'" r="'+(.41*h)+'" fill="'+(lit?color:'white')+'" stroke="'+(lit?color:'#8da99d')+'"/>';
+   }
+  });
+ });
+ box.innerHTML=s;
+}
+function display(){
+ $('time').value=t;set('clock',t+' / '+T);
+ diagram('cone',false);diagram('middle',true);stage();
+ for(const row of $('diary').rows)row.classList.toggle('live',row.rowIndex===t+1);
+ $('prev').disabled=t===0;$('next').disabled=t===T;
+ let text;
+ if(rewinding&&t===k)text='Copied tick '+k+' onto the smaller ring. The next step goes backward.';
+ else if(rewinding)text='Rewound tick '+(t+1)+' using the recorded choice '+line[t+1].q+'.';
+ else if(t===0)text='Both rings are ready at launch. Their controllers start at zero.';
+ else if(t===k)text='The smaller ring matches the entire copied middle slice at tick '+k+'.';
+ else text='Tick '+t+'. All three controllers chose '+line[t].q+' independently from the previous window.';
+ if(t===T&&!rewinding)text+=' The deadline has arrived.';
+ set('event',text);
+}
+function stop(){
+ clearInterval(timer);timer=null;rewinding=false;set('play','Play diary');$('play').setAttribute('aria-pressed','false');
+}
+function animate(back){
+ stop();rewinding=back;t=back?k:0;set('play','Stop');$('play').setAttribute('aria-pressed','true');display();
+ timer=setInterval(()=>{
+  t+=back?-1:1;
+  if(t===(back?0:T))stop();
+  display();
+ },650);
+}
+function setup(){
+ stop();w=+$('width').value;T=+$('deadline').value;k=Math.floor(T/2);m=T-k;
+ t=k;N=w+2*T;n=w+2*m;
+ set('w',w);set('T',T);set('edge',w-1);$('time').max=T;
+ set('ordinary',N+(N===1?' cell':' cells'));set('short',n+(n===1?' cell':' cells'));
+ set('construction','Copy tick '+k+'. Rewind '+k+(k===1?' step':' steps')+' to find a launch. The same copy also protects the remaining '+m+(m===1?' tick.':' ticks.'));
+ set('saving',N>n?'Copying the middle saves '+(N-n)+' cells here. Each edge needs a margin of '+m+' instead of '+T+'.':'For this deadline both constructions use the same number of cells.');
+ $('rewind').disabled=k===0;$('play').disabled=T===0;$('time').disabled=T===0;
+ board();compute();display();
+}
+function patternOf(kind){
+ for(let i=-10;i<15;i++){
+  seed=(1664525*seed+1013904223)>>>0;
+  pattern[i]=kind==='new'?seed>>>30:kind==='one'&&i===0?2:0;
+ }
+ setup();
+}
+$('rewind').onclick=()=>animate(true);
+$('play').onclick=()=>{if(timer){stop();display()}else animate(false)};
+$('prev').onclick=()=>{stop();t--;display()};
+$('next').onclick=()=>{stop();t++;display()};
+$('time').oninput=()=>{stop();t=+$('time').value;display()};
+$('width').oninput=$('deadline').oninput=setup;
+$('sample').onclick=()=>patternOf('new');$('pulse').onclick=()=>patternOf('one');$('clear').onclick=()=>patternOf('zero');
+window.addEventListener('resize',stage);
+patternOf('new');
+
+const bits=[0,0,0],keys=Array.from($('bits').children);
+let picked=-1;
+function showCoin(){
+ const locked=picked!==-1;
+ keys.forEach((b,i)=>{
+  b.disabled=locked;
+  b.setAttribute('aria-pressed',String(bits[i]===1));
+  b.firstElementChild.textContent=bits[i];
+ });
+ set('commit',locked?'Edit launch':'Lock bits & flip');
+ let correct=2;
+ $('outcomes').innerHTML=[-1,1].map((sign,j)=>{
+  const sites=[0,sign,2*sign];
+  const expected=sites.map(x=>Number(x===-2));
+  const got=sites.map(x=>bits[(3+x)%3]);
+  const same=got.every((v,i)=>v===expected[i]);
+  if(!same)correct++;
+  const record=got.map((v,i)=>v===expected[i]?v:'<mark>'+v+'</mark>').join('');
+  return '<tr class="'+(j===picked?'live':'')+'"><td>'+sites.join(', ')+'</td><td>'+expected.join('')+'</td><td>'+(locked?record:'?')+'</td><td>'+(locked?(same?'Line':'Ring'):'?')+'</td></tr>';
+ }).join('');
+ set('flip',locked?'Coin chose '+(picked?'right':'left')+'. Underlined bits expose the ring.':'Tap a site to change its bit.');
+ set('score',locked?'Tester scores '+correct+'/4 across both choices. Site −2 wraps to site 1. One direction demands a 1 there, the other a 0.':'');
+}
+keys.forEach((b,i)=>b.onclick=()=>{bits[i]^=1;showCoin()});
+$('commit').onclick=()=>{
+ picked=picked===-1?(crypto.getRandomValues(new Uint8Array(1))[0]&1):-1;
+ showCoin();
+};
+showCoin();
+</script>
+</body>
+</html>

@@ -1,0 +1,471 @@
+[[page 1]]
+DISTINCTIONS              /   49B                                                         28 DEC 2026
+
+Learning the relations
+Can a learner discover which tests make other tests unnecessary, and
+then apply the same reasoning to those discoveries? A sharp threshold
+governs this example.
+
+   One hidden switch, many independent uses
+   Advantage over guessing, measured as twice the success probability minus one.
+
+              Five uses · lower              Four uses · upper
+
+      1
+
+      0
+          0           5           10         15          20          25          30          35
+
+          Depth of the hidden switch. The two curves are rigorous bounds, with equal prior odds.
+
+Why one more use changes the answer
+Each child alone is independent of its parent. With four uses even a decoder given the
+wiring loses the signal. With five, a local rule can certify the answer at arbitrary depth.
+
+Discovering an unnamed structure
+The same statistical procedure recovers successive layers from a flat list of
+observations. The generator supplies the repeated relation. Its grouping, names and
+depth are hidden.
+
+MATHEMATICS / WORKING PROOFS                                                The reconstruction threshold
+
+[[page 2]]
+DISTINCTIONS       /    49B                                           The reconstruction threshold
+
+Learning the relations that decide what to learn
+A learner sees a flat list of binary results from a machine. Which of those results must it
+acquire again on the next machine? Which can it recover from other results? And which
+regularities tell it how to find those regularities?
+We give an example where a single procedure can answer all three questions and then keep
+going. There are no level markers, labelled switches, demonstrations of the procedure or
+special higher-order probes. The observer sees only the effects of ordinary interventions. The
+mechanism underlying those effects is deliberately structured. The purpose of the example
+is to find out when that structure is discoverable.
+The threshold is five. With five independent uses of a hidden switch, a single complete
+observation of the outermost layer permits a correct certificate of the switch with probability
+above 0.93 at every depth, once the wiring is known. With four uses, even an unrestricted
+decoder given that wiring loses its advantage doubly exponentially in depth. A separate
+result concerns the much harder problem of learning the wiring itself. With five uses an
+unknown hierarchy can be learned from logarithmically many complete surveys. Four uses
+can require superpolynomially many in the number of exposed contacts.
+
+1. One interaction, applied repeatedly
+For a bit G, generate a triple of bits
+
+                   A,    B,   C = B ⊕ (AG),      A, B independent fair bits.                  (1)
+
+Read G as the answer to a question about learning. If G = 0, observing B determines C. If
+G = 1, interpreting B also requires A. Generate R triples using fresh random bits with the
+same G. The integer R counts independent uses, conditional on the shared switch. Nothing
+labels the three positions. Interchanging B and C preserves the law.
+Begin with m independent fair bits. Apply (1) to every bit and then repeat the operation
+on every output, with all fresh bits independent. After d expansions there are N = m(3R)d
+external bits. Randomly permute the sites once and keep their names fixed. A new machine
+resamples every bit of randomness with the same wiring. The learner gets no view inside
+the machine. Calling one external site reveals its bit at unit price. It can be the effect
+of clamping two candidate reporters to opposite values, as in the separate experiment on
+machine families. All results here assume noiseless access unless otherwise specified.
+A full survey costs N probes. It reports no utility, intended future subset of sites, internal
+states or depth. Physical interventions are evidence. A setting in which passive readings are
+independent of every switch and interventions are forbidden has no such evidence.
+What is built in. The generator supplies a repeated law, a fixed grouping across machines,
+and independent draws. The identification algorithm knows the form (1). It will infer
+adjacency, grouping, multiplicity and when to stop. This is discovery of a hidden organization
+under a structural hypothesis. Section 7 discusses the limits of an inference about spontaneous
+organization.
+
+28 December 2026   /    Working proofs                                                          2
+
+[[page 3]]
+DISTINCTIONS       /   49B                                                 The reconstruction threshold
+
+2. What reaches the surface?
+Let Whg be the law of all exposed descendants of a bit fixed at g after h expansions. For
+now reveal the complete wiring. Write
+
+                                 th = TV(Wh0 , Wh1 ),         t0 = 1.
+
+For a fair starting bit the best success probability is (1 + th )/2. A correct certificate is a
+decision that may abstain but never gives a wrong answer.
+Theorem 1. For 1 ≤ R ≤ 4, t21 < 1/4 and
+                                                     j
+                                    t21+j ≤ 2−1−2 ,          j ≥ 0.                                (2)
+
+For every R ≥ 5 and every h, a certificate succeeds conditionally on 0 with probability at
+least 0.930 and conditionally on 1 with probability at least 0.944. At a fair prior the decoder
+that guesses on abstention succeeds with probability at least 0.9685.
+Proof of the upper bound. For one child observation write µ = (Wh0 + Wh1 )/2 and
+let z(y) denote the posterior mean of the sign (−1)G under equal priors. Thus the two
+conditional densities with respect to µ are 1 + z and 1 − z. Also Eµ z = 0 and Eµ |z| = th .
+Use µ3 as reference for the three child observations. Write a, b, c for their respective posterior
+means. If the upper bit is zero, B = C and A is independent. If it is one, the three bits
+have even parity. Expanding the densities and averaging over the allowable triples gives
+respectively
+                                      1 + bc,     1 + abc.
+The variation distance for one use is therefore exactly
+
+                                        2 Eµ3 |(1 − a)bc| = 2 th .                                 (3)
+                                        1                   1 2
+
+This square is the key. A measurement confined to one of the two reports cannot expose
+their relationship. For R independent uses, couple the two conditional laws optimally in
+each use. The probability of any mismatch gives
+
+                         th+1 ≤ FR (th ),        FR (x) = 1 − (1 − x2 /2)R .                       (4)
+
+Here is an integer check of the only finite inequality needed in (2). Start with u = 106 = L
+and perform the following replacement 21 times, rounding upward on the probability scale,
+
+                                          (2L2 − u2 )4
+                                                 $               %
+                                   u ← L−              .
+                                             16L7
+
+The resulting integer is below 250,000. Induction gives th ≤ u/L at each step because F4 is
+increasing and dominates FR for R ≤ 4. Thereafter th+1 ≤ 2t2h proves (2). The check script
+gives the complete short integer iteration.
+
+28 December 2026   /   Working proofs                                                                3
+
+[[page 4]]
+DISTINCTIONS       /   49B                                              The reconstruction threshold
+
+Certificates from incomplete triples
+Let uh , vh be certification probabilities conditional on a zero and a one respectively, starting
+at (1, 1). At each use apply two rules.
+
+• If B, C are certified and unequal, report 1, even if A is unknown.
+• If B, C are certified and equal and A is certified to be 1, report 0.
+
+Use any certificate from the R trials. No contradictions are possible. In fact these rules
+exhaust what the support of the evidence implies. Given a fixed parent, subtrees of the
+children are independent conditional on their bits. Each uncertified child permits either
+bit. A triple permits a zero precisely when equal reports are possible. A triple that permits
+equality rules out one precisely when both reports are forced equal and the control is forced
+to one. The allowed sets for the R uses intersect at the parent. Because the true bit remains
+possible in every set, a singleton intersection requires a singleton in at least one. Induction
+proves the claim.
+Under zero, half of the control bits enable certification, and the equal reports are both zero
+or both one with equal probability. Under one, opposite reports require the control to be
+one but do not require its certification. Hence
+                                                               R
+                               uh+1 = 1 − 1 − vh (u2h + vh2 )/4    ,
+                                                                                                (5)
+                               vh+1 = 1 − (1 − uh vh /2)R .
+
+At R = 5 substituting (0.930, 0.944) produces more than (0.9311, 0.9444) componentwise.
+The map is increasing in both arguments and in R. This proves the lower bound by induction
+and completes Theorem 1. □
+The upper bound permits guesses, arbitrary computation and access to all the terminal data.
+The lower bound uses local logical implications and sometimes declines to guess. The most
+informative incomplete event turns out to be decisive. Requiring three certified children in
+both cases instead gives the scalar recursion p′ = 1 − (1 − p3 /2)R . We return to this stricter
+rule in the paper on the cost of the next experiment.
+
+3. From certificates to discovery
+Now hide every internal wire. Each full survey gives a list of N named bits. The following
+statements identify the hierarchy up to reordering the copies of a switch, swapping the two
+equivalent reports of a triple and renaming unobserved sites. There is no requirement to
+name a physically unobservable difference.
+Theorem 2. If R ≥ 5, a learner can recover the entire hierarchy with probability at least
+1 − δ from O(log(N/δ)) independent surveys. It need not be told R, d or m. The same
+algorithm works for unbounded depth. At fixed confidence the logarithmic order is necessary
+in the worst case for exact recovery.
+Proof. For a bit X put sX = (−1)X . First suppose the current list of bits is directly
+readable. The following are population tests.
+
+28 December 2026   /   Working proofs                                                             4
+
+[[page 5]]
+DISTINCTIONS       /   49B                                               The reconstruction threshold
+
+1. Distinct bits have zero pair moment E[sX sY ] except within a report pair B, C, where the
+   moment is 1/2. Conditional on the upper bits, each report has zero mean and different
+   triples are independent. Within a triple the control is independent of either single report.
+   Every upper bit is fair.
+2. For each detected pair the moment E[sB sC sX ] is 1/2 on its control and zero on every
+   other site outside the pair. Indeed B ⊕ C = AG and averaging (−1)A(1+G) over the two
+   independent fair bits gives 1/2.
+3. For distinct triples i, j, their four-report moment is
+
+                                E[sBi sCi sBj sCj ] = Pr(Gi = Gj = 0).                           (6)
+
+   Given the upper bits, averaging the two controls gives this identity. A common parent
+   gives 1/2. Distinct parents give at most 3/8, by step 1 at the next layer and fairness.
+   Thus a fixed positive separation identifies the common-parent classes.
+
+If there are no detected pairs, stop. The remaining bits are the independent starting bits.
+Otherwise the class sizes reveal R. Compute the certificates of the newly identified parents
+on each survey by (5), using the two logical rules above, and repeat.
+
+Missing observations depend on their value
+It is unsafe to treat the certified values as a uniform sample. Conditional on current bit X,
+its certification probability is pX = uh or vh at height h. Instead form the observable
+
+                                                        X certified,
+                                         (
+                                             sX /pX ,
+                                  LX =
+                                             0,         otherwise.
+
+At height zero use the observed sign. Conditional on the entire current list, the descendant
+experiments for distinct positions are independent, even when those positions share a parent
+above. Thus E[LX | X] = sX and products on distinct positions give unbiased estimates of
+every moment required. Each product is bounded by 0.93−4 .
+Use thresholds 1/4, 1/4, 7/16 in the three tests. Simultaneous errors strictly below 1/16
+suffice. For T surveys and a product bounded in magnitude by b, the probability of a
+deviation at least ϵ is at most 2 exp(−T ϵ2 /(2b2 )). Apply this to the true hierarchy and its
+certificates. Across levels there are fewer than 8N 4 products even if one lists all ordered
+tuples of sizes one through four, since each new layer has at most a third as many sites.
+A union bound gives the claim. On the good event the learner exactly follows these true
+computations by induction. Reusing data at multiple levels incurs no further selection bias.
+For necessity take depth one, a single switch with many triples, and independently unknown
+pairing of the two lists of reports. Even disclosing the controls and both lists leaves l!
+matchings on l triples. They have distinct laws by step 1. A survey returns at most 3l
+bits. With a uniform prior a deterministic T -survey method can succeed on average with
+probability at most 23lT /l!, since each transcript can correctly name just one matching and
+its probability under that matching is at most one. Average over random seeds and use
+log(l!) = Θ(l log l). The same argument works for fixed R by using many switches with that
+many triples and permuting the entire second list. □
+
+28 December 2026   /   Working proofs                                                              5
+
+[[page 6]]
+DISTINCTIONS       /   49B                                                  The reconstruction threshold
+
+There is a direct implementation with O(T N 2 ) arithmetic work by testing all pairs, then
+just the controls of each detected pair and all pairs of detected triples. Keep the old list of
+estimates until the next has been produced. One can cap the number of accepted pairs at
+half the number of sites and reject inconsistent partitions. Samples, arithmetic and internal
+storage are different resources.
+
+4. Sharp order of discovery below the threshold
+It is conceivable that the deepest bit is unreadable while the wiring that created it remains
+easy to learn by averaging. We can price that averaging. Write
+
+                              Jh = Eµh zh2 ,      µh = (Wh0 + Wh1 )/2
+
+for the mean squared posterior sign of a single fair bit after h expansions. By conditioning
+and Cauchy–Schwarz,
+
+                             t2h ≤ Jh ≤ th ,       E[zh | g] = (−1)g Jh .                           (7)
+
+Theorem 3. Fix R ≥ 2. For m ≥ 2, d ≥ 1 and exact wiring recovery at confidence 3/4, the
+minimum number of complete surveys, up to constants depending only on R, is
+                                                                  
+                                                log m(3R)d−1−h
+                                    
+
+                                ΘR  max                          .                                (8)
+                                        0≤h<d          Jh4
+
+The upper estimate allows unrestricted computation. In particular for 2 ≤ R ≤ 4 and fixed
+m ≥ 2 the cost is exp(ΘR (2d )). Despite the rapidly increasing cost, every finite depth is
+identifiable. At R = 1 the grouping test is absent and the lower proof for (8) would not
+apply.
+
+The upper bound
+Given a reconstructed subtree of height h, we can compute zh and Jh from (1), even if that
+calls for summing over a large finite space. The estimator zh /Jh is conditionally unbiased
+by (7) and bounded in magnitude by 1/Jh . Its second moment conditional on either state is
+at most 2/Jh since the corresponding law has density bounded by two. A product on k ≤ 4
+distinct coordinates then has second moment at most (2/Jh )k by conditional independence.
+A group of CJh−4 independent surveys suffices to estimate any one required moment within
+1/32 with failure probability below 1/8, by the variance bound and a large absolute C. Use
+the median of the estimates on independent groups. A union bound over which half of the
+groups fail gives error at most 2l (1/8)l/2 on l groups.
+At this level there are M = m(3R)d−1−h switches shared by the 3RM current coordinates.
+Take l a sufficiently large constant times log(3RM ). We can make the probability of any
+error here less than (3RM )−2 , summable to less than 1/4 over the geometrically spaced
+sizes. Reuse the surveys as in Theorem 2. This proves the upper estimate. The first pass
+uses only directly observed values and reveals R.
+
+28 December 2026   /   Working proofs                                                                 6
+
+[[page 7]]
+DISTINCTIONS       /    49B                                                      The reconstruction threshold
+
+Why four powers occur
+For a lower bound fix the height h and reveal all lower subtrees, the upper structure, the
+controls and all the current report pairings. Hide which of M switches owns one of its
+R triples. Apply an arbitrary permutation to these M triples while leaving at least one
+reference triple per switch. There are M ! identifiable groupings by (6).
+Condition on the random bits one level above those M switches if that level exists. These
+bits are additional independent side information about the permutation in the sense that
+their law does not depend on it. Given them, the M switches are partitioned into independent
+clusters of at most three. Each switch is still marginally fair. At the root take independent
+singleton clusters.
+Compare one survey to an auxiliary law keeping the correct marginal of each isolated triple
+but drawing triples independently. This reference is independent of the permutation. We
+will bound conditional divergence from it by CR M Jh4 . The apparent difficulty is that some
+events can have zero probability. A bounded density estimate relative to the isolated
+triples avoids division by these zeros.
+For one isolated triple use (3)’s notation. Its posterior sign for its fair parent is
+
+                                                    (1 − a)bc
+                                             q=                 ,
+                                                  2 + (1 + a)bc
+
+setting it to zero off the support. Its absolute value is at most |bc|, because the denominator
+is at least 1 − a. Under the isolated law ν the mean is zero and the second moment is at
+most 2Jh2 , since the density relative to µ3h is at most two.
+Inside one cluster there are at most 3R triples. Relative to their independent isolated laws,
+their joint density is
+                                    f = E (1 + Si qi ),
+                                           Y
+
+                                                    i
+
+where Si is the hidden sign of the owner of triple i. This expectation uses the conditional
+switch law in that cluster. Singleton terms vanish by conditional fairness. Distinct subset
+products of the qi are orthogonal under the independent reference because the qi are centered.
+All coefficients have magnitude at most one. Thus
+                                                   l
+                                                          !
+                       ⊗l     ⊗l                         l
+             D(f ν ∥ν ) ≤ E(f − 1) ≤                       (2Jh2 )j ≤ CR Jh4 ,      l ≤ 3R,
+                                                   X
+                                             2
+
+                                                   j=2
+                                                         j
+
+in nats. The first bound uses log t ≤ t − 1. Sum over independent clusters conditional
+on the upper bits, then average. Those bits are included under the same marginal in the
+auxiliary experiment. Repeating this comparison across independent surveys proves the
+claimed divergence bound per survey.
+For a uniform permutation the average divergence to a common reference bounds the
+mutual information from above. Correct decoding with error at most 1/4 requires at least
+log(M !) − h(1/4) − 14 log(M ! − 1) nats, with h binary entropy in nats. This follows by
+recording whether a mistake occurred and indexing the remaining possibilities on a mistake.
+
+28 December 2026   /        Working proofs                                                                 7
+
+[[page 8]]
+DISTINCTIONS       /   49B                                            The reconstruction threshold
+
+The bound is at least a positive constant times M log M even at M = 2. Divide by the
+information per survey and maximize over heights. □
+For the growth claim, (3) also gives th+1 ≥ t2h /2 since the reader may use just one triple.
+               h
+Thus th ≥ 21−2 , and the upper side of (8) is at most exp(OR (2d )) for fixed m. Equation
+(2) supplies the reverse growth through the last grouping test. Since N = m(3R)d , the
+lower-regime price is exponential in a positive power of N .
+
+5. What is being learned recursively?
+At the surface the question is which reading helps predict another. At the first reduction
+the question is which comparisons share a condition under which they work. At the second
+it is which of those conditions can be inferred from one another. At every stage one needs
+to know when a missing certificate is itself evidence. Once the current partition is recovered,
+the same procedure suffices to pose the next inference problem.
+Two points prevent a circular interpretation. First, there are no probes of internal nodes in
+training. Even the high-order estimates are functions of terminal measurements. Second,
+success at identifying a layer has a physical consequence. For each fresh machine, the
+learner can choose where to examine an unresolved relationship instead of probing all report
+locations. The companion paper When is another level worth learning? calculates the bill.
+The ability to discover arbitrarily many levels by itself is silent about whether it pays to do
+so.
+
+6. Robustness and verification
+If each exposed observation is independently erased with probability e, and the erasure
+is marked, initialize (5) at (1 − e, 1 − e). For R ≥ 5 every e ≤ 0.056 stays in the same
+invariant rectangle. Equations (5) and the inverse-probability proof remain valid with this
+initialization. At R ≤ 4 erasing observations can only hurt. Unmarked bit flips are different.
+With any positive flip rate below one half, finite boundary observations have full support
+under both hypotheses, so no nontrivial zero-error certificate is possible. This says nothing
+by itself about approximate discrimination under that noise.
+The checks verify one-use identities on asymmetric finite channels, the 21-step bound
+using integers, the invariant rectangle and exact small posterior cases. A separate packed
+simulation hides the partitions and recovers successive lists on finite draws. Numerical
+reconstruction at a particular training length illustrates the mechanism. The concentration
+constants in §3 are deliberately conservative.
+
+7. Scope
+This model is a form of reconstruction from the boundary of a tree with dependent siblings.
+The ordinary independent-child picture would be misleading here. Each child individually
+has the same law under either parent value. The evidence lies in their joint response. The
+exact threshold is a property of (1), the independent uses and the observation model. It is
+not a proposed biological constant.
+
+28 December 2026   /   Working proofs                                                           8
+
+[[page 9]]
+DISTINCTIONS       /   49B                                               The reconstruction threshold
+
+A shallow flat program with sufficient resources could implement exactly the same map
+from observations to estimates. The theorem establishes repeated statistical structure and
+repeated opportunities to learn. It does not identify the internal software or demonstrate
+that evolution must build this generator. Its stronger negative implication is that the entire
+macroscopic pattern can be present and identifiable in principle while the time needed to
+discover it grows far faster than the apparatus.
+
+8. A shorter survey by searching for contradictions
+There is a more sample-efficient implementation of the grouping step in §3 at these finite
+sizes. Retain the same pair and control tests. For each proposed pair of triples, compare the
+partial certificates that each supplies for its own parent. A single simultaneous certification
+with opposite values rules out a common parent forever. Merge triples with no witness of a
+difference, rejecting inconsistent partitions. In a sequential implementation compare a new
+triple with one representative of each existing class. For a proof we bound errors over every
+pair whether examined or not.
+Proposition. Let s be the number of current coordinates in one nonterminal pass, and p a
+lower bound on both child certification probabilities. At T surveys a sufficient contribution
+to a union bound on reconstruction failure is
+                        !                                    !
+                       s −T p4 /32               6      s/3
+                         e         + (s/3)2 e−T p /32 +     (1 − p6 /16)T .                      (9)
+                       2                                 2
+
+Proof. Use the one-sided bounded-average bound for the pair and triple moments in §3.
+Once the pairs are correct the candidate controls are the s/3 unmatched positions. All
+required tests can again be listed on the true structure before examining observations. For
+different parents, the probability of disagreement is at least 1/4 by their pair moments.
+Their controls both turn on with probability 1/4 independent of the parents. Conditional
+on all six child values, all six certificates are present with probability at least p6 . This event
+with differing parents witnesses a contradiction. The same parent cannot produce one. Sum
+the failure probabilities of all tests. □
+
+An anonymous reconstruction
+The packed simulation uses one hidden root, three expansions, five uses and 3,375 randomly
+named contacts. Nothing in the observation array tells the learner how many levels to try.
+It recovers the sequence of list sizes 3375, 225, 15, 1 from 6,144 complete machine surveys
+using the moment procedure. It certifies the last bit on 5,820 surveys without error. This
+root count uses the practice examples and serves as a consistency check.
+We tried the contradiction procedure on the first 768 surveys. It recovered the identical
+wiring and certified 723 roots. At this shorter budget the original moment procedure
+rejected an inconsistent grouping. The short experiment was chosen during analysis. Its
+mathematical guarantee can be checked independently. Sum (9) over s = 3375, 225, 15 with
+p = 1, 0.93, 0.93 respectively. The result is below 0.00169. The remaining list has one bit
+and needs no tests. This bound is for the prescribed shorter procedure on a fresh draw,
+without selecting the most successful length.
+
+28 December 2026   /   Working proofs                                                              9
+
+[[page 10]]
+DISTINCTIONS       /   49B                                             The reconstruction threshold
+
+Does the learned structure buy anything?
+We then froze the recovered structure. On each of 1,024 fresh independently generated
+machines with the same wiring, the learner had to prepare for every possible coordinate
+request. Only paid surface probes were available. We ran the acquisition procedure from
+When is another level worth learning? at three truncations. The callback checks that no
+raw position is used twice. A separate scorer compares all 3,375 inferred answers with the
+true word.
+                   Levels used   Observed probes per machine   Predicted mean
+                   None                             3,375.00         3,375.00
+                   One                              2,468.06         2,467.97
+                   Two                              2,414.07         2,414.06
+                   Three                            2,410.67         2,410.69
+
+All outputs were correct at each truncation. The meaningful comparison for recursion is the
+incremental saving from the second and third passes. The first pass is responsible for most
+of the gain.
+If all practice surveys are extra work, recovering the structure with the shorter procedure
+costs 768 · 3375 = 2, 592, 000 probes. With correct wiring, the full strategy saves about
+964.31 per later machine over full reading. Expected probe expenditure then breaks even
+after about 2,688 later machines. The 1,024-machine validation is shorter than this. The
+longer survey would require about 21,504 later machines. These are projections relative to
+full reading. They do not include internal computation, a failure penalty, or the possibility
+of a cheaper learner. When full surveys were already required to do ordinary work, the
+opportunity cost of learning from them is different.
+
+28 December 2026   /   Working proofs                                                          10

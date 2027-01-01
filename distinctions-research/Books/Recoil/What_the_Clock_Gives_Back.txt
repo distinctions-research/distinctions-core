@@ -1,0 +1,1892 @@
+[[page 1]]
+DISTINCTIONS        /   GRAVITY                                                                      SYNTHESIS
+
+DISTINCTIONS        /   AUTONOMOUS OBSERVERS AND GRAVITY
+
+What the Clock Gives Back
+A clock sets a control and runs a process. The process pushes back. Does it matter
+whether the clock lets go of the kick before it undoes the setting?
+
+                                                                                           Undo setting
+                                                            Release kick
+                                                                                             ΔT = snP
+
+     Set control                  Run pulse
+     a = n, p = 0                 p = −sC
+
+                                                                                           Release kick
+                                                            Undo setting
+                                                                                          ΔT = sn(P + C)
+
+                                                               Two readings of the same internal clock
+
+Exact one-coordinate experiment in §2. The load C can have either sign. A memory test sees it linearly. An energy
+receiver sees its square.
+
+A small experiment with a large consequence
+One control per place can test the energy and all three momentum constraints. A second,
+closed experiment needs no clearing at all. It returns the fields to their starting point and
+retains their force in one oscillator. The energy needed for repeated service grows quadratically
+unless the force cancels.
+
+The sharp qualification
+Within a specified class of derivatives, a machine that keeps passing the test on sufficiently
+varied states must obey the Einstein equations. Expand that list by one scalar Hessian and
+the same experiment admits a family of modified gravitational laws. We derive the family in
+a stated class.
+
+  The decisive issue is which forces reach the control. We specify this coupling, derive what
+  it implies, and build a working counterexample to the stronger claim that the expense of
+  persistent memory forces this coupling.
+
+Research draft · 29 December 2026 · Analytic results with three technical appendices and replayable tests. No
+claim of priority or formal verification.
+
+What the Clock Gives Back /       Working paper                                        29 December 2026        1
+
+[[page 2]]
+DISTINCTIONS    /   GRAVITY                                                 01   THE QUESTION
+
+What has to be explained?
+A machine might survive by copying a bit into a protected corner. The rest of its world could
+move in any fashion. Our question is harder. Suppose that the readings it must preserve
+are made by the very apparatus that advances its description of the world. Can maintaining
+them restrict the dynamics?
+
+Three statements worth separating
+Information. An m-bit endpoint can only preserve so many independent alternatives from
+its own past. Section 4 gives exact accounting even when later operations use feedback. The
+alternatives are defined by what the apparatus could physically have done from the very same
+state.
+
+Mechanics. A control coupled to a Hamiltonian takes a conjugate impulse. Returning its
+setting can transfer this impulse to the clock. Discarding it first removes the transfer. This
+gives a specific physical source of alternatives. The mechanism can be implemented with an
+internal phase variable. It requires a supply of prepared degrees of freedom.
+
+Gravity. In §§10–21 the control advances a spatially covariant field system. The generator is
+unknown. Its dependence on the applied control is part of the hypothesis. The field equations
+follow from the vanishing and continued vanishing of the impulse, plus regularity and coverage.
+Sections 22–27 let an apparatus parameter vary locally and identify the additional interactions
+that survive.
+
+The fastest route through the argument
+Read §§2, 10–16 and 21 for the field implication. Sections 38–41 give the closed ex-
+periment. Sections 45–47 give a finite quantum detector. Sections 28–30 test whether it
+applies to an actual powered switch. Sections 31–33 give the quantum version, including a
+machine with clock readings and arbitrary consistent internal motion. Sections 43–44 identify
+the remaining assumptions.
+
+  The field result concerns a class of smooth laws. No passage from an arbitrary set of
+  interactions to a continuum of this kind is presumed to have been proved.
+
+What the Clock Gives Back /   Working paper                              29 December 2026    2
+
+[[page 3]]
+DISTINCTIONS       /   GRAVITY                                                     02    THE EXACT EXPERIMENT
+
+A clock, one setting, and a kick
+Use dimensionless canonical pairs (T, P ) and (a, p). A setting a is held while a process runs.
+The conjugate momentum p measures how hard that process has pushed against the setting.
+Start with a = p = 0.
+
+Write
+Run the Hamiltonian p n(P ) for one unit of integrated coupling. It adds n(P ) to a and pn′ (P )
+to T . Nothing happens to T on this first pass. Take n(P ) = eP for definiteness.
+
+Use
+Run aC(P ) for integrated coupling s, where C = P 2 /2 + b and b is a signed load. Hamilton’s
+equations give exactly
+                                      T 7−→ T + snP,            p 7−→ −sC.
+
+Clear
+One operation sets p to zero and sends its old value away. Another applies the inverse write.
+After both operations the latch is blank in either order. Their two clock advances are
+
+                                ∆Tearly = snP,           ∆Tlate = snP + sn′ C.
+
+Early and late refer to the release of the kick. The late reading includes the reaction of the
+setting mechanism. With n′ 6= 0 the two agree precisely at C = 0. At P = 1, b = −1/2 the
+clock advances by se even though the load vanishes.
+
+  Here the absolute level of C has become observable. Adding a constant to C adds a
+  force on a because the Hamiltonian contains aC. This is a physical interaction and an
+  important premise of the reconstruction.
+
+The toy load illustrates readout only. There is no criterion here selecting P 2 /2 + b. The field argument leaves the
+corresponding function unknown.
+
+What the Clock Gives Back /       Working paper                                           29 December 2026         3
+
+[[page 4]]
+DISTINCTIONS                   /   GRAVITY                                                              03    AN ENERGY TEST
+
+Two ways to detect the same failure
+Give each released momentum a free receiver whose stored kinetic energy is p2 /(2M ), M > 0,
+in the same calibrated units. Its initial momentum is zero. The control can now be tested
+without reading the clock.
+
+                                                             s2 C 2   (∆Tlate − ∆Tearly )2
+                                                 Eout =             =                      .
+                                                              2M           2M (n′ )2
+
+                                                                                                    Clock difference
+                         1.0
+                                           Energy released
+    Normalized signal
+
+                         0.5
+
+                         0.0
+
+                        −0.5
+
+                        −1.0
+
+                                    −1.0               −0.5                0.0                0.5            1.0
+                                                        Local load in units of the pulse impulse
+
+In units with s = n′ = M = 1. The signed discrepancy changes direction as the force reverses. Either direction
+charges the receiver.
+
+A useful limit on the argument
+If all exported energy is unavailable for later use and the remaining stores are bounded below,
+a finite reserve cannot support a persistent nonzero rate of such transfers. A machine can
+instead collect the momentum and use it to power its next operation. A driven machine can
+keep paying the bill. A setting insensitive to P can take the kick without its clock showing
+any difference.
+
+  The energetic route tests a specified, unrecovered output. Neither a universal cost per bit
+  nor an assertion about equilibrium thermodynamics is used.
+
+For a finite experiment one can keep all the receivers inside the world. Section 8 specifies how their energies are
+paid. A prepared blank is a further resource even when its energy is zero.
+
+What the Clock Gives Back /                    Working paper                                          29 December 2026     4
+
+[[page 5]]
+DISTINCTIONS      /   GRAVITY                                                             04   INFORMATION
+
+One endpoint pays for every alternative
+Let Xj be the available machine state at its j-th return to service. Keep all memories, tags,
+batteries and any previously coupled environment that can feed back. Unused independent
+cells can be fresh inputs. Write Y for one final output. We require a Markov chain
+
+                                   X0 −→ X1 −→ · · · −→ Xm −→ Y.
+
+This permits different transitions at every return. The index counts events. We use natural
+logarithms. All information quantities in the identity below are finite.
+
+Theorem 1. The following accounting is exact.
+                           X
+                                 I(Xj+1 : Y | Xj ) = I(Xm : Y ) − I(X0 : Y ).
+                           j<m
+
+At precursor x, partition the successor into two alternatives with conditional probabilities
+p, q, possibly leaving other alternatives. Let dj (x) be the total variation distance between the
+two conditional final laws of Y . Then
+                              X   2pq
+                                  E     dj (Xj ) ≤ I(Xm : Y ).
+                                                2
+
+                             j<m
+                                    p+q
+
+Take zero when a branch is absent. The alternatives must be properties of the successor, or
+a split carried by a transition flag with no extra effect on the future given that successor.
+
+Proof. Expand I(Xj , Xj+1 : Y ) in both orders. The Markov property removes one conditional
+term. Sum. Conditional on x, retain the two labels and condition on being in their union. The
+binary information is the weighted divergence of the two output laws from their mixture. Their
+distances to that mixture are qd/(p+q) and pd/(p+q). Pinsker’s inequality and multiplication
+by p + q give the bound. For a flag use I(Xj+1 , flag : Y | Xj ) = I(Xj+1 : Y | Xj ).                         □
+A state space of 2b possible outputs gives I(Xm : Y ) ≤ b log 2. A real coordinate known with infinite precision
+need not have finite capacity.
+
+What the Clock Gives Back /      Working paper                                        29 December 2026        5
+
+[[page 6]]
+DISTINCTIONS                           /   GRAVITY                                                                     05   SHARPNESS
+
+How many distinctions fit?
+With two equally likely orders at a precursor, a final distance d requires at least
+
+                                                              j(d) = 1 − h2 (1 + d)/2
+
+bits of conditional information. Here h2 (t) = −t log2 t − (1 − t) log2 (1 − t), with 0 log 0 = 0.
+
+Proof. The best binary guess has error (1 − d)/2. The posterior entropy is the average
+binary entropy of the conditional error, bounded above by the entropy of the average error
+by concavity. A binary symmetric readout attains equality.                                                                           □
+                              1.0
+    Minimum bits per return
+
+                              0.8
+                                                                  Exact binary bound
+                              0.6
+
+                              0.4
+
+                              0.2                                                                         Quadratic bound
+
+                              0.0
+                                 0.0            0.2                   0.4                   0.6                 0.8            1.0
+                                                        Final distinguishability of each pair of alternatives
+
+The quadratic curve is d2 /(2 log 2). With d = 0.1 over one million fair returns, even a different best decoder for
+each return needs a common endpoint of at least 7,226 bits, rounded up.
+
+The scope of sharpness
+The bound is sharp as information. Independent branch bits carried through independent
+binary symmetric channels to a collection of output bits achieve the sum. Minimum physical
+register size with a prescribed error need not attain the information bound at finite length.
+
+  A decoder may know the return number and the precursor for the conditional test. Even
+  this extra side information cannot defeat the sum. Storing a different unlimited transcript
+  for every decoder would change the problem.
+
+What the Clock Gives Back /                           Working paper                                              29 December 2026    6
+
+[[page 7]]
+DISTINCTIONS       /   GRAVITY                                                       06   THE PHYSICAL PREMISE
+
+What do we mean by a persistent clock?
+Let F be a bounded reading on a working patch. Write F0 (x), F1 (x) for its values on the two
+successor branches. The test concerns the ability to recover a distinction made at that return.
+Require
+                                  dj (x) ≥ γ |F0 (x) − F1 (x)|,            γ > 0.
+
+One sufficient implementation is a decoder of range 1/γ whose conditional means reproduce
+the two readings. An absolute error δ in the means replaces the difference by (|F0 −F1 |−2δ)+ .
+Only the final output is common to all tests.
+
+A finite experiment
+Suppose the alternatives have weights at least ϵ, and a region is visited at least f m times in
+expectation with separation at least D. Since 2pq/(p + q) ≥ ϵ,
+
+                                  ϵf mγ 2 D2 ≤ Cm ,          Cm ≥ I(Xm : Y ).
+
+For an output of b bits take Cm = b log 2. A fixed separation on a positively occupied region
+cannot persist at sublinear capacity. No assumption was made that the machine fails to
+observe the order.
+
+Passing to a local law
+For a family of pulse strengths s → 0, suppose the difference is sk L(x) + o(sk ) uniformly on
+the tested neighborhoods. If every neighborhood of a proposed nonzero continuous L has
+uniformly positive limiting occupation and branch weights, then
+
+                                        Cm = o(ms2k )        =⇒       L=0
+
+for fixed positive gain. This follows by choosing a neighborhood with |L| bounded below.
+Alternatively take arbitrarily long trials at each fixed s first, with occupied support and gain
+allowed to depend on s.
+An evolving universe may leave the tested region. Access to one preparation, or a finite interval of accurate ticking,
+does not imply this occupation hypothesis. A collection of fresh independent endpoints must be counted together.
+
+What the Clock Gives Back /       Working paper                                            29 December 2026         7
+
+[[page 8]]
+DISTINCTIONS    /   GRAVITY                                      07   THE COMPRESSED RECORD
+
+A clock that only remembers its birth
+Correcting the effect of a long sequence of interactions may require very little information
+about their order. Here is the smallest example.
+
+One bit of history is enough
+Let a sign x be flipped with probability one half at every return. Flip a second sign r on
+exactly the same returns. Initially r = 1. Then xr = x0 forever. The original sign can be
+recovered exactly. There are exponentially many possible histories and only one extra bit.
+For a given precursor the two successors are (x, r) and (−x, −r). After one further fair return
+their laws coincide. The instantaneous x fails the service test, and xr passes it. The test
+selects the protected observable. It does not forbid the code.
+
+An arbitrary reversible displacement
+Replace the flip by a move R along a free orbit. Keeping the number K of moves through m
+trials requires at most m + 1 labels. The original input is exactly R−K xm . For fair trials a
+                      √
+central window of O( m) possible counts carries any fixed target success probability below
+one. One may keep the count modulo a modulus larger than this window and unwrap at
+readout.
+
+What changed since the last experiment
+Previously we compared a residual displacement with an identity operation after a prescribed
+compensation. The current information argument works with the actual successors. Corre-
+lated choices, internal error correction and imperfect marks are permitted. It asks for service
+at many possible starting returns. This extra demand matters.
+
+  An observer may be an excellent archive and a poor instrument for recording new events.
+  It is the second capacity that the reconstruction needs.
+
+What the Clock Gives Back /   Working paper                              29 December 2026    8
+
+[[page 9]]
+DISTINCTIONS      /   GRAVITY                                                  08    AUTONOMOUS OPERATION
+
+What actually runs the sequence?
+A finite sequence of the gates above has a time-independent Hamiltonian realization. Intro-
+duce an internal rotor (θ, I) and use, on a positive branch,
+                                                 X                  X
+                                Hall = ω|I| +          bj (θ)Gj +       dℓ (θ)Eℓ .
+                                                   j                ℓ
+                                                                                                      R
+Place smooth windows with disjoint gate supports inside the rotor cycle. Normalize                        bj dθ/ω
+to the required signed coupling. The gate Gj acts on the other coordinates. The angle obeys
+θ̇ = ω, so the indicated gate is exact. I takes the reaction. Read only at specified internal
+crossings.
+
+Where a reset goes
+For a fresh pair (b, r) = (0, 0), use the linear canonical map
+
+                                     (a, p, b, r) 7−→ (a + b, r, a, p − r).
+
+The output brackets are two canonical pairs with zero cross brackets. The live latch retains
+a and releases p. A final swap into a second blank clears any residual setting. Such maps
+can be generated by quadratic pulses. For instance for the first map rotate the two pairs to
+(b, r, a, p) by a swap and add the second position to the first by a canonical shear, subtracting
+the first momentum from the second.
+
+Energy at the crossings
+Switch on the receiver term Eℓ = rℓ2 /(2Mℓ ) after its last use and leave it on through the final
+reading. Only its position then drifts. With other windows off, the rotor pays exactly the
+net increase of stored energies between crossings. This implements the pulse dynamics in a
+suspended system, with the logical generators switched off between uses.
+Use one revolution with an indexed finite supply of blanks and gates, or a repeated cycle fed by a tape. Smooth
+windows can return to their initial values outside the tested arc. A large enough initial action is needed for the
+positive branch. Finite tests do not establish perpetual operation.
+
+What the Clock Gives Back /      Working paper                                          29 December 2026        9
+
+[[page 10]]
+DISTINCTIONS      /   GRAVITY                                                        09   A CLOSED ACCOUNT
+
+Can the machine supply its own uncertainty?
+Two nonoverlapping clearing windows may be routed by a bit in a fresh cell. For a classical
+Hamiltonian version choose one of two disjoint position regions of a canonical selector. Use
+smooth switching functions equal to zero or one on neighborhoods of those regions. The
+selector stays in its region and experiences no force on the plateaus. Feed initial cells with
+the desired distribution. Nothing outside the system issues timed commands during the run.
+
+What is still being supplied
+With full access to the cells and sinks this is reversible. Routing from m independent fair
+initial cells consumes access to an entropy resource of m bits. The information theorem
+charges any part available in the final readout. If one conditions on the entire deterministic
+initial tape, there are no alternative successors. For the stochastic description expose each
+independent cell only when first used. One can also implement the sequence as a time-
+homogeneous stochastic graph with competing outgoing transitions. That version takes the
+transition law as primitive. The mechanical appendix gives a driven example with explicit
+reservoirs.
+
+An alternative that needs no random order
+Suppose one tracks the kinetic energy in §8, the receivers never discharge during the test, and
+only the rotor can pay. For any sequence of returned kicks,
+                                            X p2j
+                                                     ≤ ωIinitial .
+                                            j<m
+                                                2M j
+
+For pj = −sL(xj ) + O(s2 ), Mj ≤ M∗ , positive occupation and an available budget o(ms2 )
+force L = 0 by the argument of §6. A changing bank of other stores enters the right side by
+its deliverable energy. No final decoding criterion occurs here.
+
+  One route uses finite information and service at every return. The other uses a positive
+  unrecovered energy output and limited supply. Neither follows just from the existence of
+  an observer.
+The pulse model is classical. A latch with both canonical variables exactly sharp has no quantum realization. The
+dimension and error costs of a quantum approximation are additional questions.
+
+What the Clock Gives Back /      Working paper                                        29 December 2026        10
+
+[[page 11]]
+DISTINCTIONS       /   GRAVITY                                                               10    FIELD MODEL
+
+What the apparatus can couple to
+Work locally on a smooth three-dimensional patch. Use canonical configurations and conju-
+gate densities
+                         (hij , π ij ),   (ϕ, Π),       (χA , ΠA ),     A = 0, 1, 2, 3.
+
+Here h is a positive spatial metric. T = χ0 is a clock channel and y a = χa , a = 1, 2, 3, are
+marker readings with independent gradients. The extra scalar ϕ is optional. Put
+      √
+µ=        det h,   P = π/µ,        p = Π/µ,    uA = ΠA /µ,            q = dϕ,    rA = dχA ,       tA = |rA |2 /2.
+
+We reuse p for the scalar momentum. The latch momentum density will be l. Use X =
+Ric(h) − 12 R(h)h, an invertible encoding of three-dimensional curvature, and B = ∇2 ϕ.
+
+An unknown normal energy
+             R
+Write H[N ] = N H d3 x, where
+                            "                                                   #
+                                                               X
+                                                               3
+                              H = µ C(h, P, X, ϕ, p, q) +             E(uA , tA ) .
+                                                               A=0
+
+No spatial derivatives of momenta, curvature derivatives, preferred tensors or higher jets enter.
+C is smooth and regular in the momenta, with nonsingular joint Hessian in (P, p). Sections
+22–27 allow B as well. Take smooth independent identical markers with
+
+            E(0, 0) = 0,     Eu (0, t) = 0,    Euu , Et > 0,          E(u, 0) → ∞       (u → +∞).
+
+We assume spatial covariance. Spacetime covariance is to be tested. The spatial displacement
+density is fixed by the canonical action of relabeling,
+                         Z                                          X
+                 D[w] = wi Di d3 x,       Di = µ(−2∇j P j i + pqi +   uA rAi ).
+                                                                                    A
+
+                                 P
+Integrate π : Lw h + ΠLw ϕ +        ΠA Lw χA by parts. Tests are local with boundary buffers or compact support.
+The densities have not yet been set to zero.
+
+What the Clock Gives Back /       Working paper                                         29 December 2026       11
+
+[[page 12]]
+DISTINCTIONS      /   GRAVITY                                                11   ONE PIECE OF HARDWARE
+
+One scalar setting per place
+Use dimensionless readings and momentum units. Write Ry for the matrix whose rows are
+dy a . Choose the following fixed, spatially covariant wiring throughout the patch.
+
+                                Y
+                                3
+                       η(y) =         (1 + (y a )2 ),   n = eu0 η(y),     w = Ry−1 y.
+                                a=1
+
+Here w is the unique vector giving marker changes y under displacement. Neither n nor w
+depends on the function C or on derivatives of E.
+
+The two gates
+Give the control a field a and momentum density l, initially zero. For all logical data z define
+                              Z                     Z
+                                        3
+           U = unit flow of     l n(z) d x,  K = a [H(z) + wi (z)Di (z)] d3 x.
+
+Apply U . Run K for integrated strength s. Release l and apply U −1 in either order. Clear
+the final setting in both cases. This is the same protocol as §2. It couples to a local advance
+and a spatial displacement. Both are charged to the same control.
+
+A point that changes the proof
+Inside K the vector w is a function of the fields. Its variation produces terms proportional to
+Di . We keep these terms. During the pulse a is fixed at its initial written value. Returning
+the setting with the recoil still present accounts for the variation of n to first order.
+
+  The apparatus has access to the entire normal generator, including the clock, the three
+  markers and the geometric sector. This is the main coupling assumption. A sensor that
+  only feels its own internal current need not enforce total energy balance.
+
+Exact statements require regular local Hamiltonian flows, twice differentiable for the quadratic remainders.
+Matching first variations alone gives only the slopes with o(s) remainders. Flow existence for arbitrary field
+equations is not asserted.
+
+What the Clock Gives Back /     Working paper                                       29 December 2026       12
+
+[[page 13]]
+DISTINCTIONS    /   GRAVITY                                                            12   THE READOUT
+
+The clock measures a constraint exactly
+Denote the common state just after the pulse by (z∗ , a, l∗ ). With Cw = H + wi Di ,
+                              Z s
+                   l∗ (x) = −     Cw (zλ , x) dλ = −sCw (z, x) + O(s2 ).
+                                     0
+
+There is no factor of a on the right because the derivative is with respect to a. During a
+write or its inverse, h, y, Π0 , l and hence n remain constant. Only T among the four marker
+configurations is displaced by unwriting.
+
+Theorem 2. Compare T at the same final marker address Y . In this model the late-minus-
+early difference is exactly
+
+                                         n(z∗ , x∗ )
+                              ∆TY = −                l∗ (x∗ ),   x∗ = y∗−1 (Y ).
+                                         µ(z∗ , x∗ )
+
+Proof. The inverse write changes T by −l ∂Π0 n = −ln/µ. Both orders have the same y∗ ,
+regardless of the changes in the marker momenta. Early release sets l = 0 first. The final
+swap of the latch acts on neither reading.                                                              □
+
+Hence the measured slope at the initial point x = y −1 (Y ) is
+
+                                              ∆TY
+                                d(y) = lim        = n (H + w · D)/µ.
+                                          s→0  s
+                                                                                       R 2
+In a field receiver of positive mass density M , the emitted kinetic energy is           l∗ /(2M ) d3 x. It
+            R
+is exactly µ2∗ (∆Ty∗ )2 /(2M n2∗ ) d3 x.
+
+  Either order gives the same released momentum. Recovery of the timing difference and
+  payment of the energy use the very same physical quantity. The identity concerns this
+  receiver, with no claim about all possible reset costs.
+
+What the Clock Gives Back /    Working paper                                       29 December 2026     13
+
+[[page 14]]
+DISTINCTIONS    /   GRAVITY                                                     13    FOUR MEASUREMENTS
+
+Where the four constraints come from
+The world law is invariant under constant marker offsets. The apparatus is deliberately
+sensitive to the values on its dials. At the comparison point vary the three marker zero
+settings across preparations, by constant translations throughout a neighborhood, keeping the
+momenta, central fields and all derivative data fixed. Require availability of y = 0, e1 , e2 , e3
+there. The same fixed machine then has four different directions of motion.
+
+Recovering the charges
+Put b(y) = d(y)/n(y). Since Ry does not change,
+
+                                               D X
+                                                    3
+                              H
+                                = b(0),          =     [b(ea ) − b(0)] dy a .
+                              µ                µ   a=1
+
+If each normalized discrepancy is bounded by δ, the errors relative to zero are at most δ
+       P
+and 2δ a |dy a |h , respectively. Ill-conditioned marker coordinates make precise comparisons
+expensive.
+
+Two independent sufficient reasons for zero
+First, apply §6 with F = TY restricted to a working interval, k = 1, positively occupied tests,
+and Cm = o(ms2 ). Alternatively use §9 for released momenta on a patch, a bounded receiver
+mass density and an unrecovered energy budget o(ms2 ). Nonzero continuous load at a point
+gives a positive integrated squared load in a neighborhood. Either argument gives
+
+                                          H = 0,       Di = 0.
+
+These conclusions apply only where the corresponding support and scaling conditions hold.
+The four offsets can occur in distinct runs. Count the resources of each run.
+
+  The four settings test a scalar and a vector. They use no guessed gravitational response.
+  They do require physical access to offset preparations with otherwise unchanged local
+  data. Arbitrary relabeling of a chart cannot change a physical dial.
+
+What the Clock Gives Back /    Working paper                                         29 December 2026   14
+
+[[page 15]]
+DISTINCTIONS       /   GRAVITY                                                      14   SUSTAINED OPERATION
+
+The machine has to work again
+Assume the tested family is preserved to first order under the actual returns for arbitrarily
+small s. In particular the four charge equations hold on it and remain true to first order. At
+a zero-charge input the derivative on logical data is the ordinary advance H[n] + D[nw] with
+the smearing functions frozen at that input. Every variation of a control coefficient multiplies
+a vanishing charge.
+
+The bracket before imposing any condition
+Antisymmetrizing two normal advances gives for arbitrary test functions
+                                      Z
+                     {H[N ], H[M ]} = µ(N ∂i M − M ∂i N )J i d3 x.
+
+                   P            ♯
+Here J = JC +          A Eu Et rA . The sharp raises an index with h. JC is independent of marker
+settings and affine in ∇P . Section 17 derives this without assuming any algebra for normal
+advances.
+
+Only one lapse is actually run
+Preservation of H = 0 can be tested against any N . The spatial relabeling contribution
+vanishes by covariance. Integrating once by parts gives
+
+                                            n div J + 2J · dn = 0.
+
+Divide by n and compare the four offsets. J, div J, du0 are identical, whereas d log η changes
+from zero to dy a . Hence J · dy a = 0 for each a, and
+
+                                       J =0       on the tested family.
+
+The test functions N just integrate a pointwise equation. No actuator for arbitrary lapse profiles has been assumed.
+Other hardware works if both the displacement differences and the log-gain gradient differences span their respec-
+tive three-dimensional spaces. A constant gain fails the latter test.
+
+What the Clock Gives Back /      Working paper                                           29 December 2026        15
+
+[[page 16]]
+DISTINCTIONS    /   GRAVITY                                                         15   LOCAL COVERAGE
+
+Which initial states have to exist?
+The difficult step is upgrading a statement on the working family to one about the law,
+including unseen variations. We give the exact local richness condition used below. It can fail
+in a single trajectory.
+
+Templates on the strict interior
+At a point choose central fields and their required spatial jets with C < 0. Keep their
+geometric compatibility identities. Set T constant in space on the patch. Take independent
+                                            P
+marker gradients ra and momenta ua with a E(ua , ta ) < −C. At the point choose first
+derivatives of P so that
+                                                         X
+                                       2 div P = pq +         u a ra .
+                                                          a
+
+Every such choice is possible at a point. The divergence map on these derivatives is onto.
+Continue the central fields and marker configurations smoothly. Nearby, solve the displayed
+equation for the three ua using Ry . Then solve
+                                                 X
+                              E(u0 , 0) = −C −       E(ua , ta ),        u0 > 0.
+                                                 a
+
+Monotonicity gives a smooth solution after shrinking the patch. The resulting initial data
+obey both vanishing charges exactly. The extra scalar Hessian in §22 causes no change to this
+construction.
+
+The assumption
+Require access to the tests of §§13–14 on a dense set of these templates, including variations
+of the first derivatives of P with the given divergence. Equation J = 0 then extends by
+continuity. For §40 require access to its tests instead. The templates are needed for each
+central jet in an open branch. Equal weak marker settings can be compared there and any
+activated channel can be taken to rest within the energy margin.
+
+  Solving the constraints shows algebraic compatibility of the tests. It does not show that
+  the machine visits the templates. For the dynamical implication, the hypotheses of §§13–
+  14 must reach them. We do not assume that a spatially constant clock remains spatially
+  constant during operation.
+
+What the Clock Gives Back /     Working paper                                      29 December 2026   16
+
+[[page 17]]
+DISTINCTIONS    /   GRAVITY                                          16   RIGIDITY OF THE CURRENT
+
+From a working surface to a law
+Fix the central data including every derivative entering JC except ∇P . Write d = −2 div P +
+pq, identifying vectors and covectors in an orthonormal frame. With all three rods at rest,
+r0 = 0, one has d = 0. Thus JC = 0 for every ∇P with d = 0. Affineness and surjectivity
+imply JC = Ld for some linear map L.
+
+One active rod
+Activate one weak marker with settings u, t > 0 and gradient r. At fixed central data except
+∇P , compensate so that d = −ur. Then
+
+                                        (Eu Et I − uL)r = 0.
+
+At the same u, t vary the direction of r arbitrarily while the other markers stay independent.
+It follows that L = (Eu Et /u)I. Let u, t go to zero. All central tuples therefore give the very
+same
+                                     c2 = Euu (0, 0)Et (0, 0) > 0.
+
+Using the same test for all allowed settings, with either sign of u, gives Eu Et = c2 u on the
+covered range. The clock has the identical function E.
+
+An identity away from the constraint surface
+The result JC = c2 d holds at arbitrary ∇P . Restoring arbitrary marker data in their covered
+range gives
+                              {H[N ], H[M ]} = c2 D[(N dM − M dN )♯ ].
+
+This is an identity on the open region of jets just tested. Its functional derivatives may be
+taken there. We divide the normal generator by c below.
+
+  We never required the commutator of two advances to equal a displacement. The hypoth-
+  esis that all clocks contribute to one normal generator is distinct and remains necessary.
+
+What the Clock Gives Back /    Working paper                                29 December 2026   17
+
+[[page 18]]
+DISTINCTIONS    /   GRAVITY                                                    17   DIFFERENTIATION
+
+Calculating the current
+Here is the derivative calculation used in §§14–16 and later. In normal coordinates use the
+Legendre transform per unit volume
+
+                         L = 2P : Z + pv − C,          2Z = CP ,   v = Cp .
+
+For symmetric matrices define (A#D)ij = ϵiac ϵjbd Aab Dcd and cof Z = Z#Z/2. Write JX =
+LX , A = LB , setting A = 0 when B is absent. Define
+
+                B(m, ∇Z)ij = ϵiac ϵjbd m(a ∇b) Zcd ,   m · BZ∗ JX = JX : B(m, ∇Z).
+
+Under δh = 2M Z, δϕ = M v, keep only derivatives of M . With m = dM, S = ∇2 M these
+parts are
+
+      δX = Z#S + 2B(m, ∇Z),           δB = vS + 2m       (∇v − Zq) + (m · q)Z,       δq = vm.
+
+The first formula follows by varying Ricci, or by expanding the two epsilon symbols. The sec-
+ond uses δΓkij = mi Zj k +mj Zi k −mk Zij in the retained terms. Here     denotes symmetrization
+with weight one half.
+
+Antisymmetrize and integrate once
+At fixed momenta CX = −JX , CB = −A, Cq = −Lq . Contract the variations in H[N ] and
+subtract the opposite order. Hessian terms integrate to a divergence, with cross gradients
+canceling by symmetry. This gives
+
+                              JC = div(JX #Z + vA) − 2BZ∗ JX
+                                   − 2A(∇v − Zq) − (A : Z)q − vLq .
+
+Only one spatial derivative hits a momentum-dependent coefficient. Each reference con-
+tributes Et Eu r♯ by the same first-gradient calculation.
+
+What the Clock Gives Back /   Working paper                                   29 December 2026   18
+
+[[page 19]]
+DISTINCTIONS    /   GRAVITY                                                   18   HESSIAN TEST
+
+What the field bracket demands
+Use δM F = {F, H[M ]}. For M = 0 at the point and N = 1 nearby, §16 on configurations
+gives
+                              [δM , δ1 ]h = 2S,   [δM , δ1 ]ϕ = m · q.
+
+It follows that δM Z = S, δM v = m · q. In particular take m = 0. Then δM X = Z#S, δM B =
+vS. The conjugate equations give
+
+                               δM LZ = JX #S,       δM Lv = A : S.
+
+Indeed LZ = 2P, Lv = p. The curvature symbol on a metric perturbation M U is U #S/2,
+self-adjoint by symmetry of the triple contraction. The scalar Hessian contributes A : S after
+two integrations by parts. Connection variations have at most one derivative of M .
+
+First restrict to A = 0
+Use Y = X − cof Z as independent variable instead of X. Denote differentiation in Z at fixed
+Y by DZ . Write W = LZ , with the derivative in this definition taken before substitution.
+Thus
+                              DZ W [S] = JX #S,       DZ Lv [S] = 0.
+
+Commuting derivatives of the first equation shows that K = DZ JX obeys K(U )#S =
+K(S)#U .
+
+A six-dimensional lemma
+Set S = I. Since I#U = (tr U )I − U is invertible as a map in U , K(I) determines K.
+Diagonalize K(I) with entries bi . Each symmetric off-diagonal unit eij is an eigenvector of
+K with complementary eigenvalue bk . The nonzero products e12 #e13 and their permutations
+force all three equal. Thus K = λI6 .
+
+What the Clock Gives Back /   Working paper                              29 December 2026    19
+
+[[page 20]]
+DISTINCTIONS    /   GRAVITY                                                     19   INTEGRABILITY
+
+Why curvature and motion share a coefficient
+A scalar Jacobian in six variables is independent of those variables by commuting mixed
+partials. Integrate §18 at fixed Y , temporarily leaving v, ϕ, q implicit.
+
+                          JX = λZ + b,        W = λ cof Z + b#Z + w0 .
+
+    b
+For L(Z, Y ) = L(Z, Y + cof Z) the Z derivative is W + JX #Z. Hence
+
+                              b = 3λ det Z + 2b : cof Z + w0 : Z + d.
+                              L
+
+Compare the Y derivative with JX . Cubic and quadratic coefficients imply λY = bY = 0 since
+cofactors span the symmetric matrices. Linear and constant terms give w0 = λY + w, d =
+b : Y + W0 . The second identity of §18 removes v dependence from λ, b, w. Substituting back
+gives
+                      L = λX : Z + b : (X + cof Z) + w : Z + W0 (v, ϕ, q).
+
+Use a gradient with zero Hessian
+For m 6= 0, S = 0, δM Z = 0. Integrating by parts in the curvature variation gives δM LZ =
+2B(m, ∇JX ). Differentiate W = λX + b#Z + w. The terms with ∇Z cancel and leave
+
+                    v(λq [m]X + bq [m]#Z + wq [m]) = 2B(m, dλ ⊗ Z + ∇b).
+
+The right side does not depend on v. Vary v, then X, Z, to eliminate all three q derivatives.
+The remaining equation is
+                                    (m    q)#(λϕ Z + bϕ ) = 0.
+
+Vary Z, m, q to conclude λϕ = bϕ = 0. Isotropy gives b = βI constant and w = w(ϕ)I.
+Without the extra scalar the coefficients were isotropic constants already.
+
+What the Clock Gives Back /   Working paper                                  29 December 2026   20
+
+[[page 21]]
+DISTINCTIONS       /    GRAVITY                                                  20    FROM SLICES TO A WORLD
+
+What the normal generator becomes
+                                                                                                   R
+With the volume and lapse restored, λX : Z is a total time derivative of −λ                            µR(h)/2 up
+to spatial boundary terms. The term w(ϕ) tr Z similarly leaves −w′ v in W0 . Both follow by
+varying the indicated spatial integrals of curvature and of w. Denote the remaining scalar
+function by W .
+
+                       β tr(X + cof Z) = α [R(h) + Z : Z − (tr Z)2 ],              α = −β/2.
+
+The regular Legendre map requires α 6= 0. The positive sign for shear energy selects α > 0.
+
+Boost invariance of the scalar
+The current identity in §16 requires JC = − div LZ + Lv q. The gravitational term satisfies it
+directly by §17. The remainder gives vWq + Wv q = 0. Spatial isotropy and this infinitesimal
+boost equation imply local dependence on ϕ, X = (v 2 − |q|2 )/2 on regular branches. The
+marker equation Eu Et = u gives the same result by Legendre transformation. Timelike sheets
+can differ.
+
+The covariant action
+For lapse N > 0 and shift ξ, set
+
+              g = −N 2 dt2 + hij ( dxi + ξ i dt)( dxj + ξ j dt),         Z = (∂t h − Lξ h)/(2N ).
+
+Then v = (∂t ϕ − ξ · q)/N . The Gauss–Codazzi identity combines the curvature and kinetic
+terms into R(g) up to a divergence. Since both constraints hold, their equations as well as
+the evolution agree with variation of
+                                   Z
+                              S = [α(R(g) − 2Λ) + Lm ] dVg .
+
+The physical machine can follow just one choice of lapse and shift. The enlarged description follows from the identi-
+ty in §16. Moving a scalar constant into Λ is conventional. No independent response scale has yet been determined.
+
+What the Clock Gives Back /       Working paper                                          29 December 2026         21
+
+[[page 22]]
+DISTINCTIONS    /   GRAVITY                                                21   MAIN THEOREM
+
+What has actually been derived?
+Theorem 3. Take the canonical model of §10 without B, the one fixed control of §11, and
+a regular local branch. Suppose either resource test in §13 applies at the four marker offsets,
+the resulting zero-charge conditions persist under service, and the local templates of §15 are
+covered. Then in units c = 1 its field equations on that branch are
+
+                                                      1
+                                      Gµν + Λgµν =      Tµν .
+                                                     2α
+              √
+Here Tµν = −2( −g)−1 δSm /δg µν contains the clock and all three markers. The equation
+follows by inverse metric variation of §20. The derivation occupies §§12–20.
+
+Exact finite consistency check
+Conversely use a smooth constrained development, or assume unique constraint propagation
+with no incoming violations. Even for a finite pulse, the setting a is constant during use. The
+normal and spatial brackets preserve both constraints. Any variations of the field-dependent
+w multiply D and vanish there. Thus l = 0 throughout and the two clearing orders agree
+exactly on the logical system. A common new setting residual a − n(z∗ ) can remain. Clearing
+it costs a fresh resource.
+
+What the converse does not say
+Agreement removes the specific disturbance tested here. Evolution can still erase other record-
+s. There is no proof of infinite usable memory, repeated cosmological visits, or self-assembly
+of the controller. The field theorem uses actual persistent data or a stated budget. The finite
+check establishes compatibility of the local test.
+
+  α = 1/(16πG) for positive G. The relative coefficient of curvature and shear and the
+  inclusion of the marker stress are forced in this class. Neither the numerical value of G
+  nor the vacuum load follows from the clearing experiment.
+
+What the Clock Gives Back /   Working paper                             29 December 2026    22
+
+[[page 23]]
+DISTINCTIONS    /   GRAVITY                                       22   RELAXING THE DERIVATIVE LIMIT
+
+What if the price is a field?
+An apparatus parameter can change between entire machines. An adjustable component
+inside one world has its own dynamics. The difference is consequential.
+
+Theorem 4. Retain the assumptions leading to the bracket in §16. Permit B = ∇2 ϕ under
+a separability condition on the Legendre transform on an open regular branch,
+
+                              L = L0 (h, Z, X, ϕ, v, q) + F (h, ϕ, v, q, B).
+
+There is no direct mixing of B with Z or X. There can be mixing with scalar velocity. We
+impose no linearity in B. Locally on regular scalar orbits the complete answer up to boundary
+terms is
+                                f (ϕ)R(g) + G(ϕ, X )□g ϕ + W (ϕ, X )
+
+per spacetime volume plus the four markers. Here X = −∂µ ϕ ∂ µ ϕ/2. The functions must sat-
+isfy the regularity and coverage hypotheses. The converse concerns the bracket and vanishing
+recoil on constrained solutions. It does not assert access to every solution.
+
+Two useful special cases
+If F is independent of v, its B coefficient must equal −2f ′ (ϕ)I in an orthonormal frame, and
+the G term can be absorbed into W . If F is absent then f is constant and §21 returns. Thus
+the spatial divergence one might be tempted to discard carries real information.
+
+  These interactions are familiar from scalar-tensor gravity and kinetic gravity braiding.
+  The result here is a reconstruction within a particular class of local responses. Allowing
+  mixed B, Z, X dependence is a larger problem.
+
+What the Clock Gives Back /    Working paper                                   29 December 2026   23
+
+[[page 24]]
+DISTINCTIONS     /   GRAVITY                                               23    SECOND DERIVATIVES
+
+Why the added Hessian enters linearly
+The first equation for W = LZ in §18 is unchanged because neither JX nor W sees B. The
+integration in §19 applies to L0 until the scalar equation. That equation becomes
+
+                              DZ (L0v )[S] = (A − vAv ) : S,    A = FB .
+
+At fixed Y the left side is λv (X + 2 cof Z) : S + 2bv : (Z#S) + wv : S. The right side sees
+neither X nor Z, so λv = bv = 0 and wv = A − vAv .
+
+The connection supplies the missing test
+At M = S = 0, varying B with respect to h contributes −Aij q k ∇i δhjk + 12 Aij q k ∇k δhij .
+Integration gives
+                        v(λq [m]X + bq [m]#Z + wq [m]) + (m · q)wv
+                         = 2B(m, dλ ⊗ Z + ∇b) + 2(Am)          q − (m · q)A.
+The coefficients of X, then of Z at varying v, give λq = bq = 0 and λϕ = 0. Consequently
+b = β(ϕ)I. Only A can still depend on B.
+
+Injectivity
+If 2(U m)     q − (m · q)U = 0 for all m and q 6= 0, first take m ⊥ q. Then U m = 0, so U is
+a multiple of qq ⊤ . Taking m = q kills that multiple. Subtract the identities at any two B’s.
+Thus A is independent of B, extending by continuity to q = 0. Absorb the scalar integration
+constant into L0 .
+
+What the Clock Gives Back /    Working paper                                    29 December 2026   24
+
+[[page 25]]
+DISTINCTIONS      /   GRAVITY                                                           24   THE COEFFICIENTS
+
+The remaining functional equations
+Write f = −β/2. One particular solution for the two tensor coefficients is
+
+                                         A∗ = β ′ I,       w∗ = β ′ vI.
+
+Indeed I#(m           q) = (m · q)I − m         q. With the scalar remainder −2f ′′ |q|2 , these terms
+produce
+                              f [R(h) + |Z|2 − (tr Z)2 ] − 2f ′ v tr Z − 2∆h f.
+
+This is f R(g) modulo a spacetime divergence. Against an arbitrary lapse the spatial Laplacian
+must be retained.
+
+Subtract it and solve the homogeneous equations
+For the remaining A, w use isotropy. With t = |q|2 /2, Q = qq ⊤ , write
+
+                                     A = aI + bQ,           w = cI + dQ.
+
+The letters a, b, c, d now denote scalar functions of (ϕ, v, t). Compare coefficients of I, Q, m q
+in §23 and use wv = A − vAv . This gives
+
+                 a = vd,     b = vdt + dv ,     cv = −v 2 dv ,    ct = −d + vdv ,       b v = dt .
+
+For instance vct + cv = −a, while vdt + dv = b. The last displayed relation follows from
+dv = b − vbv . Identities initially obtained at v 6= 0, q 6= 0 extend wherever the coefficients are
+smooth.
+
+The characteristic
+In particular dvv +vdvt = 0. Hence dv is constant along ∂v +v∂t , whose invariant is v 2 /2−t = X .
+Choose G(ϕ, X ) locally so GX = dv . This is the free function that was absent at first derivative
+order.
+The Hessian symbol and the first-gradient test constrain all tensor coefficients. The scalar remainder still has to
+obey the full current identity.
+
+What the Clock Gives Back /      Working paper                                         29 December 2026         25
+
+[[page 26]]
+DISTINCTIONS     /   GRAVITY                                                    25      RECONSTRUCTION
+
+Recovering a spacetime interaction
+Choose a local primitive J with Jv = G, Jt = −d. It exists since Gt = −dv , viewing G as a
+function of v, t through X . Put D∗ = G + vJt . Then (D∗ )v = Jt because Gv + vGt = 0. The
+solution of §24 reads
+
+                     c = J − vG,       d = −Jt ,      a = −vJt ,        b = −(D∗ )t .
+
+The first formula follows by matching both derivatives, choosing the free ϕ-dependent additive
+term of J.
+
+A direct integration
+Use nµ now for the unit normal to a slice, K = tr Z and an = d log N for its acceleration. In
+this notation
+
+             □g ϕ = −n(v) − Kv + tr B + an · q,         n(t) = q · ∇v + van · q − Z : Q.
+
+Multiply the first equation by G and replace −Gn(v) by −n(J) + vJϕ + Jt n(t). Integration
+gives KJ for the first term. In Jt q · ∇v substitute
+
+                                   q · ∇D∗ − 2t(D∗ )ϕ − (D∗ )t Q : B.
+
+Integrating q · ∇D∗ against the lapse gives −D∗ (tr B + an · q). All acceleration terms cancel.
+The result per normal volume is
+
+                          w : Z + A : B + K0 ,        K0 = vJϕ − 2t(D∗ )ϕ .
+
+Thus precisely the tensors reconstructed from the pulse reappear in G□g ϕ. To establish full
+closure we check the current next.
+
+What the Clock Gives Back /    Working paper                                    29 December 2026    26
+
+[[page 27]]
+DISTINCTIONS     /   GRAVITY                                                 26    DIRECT VERIFICATION
+
+Checking the full constraint identity
+Put R = JC + div LZ − Lv q using §17. This expression is linear in L at fixed velocities and
+spatial jets. The f R piece of §24 has R = 0. In detail, writing β = −2f , its curvature terms
+contribute 2β ′ [(tr Z)q − Zq] after cancellation of ∇Z. Terms from β ′ (v tr Z + tr B) cancel that
+vector and leave 2vβ ′′ q, canceled by β ′′ |q|2 .
+
+The extra interaction
+Use §25 and put vA + w = h1 I + k1 Q. The ∇v and Z coefficients vanish by wv = A − vAv and
+the metric gradient equation. In the Bq, q tr B, q(Q : B) coefficients we need respectively
+
+                     (h1 )t + k1 = 2vb,        k1 = vat + av ,    (k1 )t = vbt + bv .
+
+Substitute h1 = va + c, k1 = vb + d and use §24. The remaining equation is
+
+                                   v(K0 )t + (K0 )v = ∂ϕ (h1 + 2tk1 ).
+
+It follows by differentiating K0 and using (D∗ )v = Jt , (D∗ )t = −b. This proves the identity
+for the reconstructed interaction. Subtracting it leaves vWt + Wv = 0, precisely the scalar
+equation of §20.
+
+A useful restriction
+If F is independent of velocity, a = vd is independent of v. With d = a(t, ϕ)/v, the charac-
+teristic equation gives 2a − v 2 at = 0 on an open velocity interval, forcing a = d = b = 0. Thus
+GX = 0, and G(ϕ)□g ϕ integrates into the ordinary scalar sector. This proves Theorem 4. □
+
+What the Clock Gives Back /    Working paper                                      29 December 2026   27
+
+[[page 28]]
+DISTINCTIONS      /   GRAVITY                                                   27   PHYSICAL IMPLICATION
+
+A local change of price has a signature
+The previous study counted extra records Wrec in a small geodesic causal diamond of duration
+ℓ. A pending handoff and a second port claim cost equal units. In four dimensions the leading
+mean for that particular service was
+
+                                             67   ℓ2
+                                    Wrec =      −     R(g) + O(ℓ4 ).
+                                             70 11025
+This coefficient is an input from that study. The present derivation did not need it.
+
+What if this is a stored energy?
+In a static product calibration let ϕ set the local energy per receipt, with ρ units per proper
+volume. Suppose the entire change of the intrinsic curvature coefficient in the same normal
+energy is carried by ρϕWrec . Comparing terms at zero velocities and constant ϕ then gives
+
+                                             f ′ (ϕ) = ρℓ2 /11025.
+
+Theorem 3 is incompatible with a nonzero local slope of this kind. In the velocity-independent
+Hessian class of Theorem 4, the same calibration forces the following terms in the normal
+Lagrangian,
+                             f (R(h) + |Z|2 − (tr Z)2 ) − 2f ′ v tr Z − 2∆h f.
+
+Varying f R(g) contributes f Gµν +(gµν □g −∇µ ∇ν )f on the geometric side. It also contributes
+f ′ R(g) to the scalar equation. A spatially adjustable coupling must have reciprocal effects.
+
+  These are tests of a proposed transfer of energy. A measured maintenance power, or a
+  locally varying price label with no energy attached, supplies no such derivative. The flat
+  part of the invoice also contributes a potentially large scalar potential. It has not been
+  canceled.
+
+If velocity-dependent Hessian terms are allowed, independent G interactions can obscure the isolated mixing mea-
+surement away from zero gradients.
+
+What the Clock Gives Back /     Working paper                                        29 December 2026        28
+
+[[page 29]]
+DISTINCTIONS    /   GRAVITY                             28    AN AUTONOMOUS COUNTEREXAMPLE
+
+A triangle that repairs its own readings
+Here is a system in which loads, records, order and a changing metric genuinely coexist. The
+mechanical appendix gives every rate, the stationary law, and a finite fuel version. Three
+stations have lengths
+
+               Dab = 1 − δg,     Dac = 3 + δz,   Dbc = 3 + δy,      0 < δ < 1/3,
+
+where g, y, z are signs. The triangle inequalities hold at all intermediate positions. The
+deadline for link ab is one. A failed handoff occupies one extra memory slot, C(g) = (1 − g)/2.
+In stable positions g = y, record signs r0 , r1 have energy
+
+                                  U = −J(gr0 + gzr1 ) + eC(g).
+
+A passive error channel and an active repair channel service the records. The extra channel
+runs only with a pending message. Their fluxes balance conditionally, and the appendix
+proves minimum repair power for the stated activity and damage constraint.
+
+Changing the order
+One internal gate flips y. Another multiplies z, r1 by a sign F (y). Geometry moves occur
+through a random intermediate state. Let σ be the intermediate y, h the intermediate g and
+c = ±1 the chemical track. The multiplicities of paths on that track have fractions
+
+                                      (1 + ach)(1 + ρhσ)/4.
+
+Use rational parameters and enough paths. At ρ = 0 the true order is independent of the
+intermediate load and track. The occupied-slot energy is paid at every stage. The machine
+is time homogeneous and transitions can reverse.
+
+  If F takes opposite signs at the two positions, at ρ = 0 one completed crossing can
+  destroy the distinction between opposite payloads with correspondingly flipped memory.
+  Constant F preserves the geometry at internal counts. Both cases use the same charge
+  rule.
+
+What the Clock Gives Back /   Working paper                              29 December 2026   29
+
+[[page 30]]
+DISTINCTIONS                                          /   GRAVITY                                                29    A MEASURED SEPARATION
+
+Identical bills, opposite responses
+With constant F , compare path biases a = +3/4 and a = −3/4 at ρ = 0. At zero price their
+laws of all stable-position records, fuel, heat, crossing directions and dwell times agree. Even
+the occupation fraction over all stages is the same. The difference lies in the intermediate
+correlation E[ch] = a over attempts. It would be visible to a sufficiently fast internal monitor.
+
+Release the price into a spring
+Use e = γx with energy Kx2 /2 + γx(C − 1/2) in place of the price term. Take a common
+stiffness K = βγ 2 /4, inverse temperature β, drive b > 0, and unloaded ratio 0 < r < 1 of
+transit time to well time. The stationary mean of g over all stages is
+
+                                                               (1 + η) tanh(βe/2)                u − ru2
+                                                      G(e) =                      ,        η=            ,       u = a tanh b.
+                                                               1 + η tanh2 (βe/2)                 1+r
+
+The mean spring force is −Kx + γG(γx)/2. Its slope at zero is Kη.
+                                             0.6
+       Net force slope / spring stiffness
+
+                                             0.4                                        Positive feedback
+
+                                             0.2
+
+                                             0.0
+
+                                            −0.2
+
+                                            −0.4                                        Restoring force
+
+                                            −0.6
+
+                                            −0.8
+                                                0.0              0.5           1.0                 1.5           2.0             2.5
+                                                                               Chemical drive in thermal units
+
+Here r = 0.06. Positive slope destabilizes the center. Negative slope restores it. The drive and the spring con-
+stants agree across the pair. The plotted curves are for the stationary force.
+
+What the Clock Gives Back /                                         Working paper                                       29 December 2026   30
+
+[[page 31]]
+DISTINCTIONS    /   GRAVITY                                             30     DYNAMICAL STABILITY
+
+The sign survives when the spring moves
+A static susceptibility need not determine stability in a driven system. The appendix estab-
+lishes two dynamical statements separately.
+
+A heavy coordinate
+Take mass m/ϵ2 and observe over bounded intervals of slow time. The leading averaged force
+in §29 has potential
+                                           1
+                       V (x) = 12 Kx2 −      log 1 + (1 + η) sinh2 (βγx/2) .
+                                          2β
+When η ≤ 0 the origin is the unique minimum. For positive x the dimensionless mean is at
+most tanh(βγx/2), strictly below its linear argument. For η > 0, G(e)/e strictly decreases
+on the positive axis from above the required slope to zero. There is exactly one positive
+equilibrium, its negative, and an unstable origin. The symmetric choice of preload matters.
+
+Many cells with one spring
+Alternatively average many independently jumping units at a common moving x, retaining
+their finite transition rates. The resulting deterministic equation includes memory of the
+lagging probabilities. At the same stiffness, for u < 0 the linearization is asymptotically
+stable for every positive mass. For u > 0, ru < 1 there is a real growing mode. The appendix
+gives a sign proof in the complex frequency plane. These conclusions concern the population
+limit.
+
+What this rules out
+The observed service cost, precise order erasure, and optimal repair in the specified class can
+coexist with either sign. A rule charging memory only by occupation and measured work on
+the latched states misses which path the force traverses.
+
+  The field theorem specifies how the control takes the whole generator’s reaction. The
+  triangle shows why that specification cannot simply be inferred from an unloaded repair
+  history. This counterexample does not satisfy the field theorem’s canonical hypotheses.
+
+What the Clock Gives Back /   Working paper                                  29 December 2026   31
+
+[[page 32]]
+DISTINCTIONS     /   GRAVITY                                                            31     QUANTUM RETURNS
+
+One can ask the question later
+Suppose the machine has a finite quantum memory M across a cut. Let Bj be successive
+classical alternatives with histories Hj = B<j . These need not be independent. Conditional
+output states ρh are the averages over later alternatives. The chain rule gives in nats
+            X           X
+                 E Hj           p(b|Hj )Drel (ρHj b kρHj ) = S(ρ∅ ) − ES(ρB1 ···Bm ) ≤ log dim M.
+             j          b
+
+Expand relative entropy and telescope. The same binary grouping argument as §4 gives the
+squared trace-distance bound. A different decoder may be chosen for each past question
+after the cut. No simultaneous measurement is required. Count preexisting correlated side
+information and any later route that bypasses M .
+
+When alternatives are channels
+The quantum appendix proves a second identity. Purify an initial machine by R0 . Keep
+every subsequent Stinespring environment Ej as a proof device, so Rj = R0 E<j . For the final
+machine A,
+                                    X
+                                         I(A : Ej | Rj ) = 2S(A) − I(A : R0 ).
+                                     j
+
+This follows by the chain rule and final purity.                   For a mixture of channels with state-
+independent weights pj , qj , the measured flag is independent of Rj . Data processing and
+a reference filter give
+                        X
+                                 pj qj Dj (τj )2 /cj ≤ S(A) − 21 I(A : R0 ),   τ j ≤ cj σj .
+                            j
+
+Here σj is the actual input, and Dj the final trace distance of the two continuations from a
+tested state τj , allowing a spectator.
+The second argument treats interference and arbitrary quantum memory by a dilation. A quantum instrument
+whose flag itself measures the input requires conditional information accounting.
+
+What the Clock Gives Back /         Working paper                                        29 December 2026   32
+
+[[page 33]]
+DISTINCTIONS    /   GRAVITY                                         32   A FINITE QUANTUM MACHINE
+
+Consistency still permits arbitrary motion
+Take a finite connected clock graph with a d-level register at each vertex. An oriented edge
+v → w transports the register by a unitary Ge . A hopping generator X and a diagonal phase
+generator Y are built from the graph,
+                     X                                                   X
+             X=λ          (Le − L†e ),   Le = |wihv| ⊗ Ge ,     Y =i         zv |vihv| ⊗ I.
+                      e                                                  v
+
+Take distinct nonzero absolute edge frequency gaps and one orientation per edge. Add five
+internal stages. One three-jump cycle applies esY , esX , I. Another, sharing the ready vertex,
+applies esX , esY , I. Every jump has a positive reverse rate and the inverse gate. These are
+fixed Lindblad jumps.
+
+The protected readings
+The appendix proves that, for small fixed positive λ and then small fixed positive s, the
+protected algebra is precisely
+                                    X
+                              F =        |vihv| ⊗ Fv ,   Fw = Ge Fv G†e ,
+                                     v
+
+with the same value across reset stages. To see the restriction, parallel transport around a
+loop must commute with the starting observable. Distinct frequency gaps separate the edge
+operators by a Vandermonde matrix. The appendix proves the rank persists at nonzero step
+size.
+
+A freedom that matters
+On a tree every choice of Ge allows the full root matrix algebra. More generally choose Ge =
+Ww Wv† . These devices are conjugate by a vertex-controlled unitary. The same stage currents
+and clock statistics permit any such sequence of conditional register states. A separately
+calibrated sensor can distinguish them.
+
+  A consistent history of an internal memory can have substantial motion. Consistency
+  alone leaves its transport law undetermined. This is the finite quantum counterpart of
+  the remaining freedom in a field generator.
+
+What the Clock Gives Back /    Working paper                                    29 December 2026   33
+
+[[page 34]]
+DISTINCTIONS    /   GRAVITY                                                       33   QUANTUM LIMIT
+
+Why an ideal blank is a singular limit
+For the one-coordinate experiment let the clock act on the line with [T, P ] = iℏ, independently
+of two canonical auxiliary modes. Use the swap and shear of §8. With initially centered
+relative momentum p − r, the excess receiver energy over a test with the use switched off is
+exactly
+                                         s2             s2 ℏ2 |hC ′ (P )i|2
+                              ∆Eout =       hC(P )2 i ≥                     .
+                                        2M               8M Var(T )
+The final receiver momentum is p − r − sC(P ). Expand the square and use the uncertainty
+inequality for T, C(P ) on states with the indicated moments and commutator domain.
+
+A clock with a finite spread
+Set C(P ) = P 2 /2 − P02 /2 and take Gaussian momentum with mean P0 6= 0 and variance v.
+Then
+                                         hC 2 i = P02 v + 3v 2 /4.
+
+It can be small, but no normal density on the line makes it zero because the zero set has
+measure zero. Squeezing a minimum-uncertainty packet in momentum loses clock localization.
+
+There is also a zero-use disturbance
+In the early protocol the residual momentum of the new mode enters the inverse write. Even
+at s = 0 coherences between P, P ′ are multiplied by the characteristic function of p − r at
+(n(P ) − n(P ′ ))/ℏ. The late protocol leaves them unchanged. The appendix gives the exact
+unitary calculation.
+
+  The classical equality of readings at zero load does not become an exact quantum channel
+  identity. A constrained Hilbert space, changed clock observable, correlated preparation or
+  finite tolerance would require a separate analysis. Swapping away the entire latch relaxes
+  a setting-precision requirement but still consumes a fresh mode.
+
+What the Clock Gives Back /    Working paper                                    29 December 2026   34
+
+[[page 35]]
+DISTINCTIONS      /    GRAVITY                                                   34   AN IMPORTANT REPAIR
+
+The old order test could reject gravity
+Consider an initially straight spacelike line in Minkowski space. Advance it along its future
+unit normal with a profile M (x) = b + ax > 0, a 6= 0. For pulse size s its embedding becomes
+
+                      T = (b + ax) sinh(as)/a,         X = ((b + ax) cosh(as) − b)/a.
+
+Differentiate in x to get the unit tangent, and in s to get M times the unit normal. A
+subsequent uniform advance adds s(cosh(as), sinh(as)). A uniform advance before the varying
+one instead adds (s, 0) to the displayed embedding.
+
+Compare at the same physical position
+Solving for x at X = y gives the difference
+
+                       TM,1 (y) − T1,M (y) = s(sech(as) − 1) = −a2 s3 /2 + O(s5 ).
+
+Thus two equal instructions can reach different times even in flat spacetime. At second order
+a spatial relabeling is enough. Demanding exact equality of every spatially aligned clock at
+fixed step would be too strong.
+
+Two ways around it
+The field appendix considers continuously controlled advances targeting the same final read-
+ings of all four markers, and proves the corresponding local commutation result on constrained
+solutions. It also states what an off-surface feedback controller would have to supply. The
+main experiment takes an easier route. Both histories perform exactly the same physical
+pulse before any uncertainty. They differ only in which clearing operation finishes first. On
+a constrained development the kick is zero, including at finite step.
+The flat example concerns embeddings. It does not assign finite material stress to the coordinate readings while
+assuming a vacuum spacetime. The correction concerns the fixed-step inference, leaving the infinitesimal commu-
+tator calculation intact.
+
+What the Clock Gives Back /      Working paper                                        29 December 2026       35
+
+[[page 36]]
+DISTINCTIONS    /   GRAVITY                                                   35   FINITE SERVICE
+
+Does the clock have enough time to run the test?
+There is a serious scale issue with §6. A monotone clock advancing at least v∗ s/2 per pulse
+can spend at most 1 + 2B/(v∗ s) successive readings inside an interval of width B. In one
+passage ms2 then goes to zero. A fixed positive information budget cannot be o(ms2 ) in this
+limit.
+
+A higher precision route on a single visit
+Suppose readings can be distinguished at a fixed fraction of a tick. Specifically, for the pair
+offered at each return let
+
+                              dj (x) ≥ γ min{1, |∆T |/s},     γ > 0.
+
+Let m = bs−1/2 c. Assume all branches move the state by at most Ks per step in the local
+norm controlling the discrepancy slope, and their conditional weights are uniformly positive.
+Start the machine at any tested point with nonzero slope. It remains within Kms → 0 of that
+point. Section 4 now forces I(Xm : Y ) to grow at least linearly in m. A common endpoint
+of O(log(1/s)) bits contradicts this requirement. Thus every offered starting point has zero
+slope.
+
+What this removes
+This variant needs neither mixing nor a stationary universe. The premise is demanding
+in a different way. A bounded register for a single reading rounded to order s needs only
+logarithmically many bits. Its presence does not prove the later availability of every earlier
+distinction, or a uniformly large contrast after noise. For a threshold test replace the displayed
+lower bound by a step at δs. Then one obtains a bound on the slope at scale δ.
+
+  Sections 38–41 will remove the past-reading service criterion altogether. They replace it
+  with the stability of an explicit resonant measurement.
+
+What the Clock Gives Back /   Working paper                               29 December 2026     36
+
+[[page 37]]
+DISTINCTIONS       /   GRAVITY                                                           36   AREA ACCOUNTING
+
+The same impulse appears in a fourth place
+Consider the symplectic area carried out of the live fields. Let dx denote spatial differentiation
+and δ variation of initial data. At the end of use in §11 the joint map z 7→ (z∗ , n, l∗ ) preserves
+the pulled-back symplectic form. For the early logical map Φ(z) = z∗ ,
+                                                         Z
+                                          ∗
+                                        Φ ω−ω =−             δn ∧ δl∗ d3 x.
+
+This identity is exact, before expanding in the pulse size. The physical realization of a
+prescribed early map can be changed, but its area deficit cannot.
+
+Spatial momentum check
+The simultaneous spatial displacement density is D + l dx a. Both gates are spatially invariant
+on the enlarged system. Its conservation gives
+
+                          Dearly − Din = −l∗ dx n,           Dlate − Dearly = l∗ dx n∗ .
+
+For the second equation the late unwrite leaves the setting n−n∗ , while early release produces
+no logical kick. Thus the pressure appearing in the time reading, stored kinetic energy and
+missing area is also a transfer of spatial momentum.
+
+How many modes?
+With a fixed initial apparatus and at most r independent canonical output pairs carrying
+input dependence, the rank of its pulled-back area is at most 2r. For a differentiable family
+the same bound holds for the coefficient of s in the deficit, by closedness of the finite rank
+condition on every finite span of tangent vectors.
+The main latch construction already has one pair per site and can carry substantial area. A fixed number of effective
+output pairs is a substantive additional restriction. A returned display can look blank while its environment carries
+the entire deficit.
+
+What the Clock Gives Back /       Working paper                                          29 December 2026         37
+
+[[page 38]]
+DISTINCTIONS       /   GRAVITY                                                       37    A PHYSICAL AREA TEST
+
+Two clock offsets suffice for a rank test
+For this variant multiply the load Cw inside K by k(T ) = 1 + T > 0. This leaves the first-
+order inference unchanged up to a known factor. The extra dx log k in §14 cancels between rod
+offsets. Use two constant clock translations with k1 6= k2 . Neither n nor Cw sees a constant
+clock shift.
+
+Use actual variations
+Suppose the preparation family admits tangent lifts A(f ) with δn = f , and B(g) with δn =
+0, δT = g, for local test functions. Use the same translated lifts at both clock offsets. Other
+data can change. By §36 the leading area coefficient evaluated on A(f /ki ), B(g) is
+                               Z
+
+                                  f δB(g) Cw + Cw g/ki d3 x.
+
+Subtract the two measurements. All changes of the unknown load drop out, leaving a multi-
+plication kernel (1/k1 − 1/k2 )Cw .
+
+A finite rank bound
+Choose m disjoint bumps inside a region where this coefficient has one strict sign. The
+difference matrix is diagonal of rank m. Each alternating form vanishes on B × B. Its full
+rank is at least twice the rank of its mixed block, by restricting to an invertible minor. Thus
+fixed initial equipment with ri effective output pairs at the two settings needs
+
+                                                  m ≤ r 1 + r2 .
+
+Unbounded resolution and fixed effective rank force Cw = 0. No spatial gauge tangents are
+counted as independent physical variations here.
+If the entire output apparatus is independent of the input at zero use and its derivatives in live data are O(s), its
+area is O(s2 ). The leading form vanishes. In that case even a global clock translation B(1) with δCw = 0 suffices.
+The actual shear drain of §8 can copy the setting at zero use and evade this calibration.
+
+What the Clock Gives Back /       Working paper                                           29 December 2026        38
+
+[[page 39]]
+DISTINCTIONS      /   GRAVITY                                                 38   THE CLOSED EXPERIMENT
+
+Can we dispense with the waste stream?
+Let the fields go out and come back once per turn. Couple a sensor that keeps the
+integrated force even when the fields return exactly.
+
+Use the same n, w, Cw as §11. Define two functionals of the logical fields z,
+                    Z                    Z
+              G = nCw d x,  3
+                                    Qb = ψ(y) exp[−|y − b|2 /(2σ 2 )] Cw d3 x.
+
+A smooth taper ψ has compact support inside a marker chart and is positive on the working
+region. Give G a marker-based cutoff equal to one on a larger working neighborhood if needed.
+The Gaussian has a fixed positive width in reading space. This is a collective coupling over a
+patch. No instantaneous implementation by strictly local matter has been shown.
+
+One rotor and one oscillator
+Use a rotor (θ, I), oscillator (a, l) of mass M > 0, and
+
+                                          l
+                        A = a cos θ −       sin θ,         L = l cos θ + M ωa sin θ.
+                                         Mω
+Take the autonomous Hamiltonian
+
+                                          l2   M ω 2 a2
+                        Hall = h(I) +        +          + AQb (z) + s sin θ G(z).
+                                         2M      2
+
+Here h is bounded below and h′ (I) = ω > 0 in a service band. For example use a linear branch
+of a smoothed absolute value. s and the three components of b can be conserved momenta of
+cyclic controls, with a fixed energy depending only on those momenta. No parameter changes
+during a run.
+
+  Every term is time independent. Both couplings are varied in full, including their depen-
+  dence on the markers. The sensor has been deliberately phase locked to the rotor.
+
+We assume regular local dynamics on the operating region. The finite reserve argument compares section energies.
+It does not assert a lower bound for the unrestricted field Hamiltonian.
+
+What the Clock Gives Back /     Working paper                                        29 December 2026        39
+
+[[page 40]]
+DISTINCTIONS                                 /    GRAVITY                                                                                                     39    EXACT SOLUTION
+
+The field returns, the force accumulates
+Start with a = l = θ = 0. While the rotor remains in its operating band, θ̇ = ω. Differenti-
+ating the two quadratures cancels the free rotation, and {A, L} = 1. Thus
+
+                                                         Ȧ = 0,          L̇ = −Qb (z),                                             ż = s sin θ XG (z).
+
+The term AXQb vanishes in the last equation. Write ΦτG for the fully reciprocal flow of G. In
+terms of the rotor reading,
+                                                                                                                                        Z 2π
+                                                             s(1−cos θ)/ω                      1
+                                                     z(θ) = ΦG            z0 ,        Ib (s) =                                                 Qb (z(θ)) dθ.
+                                                                                               ω                                         0
+
+Every turn returns z exactly, for any candidate law with this local flow. Hence Lk = −kIb (s).
+At full turns both interaction terms vanish. Energy conservation gives
+
+                                                                    h(I0 ) − h(Ik ) = k 2 Ib (s)2 /(2M ).
+
+                                                                                                                            9
+                                   2.0
+                                                                                         Energy in the sensing oscillator
+ Advance along the field history
+
+                                   1.5
+
+                                   1.0                                                                                      4
+
+                                   0.5
+                                                                                                                            1
+                                   0.0                                                                                      0
+                                         0          1                  2             3                                          0                 1                  2           3
+                                                 Turns of the internal rotor                                                                   Turns of the internal rotor
+
+An exact example with zero initial load and nonzero derivative, §41. The left axis is in units of s/ω . The right axis
+is in units of the first-turn energy. Monitoring only the returning fields misses the entire effect.
+
+                                                                                                                                                                   √
+              With remaining usable energy E, operation for k turns implies |Ib (s)| ≤                                                                                 2M E/k. The
+              machine can leave its operating band earlier.
+
+What the Clock Gives Back /                                    Working paper                                                                                29 December 2026     40
+
+[[page 41]]
+DISTINCTIONS       /   GRAVITY                                                40    A SECOND RECONSTRUCTION
+
+One machine tests balance and preservation
+Theorem 5. Assume the field class of §10 or §22, the accessible marker offsets of §13 and the
+coverage of §15. Replace the information, waste and preservation premises by the following
+test on those preparations. For centers b in an open set and gains s → 0+ , the machine of
+§38 can keep turning for ks turns on a usable reserve Es with
+                                              p
+                                               2M Es /ks = o(s).
+
+Use fixed M, ω, σ and smooth local flows. Then the corresponding conclusions of Theorem 3
+or 4 follow.
+
+Proof. By §39, Ib (s) = o(s). Its two leading coefficients are
+
+                                  ωIb (s)             s
+                                          = Qb (z0 ) + XG Qb (z0 ) + O(s2 ).
+                                   2π                 ω
+Both vanish. Push the tapered density into the marker chart. Its Gaussian convolution
+vanishes on an open set of centers, hence everywhere by real analyticity. The Fourier transform
+of a Gaussian has no zeros. It follows that Cw = 0 wherever the taper is positive. The four
+offsets force H = D = 0. Now differentiate Qb . The variation of its weight multiplies zero, so
+the same injectivity gives XG Cw = 0. Spatial covariance of G gives XG D = 0 identically, by
+testing D[u] for all fixed compactly supported u. Therefore XG H = 0 too. On the zero-charge
+states all variations of n, w in the generator multiply zero. This is exactly the tangency needed
+in §14. Apply §§14–26.                                                                                             □
+The inverse of Gaussian convolution is ill conditioned. The exact conclusion does not imply a useful pointwise finite-
+noise bound without regularity and resolution controls. The finite observable bound in §39 is on the integrated
+signal.
+
+What the Clock Gives Back /       Working paper                                           29 December 2026         41
+
+[[page 42]]
+DISTINCTIONS    /    GRAVITY                                                      41   SHARPNESS
+
+An exact failure that starts in balance
+Use two canonical pairs (qi , pi ). Let the two load components and their shared advance be
+
+                    C1 = p1 ,      C2 = p2 + λq1 ,   G = C1 + C2 ,     Q = C1 .
+
+Start at p1 = p2 = q1 = 0. Both components vanish. Yet {C1 , G} = −λ, {C2 , G} = λ.
+As the advance runs, one channel borrows exactly what the other gains. Their sum is zero
+throughout.
+                                  s                          2πλs
+                       C1 (θ) = −λ (1 − cos θ),   IQ (s) = − 2 .
+                                  ω                           ω
+                       2 2 2 2      4
+The oscillator takes 2π k λ s /(M ω ) at turn k. A sensor seeing only the sum misses the
+failure, and an initial-state energy test misses it too. The 1/s lifetime at fixed reserve is the
+borderline for detecting this first derivative. With λ = 0 there is still relative motion during
+the turn, with zero signal.
+
+Is the criterion nonempty for gravity?
+On any smooth constrained Einstein development in the chart, Cw = 0 all along the short
+excursion. The oscillator stays blank, G = 0, and the rotor loses no energy at any phase. The
+forward half of the turn can advance nonzero fields. The second half retraces them. This is
+a recurrent diagnostic, with no growing tape. It is not a model of a monotone cosmological
+history.
+
+What an imperfect resonance does
+For a constant load Q and actual oscillator frequency ω + ∆, use its own quadrature nor-
+malization but rotate the coupling with the rotor. The integrated complex amplitude has
+magnitude 2|Q sin(∆t/2)|/|∆| in momentum units. This follows by integrating Qei∆t . A
+fixed nonzero detuning permits a bounded response. Uniform access to long coherent tests is
+an independent physical requirement.
+
+What the Clock Gives Back /     Working paper                             29 December 2026    42
+
+[[page 43]]
+DISTINCTIONS       /   GRAVITY                                                           42   SMALLER FAMILIES
+
+How much preparation freedom is needed?
+The field appendix, §6B, gives a local replacement for the large templates in §15. First obtain
+the four charges on actual prepared states. Only after that step project away the reference
+momenta and their derivatives. Suppose the remaining compatible local jets cover an open
+set, and the clock moves forward in the marker frame.
+
+The missing momenta are then fixed
+Put τ = dT Ry−1 and b∗ = (Ry⊤ )−1 (2 div P −pq). The momentum equation gives ua = b∗a −τa u0 .
+The remaining equation is
+                                                     X
+                                 C + E0 (x, t0 ) +        Ea (b∗a − τa x, ta ) = 0.
+                                                      a
+
+This strictly convex function has at most one root x = u0 with positive derivative. That
+derivative is the clock rate at fixed marker addresses per unit lapse. Where it is positive, the
+root and its needed spatial derivatives are locally smooth.
+
+Only small rotations are needed
+Variations of ∇P at fixed divergence yield JC = Ld+j locally by the argument of §16. Rotate
+one active marker through an open cap while adjusting the divergence. The normal equation
+is unchanged. Differences of vectors in a cap span three dimensions, so (EA,u EA,t I − uA L) = 0
+for each active marker separately and j = 0. Another marker absorbs small changes of
+energy. Overlapping open sets of settings fix one common positive constant c2 . Distinct
+marker functions are possible in this version.
+
+  This removes the need to run every marker down to rest. It still needs the original
+  comparisons at fixed local data under changes of marker offsets. The projected-open-set
+  argument cannot be invoked to assume the charges before testing them.
+
+At fixed central jets the dependence on the 18 derivatives of P is affine. The appendix gives 19 interpolation tests
+and their conditioning. This finite count concerns one fiber of local data.
+
+What the Clock Gives Back /      Working paper                                          29 December 2026         43
+
+[[page 44]]
+DISTINCTIONS    /   GRAVITY                                               43   WHAT IS PHYSICAL?
+
+The distinction between a law and a probe
+One can build an instrument that runs indefinitely only when a chosen quantity van-
+ishes. Why should that quantity be gravitational?
+
+In §§38–40 the observable is supplied by the assumed ability of the instrument to rescale the
+generator of its own field motion and shift the spatial register. This is the origin of H + w · D.
+No Einstein tensor has been inserted, but considerable physical structure has.
+
+A direct falsification of the stronger inference
+Use the same resonator with an isolated sample that feels Q from a small sector alone. Add
+an arbitrary independent spatially covariant spectator Hamiltonian to the world. With no
+coupling to the detector the new sector is invisible to the resonance test. Even if our equipment
+labels that sector with spatial coordinates, its stress need not appear in the measured load.
+A requirement of universal access or a separate argument for it is indispensable.
+
+What is inside the world?
+The rotor, oscillator and logical fields form one autonomous Hamiltonian system for the test.
+The derivation of spacetime stress includes the material clock and markers in H. The rotor
+and oscillator are auxiliary degrees of freedom outside that density. One cannot claim that
+the apparatus has been made to gravitate in its entirety. In particular, switching off the
+collective drive removes the diagnostic field evolution it generates.
+
+Which problem has become smaller?
+The construction removes the need for a supplied history of clock signals or a supplied answer
+to the synchronization comparison. It replaces those requirements by a physical question
+about control. Which internal experiments can modulate the generator of all the fields in a
+region, including the energy stores that construct the modulator?
+
+  A fully local construction would have to count the propagation of the control, the cost
+  and recoil of its own reference, and the uncertainty in its phase lock. It would also have
+  to explain why an inaccessible order or a resonant disturbance is unavoidable.
+
+What the Clock Gives Back /   Working paper                               29 December 2026     44
+
+[[page 45]]
+DISTINCTIONS     /   GRAVITY                                                         44     AUDIT
+
+What would overturn the result?
+If the clock can only protect an initial word
+The two-sign example in §7 already escapes. Ordinary survival is too weak. The clock version
+needs later access to the right contrasts, an energy restriction, or an independently justified
+response test.
+
+If the equation is valid at only one configuration
+A single recoil measurement supplies one projection of a constraint. Four independent settings
+supply the four densities. Sustained operation on a local family is what extends these densities
+into a statement about the law. With no such family there is no local inference about arbitrary
+curvature or velocity.
+
+If the latch measures the wrong energy
+A mechanism sensitive only to an aggregate that hides transfers fails §41. A genuine driven
+machine can have the wrong sign of response even with a correct energy register, as in §30.
+Neither heat nor clock frequency alone fixes an action.
+
+If a second derivative is physically unavoidable
+Theorem 4 is then the appropriate comparison, provided its separability condition holds. A
+good experiment would fit the curvature and shear coefficients at two uniform settings and
+then look for the compulsory mixed response to a varying setting. It should also test the
+extra G interaction before attributing the signal to minimal Einstein gravity.
+
+If the machine is quantum
+Our exact classical pulse requires sharp canonical auxiliary data. Section 33 gives a lower
+bound for the specified quantum release. No general quantum realization of the entire field
+experiment follows.
+
+  The closed oscillator tests the charge and its preservation in the same run family. The
+  strongest open step is the physical reason for a universal coupling to the apparatus itself.
+  An assumption that simply calls the total gravitational constraint the repair cost would
+  bypass this problem.
+
+What the Clock Gives Back /    Working paper                             29 December 2026      45
+
+[[page 46]]
+DISTINCTIONS    /   GRAVITY                                               45   A QUANTUM TEST
+
+Can one bit test all subsequent motion?
+There is a finite quantum counterpart to testing a load and all of its derivatives. It
+measures the probability that a pointer bit has changed.
+
+Let G, C be Hermitian matrices on a finite live space, ψ a unit vector, and c > 0, c ≥ kCk.
+We want to tell whether a load vanishes along the entire trajectory generated by G. We
+can use a single two-state pointer, a dilation qubit, and a finite menu of internally selected
+advances.
+
+Make the load visible
+The isometry W and projection Π on the doubled live space are
+                                            !
+                                   C/c
+                        W = p                 ,    Π = W W †.
+                                 I − C /c
+                                       2  2
+
+On the preparation (ψ, 0) the squared norm of its projection is kCψk2 /c2 . For the test bit
+use the unitary V = (I − Π) ⊗ I + Π ⊗ X with X the bit flip.
+
+Four internal stages
+For one advance S = e−isG , extended by identity on all auxiliaries, dress successive forward
+edges of a four-cycle by
+
+                              Q0 = S,   Q1 = V,   Q2 = S † ,   Q3 = I.
+
+Use the sum of g|j + 1ihj| ⊗ Qj and their adjoints as Hamiltonian, modulo four, with g > 0.
+It has norm at most 2g, since the forward sum divided by g is unitary. Use ℏ = 1.
+
+  Start at stage zero with the bit zero. Changing basis by S at stages one and two leaves
+  one controlled flip with projector S † ΠS. The good sector never flips. The bad sector, of
+  weight w = kCSψk2 /c2 , is ordinary hopping on an eight-cycle.
+
+What the Clock Gives Back /   Working paper                              29 December 2026   46
+
+[[page 47]]
+DISTINCTIONS      /   GRAVITY                                                      46   EXACT PROBABILITY
+
+A finite read with no scheduled stop
+Number the eight sites from zero along forward hops. The bit is one on sites 2, 3, 4, 5. The
+eigenvalues in units of g are ej = 2 cos(πj/4). For comparison, the infinite-time average
+occupation in the bad sector is 14/64 at sites zero and four and 6/64 elsewhere. Pair equal
+frequencies j and −j, counting 0, 4 only once. Thus a time-averaged read sees bit one with
+probability w/2.
+
+One autonomous capture
+For an actual read add absorbing exits of rate g from every live stage, recording the bit value.
+They are time homogeneous. The total no-capture probability is e−gt , since the sum of jump
+intensities is gI. Conditional on no exit the internal motion is the original unitary. The final
+probability, integrating the first exit, is
+
+                                     w X X eiπ(j−k)m/4
+                                           5    7
+                                                                    10
+                              P(1) =                              =    w.
+                                     64 m=2 j,k=0 1 + i(ej − ek )   51
+
+Proof. Group by j − k modulo eight. The imaginary parts from the denominators cancel by
+                                                                                         √
+reflection of the paired indices. For separations 0, 1, 3, the real site sums are 4, −1 − 2, −1 +
+√                                                                                 √
+  2. The corresponding sums of inverse 1 + (ej − ek )2 are 8, 152/51 + 16 2/17, 152/51 −
+   √
+16 2/17. Negative separations give the same products. Other nonzero separations have zero
+site sum. Substitute.                                                                                      □
+
+  A finite Hamiltonian carries the bit. A stochastic absorbing channel supplies a terminal
+  record in this version. Its energy supply is not part of the four-cycle Hamiltonian. The
+  factor 10/51 is specific to the chosen capture rate.
+
+The script checks the degeneracy sum, inverts the exact 64-dimensional Liouville matrix, and compares both an-
+swers with the full device on complex inputs.
+
+What the Clock Gives Back /     Working paper                                       29 December 2026       47
+
+[[page 48]]
+DISTINCTIONS       /   GRAVITY                                                           47    THE EXACT KERNEL
+
+From finite settings to all future times
+Give the machine a static selector with r equally weighted orthogonal positions, where r is
+the number of distinct eigenvalues Eα of G. At position j = 0, . . . , r − 1 use Sj = e−ijhG . The
+positive step h must separate the phases zα = e−ihEα . This can be arranged using a bound
+on the spectral width. One block-diagonal Hamiltonian suffices.
+
+Theorem 6. For the autonomous capture above,
+
+                                                 10 X
+                                                          r−1
+                                         Pflag =           kCSj ψk2 .
+                                                51rc2 j=0
+
+The following statements are equivalent.
+
+   • The probability of a flag is zero.
+
+   • CGm ψ = 0 for every integer m ≥ 0.
+
+   • Ce−itG ψ = 0 for every real t.
+
+                       P
+Proof. Write G =           Eα Pα . The vectors CSj ψ are the Vandermonde transform of CPα ψ. The
+matrix Vjα = zαj is invertible.       Vanishing of each spectral component implies both dynamical
+statements. Differentiating the trajectory at zero gives the powers and the first r powers give
+another invertible Vandermonde system.                                                                            □
+
+A finite tolerance
+Cauchy–Schwarz and the least singular value give
+                                                                    r
+                                                      rc                51Pflag
+                                   sup kCe−itG ψk ≤                            .
+                                    t               σmin (V )             10
+
+A single silent bit cannot certify zero probability. On m independent preparations the prob-
+ability of seeing no flag is (1 − Pflag )m . Nearly coincident phases can make the bound weak.
+This detector uses the load explicitly. It does not derive a quantum gravitational constraint or a law compelling the
+universe to keep the flag silent.
+
+What the Clock Gives Back /       Working paper                                          29 December 2026         48
+
+[[page 49]]
+DISTINCTIONS    /   GRAVITY                                                  48   FINITE ACCURACY
+
+What can actually be estimated?
+Let Rs = ωIb (s)/(2π) in §40. If the second derivative of the smeared load along the short flow
+is at most B in magnitude, Taylor’s formula and the cycle mean h(1 − cos θ)2 i = 3/2 give
+
+                                                s         3Bs2
+                                   Rs − Q b −     XG Qb ≤       .
+                                                ω          4ω 2
+Running at s and −s with the same section energy bound E for k turns therefore implies
+                                           √
+                                        ω 2 2M E 3B|s|
+                             |XG Qb | ≤          +      .
+                                          2π|s|k     4ω
+
+The right side scales as k −1/2 for a fixed reserve and |s| proportional to k −1/2 . This is a bound
+on a weighted measurement. It avoids differentiating a deconvolved field.
+
+An imperfect phase reference
+For a more general sensor suppose consecutive rotating-frame increments are rotations of a
+common vector r through phases θj , plus additive errors of norm at most ϵ. If the amplitude
+stays in a ball of radius R, the triangle inequality in the complex plane gives
+
+                                     1 X iθj
+                                         k
+                                                   2R
+                                           e krk ≤    + ϵ.
+                                     k j=1          k
+
+In particular phase errors within a common half-angle θ < π/2 give a factor at least cos θ on
+the left. For the derivative test the error floor must be o(|s|) with coherence bounded below.
+
+  Exact resonance is sufficient. Reliable phase alignment over the tested lifetime is enough
+  for the inequality. Loss of coherence, back reaction outside the error bound or physical
+  saturation of the sensor can invalidate the inference.
+
+What the Clock Gives Back /   Working paper                                 29 December 2026     49
+
+[[page 50]]
+DISTINCTIONS    /   GRAVITY                                              49    SOURCES AND CHECKS
+
+Context and reproduction
+Canonical gravity and material coordinates
+Teitelboim, How commutators of constraints reflect the spacetime structure (1973) and Hojman,
+Kuchař and Teitelboim, Geometrodynamics regained (1976) are background for the link between
+the algebra and Einstein evolution. Compare Gomes and Shyam on rigidity and Cuttell and Sakel-
+lariadou on scalar-tensor reconstruction. For physical references see Brown and Kuchař and Giesel
+and Thiemann. For the extra interaction see Deffayet, Pujolàs, Sawicki and Vikman. The derivative
+restrictions and input experiments in this draft must be assessed on their own terms.
+
+Information, clocks and energy
+Compare Nayak for bounds on random access to past bits, Blume-Kohout et al. for preserved
+information, and Seifert for stochastic thermodynamics. The packet includes the technical notes on
+channel dilations, powered transitions and local geometry. The cost coefficient in §27 comes from
+The Cost of Measuring Geometry, §§2–10 and 26.
+
+Two ways to read the finite detector
+The finite detector uses a flip controlled by a dilation of the load. In the eight-site test of §46
+the infinite-time average gives w/2, while capture at the hopping rate gives 10w/51. The script
+core/ring.py checks both values.
+
+Checks and limits
+Run python reproduce.py from the extracted packet with NumPy, SciPy and SymPy. Node runs
+the optional offline lab checks. The program verifies hashes, creates a fresh working copy and
+runs the scripts. The rotor check integrates the original canonical coordinates independently of the
+reduced solution. The curvature checks include the six-dimensional kernel, the scalar identities and
+a nonlinear component substitution. The appendices give their own tests.
+
+These are checks of formulas and finite examples. They do not verify the field proof mechanically,
+demonstrate control of a continuum by laboratory hardware, or establish an empirical law. All
+calibrations in the paper refer to the specified models.
+
+What the Clock Gives Back /   Working paper                                   29 December 2026   50

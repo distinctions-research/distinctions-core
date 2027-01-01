@@ -1,0 +1,539 @@
+The Shape of a Shared Past
+System Theory   /   Research draft
+Source paper   The_Shape_of_a_Shared_Past.pdf
+
+A population repairs its communication network, preserves every old answer and leaves two separate ways to tell whether it intervened. How much information has to leave?
+
+Eight labeled cells with at most three neighbors each. All 201,600 allowed tree networks are equally likely. The right column gives the minimum asymptotic entropy increase of an initially fixed exterior register per archive. Each archive also receives a prepared ninth cell.
+
+One more hop changes the answer
+
+Three hops require the population to transfer information outside. At four hops it can keep everything, including the fact that it performed a repair. Half the networks still need work. The difference is how much of the old network the corrected one can distinguish.
+
+Why this concerns a shared past
+
+One bit of evidence can take over a job previously done by the environment. At the four-hop threshold, the repaired network and the receipt together determine the entire previous network. The result follows from a reversible counting argument.
+
+Include the encounter that causes the damage and the three-hop cost falls to 0.616 bits. The process itself supplies the empty receipt cell. Pages 23–25 give the complete reversible construction and its assumptions.
+
+§ 1   CONTRACT   /   What survives a repair
+
+The earlier study, One Bit for a Whole Past, allowed different pairs of observers to answer different questions. Here we let the arrangement of the memory itself fail.
+
+Three levels of description
+
+The record. There are $n$ named binary answers. Two readers for each question can work from disjoint physical cells. They can overlap other questions' readers. Two correct readings of a random answer are necessarily correlated. Independence means each can operate with the other region completely disconnected.
+
+The network. A cell contains one bit. We first derive a tree from an extra requirement on how cheaply one answer can vary. We then take its edges as the available contacts. That identification is a physical assumption. The degree bound and propagation time are additional inputs.
+
+The population. One service unit receives a whole archive. It must return every inherited answer by the deadline, make the same guarantee for a fresh receipt and keep the receipt truthful. We count all remaining writable state as exterior. Different interventions can leave the same visible record only if some other physical distinction survives.
+
+How to read the results
+
+The next four pages establish the geometry and its deadline. Pages 7–12 derive the entropy current, construct its inverse and test the role of preparation. Pages 13–15 examine formation and the cost of physical reach. Pages 16–20 study changing the shape of an inherited archive. Pages 21–22 cover capacity and general probes. Pages 23–25 include the encounter that causes damage. The final pages address time reversal and verification.
+
+All logarithms are base two unless marked otherwise. A hop is one unit of causal propagation. A reading time is the first arrival of a correct answer on demand. Optional cleanup takes additional time.
+
+§ 2   GEOMETRY   /   One spare cell forces parity
+
+Take $N=n+1$ physical bits for $n\ge1$ freely variable answers. No ordering, linear code or common direction is specified.
+
+Theorem 1. Suppose each question has two deterministic readers on fixed disjoint sets, correct on every supported state. All $2^n$ histories occur. The physical support is a whole parity class. Every pair partitions the cells and each answer is the parity of either side, up to known complements. Even a randomized encoder has one state per history.
+
+Proof. Pick one representative per history. Two representatives cannot differ at a single site. For any question at least one reader would see no difference. Thus the representatives occupy half of the binary cube with no adjacent pair.
+
+In the perfect matching along any coordinate, they must occupy exactly one endpoint of every edge. Membership changes on every single flip. Connectivity gives one full parity class. Each remaining vertex has $N$ neighbors representing $N$ distinct histories. An additional encoding there would have to agree with all of them.
+
+If a reader pair omitted even one cell, every pair of patterns on the two sets could be completed by adjusting that omitted cell. The two outputs could agree on all combinations only by being constant. They therefore partition the cells. Two patterns on one side with the same parity admit the same completion on the other side. Each answer depends only on that parity, and nonconstancy fixes it up to a flip. □
+
+The distance already present
+
+Choose one side per question. Give each site its vector of side memberships. Flipping any two different physical cells $u,v$ produces another legal state. The number of answers changed is the Hamming distance $d(u,v)$ between their vectors. Positivity follows from unique encoding. This defines a metric before any rule for motion has been chosen.
+
+§ 3   GEOMETRY   /   When questions become edges
+
+Theorem 2. Require, for each answer, that some two histories differing only there be represented two physical flips apart. The pairs of sites are then unique and form a spanning tree. The two readings for each question occupy its two components after cutting that edge. The metric $d$ is ordinary distance along the tree.
+
+Proof. By Theorem 1 the map on the parity class is an affine bijection. Its inverse is affine too. A single logical change therefore always causes the same physical difference, independent of the other answers. Two flips are the cheapest possible.
+
+Draw these pairs as edges. A cycle is impossible. Toggling all its labels would restore every physical site while changing the history. An acyclic graph with $N-1$ edges on $N$ vertices is a tree. Each question separates the endpoints of its own edge and keeps both endpoints of every other edge on the same side. Its partition is forced. The edges whose questions separate $u,v$ are exactly those on their unique path. □
+
+Numbers on edges are answers, including the dotted question. Numbers inside circles are the stored data. The two sides each have odd parity. Nothing on the dotted link needs to be read.
+
+Conversely
+
+Any labeled tree works. With fixed cell conventions $c_v$, store
+
+    g_v=c_v⊕\bigoplus_{e\ni v} F_e .
+
+Each internal edge occurs twice in a side sum and cancels. Only the cut edge occurs once. Below we take $c_v=0$. Economical variation concerns possible histories. It grants no agent permission to rewrite its past.
+
+§ 4   GEOMETRY   /   What the tree assumption buys
+
+Can two observers alone force a tree?
+
+No. On four sites, use the even binary vectors $1111$, $1100$ and $1010$ as the physical changes for the three logical questions. They form a basis of the even subspace. Every logical coordinate is a parity and can equally be read on the complementary set. Varying the first answer requires all four sites. Its cost rules out the tree representation with those question names.
+
+The exhaustive four-site search found two admissible eight-state supports among 12,870 possibilities. On one support 1,344 of the 40,320 assignments of histories permit disjoint readings. Exactly 768 have all three changes of weight two. These are the $16$ labeled trees, $3!$ question assignments and $8$ choices of offset within that parity class.
+
+Several spare bits
+
+For $N=n+B$ with integer $B>0$, explicitly require a deterministic code and the same two physical flips for each logical toggle in every context. The cycle argument still applies. We obtain a forest with $B$ components, counting isolated sites. Summing its edge columns from the all-zero history gives the same formula component by component.
+
+The two sides within the relevant component suffice. They are also necessary up to exchanging readers and ignoring superfluous cells. For each pair of histories differing in just the queried edge, both readers must touch one endpoint each. If a reader contains one endpoint and misses some other vertex on its side, change the answers on the path from that vertex to the opposite endpoint. Only these two unseen cells change. This contradicts correctness.
+
+With several spare bits, fixed two-site changes are an explicit hypothesis. With one spare bit, it suffices to find one cheapest example for each logical question.
+
+§ 5   DEADLINES   /   The reading deadline is a diameter
+
+Theorem 3. Give each tree edge one hop of propagation time. Each reader must work within its own component and answer at the endpoint of the cut. Local reversible gates can add the child bits into their parent simultaneously. For a nontrivial tree $T$ the exact worst first arrival is
+
+    t_*(T)=\operatorname{diam}(T)-1 .
+
+Proof. Either side can fold its parity into the endpoint from the leaves inward. The time is its greatest depth. Conversely a missing site makes the answer ambiguous since every pattern on a proper subset of the full tree is possible. With uniform logical labels the missing parity is fair. Cutting a leaf edge on a diameter attains the worst depth. □
+
+A sharp size bound
+
+Let the degree be at most $\Delta\ge2$ and write $a=\Delta-1$. With diameter at most $D$ the greatest number of vertices is
+
+    M_\Delta(2h)=1+\Delta\sum_{i=0}^{h-1}a^i,\qquad M_\Delta(2h+1)=2\sum_{i=0}^{h}a^i .
+
+Count shells from a central vertex or the central edge of a longest path. Full branching attains these counts. Pruning leaves obtains every smaller size. For $B$ forest components the exact capacity is $B[M_\Delta(t+1)-1]$ independent binary questions.
+
+With 2,047 cells and one spare bit, a line needs 2,045 hops. Degree three permits 19. Diameter 19 holds at most 2,046 vertices, and a perfect binary tree of height ten works. Three is the smallest degree admitting logarithmic time. This says nothing yet about three spatial dimensions.
+
+The query, ports and cut are supplied. Pairwise gates can serialize a star at constant overhead for bounded degree. A protocol that must first announce the question or restore the state has a different deadline.
+
+§ 6   REPAIR   /   When the network itself fails
+
+Call a core fast if every question satisfies the deadline. A slow core still remembers everything. Its defect is that at least one answer arrives too late.
+
+The physical states being counted
+
+A core has $N$ distinctly labeled vertices. Let $Q$ be the number of allowed trees, $K>0$ the number of fast trees and $L=Q-K$ the slow ones. A fixed rule assigns the $N-1$ inherited question names to edges in each tree, for instance lexicographic order. The contacts are physical degrees of freedom. Their identities do not provide extra writable labels. Stored bits use the same fixed incidence convention in all admissible states. Each reader gets its own side of a named cut. The contact layout is known, with no extra data-dependent choice of decoder.
+
+An input comprises a tree $G$, its encoded answer word $F$ and a ninth cell for $N=8$, or in general one extra cell prepared at zero. A completed output comprises a fast core $A$, the same word $F$ and one receipt
+
+    D=\mathbf 1\{G\text{ was slow}\}.
+
+A fast core is unchanged. A slow core must change into a fast one. Thus $D$ also says whether the core contacts actually changed. The reader knows the model and the output topology. A direct comparison of the input and output core identities before releasing the input can compute $D$ by reversible XOR.
+
+The receipt is a real edge
+
+Attach the extra cell to a prescribed vertex of $A$ with spare degree and eccentricity at most $t$. XOR $D$ into that vertex and the new cell. The whole tree still has diameter at most $t+1$. The new leaf reads $D$ directly. The parity of the original $N$ cells reads it independently. Every old cut still works.
+
+Use a deterministic attachment whenever one exists. In the eight-site examples every fast core admits one. A freely chosen attachment, a leftover diagnostic, or a variable routing table would be extra memory and must enter the count.
+
+§ 7   REPAIR   /   The entropy that has to move
+
+Take $m$ service units. Include all uncontrolled registers, scratch space and persistent controller states outside the specified outputs in a single exterior $E$.
+
+Theorem 4. For any reversible evolution correct on the input ensemble, without any independence assumption,
+
+    \begin{split} H(E')-H(E) &= H(G^m,F^m\mid E)-H(A^m,F^m,D^m\mid E')\\ &\ge H(G^m\mid F^m,D^m,E)-m\log K\\ & {}- I(F^m,D^m;E) . \end{split}
+
+Proof. Each input and each completed output is determined by its displayed variables. Conservation of joint entropy gives the equality. Expand the first conditional entropy using the fact that $D^m$ is determined by $G^m$. Bound the output by $H(F^m,D^m)+m\log K$. □
+
+A source with a known rate
+
+Take the $G_i$ independent uniform on the $Q$ trees, independent of $F^m$ and of an initially fixed exterior. Write $p=L/Q$. Conditioning on the receipt leaves $\log L$ uncertain bits on a slow core and $\log K$ on a fast one. The exterior starts with entropy zero. Consequently
+
+    \boxed{ H(E')/m\ \ge\ R=p [\log(L/K)]_+ . }
+
+Use $R=0$ for $L=0$. For $L\ge K$, this is exactly $\log(Q/K)-h_2(p)$. The receipt absorbs its own entropy from the cost of selecting a fast shape.
+
+An inherited answer already correlated with the damage can reduce the conditional uncertainty. The bound counts a net entropy difference across a specified boundary over the service interval. A statement per second also needs a throughput.
+
+§ 8   REPAIR   /   A reversible map reaches the bound
+
+Number the fast shapes $0$ through $K-1$ and the slow ones $0$ through $L-1$ in separate lists. The numbers are coordinates in a finite state space.
+
+Theorem 5. The minimum exterior entropy per archive converges to $R$. For a fixed batch size the following scheme also minimizes entropy exactly.
+
+Proof. Keep each fast input unchanged. For the $s$ slow inputs concatenate their ranks as one integer $x$ in base $L$. Divide it into two parts,
+
+    x=q K^s+a,\qquad 0\le a<K^s.
+
+Use the $s$ digits of $a$ in base $K$ as repaired shapes and put $q$ outside. The receipt word identifies the slots. For $K=1$ there is only the all-zero output. Reassemble $x$ to invert. The stored answers are decoded and re-encoded in the indicated trees. For $L\le K$ the exterior never changes.
+
+Condition on the receipt pattern, the inherited word and unchanged fast shapes. Each exterior value can accompany at most $K^s$ of the $L^s$ equally likely slow inputs. Thus any $j$ exterior values have probability at most $\min(1,jK^s/L^s)$. Our first $j$ quotient values attain this in every class simultaneously. Averaging proves that the sorted quotient probabilities majorize any competitor. Concavity of entropy gives the finite optimum.
+
+For $L>K$, given $s$, at most $\lceil(L/K)^s\rceil$ quotient values occur. Since $\E s=mp$,
+
+    m R\le H(q)\le m R+1+\log(m+1) .
+
+The overhead per archive vanishes. □
+
+The map is injective. On a finite medium, tag input and output sectors with one phase bit, exchange each paired state and fix the unused states. This is an involution with deterministic phase at both cuts. No state is erased.
+
+§ 9   REPAIR   /   Repair before the next arrival
+
+A streaming implementation
+
+A population need not wait for a batch to finish. Let the exterior carry a nonnegative integer $e$, initially zero. Leave it alone for a fast arrival. For a slow rank $x$ use
+
+    eL+x=K e'+a,\qquad 0\le a<K .
+
+Return the fast shape $a$ immediately. At reversal, divide $Ke'+a$ by $L$ to recover $e$ and $x$. This is the rule checked in Lean.
+
+Corollary 5.1. This online map has the same limiting entropy rate. For $r=L/K>1$ let $M_s$ bound the number of consecutive possible carry values starting at zero after $s$ slow inputs. Take $M_0=1$ and $M_{s+1}=\lceil rM_s\rceil$. Iteration gives
+
+    M_s\le r^s(1+1/(r-1)).
+
+Conditioning on $s$ and charging $\log(m+1)$ bits for its value proves the rate. For $L\le K$, $e$ stays zero. The online map can have greater entropy at finite $m$ than joint ranking.
+
+What the machinery costs
+
+The carry needs growing capacity when $L>K$. The quotient construction for a fixed batch can instead be used repeatedly on successive finite blocks, with separate initially fixed exteriors. For any chosen error in rate, a sufficiently large fixed block suffices. A mobile reversible head can exchange the input and output sectors of successive blocks and retrace them on reflection.
+
+This describes locality at the scale of those blocks. The required permutation could be enormous. Neither the reading deadline nor the counting proof bounds the time to classify a shape or rewire it. The operation supplies no unique entropy current per second without a rate of service.
+
+The three-hop example forces entropy into a growing exterior even when repair is arbitrarily slow. A finite exterior puts a ceiling on the number of independent archives it can handle.
+
+§ 10   TEST   /   One hop removes the whole current
+
+The test has eight original cells, seven inherited binary answers and one zero for the receipt. We vary only the time allowed for a reader to answer.
+
+| $t=3$ | $t=4$
+
+Allowed diameter | 4 | 5
+
+Fast cores $K$ | 15,120 | 100,800
+
+Slow cores $L$ | 186,480 | 100,800
+
+Probability of intervention | 92.5% | 50%
+
+Minimum exterior entropy, one unit | 3.626590 | 0
+
+Limiting bits per unit | 3.352654 | 0
+
+The four-hop inverse
+
+Pair each slow shape with one fast shape. A slow core changes to its partner and the receipt is one. If the receipt is zero, the original core is simply the one in front of you. A lookup of the inverse pairing recovers everything else. The environment can remain unchanged for every input.
+
+The three-hop obstruction
+
+Each fast output now has to cover $37/3$ slow shapes on average. The ratio is too large for a one-bit receipt that must say the same thing on every intervention. Ranking leaves a residual $0.925\log(37/3)$ bits per unit. Without a separate receipt and with only the original fast archive as output, the capacity lower bound would be $\log(40/3)=3.737$ bits per unit.
+
+All labeled trees were enumerated by Prüfer words, retaining words in which no vertex appears more than twice. The replay checks the allowed attachment on each qualifying core, all edge readings with formal bit variables and exact inversion of all input ranks. No sampling error enters the table.
+
+§ 11   BOUNDARIES   /   Where the zero came from
+
+At four hops there is no exterior current under the stated preparation. A clean cell per archive has already been supplied. Does replacing it with an arbitrary cell change the conclusion?
+
+Proposition 6. In the two eight-cell examples replace the input zero by an independent fair bit. Keep the identical completed output including the truthful receipt. The sharp asymptotic rate goes up by exactly one bit per archive.
+
+Proof. The initial conditional entropy in Theorem 4 increases by $m$ and the output bound is unchanged. Both examples have $L\ge K$. The lower bound increases by one bit per unit even at equality. Swap each raw input into a clean exterior bit and apply the previous optimal map. The independent exported bits attain that rate. □
+
+Two sources of a false positive
+
+Counting a selection twice. A supplied fast network is already restricted to a small subset. Its continuing existence costs no new entropy by itself. Even if each single input is marginally uniform, all $m$ could be the same unknown shape. In that case one exterior rank can suffice for every repair.
+
+Counting the wrong exterior. If some other part of the population absorbs the quotient, the entire population may export nothing. That part is a growing physical memory. A fixed extra register of $b$ bits can reduce a batch lower bound by at most $b$.
+
+What a receipt verifies
+
+Within the specified service law each receipt agrees with an actual change of the core. Disjoint readers can recover it even if the quotient has left. An adversarial machine could prepare two consistent false readings. The inference is conditional on the physical protocol. Agreement alone does not establish the truth of an unconstrained origin story.
+
+The reversible boundary condition matters twice. It supplies any initial organization and determines what counts as an exterior.
+
+§ 12   FORMATION   /   A growing archive can move its center
+
+There is a separate, much more local way to get a fast archive. Grow it on suitable hardware from the outset. This changes the distribution of shapes being serviced.
+
+One contact does the work
+
+Use an active parent bit $u$ and a previously unused fair neighbor $v$. Two clients want to toggle. Each touches one of two wires twice in alternating order. The choices are $u$ and $1⊕ v$. With the reversible wire rule in Growth.md, both miss exactly when $f=u⊕ v=1$. The corrective toggles are recorded by tapping actual client changes. At handover the pair has become
+
+    (u,v)\longmapsto(v,u⊕ v)=(u⊕ f,f).
+
+This inserts precisely one new edge. The pair's parity remains $u$, so all old answers survive. The new answer is fair given the entire inherited word. The tape keeps one bit of deficit at every completed step.
+
+A moving center
+
+At each doubling make the next spine site the center. Keep the whole old tree on one side and grow an equal new subtree on the other. At active size $A$ the diameter never exceeds $2\lfloor\log A\rfloor$. During a stage both sides fit within that radius divided by two. Theorem 3 puts this within two hops of optimal at every age, with equality to the optimum at completed stages.
+
+A six-state mobile controller traverses supplied ports and runs backward on reflection. The starting position and phase, ports, substrate and query timing are resources. The mobile growth head is distinct from the parallel gates used to answer a question.
+
+§ 13   SELECTION   /   How unusual is a fast network?
+
+The grown tree is easy to describe. It occupies a tiny part of an ensemble in which all labeled trees of degree at most three have equal weight.
+
+The ordinate is $-\log(K/Q)$ divided by the number of cells. At 1,023 cells the minimum diameter is 18. The selection cost is 993.93 bits at that cap and 596.72 bits at diameter 20.
+
+Counting without sampling
+
+A tree on $N$ labeled vertices is specified by a Prüfer word of length $N-2$. At degree three no vertex appears more than twice. Hence $Q=(N-2)![z^{N-2}](1+z+z^2/2)^N$.
+
+For a rooted branch with a reserved parent port use $A_{-1}=0$ and $A_h=z(1+A_{h-1}+A_{h-1}^2/2)$. The vertices within $h$ of every site form a connected subtree when nonempty. Counting its vertices less its edges counts each tree of diameter at most $2h$ once. With $a=A_{h-1}$ this gives
+
+    K=N![z^N]\{z(1+a+a^2/2+a^3/6)-a^2/2\}.
+
+For cap $2h+1$ add $(A_h-a)^2/2$ inside the braces, choosing the two exact-height halves at the central edge.
+
+Counting.md proves linear selection cost at $N=2^{h+1}-1$ for fixed additive slack. In the repeated uniform repair model, subtracting at most one bit for the receipt leaves a linear cost. A prewired growth process need not sample this ensemble.
+
+§ 14   SPACE   /   How much must be within reach?
+
+A tree can have a short path between two vertices that are physically far apart. Charge the propagation time along the wires.
+
+Theorem 7. On a metric substrate with a product reference $\pi$, let $B=D_2(P\Vert\pi)$ measure the total entropy deficit in bits. Let $V(r)$ be the maximum sum of log alphabet sizes in a radius-$r$ ball. Each fixed reader lies within $vt$ of its own output and is disjoint from the other reader for that question. For $n$ independent fair answers,
+
+    n\le B V(2vt).
+
+Proof. Order the cells. Charge each cell its expected divergence from its reference, conditioned on earlier cells. The charges sum to $B$. On any subset their sum dominates its divergence by the chain rule. On the union of the two readers this dominates their mutual information, at least one bit. For a fixed cell, every reader containing it fits in the ball of radius $2vt$ around it. All corresponding answers are functions of that ball, so the cell receives at most $V(2vt)$ uses of its charge. Sum. □
+
+The conditional dimension bound
+
+At finite density with $V(r)\le C(1+r)^d$, the time needed grows at least as $(n/B)^{1/d}$ when $n/B$ grows. If $B=O(n^\beta)$ and $t=O(n^\alpha)$ for $\alpha>0$, then $d\ge(1-\beta)/\alpha$. A cube-root deadline at constant deficit would require at least three dimensions. Nothing here selects that deadline.
+
+Embedding.md reaches the exponent on fixed integer-dimensional lattices with balanced blocks, routed binary trees and reversible operations on arbitrary relay values. Increasing available territory beyond the causal reach of a reader does not increase this bound.
+
+The demand is for reachable capacity. It can be met by occupying more of a fixed substrate, changing contacts, increasing preparation or allowing longer waits. Expansion of physical space has not been inferred.
+
+§ 15   RECONFIGURATION   /   The past limits how quickly it can move
+
+A finished tree can answer quickly. Can a population with a long inherited line of answers reorganize into that tree quickly?
+
+The continuing obligation
+
+At each checkpoint use a minimal tree archive on the same material vertices with the same named answers. The geometry and schedule are fixed independently of their values. There are no hidden copies. If the input changes on a set $S$, output differences must lie within radius $R$ of $S$ in the new tree $T'$. This assumption concerns causal influence. Knowing the local gate count alone need not imply it if links can change arbitrarily.
+
+Write $b=\max_v |B_{T'}(v,R)|-1$. At fixed degree and radius this is constant. A rule local in the old tree also qualifies with an adjusted radius if every old neighboring pair stays a bounded distance apart in the new tree.
+
+Theorem 8. Every exact step satisfies, for every pair of sites,
+
+    d_T(x,y)\le d_{T'}(x,y)+2b .
+
+Proof. Compare histories whose old data differ just at $x,y$. Exactly the labels on their old path change. Each such label needs differences on both sides of its new cut. Its edge either separates $x,y$ in $T'$ or has the two centers on the same side. In the latter case a changed site on the other side is within $R$ of a center. Its route to that center crosses the edge. Each ball contains at most $b$ internal edges. Count the three sets. □
+
+Why parallel work does not remove this limit
+
+Track the original endpoints of a line. To reach diameter $D'$ requires at least $(N-1-D')/(2b)$ layers for a common $b>0$. This is linear for fixed $b$ and logarithmic target diameter. The bound follows one pair across the whole history and allows arbitrarily many other simultaneous local changes.
+
+A robustness check
+
+Even success on strictly more than half of uniform histories is enough for this step bound. Fix any pair $x,y$. The corresponding change of labels pairs up all histories. A successful set occupying more than half must contain both members of some pair. The same proof applies. For a sequence of checkpoints this argument works if a common set of more than half the histories remains correct at every checkpoint.
+
+§ 16   RECONFIGURATION   /   How much can a shortcut get right?
+
+Theorem 9. Try to change an $N$-site line to a prescribed tree of diameter $D'$ in a single radius-$R$ step as above. For a uniform inherited history the probability of preserving every answer obeys
+
+    \mathbb{P}(\mathrm{pass})\le 2^{-k},\qquad k=\left\lfloor\frac{N-1}{D'+2b+1}\right\rfloor .
+
+Proof. Partition the old line into $k$ edge-disjoint successive segments of length $\ell=D'+2b+1$, discarding the remainder. Toggling whole segments spans $k$ independent directions in the space of answers.
+
+Suppose two successful histories in one coset differ on $j>0$ such segments. They differ in $j\ell$ labels and at most $2j$ original sites, the endpoints. Every output difference is within $R$ of one of these centers.
+
+Join each changed output site to a nearby center, adding paths modulo two. The union uses at most $2jb$ edges. Its boundary is the set of changed sites up to an even subset of the centers. Pair that remaining subset using at most $j$ paths of length at most $D'$. In a tree the edge set with a given even boundary is unique, since any nonempty difference would be a forest without leaves. Consequently the changed labels number at most $2jb+jD'$, a contradiction. There is at most one success per coset. □
+
+Advice has a price
+
+An extra $m$ bits choosing a global strategy raise the probability bound to $\min(1,2^{m-k})$. More generally the strategy index must have mutual information at least $p k-h_2(p)$ with the history for success probability $p$. Given the coset and the index there is at most one successful candidate. Condition on success or failure and use at most $k$ bits on failure. Independent coins can be fixed or included in the index.
+
+The exponent can be sharp in order
+
+Split the line into $C$ blocks of $l\ge2$ sites. Keep the chains inside each block. For each connector between blocks, leave its endpoint at the next block's first site. Move its other endpoint to the first site of that block's parent in a binary heap on the blocks. Maximum degree is four. Diameter is at most $2(l-1)+2\lfloor\log C\rfloor$. The identity data map succeeds exactly when all $C-1$ connector labels vanish, by inspecting each old last site. With $l$ of order $\log N$ the success exponent is of order $N/\log N$. This comparison gives the global change of contacts for free.
+
+§ 17   RECONFIGURATION   /   The linear rebuilding time is attainable
+
+The leaf carries $f$. Move its link to the other end of the horizontal edge. Add $f$ modulo two to both old and new parents. The same local operation restores the previous state.
+
+Theorem 10. For $N=2^{h+1}-1$, a full binary tree of height $h$ can become a line, and conversely, in $6N-6-11h$ layers of disjoint reversible leaf moves. The degree stays at most four. Each step has influence radius at most two on either tree.
+
+Proof. Recursively flatten the two child subtrees in parallel, with their roots at the near ends. The result has two arms of length $m=2^h-1$ at the root. Move the outermost leaf of the first arm toward the root, then out along the second arm, attaching it at the far tip. Launch the next leaf four layers later.
+
+For leaf $j=0,\ldots,m-1$ the initial inward run of the parent has length $m-1-j$. The outward run is $m+j$ hops. Its predecessor has vacated the next site before it is needed. Moving attachment points are separated by at least three positions along the route, so the three-site operations have disjoint supports. The extra incoming leaf raises degree by at most one.
+
+The last move finishes in $4(m-1)+2m-1=6m-5$ layers. Sum over levels, starting with zero at height zero. Each slide changes exactly the two incidences needed. Reverse the schedule to build the tree. □
+
+The symbolic run used 2,047 cells, 12,166 parallel layers and 4,142,077 elementary slides in each direction. The certificate at each touched site was the complete set of incident answer names.
+
+§ 18   RECONFIGURATION   /   A different contact rule changes the speed
+
+Retain two disjoint readings of every answer after every layer. Allow arbitrary triples of sites to interact and allow intermediate individual changes to involve more than two cells.
+
+Theorem 11. On $N=2m$ cells the line can be transformed to two balanced binary trees joined by a bridge in $\Theta(\log N)$ layers. No extra bit is used. Every elementary gate adds one bit into two others.
+
+Use the other half while it is occupied
+
+Orient each half of the line from its outer end toward the bridge. Write $x$ for the active half and $y$ for the other. On $x$, a prefix XOR gives $z_i=\bigoplus_{j\le i} x_j$. These are exactly the old edge labels, ending in the bridge value.
+
+In an ordinary circuit the next operation turns $z$ into target incidence data $w$. For each child $i$ assign its answer to the edge to its new parent $p_i$. Add each child's value into its parent in top-down order, before the child changes. Keep the bridge at the root.
+
+Lift every ordinary controlled addition to also add its control into $y$ at the target's matching position. The same XOR change occurs at corresponding positions on both sides. The net unwanted change in $y$ will be $x⊕ w$.
+
+Cancel the change while the labels are exposed
+
+Between the two computations, each $z_i$ for $i<m$ is available. Add it into the two positions in $y$ corresponding to its old and new parent, skipping coincidences. This adds exactly $x⊕ w$ because the child endpoints and bridge are unchanged. Both unwanted changes cancel. The first half is now rebuilt and the other has returned exactly. Exchange their roles.
+
+The two halves coexist throughout. The helper already contains an arbitrary inherited record. No clean working register is assumed.
+
+§ 19   RECONFIGURATION   /   Why the fast circuit stays readable
+
+The rest of the proof
+
+A parallel in-place prefix first adds each odd position into its even partner, recursively forms the prefixes of the even positions, then adds each even prefix to the following odd position. This takes at most $2\lceil\log m\rceil$ layers. The balanced-tree parent sums take at most two layers per level. The intermediate compensations have only a constant number of conflicts per triple, since each site is an old parent at most once and a new parent at most twice. Greedy coloring uses a bounded number of layers.
+
+Each physical triple is linear, invertible and parity preserving. The state space remains the whole even class. Inverting the accumulated linear map expresses each answer as a parity of some nonempty proper subset and also of its complement. These two witnesses can change at every layer. No bound on their physical reach has been imposed.
+
+For a lower bound toggle all labels. On the line only two data bits change. In the target every leaf changes, at least order $N$ sites. Disjoint triples can grow a difference set by at most a factor of three per layer. This proves the matching order. □
+
+What separates the two regimes
+
+| Tree-local | Arbitrary triples
+
+Independent readings at checkpoints | Yes | Yes
+
+All inherited answers retained | Yes | Yes
+
+Intermediate two-site changes required | Yes | No
+
+Influence bounded in new tree | Yes | No
+
+Depth on the constructed families | $\Theta(N)$ | $\Theta(\log N)$
+
+The distinction is real even when the data entropy is identical. At 2,046 cells the fast circuit used 80 layers. The tree-local construction was tested at 2,047 cells. The two constructions change two restrictions together. This comparison does not identify either relaxation alone as sufficient.
+
+§ 20   CAPACITY   /   How often can a small exterior succeed?
+
+The limiting entropy rate from page 8 has an operational meaning. Below it, successful service of the whole population becomes rare even with unrestricted reversible machinery.
+
+Exact integer counts for the three-hop example. At 1,024 archives a capacity of 3.25 bits each permits success on at most 0.06124% of inputs. At 3.5 bits each the optimum exceeds 99.99999%. The dashed line is the limiting rate of 3.352654 bits.
+
+Theorem 12. With $C$ possible exterior outputs and a fixed input exterior, the maximum probability of correctly serving the entire batch is
+
+    P_*=\E\min\{1,C(K/L)^S\},\qquad S\sim{\rm Binomial}(m,p)
+
+for $L>0$. With no slow cores it is one.
+
+Proof. Within a fixed class as on page 9 there are $L^s$ equally likely inputs. At most $C K^s$ fit. Take the first $C$ quotient values of that construction. Exchange these selected inputs and outputs, leaving unserved inputs in the input sector. □
+
+For $L>K$, if $\log C/m$ stays strictly below $R$, concentration of $S/m$ around $p$ makes $P_*$ tend to zero. Above $R$ it tends to one. Both errors decay exponentially by binomial tail bounds for fixed gaps. Certainty costs $\lceil(L/K)^m\rceil$ exterior states because every core could be slow. Expected entropy and worst-case capacity answer different questions.
+
+§ 21   GENERALITY   /   A current without assuming any tree
+
+What if the actual population has nonlinear memories, different readers for each question and no fixed geometry? There is a weaker but more general bound.
+
+Theorem 13. Let $X$ be $N$ binary cells, $Y$ the word of shared answers, and $\pi$ a full-support product reference. Each pair of readers uses at most $k$ probes in total, including on off-support inputs, and agrees with disjoint probes on the support. Adaptive probes are allowed. Then
+
+    H(Y)\le(k-1)D_2(P_X\Vert\pi).
+
+Proof outline
+
+Every admissible single-site flip preserves all answers. Within each answer class replace the input law by the conditional reference on all admissible strings with those answers. This preserves $H(Y)$ and only reduces the divergence to $B_*$. Given the remaining sites, each site now has its reference law or is forced.
+
+Let $S$ sum the expected surprise $-\log\pi_i(X_i)$ on forced sites. Applying the divergence chain rule conditional on $Y$ and then conditioning each site on all others gives $B_*+H(Y)\le S$. For a forced site, flipping it violates a test using at most $k$ probes on the flipped input. In random reveal order the site is last among these probes with probability at least $1/k$. Then the earlier sites already force its value. Hence $B_*\ge S/k$. Combine. The full argument and the equality case are in Locality.md.
+
+A physical consequence
+
+For a uniform reference, a fixed-size interior $X$ and exterior $E$ undergoing a joint permutation, let $B_{\rm in}=N-H(X\mid E)$ initially. Then
+
+    H(E')-H(E)\ge H(Y)/(k-1)-B_{\rm in}.
+
+Indeed the left side is $H(X\mid E)-H(X'\mid E')$. With a bounded probe budget and little preparation this forces export even if the questions are correlated. All hardware carrying information must be charged.
+
+§ 22   FULL ENCOUNTER   /   Move the initial boundary earlier
+
+The repair theorem begins with a disordered network and an empty cell. Can the encounter that damages a healthy network itself make that cell available?
+
+Mean exterior entropy per core in the three-hop example. The last value uses asymptotically efficient joint ranking. A single unit ends at 5.172 bits. There is no monotone microscopic trajectory here.
+
+An exact finite construction
+
+Start with a uniformly chosen fast core, a raw independent fair bit $r$, an independent exterior value $e$ uniform on $0,\ldots,t_0-1$, and independent inherited answers. Use the first old answer $f$ in the encounter. Factor the counts as $K=ca$, $L=cb$ with $a+b=2t_0$.
+
+Reading deadline | $c$ | $a$ | $b$ | $t_0$
+
+Three hops | 5,040 | 3 | 37 | 20
+
+Four hops | 100,800 | 1 | 1 | 1
+
+Number a fast core by $(i,j)$ with $0\le i<c$ and $0\le j<a$. During the encounter make the replacement
+
+    ((i,j),r,e)\ \longmapsto\ ((i,y),0,j),\qquad y=(2e+r+f)\bmod(2t_0).
+
+Here $(i,y)$ runs through all core shapes. The first $a$ fine indices are fast. Every core is equally likely even conditional on the inherited answers. Re-encode those answers in the new shape. The unused cell has become zero. Its original distinction and information from the exterior now reside in the shape itself.
+
+§ 23   FULL ENCOUNTER   /   The same world supplies its own damage
+
+Serve the disturbed core
+
+At the intermediate cut the exterior carries $j$. The temporary clear cell is inside the world. With the same coarse index $i$, output the following fast index, receipt and exterior digit.
+
+    \begin{array}{c|ccc} &\text{fast index}&D&\text{exterior}\\ y<a &(i,y)&0&j\\ y\ge a &(i,j)&1&y-a \end{array}
+
+The flag detects a real network change on the service stroke. It does not report whether the preceding encounter changed the original healthy network. Apply the attachment rule of page 7.
+
+Run the world backward
+
+The flag selects the row. In the second row recover $y$ by adding $a$ to the exterior digit. In the first row $y$ is the final fine index. Recover $j$ from the remaining entry. Subtract $f$ modulo $2t_0$ and divide by two to recover $e$ and $r$. All inherited answers can be checked at each of the three cuts.
+
+At four hops the exterior has one state throughout. The fault is determined by $r⊕ f$. A fresh encounter with an inherited distinction produces a fair repair event. Half the inputs suffer an actual deadline failure and then receive a successful correction.
+
+Where the preparation went
+
+At three hops the exterior must have at least 37 possible values for this single-unit rule. It starts uniform over 20 of them, and the incoming core is already fast. At four hops the healthy core is a restriction to half of the original shapes. The incoming bit is fair in both cases. No initial blank receipt is used.
+
+This construction also explains page 12. There the raw bit arrives after the network has become uniform over all shapes. Here the bit participates in making that ensemble. Charging both sources would count the same distinction twice.
+
+§ 24   FULL ENCOUNTER   /   The exact current for the whole encounter
+
+Theorem 14. Under the healthy input ensemble of page 23, keep all old answers, end with one of $K$ fast cores per unit and record the actual service flags from the specified disturbance. The minimum asymptotic exterior entropy increase per unit over the whole interval is
+
+    \boxed{ 1-h_2(p), p=b/(a+b). }
+
+This gives $0.61568846$ bits at three hops and zero at four. The two deadlines use different healthy input ensembles. Both yield the same uniform distribution of challenged core shapes at the middle cut.
+
+Proof. Conditional on the inherited word, the entering interior has $\log K+1$ bits per unit. The final one has at most $\log K+h_2(p)$. Joint entropy conservation and initial independence force the difference outside. This argument allows collective service.
+
+In the explicit rule the exterior digit is uniform on $a$ values for no repair and $b$ values for repair. Conditional on the flag vector, concatenate these digits as one integer using the corresponding radices. Its law is uniform on $a^{m-s}b^s$ values if $s$ repairs occurred. The conditional entropy is $m[(1-p)\log a+p\log b]$. Revealing $s$ costs at most $\log(m+1)$ extra bits, and the law depends only on $s$. Subtract $m\log t_0$ and take the limit. □
+
+The two readings of the entropy balance
+
+At three hops, creating the fault lowers exterior entropy by $\log(20/3)=2.736966$ bits. Subsequent service raises it by $3.352654$ bits in the limit. The net is their difference. A single direct encounter costs $0.85$ bits. At 1,024 units the joint construction gives $0.620259$ per unit.
+
+The net expression equals the divergence of the receipt distribution from a fair bit. Its significance here comes from a fair incoming bit, unchanged fast capacity and no extra internal output states. It is not a universal entropy law for biased failures.
+
+§ 25   TIME   /   What reverses when time reverses?
+
+The current has a source
+
+An archive before repair can distinguish many slow networks. A repaired archive must occupy fewer network states. The receipt keeps one particular distinction alive. What does not fit in the repaired population must cross the chosen boundary or have been predictable from the beginning.
+
+This predicts an entropy increase of the exterior at completed service, relative to its preparation. It need not increase monotonically at each microscopic step. Initial correlations, a different distribution of damage, retained work registers or a changing boundary can change its sign.
+
+When does it imply heat?
+
+For an exterior initially Gibbs at temperature $T>0$ with unchanged Hamiltonian, let $Q_E$ be its mean energy gain. In bits, expanding the Gibbs relative entropy gives
+
+    \frac{Q_E}{k_{\rm B}T\ln2} =H(E')-H(E)+D_2(P_{E'}\Vert\pi_T).
+
+The information lower bound from page 8 for $L\ge K$ still holds if the initial exterior is independent and mixed. Calling the energy gain heat requires a bath model with suitable work accounting. A finite full-support bath alone may lack the state capacity for exact deterministic repair on every input. The sharp quotient construction uses an initially fixed memory. It does not prove thermal attainability.
+
+No universal sign
+
+Pair each admissible input with its output and reverse the microscopic trajectory. The returned quotient and the receipts now reconstruct defective networks. The exterior loses exactly the entropy it gained in forward service. At the invariant uniform distribution of a closed permutation, the exterior marginal is stationary.
+
+The service condition selects a direction relative to an ensemble of inherited obligations. The derivation leaves open why that ensemble, a supply of damaged configurations and usable exterior capacity occur together on one temporal side.
+
+§ 26   RESEARCH NOTES   /   What was checked and what is open
+
+Checks in the accompanying archive
+
+Run python run.py after extraction. The full option adds Lean 4.19 and the offline browser tests. The checks include exhaustive small encoders, exact network counts, inverse maps, the finite capacity curve, active growth, symbolic routing, reconfiguration in both directions and tests of the general entropy inequalities.
+
+Archive_Geometry.lean verifies selected lemmas. These cover cancellation, the boundary of a path, elementary slides, compensated XOR, length bounds given a cover, accumulation over steps, a packing inequality, the rank inverse and the service and disturbance inverses. The classification, entropy argument, optimality, locality hypotheses and large constructions remain written mathematics. No independent peer review or priority claim is implied.
+
+Related work
+
+Rawat et al., Locality and Availability in Distributed Storage studies disjoint recovery sets. Mazumdar, Chandar and Wornell, Update-Efficiency and Local Repairability Limits for Capacity Approaching Codes studies the cost of changing encoded information. Here we fix the logical question names and require two independent readings for each.
+
+The random reveal proof uses an idea from Paturi, Pudlák and Zane, Satisfiability Coding Lemma. For the thermodynamic equality and its qualifications see Reeb and Wolf, An improved Landauer principle with finite-size corrections.
+
+The unresolved physical step
+
+The fast growth mechanism uses supplied ports. The optimal rank repair has unrestricted coordination. The local slides use a supplied schedule. These are distinct constructions. A single autonomous microscopic rule with a finite maintenance window that reaches the optimal rate on endogenously generated damage remains open.
+
+Parent study One Bit for a Whole Past.

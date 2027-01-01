@@ -1,0 +1,1745 @@
+[[page 1]]
+DISTINCTIONS      /   GRAVITY                                                                           SYNTHESIS
+
+DISTINCTIONS      /   GRAVITY AND THE COMMON WORLD
+
+The Cost of Measuring Geometry
+If a world has to pay for the records that reveal its shape, what makes that shape
+respond to the records?
+           No links                     One link                Fork or merge                   Chain
+
+              1                          2/3                         4/3                          2
+
+Three events in a small causal interval. Arrows show possible messages. A ring marks two receipts in one direction.
+Each number gives the mean extra records for the service in §2.
+
+A count that measures curvature
+A failed handoff and a crowded port put different demands on an observer. In four spacetime
+dimensions their dependence on motion cancels at first curvature order if identical records
+cover both demands. Among dimensions of at least three, only four passes this test. Scalar
+curvature remains, with a calculable sign and coefficient.
+
+A separate reason for Einstein dynamics
+Ask two arrays of records to describe the same history using different sequences of local clock
+advances. Within a specified canonical class, requiring agreement on the relabeling of both
+records and measuring rods fixes the gravitational kinetic law. The reference fields enter the
+source. Sections 40–42 link agreement to memory under hidden ordering errors.
+
+  The gap is physical. A dissipative repair bill does not specify a conservative force. We
+  give an explicit conservative realization of the static coefficient and an equally explicit
+  ambiguity in the response of an optimally repaired observer.
+
+Research draft · 29 December 2026 · With three technical supplements and numerical checks
+
+The Cost of Measuring Geometry      /   Working paper                                    29 December 2026        1
+
+[[page 2]]
+DISTINCTIONS    /   GRAVITY                                                  01   THE QUESTION
+
+Where gravity entered the last construction
+We knew how to send a message along a curved path. We could also make every
+faster alternative fail. We had not established what happened to the path when we
+loaded the sender with fuel.
+
+In The Geometry of Possible Interactions, three transverse hopping lengths suffice for a family
+in which the low-frequency cone, earliest free arrival and fastest one-particle delivery under
+on-site controls agree in a continuum limit. The result determines an optical metric. Several
+choices of physical clock rate give the same trips. In the special curved plane-symmetric
+vacuum, the relation N ∝ F −1/3 between clock rate and optical scale followed by imposing
+the vacuum equation.
+
+Three distinct implications to prove
+Does observable geometry change the resources needed to keep records? If it does, is the price
+a source of force on the geometry? If that force exists, what determines the time evolution?
+A positive answer to any one leaves the others open.
+
+What we can establish
+Sections 2–11 derive a small-interval service load from order comparisons and price it with a
+finite-activity repair model. Sections 12–16 distinguish stored energy from dissipated power
+and exhibit an exact response ambiguity. Sections 17–25 derive a local gravitational law
+from common clock comparisons. Sections 26–37 combine the results. Sections 38–42 add a
+geometric check and derive the clock condition from a specific memory test.
+
+Where we start
+The service rule can run on a finite partial order. Its geometric expansion assumes local
+intervals that sample a smooth Lorentzian manifold with its volume measure. This paper
+does not derive that manifold from an arbitrary relation. The clock argument has separate
+canonical hypotheses. In particular, the restricted optical family of the earlier paper does not
+supply arbitrary variations of a spatial metric.
+
+  An observation of curvature, a term in the energy that depends on curvature and a field
+  equation for geometry have different experimental meanings. Each implication requires
+  separate evidence.
+
+The Cost of Measuring Geometry   /   Working paper                        29 December 2026    2
+
+[[page 3]]
+DISTINCTIONS       /   GRAVITY                                                                02    THE MACHINE
+
+One handoff, one spare, three records
+Choose three distinct service events a, b, c in a small window. The intended exchange is
+between a, b. The orientation is chosen after the availability check, so either causal order
+suffices. A third event offers a backup and makes competing claims on the same ports. The
+machine tests every comparable pair, even when a relay is also possible.
+
+Two ways to need another record
+If the two primary events cannot reach each other, preserve a pending item for a later ex-
+change. Also give each event one built-in incoming and one outgoing receipt slot. A second
+claim in either direction requires one extra receipt. Write i ≺ j for a possible directed message
+                                               −
+and i k j for incomparable events. Write d+
+                                          i , di for the outgoing and incoming counts within
+the triple. The load is
+                                               X
+                                                                  −
+                                 C = 1a∥b +           i − 1)+ + (di − 1)+ .
+                                                    (d+
+                                                i
+
+For independent binary receipt values and a separate pending value these counts are exact
+for zero-error storage given the flags, with the reserved slots dedicated to their own ports.
+With m values still needed after the built-in slots, there are 2m possible continuations to
+distinguish. There is no such lower bound for perfectly correlated copies.
+
+The mean load
+Sample independently from a continuous distribution, or uniformly without replacement from
+a finite interval. Let P be the probability a specified pair is comparable. Let Q be the mean
+of the probabilities a specified vertex precedes both others or follows both. Exchangeability
+gives
+                                          W = EC = 1 − P + 6Q.
+
+There are three possible vertices and two directions. The six is fixed by the service graph.
+On a chain the first event sends twice and the last receives twice.
+The primary request, the spare, the slot capacities and the requirement to keep all receipts are protocol choices.
+The service counts a missing primary even if the spare is available. It does not optimize over every possible coding
+or routing strategy.
+
+The Cost of Measuring Geometry      /   Working paper                                     29 December 2026        3
+
+[[page 4]]
+DISTINCTIONS    /   GRAVITY                                               03     THE GEOMETRIC EXPERIMENT
+
+A laboratory with no coordinate grid
+Let o be a point in a smooth spacetime of dimension n ≥ 3, signature (− + · · · +). Choose a
+future unit velocity u and two tips
+
+                              p = expo (−ℓu/2),               q = expo (ℓu/2).
+
+Use a causally convex normal neighborhood containing the diamond D = I + (p) ∩ I − (q). The
+duration ℓ is the proper time on that observer’s central geodesic. The order experiment itself
+needs only membership and precedence. To compare different scales we need a duration or a
+volume calibration.
+
+How events enter
+Conditioning a homogeneous Poisson sample on the population of a window gives independent
+uniform locations in its spacetime volume. Choosing three different sample indices therefore
+gives the required law given at least three. Uniform sampling is an assumption about event
+production. A preferred supply of records in coordinate time can change the expansion. Write
+V for the volume of the diamond and V+ (x) for that of the subinterval between x and q. The
+directed probabilities obey
+                                             Z
+                            +          1
+                           Jm =                      V+ (x)m dVx ,    m = 1, 2.
+                                     V m+1       D
+
+     −
+Let Jm use the opposite tip. Thus P = 2J1+ and Q = (J2+ + J2− )/2. This expression is useful
+even when the only available experiment is to count events.
+
+The curvature convention
+Use positive spatial scalar curvature for a round sphere. Denote spacetime scalar curvature
+by R, and let U = Ricg (u, u). Only the choice of u enters U .
+
+  Comparing the same service at different velocities is a test of whether its cost can supply
+  a local scalar term in a metric theory with no preferred frame. General covariance by
+  itself permits an apparatus with a physical velocity field and a price depending on U .
+
+The Cost of Measuring Geometry   /   Working paper                                    29 December 2026   4
+
+[[page 5]]
+DISTINCTIONS      /   GRAVITY                                                04   THE CENTRAL CALCULATION
+
+Two measured probabilities
+Theorem 1. For the symmetrized experiment at fixed u,
+
+                                  P = Pn [1 + ℓ2 (aP R + bP U ) + O(ℓ4 )],
+                                  Q = Qn [1 + ℓ2 (aQ R + bQ U ) + O(ℓ4 )],
+
+where
+                                   Γ(n + 1)Γ(n/2)                   Γ(n)Γ(n + 1)
+                           Pn =                   ,          Qn =                .
+                                      2Γ(3n/2)                         3Γ(2n)
+The four coefficients are
+                                       n2                   2bP
+                         bP = −                   , aP = −      ,
+                                12(n + 1)(3n + 2)          n+2
+                                       3n2                   (5n + 4)bQ
+                         bQ = −                   , aQ = −                 .
+                                32(n + 1)(2n + 1)          (n + 2)(3n + 2)
+
+The expansion is local on smooth bounded families with a common normal neighborhood and
+bounded boosts. It makes no use of the metric field equations.
+
+In four dimensions
+
+                                   1
+                              P = 10    1 + ℓ2 (2R/315 − 2U/105) + O(ℓ4 ),
+
+                                    1
+                              Q = 105    1 + ℓ2 (R/105 − U/30) + O(ℓ4 ).
+In the difference −P + 6Q the two coefficients of U are 1/525 and −1/525. The coefficients
+of scalar curvature are −7/11025 and 6/11025. Thus
+
+                                              67   ℓ2
+                                        W =      −     R + O(ℓ4 ).
+                                              70 11025
+
+The small difference between two larger terms matters. The effect can be destroyed by a small mismatch in the
+physical exposure of the two classes of records. Sections 5--7 give a direct proof and connect it to small-diamond
+and causal-set calculations.
+
+The Cost of Measuring Geometry      /   Working paper                                   29 December 2026        5
+
+[[page 6]]
+DISTINCTIONS       /   GRAVITY                                          05    WHY TWO TEST METRICS SUFFICE
+
+Controlling the lightlike boundary
+Proof. In normal coordinates rescaled by ℓ, the first metric correction is quadratic in ℓ and
+linear in the curvature tensor at o. A scalar linear in that tensor invariant under all spatial
+rotations and reflections is a combination of R, U . Indeed contractions of the two antisym-
+metric pairs use the metric and at most two copies of u. Exchanging the tips preserves our
+statistics, so odd orders vanish in a smooth signed expansion.
+
+A domain estimate for the expansion
+Use past normal coordinates at the upper tip with frame parallel along the axis and distances
+divided by ℓ. The other tip has coordinates (1, 0). Write t, r for past time and radius,
+v = t + r, z = (t − r)/v. The outer cone is z ≥ 0. Along fixed z ∈ [0, 1] and direction, v
+ranges from zero to a smooth perturbation of one. To see regularity at the lower tip, solve
+for the lower light cone as 1 − t = rk(r, θ). The squared interval equation divided by r2 is
+smooth with a simple root k = 1 in flat space. At the rim the two boundaries are transverse.
+
+Nested intervals very close to null
+For the subinterval from the origin to (t, rθ), choose the first spatial axis along θ. Dilate
+                                                                  √
+its two null coordinates by v, vz, the transverse coordinates by v z, and divide the pulled-
+back metric by v 2 z. This takes the flat subinterval to unit size. The curved metric remains
+uniformly smooth in ℓ, including as z ↓ 0. Indeed in normal coordinates the correction on
+vectors A, B at y is a smooth bilinear expression in A ∧ y, B ∧ y, times ℓ2 . This follows from
+the radial metric expansion with integral remainder, or the Jacobi equation along the radius.
+                                     √
+Each dilated wedge costs at most v 2 z. The rescaled correction is O(ℓ2 v 2 ) with the same
+uniform derivative control.
+The normalized diamond stays in a fixed coordinate box for sufficiently small ℓ, by continuity of the null cones and
+causal convexity. Its volume is smooth by the outer-cone argument. Restoring units supplies the integrable factor
+v n z n/2 in scaled coordinates.
+
+The Cost of Measuring Geometry      /   Working paper                                     29 December 2026        6
+
+[[page 7]]
+DISTINCTIONS       /   GRAVITY                                                      06   PROOF BY INTEGRATION
+
+The view from a common origin
+These estimates allow Taylor expansion inside the integral, also for one smooth parameter
+variation with uniformly bounded metric jets. For detail on the wedge expression, along a
+radial geodesic with initial vector y, the Jacobi tensor in a parallel frame solves
+                                           Z t
+                              J(t) = tI −      (t − s) Ry (s)J(s) ds.
+                                                       0
+
+Each Ry (s) contracts curvature with two radial vectors. In the iterated integral, the outer
+contractions on the two free vectors vanish on their radial components by antisymmetry. This
+supplies the two wedges for J(1)⊤ ηJ(1) − η, with smooth bounded coefficients. All arguments
+are local. No bound over arbitrarily large boosts is asserted.
+
+Integrating the flat interval
+Take tips at times ±1/2 and write W µ = q µ − X µ for the separation from the root event X to
+the upper tip in flat space. In this proof only, W µ denotes a vector. Set v = W 0 + |W|, z =
+(W 0 − |W|)/v. The flat measure is proportional to
+
+                                               v n−1 (1 − z)n−2 dv dz dΩ.
+
+The fraction of the diamond to the future of X is (v 2 z)n/2 . Integrating its m-th power gives
+
+                                            (0)     B(mn/2 + 1, n − 1)
+                                           Jm   =                      .
+                                                    (m + 1)B(1, n − 1)
+                        (0)              (0)
+This gives Pn = 2J1 , Qn = J2 . Conditional on the event that the other m samples lie to
+the future, the two variables have independent beta distributions
+
+                       v ∼ Beta((m + 1)n, 1),               z ∼ Beta(mn/2 + 1, n − 1).
+
+Directions are uniform. The remaining samples are independent in the subinterval.
+The conditional distribution reduces the calculation to two beta integrals. It also gives the finite-size counterexam-
+ple in §10.
+
+The Cost of Measuring Geometry       /    Working paper                                    29 December 2026         7
+
+[[page 8]]
+DISTINCTIONS       /   GRAVITY                                                   07   TWO CURVATURE PROBES
+
+Changing volume while preserving order
+To fix the two coefficients use g = e2σ η, σ = at2 + b|x|2 , in coordinates centered on the
+observer. The order is unchanged. After scaling the tip separation, the measure acquires the
+relative factor 1 + nℓ2 σ + O(ℓ4 ) in unit coordinates. Replacing coordinate duration by proper
+duration changes the correction only at fourth order. At the origin,
+
+                        R = 4(n − 1)(a − (n − 1)b),              U = 2(n − 1)(b − a).
+
+They are independent for n > 2.
+
+Moments of a future sample
+The central time variance of a uniform flat sample is A = 1/[2(n + 1)(n + 2)]. Each spatial
+variance is B = n/[4(n + 1)(n + 2)], by integrating cross-sections of radius 1/2 − |t|. With
+index notation suppressed, put τ 2 = v 2 z and let e0 be the time axis. The second moment of
+one future sample given its root is
+
+                                 (q − W/2)⊗2 + Bτ 2 η −1 + (A + B)W ⊗2 .
+
+This is the Lorentz transform of the centered covariance plus the squared midpoint. For the
+                    +
+relative change of Jm , form the matrix
+
+                D = Em (q − W )⊗2 + m{(q − W/2)⊗2 + Bτ 2 η −1 + (A + B)W ⊗2 }
+                       − (m + 1)[Bη −1 + (A + B)e⊗2
+                                                 0 ].
+
+                                                                                                          P
+The subtraction normalizes all m + 1 samples. The required coefficient is n(aD00 + b                           iD
+                                                                                                                   ii
+                                                                                                                        )
+with spatial i. Substitute W = v(1 + z)/2, |W| = v(1 − z)/2 and use EX = (a0 )j /(a0 + b0 )j
+                                   0                                                        j
+
+for beta parameters a0 , b0 , with rising factorials. Matching to am R + bm U gives §4.                           □
+The replay performs the last substitution symbolically for all n. The pair term also follows by normalizing the two-
+chain expectation in Roy, Sinha and Surya. The fork is an order event with no requirement on the relation between
+its two leaves.
+
+The Cost of Measuring Geometry         /   Working paper                                  29 December 2026          8
+
+[[page 9]]
+DISTINCTIONS                            /       GRAVITY                                                           08   DIMENSION TEST
+
+Why the cancellation occurs in four dimensions
+Theorem 2. With equal record exposure, the order-ℓ2 mean cost is independent of the central
+velocity in every smooth background if and only if n = 4, among integer dimensions n ≥ 3.
+
+Proof. Define the ratio of the two directional terms
+
+                                                              6Qn bQ    6 2n Γ((n + 1)/2)Γ(3n/2 + 2)
+                                                     rn =             =          √                   .
+                                                               Pn b P              πΓ(2n + 2)
+
+The coefficient is −Pn bP (1 − rn ). It must vanish because U need not be independent of
+velocity. The gamma recursion gives
+
+                                                                  rn+2    3(3n + 4)(3n + 8)
+                                                                       =                    < 1.
+                                                                   rn    16(2n + 3)(2n + 5)
+
+Now r3 = 99/64, r4 = 1, r5 = 663/1024. Each parity sequence decreases, proving the claim.□
+
+                                        1.547
+     Ratio of directional terms
+
+                                  1.5
+
+                                                      1.000
+                                  1.0
+
+                                                                       0.647
+
+                                  0.5                                                 0.420
+                                                                                                  0.272
+                                                                                                          0.176
+                                                                                                                        0.114
+                                  0.0
+                                            3             4             5               6           7      8              9
+                                                                               Spacetime dimensions
+
+A ratio of one removes the response to a change of velocity at fixed duration. In two dimensions U                              = −R/2
+identically, so the directional test has no power.
+
+What can undo the selection
+If a crowded port requires w times the exposure of a missed primary, the ratio is wrn . Any
+candidate dimension can pass by taking w = 1/rn . Even in four dimensions changing the
+tariff to w = 1 + δ leaves a directional coefficient −δ/525. The identification of equal records
+needs a physical justification.
+
+The Cost of Measuring Geometry                                /    Working paper                               29 December 2026      9
+
+[[page 10]]
+DISTINCTIONS      /   GRAVITY                                                  09   HOW MUCH WAS CHOSEN?
+
+Classifying every small integer charge
+Assume time reversal and exchange of the two primary labels do not change the number
+of extra records. Allow a deterministic charge of zero, one or two for any labeled triple.
+Normalize the antichain charge to one. The averages over primary pair choices on the other
+shapes have the form a/3, b/3, c/3, with integers 0 ≤ a, b, c ≤ 6.
+
+Four exhaustive possibilities for the order
+Let T denote the probability of a totally ordered triple. Counting edges and possible common
+roots gives the probabilities in the table. The curvature columns are absolute corrections
+multiplying ℓ2 R, ℓ2 U with column scales as shown.
+
+                  Shape                Probability             Flat   55125[R] 7875[U ]
+
+                  None                 1 − 3P + 6Q         53/70           −75           30
+                  One edge             3P − 12Q + T       33/175               47      −16
+                  Fork or merge 6Q − 2T                    9/175               26      −13
+                  Chain                T                   1/350                2       −1
+
+For the last row condition on a specified earliest root and its two future events. They must
+be comparable. Thus T = 3J2+ E2 [Psub ]. In the flat conditional law E2 τ 2 = 15/28, E2 (W 0 )2 =
+4/7, E2 (W i )2 = 1/84. Inserting §4 in the subinterval gives the row, including the contribution
+from J2+ .
+
+The complete list of averages
+Velocity independence requires 16a + 13b + c = 90. Checking a = 0, . . . , 6 leaves only
+
+                                   (2, 4, 6),     (3, 3, 3),      (4, 2, 0).
+
+Their scalar coefficients are −1/11025, 0, +1/11025. Requiring the fully ordered case to cost
+two selects our averages. This is a classification of averages under these restrictions. Different
+devices can realize the same average.
+With two events the only nonconstant mean is affine in P , so velocity independence already kills the curvature
+signal. Three events are minimal for this order-only, fixed-population test.
+
+The Cost of Measuring Geometry     /   Working paper                                 29 December 2026       10
+
+[[page 11]]
+DISTINCTIONS     /   GRAVITY                                                     10   FINITE SIZE
+
+A counterexample one order later
+The velocity cancellation is not exact at finite size. In flat coordinates centered at the obser-
+vation event take a constant null covector l and a small conformal perturbation
+
+                                      gµν = (1 + ξ(l · x)4 )1/2 ηµν .
+
+Take a sufficiently small neighborhood that the factor is positive. At the center even the
+full curvature vanishes. Causal order is unchanged. In four dimensions the volume weight is
+exactly 1 + ξ(l · x)4 .
+
+A nonzero response
+At fixed proper tip separation the flat coordinate endpoints shift by O(ξℓ5 ). The unweighted
+flat order fractions are independent of endpoints. In the first variation of the weight the
+original tips therefore suffice. In the rest frame normalize |l(u)| = 1 temporarily. For m = 1, 2
+                                            +
+put Dm equal to the relative derivative of Jm in ξℓ4 at zero. The exact result is
+
+                                 D1 = 1/315,          D2 = 131/23100.
+
+To verify it, take Y = l(W ) with sign fixed by l(u) = 1. In §6, Y is uniform between vz and v
+given these two variables, by the uniform sphere direction. A sample in the future subinterval
+has null separation BY from the tip with B ∼ Beta(2, 2), independently of W . This beta law
+follows by integrating the transverse disk at fixed null coordinate. Thus
+
+                Dm = Em [(1/2 − Y )4 + m(1/2 − BY )4 ] − (m + 1)E[(1/2 − B)4 ].
+
+Expanding the fourth powers yields the values above. Restoring the normalization,
+
+                                                     4
+                                      ∂ξ W |0 =          ℓ4 (l · u)4 .
+                                                  606375
+
+  At this order the observer’s motion is visible. Treating the finite experiment as an exact
+  scalar-curvature action would therefore add a false physical prediction.
+
+The Cost of Measuring Geometry   /   Working paper                        29 December 2026    11
+
+[[page 12]]
+DISTINCTIONS       /    GRAVITY                                                    11    FROM EVENTS TO POWER
+
+What it costs to keep the extra records
+Assign each additional record the same mean occupancy time on the same hardware. Consider
+stationary populations in these proportions. A record can lose its correct bit to a thermal
+leak. It is actively repaired through channels powered by a common supply. Write j ≥ 0 for
+half the bare energy gap in thermal units and β for inverse temperature.
+
+The optimum with one shared error target
+Let λi be the total passive attempt coefficient in application i. At error pi , the unavoidable
+net damage rate is λi l(pi ), with
+
+                        l(p) = e−j − 2 cosh(j)p,             d(p) = 12 log((1 − p)/p) − j.
+                           P                   P
+Use one error budget            λi p i ≤ p ∗       λi below the passive error, and total active flip activity
+A including reverse flips. In the model of the repair supplement, the sharp minimum is
+                                2L                                                 X
+                       Pmin =      [d(p∗ ) + artanh(L/A)] ,           L = l(p∗ )        λi < A.
+                                 β                                                 i
+
+Indeed the log-sum inequality at fixed net active flux Li and activity Ai costs 2Li artanh(Li /Ai )
+in entropy per time. Passive entropy adds 2Li d(pi ). Convexity of artanh(1/x) for x > 1
+equalizes activity per net defect. Strict convexity of l(p)d(p) on the permitted range and the
+affine form of l equalize the errors. The rates in the supplement attain equality.
+
+Why the two marginal prices coincide
+If events arrive at rates Ci with mean occupancy τ , then λi = λ0 τ Ci . Minimum power depends
+         P
+only on     Ci . The two applications can therefore be priced by one derivative even when the
+supply is close to saturation.
+This assumes a common error criterion and record populations without a trade of damage through other currents.
+It prices stationary protection. Initial writing, routing, comparison and disposal still require separate accounting.
+
+The Cost of Measuring Geometry       /   Working paper                                    29 December 2026        12
+
+[[page 13]]
+DISTINCTIONS                              /   GRAVITY                                                     12    RESERVE AND READOUT
+
+A price measured before introducing gravity
+Let L = L1 W at a fixed trial rate per unit proper spatial volume. The slope of the optimal
+power with respect to mean extra records at Wflat = 67/70, y = L1 Wflat /A < 1, is
+
+                       ′             2L1                         y
+                      Pmin (Wflat ) =       d(p∗ ) + artanh y +          .
+                                      β                        1 − y2
+
+                                 3.5
+
+                                 3.0
+      Normalized minimum power
+
+                                 2.5
+
+                                 2.0
+
+                                 1.5                    The local slope prices both kinds of damage
+
+                                 1.0
+
+                                 0.5
+
+                                 0.0
+                                    0.0             0.2                0.4                 0.6                 0.8           1.0
+                                                                 Net damage / available repair activity
+
+Example with d(p∗ ) = 0.7. The derivative diverges as the available activity is exhausted. The small-curvature
+expansion requires a nonsingular operating margin.
+
+Three quantities with different units
+The event count is dimensionless. Power per volume is energy per time and volume. A local
+inventory sized to run for a mean service duration τb can store an energy density τb Pmin if
+energy can be used with unit efficiency. This is a specific design, with no worst-case guarantee.
+A different design might draw from a remote supply and store almost nothing locally. For
+construction, let each concurrently occupied slot require stored energy Eb , at trial density per
+unit time r. A model inventory is then
+
+                                                        E(W ) = Eb rτ W + τb Pmin (W ) + Eother .
+
+Both positive slopes can be measured by varying demand in a flat apparatus. Here the other
+term is held fixed. If a fixed number of slots has already been fabricated, its local marginal
+capital slope can vanish.
+
+  A change in the required inventory is a design comparison. A moving gravitational de-
+  gree of freedom can feel it only through an actual reversible or dissipative coupling. A
+  comparison between two proposed designs does not exert a force.
+
+The Cost of Measuring Geometry                            /   Working paper                                     29 December 2026   13
+
+[[page 14]]
+DISTINCTIONS       /   GRAVITY                                              13    A CONSERVATIVE REALIZATION
+
+A machine that does feel the price
+Fix a static geometry g = −dt2 +h in a calibration patch. Membership and comparison can be
+tested using spatial travel times. Two events are related precisely when their time separation
+exceeds the corresponding h-distance, ignoring ties of measure zero. The calculation of §2
+needs no curvature input.
+
+A revolving account
+Let s be any adjustable parameter of the hardware that controls these travel times. In one
+cell prepare a cyclic service table with a fraction of its period in each outcome equal to that
+outcome’s probability. This can be organized by sorting the trials by their charge. Its value
+cs (θ) lies in [0, 2] and its mean is W (s). To use a smooth coupling convolve the table on the
+circle with a fixed smooth probability kernel. This preserves the mean. The construction
+uses a continuously updated table indexed by the geometry. It is an ideal realization of an
+input-output law. On an angular coordinate θ of period 2π and canonical momentum p, take
+the positive autonomous Hamiltonian
+
+                                         Hcell = ω|p| + e cs (θ),      e > 0.
+                                                                                                  H
+On a positive rotating orbit of energy E > 2e, θ̇ = ω. The action I = (2π)−1                          p dθ gives
+
+                               E = ωI + eW (s),             h−∂s Hcell i = −e∂s W.
+
+Both identities follow by direct integration. There is no prescribed driving schedule. A
+population of uniform phases supplies this mean force instantly at frozen s. For varying s on
+                                                           R
+a fixed time interval, the integrated force error is O((1 + |ṡ| dt)/ω) while the positive branch
+persists, by integrating a bounded periodic primitive on a compact smooth parameter range.
+The rotor supplies an example of reciprocal pricing. It requires a mechanism that presents the comparison table to
+the rotor. Merely logging the result after a trial is complete need not couple the table to the geometry. The coupling
+law is separate from the existence of records.
+
+The Cost of Measuring Geometry       /     Working paper                                  29 December 2026         14
+
+[[page 15]]
+DISTINCTIONS    /   GRAVITY                                              14   A SECOND REALIZATION
+
+What counts as evidence for a force?
+Suppose the static comparison has mutually exclusive outcomes a of probability pa (s). In a
+                           P p
+finite register use |ψs i = a pa (s)|ai, a ground state with gap ∆ > 0. One example of an
+uncharged generator is ∆(I − |ψs ihψs |). Give the extra records a controllable energy e, so the
+                              b with C|ai
+perturbed generator contains eC          b = Ca |ai.
+
+A change in the price is measurable
+For any smooth gapped realization with this output distribution at zero price, differentiating
+the normalized ground-state equation gives
+
+                      ∂e E0 (s, e)|0 = W (s),    ∂e [−∂s E0 (s, e)]|0 = −∂s W (s).
+
+This tests an actual incremental conservative force. The result holds for arbitrary extra
+degrees of freedom if the perturbation is precisely the charge observable and the gap is main-
+tained. A background energy independent of e cancels.
+
+Using one flag even at finite coupling
+Pick one of the two possible extra slots uniformly and test whether it is occupied. The flag
+has probability p = W/2. In the two-state projector example with extra term 2e|1ih1|, the
+lower eigenvalue is                    h                         i
+                                                p
+                           Fe (W ) = 21 ∆ + 2e − (∆ + 2e)2 − 4∆eW .
+                      p
+Thus Fe′ (W ) = ∆e/    (∆ + 2e)2 − 4∆eW > 0 near the working point. This function preserves
+the cancellation for the whole range of positive e. An arbitrary nonlinear charge on each
+possible outcome need not do so.
+
+  We supplied the preparation Hamiltonian in the second example. It contains the outcome
+  probabilities, so it cannot explain how a raw network learns them for free. The mixed
+  derivative test, in contrast, needs no particular synthesis of the state.
+
+The Cost of Measuring Geometry   /   Working paper                            29 December 2026   15
+
+[[page 16]]
+DISTINCTIONS                                  /   GRAVITY                                                       15     A SHARP OBSTRUCTION
+
+Two optimally repaired machines can disagree
+A complete unperturbed work history can still miss the force exerted by a new load. Let
+g = ±1 now denote a binary geometry setting, and r = ±1 a record of it. The energy
+including a load E is
+
+                                                       UE = −Jgr + E(N0 − νg),                   N0 > ν > 0.
+
+The settings can be two optical profiles from the preceding paper. Each machine has the
+same measured clock factors in these settings. The record has a thermal leak, and a powered
+repairer attains §11’s lower bound at the prescribed error.
+
+What the zero-load experiment cannot reveal
+Give the geometry two driven transition channels c = ±1. On the way between the same two
+settings the load sees a barrier clock factor N0 − νc a, with −1 ≤ a ≤ 1. At E = 0 all rates,
+energies, heat and work histories agree, even with channel labels. In the explicit finite-state
+model of the repair supplement the exact stationary susceptibility is
+
+                                                                  ∂E Eg|0 = βν(1 + a tanh bg ).
+
+Here bg is the common drive strength. The extreme responses differ by the factor e2bg . Both
+include reaction of the record on the optical setting.
+                                     2.0
+      Response / equilibrium scale
+
+                                     1.5
+                                                                          Same unloaded history at each drive
+
+                                     1.0
+
+                                     0.5
+
+                                     0.0
+                                        0.0             0.5               1.0                 1.5                    2.0           2.5
+                                                                       Drive strength in thermal units
+
+Each vertical section compares machines at a fixed drive strength. Minimum power refers to record repair with
+fixed leak, target accuracy and active traffic. A test with the payload actually present can measure the missing
+barrier data.
+
+The Cost of Measuring Geometry                                /   Working paper                                       29 December 2026   16
+
+[[page 17]]
+DISTINCTIONS    /   GRAVITY                                                     16    THE HIDDEN VARIABLE
+
+How much ambiguity does dissipation allow?
+Orient each transition e : i → j of a finite continuous-time machine, retaining parallel chan-
+nels. Let ke± denote its rates at zero load. With stationary probabilities πi , define the
+one-way fluxes ue = πi ke+ , ve = πj ke− , currents Je = ue − ve , and activities Ae = ue + ve .
+Adding energy ENi in well i and EBe at the intervening barrier gives an admissible response
+ke+ (E) = ke+ exp[βE(Ni − Be )], with the corresponding reverse formula. The ratio obeys local
+detailed balance for every Be .
+
+A measurable part and an interval
+Let L act on column observables and solve −Lψ = f − πf . Differentiate πL = 0 and the
+normalization of π. The exact result is
+                                                            X
+                         ∂E πf = −β Covπ (N, f ) − β             Be Je (ψj − ψi ).
+                                                             e
+                                                        P
+For example, the terms multiplying Ni sum to β              i πi Ni (Lψ)i . Independent barrier intervals
+of half-width ae give the exact response radius
+                                              X
+                                     Rf = β        ae |Je (ψj − ψi )|.
+                                               e
+
+At equilibrium it vanishes. In a driven observer it can be nonzero despite exact knowledge of
+all unperturbed marked transitions.
+
+A price for the missing response
+                                 P                         P
+On uncertain edges put D =          Ae (ψj − ψi )2 , σ =     Je log(ue /ve ). Since 2Je2 /Ae ≤
+                                                         p
+Je log(ue /ve ), Cauchy–Schwarz yields Rf ≤ β(max ae ) σD/2. The supplement proves an
+attainable stronger bound at fixed total activity and constructs finite reservoirs for a specified
+service horizon.
+
+  Even the conservative case leaves room for different stiffnesses. The same stationary
+  force can sit at the minimum of many potentials with different second derivatives. A
+  gravitational equation needs a principle for comparing changes.
+
+The Cost of Measuring Geometry   /   Working paper                                   29 December 2026   17
+
+[[page 18]]
+DISTINCTIONS      /   GRAVITY                                                 17   THE DYNAMICAL QUESTION
+
+What if a change of schedule leaves a record?
+Suppose we use three independent scalar readings to label nearby places. A change of spatial
+coordinates changes their displayed values. This alone gives no evidence of a changed world.
+We can use the three readings as addresses and compare the remaining measurements at
+matching addresses.
+
+The two-order experiment
+Advance a local description by two small amounts, one uniform and one varying across the
+region. On another copy reverse the order. Denote the two profiles by 1, M and the step
+size by ε. The difference at order ε2 is the commutator of the infinitesimal advances. The
+three independent gradients assign a unique displacement to the changes of the position
+records. Compare every other reading with its predicted change under this same displacement,
+including the stretching of measured distances.
+
+An operational version of the assumption
+Let r be the vector of remaining discrepancies at this order in any finite collection of readings.
+With independent Gaussian readout error of fixed positive covariance Σ, the relative entropy
+in nats between the aligned output laws is
+
+                                        DKL = 12 ε4 r⊤ Σ−1 r + o(ε4 ).
+
+This follows by expanding the two normal densities with equal covariance. With order ε−4
+independent trials the distinction survives precisely when r 6= 0. Requiring o(ε4 ) relative
+entropy for every such test forces the common relabeling condition. One can instead compare
+exact readings directly.
+
+  This condition has physical content. It treats the two orders as ways of describing the
+  same local history. A powered operation that wears out a component in one order can
+  legitimately fail. Merely having durable records does not make this a change of description.
+
+The comparison concerns mixed derivatives. Differences of positive profiles give signed variations without requir-
+ing a machine that physically undoes dissipation. The exercises here test a hypothesis about synchronization. They
+do not manufacture arbitrary local advances.
+
+The Cost of Measuring Geometry      /   Working paper                                  29 December 2026        18
+
+[[page 19]]
+DISTINCTIONS    /   GRAVITY                                              18     THE ADMISSIBLE LAWS
+
+How much geometry do we put in?
+Work on a smooth three-dimensional spatial patch, with positive metric h, volume density
+   √
+µ = det h, canonical momentum density π and P = π/µ. Include an optional coupled scalar
+ϕ with momentum per volume p and gradient q = dϕ. Take three independent scalar records
+χA with momenta per volume uA and gradients rA , and put tA = |rA |2h /2.
+
+Unknown normal generator
+For a local duration profile N take the canonical generator
+             Z      "                                   #
+                                         X
+    H[N ] = N µ C(h, P, X, ϕ, p, q) +        E(uA , tA ) d3 x,         X = Ric(h) − 21 R(h)h.
+                                               A
+
+Here C is a new function, unrelated to the integer charge in §2. The coordinate X is invert-
+ible linear information about the entire intrinsic curvature in three dimensions. Choosing it
+imposes no field equation. Allow arbitrary smooth mixing among all arguments of C with
+nonsingular momentum Hessian in (P, p). There are no background tensors, spatial deriva-
+tives of momenta or curvature, or second spatial derivatives of scalars. These restrictions are
+essential.
+
+The reference channels
+Require identical independent reference energies with
+
+                        E(0, 0) = 0,     Eu (0, t) = 0,   Euu > 0,   Et > 0.
+
+For the constrained-data construction also allow unbounded E(u, 0) for positive u. We do
+not prescribe the wave equation, the displacement in the comparison, a quadratic momentum
+dependence or even linear dependence on X.
+
+  The starting structure includes a common spatial geometry, canonical evolution and free-
+  dom to test local duration profiles. This is substantial input beyond the order experiment.
+  Three gradients give a spatial chart. No reference is assigned the job of an external time
+  coordinate.
+
+The Cost of Measuring Geometry   /   Working paper                             29 December 2026   19
+
+[[page 20]]
+DISTINCTIONS      /    GRAVITY                                                     19   THE RECONSTRUCTION
+
+What the synchronization experiment fixes
+Use δN F = {F, H[N ]} and the loop δM δ1 −δ1 δM . By spatial covariance a prescribed relabeling
+                                      R
+by a vector w is generated by D[w] = wi Di d3 x, with
+                                  "                             #
+                                                      X
+                           Di = µ −2∇j P j i + pqi +      uA rAi .
+                                                                   A
+
+This formula follows by integrating canonical momenta against Lie derivatives of their con-
+figurations.
+
+Theorem 3. Within §18 impose agreement with one common spatial relabeling in the loop
+test. Either of the following sets of additional conditions suffices on the open branch indicated.
+
+   • Test configurations on all local data obeying Di = 0 and vanishing total normal density.
+       Require preservation of these constraints. Work on the strict interior C < 0.
+
+   • Test configurations and momentum densities, with the inferred displacement held fixed
+       when comparing tensor values. Require preservation of the tested family and the local
+       variation and coverage conditions in §20. Then the two vanishing constraints follow on
+       that family.
+
+After a common choice of time units and removal of boundary terms, the normal gravitational
+Lagrangian per volume is
+
+                      α [R(h) + Z : Z − (tr Z)2 ] ,        Z = 12 δ1 h,    α 6= 0 constant.
+
+The matter Lagrangians have local Lorentz-scalar dependence on their first derivatives. The
+constraints and evolution give
+                                                      1
+                                           Gµν + Λgµν = Tµν .
+                                                     2α
+The reference fields contribute to T . A positive energy coefficient for traceless metric velocities
+selects α > 0.
+Sections 20--25 give the proof. The clock supplement gives the complete local template construction, integrability
+argument, converse and derivative limits. The scale of α is still free here.
+
+The Cost of Measuring Geometry      /   Working paper                                   29 December 2026       20
+
+[[page 21]]
+DISTINCTIONS    /   GRAVITY                                        20   THE RECORDS FIX THE SHIFT
+
+Whose clock determines the comparison?
+At M = 0 write m = dM . In the loop on a scalar record, only derivatives of the profile
+survive. Hamilton’s equations give
+
+           δM uA = Et hrA , mi,        δM rA = Eu m,   [δM , δ1 ]χA = k(uA , tA )hrA , mi,
+
+where k = ∂u (Eu Et ). Three independent gradients infer w = B∇M , with rA B = k(uA , tA )rA .
+The same expression holds near the point by cancellation of terms proportional to M .
+
+Why the three readings must agree
+Take also m = 0 and vary S = ∇2 M . In an orthonormal frame the inferred Lie derivative of
+h is BS + SB ⊤ . The Hamiltonian result on h is independent of the channel settings at fixed
+central h, P, X, ϕ, p, q, since their energy has no metric derivatives. The map from B to this
+function of S is injective. A kernel element is skew from S = I and commutes with every
+symmetric matrix, hence vanishes. At any such tuple let one reference gradient be arbitrarily
+weak in any direction with zero momentum. It follows that B = c2 I, c2 = Euu (0, 0)Et (0, 0) >
+0. Varying the channels and integrating from rest gives Eu Et = c2 u. Divide the generator by
+c from now on. The shift is ∇M .
+
+The precise coverage requirement
+The local data must cover an open set of the central tuple and the Hessian of ϕ. At each
+tuple the independent records must allow the weak and variable tests above, with the set-
+tings connected to rest by decreasing the momentum magnitude. The comparisons hold in a
+neighborhood, so that the shift can be differentiated. In the second version of §19 these are
+assumptions. In the first version the constraints themselves leave enough freedom, as proved
+next.
+
+The Cost of Measuring Geometry    /   Working paper                         29 December 2026   21
+
+[[page 22]]
+DISTINCTIONS    /   GRAVITY                                                      21   ACCESSIBLE DATA
+
+The comparison can be done on constrained data
+Fix the central tuple with C < 0. In normal coordinates at the center prepare χa = εa xa with
+εa > 0. Keep the first two channels within the budget and let the third absorb the remaining
+energy with u3 > 0. The condition D = 0 determines the three momenta by
+
+                                       ua = (2 div P − pq)a /εa .
+
+Choose first derivatives of P at the point to realize these values. Extend the fields locally,
+leaving P 33 to be determined. The normal constraint contains only one derivative of this
+unknown, ∂3 P 33 . Its derivative with respect to that entry at the base point after dividing by
+µ is 2Eu (u3 , t3 )/ε3 > 0. The implicit function theorem and an ordinary differential equation
+in x3 give the desired local extension. Rotating the first gradient supplies §20. This is a local
+statement, with no guarantee of a global compact solution.
+
+How a second derivative of clock advance acts
+Write A#B = cof(A + B) − cof A − cof B on symmetric three-by-three matrices. The con-
+traction A : (B#C) is fully symmetric. Use the local Legendre transform
+
+                        Z = CP /2,      v = Cp ,      L = 2P : Z + pv − C.
+
+At M = dM = 0, S = ∇2 M , the loop requires δM Z = S, δM v = 0. Variation of spatial
+curvature and the momenta gives
+
+                         δM X = Z#S,           2δM P = LX #S,       δM p = 0.
+
+Indeed the principal variation of X on a metric perturbation M T is T #S/2, by the differ-
+entiated Ricci formula. Its adjoint has the same symbol by full symmetry. The momentum
+equation has a minus sign and CX = −LX . All lower profile derivatives vanish. Thus
+Y = X − cof Z is fixed by this variation.
+
+The Cost of Measuring Geometry   /   Working paper                              29 December 2026   22
+
+[[page 23]]
+DISTINCTIONS      /   GRAVITY                                                             22   INTEGRABILITY
+
+A matrix identity fixes the allowed curvature
+Take the derivatives J = LX , W = LZ before substituting X = Y + cof Z. Now differentiate
+in Z at fixed Y, v, ϕ, q. Section 21 gives
+
+                                  dZ W [S] = J#S,           dZ (Lv )[S] = 0.
+
+The Legendre transform and open local tests justify these differentiations. Commutation
+of the derivatives of W shows that K = dZ J satisfies K(U )#S = K(S)#U for arbitrary
+symmetric S, U .
+
+The six-dimensional algebra
+Set S = I. Since A 7→ I#A = (tr A)I − A is invertible, K(I) determines K. Diagonalize
+K(I), with entries b1 , b2 , b3 . On the symmetric off-diagonal basis vector eij , K acts by the
+complementary bk . Since e12 #e13 6= 0 and likewise for permutations, all three entries agree.
+Hence K = λI6 . Mixed partials force λ to be independent of Z.
+
+Integration
+                                                         b = L(Z, v, Y + cof Z, ϕ, q) the
+It follows that J = λZ + b, W = λ cof Z + b#Z + w0 . For L
+derivative is W + J#Z, so
+
+                                 b = 3λ det Z + 2b : cof Z + w0 : Z + d.
+                                 L
+
+Differentiate in Y and compare with J. The cubic and quadratic terms give λY = bY = 0.
+The others give w0 = λY + w, d = b : Y + W0 . The second identity at the top removes v
+dependence in λ, b, w. Returning to X,
+
+                         L = λX : Z + b : (X + cof Z) + w : Z + W0 (v, ϕ, q).
+
+At this stage the coefficients can depend on the scalar and its gradient. The time-derivative and curvature terms
+have acquired a definite relationship before fixing those coefficients.
+
+The Cost of Measuring Geometry     /   Working paper                                  29 December 2026        23
+
+[[page 24]]
+DISTINCTIONS     /   GRAVITY                                                23   GRADIENTS OF THE ADVANCE
+
+What prevents a variable coefficient?
+Now take M = 0, m = dM arbitrary and S = 0. The loop requires δM Z = 0. Define in a
+normal frame
+                                     B(m, ∇T )ij = ϵiac ϵjbd m(a ∇b) Tcd .
+
+Parentheses symmetrize with weight one half. Applying the product rule to the same curvature
+variation yields δM X = 2B(m, ∇Z), 2δM P = 2B(m, ∇LX ) and δM q = vm.
+
+Separate the velocity
+Differentiate 2P = λX + b#Z + w, using LX = λZ + b. Terms involving ∇Z cancel. We
+obtain
+                     v [λq [m]X + bq [m]#Z + wq [m]] = 2B(m, dλ ⊗ Z + ∇b).
+
+At fixed h, X, Z, ϕ, q, ∇q the right side is independent of v. The Legendre map and §20 allow
+varying v. Thus the bracket is zero. Vary X, Z to conclude λq = bq = wq = 0. The other side
+reduces to 2(m       q)#(λϕ Z + bϕ ). The symmetric products span all symmetric matrices, so
+λϕ = bϕ = 0. Rotational covariance leaves b = β0 I, w = w(ϕ)I.
+
+Remove boundary terms
+                                                                                                        R
+With lapse and volume included, the integral of λX : Z is the time derivative of − 21 λ                     µR,
+                                                                        ′
+up to spatial divergences. The w term similarly leaves −w v in the matter sector. These
+canonical shifts preserve the measured configurations and rates. Finally
+
+                         β0 tr(X + cof Z) = − 21 β0 [R(h) + |Z|2 − (tr Z)2 ].
+
+This is the claimed kinetic law with α = −β0 /2. Zero would contradict the nonsingular
+Legendre map. If no additional scalar was introduced, the coefficients in §22 are already
+isotropic constants.
+
+The Cost of Measuring Geometry   /     Working paper                                 29 December 2026        24
+
+[[page 25]]
+DISTINCTIONS    /   GRAVITY                                                   24   THE CONSTRAINTS
+
+Can zero total charge itself be derived?
+After the shifts let U (ϕ, p, q) be the remaining scalar Hamiltonian. The normal density per
+volume has become
+                             |P |2 − 21 (tr P )2               X
+                          H=                     − αR(h) + U +   EA .
+                                    α                          A
+
+For Ω = N dM − M dN and ω = h−1 Ω, direct differentiation gives
+                                     Z
+              {H[N ], H[M ]} = D[ω] + µΩi J i d3 x, J i = Up Uqi − pq i .
+
+The curvature term contracts to 2P ij (N ∇i ∇j M − M ∇i ∇j N ) before integration by parts.
+The reference channels use §20. All algebraic metric terms cancel under antisymmetrization.
+
+Two ways to close the argument
+On constrained data, preservation makes the residual integral zero for every M, N . Integration
+by parts with one arbitrary test yields 2J i ∂i M + M ∇i J i = 0 for all M , hence J = 0. In the
+second version of §19 take N = 1, M = dM = 0 at a point and compare the scalar momentum
+density. The residual changes it by µSij ∂qj J i . By rotational covariance J i = f (ϕ, p, |q|2 )q i .
+Choosing S a projector perpendicular to q forces f = 0, and continuity covers q = 0. With
+no coupled scalar the residual is absent. Now the metric momentum obeys
+
+                                     {π ij , D[ω]} = Lω π ij + D(i ω j) .
+
+The extra term comes from varying h−1 in ω. Agreement with a frozen relabeling for all
+gradients forces D = 0. It must stay zero. Spatial covariance gives {D[w], H[N ]} = H[wi ∂i N ]
+for fixed w, hence H = 0 by arbitrary local tests. The stronger rate experiment has supplied
+the constraints.
+
+The Cost of Measuring Geometry   /   Working paper                            29 December 2026     25
+
+[[page 26]]
+DISTINCTIONS    /   GRAVITY                                                   25   THE FIELD EQUATION
+
+The apparatus is present on both sides
+Use the Legendre transform W (v, ϕ, q) of U . From J = 0, with Wv = p, one obtains
+
+                                              vWqi + q i Wv = 0.
+
+These are infinitesimal boost equations. Together with rotations they imply local dependence
+on ϕ, v 2 − |q|2 on regular Lorentz orbits. Future and past timelike branches can differ. Use
+smooth continuation at the origin where it exists. Equation Eu Et = u gives the same con-
+clusion for the reference fields. An interacting medium can still have a different perturbation
+speed about a nonzero background.
+
+Putting the spatial slices together
+Use a positive lapse N , shift N i and the metric
+
+                         g = −N 2 dt2 + hij ( dxi + N i dt)( dxj + N j dt).
+
+Then Z = (∂t h − LN h)/(2N ). The normal scalar argument is −g µν ∂µ ϕ∂ν ϕ. By the Gauss–
+                                                                        R
+Codazzi identity the integrated gravitational term in §19 differs from α R(g) dVg by a diver-
+gence. All tests use compact support. Moving an arbitrary constant to the geometric sector
+gives                                     Z
+                                     S=       [α(R(g) − 2Λ) + Lm ] dVg .
+              √
+With Tµν = −2( −g)−1 δSm /δg µν , stationarity under inverse metric variations yields
+
+                                                             Tµν
+                                              Gµν + Λgµν =       .
+                                                             2α
+
+Conversely these canonical equations give the required relabeling on the constraint surface.
+This proves Theorem 3.                                                                               □
+
+  The fields that fix the spatial labels carry stress in this derivation. Deleting their contribu-
+  tion while retaining their full physical dynamics generally violates the common generator
+  assumption. The indefinite trace direction also shows why a positive sum of local repair
+  costs cannot simply be the full kinetic energy.
+
+The Cost of Measuring Geometry   /    Working paper                            29 December 2026    26
+
+[[page 27]]
+DISTINCTIONS      /   GRAVITY                                                  26    JOINING THE ARGUMENTS
+
+A price change predicts a kinetic change
+The static and dynamical calculations have just one coefficient in common. We can
+use that overlap to make a prediction that each calculation by itself leaves open.
+
+In a product calibration metric − dt2 + h, the scalar R(g) equals R(h). Give a uniform density
+ρ of comparison units per proper spatial volume a price control e. Suppose that at fixed metric
+their incremental normal energy density in the zero-velocity sector is ρFe (W ). Subtract the
+zero-price value. The price must enter this energy physically, as in §§13–14. A measured
+change in power alone will not do.
+
+The matching theorem
+Assume the long-wavelength, two-derivative dynamics at each uniform setting satisfies The-
+orem 3 in the same fixed units. Suppose the calibrated static response is that of the same
+generator, on an open range of intrinsic curvatures or by independently justified extension to
+the calibration states. Hold other sectors fixed under the change. Then the contribution to
+the Einstein coefficient is
+
+                                            ρℓ2   ′
+                                   ∆α =          Fe (Wflat ) − F0′ (Wflat ) .
+                                           11025
+
+This is an equality of coefficients at two derivatives. The prime differentiates with respect to
+load W . For the incremental charge in §14 this implies, in units c = ℏ = 1,
+
+                                                            16πρℓ2
+                                            ∂e (1/G)|0 =           .
+                                                            11025
+
+Proof. At rest the term proportional to spatial curvature is −αR(h) in §24. Expand the
+change in F using §4 and compare coefficients. By §§22–23 the same α multiplies Z : Z −
+(tr Z)2 in the normal Lagrangian. Use 1/G = 16πα.                                                              □
+This prediction compares a family of uniform theories. Locally turning a dial inside one theory introduces another
+field or external background. It does not turn Newton's constant into an arbitrary function of position.
+
+The Cost of Measuring Geometry      /   Working paper                                  29 December 2026        27
+
+[[page 28]]
+DISTINCTIONS     /   GRAVITY                                                  27   THE TESTABLE CONTENT
+
+An experiment that could fail
+Prepare a region in a static calibration with a variable charge on stored receipts. Determine
+the mixed response of the service energy to that charge and a spatial deformation. A slow,
+weak curvature test reads the coefficient in §26. The homogeneous calibration first supplies
+the slope with respect to demand. This gives two independent checks of the assumed transfer
+from receipt load to conservative energy.
+
+A second experiment with no intrinsic curvature
+Consider a locally homogeneous metric h = diag(e2s(t) , e−2s(t) , 1), unit lapse and zero shift.
+Each spatial slice is flat and µ = 1. The mixed tensor of normal velocities has eigenvalues
+ṡ, −ṡ, 0. The gravitational Lagrangian per volume contains 2αṡ2 . Define Ks by the coefficient
+1
+  K ṡ2 . Then
+2 s
+                                                                     4ρℓ2
+                                 ∆Ks = 4∆α,          ∂ e Ks | 0 =         .
+                                                                    11025
+There is no adjustable ratio between the static and velocity responses within Theorem 3. A
+mismatch excludes at least one premise. For an isotropic expansion h = a2 I, the corresponding
+term is −6α(ȧ/a)2 . It has the opposite sign.
+
+What one would have to hold fixed
+These are coefficients of the generator. A spatially flat shearing slice with every other field
+absent need not solve its constraints. One can identify coefficients by controlled virtual
+variations or by fitting a family of allowed data with the load of the other fields measured
+too. A sign or magnitude extracted from free shear acceleration alone could include matter
+stress, friction or source terms.
+
+  A clock consistent with gravity measures the coefficient of a response that need not be
+  visible in the static calibration. This is a sharper prediction than identifying a scalar
+  curvature term in a bill.
+
+The Cost of Measuring Geometry   /   Working paper                                 29 December 2026   28
+
+[[page 29]]
+DISTINCTIONS      /   GRAVITY                                                            28   A SECOND ROUTE
+
+What if the entire history carries the price?
+There is a shorter route, useful for exposing a possible circular step. Put a fixed rate of
+opportunities per unit proper spacetime volume and suppose each unit of load contributes
+real phase with negative sign. For smooth compactly supported metric variations consider
+the functional                         Z
+                                b
+                         Sℓ = − 2           [Wℓ (g, u) − Wflat ] dVg + Sm ,      b > 0.
+                               ℓ
+Here the local time axis can be any smooth choice with bounded boosts. Section 4 and the
+derivative estimates in §§5–6 give, on fixed smooth families and for first variations,
+                                          Z
+                                     b
+                             Sℓ =           R dVg + Sm + O(ℓ2 ).
+                                   11025
+Thus a smoothly converging sequence of stationary histories with these uniform bounds solves
+the Einstein equation in the limit. Equivalently the limiting first variation on any fixed smooth
+test is the Einstein variation. No convergence or existence theorem for the stationary histories
+is asserted.
+
+Why an order statistic can carry a phase
+For a coherent device preparing order labels, marking each charge by e−isC , reversing the
+preparation and projecting back onto the blank, the return amplitude is Ee−isC . Its logarithm
+is −isW − s2 Var(C)/2 + O(s3 ). With m trials a unit four-volume, choose ms = b/ℓ2 and
+ms2 → 0 in fixed units. The magnitude loss tends to zero and the accumulated phase has the
+prescribed density, up to the explicit constant subtraction. A convergent spatial quadrature
+with this scaling is also needed.
+
+  This construction requires coherent query access to the history, a phase gate, reversal, a
+  flat subtraction and a law selecting stationary phase for the metric. It does not derive
+  those operations from local dissipation. A record left in the environment can decohere
+  alternative geometries.
+
+The canonical route uses static calibration and local synchronization instead. It never varies a future-dependent
+repair functional as the equation for a present actuator.
+
+The Cost of Measuring Geometry     /       Working paper                              29 December 2026        29
+
+[[page 30]]
+DISTINCTIONS     /   GRAVITY                                                 29   THE VOLUME PROBLEM
+
+The flat bill is too large to ignore
+If the proposed geometric sector is the entire density E(W ), the first terms of its negative in
+the action are
+                                                ℓ2 E ′ (Wflat )
+                                      −E(Wflat ) +              R.
+                                                   11025
+For a positive increasing price this gives an attractive Einstein term. It also gives
+
+                                 ℓ2 E ′ (Wflat )              11025 E(Wflat )
+                           α=                   ,    Λℓ2 =                   .
+                                    11025                      2 E ′ (Wflat )
+
+For a strictly proportional price E(W ) = bW , Λℓ2 = 5276.25. In a vacuum solution of this
+truncation R = 4Λ. That prediction lies far outside the regime in which we derived the action.
+
+What this excludes
+One cannot claim a weakly curved, self-supporting vacuum by keeping only the leading terms
+of this positive linear price. This does not calculate the curvature of a universe at the ap-
+paratus scale. The expansion has lost validity well before that point. With an additional
+background term neither the sign nor the magnitude of the total volume coefficient follows
+from the differential experiment of §26.
+
+Three ways to change the premise
+A fixed total four-volume removes sensitivity to an additive constant under the restricted
+variations. The field equation then initially fixes the traceless part. Conservation of matter
+stress and the contracted Bianchi identity restore a constant trace offset on each connected
+component. Alternatively two physical sectors might cancel the volume term, as in §32. A
+material array with conserved particle number can instead carry ordinary matter stress. In
+that case its density varies under metric change, invalidating the proposed constant action
+density.
+
+  None of these possibilities explains a small cosmological constant. Treating a charge as a
+  reference subtraction in laboratory accounting is not enough to subtract its gravitational
+  effect.
+
+The Cost of Measuring Geometry   /   Working paper                                29 December 2026   30
+
+[[page 31]]
+DISTINCTIONS     /   GRAVITY                                               30   A QUANTUM CROSS-CHECK
+
+The cost of two restoring mechanisms
+The causal experiment uses a designed receipt rule. A different calculation starts from noisy
+Gaussian records. Consider finitely many locations coupled by a nonnegative symmetric
+operator L, with a positive definite mass matrix M among internal record amplitudes. Two
+springs at distinct components i, j add strengths a, b respectively. Put
+
+                Kab = L ⊗ I + I ⊗ (M + aei e⊤        ⊤
+                                            i + bej ej ),             Γab = 12 log det Kab .
+
+Hold one spring off or at h > 0 and the other off or at k > 0. Subtract the costs measured
+with each alone from the joint cost and restore the common reference. This is a mixed change
+of free energy, in thermal units.
+
+An exact information identity
+Let X, Y be observations of the two unpinned components with independent additive Gaussian
+noise of variance 1/h, 1/k per location. Then
+
+                         Γhk − Γh0 − Γ0k + Γ00 = −I(X; Y ) = − 21 Tr F (L).
+
+For D = (λI + M )−1 the spectral function is
+
+                                                    Dij2
+                      F (λ) = − log 1 −                            .
+                                          (Dii + 1/h)(Djj + 1/k)
+
+Diagonalize L. At each eigenvalue the log ratio of determinants reduces to the logarithm of
+one minus the squared noisy correlation. The Gaussian entropy formula gives the result.
+
+What is physically compared
+The integrated quasi-static work of engaging one spring changes when the other is already
+engaged. A reversible cycle still returns zero total work. Even knowing every such mixed
+difference misses any contribution independent of both springs.
+The induced-gravity supplement also gives a ground-state experiment with the mixed sum of physical oscillator
+frequencies and a positive spectral representation for attractive record couplings.
+
+The Cost of Measuring Geometry    /   Working paper                                29 December 2026       31
+
+[[page 32]]
+DISTINCTIONS    /   GRAVITY                                                   31     THE SPECTRAL COEFFICIENT
+
+A second calibration of the Einstein term
+For the continuum comparison assume a closed Euclidean four-manifold and the minimally
+coupled scalar operator L = −∆g . Its principal symbol, self-adjointness in the geometric
+volume and preservation of constant readings fix it among real scalar second-order compar-
+isons. This is an assumption about propagation of records. For a positive mass matrix with
+nonpositive off-diagonal entries the supplement shows F is a positive mixture of resolvents
+                                       R∞                R∞
+to powers at least four. Define A0 = 0 λF (λ) dλ, A1 = 0 F (λ) dλ. Both are finite. For
+gs = s2 g with large s, integrating the scalar heat trace gives the mixed free action
+                                               Z             Z
+                                  1                    A1 s2
+                 Γmix [gs ] = −         A0 s 4
+                                                 dVg +         R(g) dVg + O(1) .
+                                32π 2                   6
+                                                   R
+The coefficient in the Euclidean convention − R dV /(16πG) therefore satisfies
+                                                              Z
+                         1     A1   2                     1                         d2 p
+                             =     = i2 ,            i2 =              F (|p|2 )         .
+                        Gmix   12π  3                     2       R2               (2π)2
+
+The last equality follows by radial integration. Here i2 is mutual information per area with
+two momentum directions free and two fixed to zero. It is not the entanglement entropy of a
+physical surface.
+
+A static interpretation
+In flat space let e(s) be the same four-setting difference of half the sums of oscillator fre-
+quencies at spatial squared momentum s. Integrating the Euclidean frequency gives e(s) =
+    R                                               R
+− 12 F (ω 2 + s) dω/(2π). Consequently 1/Gmix = − 23 e(p2 ) dp/(2π).
+
+  The equality measures a differential contribution in a specified model. It supplies no
+  universal identification of information with gravitational mass. No Wick rotation of an
+  arbitrary dissipative observer was used.
+
+The Cost of Measuring Geometry   /   Working paper                                           29 December 2026   32
+
+[[page 33]]
+DISTINCTIONS      /   GRAVITY                                                  32   TWO EXACT TESTS
+
+Why the induced term cannot stand alone
+For the preceding attractive scalar network, suppose there is nonzero correlation. The entire
+mixed free action on a smooth closed manifold admits the exact derivative
+                            d                  X
+                                 Γmix [s2 g] =   λs F ′ (λs ) < 0,   λs = λ/s2 .
+                         d log s               λ
+
+Indeed the positive mixture gives F ′ < 0 and sufficient decay to differentiate. The zero mode
+contributes zero. Thus the mixed action alone has no stationary point under free overall
+scaling. The supplement obtains a corresponding obstruction for static ground energy with
+arbitrary positive lapse. This statement does not depend on trusting the curvature expansion
+at its cutoff.
+
+A cancellation that can work
+On a spin manifold take four real scalar copies and one four-component Dirac field with
+matched squared flavor masses and coordinated spring settings. The real mixed determinant
+is
+
+                                  − 12 4 Tr F (−∆) − Trspin F (D2 ) .
+
+The equal leading mode counts cancel. The traced spin curvature coefficient is 4(R/6−R/4) =
+−R/3 since D2 = ∇∗ ∇ + R/4. The remainder in the difference is 4R/6 + R/3 = R. The
+Einstein coefficient is six times that of the single real scalar network, without its extensive
+term. Matching the masses and the field content is additional physical input.
+
+A cancellation we do not want
+Changing the scalar comparison to −∆ + ξR is invisible in all the flat measurements of §31
+and multiplies its inferred 1/G by 1 − 6ξ. At ξ = 1/6 the Einstein term disappears. This
+violates the constant-preserving comparison hypothesis.
+
+     Two independent calculations produce a curvature coefficient from costs. Neither an
+     absolute coefficient nor a small volume term follows from the existence of a measuring ap-
+     paratus. The order calculation and the Gaussian calculation describe different hardware.
+     Their numbers should not be added without a common physical model.
+
+The Cost of Measuring Geometry    /   Working paper                           29 December 2026   33
+
+[[page 34]]
+DISTINCTIONS    /   GRAVITY                                          33     AN EXACT RELATIONAL SOLUTION
+
+A universe whose reference fields gravitate
+For a solvable example of Theorem 3 take α > 0, zero net Λ and four free canonically
+normalized scalar fields. Work locally on a spatially flat homogeneous background with scale
+a and proper duration τ . Use three spatial readings χi = κxi , κ > 0, and a monotone internal
+clock ϕ. The scalar equations hold for the three linear profiles and give a3 ϕ̇ = P > 0.
+
+The energy of the chart
+The spatial gradients contribute density 3κ2 /(2a2 ) and isotropic pressure −κ2 /(2a2 ). The
+clock contributes equal density and pressure P 2 /(2a6 ). These follow by summing the canonical
+scalar stresses. The constraint of §24 is
+
+                                                            3κ2   P2
+                                         6α(ȧ/a)2 =            +    .
+                                                            2a2 2a6
+Stress conservation and differentiation give the spatial equation on the expanding branch.
+Eliminate τ to obtain                               2
+                                         d log a             1   κ2 a4
+                                                        =      +       .
+                                           dϕ               12α 4αP 2
+Substitution verifies the exact relational solution
+                                   √
+                             −2       3κ       ϕ∞ − ϕ
+                         a(ϕ) =          sinh √         ,                  ϕ < ϕ∞ .
+                                     P             3α
+
+The physical distance for a fixed difference of spatial readings is proportional to a/κ. In-
+creasing the gradient scale changes the expansion. The clock itself runs through only a finite
+further range of readings from any finite initial a on this branch.
+
+  This solution includes the stress of the reference fields and uses no external clock in the
+  final relation. It solves the reconstructed continuum theory. It does not model the full
+  dissipative repair plant as four free scalar fields. Zero net Λ is chosen for this example.
+
+The Cost of Measuring Geometry   /   Working paper                                    29 December 2026   34
+
+[[page 35]]
+DISTINCTIONS    /   GRAVITY                                                34     A COMPETING THEORY
+
+One extra derivative opens another world
+Allow one additional term in the normal generator, a spatial Laplacian of a scalar through a
+function f (ϕ) > 0. Consider a spacetime action density
+                       √
+                           −g f (ϕ)R(g) − 12 g µν ∂µ ϕ∂ν ϕ − V (ϕ) + Lrecords .
+
+The records can remain minimally coupled and in common agreement about spacetime labels.
+Covariance allows the same changes of slicing. Integrating the curvature divergence by parts
+gives the gravitational terms in the normal Lagrangian per volume
+
+                    f (ϕ)[R(h) + |Z|2 − (tr Z)2 ] − 2(tr Z)f ′ (ϕ)v − 2∆h f (ϕ).
+
+The Laplacian is not removable against an arbitrary local duration N . Its variation contributes
+a Hessian of N to the scalar momentum. That is exactly the term which was zero in §21.
+
+A different response
+The resulting metric equation is
+
+                                  f Gµν + (gµν □ − ∇µ ∇ν )f = 21 Tµν
+
+with T defined from the noncurvature sector. Redefining the metric to move f out of the
+curvature coefficient changes the coupling to the physical standards. Their readings decide
+which metric is being tested.
+
+Why this matters for a repaired observer
+If local inventory, memory quality or a service price is itself a dynamical field, then allowing a
+variable curvature coefficient is a natural competing possibility. With the derivative allowance
+of §18 it is forbidden by §23. With the additional term here it is admissible.
+
+  This is a concrete failure of a stronger claim. Common clocks, conservation, covariance and
+  an apparatus carrying stress do not single out minimal Einstein gravity among theories
+  containing extra fields with more general derivative couplings.
+
+The Cost of Measuring Geometry   /   Working paper                              29 December 2026   35
+
+[[page 36]]
+DISTINCTIONS    /   GRAVITY                                   35   WHAT AN OBSERVER CAN RESOLVE
+
+The scalar signal is expensive to measure
+Use m independent triples of the same duration ℓ and retain just the number of extra records
+in each. In the flat four-dimensional experiment
+
+                 P(C = 0) = 11/175,        P(C = 2) = 1/50,    Var C = 397/4900.
+
+This follows by conditioning on the four rows of §9. The estimator 11025(Wflat − C̄)/ℓ2 has
+bias O(ℓ2 ) and leading standard deviation
+                                         √
+                                  11025 397  3138.17
+                                       2
+                                         √  ≃ 2√ .
+                                   70ℓ m      ℓ m
+
+Resolving unit signal-to-noise at |R|ℓ2 = 0.01 would require roughly 9.85 × 1010 independent
+triples at that variance, before controlling higher derivatives. Reusing many triples from one
+small sample need not yield independent data.
+
+If the observer keeps the order itself
+Let p be the flat four-vector in §9 and J the two columns of actual unscaled derivative
+coefficients there. For an estimator assigning a real value wi to each shape, require p⊤ w = 0
+and J ⊤ w = (1, 0)⊤ . Put D = diag(p). Minimum flat variance is
+
+                       min w⊤ Dw = [(J ⊤ D−1 J)−1 ]11 = 8583326325/2617.
+
+Indeed the minimizing vector is D−1 J(J ⊤ D−1 J)−1 (1, 0)⊤ . It is centered since the derivative
+columns sum to zero. Projection in the D inner product proves optimality. The standard
+deviation coefficient is now 1811.03.
+
+  The service rule is a simple physical counter. It is not the most precise way to estimate
+  curvature. The statistical burden of inferring a mean can differ greatly from the cost of a
+  mechanism that responds directly to each event.
+
+The Cost of Measuring Geometry   /   Working paper                         29 December 2026   36
+
+[[page 37]]
+DISTINCTIONS    /   GRAVITY                                  36   WHAT WOULD CLOSE THE GAP?
+
+Three experiments on the same hardware
+First, vary the comparison load
+Change the number of occupied slots at fixed comparison geometry. Measure assembly energy,
+on-site reserve and operating power separately. Add one global price perturbation coupled
+only to the occupancy observable. Test the static mixed derivative of §14. If the unchanged
+mechanism still samples order but the measured force fails this test, its bills cannot be used
+as the proposed conservative coefficient.
+
+Second, measure the cost of changing the order of advances
+Run the comparison of §17 on complete preparations. Keep the trigger, routing states, ex-
+hausted fuel and discarded bits in the description. Use three independent records to infer
+the displacement. Look for any order information left after relabeling. A nonzero residual
+at the predicted order refutes the pure synchronization interpretation for those operations.
+Excluding the ledger from the observations would weaken the test.
+
+Third, measure the kinetic response
+Vary a static spatial curvature and a trace-free shear separately. Infer the two coefficients
+while recording the matter contributions. The predicted ratio in §27 is scale-independent in
+the specified local theory. Compare the result across service prices. One should also check for
+the scalar-gradient correction of §34.
+
+Why this is still a program
+The earlier optical carrier has a calibrated first arrival and a phase-sensitive record. Its
+accessible profiles do not yet span the spatial metric and momentum data of §20. Our working
+recorder has a measurable repair current and a response ambiguity. Our canonical theory
+admits the right local variations. We have not realized all three in one closed autonomous
+system.
+
+  The decisive remaining implication is whether a self-maintaining observer can generate
+  interchangeable changes of synchronization with no additional physical record, while its
+  actual energy provides the static coefficient. The present derivation isolates both require-
+  ments. It does not infer them from persistence.
+
+The Cost of Measuring Geometry   /   Working paper                      29 December 2026    37
+
+[[page 38]]
+DISTINCTIONS    /    GRAVITY                                           37   ASSUMPTION LEDGER
+
+What survives if a premise is removed?
+Order and geometry
+Any sampled partial order. The identity W = 1 − P + 6Q holds for the stated service.
+No manifold, phase, temperature or metric is used in this identity.
+
+Uniform small Lorentzian intervals. The first geometry-dependent term reduces to scalar
+curvature in dimension four with common exposure. Other dimensions allow a different
+ratio. At fixed nonzero size a motion-dependent correction can remain. The result selects
+a dimension under a service criterion. It does not establish why the world must meet that
+criterion.
+
+Energy and response
+Shared hardware and optimum service. The two marginal repair prices coincide under
+the pooled constraints. The same unloaded repair bill is compatible with a range of responses
+to new energy. No unique gravity follows from it.
+
+Reciprocal conservative transduction. A static geometric coefficient can be measured.
+Its relation to the full Newton constant requires the other terms in the generator. Structural
+supports and a density held fixed in coordinate volume rather than physical volume can
+change the result.
+
+Geometry and dynamics
+Smooth canonical local advances. The common comparison and rate tests force the Ein-
+stein form in the specified class. This statement is exact there, including nonlinear dependence
+on the metric. It has no finite-interval approximation in its proof. Extra higher-derivative
+physics or preferred directions can evade it.
+
+One generator satisfying both tests. The static load then predicts a change in gravita-
+tional kinetics. A finite charge-sampling apparatus need only reproduce this at leading order,
+unless its higher derivative corrections are separately canceled. A measurement of the total
+stress must include the very fields used as references.
+
+  The theorems do not reconstruct arbitrary spacetimes, determine initial data, choose the
+  cosmological constant or imply that any interaction space will generate observers.
+
+The Cost of Measuring Geometry   /   Working paper                       29 December 2026    38
+
+[[page 39]]
+DISTINCTIONS      /   GRAVITY                                                   38   INDEPENDENT GEOMETRIC CHECK
+
+Integrating a curved apparatus directly
+The conformal argument of §7 can be tested in a product spacetime with spatial slices of
+constant sectional curvature. Use units of the tip duration and denote the dimensionless
+                                                           √     √
+curvature by K. Then U = 0, ℓ2 R = 6K. Put SK (r) = sin( Kr)/ K with its hyperbolic
+                            ′
+or flat continuation, CK = SK .
+
+A volume from two ordinary distances
+Consider a subinterval between events separated by time t and spatial distance r ≤ t. For
+a spatial point with distances a, b to the two endpoints the available time is [t − a − b]+ . In
+three dimensions the spatial volume element in these distance coordinates is
+
+                                                2πSK (a)SK (b)
+                                                               da db.
+                                                   SK (r)
+
+This follows by differentiating the constant-curvature cosine law in the polar angle at the first
+endpoint. Avoid the cut locus. Use u = a + b, z = a − b and integrate −r ≤ z ≤ r to obtain
+                                      Z t
+                                                  SK (r) − rCK (u)
+                         V (t, r) = π     (t − u)                  du.
+                                       r              KSK (r)
+
+The removable singularities use their limits. The flat expression is π(t2 − r2 )2 /24. With
+V∗ = V (1, 0), the root integral is
+                                                Z 1/2                Z 1−r
+                              +          4π                      2
+                             Jm =                       SK (r)               V (t, r)m dt dr.
+                                        V∗m+1    0                    r
+
+Series integration gives
+
+                                          67   2K   29K 2
+                                 W =         −    +       + O(K 3 ).
+                                          70 3675 1212750
+The linear slope equals −6/11025 as required. Direct quadrature at K = ±0.025 gives a
+centered slope of −0.00054421714, within 5.6 × 10−10 of the exact linear coefficient.
+This calculation uses a time-independent spatial metric. It is also a check of the geometry dependence assumed for
+the rotor experiment in §13.
+
+The Cost of Measuring Geometry      /    Working paper                                          29 December 2026   39
+
+[[page 40]]
+DISTINCTIONS      /   GRAVITY                                 39   A WARNING FROM THE COMMON WORLD
+
+Can we erase the same receipt twice?
+The companion investigation challenged the identification of a fork with two independent
+jobs. In the chain a ≺ b ≺ c, the message from a to c might generate just one shared label. A
+central service could retire both copies together. The accounting in §2 instead corresponds, for
+example, to separate blind sinks or independent validation challenges at sender and receiver.
+
+A restriction on sharing
+Let x be the mean saving on each genuine fork or merge and y the saving on a chain, 0 ≤
+x ≤ 1, 0 ≤ y ≤ 2. Leave the primary payment alone. By §9 the new bill is
+
+                                 W ′ = 1 − P + 6(1 − x)Q + (2x − y)T.
+
+In dimension four its directional coefficient is
+
+                                                           13x + y
+                                           [ ℓ2 U ]W ′ =           .
+                                                            7875
+
+Thus any such positive discount breaks the leading cancellation. The absolute size of the
+effect differs by a factor of thirteen between the two motifs.
+
+If the only saving is on the chain
+In dimension n the ratio of the absolute directional coefficients of T and P is
+                                               nΓ(n)2 3(3n + 2)
+                                          tn =                  .
+                                               Γ(2n) 4n + 2
+
+This follows from the normalized three-chain probability or by the conditional-root calculation
+of §9. Cancellation now requires rn − ytn = 1. For n = 3, r3 − 2t3 = 99/64 − 66/140 > 1. For
+n ≥ 5, rn < 1. In four dimensions t4 = 1/15, so y = 0 is required.
+
+  Pooling the supply of repair activity can equalize prices. Pooling the information to
+  be erased can reduce the number of jobs. These are distinct operations with different
+  consequences for the dimension argument.
+
+A change in accounting. The charge with a discount of one on duplicated chain receipts
+fails the directional test in every dimension considered here.
+
+The Cost of Measuring Geometry     /   Working paper                                     29 December 2026   40
+
+[[page 41]]
+DISTINCTIONS      /   GRAVITY                                                         40    FORGOTTEN ORDER
+
+Can persistence force the clock condition?
+A memory experiment suggests an alternative to postulating perfect
+agreement of two orders. Suppose the order is physically selected but its tag is no longer
+available. Ask what distinctions a memory can continue to protect.
+
+A finite quantum version
+Let U0 , U1 be the two orders on a d-dimensional working memory. Each round is an inde-
+pendent mixture with probabilities p, q > 0, p + q = 1. Between rounds allow any positive
+trace-preserving correction on the same memory, including final decoding into it. No extra
+lasting record may retain the history. Let eiθj be the eigenvalues of U0† U1 . On traceless
+Hermitian matrices the absolute determinant of the mixture is
+                                         Y
+                                   V =         1 − 4pq sin2 ((θa − θb )/2) .
+                                         a<b
+
+Factor out the first conjugation and diagonalize the relative unitary. Each real off-diagonal
+plane is multiplied as a complex number by p + qei(θa −θb ) . The diagonal sector is fixed. A
+positive trace-preserving correction contracts the trace norm on Hermitian matrices, hence
+cannot increase the volume of its unit ball. After m rounds the least gain on that ball is at
+most V m/(d −1) , by determinant comparison with the largest contained ball. Every direction
+             2
+
+is a scaled difference of states. Thus preserving all trace-distance directions with a uniform
+positive gain for arbitrarily many rounds forces V = 1, or U1 = eiθ U0 .
+
+The scale of this obstruction
+If U0† U1 = I + is2 F + O(s3 ) with Hermitian F , then
+
+                            log V = −pq d Tr[(F − tr(F )I/d)2 ]s4 + O(s5 ).
+
+This identity explains why a loop discrepancy quadratic in a step can first degrade memory at
+fourth order. The conclusion requires the full set of directions. A smaller code or a retained
+tag can escape it.
+The finite determinant does not by itself apply to a continuum metric field. The next argument applies directly to
+individual relational readings, with a different operational hypothesis.
+
+The Cost of Measuring Geometry      /   Working paper                                  29 December 2026        41
+
+[[page 42]]
+DISTINCTIONS        /   GRAVITY                                                 41   A PERSISTENCE THEOREM
+
+A repeated order test for nonlinear readings
+Let As , Bs be the two orders of advances of size s on physical data, with a common, repeatable
+compensation for As . The resulting step is either the identity or Rs = A−1
+                                                                         s Bs . Require fresh
+independent unobserved choices, with probability q of Rs . Work on an invariant family closed
+under these steps. No intervening operation may store a syndrome or alter the residual map.
+Arbitrary final inspection is permitted.
+
+Theorem 4. Suppose any two admissible initial states differing in a protected reading must
+retain some strictly positive lower bound on their distinguishability for arbitrarily many such
+steps. The bound may depend on that pair and on s. Then every protected f satisfies
+f (Rs z) = f (z).
+
+Proof. Compare initial states z and Rsk z with k ≥ 1. After m rounds the outputs are push-
+forwards of K and K + k under the same map j 7→ Rsj z, with K ∼ Binomial(m, q). For any
+final reading,
+                          TV(two laws) ≤ TV(K, K + k) ≤ k max P(K = j).
+                                                                        j
+
+The last bound follows by the triangle inequality because the variation distance to a one-step
+shift of a unimodal distribution equals its maximum mass. For k = 1 this tends to zero. If f
+distinguished the inputs it would contradict the retention hypothesis.                                         □
+
+A finite-separation version
+Suppose Rs z = z + s2 L(z) + O(s3 ) uniformly in a local chart, with locally Lipschitz L and a
+controlled short-time flow. For k = bτ /s2 c, Euler convergence gives Rsk z → ΦτL z. If df (L) 6= 0,
+a small fixed τ gives a fixed reading separation. Yet the same upper bound tends to zero as
+ms4 → ∞ with q bounded away from the endpoints.
+The fixed-step proof needs neither an error exponent nor a linear state space. The finite-separation variant needs
+uniform retention for pairs at the chosen separation and existence of the experiment for those many rounds.
+
+The Cost of Measuring Geometry      /   Working paper                                  29 December 2026        42
+
+[[page 43]]
+DISTINCTIONS       /   GRAVITY                                                         42   THE PRECISE BRIDGE
+
+From relational memory to Einstein evolution
+Take the state space of §18 where the three record gradients are independent. On a local
+patch the readings χ1 , χ2 , χ3 are coordinates. Express the metric, other fields and, in the
+stronger test, momentum densities in these coordinates. Protect their values at fixed record
+addresses, or a separating family of smooth local averages.
+
+Why the surviving difference is a relabeling
+For an infinitesimal variation δ, the displacement w solving dχa (w) = δχa is unique. Pulling
+the fields back to fixed record coordinates subtracts Lw from their variation. For densities
+the Jacobian of the pullback supplies the divergence term. Thus if the relational readings
+have zero variation, the entire variation of these fields is their common Lie derivative. For
+flows sufficiently regular to define the two orders, the first nonvanishing term of A−1
+                                                                                    s Bs is
+their commutator at order s2 , up to sign. Apply Theorem 4 separately to each allowed profile
+comparison. Its conclusion makes every protected relational variation zero. This supplies
+exactly the loop test in §19. The sign changes both the displacement and the discrepancy
+and has no effect on agreement.
+
+What was removed
+The common displacement no longer needs to be postulated as an output of the two-order
+experiment. Under the other canonical and coverage hypotheses, persistence through this
+particular source of order uncertainty implies it. With the density readings and preservation
+of the family under advances, §24 supplies the constraints. The scale still needs a separate
+calibration such as §26.
+
+  This is stronger than persistence through ordinary material turnover. The residual ex-
+  periment needs common compensation, a sufficiently rich invariant family, inaccessible
+  order tags and retention of relational geometry. A system that reads its order, moves the
+  record to a separate code, or cannot realize the compensation need not pass. A proof that
+  real observers must incur this particular uncertainty remains open.
+
+This conditional implication is the closest link in the paper between maintaining distinguishability and selecting a
+law of gravitational evolution. It does not equate a repair bill with the gravitational action.
+
+The Cost of Measuring Geometry      /   Working paper                                   29 December 2026         43
+
+[[page 44]]
+DISTINCTIONS    /   GRAVITY                                  43   CONTEXT AND REPRODUCTION
+
+What is established and what to check
+Small intervals
+Gibbons and Solodukhin compute curvature corrections to small diamonds. Roy, Sinha and
+Surya use causal chain counts to reconstruct curvature. Wang distinguishes several kinds of
+small regions. Benincasa and Dowker construct a causal-set curvature operator. The order
+calculation here instead prices missing and competing receipts on a fixed three-event sample.
+Jacobson’s entanglement equilibrium argument imposes a different condition on small balls.
+
+Clock comparisons and gravitational dynamics
+The reconstruction is in the tradition of Teitelboim and Hojman, Kuchař and Teitelboim.
+See also Gomes and Shyam and Düll and collaborators. The clock supplement spells out the
+particular restrictions on local fields and the use of record gradients to infer the shift. We
+make no claim of priority.
+
+Energy, response and induced terms
+See Basu and Maes and Aslyamov and Esposito for response theory. For induced gravity and
+spectral coefficients see Visser, Nesterov and Solodukhin and Vassilevich. The supplements
+include derivations and additional references. What Two Observers Owe motivates retaining
+shared energy and hidden transition states. The Geometry of Possible Interactions gives the
+preceding carrier construction.
+
+Reproduction
+The archive contains the proofs, symbolic algebra, numerical experiments and an offline lab.
+It checks the dimension formula, allowed charges, finite-size correction, response intervals,
+optimal repair, canonical identities, scalar and spinor spectra, and relational solution. These
+tests do not certify general smooth field arguments. The step from microscopic cost to a
+common local generator remains conditional.
+
+  This is a research draft. The present results have not been independently refereed or
+  formalized in Lean.
+
+The Cost of Measuring Geometry   /   Working paper                      29 December 2026    44

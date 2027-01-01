@@ -1,0 +1,9 @@
+Literals: 40,824 onto maps, 144 pass both polarities of either bit. 48 inexact maps pass the two zero requests.
+Layers: D=5, 30/32 starts fail, all 2 outside the four middle layers pass every goal.
+Layers: D=7, 112/128 starts fail, all 16 outside the four middle layers pass every goal.
+Layers: D=9, 420/512 starts fail, all 92 outside the four middle layers pass every goal.
+D=101: analytic pass fraction >= 0.690826424, distance >= 0.105039986 (rounded).
+D=1001: analytic pass fraction >= 0.899401422, distance >= 0.313614984 (rounded).
+D=10001: analytic pass fraction >= 0.968094986, distance >= 0.382308548 (rounded).
+D=100001: analytic pass fraction >= 0.989907798, distance >= 0.404121360 (rounded).
+All start checks passed.

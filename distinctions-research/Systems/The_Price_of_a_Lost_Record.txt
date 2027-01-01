@@ -1,0 +1,1150 @@
+[[page 1]]
+DISTINCTIONS      /   GRAVITY                                                                                               SYNTHESIS
+
+DISTINCTIONS      /   GRAVITY AND THE LAWS OF FORGETTING
+
+The Price of a Lost Record
+Exact finite histories, a clock inside the comparison, and a sufficient condition for a
+network of contacts to approach a prescribed Einstein spacetime.
+        3 free sites, 20 fixed                                                   Response to a changed scalar boundary
+
+                                         Change across sites × 1,000
+                                                                                                                      No repair charge
+                                                                       2.0                                            With repair charge
+
+                                                                       1.5
+
+                                                                       1.0
+
+                                                                       0.5
+
+                                                                       0.0
+                                                                             0    1    2      3    01    02     03    12   13     23
+                                                                                       Primitive and paired instructions
+
+A 23-slot calculation. Changing the scalar data on the dark sites changes the ten contact strengths on the three
+orange sites. Bar heights are Euclidean norms over those three sites. Four independent boxes enclose exact zeros
+of all 33 interior equations.
+
+The result to put under pressure
+The earlier construction could satisfy the scalar equations exactly and make every gravita-
+tional residual smaller than any inverse power of resolution. A small residual can still be
+impossible to remove. Here a charge for information left unrecovered after finite local aver-
+aging gives a way to control the missing inverse. For a fixed smooth Einstein–scalar target,
+almost every fixed strength of this charge works at every sufficiently large resolution, with
+free exterior data and sufficiently many local recovery passes.
+
+  This is exact stationarity of a modified finite interaction law. Einstein gravity describes
+  the smooth limit. A separate, engineered periodic construction satisfies all the site equa-
+  tions without an exterior. Neither result proves autonomous formation or stable physical
+  evolution.
+29 December 2026 / Research manuscript for scrutiny. Interval certificates, analytical arguments and numer-
+ical diagnostics have different evidentiary status. No priority claim.
+
+The Price of a Lost Record /    Working paper                                                                 29 December 2026             1
+
+[[page 2]]
+DISTINCTIONS      /   GRAVITY                                                             01   THE QUESTION
+
+Three different meanings of exact
+A stationary history is an assignment to all contacts satisfying every tested equation.
+No preferred sequence of global updates is needed to define it.
+
+1. Exact finite interaction equations
+We exhibit small coupled solutions with a rigorous interval enclosure. The 23-site example
+uses the finite comparison rule, a positive instruction charge and a massless scalar. Holding
+twenty sites fixed, we solve all 33 equations on the remaining three. The change of geometry
+under a scalar perturbation is bounded away from zero. See §§19–21.
+A separate construction satisfies the equations at every site on a sequence of closed finite
+graphs. Its short-scale supporting matter and the tuning of its potential are substantial. One
+varying response coefficient approaches the Einstein prediction. Its constant response grows
+without bound. See §§22–23 and the tensor supplement.
+
+2. Exact finite histories with a prescribed local limit
+The central proof, §§10–18, uses an extra microscopic term. A fixed finite sequence of at-
+tempted reconstructions leaves a residual. Charge its squared norm. On smooth data the
+term can begin arbitrarily late in the expansion. On the remaining modes it permits an el-
+ementary dimension bound on how often the inverse can fail. Together these facts close the
+finite existence argument locally.
+
+3. Exact continuum physics at finite resolution
+The model has dispersion, preferred word labels and additional finite degrees of freedom. We
+do not identify its equations at a given graph size with the continuum Einstein equations for
+all wavelengths. Nor do we know that an observer can grow such a history by a stable local
+initial-value rule.
+
+  The clock and return questions admit similarly precise answers. Counting internal com-
+  parisons is enough to remove an outside duration. Persistence alone leaves the law free.
+  Requiring specific kinds of survival and specific forgotten records gives a conditional
+  derivation of the score and its scaling.
+
+Sections 2--9 give the operational assumptions and the limiting action. Sections 24 onward return to the thermo-
+dynamic tests, qualifications, sources and reproduction guide.
+
+The Price of a Lost Record /    Working paper                                         29 December 2026        2
+
+[[page 3]]
+DISTINCTIONS     /   GRAVITY                                                  02   PERSISTENCE
+
+What survival alone cannot determine
+Consider a protected two-state record. Let every available interaction act as the identity on
+it and as an arbitrary transformation on the rest. Both classical values and coherent super-
+positions survive. The same construction allows no motion, diffusion of another subsystem
+or an arbitrary reversible circuit. A stationary record on a loop can also be challenged once,
+at every junction, or nowhere. These mechanisms yield different size laws at identical record
+fidelity.
+
+The obstruction from the thermodynamics branch
+Let Lj be real symmetric single-axis matrices acting on separate factors. The product example
+in The Laws of Forgetting and its handoff gives
+                 "               #   2
+                     X                  Y
+         hy| exp −it     ϵj cj Lj |xi =     |hyj | exp[−itcj Lj ]|xj i|2 , ϵj ∈ {−1, 1}.
+                          j                    j
+
+Changing a sign complex conjugates just one factor. Even adaptive position measurements
+with an intervening readout after each run cannot distinguish these cases. Each conditional
+probability agrees. Their quadratic forms can have different signatures. The factorization is
+particular to the product evolution. A single rational step on the sum need not factorize.
+In a two-ring check the probability matrices differed by 2.2 × 10−15 or less in Frobenius norm.
+The normalized real traces differed by 0.351. A coherent comparison with a bypass measures
+what the position records erase.
+
+The additional physical question
+Suppose the surviving object includes the right to compare its transported record with a
+reference that did not travel. A discrepancy can now cost support. How much of the form of
+that cost is fixed by the operational rules of the comparison?
+
+  The construction below assumes coherent alternatives, an idle reference and a reusable
+  comparison channel. These assumptions forbid some of the preceding counterexamples.
+  They do not follow just from living long enough. Our earlier memory results provide
+  candidate implementations on restricted branches.
+
+The Price of a Lost Record /   Working paper                             29 December 2026    3
+
+[[page 4]]
+DISTINCTIONS      /   GRAVITY                                                              03   RETURN LAW
+
+What is lost when the route is forgotten?
+For a unitary W on n slots, seek a nonnegative total comparison charge d(W ). Assume
+invariance under changes of payload basis, additivity on direct sums, the same scalar law for
+every one-dimensional sector and zero charge at the identity. Allow exactly one controlled
+traversal of the unknown scalar phase with an idle alternative. Use an ordinary expectation
+with fixed operations before and after. No outcome-dependent normalization is allowed.
+Proposition 1. The only nontrivial score in this class is
+
+                                  d(W ) = c (n − < Tr W ),           c > 0.
+
+Proof. On a single phase eiθ each final amplitude is affine in the phase. The expected charge
+is a + b cos θ + c′ sin θ. Its minimum at zero with value zero gives a = −b, c′ = 0 and a ≥ 0.
+Diagonalize W and add. The converse is realized by a balanced bypass comparison, or by
+  P
+     j kW ej − ej k for unit charge.                                                        □
+1                  2
+2
+
+An entropy derivation of the same observable
+For a weak contrast ξ with |ξ| < 1 define
+                                                  !
+                                         0 W                        I + ξXW
+                                XW =                  ,     ρW =            .
+                                         W† 0                          2n
+
+A fair hidden label selects ρI or ρW . Its mutual information with the retained quantum record
+                                                                   2
+is the entropy of the average minus the average entropy. Since XW     = I and the odd traces of
+these off-diagonal matrices vanish, expansion at the maximally mixed state yields, in nats,
+
+                                             ξ2        < Tr W
+                        I(route : record) =       1−            + O(ξ 4 ).
+                                              4           n
+
+Indeed the normalized quadratic trace of (XW + XI )/2 is (1 + < Tr W/n)/2. This is the
+entropy increase from discarding the classical label relative to knowing it, with the record
+retained. It gives the exact quadratic coefficient, independent of the one-pass classification.
+Two traversals allow higher harmonics. Without a bypass a one-dimensional phase is invisible. Counting mutually
+exclusive payload sectors assumes a total charge rather than an average over a single chosen slot.
+
+The Price of a Lost Record /    Working paper                                         29 December 2026       4
+
+[[page 5]]
+DISTINCTIONS                        /     GRAVITY                                                                                                   04    COUNTING
+
+Where the factor of length comes from
+At each of m physically distinct comparison junctions, suppose a challenge may be issued.
+Cut the closed instruction chain there and compare the full circuit to an idle copy. Cyclic
+products Wj have the same trace. The sum of the unit charges is exactly
+
+                                                                X
+                                                                m
+                                                                      d(Wj ) = m(n − < Tr W ).
+                                                                j=1
+
+This also follows as the first sensitivity of survival to a small independent hazard per junction.
+To first order only one challenge occurs. The supplement What maintenance can select extends
+the calculation to correlated readiness with a primitive finite transfer matrix. It also identifies
+collective responses that break the scaling.
+                         10                                              1 test                                              d=3
+
+                                                                                     Relative curvature scale
+                                                                         3 tests                                 101         d=4
+  Total failure charge
+
+                         8                                               5 tests                                             d=5
+
+                         6
+                                                                                                                 100
+                         4
+
+                         2
+                                                                                                                10−1
+                         0
+                              0.0       0.5         1.0          1.5        2.0                                        100         101              102
+                                              Total phase / π                                                                       Count scale R
+
+Left, identical total phase and different numbers of actual tests. Right, the scaling of the curvature magnitude be-
+fore signature projection under extensive counting.
+
+A separate prediction concerning dimensions
+Let m/R have a smooth limiting probability density ω on [1, 2]. Extensive accounting weights
+the return by R with window h(u) = uω(u). The curvature term at fixed matter normalization
+scales as                              Z                                        2
+                                                                 R2−d/2             u2−d/2 ω(u) du.
+                                                                            1
+In dimension four both the power and the dependence on the length distribution disappear.
+The moment is exactly one. In contrast, using one terminal obligation per circuit gives a
+different power and a different moment.
+
+     The four-dimensional implication is conditional on a nonzero phase projection and a finite
+     nonzero limiting coupling. The calculation does not choose the number of instructions or
+     ensure that the physical system pays every junction. An arbitrary subdivision of one test
+     changes no charge.
+
+The Price of a Lost Record /                         Working paper                                                                        29 December 2026       5
+
+[[page 6]]
+DISTINCTIONS     /   GRAVITY                                            05    THE INTERNAL CLOCK
+
+A comparison that needs no outside duration
+A path has a marked input, comparable links and a return port. Put coherent amplitudes at
+adjacent positions. For a real symmetric contact matrix L, use the reciprocal relation
+
+                  (I + iL/2)v ′ = (I − iL/2)v,     U = (I + iL/2)−1 (I − iL/2).
+
+Within v ′ − v = L(bv + cv ′ ), invariance under v ↔ v ′ with L 7→ −L forces b = c. Conservation
+of norm for all real eigenvalues forces a purely imaginary coefficient. A choice of contact unit
+and orientation gives the formula. The rational dependence on L comes from this first-degree
+ansatz. Unitarity alone permits other functions.
+The comparison field V0 = I and m local relations give Vm = U m . The solution is represented
+by a finite set of simultaneous constraints. With C(L)V = b the triangular pinned system,
+and G any terminal score, the functional
+
+                                     G(L, V ) + hλ, C(L)V − biR
+
+fixes V and the unique multipliers C ∗ λ = −GV . Its reduced derivative is exactly the derivative
+of G(L, C −1 b). This includes the change of the internal comparison when a contact itself
+changes.
+
+What replaces elapsed time
+                                                                                      P
+Let R count a size of the apparatus. Give the integer m probability pm = ω(m/R)/          j ω(j/R)
+for a smooth nonnegative density with support in [1, 2]. The finite operator is
+                                            X m
+                                  KR (L) =      pm U (L)m .                                     (1)
+                                             m
+                                                   R
+
+The measured negative discrepancy contributes R< Tr KR (L) up to an additive constant.
+The clock supplement constructs length distributions from finite binary flags and also treats
+calibrated continuously divisible internal contacts.
+
+  No evolution parameter appears in (1). The marked input, the prepared length distribu-
+  tion and an ordering by adjacency are resources. The inverse of the sparse matrix need
+  not be local. A static history constraint does not explain how a causal local machine
+  solves it. Reversing every route preserves the real score.
+
+The Price of a Lost Record /   Working paper                                 29 December 2026    6
+
+[[page 7]]
+DISTINCTIONS     /   GRAVITY                                                 06   THE VARIATIONAL LAW
+
+Why a surviving observer can select a saddle
+A Lorentzian action is generally indefinite. Maximizing a survival probability would reject
+many of its stationary points. A different requirement follows from protecting nearby alter-
+natives of the comparisons themselves.
+Take a fixed finite device at settings z with one binary public report of probability p(z), strictly
+between zero and one. A coherent control chooses z or z + hv. Assume K independent copies
+of the public report and a twice differentiable probability law. Let
+                               p               p
+                        b=      p(z)p(z + hv) + (1 − p(z))(1 − p(z + hv)).
+
+Proposition 2. The optimal entanglement fidelity of recovery of the control is at most
+(1 + bK )/2. Equality holds for coherent square-root preparation with all other distinguishing
+material cleaned or accessible to recovery. For Kh2 → ∞ and Kh4 → 0, protecting fidelity
+strictly above 1/2 in the limit requires Dv p = 0 and is sufficient in the clean realization.
+Proof. Project the escaped system onto its classical transcripts. Each remaining control cross
+term has trace norm at most the product of the conditional vector norms. Summing gives the
+transcript affinity bK . A recovery cannot increase this bound on the recovered off-diagonal
+element. Diagonal probabilities are at most one. Coherently preparing the square roots gives
+precisely this dephasing factor. Finally
+
+                                            (p(z + hv) − p(z))2
+                                − log b =                       (1 + o(1))
+                                              8p(z)(1 − p(z))
+
+for a nonzero difference. At zero derivative the deficit is O(h4 ), while a nonzero derivative
+gives a positive quadratic rate.                                                            □
+For a pooled report p = b0 + cS(z) with c 6= 0 on a bounded patch, protection in spanning
+directions therefore selects ∂z S = 0. The number of reports can grow with the desired
+resolution. The weak-control limit here is taken at each fixed finite apparatus.
+
+  The consequential assumption is that only the pooled report escapes. Two reports of
+  probabilities 1/2 + x and 1/2 − x have constant average, yet disclosing which report
+  was used exposes x. The observer must physically prevent that leak. The form of all
+  contributions to the pool still needs a model.
+
+The Price of a Lost Record /    Working paper                                     29 December 2026   7
+
+[[page 8]]
+DISTINCTIONS     /   GRAVITY                                                               07   CAPACITY
+
+What a site has to remember
+Start from commuting word moves ei and their paired moves ei + ej , i < j. One realization
+copied target offsets on an initially unnamed cycle until orders agreed [A, §§2–3]. The copying
+bias is input. We use the resulting geometry of word counts, with no metric assigned to the
+counts. A site stores real signed strengths wv . With positive diagonal capacity µ, set
+                               X bv (x) + bv (x + v)
+                ψ ∗ D(b)ψ =                                |ψ(x + v) − ψ(x)|2 ,
+                               x,v
+                                           2
+                                                                  X                                   (2)
+                                −1/2            −1/2                       ⊤          −1
+                        L=µ            D(µw)µ          ,     A=        wv vv ,    g=A .
+                                                                   v
+
+The last two matrices are analysis coordinates. Independent primitive and pair strengths
+parametrize every symmetric matrix. Invertibility is required only for the regular continuum
+branch.
+
+Two reports about the same site
+Freeze w(x) throughout a copy of the word graph with unit capacity. Let Kxf be its diagonal
+return (1) and use K ref for the unit primitive, zero pair reference. The passive reciprocal
+walk with off-diagonal rates |Dij |/µi has occupation proportional to µ on connected support.
+A sufficiently small common multiplier and stay probability make a single discrete stochastic
+step. Two independent equilibrium draws conditioned on agreement report site i with weight
+µ2i .
+A uniform launch followed by coherent erasure of the length flag and a successful return
+has weight |Kif |2 . Use the seam-weighted flag distribution, with the common normalization
+restored by calibration. A rare independent acceptance path adds a floor τR such as e−R .
+Requiring that the accepted site reveal no information about the registration method gives
+                                          s
+                                              |Kif |2 + τR
+                                     µi =                   .                           (3)
+                                             |K ref |2 + τR
+
+The reference sets the global factor. Failure counts must not escape. One equilibrium draw
+would select a squared magnitude. When the densities µw are fixed instead, (3) is implicit
+and its desired root can be unstable under naive iteration. In the main construction w is
+primitive.
+
+The Price of a Lost Record /   Working paper                                       29 December 2026    8
+
+[[page 9]]
+DISTINCTIONS       /   GRAVITY                                                     08   THE BODY OF THE MODEL
+
+What remains a choice of physics
+Let a = R−3 . Work with z = (w, ϕ) and real scalar fields of positive kinetic normalization,
+rescaled to one. A smooth potential V may couple species. Define the baseline
+                 (                    )
+                              X
+       SC = γR< Tr KR (L) −       Kxf
+                                        "x
+                                                                 #                                                (4)
+                 1X ⊤               X               κ X
+               −     ϕ D(µw)ϕs − a2   µx V (ϕx ) +      ℓv wv (x) ,                               ℓv = v ⊤ v,
+                 2 s s              x
+                                                   2R v
+
+with γ, κ > 0. The label C denotes the charged model of [A, §26] with uniform replay
+subtracted. It may use the internal operator (1) or the earlier exponential filter with a
+matched window.
+
+Accounting for the labels
+Primitive words carry one letter and paired words two. Their combined signed response is
+P
+   ℓv wv = tr A. One realization of the factor 1/R shares a fixed reference increment equally
+                                                     P 2                P
+among R quadratic storage channels. Minimizing          bi subject to     bi = b gives b2 /R.
+Sharing a signed response times this positive minimum gives the stated scaling. This is one
+design. Extensivity of the return charge does not compel this separate rule.
+
+What the pool measures
+The live and uniform comparisons are carried with opposite signs. A calibrated reserve may
+credit one outcome and debit another. On a bounded patch, scale each signed contribution
+to a binary bias and sample its label with a fixed probability. Uncompute internal work or
+make it available to recovery. With the sampling label inaccessible to the public, the resulting
+probability is affine in the sum. Revealing a label changes the test of §6.
+
+  A bypass and local challenges give the live comparison charge. The subtraction, the matter
+  law, the relative signs and the reference accounting in (4) are choices. This construction
+  does not derive a unique universe from persistent memory.
+
+The role of the weak reference term is decisive in the local converse. Its size vanishes in the limit but it fixes the
+first equation for the coordinates in which the limit is approached.
+
+The Price of a Lost Record /     Working paper                                             29 December 2026         9
+
+[[page 10]]
+DISTINCTIONS       /   GRAVITY                                                        09    THE CONTINUUM LINK
+
+Why internal counting preserves curvature
+                   p
+Write δ = R−1 , J = | det g|, h(u) = uω(u) and Φ(x) = 2 arctan(x/2). Then U (x) = e−iΦ(x) .
+Poisson summation gives the multiplier of (1), up to a scalar factor 1 + O(R−∞ ), as
+                                   X
+                                      b
+                                      h(RΦ(x) + 2πRl).
+                                             l∈Z
+
+Because |Φ| < π, the nonzero images are smaller than every power on bounded spectra.
+Expanding RΦ(y/R) = y − y 3 /(12R2 ) + · · · gives real signed windows. The first correction is
+−(uh)′′′ /(12R2 ). After j corrections the error through s operator derivatives is O(R−2j−2+s ).
+The clock supplement proves the dimension-independent estimate by Fourier inversion.
+
+The inherited input
+Use the local expansion of [A, §§7–10,15], summarized in §11 below. Require pw (k) =
+P
+   v wv (2 − 2 cos(k · v)) to have no simultaneous stationary zero except the origin modulo
+2π. Assume smooth profiles in a compact regular sector and a noncollapsing sequence of
+quotients. In four dimensions with three positive directions and one negative the leading
+frozen phase is −i. Calibration gives µ = J(1 + O(δ 2 )). The normalized action a2 SC has local
+coefficients
+                    Z "            X
+                                                           #
+               S0 = J βR − 12           g ab ϕs,a ϕs,b − V d4 y,
+                         Z          s
+                                                               Z                            (5)
+                                 −1                       γ           −1      γ
+               S1 = − 2 J tr(g ) d y,
+                       κ              4
+                                                  β=             h(u)u du =        .
+                                                        6(4π)2              6(4π)2
+
+The last equality uses seam counting. In the original filter use its own moment. The order-δ
+dispersion correction to the curvature term is imaginary in this signature. The real part thus
+leaves S1 alone at this order.
+The parameter R labels different finite experiments. The relation to the lattice spacing is a chosen family of exper-
+iments. No local observer is assumed to measure a cosmic elapsed time R.
+
+The Price of a Lost Record /     Working paper                                             29 December 2026       10
+
+[[page 11]]
+DISTINCTIONS                         /   GRAVITY                                                     10     THE NEW INTERACTION
+
+Charge a distinction that remains unresolved
+Use the primitive instructions only. Let P keep a site with probability 1/2, otherwise take a
+uniformly random primitive step in either direction. Define
+
+                                            1 X
+                                                         4
+                                  Q=I −P =        (2 − Tj − Tj−1 ),                  B = Q2m ,       0 ≤ Q ≤ I.
+                                           16 j=1
+
+Translations by ej are Tj . Both operators act identically on every real component of z. The
+integer m here counts reconstruction passes, independently of the summation index in (1).
+We study the finite score
+                                              X
+                                 Sλ = SC − λ2     |(Qm z)x |2 .                           (6)
+                                                                           x
+
+This is an addition to [A]. Its range is finite for fixed m. It uses neither the desired spacetime
+nor the sign structure of its metric.
+
+Two operational realizations
+Starting with only the averages P z, apply xj+1 = xj + P z − P xj from x0 = 0. Its exact
+remaining error is Qm z. The squared error can be scored in trials comparing a retained value
+against its reconstruction. This is a residual of iterative deconvolution, a familiar operation
+[8].
+Alternatively perturb a uniform binary record locally by a small bias ε(Qm z)x . Its entropy
+deficit is ε2 |(Qm z)x |2 /2 + O(ε4 ) with probabilities (1 ± ε(Qm z)x )/2. For vectors, use separate
+binary records. The coefficient is therefore an information cost. Charging this coefficient is
+a choice of law. It can be measured with a pair of independent signed bits through their
+product.
+                            1.0
+                                         m=1
+                                         m=4
+                            0.8
+         Squared residual
+
+                                         m = 16
+                            0.6
+
+                            0.4
+
+                            0.2
+
+                            0.0
+                               0.0                 0.2              0.4               0.6             0.8             1.0
+                                                         Fraction lost by one local averaging step
+
+A mode losing fraction q in one average has squared residual q 2m . At fixed physical wavelength this is O(a4m ). At
+a fixed fraction of the lattice frequency range it need not decrease with graph size. The large-order proof gives a
+sufficient choice of m, with no small optimum asserted.
+
+The Price of a Lost Record /                       Working paper                                          29 December 2026   11
+
+[[page 12]]
+DISTINCTIONS        /   GRAVITY                                                               11   THE PRECISE CLAIM
+
+Exact histories near a smooth spacetime
+Theorem 3, conditional local existence. Use (1)–(6) with smooth window and potential,
+integer R → ∞, a = R−3 and n = R12 . For example put L0 = R3 and use the cyclic offsets
+1, L0 , L20 , L30 modulo n. The periods L0 ei −ei+1 and L0 e4 give uniformly noncollapsing rescaled
+tori. Use the regular expansion hypothesis below. Fix a smooth local solution of the Einstein–
+scalar equations from S0 and a point.
+There is a word chart, a fixed smaller neighborhood Ω and a finite m0 such that for each fixed
+m ≥ m0 and Lebesgue almost every single λ ∈ [1, 2], for all sufficiently large integer R there
+are actual arrays satisfying
+                                     ∂Sλ                    ∂Sλ
+                                            = 0,                   =0        (x ∈ Ω)
+                                    ∂wv (x)                ∂ϕs (x)
+
+for every word and species. They approach the designated solution, with all fixed-order local
+difference derivatives when a diagonal choice of solutions is made. The exterior variables can
+adjust. No claim is made that one exceptional set works for all targets simultaneously.
+
+Regular expansion hypothesis used throughout
+For sampled smooth fields on the regular patch, the normalized Euler vector FR = a−2 ∇SC
+and its smooth linearizations have full local expansions in integer powers of δ, starting with
+the Euler densities E0 , E1 of (5). A fixed truncation has a remainder bounded uniformly by
+the next power times a function of finitely many smooth norms. For the linearized error this
+dependence is linear in a finite smooth norm of the test. Outside a fixed buffer the profiles
+can be smoothly extended in the same regular sector.
+
+  The expansion is a mathematical input from [A]. Its derivation is recalled on the next
+  page to specify exactly what must be checked. The inverse argument will not assume such
+  an expansion on arbitrary grid-scale data.
+
+The conclusion also holds for the original continuous filter of [A] with its own coupling. The explicit finite certificates
+of §20 are independent of this expansion hypothesis.
+
+The Price of a Lost Record /      Working paper                                               29 December 2026          12
+
+[[page 13]]
+DISTINCTIONS     /   GRAVITY                                                     12   REGULARITY
+
+Which estimates the proof uses
+Locality and stationary phase
+For the exponential filter at run parameter O(R), the power series of a uniformly bounded
+finite-range matrix has exponentially small tail outside a word ball of radius CR for large
+fixed C. The same holds with a fixed number of bounded insertions. Such balls embed in our
+graph. In the ball replace a coefficient at word offset l by its profile at y +tl and Taylor expand
+in t from zero to a. A derivative of order j costs O(Rj ) on the ball. Each Duhamel insertion
+costs O(R), giving the order-N error bound O((aR2 )N ) before fixed polynomial prefactors.
+Frozen Taylor insertions are polynomial in word position. In momentum space they differ-
+entiate finite trigonometric symbols and exponentials. Their exponential product has phase
+−upw (k). Away from the simultaneous critical set one can integrate by parts arbitrarily often.
+At the origin, k = R−1/2 ξ gives the leading phase e−iπ(#+−#−)/4 and determinant factor J.
+Each profile derivative costs at most R1/2 relatively after stationary phase. The paired Gaus-
+sian contractions give an expansion to any fixed order. Odd position orders in the diagonal
+cancel by reflection.
+
+The first surviving terms
+At order two in profile derivatives the quadratic difference symbols give the scalar Laplace-
+type coefficient [1]. For f = log(J/µ) it is
+
+                                         R ∆g f
+                                           +    − 14 g ij fi fj .
+                                         6   2
+The sign-indefinite version follows by Fresnel contractions of the same rational jet coefficient
+after factoring out the leading phase. Frozen subtraction cancels zero-derivative terms. A
+quartic dispersion insertion decreases the power of iR by one and hence drops out of the first
+real correction for this signature.
+For the site gradient, differentiate the trace cyclically. The marked edge produces a kernel
+joining bounded offsets. The same expansion with a fixed Fourier multiplier applies. Pairing
+against arbitrary smooth variations identifies the local Euler coefficients. One additional
+profile derivative gives the required linearized bound. The finite counts of §9 transfer these
+estimates by taking extra filter orders. This is the dependency on [A, §§7–9,15,26], including
+its error estimates.
+
+The Price of a Lost Record /   Working paper                              29 December 2026     13
+
+[[page 14]]
+DISTINCTIONS     /   GRAVITY                                        13   SMOOTH APPROXIMATION
+
+The four equations that choose the labels
+Use the ordinary coordinate-volume pairing of variations with Euler densities. Let Gz X be
+the field variation induced by a compactly supported vector field X, namely the Lie derivative
+of g, ϕ expressed in z = (w, ϕ) by the invertible chart. Write Dz = G∗z for its formal adjoint.
+Covariance of S0 gives
+                                   Dz E0 (z) = 0    off shell.
+Thus C(δ, z) = δ −1 Dz E(δ, z) is a formal series for the expanded equations. Its first coefficient
+is C1 = Dz E1 . In arbitrary spacetime coordinates the label term is the action for four
+coordinate functions Y α ,            Z      X
+                                  − 2 Jg ab
+                                    κ
+                                                  ∂a Y α ∂b Y α d4 y.
+                                               α
+
+So C1 = 0 says that the labels are harmonic. Choose wave data with invertible first jet
+giving g∗ = diag(−2/3, 1, 1, 1) at our point. At that point the stationary corners of p have
+no zero except the origin since no nonempty subset of (−1.5, 1, 1, 1) sums to zero. Shrink to
+remain in the regular sector. The operator C1′ (z0 )Gz0 is a wave operator on four functions
+up to invertible zero-order matrices, because the inverse label map varies by −X in these
+coordinates.
+
+A controlled formal family
+Let H0 = E0′ (z0 ), D0 = Dz0 , G0 = Gz0 . Then H0 G0 = 0 and D0 H0 = 0. If E and C vanish
+through order j − 1, the forcing at order j of E satisfies D0 sj = 0 by Dz E = δC. Solve
+H0 zj = −sj . Add G0 X to cancel the order-j coefficient of C by its wave equation. Section 14
+gives the source-solving and regularity details.
+For (6) include −λR6 Bz in the expansion. Since Q on smooth data begins at a2 , this enters
+E first at order b = 12m − 6. Take m ≥ 2. Only the order b − 1 coordinate equation can first
+depend on λ. Hence the formal profiles through order b − 2 can be chosen independent of λ.
+
+The Price of a Lost Record /   Working paper                              29 December 2026     14
+
+[[page 15]]
+DISTINCTIONS     /   GRAVITY                                             14   SMOOTH APPROXIMATION
+
+Solving the compatible source problem
+Here are the local PDE facts used in the induction and the inverse test. Work on a sufficiently
+small domain of dependence of a spacelike ball. Use a smooth extension past its boundary
+for inputs, and a fixed cutoff equal to one on a smaller domain. Bounds below on any fixed
+finite norm use finitely many higher norms. We recall the argument to make the source
+compatibility explicit [A, §27, and 2–4].
+
+Linearized equations with an assigned source
+At a smooth solution, convert a compatible source by the dual change from w to metric
+variables. D0 s = 0 is exactly the combined linearized divergence condition. On the spatial
+slice choose variations u = f h of its induced metric h and
+
+                                    vij = ∇i Yj + ∇j Yi − 23 hij div Y
+
+of its second fundamental form, with zero initial scalar variations. The principal constraint
+blocks on f, Y are proportional to −2∆h f and ∆h Y + 31 ∇ div Y . Cross terms are lower
+order. After shrinking the ball and rescaling to the unit ball, the constant Dirichlet blocks
+are invertible by coercivity and elliptic regularity. The differences are small in the operator
+norm from zero-boundary C 2,α to C 0,α . Invert by perturbation and use higher regularity.
+Use linear wave gauge for the trace-reversed metric. Its four initial equations determine
+the remaining normal lapse and shift derivatives after the spatial data are set. The reduced
+metric and scalar system has diagonal wave principal part. The contracted identity and source
+compatibility give a homogeneous propagation equation for the gauge residual, with zero data
+from the gauge and constraints. Wave uniqueness therefore restores all equations. Smooth
+wave and elliptic estimates give the finite derivative bounds. This constructs a linear solution
+operator for H0 on compatible sources. The coordinate wave equation has no compatibility
+restriction.
+
+No shrinking with order
+Use the same small initial ball and its domain for each finite order, extending smooth data
+through its boundary when solving the reduced waves. The constraints and uniqueness are
+                                                                            [N ]
+needed only inside. For any fixed truncation N , the resulting polynomial zλ,R can be extended
+to the torus in a compact regular patch. In the interior its normalized residual is ON (R−N −1 ).
+Choices are smooth in λ, with k∂λ zλ,R kC j = ON,j (R−b+1 ) by §13 and fixed linear solvers.
+                                    [N ]
+
+The Price of a Lost Record /   Working paper                                   29 December 2026   15
+
+[[page 16]]
+DISTINCTIONS      /   GRAVITY                                                        15   THE KEY ESTIMATE
+
+Exciting an arbitrary slow source
+Fix a sufficiently long truncation, suppress its superscript, and let Hλ be the full symmetric
+                                                                                 P
+derivative of a−2 ∇Sλ there. Use the normalized counting norm kuk2 = n−1 |ux |2 . Let PΩ
+restrict to the desired interior, keeping this normalization. Its adjoint is zero extension.
+Lemma 4. For any smooth forcing f on the chart there exists a full array v satisfying
+
+                       kvk ≤ CRkf kC K ,          kPΩ (Hλ v − f )k ≤ CR−1 kf kC K .                        (7)
+
+Here f in the left side is sampled. A finite K can be fixed independently of m ≥ 2 and N
+large. Constants may depend on those choices.
+Proof. The first two interior coefficients on smooth tests are H0 + δH1 . The high-order repair
+term obeys
+                   kR6 Bvsmooth k∞ ≤ R6 kQ2 vsmooth k∞ ≤ CR−6 kvsmooth kC 4 ,
+since the absolute row norm of Q is one. This avoids a derivative count that grows with m.
+Differentiate the formal identity Dz E = δC at z = z0 + δz1 + · · · . The term differentiating Dz
+multiplies a residual zero through order one. Apply to G0 X and use H0 G0 = 0. Comparing
+order one gives
+                                   D0 H1 G0 X = C1′ (z0 )G0 X.
+Solve the coordinate wave equation with right side D0 f . Then f − H1 G0 X is compatible.
+Solve H0 Y = f −H1 G0 X by §14. Set v = δ −1 G0 X +Y , extended with a smooth cutoff beyond
+the interior buffer. Its order-zero response is exactly f . The linearized remainder bound of
+§11 and the finite derivative costs of §14 give (7).                                       □
+This step is why it matters that the first symmetry-breaking equation is a wave equation. General covariance by
+itself gives a cokernel in the smooth leading problem.
+
+The Price of a Lost Record /    Working paper                                       29 December 2026        16
+
+[[page 17]]
+DISTINCTIONS     /   GRAVITY                                                   16   THE KEY ESTIMATE
+
+Every bad direction has to lose something
+Let Π project onto the torus characters with physical wave vector of length ≤ L = Rη , where
+η > 0 will be small. Choose lattice momenta in the first Brillouin zone. Low modes have
+unique small representatives, and their number is O(L4 ) by noncollapse. If kuk = 1, the
+trigonometric extension f = Πu therefore satisfies kf kC K ≤ CLK+2 by Cauchy–Schwarz.
+Choose η(K + 2) < 1/2 and η < 1.
+Lemma 5. If u is a unit vector supported on the interior and kHλ uk ≤ R−3 , then for
+sufficiently large R
+
+                          hu, Bui ≥ νR ,       νR = cm R−b−6+4mη ,   cm > 0.                      (8)
+
+Proof. Use (7) and symmetry of the full Hessian. Only the rows on the support of u have to
+approximate f ,
+                     kΠuk2 = hu, f i ≤ C(RkHλ uk + R−1 )LK+2 = o(1).
+                                                              P
+On a character with lattice covector k the symbol of Q is       j (2 − 2 cos kj )/16. On the
+                                   2 2
+complement of Π this is at least ca L . Raising this to the 2mth power gives a lower bound
+cm R−12m+4mη . With b = 12m−6, this proves (8) after summing the squared Fourier coefficients
+outside Π.                                                                                □
+
+  This is an observability estimate. A perturbation invisible to the full stationary equations
+  cannot also be invisible to every attempted reconstruction. The proof allows lattice modes
+  with zero propagation energy far from the origin.
+
+Why a finite but large number of passes helps
+The slope of the normalized Hessian in the charge strength on such a direction is of order at
+least R6 νR . By contrast, the leading change of the smooth approximate solution is at order
+R−b+1 . The ratio gains R4mη−1 . This can exceed any fixed polynomial loss from differentiation
+of the finite matrix.
+
+The Price of a Lost Record /   Working paper                                   29 December 2026   17
+
+[[page 18]]
+DISTINCTIONS     /   GRAVITY                                         17   SPECTRAL SEPARATION
+
+How often can the coupled inverse fail?
+On a polynomially small neighborhood of the regular arrays, the baseline full Hessian is
+Lipschitz with constant ≤ CN RP in the normalized norm for a fixed finite P independent of
+                                                    √
+m, N . Indeed a unit array has sup norm at most n. A fixed number of derivatives of each
+finite traversal costs polynomial powers of R, since the real Cayley resolvent has norm at most
+one and mpath = O(R). The same holds by Duhamel for the exponential filter. The frozen
+magnitudes are bounded below by cR−2 , also in a sufficiently small polynomial neighborhood
+by the derivative bounds. Differentiating (3) up to three times thus costs only polynomial
+powers. Traces, normalization and sums have polynomial size. The repair contribution is
+exactly quadratic.
+Consequently for λ, λ′ ∈ [1, 2],
+
+                  Hλ − Hλ′ = −(λ − λ′ )R6 B + W,   kW k ≤ CN |λ − λ′ |RP −b+1 .              (9)
+
+This accounts for motion of the background. Put DR = (10 + #ϕ)R12 . Choose the fixed
+                                                          −1
+integer m so 4mη > P + 14. Then CN RP −b+1 /(R6 νR ) = o(DR  ).
+Call a price bad if some unit interior-supported u obeys kHλ uk ≤ ϵR = R−b−32 . For two
+bad prices use symmetry to subtract their cross matrix elements. By (8)–(9) the unit vectors
+v = B 1/2 u/kB 1/2 uk obey
+                                              2ϵR             −1
+                            |hv, v ′ i| ≤                + o(DR  ).
+                                          |λ − λ′ |R6 νR
+For separation at least R−17 this is less than 1/(2DR ) for large R. There cannot be DR +1 such
+separated prices. Their Gram matrix would be strictly diagonally dominant and invertible in
+a space of dimension DR .
+
+  A maximal separated set covers all bad prices by at most DR intervals of radius R−17 . The
+  total length is O(R−5 ). No eigenvalue simplicity, eigenvector continuity or probabilistic
+  independence across resolutions is required.
+
+The Price of a Lost Record /   Working paper                              29 December 2026   18
+
+[[page 19]]
+DISTINCTIONS     /   GRAVITY                                                  18   EXACT EXISTENCE
+
+From a small residual to an actual zero
+The length bounds of §17 are summable. For almost every fixed price only finitely many
+integer resolutions fail, by the first Borel–Cantelli lemma. This holds simultaneously for
+countably many fixed truncations N , by intersection. On every remaining sufficiently large
+graph the derivative of the interior equations, as a map from all variables, has adjoint Hλ PΩ∗ .
+The bound just proved gives a right inverse TR with
+
+                                               kTR k ≤ Rb+32 .
+
+This is the reason exterior variations were retained. The finite spectral return can couple to
+the whole exterior. We have not replaced that freedom by a fixed thin collar.
+Write F for the restricted normalized equations of (6), z for the approximate family of §14
+and e = kF (z)k. Seek a correction using
+
+                          h 7−→ −TR F (z) + F (z + h) − F (z) − F ′ (z)h .
+
+On the ball of radius 2kTR ke this maps the ball into itself and contracts when 2CN RP kTR k2 e <
+1. This is possible because e = ON (R−N −1 ) and N can be chosen arbitrarily large after m
+is fixed. Choose it also to put the correction inside the polynomial regularity neighborhood.
+Applying F ′ (z) to the fixed point proves F (z + h) = 0 exactly.
+
+Convergence and quantifiers
+Conversion to maximum norm costs at most R6 and each physical finite difference costs at
+most 2R3 . For each fixed number of derivatives, a sufficiently long truncation therefore gives
+convergence on smaller compact sets. Increase the truncation in stages at thresholds chosen
+so the first j derivative errors are below 1/j at stage j. The intersection above permits the
+same price at every stage. This proves Theorem 3.                                           □
+
+  The order of choices is target, regular chart and integer growth sequence, then sufficiently
+  many passes, then almost every fixed price. There is no target-dependent potential in
+  this proof. The exterior history and the resolution threshold can depend on the target.
+  We have no small upper bound on the required pass count, or uniform bound on the first
+  working resolution.
+
+The Price of a Lost Record /   Working paper                                 29 December 2026   19
+
+[[page 20]]
+DISTINCTIONS     /   GRAVITY                                                   19    FINITE CERTIFICATES
+
+A finite problem with no limiting argument
+Use 23 cyclic sites with primitive offsets 1, 2, 4, 8 and pair offsets 3, 5, 9, 6, 10, 12. Take a
+massless scalar, γ = κ = 1, R = 3, a = 1/27, floor e−3 and two equally likely paths of four
+and five contacts. Hence
+                                              4U 4 + 5U 5
+                                   KR (L) =               .
+                                                     6
+These are the exactly normalized weights of (1) for a symmetric smooth window positive at
+4/3 and 5/3. This tiny graph has no scale separation. Its size and spacing are independent
+inputs here.
+Vary all ten weights and the scalar at each of sites 0, 1, 2. At the other twenty sites fix the
+primitive weights (−3/2, 1, 1, 1), set the six paired weights zero and put
+
+                                 b
+                         ϕx =       ((7x + 3) mod 13) − 6 ,         b = 0 or 1.
+                                500
+Compare λ = 0 with λ = 1, in the latter case using four reconstruction passes. The experi-
+ments give four separate systems of 33 equations. Unlike §18, the unknowns do not include
+any exterior variables.
+
+An independent evaluation
+The floating-point search diagonalizes L. For proof, avoid eigenvectors and assemble M =
+diag(µ), D = D(µw) and
+
+                     C = M + iD/2,             T = C −1 C̄,   f (T ) = 2T 4 + 25 T 5 .
+
+T is similar to U (L), so < Tr f (T ) is precisely the live score in (4). The replay and its first
+two derivatives are finite scalar sums over all 23 Fourier phases. Use real and complex balls
+throughout [5].
+
+  In the proof, a floating-point array is only a starting point. The existence test is performed
+  on the actual nonlinear equations, with the capacity varying along with the strengths. The
+  two boundary settings have identical prescribed exterior geometry.
+
+The Price of a Lost Record /   Working paper                                     29 December 2026    20
+
+[[page 21]]
+DISTINCTIONS      /   GRAVITY                                                         20   FINITE CERTIFICATES
+
+Four exact zeros inside four boxes
+For a variable i denote differentiation by a subscript. In the rational implementation
+
+                   Ti = C −1 (C̄i − Ci T ),     Tij = C −1 (C̄ij − Cij T − Ci Tj − Cj Ti ).
+
+The second derivative of the live trace is the real trace of Df ′ (T )[Ti ]Tj + f ′ (T )Tij . The term
+involving Cij is local to a varied site. The code evaluates it by contracting the derivatives of
+the site capacity and edge densities with the trace gradient. The replay, matter, label and
+repair terms are differentiated separately.
+Let F now denote the unnormalized 33-vector. After two ball Newton refinements of each
+numerical seed, take a dyadic midpoint x and radius r = 10−23 . Let Bx be the real maximum-
+norm box. Enclose C∗ = F ′ (x)−1 and check
+
+                           kC∗ F (x)k∞ < r/4,          sup kI − C∗ F ′ (y)k∞ < 1/4.
+                                                       y∈Bx
+
+The map y 7→ y − C∗ F (y) sends the closed box strictly into itself and contracts there. Each
+box therefore contains exactly one zero. The following entries are conservative upper bounds
+from the 240-bit run.
+
+                       λ    Exterior b     Correction bound         Contraction bound
+                       0              0                 4 10−48                   0.00020
+                       0              1                 2 10−49                   0.00020
+                       1              0                 2 10−48                   0.00048
+                       1              1                 3 10−45                   0.00045
+
+                                     P
+For every enclosure the stronger test v ℓv |wv − wv0 | < 0.1 holds separately at the three free
+sites. This bounds the spectral norm of the change of A. All three forms keep their one-
+negative signature. Some component of the gravitational comparison gradient has magnitude
+greater than 10−4 throughout each box. Thus this term participates in the balance.
+The interval proof trusts the analytical derivative formulas and the Arb implementation. It is independently repro-
+ducible, not a formal verification of the source code.
+
+The Price of a Lost Record /    Working paper                                          29 December 2026         21
+
+[[page 22]]
+DISTINCTIONS     /   GRAVITY                                             21   FINITE CERTIFICATES
+
+A measurable change in geometry
+The two scalar settings produce geometries separated in the Euclidean norm of the thirty free
+strengths. For the exact solutions in the boxes, the enclosures imply
+
+                       0.00112712 < kw(1) − w(0)k < 0.00112713 (λ = 0),
+                       0.00236022 < kw(1) − w(0)k < 0.00236024 (λ = 1).
+
+The weights are linear coordinates for A, so the two geometries differ. We can also exclude an
+accidental comparison of unrelated solution branches. Regard b as a continuous parameter at
+b = 0. Invertibility of the enclosed Hessian gives a local analytic branch. Write I for the three
+interior sites and W = D + λB. The interval calculation verifies WII invertible. The scalar
+is zero at b = 0, so the mixed block vanishes. The scalar derivative h equals the prescribed
+boundary derivative outside and solves (W h)I = 0 inside.
+
+Backreaction along a single branch
+Reflection of the field makes w′ (0) = 0. Differentiating the metric equation twice gives
+                                                            30
+                                      Hww w′′ (0) = h⊤ Di h i=1 .
+
+Here Hww is the unnormalized full interior weight block and Di includes the capacity deriva-
+tive. Let Hg be the weight Hessian of the live comparison minus replay, obtained by removing
+the tag and recovery terms at zero scalar. Solving with balls gives
+
+                               λ      kw′′ (0)k2      kHg w′′ (0)k2
+                               0 (0.00225, 0.00226) (0.0021, 0.0023)
+                               1 (0.00496, 0.00498) (0.0016, 0.0024)
+
+These open intervals contain the exact norms. The second column of responses is the second
+derivative of the gravitational comparison force along the branch. In both models it is strictly
+nonzero. No continuation all the way from zero to one is required or established.
+
+  The tensor supplement gives a separate theorem for generic homogeneous weights on
+  suitable prime cycles at finite size. It works without the extra recovery cost, at sufficiently
+  small positive tag, with a free exterior. The result with a prescribed smooth target in §11
+  needs stronger hypotheses.
+
+The Price of a Lost Record /   Working paper                               29 December 2026    22
+
+[[page 23]]
+DISTINCTIONS     /   GRAVITY                                                22   A CLOSED GRAPH
+
+Every site can satisfy its equation
+The tensor supplement gives an independent construction with no free exterior and λ = 0.
+Its price is a specially prepared potential. We summarize the mechanism using s for the size
+of the supporting stress, to distinguish it from the recovery price.
+Put N a large multiple of 26, n = N 4 , a = 1/N , and offsets
+
+                                   (1, 5 + N, 11 + N 2 , 17 + N 3 ).
+
+The supplement uses the original exponential filter. The same proof uses (1) by taking
+N = (26j)3 so R = N 1/3 is an integer. It needs only the regular frozen expansion with two
+smooth derivatives and the long-wave return Hessian, both unchanged at leading order by §9
+with the corresponding β.
+For j = 1, . . . , 13 let Ej be the symmetric matrix with v ⊤ Ej v = 2 − 2 cos(2πjdv /26), dv the
+offset of word v. The ten offsets modulo sign are distinct, so the thirteen forms span all ten
+components by discrete Fourier orthogonality. All primitive offsets are odd, so E13 = 8I−411⊤
+is Lorentzian. Positive combinations have an open Lorentzian patch. Choose g there with
+A = g −1 regular and the required generic mode separations as in the supplement.
+
+How the stress is supported
+Let DR = −2∂A log µ = g + O(R−1 ). For R−1/2 < s < 2R−1/2 choose positive bj solving
+                                X          κ
+                                    bj Ej + I = sDR .
+                                  j
+                                           R
+                                                                    p
+Use twelve complex scalars and one real scalar with amplitudes a bj and phases 2πjx/26.
+The 25 real components have constant edge energies. A spatially uniform quartic locks these
+phases and radii, balances the scalar equations and sets a constant potential value. The local
+metric variation is then that of
+
+                                     − 2s µ(A′ ) [2 + (A′ − A) : DR ]
+
+at A′ = A, which vanishes exactly. The subtracted return has zero gradient at a uniform
+metric. Thus all sites are stationary.
+
+The Price of a Lost Record /   Working paper                              29 December 2026    23
+
+[[page 24]]
+DISTINCTIONS     /   GRAVITY                                                  23   A CLOSED GRAPH
+
+An exact branch with a gravitational wave number
+The second variation of the bracketed local product including µ approaches the invertible
+trace-reversal form
+                               H 7−→ J(gHg − 12 (g : H)g).
+For each fixed graph only finitely many choices of s make the metric block singular, by its
+determinant polynomial. Take a remaining value. The supporting potential’s locking Hessian
+is positive definite. Its stiffness can be chosen so large that eliminating those scalars perturbs
+the inverse metric block by less than R−1 at that resolution.
+Now add a real scalar with potential m20 ψ 2 /2 + uψ 4 /4, u > 0. Tune m20 through the positive
+crossing of an even cosine mode whose physical wave vector approaches k = 2π1, Q∗ =
+k ⊤ Ak < 0. The odd sine is excluded by reflection. Solve the complementary equations, divide
+the remaining odd amplitude equation by its amplitude η, and use its nonzero derivative in
+the mass squared. This gives an exact branch
+
+                     ψ = η cos(qN x) + ON (η 3 ),   Ax = A + η 2 Hx + ON (η 4 ).
+
+Here qN x denotes the phase on the cycle. Reflection symmetry restores the full equations.
+The supplement gives the mass, potential and mode formulas and the finite transversality
+proof.
+
+Which part approaches Einstein gravity?
+Take the second harmonic of H before sending N to infinity. The finite return Hessian on
+that mode tends to the linearized Einstein operator. The small supporting stress fixes its four
+gauge components. The resulting limit is
+
+                     1           (Ak)(Ak)⊤                          3Q∗
+             H2 =          A+2                ,     DA R(2k)H2 = −       6= 0.
+                    16β              Q∗                              4β
+
+The finite comparison gradient therefore has a genuinely nonzero second harmonic for small
+nonzero amplitudes at large fixed N .
+
+  The constant harmonic of the same response grows as 1/s. The exact branch is not known
+  to have a resolution-independent amplitude interval. Its supporting matter lives at the
+  scale of the individual contacts. The order of differentiation and refinement cannot be
+  reversed on this evidence.
+
+The Price of a Lost Record /   Working paper                               29 December 2026    24
+
+[[page 25]]
+DISTINCTIONS     /   GRAVITY                                   24   THE THERMODYNAMIC CROSS-CHECK
+
+Two observers measure volume differently
+Following Gravity Branch Note, we tested the same finite matrices used for the four boxes,
+using the numerical centers for the two nonzero scalar boundaries. In scalar coordinates
+T = µ−1 D every nonzero reciprocal pair gives
+
+                                       log(µi /µj ) = log(Tji /Tij ).
+
+The least-squares loop residual checks the accuracy of a common potential. In symmetric
+                                                                √
+coordinates the ratio loses the information. Instead L µ = 0, which identifies the volume
+when the kernel is simple.
+              P            P
+Take p = µ/ µ, j = J/ J, ri = ji /pi . The auxiliary positive comparison with off-diagonals
+|Tij | has entropy dissipation at j equal to
+                                  X
+                                1
+                                2
+                                     pi |Til |(ri − rl )(log ri − log rl ).
+                                    i̸=l
+
+It vanishes at agreement on connected support. This is a separate passive experiment on the
+same contacts. The signed unitary is not a Markov generator.
+
+                     Quantity on the 23-site graph                  λ=0         λ=1
+                     Reciprocal estimate, absolute error       1.34 10−16   1.31 10−16
+                     Positive null vector, absolute error      1.01 10−15   1.06 10−15
+                     Loop residual with one 4% gain error         0.03729      0.03729
+                     kp − jk2 /kjk2                             8.00 10−5    5.07 10−4
+                     Dissipation at j                           4.99 10−8    2.74 10−6
+
+Both reconstructions find the same microscopic capacity. The determinant predicts a different
+value at this resolution. That small but real distinction is expected because (3) is a finite
+replay measurement. Identifying it with the exact metric volume at every size would fail this
+test.
+                                                                    p      p
+  In the Lorentzian continuum the extra coefficient in §12 is −∆g µ/J/ µ/J. A depen-
+  dence on a flat null coordinate can hide it completely. The positive auxiliary experiment
+  can expose this failure, at the cost of an additional allowed operation.
+
+The Price of a Lost Record /   Working paper                                     29 December 2026   25
+
+[[page 26]]
+DISTINCTIONS     /   GRAVITY                                                    25   UNIFORMITY
+
+How much tuning does exactness require?
+Corollary 6. Fix the dimension, matter content, potential, filter, graph sequence, account-
+ing law and pass count m. On a fixed coordinate cube consider the class of smooth targets
+for which the hypotheses and the pass bound in Theorem 3 apply on a larger patch. For al-
+most every fixed price, every such target on a smaller cube is a smooth limit of exact interior
+histories, with target-dependent exterior data.
+Proof. Give the target profiles on the closed smaller cube the topology of all uniform derivative
+norms. This is a second-countable space, by embedding the countable derivative list into a
+countable product of spaces of continuous functions on a compact metric cube. Every subspace
+is separable. Choose a countable dense family within the admissible class. Use the same price
+outside the union of its countably many null sets.
+For a new target, at stage j choose a member within 1/j through order j of its derivatives.
+For that member, choose a threshold past which all its exact arrays approximate its sampled
+profile through order j within 1/j. Differences of sampled smooth profiles are controlled
+by derivatives through the same order by the integral formula for a difference quotient. Use
+increasing thresholds and the relevant solution between each pair. One can work with a slightly
+larger rational cube to leave a buffer for differences. This gives the claimed convergence. □
+The countably many choices of rational boxes and integer pass counts can be intersected as
+well. The diagonal argument provides no uniform rate and no single rule selecting exterior
+data from a target. An open interval of prices of arbitrarily small positive magnitude could
+replace [1, 2] in the proof, with the same asymptotic conclusion. A prescribed exceptional
+price, in particular zero, is outside the guarantee.
+
+A finite deterministic version
+At a fixed sufficiently large size, choose DR + 1 candidate prices with pairwise spacing greater
+than R−17 in the admissible interval. At least one must pass the inverse test, by §17. This
+observation does not identify the first working size or provide an efficient procedure for con-
+structing the inputs.
+
+  A generic parameter of a local recovery experiment can be shared across targets. The
+  accessibility of the target-dependent exterior remains the stronger physical issue.
+
+The Price of a Lost Record /   Working paper                              29 December 2026    26
+
+[[page 27]]
+DISTINCTIONS     /   GRAVITY                                                          26   LIMITS
+
+What the construction does not buy
+A direction for time
+The unweighted phase and its reverse have identical real returns. Counting contacts supplies
+relational separation, but offers no distinction between future and past. A low-entropy prepa-
+ration, a current, an oriented supply of blank records or some other asymmetry is required.
+The thermodynamics branch distinguishes hidden variables, actual resets and uncertain tim-
+ing. Replacing one with another changes the effective law.
+
+Enough information to operate the apparatus
+The observer supplement computes a resolution bound under explicit binary access. In four
+dimensions the per-slot curvature contrast scales as R−7 . There are R12 slots and O(R) junc-
+tions per slot. Under independent binary trials a fixed nonzero smooth signal has total squared
+detectability of order R13 R−14 = R−1 . It disappears. In a model with coherent inversion and
+reflections, blocks of O(R) coherent calls can retain finite contrast at that budget. The neces-
+sity bound there is for restricted rotation access. Neither the variational equations nor their
+exact solutions prove that individual observers can implement those coherent operations.
+
+Autonomy, causal evolution and exact relativity
+The comparisons are specified as constraints. Their algebra is independent of an external
+time variable. Comparable links, private work registers, reference calibration and the ability to
+erase route labels remain physical resources. No causal update rule is given that self-assembles
+the comparison network, prepares the needed exterior or converges to a stable gravitating
+history. The finite word graph also picks preferred labels. Its dispersion is observable.
+
+The next falsifiable target
+Replace the free exterior of Theorem 3 by a preparation restricted to a spacelike beginning
+and a physical spatial boundary. A two-sided inverse estimate does not imply a bounded
+retarded inverse. Test whether the physical initial data can supply the missing directions
+without selecting the future. The growing constant harmonic in §23 is a specific hazard for
+any closed construction.
+
+  A remaining issue is how observers obtain the required boundary information and coherent
+  resources. Conflating existence with preparation would erase the main physical question
+  this calculation exposes.
+
+The Price of a Lost Record /   Working paper                              29 December 2026    27
+
+[[page 28]]
+DISTINCTIONS     /   GRAVITY                                                         27   PROVENANCE
+
+Dependencies and reproduction
+Internal research
+[A] When Interactions Make Spacetime, 28 December 2026. §§2–10 and 15 for the word graph and
+expansion. §§26–28 for the label term and smooth formal equations. §§32–36 for the previous inverse
+problem. A snapshot is included with the research archive.
+[B] The Laws of Forgetting, §§2–4 and 23–32, and Gravity Branch Note. These provide the entropy,
+distinguishability, reciprocal calibration and sign tests. The unrecovered-error score in (6) and the
+coupled inverse proof are new proposals in this manuscript, not conclusions attributed to the branch.
+
+Mathematical context
+[1] D. V. Vassilevich, Heat kernel expansion: user’s manual. See also N. V. Dang and M. Wrochna,
+Complex powers of the wave operator and the spectral action on Lorentzian scattering spaces.
+Neither result alone proves the finite-to-continuum calculation in [A].
+[2] R. Bartnik and J. Isenberg, The Constraint Equations. [3] C. Bär, N. Ginoux and F. Pfäffle,
+Wave Equations on Lorentzian Manifolds and Quantization. [4] C. J. Fewster and D. S. Hunt,
+Quantization of linearized gravity in cosmological vacuum spacetimes. Background for the local
+source argument.
+[5] F. Johansson, Arb: Efficient Arbitrary-Precision Midpoint-Radius Interval Arithmetic. [6] E.
+Knill and R. Laflamme, On the Power of One Bit of Quantum Information. [7] V. Giovannetti, S.
+Lloyd and L. Maccone, Quantum Time. The apparatus in §5 uses a discrete path constraint.
+[8] J. Connors and W. Layton, On the accuracy of the finite element method plus time relaxation.
+The residual identity in §10 is elementary. The use of its Hessian in §17 is the proposed application
+here.
+
+Replay
+Run python reproduce.py in the archive. The numerical seeds are optional starting points for the
+validated proof. The supplementary notes give a separate finite bifurcation proof, a construction of
+a finite length register and tests of the resource and stationarity hypotheses. The replay checks finite
+calculations and enclosures. It cannot certify the continuum argument or its physical interpretation.
+
+  For review, start with the proof of the inverse estimate in §§15–18, then the expansion bounds
+  in [A]. The four finite certificates can be audited independently of either argument.
+
+The Price of a Lost Record /   Working paper                                   29 December 2026      28

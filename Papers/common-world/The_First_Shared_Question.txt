@@ -1,0 +1,537 @@
+The First Shared Question
+Common World · DCCLXXVII–DCCLXXXVIII   /   Research draft
+Source paper   The_First_Shared_Question.pdf
+
+What two strangers must remember to keep their own promises
+
+The first agreement can be a side effect of local repair
+
+Two populations have never compared their private questions. Each has to deliver its own old answers after a real exchange. Subtracting what is owed from what is present gives two descriptions of the same event. A later job can require the resulting correction without knowing where it came from.
+
+The old status promises force a four-valued record of net transfer. Keeping the occupied through-bits usable under a specified local service adds a binary correction. In a separate repair model, the form of a companion interaction follows from the obligation to recover erased work.
+
+What is paid for. The populations meet through a supplied physical interaction. They need usable capacity in the structure of old records. A uniform fully occupied product with no such structure cannot acquire an independently readable common answer by a reversible permutation.
+
+Common World DCCLXXVII--DCCLXXXVIII / Research manuscript and replay
+
+§ 1   DCCLXXVII / 01   /   A trade without a dictionary
+
+Imagine two workshops that organize their pasts differently. A parcel leaving one replaces a parcel in the other. Each still has to reconstruct its own inventory. Neither has a name for the other's clients. Yet the amount that one is short is the amount that the other is ahead. Calling in those private promises exposes a common question.
+
+The inherited operation
+
+Each population has a path. Each site has two status bits. An old link has type $s=0$ (even) or $s=1$ (odd), with $\tau=2s-1$. A call chooses one deciding slot at each end, with values $x,y$. Let $v,w$ be the other passengers and $h=x⊕ y$. The call is
+
+    V_s=F_{xy}^{s}F_{vw}^{h}F_{\rm cargo}^{h}.
+
+$F$ exchanges whole registers. A crossing means $h=1$. Each old call still performs the old work. We specify the through-client operation on page 6.
+
+For a waiting payload pair $C_j$ controlled by a status $b_j$, take $D=\prod_j F_{C_j}^{b_j}$. Surround each logical step $U$ by $DUD$. Adjacent frames cancel. Decoding preserves the full waiting state, including outside references, since the logical steps leave that state alone. Status and client histories here are classical. Resolving quantum source sectors need not preserve a superposition of different histories.
+
+Two private obligations
+
+Within each population choose either old orientation and propagate $\sigma_{i+1}=\tau_i\sigma_i$. No convention is shared. Write
+
+    z_i=(\text{ones at }i)-1, H_i=z_i^2, L=\sum_i z_i, q=\sum_i\sigma_i H_i, c=\frac{q-L}{2}\pmod 2.
+
+The old bit is $\chi=(-1)^c$. The numerator is even. On a crossing the two $H$ values trade if odd and trade and complement if even. The old links preserve $q,L,c$.
+
+Require access on each side to its own original $q^0,c^0$ and its current statuses and domestic signs. Retaining only $\chi$ would give a different problem. We supply no foreign client names or event log. Observations refer to a common cut between completed encounters, or to separated cuts with no intervening external interaction.
+
+§ 2   DCCLXXVIII / 02   /   A four-valued record is forced
+
+Write $d=q-q^0$ and $b=c⊕ c^0$ on each side. The changes can be obtained by anyone who has the specified local recovery service. There is no proposal yet for how the service works. Subtract the defining congruences.
+
+    \boxed{ J=d-2b=L-L^0\pmod 4,\qquad J_A=-J_B. }
+
+A call across the boundary conserves total occupation because it trades status slots. This proves the second identity after arbitrary old work and any number of external calls. The result is independent of which side calls its first sign positive. The charge changes themselves can depend on this choice.
+
+Four outcomes at the first crossing
+
+At a fair independent input, condition on a crossing. The actual occupation change on A is $s(y-x)+(w-v)$. The deciding difference is a fair sign. The independent passenger difference has probabilities $1/4,1/2,1/4$ at $-1,0,1$.
+
+Type | $J_A=0$ | $1$ | $2$ | $3$
+
+Even, crossing | $1/2$ | $1/4$ | $0$ | $1/4$
+
+Odd, crossing | $1/4$ | $1/4$ | $1/4$ | $1/4$
+
+Any miss | $1$ | $0$ | $0$ | $0$
+
+One odd crossing gives two full bits of common evidence if the two promises can be kept. Opposite directions have opposite readings. This uses a common physical notion of a status occupancy, already implicit in the deciding operation. If even the naming of status material can be independently complemented in transit, conservation of $L_A+L_B$ needs separate justification. Under reversal of the current itself only its inversion class is unambiguous.
+
+Three tests of a proposed common past
+
+Is the answer a function of either current observation? Is it ever nonconstant? Can it affect later work? The congruence and the table give the first two properties for this current. The third needs a physical realization. An observer with access to all its population's records is a stronger resource than a single site.
+
+A zero reading can mean no encounter, zero net motion, or several moves that cancel. The record describes the net transfer, with no assertion of a permanent first-event log.
+
+§ 3   DCCLXXVIII / 03   /   Why there are exactly four classes
+
+Does anything more necessarily agree between the two changes $(d,b)$? Allow either type at different encounters, arbitrary inputs and either independent domestic sign convention. For $n$ sites on each side the support of the two change records is precisely
+
+    |d_A|,|d_B|\le n, b_A,b_B\in\{0,1\}, d_A+d_B-2b_A-2b_B=0\pmod4.
+
+Necessity follows from page 3 and the width of the $q$ interval.
+
+Sufficiency
+
+A null call makes no change. Trading opposite homogeneous words on an odd link moves two units and preserves both homogeneity indicators. For a transfer of one unit in either direction, both indicators can be toggled with either choice of their signed increments, independently.
+
+To see this before attaching domestic signs, an even crossing with opposite passengers can convert two mixed words to two homogeneous ones or perform the reverse. The indicator increments agree. An odd crossing with equal passengers can trade a mixed and a homogeneous word in either order. The indicator increments are opposite. Reversing all four bit values preserves the indicators and reverses the occupation transfer. This realizes all four increment pairs for either unit direction.
+
+Use $r=\max(|d_A|,|d_B|)$ disjoint unit trades if $r>0$. The desired totals have the same parity. Choose their $r$ increments separately. Choose the directions to realize either residue of that parity modulo four. The required bits follow. For $r=0$ use the null call or a two-unit trade. This works with fixed domestic signs and no coordination of their names.
+
+The largest compulsory agreement in these records
+
+At fixed $J_A$, every permitted record on A is paired with every record on B with opposite current. Any functions of the two change records that agree on all histories must therefore be constant on each of the four classes.
+
+This maximality is for the specified numerical changes. A full path log, a persistent single calibrated bridge or the obligation to recover the exact integer $L^0$ can convey more. The calculation is over possible histories, with no assumption about their probability. The included check enumerates all domestic signs and the sums of up to 16 disjoint contributions.
+
+§ 4   DCCLXXVIII / 04   /   The price of admitting a stranger
+
+If the receiver sees only the current status word, an unrestricted single-pair service cannot meet both promises. Idle is possible for every input, which fixes the decoder on every word. Changing just one site per population must leave $H_i$ fixed to keep $q$. It must then preserve $z_i$ modulo four to keep $c$. Since the change is at most two in magnitude, it must be zero. A calibration cannot remove the obstruction.
+
+Three ways forward
+
+Screen on the input. Every miss is safe. On a crossing an even call is safe exactly when $v=w$. An odd one is safe exactly when both words are mixed. The guards are stable under reversal.
+
+Supply a second simultaneous port. Mirror roles and type on a second pair. For independent local preparations admitting every primary word and role, the companion words must be bitwise complements with opposite domestic signs. An even transfer of one unit forces the companion to transfer the opposite unit. Varying either slot forces the complement relation. The supplement also checks the odd-only case. Mirrored ports are a real resource.
+
+Carry evidence. For one fixed unrestricted bridge, with all calls and roles hidden and no order side channel, the sharp worst-case numbers of distinguishable extra record states are
+
+    \begin{array}{ll} \text{joint recovery} & 2(\min(n_A,n_B)+1),\\ \text{recovery by A alone} & 2(\min(n_A,2n_B)+1). \end{array}
+
+The first becomes three when the smaller side is a singleton. The second becomes three when A is a singleton. A fixed relative sign makes the two $q$ changes opposite up to that sign. A modular count and one bit suffice. For local A use a modulus one larger than the smaller of the width $n_A$ of its possible original count and the width $2n_B$ of its possible change. The current count resolves the residue.
+
+The lower bounds reverse histories with the same observed final words. See FirstContacts.md for the constructions and 163,986 reverse-call checks. These counts do not price the changing anonymous ports used below. We will keep distributed evidence inside the old report alphabet, charging the wider access needed to read it.
+
+§ 5   DCCLXXIX / 05   /   When two old clients force the same bit
+
+Each population has its own full-rank binary matrix $A$ and its own vector $X$ of logical through-bits. Its old answers are $AX$. These are the questions inherited from What Memory Allows, pp. 21–22 and 27–30. At a crossing on an old link, order the sites by deciding one and zero. The zero keeps its logical value and influences the one by an all-zero-fixing reversible map. Thus
+
+    X_1'=X_1⊕ X_0, X_0'=X_0,\qquad a_1'=a_1, a_0'=a_0⊕ a_1 .
+
+Here $a_i$ is column $i$ of $A$. The bit map is forced by the two possible permutations at each fixed control value. The column rule follows by inverse substitution. If odd, both updated lists travel with the deciding swap. A miss leaves these lists alone. All rows remain independent.
+
+A real delivery under separate promises
+
+Use the fully occupied case of $n$ independent questions on $n$ sites, so $A$ is invertible. Write $Y_i$ for the actual transported bit and $E_i=Y_i⊕ X_i$ for the correction needed to interpret it. Initially $Y_i=X_i$. We account for this organization on pages 8–9.
+
+On a foreign crossing the actual bits must trade. The domestic question reports stay in their own populations, with no foreign row assignments. Since the domestic $A$ is fixed during that trade, preserving every old answer forces $X$ unchanged. A reciprocal binary transfer in private names can have either convention $\eta$,
+
+    Y_i'=Y_j⊕\eta,\qquad Y_j'=Y_i⊕\eta .
+
+The return bijection is the inverse. Both binary bijections are involutions. Consequently the changes in correction are forced:
+
+    \boxed{ E_i'⊕ E_i=E_j'⊕ E_j =Y_i⊕ Y_j⊕\eta=:D_*. }
+
+The port can use its own before and after values. No shared label for an old question is needed. Reversing one naming convention also reverses $\eta$ and leaves the change invariant. We supply exchangeable carriers. The through-bit alphabet is separate from the status material of page 3.
+
+§ 6   DCCLXXIX / 06   /   How the correction enters ordinary work
+
+We now choose a minimal way of handling the corrections in old encounters. They travel with the through-cells and are unchanged in the role frame. No rewriting on an internal call is required. This is a transport convention. With that convention the physical target update is forced by the old logical duty:
+
+    \boxed{\qquad Y_1'=Y_1⊕ Y_0⊕ E_0, Y_0'=Y_0 .\qquad}
+
+Execute any required post-update swap of the two through-cells, carrying their corrections with them. Keeping a wrong correction at the control flips the target's decoded answer relative to its prescribed value on this call. Since $A$ is invertible the resulting error changes at least one old answer. A clean recipient can therefore depend on a distinction acquired at an earlier foreign encounter.
+
+One bit after many calls
+
+Let $K$ be the XOR of the $E_i$ in a population. Old calls permute these terms. Each external crossing toggles both totals by $D_*$. Thus $K_A=K_B$ after arbitrarily many opportunities, including failed ones. Neither side has to remember the identity of any incoming client. At the first crossing, independent fair through-bits make $K$ fair independently of the status result.
+
+What is and is not uniquely forced
+
+The single-crossing discrepancy follows just from the two old obligations, a fixed domestic report and physical transport. With fewer questions, a change in the kernel of $A$ might leave all the answers intact. With new reports the questions themselves could move. Under a different internal transport convention the XOR of corrections could cease to be a durable common bit. The four-valued current on page 3 is independent of all these choices.
+
+Logical and physical service have distinct jobs. The physical customer gets the other bit. The old computation gets the original logical value. If the promise were that the incoming bit must replace that logical value under unchanged full-rank reports, it would be impossible on unequal inputs.
+
+This construction implements the prescribed corrected response for classical bits. It is not a protocol for copying arbitrary unknown quantum states.
+
+§ 7   DCCLXXX / 07   /   A reversible status reference
+
+How can the statuses really change and the old charges remain readable? Let $p_i=z_i+1$ be the actual number of ones at site $i$. Use a ternary reference $W_i$ initially equal to $p_i$. The rule uses no local sign sensor or record of elapsed time.
+
+• At any external opportunity carry out the entire status operation and the actual client trade on disagreement. Leave both $W$ values fixed.
+
+• At an internal encounter let $P=(p_i,p_j)$ and $P'$ be the before and after occupancy pairs of the physical service. Transpose those two elements of the nine-element alphabet of reference pairs. Leave all other reference pairs alone. When $P=P'$ do nothing.
+
+The two pairs transposed have exactly the same total occupation and domestic signed homogeneity. Therefore
+
+    \sum_i(W_i-1)=L^0,\qquad \sum_i\sigma_i(W_i-1)^2=q^0 .
+
+This realizes the required two answers and even the old integer occupation. The transposition depends on inputs and outputs available during the same local permutation. It need not retain either pair separately. On the reverse encounter $P$ and $P'$ exchange roles, so the same transposition is used. All old and new client operations also invert at the same roles. Resolved source measurements are accounted for separately on page 12.
+
+Why the preparation stays valid until contact
+
+Without external work, $W=p$ and $E=0$ remain true under every old encounter. The preparation can therefore be inherited at an unknown age. No operation has to recognize a first meeting or clear a field when a meeting is about to happen.
+
+We now have a six-state logical field per site. A direct implementation would supply this capacity, initialized in a particular relation to the old work. The next step uses the structure of records already required by the earlier theory. It pays for the field without adding a physical cell, at the cost of changing how a record is accessed.
+
+§ 8   DCCLXXX / 08   /   Where six states fit without new cells
+
+An old report on a site has one ternary sign entry per question. It is zero if the site is unnecessary to that answer. Occupied entries have the form $\lambda_\ell\sigma_i$ for row $\ell$, with arbitrary row conventions. Consider $b$ adjacent sites. Use the old relative signs internally to normalize by the first site. Each row in the block now has one sign wherever it is nonzero. The binary columns of the block have rank $b$ since the full matrix is invertible.
+
+Counting the unused arrangements
+
+There are $L_b=2^b-1$ possible nonzero unsigned row patterns. An arbitrary ternary row up to a common reversal has $M_b=(3^b-1)/2$ nonzero patterns. If there are $t$ distinct nonzero input patterns, their set must span. Encode the set together with the extra field as a set of $t$ signed patterns. Map rows in the order of those patterns, carrying multiplicities, zero rows and each individual row's original sign. This rule commutes with all row renamings and reversals. Neither a list of foreign clients nor an absolute orientation is used.
+
+The supplement Anonymous.md proves that in this equivariant block code the tight number of additional messages is
+
+    \left\lfloor\frac{\binom{M_b}{b}}{N_b}\right\rfloor,\qquad N_b=\frac{\prod_{i=0}^{b-1}(2^b-2^i)}{b!}.
+
+The tight case uses $b$ distinct independent rows. The signed orbit counts for $t>b$ give at least as much capacity. The implementation on page 9 needs only the constructive inequality.
+
+Sites | Messages per block | Needed for $6^b$ | Fits
+
+3 | 10 | 216 | No
+
+4 | 108 | 1,296 | No
+
+5 | 2,385 | 7,776 | No
+
+6 | 110,702 | 46,656 | Yes
+
+The spatial width is bounded. The number of ternary entries per site still grows with the number of questions. This is a representation result at full rank.
+
+§ 9   DCCLXXX / 09   /   An explicit six-site implementation
+
+Number the unsigned patterns from 1 to 63. Append all signed patterns whose first occupied entry is positive and which contain a negative entry. This gives 364 labels. Normalize a row by its own first sign and keep that sign on the same row during the encoding.
+
+The additional digit at site $i$ is
+
+    2[(W_i-p_i)\bmod 3]+E_i .
+
+Read the six digits as one base-six integer $f$. When $f=0$ use the old report literally. At positive $f$, first count the unsigned pattern sets. If $t>6$ keep them all. If $t=6$ omit any set missing one of the first three column positions. These omissions are impossible at full rank. By inclusion and exclusion the number retained for $t=6$ is
+
+    C_6=\binom{63}{6}-3\binom{31}{6}+3\binom{15}{6}-\binom{7}{6}.
+
+Put $C_t=\binom{63}{t}$ for $t>6$. For every $6\le t\le63$,
+
+    \binom{63}{t}+(6^6-1)C_t\le\binom{364}{t}.
+
+At six this follows by substitution. At seven the ratio of the outer binomials exceeds 286,000 and increases thereafter.
+
+Use the zero-based rank of the unsigned set within those retained. Add $\binom{63}{t}+(f-1)C_t$. Decode this integer as the rank of a set of $t$ distinct output patterns in order of largest differing element. All positive messages are outside the literal unsigned region. Reading reverses these steps. The replay implements the ranking without enumerating all sets.
+
+The physical contract
+
+A call unpacks the one or two touched blocks, applies the local rule and repacks. This describes one permutation on the valid encoded states. Applying the identity elsewhere extends it to the full alphabet. There is no requirement to hold a second physical copy of a block over time. There is also no elementary gate-count bound here. Block access, the partition and the packed convention are real inputs. An obligation of immediate literal one-site readout would exclude this construction.
+
+The code gains its capacity from old sign consistency. A uniformly arbitrary ternary bank would have no such capacity. The finite replay checks all 46,656 fields on one basis and joint evolution on populations of unequal size.
+
+§ 10   DCCLXXXI / 10   /   How the work can close its own account
+
+Call a site clear if $W=p$ and $E=0$. Write $u=p-W$ and $m=H-(W-1)^2$. A future external call can clear both endpoints exactly when its proposed outgoing counts equal their reference counts and its client exchange cancels both corrections. In particular, for a nonzero unit transfer,
+
+    u_i=-u_j,\qquad E_i=E_j=D_*,\qquad \boxed{\ \tau=-m_i m_j.\ }
+
+For the sign identity, on a crossing $\Delta H_i=-\tau\Delta H_j$. Clearing requires $\Delta H_i=-m_i$ and similarly at $j$. Both have absolute value one. This proves necessity. Checking the actual two outgoing counts and corrections gives sufficiency, including the cases with magnitude two. The sign alone does not guarantee that the roles were suitable.
+
+A reversible restriction on new routes
+
+As a separate variant, permit external work precisely when the two endpoints are clear before the call or will both be clear afterwards. The call is an involution. The reverse sees the same unordered pair of alternatives and is therefore admitted. A refusal is the identity. Starting from a rule admitting every pair of clear sites, the indicated reverse calls are compulsory for this involutive implementation. Further calls between uncleared sites are optional.
+
+The distinction changes which services can close the account. For example two sites with $p_i=p_j=1$ and references $(0,2)$ need an even crossing. If the reference counts were $(1,1)$ with no outstanding correction, both types would be admitted. The same physical statuses support different future services because of the past. No endpoint needs to know the other side's questions.
+
+This sign is the type needed to settle an actual outstanding change. It does not install a permanent relative orientation between the two old paths. In particular the old obstruction of page 5 still applies without evidence.
+
+The unrestricted process used for the probability results accepts every offer. The more selective variant above is used in the next finite example. Its rate law may differ.
+
+§ 11   DCCLXXXI / 11   /   Two other sites finish the transaction
+
+Use an internal A path $a'-a-c$ and a B edge $b'-b$. The edges $a'a$ and $b'b$ are odd. The edge $ac$ is even. The two external calls are even. These are the first few sites of independent six-site blocks, with distinct initial clients. Slot pairs are written in order $0,1$.
+
+Initial state | $a'$ | $a$ | $c$ | $b'$ | $b$
+
+Slots | 00 | 00 | 11 | 11 | 11
+
+Transported bit | 0 | 0 | 0 | 0 | 1
+
+Every site initially has a clear report. Use the same call rules throughout.
+
+| Pair | Slots | Effect
+
+1 | $a,b$ | $0,0$ | A gains one, B loses one. Both corrections are one.
+
+2 | $a,c$ | $0,0$ | $a$ supplies the zero role. Its correction prevents a wrong bit from being added to the client at $c$.
+
+3 | $a,a'$ | $1,0$ | The A change moves to $a'$. The site $a$ is clear.
+
+4 | $b,b'$ | $1,0$ | The B change moves to $b'$. Its correction changes the update of the other client.
+
+5 | $a',b'$ | $1,1$ | The new pair clears both sides. No participant in this call was in the first.
+
+All five calls cross. Before the last call both participants have one occupied slot. Their references are zero and two. The settling type is forced by page 11. Their transported bits differ and both corrections are one. At the end all status counts and corrections are clear, and the client state has changed. Running the five calls backwards restores the complete starting state including the packed reports.
+
+This is a positive-probability word under full-support opportunities. No participant is instructed to follow the word. The replay also checks all 18,432 local guard reversals. The example establishes possibility and actual intervening use. Its frequency in a large population requires a separate calculation.
+
+§ 12   DCCLXXXII / 12   /   A law for repeated encounters
+
+We return to unrestricted external service. There are $n$ sites on each side, fair independent initial status and logical client bits, initially clear reports and arbitrary fixed old path signs. On each external offer choose independently one uniform site on each side and a uniform slot at each site. Interleave any externally sampled internal calls independent of incoming data. One example is independent constant-rate opportunities on all old links and across the boundary. $T$ counts external proposals, including misses. No apparatus counts them.
+
+Use either independent odd sectors with probability $1/4$ or a fixed bank of $2n$ tracial qubits, one at each site. In the latter case measure the swap of the offered pair into its symmetric and antisymmetric sectors on every offer. Keep both qubits in the measured state. An antisymmetric result is odd. Tests sharing one qubit need not commute. The sector measurement and opportunity process are specified inputs. The client transfer convention can be fixed independently of the client bits.
+
+Theorem
+
+At the observation cut set $J=J_A=-J_B$ modulo four and $K=K_A=K_B$ modulo two. Uniformly over integer $T\ge0$,
+
+    \begin{aligned} \mathbb{P}(J=j,K=k)={}& \frac{1+2\cos(\pi j/2)(11/16)^T+(-1)^j 2^{-T}}8\\ &+\frac{(-1)^k}{2}\ind_{j=0} 2^{-T}+O(n^{-1}). \end{aligned}
+
+Thus for large populations and many offers, the two private records carry a common label of nearly three bits. This conclusion concerns a record readable across each population. A single participant need not see it.
+
+What a false partner would do
+
+Compare the actual population with an independently sampled partner from the corresponding other-side marginal. Keep the same number of offers and independent inputs. The true readings always satisfy the two identities. The false match probability is $\sum_{j,k}p_{jk}^2$ and approaches $1/8$. With equal prior odds the rule accepting exactly matches reaches success $15/16$ in this limit. This is a test against independence. It does not establish a unique individual partner or exclude a coordinated imitation.
+
+§ 13   DCCLXXXII / 13   /   Why qubit reuse leaves the leading law
+
+On the status words and source bank, use the uniform status measure and normalized trace, with their associated inner product. The product is stationary. At a specified pair the external channel is the sum over sectors of projection on both sides and the corresponding status permutation. These projections commute with their status actions. Each action is an involution. The averaged channel $S$ is self-adjoint, unital and contractive in the normalized Hilbert--Schmidt norm. The old calls and their adjoints fix $g=i^{rL_A}$, where $i^2=-1$.
+
+The current character is the end-to-end inner product of $g$ with the intervening evolution applied to $g$, conjugating the initial value. From the table on page 3 with half the offers misses, the one-step coefficient is
+
+    \lambda=\langle g,Sg\rangle= \begin{cases}11/16&r=1,3,\\1/2&r=2.\end{cases}
+
+Put $f=Sg-\lambda g$. Multiplying by $\bar g$ expresses $f$ up to a unit phase as the average of centered terms, one for each site pair. Every term acts only on its two sites and their sources. Terms on disjoint pairs have zero inner product under the product measure. Each has squared norm at most one by contraction and centering. The fraction of pairs of pairs sharing a site is at most $2/n$, so $\|f\|_2^2\le2/n$.
+
+A uniform bound even at very long times
+
+Let $P_t$ be any word of $t$ external channels interleaved with the old calls, in the order used for the correlation. Telescoping from the right and using contraction gives
+
+    \|P_t g-\lambda^t g\|_2\le\|f\|_2/(1-\lambda).
+
+Peel one channel from the left in $\langle g,P_{t+1}g\rangle$. Its error term is $\langle f,P_tg-\lambda^t g\rangle$, since $f$ is orthogonal to $g$. Iteration bounds the total error by $\|f\|_2^2/(1-\lambda)^2$. This proves all three nontrivial characters of $J$. In particular no approximation by independent future source measurements was made.
+
+For a Poisson number of proposals of mean $s$, each power $\lambda^T$ in the law averages to $\exp[-s(1-\lambda)]$. This is an ensemble time coordinate. No rule for writing evidence consults it.
+
+§ 14   DCCLXXXIII / 14   /   The part of the signal carried by clients
+
+Conditional on a status and sector history, the logical clients and corrections evolve by invertible affine operations over the binary field. Compute the final $K_A$ backwards as a linear form in $X,E$ plus a constant. Let $a$ multiply $X$ and $b$ multiply $E$. Initially in this backwards calculation $a=0$ and $b$ marks all $n$ sites of A. An old step acts invertibly on $a$ and permutes $b$. At an external crossing the forward correction is
+
+    (E_i',E_j')=(E_j,E_i)+(X_i+X_j+\eta)(1,1).
+
+Hence the backwards action swaps $b_i,b_j$ and, if they differ, toggles $a_i,a_j$. Always $b$ has $n$ marked sites. The initial $E$ vanishes. For any $r$, the conditional mean of $i^{rJ}(-1)^K$ vanishes unless the backwards calculation ends at $a=0$, since the incoming $X$ are independent fair bits.
+
+Controlling cancellation
+
+The reversed offer history has the same uniform pair choices. For the quantum bank this follows by reversing the product of swap projectors under tracial input. Its probability is the trace of the product times its adjoint, unchanged on reversal. The final statuses are uniform conditional on the roles and sectors since every specified word is a permutation. They can therefore seed the inverse status process. Future backwards choices of pairs and roles are independent uniform given the backwards past.
+
+If $a\ne0$, only a specified pair equal to its support can clear it on the next offer. The conditional chance is at most $1/n^2$. If $a=0$ and at least a third of each population has mixed status, at least half of possible pairs have different $b$ marks. Indeed if their fraction on A is $u$ the disagreement fraction is $u^2+(1-u)^2$. At most $4/9$ of pairs have two homogeneous sites. Every other pair crosses with probability $1/2$. Thus the chance to leave zero is at least $1/36$.
+
+At each backwards step the probability of violating the mixed-site condition is at most $2e^{-n/18}$ by the independent fair status marginal. No conditioning on $a$ is needed for this exceptional-set estimate.
+
+§ 15   DCCLXXXIII / 15   /   A shared label with no event counter
+
+Let $p_t$ be the chance of being at zero after having left zero in the backwards calculation. The preceding estimates yield
+
+    p_{t+1}\le(35/36)p_t+n^{-2}+2e^{-n/18},\qquad p_0=0.
+
+This bounds the contribution of all returning paths by $O(n^{-2})$ uniformly in time. Before the first crossing the backwards marks remain precisely the A sites. Staying at zero throughout is therefore exactly the event of no crossing, on which $J=K=0$.
+
+For that event replace $S$ by the channel keeping only misses, on status functions. With all statuses fair, the probability of a miss conditional on the current words is $(1+M_A M_B)/2$, where $M_X$ is the mean of the $2n$ slot signs in X. A miss fixes all status values. There is no dependency on the source sector in this test. The channel multiplies by that probability. With $g=1$, the residual variance in the contraction proof is $1/(16n^2)$. Thus
+
+    \E[i^{rJ}(-1)^K]=\mathbb{P}(\text{no crossing})+O(n^{-2}) =2^{-T}+O(n^{-2}).
+
+Inverting the eight characters gives page 13. These estimates are over the given product preparations. They impose neither typicality on every incoming word nor independence of successive crossings.
+
+What is verifiable at a single contact
+
+At the first crossing the logical correction change $D_*$ is fair conditional on the statuses. In a false pairing made by two independent such trades, one population's required correction is wrong for the other with probability $1/2$. In a true pairing it agrees with certainty. If the next old zero role uses that bit with no intervening correction, the wrong value flips a prescribed client output. This is a physical test of why the correspondence matters.
+
+A successful repair can conceal the signal from its beneficiary. The next page distinguishes the action of a correction on the mechanism from the information visible in the corrected result.
+
+§ 16   DCCLXXXIV / 16   /   Correcting a bit can hide it
+
+Take one actual crossing at a uniform site on each side, independent fair clients, and no further external work. Grant an observer on A the initial A clients and the domestic call history. Let $D_*$ be the correction change. Conditional on that private input and on the statuses and roles, $D_*$ is fair because the incoming client is independent. The logical clients $X$, private reports $A$, statuses and reference counts all evolve on A independently of this coin. Only the discrepancy is different. It is carried by a single site, with $E=D_*$ there and zero elsewhere.
+
+A locality obstruction valid for all later times
+
+The correction moves only across odd links. Let $C(R)$ be the union of the old odd connected components that touch the readable sites $R$. If a reader sees physical blocks, include the entire blocks in $R$. If a reader sees some incident gates, include all their input sites as well. Fix this region before the offer.
+
+On the event that the uniformly chosen endpoint lies outside $C(R)$, the two possible coins give identical observations there for all later internal work. This is an exact coupling, since $Y=X⊕ E$ and the raw target update cancels the correction in the control. Therefore even a reader who remembers the complete local trajectory has success at most
+
+    \mathbb{P}(\text{correct})\le\tfrac12+\frac{|C(R)|}{2n}.
+
+For independent odd probability $\theta<1$ and a fixed set independent of the signs, the mean size of this union is at most $|R|(1+\theta)/(1-\theta)$ by summing the two geometric tails. A bounded region has vanishing advantage. Wider access across the population could recover the bit perfectly.
+
+What the intervention measures
+
+Replacing a correction by the wrong value while holding its incoming physical payload fixed produces a wrong target. Varying the received payload and its correction together leaves the intended target unchanged. The latter is what a working repair should do. The two comparisons answer different questions about causality and communication.
+
+This claim assumes access to completed local fields and the specified operations. Adding a broadcast, a second external contact or an observable intermediate tape changes the observation problem.
+
+§ 17   DCCLXXXIV / 17   /   What the experiments measured
+
+We used independent old path signs with odd probability $1/4$. Each waiting interval after an external proposal contains a geometrically distributed number of old calls of mean $n-1$ across the two paths. Each old call chooses a side, an adjacent pair and slots uniformly. The sampling count includes misses. Only the $n=4$ rows use the actual reused bank of eight qubits. Larger runs sample independent sector types.
+
+$n$ | Offers | Bits in $(J,K)$ | False match | Both used a correction
+
+4 | 1 | 2.007 | 38.84% | 0.76%
+
+4 | 16 | 2.986 | 12.74% | 65.02%
+
+4 | 64 | 2.991 | 12.64% | 99.04%
+
+128 | 1 | 1.978 | 39.77% | 0.96%
+
+128 | 4 | 2.921 | 13.95% | 14.78%
+
+128 | 8 | 2.997 | 12.56% | 46.25%
+
+128 | 16 | 3.000 | 12.50% | 87.34%
+
+128 | 32 | 3.000 | 12.50% | 99.66%
+
+128 | 64 | 3.000 | 12.50% | 100.00%
+
+The entropy is a rounded plug-in estimate. The false match estimate excludes self-pairings. The last column counts trajectories with at least one old crossing in each population at which dropping $E_0$ would change a physical output. These may be different corrections acquired at different dates. At 128 sites and 16 proposals there were 17,467 such runs out of 20,000.
+
+Checks and separation of experiments
+
+Across the five sizes there were 80,000 independent trajectories through 64 offers. Each sample checks the reference charges and exact agreement. The C++ rate experiment works on unpacked variables. The support matrices do not influence those dynamics. The smaller Python experiment carries every row, including the physical packing. It ran 6,000 calls on sizes $(6,6)$ and another 6,000 on $(12,18)$, checked all answers after each step and reversed both sequences exactly. Another 55,296 cases check local inverses.
+
+These finite tests are intended to make the algebra auditable. They do not prove the uniform-in-time estimate. Its assumptions and argument are on pages 13–16.
+
+§ 18   DCCLXXXV / 18   /   When another population becomes necessary
+
+The earlier service preserves the logical clients independently. A different service lets an old question actually acquire indispensable foreign participants. Use a safe even crossing with equal passengers as on page 5. Keep its ordinary cargo trade. Here the client interface performs an additional directed update $x_i\gets x_i⊕ y_j$ in the role frame. These are separate client contracts.
+
+A constraint from anonymity
+
+Let the receiving side's reports stay fixed across this call. Assume it can later perform any restoring loop $(A,X)\mapsto(AG^{-1},GX)$ from the preceding manuscript. Give the decoder no record of the specific loop, and let the rest of the surviving record be independent of the domestic client values. At a column of weight $w$, distinguishing all row permutations requires $\binom{k}{w}$ distinct exterior records.
+
+Indeed choose two renamed matrices $A_1,A_2$ and take $G$ with $A_2G^{-1}=A_1$. With incoming foreign control one, choose post-contact domestic words $v,G^{-1}v$. Run the restoring loop in the second history. The final domestic states agree, while the initial answers differ by the two columns' XOR. Thus a truly anonymous exterior record without a domestic anchor permits only an empty column or the column of all ones.
+
+An exact service for this case
+
+Use a binary field $u$ on A and $v$ on B, initially logically zero. The two answer lists are
+
+    AX+\mathbf 1_A(vY),\qquad BY+\mathbf 1_B(uX).
+
+When the one role on A has an all-ones column and $u_i=0$, add $Y_j$ into $X_i$ and toggle $v_j$. The two changes cancel on all A answers. The B list is unaffected. The opposite roles give the same rule with the sides exchanged. Internal work transports the fields by inverse substitution. The new support can spread and later contract at a different participant. The supplement verifies a return on two new sites in 1,536 client cases.
+
+This construction preserves joint recovery. It makes some old answers require help across the boundary. With $k=n$ the all-ones column is rare at a stationary instant. The construction supplies no fast waiting time. See Anonymous.md for exact hypotheses and coding.
+
+§ 19   DCCLXXXV / 19   /   When repair forces the common question
+
+Here the old promise concerns a missing current delivery. Each population has an occupied panel of binary cells, with at least three cells in a layer. It owes the value at an erased position whose location is known. At maximal payload a panel of length $n$ supports $2^{n-1}$ independent possible words.
+
+Derive the checks
+
+No two valid words can differ at one position. In the binary cube the permitted set is independent. At half the cube every edge must meet that set, by counting incident edges. Connectivity then forces an entire parity class. Each population's parity is private. No relation between the two constants has been imposed.
+
+For a reciprocal exchange of $x,y$ the two panel parities both change by $D_*=x⊕ y⊕\eta$. At a single independent swap each resulting panel alone is uniform. Losing one current delivery leaves a fair unknown locally. The other panel's parity change recovers it exactly. A different independent partner gives chance success. The ordinary swap therefore creates a repair that requires a joint history.
+
+The stronger inherited obligation
+
+What if each panel can lose one delivery simultaneously? Bare exchange fails. An unchanged outcome and a change confined to the two lost positions can be indistinguishable.
+
+More generally, with $N$ cells and two maximal one-erasure panels there are $2^{N-2}$ input words. The union of all allowed outputs has size at most that many since deletion of one cell on each side must be injective on it. Every reversible option already has that image size, so all images coincide. Suppose two options have disjoint patches whose union misses one cell on each panel. On the common image, invert either patch to compute both parity changes. The two patches range jointly over their full product by the spare positions. Their answers can agree everywhere only if constant. The image must be the product of two fixed parity classes. No nonconstant exactly shared answer exists there.
+
+Thus in this hidden-option model, counted in whole independent binary payloads, at least three check bits are required for simultaneous repairs and a common record. A retained option label, an outside memory or conditional rejection would change the bound.
+
+§ 20   DCCLXXXVI / 20   /   The third check determines the gate
+
+Let the first population have two occupied layers $X,Z$ with separately fixed parities. The other has one layer $Y$ with its own parity. All three checks are local before contact. The inherited duty is still one erasure in each population. Trade $x,y$ and permit a reversible update of the partner bit $z$ at the same position in the first population. Its only possible form is $z'=z⊕ f(x,y)$.
+
+The three parity changes are $(D_*,f,D_*)$. If one $f$ occurs for both values of $D_*$, hold the final companion layer fixed. Pick final traded layers mixed even after flipping the two positions to be erased. A hidden choice of touched positions can realize either transferred input pair by inverting the corresponding exchange on those mixed words. The erasures then conceal different answers. Hence $f=D_*$ or $f=1⊕ D_*$. An idle history rules out the complement by comparing the triples $(0,0,0)$ and $(1,0,1)$.
+
+    \boxed{ (x,z,y)\mapsto (y⊕\eta,\ z⊕ x⊕ y⊕\eta,\ x⊕\eta) . }
+
+The same action reverses the transfer. After any number of such calls all three net parity changes agree. One of the first two layers always survives intact, so its change fixes both erased bits. The extra bit underwent a permitted reversible job. It could not have been promised undisturbed transport.
+
+Remove the permanent special side
+
+Give both populations one traded layer and $k$ companion layers. Only a temporary owner may change its companion bits. Either owner is possible and the owner is subsequently hidden. One flipped companion is forbidden, since alternate owners produce histories differing at only one companion per side, both erasable. Changing none on disagreement conflicts with an idle history. Therefore $k\ge2$. At two, both must flip on disagreement. Flipping both on agreement would conflict with a disagreement history at the same owner. See JointRepair.md for the exact construction of each collision.
+
+With two companions per side the record triples are $(J',R_A,R_A)$ and $(J',R_B,R_B)$ with $J'=R_A⊕ R_B$. One intact companion layer on each side supplies the changes. This symmetric interface uses six checks. The replay tests 4,718,592 symmetric cases.
+
+§ 21   DCCLXXXVII / 21   /   Can strangers identify the right past?
+
+Recursion LII, Whose Past Comes Back?, asks whether the original matching can be recovered when the two sides do not share an ordering of the jobs. The binary case in its note DCCIII leaves a single count. Apply that question to our records. The experiment is new. Each of $N$ left populations met one of $N$ right populations under a hidden uniform matching. Each matched pair has $d$ independent channels, each running one external offer with its own fair status and client preparation. The ordinary odd probability is $1/4$. A channel is one instance of the record-producing experiment. This requires parallel independent material.
+
+Reverse the right-hand direction of $J$ before comparing. The readings $(J,K)$ agree exactly for each true channel pair. Their common probabilities, in order $00,01,10,11,20,21,30,31$, are
+
+    p=\frac1{64}(39,7,4,4,1,1,4,4).
+
+This is exact for one proposal from pages 3 and 7. The miss contributes 32 units to $00$. No waiting for a successful exchange is needed. The common physical meanings of occupancy and correction are used. The parties have no shared order for the $d$ channels and no names for one another's clients.
+
+What a comparison can see
+
+Only the multiset of labels on each side is available. Under all permutations of channel order, the complete invariant is the histogram of the eight labels. There are seven free counts. Let $m_h$ be the number of left populations with histogram $h$. The number of possible matchings is $\prod_h m_h!$. All of them have identical conditional probability. The success probability of the best whole-matching guess at this observation is exactly $1/\prod_h m_h!$.
+
+A second experiment removes even the direction of each individual current. Fold $1,3$ together separately in each channel. The probabilities become $(39,7,8,8,1,1)/64$ after ordering the six labels. Five counts are now free. This folding is more restrictive than losing just a single overall sign convention.
+
+We are testing what a decoder could infer from the permitted observations, assuming no other evidence. Taking a histogram over a population and comparing results across populations would itself require physical access.
+
+§ 22   DCCLXXXVII / 22   /   How many unordered channels suffice?
+
+For $r$ labels of fixed positive probabilities $p_1,\ldots,p_r$, write $a=r-1$. The probability of a histogram collision is
+
+    C_d=\sum_{\sum h_i=d} \left(\frac{d!}{\prod_i h_i!}\prod_i p_i^{h_i}\right)^2 \ \sim\ \frac{(4\pi d)^{-a/2}}{\sqrt{\prod_i p_i}}.
+
+To verify the asymptotic, integrate $|p_r+\sum_{j\le a}p_j e^{it_j}|^{2d}$ over the $a$-torus with normalized measure. The unique maximum modulo periods is at zero. The squared modulus there is $1-t^T\Sigma t+O(\|t\|^4)$ with $\Sigma=\operatorname{diag}(p_{1:a})-p_{1:a}p_{1:a}^T$. Its determinant is $\prod_i p_i$. Rescale by $\sqrt d$, use a Gaussian bound near zero and an exponential bound outside. Integrating the modulus to power $d$ also bounds the largest atom by $O(d^{-a/2})$.
+
+A distinction between uniqueness and successful guessing
+
+Put $\lambda_N=\binom N2 C_d$. When $\lambda_N\to\lambda\in(0,\infty)$, the number of colliding pairs converges to a Poisson variable of mean $\lambda$. In each factorial moment, a pattern with $v$ vertices and $b$ nonempty connected components contributes at most $O(N^v d^{-a(v-b)/2})$. Only disjoint edges survive since $v>2b$ for any overlap. Their contribution tends to the corresponding power of $\lambda$. Triple ties vanish by the same count. Thus
+
+    \mathbb{P}(\text{unique})\to e^{-\lambda},\qquad \mathbb{P}(\text{best guess correct})\to e^{-\lambda/2}.
+
+The second expression averages $2^{-k}$ over $k$ disjoint ties. Above the transition a union bound suffices. Below it the collision count diverges in probability by the second moment, since the overlap contribution is $O(N^3 C_d^2)$. The number of consistent matchings then diverges too.
+
+The transition in channel count is of order $N^{4/7}$ for the eight labels, $N^{4/5}$ for the six direction-free labels and $N^4$ for one binary change count. These are different instruments with different physical costs per channel.
+
+§ 23   DCCLXXXVII / 23   /   A finite check at 1,024 pairs
+
+At $N=1{,}024$, the exact expected number of colliding pairs drops below one for the first time at 84 channels with direction and 325 without. An average of one collision is a useful scale marker. It is not a high-certainty criterion.
+
+Labels | Channels | Exact mean pairs | Unique | Best success
+
+8 | 48 | 7.775 | 0.04% | 2.16%
+
+8 | 80 | 1.174 | 31.12% | 55.41%
+
+8 | 96 | 0.604 | 54.40% | 73.80%
+
+8 | 128 | 0.214 | 79.64% | 89.36%
+
+8 | 160 | 0.096 | 90.44% | 95.08%
+
+6 | 256 | 1.821 | 15.36% | 39.50%
+
+6 | 320 | 1.036 | 36.60% | 60.37%
+
+6 | 384 | 0.654 | 52.36% | 72.12%
+
+6 | 512 | 0.317 | 74.00% | 85.98%
+
+Each row uses 2,500 independent matching experiments. The last two columns are the frequency of a unique assignment and the mean conditional optimum. They are estimates. The independent histograms were drawn directly from the one-off law. These runs do not simulate an autonomous physical matching device.
+
+Reproduce the means without sampling
+
+For integer weights $w_i=64p_i$, start $B_0(0)=1$ with $B_0(t)=0$ otherwise. Add one category at a time.
+
+    B_j(t)=\sum_{k=0}^t\binom tk^2 w_j^{2k} B_{j-1}(t-k).
+
+Then $C_d=B_r(d)/64^{2d}$. This follows by choosing the positions allocated to category $j$ independently on the two sides. The integer recurrence is implemented in matching.py.
+
+This comparison sharpens the meaning of identity here. Several independent old responses can distinguish which joint history occurred. Two histories with the same multiset still cannot be separated by this observation, however long a decoder works. Reusing one channel for $d$ offers yields only one net label by page 13. Substituting that history for $d$ independent labels invalidates the conclusion.
+
+§ 24   DCCLXXXVIII / 24   /   What a shared past buys
+
+A delay can survive exact agreement
+
+For the one-exchange erasure model, a direct count shows that the anonymous output law differs from the uniform compatible code by total variation at most $1/(2\sqrt{nm})$. In the uniform code, a strict subset of the required other survivors can leave a missing bit completely fair. Under uniform pair encounters at rate one per cell on $N$ cells, the backwards set of possible influences grows from $j$ sites to $j+1$ at rate $j(N-j)/(N-1)$. A fixed readout cannot reach a whole specified positive fraction of the population before $2\log N-\omega(1)$ with appreciable probability. This is the time to include every member of a specified large set. Reaching some set of that size is quicker. The supplement gives the probability bound. It supplies no pooling algorithm.
+
+Where the assumptions enter
+
+A boundary and an opportunity. Two old systems and a physical distinction between internal and external work were supplied. The results do not derive their origin, spontaneous encounter rates or a persistent address. An actual reciprocal transport is required. The old status law already uses the same two physical occupancy values at a contact.
+
+Organization. The reference count and client correction consume ordered capacity. Packing uses the consistency of signed reports. Erasure service uses private redundancy. A uniform product of unconstrained complete states stays uniform under every data-independent mixture of permutations. A nonconstant deterministic answer common to two independent full-support factors would contradict their independence. There is no production of common readable memory from such a product in these models.
+
+Use. Evidence necessary to repair an old job can select the right motion at a new contact. Agreement can persist as a distributed fact even when a bounded individual cannot recognize it. Three nearly uniform bits still admit a false match once in eight independent comparisons. The physical creation of a persistent identity remains open.
+
+Next test. Can the histories of who repairs whom distinguish internal work from an encounter with a stranger, when the same physical rule must act on both? Remove the supplied boundary indicator. Require that a mistaken classification have a measurable cost to an occupied job.
+
+Written proofs and finite computational certificates accompany this manuscript. There is no new Lean formalization or claim of a unique fundamental law.

@@ -1,0 +1,1320 @@
+[[page 1]]
+DISTINCTIONS      /   OBSERVER THEORY                                               RESEARCH NOTE       /   01
+
+FOUNDATIONS       /   WORKING MANUSCRIPT
+
+Before Observers
+How much of a system can be recovered from the interactions that are possible in its
+world?
+
+     01     Incidence                  02   Parallel changes              03     A new opportunity
+
+A square supplies two orders of change. A triangle makes an extra route possible on one side. The names of the
+changes and the two axes are recovered from incidence.
+
+The starting point
+Our previous construction began with parts capable of carrying a relation. Here we erase the
+parts. In the main construction we receive a single undirected graph. We ask whether it contains
+independent ways to vary, whether a difference in one can become a difference in another, and how
+much of that difference every implementation of the interactions has to preserve.
+
+The result
+For a recognizable family, the graph determines coordinates, directed influences and an exact min-
+imum memory. We can exhibit a part that acquires the order of two events, carries it after their
+source agrees again, and changes another interaction. We can also change a world with two forced
+bits into one with arbitrarily many while retaining the same axes, influences and degree counts.
+
+  There are three different claims here. A difference can be required by the possibilities. A
+  process can actually acquire and use it. An organization can replace the things carrying it. We
+  will get all three, with different hypotheses. We will also find an obstruction to inferring the
+  third from the first two.
+
+Theorems and constructions with proofs. The accompanying studies treat unordered compatibility, general event
+languages and spontaneous maintenance. No claim of historical priority.
+
+Before Observers /     Working paper                                                 28 December 2026        1
+
+[[page 2]]
+DISTINCTIONS      /   OBSERVER THEORY                                                             01   PREMISES
+
+What we are allowed to start with
+An interaction already says more than an inventory. We need to account for every
+bit of that extra structure.
+Let G be a finite connected simple undirected graph. A vertex is an alternative for the entire situa-
+tion. An edge means that two alternatives are related by one elementary possible change. Nothing
+specifies which part changed. A walk represents a possible succession. This supplies composabil-
+ity, recurrence of the same alternative and a scale of elementary change. It supplies no preferred
+direction along the walk.
+
+Two obstructions at the outset
+A bare set carries all permutations as symmetries. An invariant equivalence relation on it is equality
+or indiscriminateness, since any ordered pair of distinct elements can be carried to any other. The
+same obstruction applies to a complete graph. More generally a transitive symmetry group precludes
+a distinguished proper nonempty subset. It can still preserve a family of parts which it permutes.
+That distinction will matter.
+Even a rich graph does not uniquely select which events count as the same interaction. Erase every
+distinction between successive edges in a nontrivial connected graph and every finite length is possible
+by retracing a single edge. Record every endpoint instead and the present vertex is explicit. Both
+conventions commute with relabeling. Invariance alone cannot choose between them.
+
+What would count as success?
+First recover a family of changes from incidence. Read each change by its structural kind, withholding
+the situation in which it occurs. Ask whether any implementation generating exactly those histories
+must carry a hidden distinction. Then look inside the original structure for a part that acquires a
+difference from elsewhere, keeps it after the source agrees again, and has consequences for a further
+change.
+Finally ask whether the structure maintaining those capacities can itself form. We will have to
+specify rates to answer that question. We will prove why.
+
+  The structural convention is ours. Once it is stated, the number of required distinctions, their
+  update law, and the existence or failure of an internal witness are conclusions that can come out
+  either way.
+
+For a starting point without even successions of changes, turn to the unordered construction in §18. Its limitation
+will explain what composability buys us.
+
+Before Observers /      Working paper                                                    28 December 2026        2
+
+[[page 3]]
+DISTINCTIONS    /    OBSERVER THEORY                                         02   RECONSTRUCTION
+
+Find the parts before assigning them jobs
+Start by pulling out the simplest possible redundancy. Two situations that can meet
+directly can also meet by way of a third.
+Mark every degree-two vertex whose neighbors are adjacent. Require that marked vertices are
+independent and at most one has any given neighbor pair. Delete them temporarily. Denote the
+remaining graph by Q. These instructions do not require knowing which vertices will end up as
+records.
+
+A recognition test on Q
+On the edges of Q take the equivalence relation generated by being opposite sides of a simple four-
+cycle. Call its classes directions. Check the following conditions.
+
+  1. There are n ≥ 3 directions. Exactly one edge of each direction meets each vertex. Thus
+     following direction i defines an involution Ti without fixed points.
+  2. The Ti commute pairwise, Q is connected and |V (Q)| = 2n .
+
+Proposition 1. These conditions recover a product of n binary alternatives, uniquely up to
+permuting the directions and interchanging the names of the two sides in each. Conversely every
+n-cube passes the test.
+Proof. Choose any origin o. Every walk from o has the same effect as a product of distinct Ti , since
+commuting equal factors cancel. The map
+
+                                  x 7−→ T1x1 · · · Tnxn o,   x ∈ Fn2 ,
+
+is onto by connectedness, hence bijective by counting. Edges change one coordinate. Choosing a
+different origin translates all coordinates. Conversely, in a cube every square uses two directions
+alternately, by parity and simplicity, and parallel edges are connected by a sequence of opposite
+sides. This proves both the test and the uniqueness assertion.                                   □
+Equivalently, deleting direction i leaves precisely two connected components. They are the two sides
+of part i. One can obtain the parts without choosing an origin at all.
+
+  This is a substantial restriction on possible worlds. The graph contains the geometry of inde-
+  pendent substitutions. The theorem locates it and checks it without a supplied list of parts. It
+  does not explain why a world would have that geometry.
+
+Before Observers /    Working paper                                           28 December 2026       3
+
+[[page 4]]
+DISTINCTIONS      /   OBSERVER THEORY                                                          03   INFLUENCE
+
+A directed relation inside an undirected world
+Return the deleted vertices. Each restores an additional way to make one of the
+changes. Whether that way exists can depend on the other parts.
+For an edge from x to x + ej put fj (x) = 1 when its endpoints share one of the deleted vertices, and
+zero otherwise. Then fj (x) = fj (x + ej ). Every family satisfying these equalities is realizable. Add
+one private degree-two vertex to each selected edge of the cube. Since original vertices have degree
+at least three the construction reverses exactly.
+
+Deriving a direction of influence
+Define i → j if an i-change can alter the availability of a second route along j. In coordinates the
+test is
+                ∆i fj (x) = fj (x + ei ) + fj (x) = 1 somewhere,    arithmetic in F2 .
+This is the usual Boolean dependence test. Here both arguments of the relation have been recovered.
+The complete incidence data determine all higher finite differences too. An edge in the resulting
+graph of influences says neither that influence is frequent nor that the reverse influence exists.
+
+                                                      Two routes
+                                                      The additional passage is present.
+      i
+                                                      One route
+                                                      Only the direct change is possible.
+                         j
+The two horizontal edges are the same kind of change. The upper one has a second realization. The vertical change
+alters horizontal opportunity. It need not work in reverse.
+
+What will be retained in a history
+Record aj for a direct change along j and bj for a two-edge passage via its extra vertex to the
+other end. We compare completed passages between vertices of Q. Immediate returns through
+the same entrance are excluded from this alphabet. No starting point, side, full vertex or answer
+value is reported. The symbols are names for intrinsic classes, simultaneously renamed under graph
+isomorphism.
+An aj is always permitted. A bj is permitted just when fj = 1. Both move by ej . A detour can
+therefore reveal something about a different part while saying nothing about the side of j itself.
+
+Before Observers /     Working paper                                                   28 December 2026        4
+
+[[page 5]]
+DISTINCTIONS    /    OBSERVER THEORY                                                   04   NECESSITY
+
+The minimum that every realization must carry
+The next argument needs neither a cube nor binary parts. It applies to any finite con-
+nected set of reversible partial changes.
+Let X be a nonempty finite set. Each letter a acts as a partial bijection and has an inverse letter.
+                                                                             ∪
+Paths connect any two states. Write Lx for words possible from x and L = x Lx . For a word w,
+write w∗ for the inverse word. Identify points with equal Lx and let m be the number of classes.
+
+Theorem 2       Positive identification
+The letters induce partial bijections of classes. Each class s has a word Cs that acts as identity on
+exactly that class and is impossible on the others. It can be chosen of length at most 2m(m − 1)2 .
+Proof. If w is possible from x, the language at the endpoint is {v : wv ∈ Lx }. Thus equality is
+preserved and the inverse restores the original class. More strongly, a strict inclusion Lx ⊊ Ly stays
+strict under any word possible from x. Inclusion follows by taking residuals, and equality would
+propagate back by w∗ . Choose a word taking x to y. It could be repeated indefinitely with strictly
+increasing languages, impossible in a finite set. Hence distinct languages are incomparable.
+For an ordered pair (s, t) follow common letters on pairs of distinct classes until a letter is enabled
+only at the first. Incomparability guarantees a path. A shortest such path visits at most m(m − 1)
+ordered pairs before success, including the final pair where the distinguishing letter is taken. The
+resulting word w has length at most m(m − 1). Concatenate ww∗ for one such word against each
+rival. Each factor is identity wherever possible. Their product has precisely the desired domain. For
+m = 1 the empty word suffices.                                                                         □
+
+Why positivity matters
+A failure to see an opportunity within an arbitrary time need not prove anything. These words
+certify the present by occurrences alone. We have not assumed an agent able to choose a test or
+detect that a missing event is missing.
+
+Before Observers /    Working paper                                            28 December 2026      5
+
+[[page 6]]
+DISTINCTIONS     /   OBSERVER THEORY                                                05   REALIZATION
+
+What is forced across a cut
+Imagine rebuilding this world using arbitrary hidden states. Only the possible se-
+quences of changes have to agree.
+A presentation is a directed labeled graph in which L is exactly the set of words on finite paths.
+Any vertex may start or finish a path. Labels may be ambiguous and the graph may have multiple
+possible next states. The property we use is splicing. Two paths meeting at the same vertex can be
+concatenated there.
+
+Theorem 3       An exact realization and rigidity theorem
+The smallest presentation has m vertices and is unique up to renaming vertices and ignoring duplicate
+edges. In any presentation and for any word u,
+
+                                Cs u C t ∈ L   ⇐⇒      u carries s to t.
+
+In particular the matrix [1{Cs Ct ∈ L}]s,t is the identity.
+Proof. The formula follows immediately in the quotient from Theorem 2, which presents L. Pick
+paths labeled Cs Cs in any other presentation and let zs be the middle vertex. If zs = zt for two
+different classes, the forbidden splice Cs Ct is possible. Thus there are at least m vertices. If there
+are exactly m, every vertex following Cs must be zs , since it starts some Ct . The same holds before
+Cs . Therefore an edge labeled a from zs to zt exists exactly when Cs aCt is legal. This determines
+all edges.                                                                                           □
+
+The same memory survives a delay
+For any common legal u, use uu∗ between certificates and repeat as often as desired. A single
+cut within the common segment must distinguish all participating alternatives. The incoming and
+outgoing paths would otherwise splice just as above. When a total letter exists there is no bound
+on the length of this common delay.
+Even the real matrix indexed by all words p, q with entries 1{pq ∈ L} contains the identity minor.
+In fact distinct observations need not give disjoint paths. For example two vertices joined by a swap
+with an extra loop only at the first have three independent feasibility rows, indexed by the empty
+word, loop, and loop followed by swap. The argument above is a rank lower bound.
+
+  Rigidity applies to the smallest presentation. With extra states the record can be distributed,
+  duplicated or carried by unrelated machinery. The cut argument gives no spatial address for it.
+
+Before Observers /    Working paper                                            28 December 2026      6
+
+[[page 7]]
+DISTINCTIONS     /   OBSERVER THEORY                                                 06   EXACT MEMORY
+
+What the world can forget
+A difference disappears from the theory exactly when translating the entire pattern
+of opportunities by that difference changes nothing.
+Return to the direct and alternative passages of §3. Let f = (f1 , . . . , fn ) and let
+
+                            H = {h ∈ Fn2 : f (z + h) = f (z) for all z ∈ Fn2 }.
+
+This is a vector subspace. It can be computed directly from the graph, with no distribution or
+intended task.
+
+Theorem 4       Translation symmetry gives the exact answer
+Two situations admit the same words if and only if their difference belongs to H. Every smallest
+implementation of the interaction histories has state space isomorphic to
+
+                                    Fn2 /H,     log2 m = n − dim H.
+
+The translations in H are exactly the restrictions to Q of automorphisms of G preserving each
+direction individually.
+Proof. After any common word, the difference of the two situations is unchanged, so a period pre-
+serves every word by induction. For a nonperiod h choose z, j where the two values differ. Direct
+moves take x to z and simultaneously take x + h to z + h. Now bj separates them. Theorem 3 proves
+minimality and uniqueness. An automorphism preserving all directions commutes with all Ti , hence
+is translation by the image of the origin. It preserves the added vertices exactly for periods. Each
+period extends uniquely since each marked edge has a unique additional vertex.                    □
+A more economical certificate here compares x with each rival x + h. Choose z with fj (z) = 1 and
+fj (z + h) = 0, exchanging z and z + h if needed. Take direct moves to z, traverse bj twice and undo
+the direct moves. Concatenating gives length at most (2n + 2)(m − 1).
+
+What kind of thing is the resulting system?
+If f (x) = Ax + c over F2 with zero diagonal, H = ker A. The required information consists of
+rank A independent linear combinations. An individual coordinate i is recoverable exactly when
+every h ∈ H has hi = 0. An entire organization can therefore be forced with none of its individual
+bits recoverable.
+
+Before Observers /    Working paper                                                28 December 2026   7
+
+[[page 8]]
+DISTINCTIONS                /   OBSERVER THEORY                                              07   SEPARATION
+
+The same influences can conceal different worlds
+An arbitrarily large error survives even if we know every pairwise dependence, all
+degrees and the full geometry of independent changes.
+Partition n = 2r directions into two groups P, R of odd size r ≥ 3. Put an extra route on every
+P -edge exactly when a Boolean function g of the R-bits is one. Do the converse for the R-edges
+using the same function of the P -bits. Compare parity and strict majority.
+                   30                                                                        Majority
+   Required bits
+
+                   20
+
+                   10
+
+                   2                                                                         Parity
+                        6         10         14      18        22       26              30
+                                                   Number of directions
+
+Minimum memory in bits. Every point represents an exact count of residual classes through Theorem 4. The plotted
+worlds have two equal groups of odd size.
+
+Theorem 5                   A gap of 2r − 2 bits
+Both worlds have the same bidirected complete bipartite influence graph. In either world a quarter
+of the core vertices have degree 2r, half have degree 3r, and a quarter have degree 4r. Each has
+r22r−1 added vertices of degree two. Yet the required state counts are 4 and 22r .
+Proof. Both functions depend on every input and are balanced. The two evaluations use disjoint
+coordinates, giving the asserted counts by incidence. Each translation period must be a period on
+each group separately. Parity has the even-weight subspace as periods. Majority has none except
+zero. Indeed the all-ones input is the unique center of a Hamming ball of radius (r − 1)/2 entirely
+within the winning set. Any other winning center has a zero and can be made losing by flipping at
+most that many ones. A translation preserving the winning set must fix this unique center. Now
+apply Theorem 4.                                                                                 □
+For parity, a change of any one bit matters. For any individual bit there is also a second bit in
+the same group that can change with it and cancel its entire effect. The two required bits live in
+relations.
+
+Before Observers /               Working paper                                        28 December 2026        8
+
+[[page 9]]
+DISTINCTIONS    /    OBSERVER THEORY                                                08   ACQUISITION
+
+When does one part acquire a difference?
+The graph tells us when a passage is possible. To say that a part actually responds
+when the passage opens, we have to say how motion occurs.
+Consider the following uniform rule. At each tick draw uniformly and independently from the 2n
+pairs of a direction and a route kind. The direct kind always crosses. The other kind crosses when
+its detour exists and stays put otherwise. A tick counts a whole attempt. A rejected attempt is an
+extra feature of this law. We will also realize this comparison with every event an actual passage in
+§16.
+                                Ti x = x + e i ,    Uj x = x + fj (x)ej .
+Each map is an involution since the opportunity is independent of the side it changes. No part is
+asked to minimize an error, report an output or identify a difference.
+
+Theorem 6       A local test for recording order
+For i 6= j, the two orders of the same two attempts satisfy
+
+                                      Uj Ti x + Ti Uj x = (∆i fj (x))ej .
+
+Thus i → j holds exactly when some two such histories end with every part except j identical and
+j different. The original source i agrees in both. Any common sequence of direct changes preserves
+the single difference. At a later state y in one branch, availability of an extra route along k differs
+exactly when ∆j fk (y) = 1.
+Proof. Expand both compositions, remembering that the rightmost map acts first. Common trans-
+lations cancel in the difference. Apply the definition of ∆j .                             □
+
+A criterion that can fail
+Call j an observer of this order in the limited operational sense if it acquires that difference alone,
+retains it over a common continuation, and can affect a further part k through it. For three distinct
+parts this is possible exactly for directed paths i → j → k. For sufficiency, direct changes translate
+the first witness to the second, with arbitrarily many pairs of mutually undoing changes inserted.
+Necessity follows from the two identities. The two contexts need not coincide.
+
+  A sink can store an order difference in its coordinate while the entire future language is blind to
+  it. In that case ej ∈ H. Storage in this realization and compulsory memory come apart.
+
+Before Observers /    Working paper                                             28 December 2026        9
+
+[[page 10]]
+DISTINCTIONS    /    OBSERVER THEORY                                                 09   CALIBRATION
+
+The apparent record can contain zero information
+Changing the order changes the receiver. It is tempting to conclude that a bit has
+been transmitted. At equilibrium that inference can be wrong by a full bit.
+Take three directions A, B, C with fB = A, fC = B, fA = C. Let O = 1 mean TA before UB , and
+O = 0 the reverse. With initial values a, b, c, the resulting state is
+
+                                (A′ , B ′ , C ′ ) = (a + 1, b + a + O, c).
+
+For a fresh fair order independent of the initial state, and K = a + b,
+
+                            I(O; B ′ ) = 1 − H2 (K),       I(O; B ′ | K) = 1.
+
+Here H2 (K) denotes the Shannon entropy in bits of the binary variable. The output is uniform and
+its conditional entropy given O is H2 (K). Under a uniform initial state even the entire resulting
+state is independent of the order, since each order is a permutation.
+
+Where could the missing reference come from?
+In the graph itself, the successful route sequence bB bB bC bC requires A = B = 1 and restores both
+changes. It can occur spontaneously. When it has just occurred, K = 0 and the receiver holds O
+exactly. No particular value of C was required. Appending bA bA also fixes C = 1 if desired.
+Under the random attempts of §8 the probability of those first four successful routes at a specified
+stationary time is (1/4)6−4 . Independently the next two attempts are the unordered pair {TA , UB }
+with probability 2/36, equally split between orders. Subsequently the extra route along C exists
+exactly for O = 1. A direct attempt along A twice gives a common delay without changing this
+conclusion.
+
+  The conditional record has an internal antecedent and an internal consequence. Its occurrence
+  needs no scheduler. Selecting that occurrence for analysis is still our choice. Nothing here says
+  that any part knows when it is calibrated.
+
+A common later UC copies the difference to C relative to its prior state. Even when no absolute
+value can be decoded, the relation Cafter + Cbefore = B ′ is exact.
+
+Before Observers /    Working paper                                             28 December 2026   10
+
+[[page 11]]
+DISTINCTIONS     /   OBSERVER THEORY                                                       10   HISTORY
+
+How the preceding world supplies a reference
+Rather than wait for a particular preparation, look at a typical infinite history. How
+much do its two halves necessarily agree on?
+Use the uniform dynamics of §8. Record each successful route and a single blank symbol for a
+rejected attempt, withholding its direction. Write P, F for the route histories strictly before and
+from a cut, respectively. Let S = X + H at that cut, where X is the core state. All logarithms in
+information quantities are base two.
+
+Theorem 7       Exact common information in stationary motion
+For the stationary chain, S is uniform on the m classes, determined almost surely by either half
+alone, and
+                                P ⊥ F | S,     I(P ; F ) = log2 m.
+Every random variable determined by both halves separately is a function of S almost surely. Every
+random separator Z making the halves conditionally independent determines S.
+Proof. Each attempted map permutes the core, and direct changes connect it. The uniform law is
+stationary and unique, including in the periodic case. The labeled transition weights are symmetric
+because every passage can be undone with the same probability. Moreover they depend only on S
+in the quotient, including the total rejection probability. Thus the quotient is Markov and separates
+past from future.
+Each certificate of §6 occurs with positive probability. At any state the certificate for its own class
+has probability at least (2n)−D in the next D = (2n + 2)(m − 1) steps as a prefix. For m > 1, missing
+all such starts in q successive blocks has probability at most (1 − (2n)−D )q . So one eventually occurs.
+Its class and the known displacements of all preceding letters, blanks included, determine the cut
+class. Reverse time for the past. The case m = 1 is immediate.
+The entropy identity follows by the chain rule. A shared variable has conditionally independent
+copies given S which agree almost surely, hence is fixed given S. Apply the same argument to the
+two readings of S given Z.                                                                    □
+
+  No direction of time was used to decide which side had made the record. This amount of shared
+  information is compatible with exact time reversal.
+
+Before Observers /    Working paper                                             28 December 2026      11
+
+[[page 12]]
+DISTINCTIONS      /   OBSERVER THEORY                                                  11   WRITING CAPACITY
+
+How much can order alone write?
+The reference can also live in the relationship between two stretches of history. This
+removes the need to select a special starting state.
+Suppose for every target j some i(j) satisfies ∆i(j) fj ≡ 1. For each j = 1, . . . , n in turn take the two
+attempts Ti(j) , Uj in a fresh fair order Oj . Let O denote all n orders, independent of the starting
+state X0 . Denote the starting and ending classes by S0 , S1 . The two attempts in each block are
+fixed as an unordered pair. Under autonomous motion condition on precisely these pairs, an event
+E with probability (2/(2n)2 )n . Suppress the intervening reports.
+
+Theorem 8        Exact order capacity
+For any starting distribution, in this experiment
+
+                        I(O; S1 ) = log2 m − HSh (S0 ),        I(O; S1 | S0 ) = log2 m.
+
+At stationarity, with P the route past before the blocks and F the route future after them,
+
+                               I(O; F | E) = 0,        I(O; F | P, E) = log2 m.
+
+Conditioning on E here means on its occurrence.
+Proof. Given X0 , the final bit j equals a function of X0 and earlier orders plus Oj . Later blocks
+can only add known direct flips to this coordinate, since each target occurs once. Thus the order-
+to-endpoint map is triangular and bijective, so S1 is uniform even given X0 . Conversely each fixed
+order acts as a permutation on classes since every map commutes with translations by periods.
+Hence HSh (S1 | O) = HSh (S0 ) and HSh (S1 | S0 , O) = 0. This proves both identities. Theorem 7
+reads S0 from P and S1 from F . Independent future attempts and the class dynamics screen off
+everything earlier, giving the stationary statements.                                             □
+
+  Given the unordered pairs, the two histories together can carry n bits about the missing orders
+  while each carries zero alone. This happens on a directed cycle with fj = xj−1 , indices modulo
+  n. For the parity world of §7 the answer is two.
+
+This is an attainable conditional quantity. The specified sequence of pairs is rare. No claim of a high autonomous
+writing rate follows.
+
+Before Observers /      Working paper                                                  28 December 2026        12
+
+[[page 13]]
+DISTINCTIONS      /   OBSERVER THEORY                                                 12   TYPICAL MOTION
+
+Remove the prescribed sequence as well
+Keep all the randomly occurring pairs. For each pair reveal which two attempts oc-
+curred but conceal their order. No special sequence is selected.
+Write W for the t unordered pairs, O for their actual internal orders (ties deterministic), and P, F for
+the outer route histories. Keep the hypothesis of Theorem 8 and stationary motion. Set d = log2 m,
+p = 1/(2n2 ).
+
+Theorem 9        Accumulation under spontaneous interaction
+
+                                        I(O; P | W ) = I(O; F | W ) = 0,
+                                 d [1 − (1 − p)t ] ≤ I(O; F | P, W ) ≤ d.
+
+On the directed cycle with n ≥ 3 the second quantity is also at most t/n. Consequently accumulating
+any fixed fraction strictly between zero and one of the n available bits takes Θ(n2 ) pairs on that
+cycle.
+Proof. Conditional on the entire attempt word the uniform state stays uniform. Future attempts
+are fresh. Theorem 7 and the fixed-order permutation on classes reduce the second quantity to
+HSh (St | S0 , W ), where St is the terminal class. For fixed S0 and the unordered pairs so far, the
+current law of X is uniform within each coset. Its entropy deficit n − HSh (X) equals the class deficit
+d − HSh (S) under this conditioning.
+For the next unordered pair, averaging two permutations cannot decrease entropy. Each special pair
+{Ti(j) , Uj } occurs with probability p. Its two orders differ by translation by ej , which commutes
+with both maps. Mixing them amounts to making bit j independently fair and then applying a
+permutation. The gain is exactly 1 − HSh (Xj | X−j ). Summing these gains over j gives at least the
+deficit by the chain rule and conditioning. Thus the expected deficit contracts by 1 − p each pair.
+Iterate from d.
+On the cycle, only n direct/conditional pairs and at most n adjacent conditional/conditional pairs
+fail to commute. Their combined probability is at most 1/n, each contributing at most one bit. The
+upper bound follows by summing the possible gains.                                              □
+The outer histories are made of successful routes and blanks. The middle report W is a mathematical comparison
+of the generating attempts. We have not added an internal agent keeping that report.
+
+Before Observers /     Working paper                                                28 December 2026       13
+
+[[page 14]]
+DISTINCTIONS       /   OBSERVER THEORY                                                         13   GENERAL LAW
+
+Which distinctions can order ever write?
+A nonlinear opportunity may change only in an exceptional context. There is still an
+exact answer, and it works without coordinates.
+Let finitely many named involutions act transitively on a finite set S, and choose them independently
+with fixed strictly positive probabilities. Repetitions and identity maps are allowed. Write Γ for their
+permutation group and D = [Γ, Γ] for its commutator subgroup. It is generated by all conjugates
+of the generator commutators abab because killing these elements makes the quotient abelian. The
+orbits of D have a common size r by normality and transitivity.
+
+Theorem 10         The exact asymptotic answer
+With the unordered pairs W of §12 and any fixed initial s,
+
+                                       HSh (St | S0 = s, W ) −→ log2 r
+
+exponentially fast for each fixed finite system. For almost every infinite sequence of unordered pairs
+the conditional distribution approaches uniform on the appropriate, possibly moving, orbit. The
+orbit partition is the finest quotient on which all changes commute.
+Proof. All orders of the given pairs induce the same action on the orbits, since Γ/D is abelian.
+Conversely every equivariant quotient with commuting actions is constant on these orbits, proving
+the last assertion.
+Use permutation matrices on column laws. For one unordered pair the averaging matrix is Mab =
+(ab + ba)/2. Euclidean norm cannot increase, and equality for a vector v requires abv = bav, or
+equivalently ababv = v. Let Π average within D-orbits. It commutes with every permutation in Γ.
+Choose L so every group element representable by an even word has such a representation of length
+at most 2(L − 1). Suppose that all L-pair products preserve the norm of v. Then every prefix does
+too. At every step either order gives the same vector, so any even word g as above can occur as a
+prefix acting on v. It follows that g −1 ababg fixes v for every such g, a, b. Odd words add no condition.
+If g is odd, ag is even and conjugating abab by a inverts it. Thus v is constant on D-orbits.
+The proof continues on the next page. The natural group is the action on the distinctions the chosen history actually
+preserves. A larger implementation can have additional unreported orbits.
+
+Before Observers /      Working paper                                                    28 December 2026         14
+
+[[page 15]]
+DISTINCTIONS       /    OBSERVER THEORY                                                       14   GENERAL LAW
+
+The part of a system that can be written
+Proof of Theorem 10, continued
+On the unit sphere of ker Π, compactness and positivity of every pair sequence now give a uniform
+expected squared norm factor ρ < 1 per L pairs. If the kernel is zero there is nothing to prove. Apply
+the contraction to v = (I − Π)δs . The resulting vector is the conditional law given the pairs minus
+the uniform distribution on its terminal orbit. Its expected squared norm is bounded by ρ⌊t/L⌋ .
+Summability and Markov’s inequality give almost sure convergence to zero. For a law q supported
+on r alternatives with uniform law u, ln z ≤ z − 1 gives
+
+                                    log2 r − HSh (q) ≤ (r/ ln 2)kq − uk22 .
+
+This proves the asserted entropy bound.                                                                          □
+
+Corollary 11           A formula directly from the graph
+For the graph of §3 let V be the span of ej for all j having an incoming influence. On the required
+classes Fn2 /H the number of bits that random order can eventually write is
+
+                                             dim(V + H) − dim H.
+
+Indeed modulo V the conditional maps that can respond to anything act trivially, and all remaining
+maps are translations. Hence commutator orbits cannot be larger than cosets of V + H modulo H.
+Conversely a witness of ∆i fj = 1 places two points differing by ej in the same commutator orbit
+by Theorem 6. Normality and the availability of every translation carry this pair to every context.
+Transitivity of equivalence supplies every sum of such differences. Theorem 10 and the two-sided
+reading in Theorem 7 finish the argument.
+
+  A source can influence many things and yet have no way to register a difference supplied by
+  another. A sink can be written while nothing later depends on it. The formula counts the part
+  that can both be written by order and matter for the allowed continuations.
+
+A chain A → B → C with fA = 0, fB = A, fC = B requires two bits, of which order can write one. Closing
+the cycle requires three bits and makes all three writable. A pair of parity groups has many feedback paths but only
+two writable bits.
+
+Before Observers /        Working paper                                                 28 December 2026         15
+
+[[page 16]]
+DISTINCTIONS    /    OBSERVER THEORY                                               15   ROBUSTNESS
+
+What changes if the reports are imperfect?
+Two robustness checks address what information we gave the mathematician in the
+middle, and how well a smaller system could imitate the outside histories.
+An entire unordered inventory suffices
+Instead of W , retain only how many times each attempted map occurred in the entire window of 2t
+attempts. All permutations of this inventory have the same effect on the commuting quotient. The
+conditional endpoint entropy given the starting class and inventory is at most log2 r. It is at least
+the conditional entropy for the ordered list of unordered pairs, by conditioning. Hence it has the
+same limit with the same exponential upper bound on the deficit. In particular no choice of special
+pair boundaries is essential for the asymptotic result.
+
+A bound for approximate realization
+Take the stationary history of §10. Suppose two reports on opposite sides of a cut can each estimate
+the shared uniform class with error probability at most η. A replacement model is within total
+variation ε of their joint law and has a separator with at most k values. Then
+                                            (                  )2
+                                    k ≥ m max{0, 1 − 2η − ε} .
+
+Proof. Decode both reports. Their joint law in the replacement lies within 2η + ε of the uniform di-
+                                                              ∑
+agonal by coupling and data processing. It is a mixture Q = kz=1 pz az ⊗bz of product distributions.
+Its overlap with the uniform diagonal is at most
+                        ∑√             ∑√           ∑√                 √
+                             Qii /m ≤         pz /m      az (i)bz (i) ≤ k/m.
+                         i              z           i
+
+Here overlap is the sum of pointwise minima, equal to one minus total variation. Rearrange.        □
+For windows of qD steps on each side one may use η = (1 − (2n)−D )q from §10. This estimate
+is deliberately conservative. A usable observation horizon can depend strongly on geometry. The
+construction in §17 gives a sharp depth calculation for a different family.
+
+  Counting states is a claim about the entire separator. If a model uses a shared random seed on
+  both sides, the part of that seed still shared belongs in the separator.
+
+Before Observers /    Working paper                                          28 December 2026     16
+
+[[page 17]]
+DISTINCTIONS      /   OBSERVER THEORY                                                    16   ACTUAL PASSAGES
+
+Making every attempt a physical passage
+We can replace the rule that an unavailable attempt waits with an explicit alternative
+in a second, fully undirected world. This is the construction in the interactive lab.
+Use a finite graph with hubs of degree greater than two. Between consecutive hubs, trace chains of
+degree-two vertices without reversal. The same hub may be reached again. At the next hub any
+incident chain is available, including the one just used. Report only the length of each complete
+passage.
+
+Construction and inverse
+For an arbitrary directed network on n ≥ 2 bits without self-arcs, introduce a hub for each config-
+uration. Use distinct lengths at least three for the flips Ti and the involutions Uij adding xi to bit
+j for every arc. For each transposed pair of hubs use two internally disjoint chains of the assigned
+length. At each fixed hub use one cycle of that length through the hub. Add one further cycle per
+hub, of a fresh length at the origin and another fresh length elsewhere. All interiors are private.
+Erase the names. The hubs are exactly the vertices of degree greater than two. For each length
+the other endpoint at a given hub is unambiguous when present. The total involutions with no
+fixed points are precisely the flips. They recover the cube by §2 or by composing the flips from any
+hub. Each remaining nonidentity total involution moves some hubs along one unique flip, giving its
+target. Its unique noncommuting flip gives its source, by §8. The partial cycles expose the special
+hub. These tests allow exact reconstruction, which can be verified by rebuilding all chains.
+Every action at a hub has two entrances including the available contact cycle. Choosing an incident
+entrance uniformly at each hub makes the action kinds equiprobable, grouping the two contact
+lengths as one kind. Both orders in §9 now consist entirely of actual passages. The construction
+pays for it by giving different operations distinguishable lengths.
+
+  A silent internal effect and a reported distinction can diverge. Give every contact cycle the same
+  length. The internal gates still work. Every word of available lengths is now possible, so one
+  state suffices to generate the length language.
+
+The graph in Order_Lab.html has 295 vertices, 343 edges, eight hubs and three directed influences. Its controls act
+on transitions recovered after the vertex names have been shuffled.
+
+Before Observers /      Working paper                                                  28 December 2026         17
+
+[[page 18]]
+DISTINCTIONS     /   OBSERVER THEORY                                                  17   RESOLUTION
+
+A change of resolution changes the system
+We can calculate what several different reports force in the very same family of
+graphs.
+Only a single exceptional opportunity
+With the special contact at zero, the shortest distinguishing length word for distinct hubs x, y has
+length
+                                         1 + min{|x|, |y|},
+where | · | denotes Hamming weight. Indeed every action changes at most one coordinate. Until one
+branch reaches zero both offer the same lengths. Flipping the support of the lighter hub takes it to
+zero and leaves the other elsewhere. A contact separates them. Consequently comparing words of
+length at most t gives exactly           {                 }
+                                                   t−1 ( )
+                                                   ∑    n
+                                     min 2n , 1 +
+                                                        ℓ
+                                                      ℓ=0
+
+classes. Every weight below t is individually resolved and all heavier points still agree. The first full
+resolution occurs at t = n. Theorems 2 and 3 then force all 2n hubs across the complete language.
+
+No exceptional opportunity, but a report of return
+Make the contact length uniform. Report also whether the hub changed. Let J be the set of
+coordinates having an outgoing arc. A gate from i reports the current value of i by moving or
+returning. Agreement on J is preserved under every common action and gives identical movement
+reports. The exact number of classes is 2|J| . The partial maps for each action and report are
+involutions on their domains, so Theorem 3 applies.
+One outgoing gate for each i ∈ J suffices to read all the original source values, even though gates
+can disturb future readings. From each reported value subtract the parity of earlier reported moves
+targeting that coordinate. With controlled choices at least |J| binary outcomes are necessary by
+counting decision-tree leaves.
+
+An independent check by symmetry
+For uniform contacts every automorphism on hubs commutes with the length-defined flips, hence is a
+translation. Commuting with each gate forces its translation vector to vanish on J. Conversely such
+translations preserve every action and extend over the chains. So the orbits on hubs coincide with
+the return-report classes. The length-only language can erase even this whole intrinsic structure.
+
+Before Observers /    Working paper                                             28 December 2026      18
+
+[[page 19]]
+DISTINCTIONS    /    OBSERVER THEORY                                        18   BEFORE SUCCESSION
+
+Remove even the order of interactions
+Suppose the data are just an unordered family of sets of tokens. A set says that its
+members can occur together. Can anything like a reader still be recovered?
+Here is one conditional answer, proved in the companion study Records without clocks. Join tokens
+that never co-occur. Require that this recovers disjoint classes of q alternatives, one chosen per
+complete set, and that all triples on different classes occur. Call a class a slot.
+
+Two patterns inside the same relation
+Find the first restricted four-slot projections. Require q 3 allowed tuples each, two such checks
+per slot, connected incidence and at most one shared slot per pair of checks. Independently find
+the smallest nontrivial substitutions of values preserving the entire family, each slot kept setwise.
+Require supports of four slots, two supports per slot, at most one slot per intersection, and q − 1
+such substitutions on each minimum support.
+These conditions force a closed square-tiled surface. Regard slots as edges between checks. No
+substitution can change just one incident edge at a check, since the other three determine it. A
+minimum support is consequently a four-cycle. The link at each check is a simple two-regular graph
+on four vertices, hence one cycle. In the dual picture the substitution groups at neighboring vertices
+act regularly and commute on their common edge. This reconstructs a finite group and a flat
+connection, possibly with global twists. The incidence requirements carry much of the dimension
+assumption.
+
+Where is the reader?
+If every locally consistent complete assignment is present, the binary case has four global classes
+under minimum substitutions. In an untwisted m × n rectangular torus with m, n ≥ 5, for any
+recovered nontrivial finite group, the smallest complete readings use one row and one column. With
+t arbitrary corrupted reports, the minimum fixed reading uses (2t+1)(m+n) slots if 2t < min(m, n),
+and is impossible otherwise.
+
+  Restrict to just the class of the identity assignment. Every projection on fewer than min(m, n)
+  slots is unchanged. The same potential reader geometry remains, with nothing global left to
+  read. No unordered evidence alone establishes an act of reading.
+
+Before Observers /    Working paper                                           28 December 2026     19
+
+[[page 20]]
+DISTINCTIONS    /    OBSERVER THEORY                                         19   GENERAL HISTORIES
+
+What survives irreversible changes?
+The positive identification theorem used partial reversibility. Dropping it separates
+an observer's predictive state from what every realization must locally store.
+The companion study A distinction every realization must carry starts with allowed event words.
+Assume closure under contiguous factors, the ability to bridge any two words, and finitely many
+distinct sets of possible suffixes. These are regularity assumptions familiar from symbolic dynamics.
+There is no chosen input-output split.
+
+A maximal common variable
+Use a word with an inclusion-minimal nonempty set of suffixes. Any allowed prefix before it leaves
+that suffix set unchanged, so the word synchronizes. Following allowed extensions recovers a recurrent
+deterministic graph of future possibilities. Join two vertices when some common continuation takes
+them to the same vertex. Let B be the connected component of a vertex in this undirected merge
+graph.
+After synchronizing histories, B is exactly the finest variable that must be readable at a present
+vertex of every finite strongly connected presentation, including nondeterministic ones. If two prepa-
+rations reach one physical vertex, a future synchronizing word merges their predictions. Conversely
+a presentation can duplicate their incoming edges to a common vertex committed to a merging
+continuation, preserving the original language. The companion proves both steps and identifies the
+common variable shared by the two halves of a typical history.
+
+Conditional protection can be much larger
+The study gives two binary families. One has k globally required phases. In the other B is constant.
+Yet in both there are k preparations for which, until disclosure, the common observed continuation
+and the present hidden state have to recover the preparation.
+For uniform preparation, the specified maximum-entropy transition law and k − 1 ≤ 2M −1 , at least
+(log2 k)/8 bits of conditional uncertainty about the preparation remain after observing up to 2M −1
+steps. That much information must still be recoverable from the hidden mediator with the segment.
+The M here controls the length of a rare revealing pattern.
+
+  A history can make a distinction indispensable for a very long time even when there is no
+  nonconstant globally shared variable. Searching only for persistent named parts can miss this
+  kind of organization.
+
+Before Observers /    Working paper                                           28 December 2026     20
+
+[[page 21]]
+DISTINCTIONS     /   OBSERVER THEORY                                                20   MAINTENANCE
+
+When the carriers of a distinction disappear
+An event grammar can force memory and still say almost nothing about how long the
+organization carrying it will last.
+In the companion study When interaction selects its own carriers, the starting point is an anonymous
+directed transition graph with a unique sink. Distance to the sink gives occupancy. The vertices one
+step away give atoms. Atoms that cannot occur together under downward reachability reconstruct
+the slots. The opportunity for a two-atom state to gain a third recovers compatibility. Distinct
+open neighborhoods align the same type across slots. Rebuilding the entire graph verifies this
+interpretation.
+
+What has been added
+There are N slots. Each part disappears at rate one. An ordered pair of compatible parts can copy
+                                                                                                  ∑
+the first into a specified vacant slot at rate β/N 2 . Write ni for the counts of the m types, n = i ni ,
+A for the simple compatibility graph’s adjacency matrix and ω for its clique number. The total rates
+are
+                                 bi = β(N − n)ni (An)i /N 2 ,      d i = ni .
+The study proves that the largest expected time to loss of all activity over starting states is, with
+f∗ = 1 − 1/ω,                          
+                                       
+                                       
+                                       Θ(log N )      βf∗ < 4,
+                                  TN = Θ(N )  1/3      βf∗ = 4,
+                                       
+                                       
+                                       exp(Θ(N )) βf > 4.
+                                                             ∗
+
+The sharp coefficient comes from maximizing p⊤ Ap over type frequencies and x(1−x) over occupancy
+fractions. The critical power needs an additional stochastic argument.
+
+An impossibility result for a theory based only on support
+Keep the same successful contacts and vacancies. Choose the copied individual uniformly among all
+individuals of types with a live compatible partner. Every allowed microscopic transition remains
+possible, no new one is added, and all holding times and total rates of gain and loss agree state by
+state. Yet the maximum mean is at most 4mN ln m + 1 + ln N by a stopped entropy argument in
+the study.
+
+  Even knowing every possible history and the waiting-time law at every situation can leave a
+  polynomial versus exponential difference in persistence. The relative probabilities of the possible
+  consequences matter.
+
+Before Observers /    Working paper                                             28 December 2026      21
+
+[[page 22]]
+DISTINCTIONS                        /   OBSERVER THEORY                                                      21   FORMATION
+
+An organization that chooses its own side
+Take two k-cliques joined by a perfect matching, k ≥ 3. Every type has the same struc-
+tural status. The two cliques are recoverable because only matching edges lie in no
+triangle.
+Start completely full in exact balance, taking N a multiple of 2k. Let z be the difference of the two
+side counts divided by the live count. Interchanging the names of the sides negates z. Its sign has
+meaning only relative to that choice. Set x = n/N , s(x) = βx(1 − x) and c = 1/2 − 1/k. With equal
+frequencies within each side the limiting drift obeys
+
+                                            ẋ = x[s(x)(1/2 + cz 2 ) − 1],   ż = c s(x)z(1 − z 2 ).
+
+For constant β > 8 the symmetric high-density state is unstable to side imbalance. The equal
+start remains exactly balanced in this deterministic equation. Fluctuations in the finite system
+select a side at leading time a∗ ln N , where a∗ = k/[2(k − 2)]. After a sufficiently large multiple
+of ln N all founders and all outsiders are gone with high probability. The organization persists for
+an exponential time. These statements use Theorem 4 and Corollary 5 of the maintenance study,
+including control of the neutral directions omitted by this planar display.
+                        1.0
+     Fraction above ½
+
+                        0.5
+                                                                                                              N = 192
+                                                                                                              N = 768
+                                                                               limit                          N = 3072
+                        0.0
+                              0.0                   0.6                 1.2                  1.8                   2.4
+                                                                Duration coefficient a
+
+An additional scarcity experiment. For k = 3 run at β = 10 for a ln N then at 7 for 6 ln N . Each point gives
+the fraction of 160 runs finishing above half occupancy. The asymptotic survival boundary is a∗ = 1.5. The finite
+transition is displaced.
+
+An endogenous event to remember
+Keep the rate high throughout from now on. No imposed perturbation or switch. Does the early
+population carry a record of its own fluctuations that can be used to predict the identity of much
+later interactions? We will compare its present imbalance to the best predictor given the complete
+early trajectory.
+
+Before Observers /                       Working paper                                                 28 December 2026   22
+
+[[page 23]]
+DISTINCTIONS       /   OBSERVER THEORY                                                     22   EARLY EVIDENCE
+
+How much of the early history matters?
+Index the history by changes in the population. There is no external signal instructing
+the population to remember.
+For precision use the event index of the jump process. Nobody in the population has to count. Let
+YN be the side of the individual born or lost at jump N 2 , using an arbitrary fixed convention on
+failure. The side of the first birth at or after this index gives the same answer with probability
+tending to one. Let Fj be the realized history up to jump j, including times but excluding future
+random choices. Extend it constantly at extinction.
+On the symmetric deterministic trajectory define
+
+                                     ẋ0 = x0 [s(x0 )/2 − 1], x0 (0) = 1,
+                                             ∫ t
+                                    R(t) = c     s(x0 (u)) du,
+                                               0
+                                           ∫ t
+                                                         1 + s(x0 (u))/2
+                                    v(t) =      e−2R(u)                  du,
+                                             0                x0 (u)
+                                           ∫ t
+                                    A(t) =      x0 (u)[1 + s(x0 (u))/2] du.
+                                              0
+
+Here A counts limiting jumps per slot, v is the variance of the rescaled early imbalance and V = v(∞)
+is finite and positive.
+
+Theorem 12         A sharp prediction curve
+For deterministic mN /N → u ∈ [0, ∞), put t = A−1 (u). The smallest probability of a wrong side
+using any FmN -measurable predictor tends to
+
+                                               1       √
+                                                 arccos v(t)/V .
+                                               π
+
+The sign of the current imbalance, with either tie convention, attains this limit. If mN /N → ∞ the
+optimal error tends to zero. Thus o(N ) events give no asymptotic advantage, order N events give a
+nontrivial prediction, and a diverging number of events per slot suffices for reliability.
+This is sufficiency for a binary decision under zero-one loss. Confidence requires the magnitude as well. No side is
+intrinsically superior. Simultaneously reversing both side names leaves all the predictions of agreement invariant.
+
+Before Observers /      Working paper                                                   28 December 2026         23
+
+[[page 24]]
+DISTINCTIONS    /    OBSERVER THEORY                                                       23   PROOF
+
+Why seeing every earlier jump cannot help
+Proof of Theorem 12
+At times between C ln N for large fixed C and ebN for small fixed b > 0, the maintenance study
+gives a pure selected side and density bounded away from zero throughout with probability tending
+to one. The jump rate is at most (1 + β)N everywhere and at least a positive multiple of N in that
+region. Poisson comparison places jump N 2 in this interval with probability tending to one, with
+time left for another birth. The selected sign therefore equals YN up to a vanishing error.
+Let τN be the time of jump mN . For finite u the compensated jump count divided by N vanishes
+uniformly in probability on compact intervals by its O(1/N ) quadratic variation there. The inte-
+grated rate divided by N converges to A by the finite-interval estimate of the study. Hence τN → t
+in probability. Exceptional failures to reach the index can be discarded.
+Use the stopped martingale of equation (3) in the maintenance study. In its notation set
+
+                                             √       ∫ v′
+                                       ′
+                                 LN (v ) =       N          e−rN (s) dMz (s),
+                                                      0
+
+freezing it at the proof’s stop. The exact start is balanced. That proof gives YN = sign LN (∞) with
+probability tending to one, predictable bracket converging uniformly on compact intervals to v(·) in
+probability, jumps bounded by O(N −1/2 ) up to stopping, and an expected remaining bracket after
+T bounded by C1 e−c1 T for large T . Consequently
+                                                            √
+                    LN (τN ) ⇒ N (0, v(t)),      LN (τN ) − N e−R(t) z(τN ) −→ 0
+
+in the latter case in probability. Here fixed-interval martingale convergence and continuity of the
+limiting paths allow the random times. Alternatively the increment over a small deterministic
+neighborhood of t vanishes in the successive limits by the bracket bound.
+Joint Gaussian convergence alone would not rule out a predictor exploiting finer details. We need
+the remaining noise to be asymptotically Gaussian conditionally on the whole early history. The
+next step proves precisely that.
+
+Before Observers /    Working paper                                             28 December 2026   24
+
+[[page 25]]
+DISTINCTIONS    /    OBSERVER THEORY                                                      24   PROOF
+
+The prediction given the complete history
+For fixed T > t, truncate τN at T . For Z = LN (T ) − LN (τN ∧ T ), the conditional characteristic
+function at any fixed λ converges in L1 to exp[−λ2 (v(T ) − v(t))/2]. Indeed the jump exponential
+martingale on this interval is
+                              (     ∫ T ∫                               )
+                         exp iλZ −          (e − 1 − iλy) νN ( ds, dy) ,
+                                              iλy
+                                       τN ∧T
+
+where νN is the predictable intensity measure of jumps of LN . Its conditional mean is one. The
+integral equals −λ2 /2 times the bracket increment plus a remainder bounded by a constant times
+the maximum jump times that increment. The bracket is uniformly bounded for fixed T by the
+stops. The compensator therefore converges in L1 to a constant and the exponential is bounded in
+modulus. Pulling the limit out of the conditional expectation proves the assertion.
+Discard τN > T and let T grow, using the expected tail bracket to control the omitted martingale in
+L2 . Thus the remaining increment conditional on FmN converges weakly in probability to N (0, V −
+v(t)). For detail, the fixed-T conditional laws have bounded second moments by the bracket bound.
+Extract almost surely convergent characteristic functions at rational arguments along a subsequence,
+then use tightness and uniqueness. The tail estimate transfers the conclusion to the full increment by
+bounded Lipschitz tests. Continuity of the Gaussian distribution function and a finite quantile grid
+give uniform convergence of conditional distribution functions in probability, hence also in mean.
+Writing Φ for the standard normal distribution function, the posterior of the positive side conse-
+quently differs in L1 by o(1) from
+                                      (√                  )
+                                          N e−R(t) z(τN )
+                                   Φ       √                .
+                                             V − v(t)
+
+This proves optimality of the sign up to vanishing excess error.
+                                                             √       For t > 0 the limiting error is
+sign disagreement between centered Gaussians of correlation v(t)/V . Rotational symmetry of two
+independent standard normals gives the angle divided by π. At t = 0 the posterior tends to 1/2.
+For u = ∞ use the first baN c observations for any fixed a, then let a → ∞.                       □
+
+Before Observers /    Working paper                                           28 December 2026     25
+
+[[page 26]]
+DISTINCTIONS           /   OBSERVER THEORY                                                      25   FINITE TEST
+
+A sign carried through complete turnover
+For the triangular prism at rate ten the limiting curve contains no fitted constants.
+We can compare it with a finite stochastic experiment.
+
+            0.95
+ Accuracy
+
+            0.80
+
+            0.65
+                                                                                  Limit              N = 1536
+                                                                                  N = 384            N = 6144
+            0.50
+                   0         1         2          3        4        5                6          7           8
+                                                  Early jumps per slot
+
+The line integrates §22. Symbols use the sign of the current imbalance to predict the side still present at a later
+finite horizon. The same trajectories are reused within each population size.
+
+                             Jumps per slot   Limit   N = 384    N = 1536     N = 6144
+                             1/4               .584       .562         .603         .554
+                             1                 .682       .681         .691         .669
+                             4                 .858       .846         .870         .856
+                             8                 .945       .944         .939         .948
+
+What this checks
+The simulation runs the exact jump probabilities for b14N ln N c events, with early stopping on
+extinction. The finite proxy is the unique remaining side then. Its sign can never change while
+active. The horizon and the definition of the target differ from the theorem’s N 2 convention. Of
+1,600, 1,600 and 700 trajectories respectively, 1,593, 1,600 and 700 were nonempty and pure at the
+horizon. Ties at prediction receive half credit. Seven unresolved paths at N = 384 are excluded.
+The largest possible binomial standard error at 700 trials is about .019. These tests do not establish
+the optimality assertion or exponential lifetime.
+
+What the sign means
+A relationship between an early imbalance and a much later act of reproduction survives replacement
+of all original parts. The count imbalance influences the relative rates of actual births. No individual
+is required to know the count. The accuracy statement compares what the configuration contains
+with what the entire history could supply to a predictor. It does not say there is a separate predictor
+inside the population.
+
+Before Observers /          Working paper                                                28 December 2026       26
+
+[[page 27]]
+DISTINCTIONS       /   OBSERVER THEORY                                                   26   BEYOND PRODUCTS
+
+What if elementary changes are ambiguous?
+We can recover reversible transport without any assumption that a particular inter-
+action has a unique outcome.
+Take any undirected connected graph of ordinary changes. Partition its vertices into roles so that
+any step possible from a role to another is possible from every member of the first. Include steps
+back to the same role. One intrinsic choice is to start all vertices alike and repeatedly refine by
+the multiset of neighbor colors until stable. In a graph with additional contact edges one can first
+keep just edges in no triangle, then work within a component. This is another explicit structural
+convention.
+
+Theorem 13         Recovering a reversible state
+In a given role put x ∼ y if some common itinerary of roles can lead from both points to the same
+vertex. This is an equivalence. Each allowed step between roles induces a bijection of classes. These
+classes are the finest distinction transported by deterministic functions of the current distinction and
+the observed step, with the role retained.
+Proof. Write w̄ for the reverse of an itinerary, sharing endpoints at concatenation. A witness w for
+x ∼ y gives a path from x to y over ww̄. That same itinerary can fix any point of the starting role
+by retracing a lift, which always exists. Thus if y ∼ z too, first move x to y while fixing z, then
+merge them. Reflexivity and symmetry are immediate.
+All possible successors in a given next role merge on a step back. Successors of equivalent points can
+step back to the originals and use their witness. Therefore the step acts on classes and the reverse
+step is its inverse. In any deterministic transport by observed steps, a step and its reverse must
+compose to identity on realized values by actual backtracking. A common itinerary that merges two
+points then forces their transported values to have been equal already.                              □
+All roles consequently have the same number of classes. Closed itineraries based at one role act
+transitively by permutations, since paths connect every pair of points there. The geometry of these
+permutations has been deduced from the common ways distinct histories can meet.
+Under stable multiset refinement the edges between distinct roles are biregular. Matched classes thus have sizes
+in the fixed ratio of the two opposite degrees. Around a closed itinerary the ratios multiply to one, so transitivity
+gives equal class sizes within each role.
+
+Before Observers /      Working paper                                                    28 December 2026         27
+
+[[page 28]]
+DISTINCTIONS      /   OBSERVER THEORY                                                    27   INTERNAL ACCESS
+
+When does transported information matter?
+One itinerary removes all within-class restrictions
+At each role concatenate the closed itineraries ww̄ from §26 for every unordered pair in the same
+class. Each factor can leave any chosen point fixed. The concatenation therefore permits every
+ordered pair in a class as endpoints while never changing class. Call it Db at role b. For N vertices
+a shortest merge witness has length at most N 2 , by searching simultaneous pairs until the diagonal.
+Thus Db has length at most N 4 .
+
+Contact with something outside the ordinary component
+Allow specified kinds of two-edge contact excursions, recorded by edge kind and intervening exterior
+role. Require every such excursion returning to the starting role to preserve its class. This is
+checkable. For example each exterior vertex may meet just one class at that role. A class offers a
+contact kind if any member can make that excursion. The observer need not supply a yes/no answer.
+From a base role follow an ordinary itinerary w to b, then Db , the specified excursion, and finally w̄.
+This history is possible from every member of the initial class exactly when the transported class
+offers that kind. Every successful lift returns to the initial class. Two classes are indistinguishable
+by these tests exactly when they have identical offers after every transport.
+
+Theorem 14         Compulsory alternatives
+If there are m distinct test profiles at the base role, every presentation of the role-and-contact
+histories there requires at least m states across the cut, even after arbitrarily long common ordinary
+delays when there is an ordinary edge.
+Proof. Inclusion between test profiles is preserved and reflected by closed transport, by prefixing the
+tested itinerary with the transport or its reverse. Strict inclusion is impossible. Transitivity would
+give a permutation sending the smaller class to the larger, so iteration gives a strict cycle. For each
+profile choose one positive test excluding each rival and concatenate. The resulting history can start
+only in that profile, is possible from all its members and ends in that profile. The diagonal splice
+argument of §5 now applies, with any ordinary out-and-back delay.                                    □
+Use histories within the chosen component and its recorded excursions, with role at the seam known. This is a lower
+bound for full histories. Contact details discarded by the tests may force additional memory.
+
+Before Observers /      Working paper                                                  28 December 2026         28
+
+[[page 29]]
+DISTINCTIONS     /   OBSERVER THEORY                                                             28   SCALE
+
+No bounded neighborhood can settle the answer
+Two worlds can agree on the entire distribution of local neighborhoods and still re-
+quire arbitrarily different amounts of information across a cut.
+Subdivide the six edges of a complete graph on four vertices into paths of distinct lengths 2, 3, 4, 5, 6, 7.
+Take k copies indexed cyclically. Along one original edge connect its initial branch point in copy s
+to its terminal branch point in copy s + 1, retaining the prescribed path length. Leave the other five
+within each copy. This graph is connected and triangle-free.
+At every lift of one fixed branch point attach a triangle through two new vertices. Also join those two
+vertices by a private additional path of length four or five according to a cyclic binary pattern f (s).
+All triangle edges are identifiable from incidence. Removing them leaves the core and distinguishable
+exterior paths.
+Stable neighbor refinement on the ordinary core recovers its base vertices. Along each chain the
+distances to the nearest degree-three vertices in its two directions become available by repeated
+refinement. More explicitly, the first branch distances along nonreversing walks are determined by
+the stable colors, since a previous neighbor’s color can be subtracted from the multiset. Each branch
+sees its unique triple of lengths. The identified ends and distances then distinguish every interior
+position. The covering ensures no refinement distinguishes copies of the same position.
+Each ordinary step transports the copy uniquely. A closed walk can advance it by one. Exterior
+excursions return to the same copy. The number of different contact profiles is exactly the least
+cyclic period of f , since tests read every translate. This many alternatives at a given base cut also
+suffice, by carrying the copy modulo the period and using the corresponding exterior path. Theorem
+14 gives necessity.
+
+Hold all local statistics fixed
+Given radius L choose k = mp with m ≥ 3, p > 2L + 4. Place a mark every p copies, then move just
+one mark forward one copy for the other world. Their periods are p and mp, since the second pattern
+has a unique shortest gap. They have identical multisets of rooted radius-L balls. A step changes
+copy index by at most one. Each centered strip of 2L + 1 copies contains at most one mark, and the
+two patterns have the same multiplicity of every such strip. Corresponding positions therefore have
+identical balls, including exterior vertices. The ratio of required alternatives is m.
+
+Before Observers /    Working paper                                                28 December 2026       29
+
+[[page 30]]
+DISTINCTIONS    /    OBSERVER THEORY                                                    29   COMPOSITION
+
+Where does a particular observer end?
+A consequence of the construction brings us back to Recognizing an Observer. How much
+of the world must a replacement preserve to keep one part working?
+Use the recovered Ti , Uj of §8. For each subset J of directions ask for the smallest deterministic
+state that can reproduce either the current sides xJ or just the opportunities fJ (x), initially and
+after every future sequence of attempts. The replacement receives the attempts but no further state
+information. Requiring success on every sequence is a counterfactual standard. A sampler need not
+be able to schedule the sequences.
+Let A(J) include J and every ancestor in the inferred directed graph. For a set A write HA for the
+joint period subspace of the functions fi , i ∈ A.
+
+Theorem 15       Exact boundaries and replacement
+Each report determines a minimal state space of cosets. The two subspaces are
+
+                     Kopportunity (J) = HA(J) ,     Kside (J) = HA(J) ∩ {h : hJ = 0}.
+
+The smallest subset of original coordinates from which the entire side behavior can be predicted is
+exactly A(J).
+Proof. In either case identify points giving equal answers after all words, including the empty word.
+This is the coarsest invariant equivalence preserving the report. It is a coset relation for a subspace
+K, since all translations are available. Write ∆h fi (x) = fi (x + h) + fi (x). For any h ∈ K,
+
+                                  Ui (x + h) + Ui (x) = h + (∆h fi (x))ei .
+
+Thus if ei ∈
+           / K, every h ∈ K must be a period of fi . Side reporting excludes ei for i ∈ J and therefore
+requires these periods. Opportunity reporting requires them directly. Every parent direction of such
+an i is then excluded, forcing its periods too. Iterate to all ancestors. Conversely the displayed
+spaces preserve their reports and the formula gives invariance, since ei belongs to both spaces for i
+outside A(J). Distinct classes are separated by definition. Finally, exactly the directions in A(J)
+have ei ∈
+        / Kside , so each matters separately and all remaining ones can be dropped.                  □
+
+Before Observers /     Working paper                                            28 December 2026      30
+
+[[page 31]]
+DISTINCTIONS     /   OBSERVER THEORY                                                      30   COMPOSITION
+
+Every part can matter to a three-bit observer
+The physical extent of a dependence and the information needed to preserve it are
+different mathematical objects.
+Take any one part j from the two-group worlds of §7. Its ancestors include the entire world. For
+parity, its current side and the two parities are sufficient to continue reporting that side correctly
+under every sequence. They are necessary as well. The parities are independent linear forms and the
+single coordinate is outside their span for r ≥ 3. For majority the very same task needs the entire
+2r-bit state.
+
+                     One side, all future attempts                    Parity   Majority
+                     Original variables individually relevant          2r        2r
+                     Bits needed for the current answer                1         1
+                     Bits needed for all future answers                3         2r
+                     Bits needed for all future opportunity reports    2         2r
+
+A family of systems without a supplied hierarchy
+A group of parts J can continue updating its own sides from those sides and the attempt stream
+exactly when A(J) = J. These groups are the predecessor-closed unions of strongly connected
+components. Contracting each mutually reachable component to one vertex produces a partial order
+by reachability. Every group satisfying the condition is a downward-closed set in that order, and
+conversely.
+For either report convention, K(J ∪ L) = K(J) ∩ K(L). Thus the state of a joint observer is the set
+of consistent pairs of its two separate predictive states. Its bit cost d(J) = n − dim K(J) satisfies
+
+                          d(J) + d(L) − d(J ∪ L) = n − dim(K(J) + K(L)).
+
+The right side is precisely the size in bits of their finest common linear quotient, since a common linear
+report must annihilate both subspaces. This also proves submodularity, as K(J)+K(L) ⊆ K(J ∩L).
+
+  This composition uses the same future attempts for both parts and their full predictive states.
+  It does not license combining two summaries made under incompatible reference choices. The
+  unordered companion gives a concrete failure of such a combination.
+
+Before Observers /    Working paper                                                28 December 2026     31
+
+[[page 32]]
+DISTINCTIONS      /   OBSERVER THEORY                                                         31    SYNTHESIS
+
+What emerged, and what we put in
+The first indication of an observer here is an asymmetry among possible changes. A
+change here can alter which changes are possible there.
+That is only the beginning. When the effect survives the disappearance of the original difference and
+can itself condition another change, a part has acquired a record with a use. When two otherwise
+equal histories cannot be spliced across the record, the need for the distinction survives replacement
+of the entire implementation. The organization of that implementation can still differ.
+
+How this changes the earlier argument
+What Must Survive asked which distinctions can be forgotten under specified continuations. Here a
+graph supplies candidates for those continuations. Its translation periods identify the information
+they can spare. Recognizing an Observer asked which groups can replace their members over future
+interactions. Theorem 15 recovers a family of such groups and the smaller relational information
+each can use. Both conclusions are relative to the recorded interaction kinds.
+Autonomy began with a sensor, a reserve and a rule for adaptation. How a System Forms supplied
+carriers and a period of calibration. Here an earlier interaction can supply a reference, and an initially
+balanced population can select a side, register early fluctuations and reproduce that organization
+after turnover. These are distinct constructions. The acquisition theorem has no metabolism. The
+population theorem makes no claim that a maintained population can recognize or repair a faulty
+sensor.
+
+A remaining gap
+The deepest missing implication concerns the relationship between a specific record and the persis-
+tence of the machinery that can use it. In the population example organizing on either side improves
+persistence. Neither particular sign is favored. The support-preserving comparison changes the
+distribution of offspring. It does not isolate the long-run value of remembering one particular past
+event.
+
+  A sharper target. Derive the part, the difference it registers and the conditions of its replace-
+  ment in one anonymous world. Then selectively erase the relation between earlier evidence and
+  later response while preserving the separate distributions of both. Prove a survival gap that
+  remains after controlling for instantaneous resources and population composition.
+
+This would connect functional observation to the maintenance of the capacity to observe. The results here estab-
+lish several prerequisites and the limits of what pure possibility can decide.
+
+Before Observers /     Working paper                                                 28 December 2026        32
+
+[[page 33]]
+DISTINCTIONS     /   OBSERVER THEORY                                                  32   VERIFICATION
+
+Where to try to break the argument
+The archive includes the working proofs and finite checks. The computations audit
+examples and deductions. The general assertions stand or fall by their proofs.
+Independent reductions in the main construction
+For three directions each fj has four independent truth-table entries. All 163 = 4096 labeled systems
+were enumerated. Each graph was shuffled, its directions recovered and the minimum computed by
+language refinement. The result was compared with translation periods. Closing all swapped pairs
+under further actions independently checks the commuting quotient.
+
+                                            Bits eventually writable by order
+                            Required bits    0     1      2                   3
+                            0                8     0     0                   0
+                            1               96     0     0                   0
+                            2               96   288   296                   0
+                            3                0     0   768                2544
+
+These counts use labeled axes. No natural sampling law is presumed. A separate refinement checked
+Theorem 15 for both report types and every subset, giving 65,536 comparisons. For §26, direct
+synchronized-pair reachability was checked on all 27,475 connected labeled simple graphs on two
+through six vertices, using stable neighbor colors. In §28, explicit rooted isomorphisms were checked
+at radii one, three and six. The last pair has 2,555 vertices on each side and requires 17 versus 85
+alternatives at a core role.
+
+Three high-value audits
+First, try changing the equivalence of interactions in §§3 and 16. The state count can collapse even
+though the physical transformations survive. Second, check the conditional characteristic function in
+§24. Mere joint convergence falls short of the optimality claim. Third, compare the two reproduction
+laws in the maintenance study at the level of each individual target vacancy. The upper bound uses
+a fixed fertile set until its next shrink, including the jump at that stop.
+The HTML lab illustrates §§8–9 using §16. The Python checks and C++ experiments are separate. The archive
+includes their source, recorded outputs, and reproduction instructions. No proof assistant was used.
+
+Before Observers /    Working paper                                               28 December 2026    33
+
+[[page 34]]
+DISTINCTIONS    /    OBSERVER THEORY                                        33   RESEARCH CONTEXT
+
+Mathematical context and reading paths
+Several ingredients have long histories. The proposed deductions here should be as-
+sessed against that literature, especially where we reverse the direction of a familiar
+construction.
+Geometry, influence and state
+The square test in §2 is a direct cube argument in the tradition of Cartesian graph factorization.
+Marc Hellmuth, Lydia Ostermeier and Peter F. Stadler discuss product structures in A Survey
+on Hypergraph Products (Erratum). For neighborhood refinement see Andreas Krebs and Oleg
+Verbitsky, Universal covers, color refinement, and two-variable counting logic. The dependence
+test is standard in Boolean networks. See Adrien Richard, Positive and negative cycles in Boolean
+networks.
+Theorems 2–3 use residual languages and a diagonal obstruction to state merging. The companion
+on event languages gives the connection to Fischer covers and synchronization. Compare Nicholas
+Travers and James Crutchfield, Exact Synchronization for Finite-State Sources. The determinis-
+tic common variable of §10 belongs to the tradition of Péter Gács and János Körner, Common
+information is far less than mutual information.
+
+Global records and maintenance
+Classical topological records have precedents in Castelnovo and Chamon, Topological order and
+topological entropy in classical systems. For finite group connections compare Cui and collaborators,
+Kitaev’s quantum double model as an error correcting code. Our construction uses ordinary finite
+relations.
+The maintenance threshold uses the Motzkin–Straus extremum. For related two-parent processes
+see Varghese and Durrett. For the stochastic estimates compare Darling and Norris and Whitt. The
+three companion studies give further references and full assumptions.
+
+Scope of the claims
+The main claims to scrutinize are the linked inverse and replacement results, the order capacity and
+finite ring scaling, the indistinguishable local examples, and the conditional prediction curve. This
+is a research manuscript with self-contained arguments for those claims and explicit dependencies
+on the companions. Priority and questions of consciousness remain outside its scope.
+
+Before Observers /    Working paper                                          28 December 2026     34

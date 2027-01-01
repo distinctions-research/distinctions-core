@@ -1,0 +1,59 @@
+# Distinctions
+
+> Matthew Houston's research program asks which differences change what a system can do, how it learns to recognize them and what it costs to stay capable of recognizing them as its parts wear out.
+
+## Start here
+
+- [The theory in one page](THEORY.md) gives the main results, their assumptions and the limits of the proofs.
+- [Verify a result](Guide/QuickCheck.md) explains five local checks in Lean 4.19 with Std and Python replay diffs.
+- [The theorem index](THEOREM_INDEX.md) links every named theorem and lemma. [TSV](maps/lean/theorems.tsv) includes the source header, location and transitive axioms.
+- [Browser labs](Labs/index.html) run offline, including the [finite ring](Labs/Twin.html).
+- [A world behind a finite window](Guide/RingSize.md) compares the minimum ring for one diary with a launch chosen before the experiment.
+- [What the counts select](Guide/TwoRoutes.md) separates the 9/10 gap and parity tests from physical interpretation.
+- [Formation and fixation](Guide/BoundedTests.md) distinguishes a single failed transaction somewhere in a box from a rate per site.
+- [Repeated partners](Guide/Recontact.md), [restoration](Guide/Travelers.md) and [successors](Guide/Successor.md) give the new exact counts under their respective sampling laws.
+- [How the proofs fit together](Guide/Synthesis.md) connects durable memory, local access, agreement and the cost of replacement.
+- [The delivery that trains the next reader](Guide/Recruitment.md) gives the joint lifetime and turnover theorem, the weak-supply converse and the external fuel cost.
+- [Self-maintenance](maps/PROBLEMS.md#self-maintenance) asks how one population could build, repair and fund the machinery it uses.
+- [How a System Forms](Systems/How_a_System_Forms.txt) separates the threshold for coordination from the threshold for survival.
+- [What Must Survive Replacement](Systems/What_Must_Survive_Replacement.txt) follows a population through complete turnover.
+- [The Price of a First Memory](Systems/The_Price_of_a_First_Memory.txt) studies start-up costs and what happens when two groups meet.
+
+## New formal results
+
+- [When all original readers leave](Guide/Turnover.md)
+- [How a place begins](Guide/Places.md) and [when its sign survives](Guide/Slots.md)
+- [Counting the first trip](Guide/Trip.md) and [the second verdict](Guide/Reunion.md)
+- [Trustworthy evidence and its supply cost](Guide/Evidence.md)
+- [Selecting a route with paired pulses](Guide/Pulse.md)
+- [A compulsory fourth turn and restoration at powers of two](Guide/FourthTurn.md)
+- [Four protected questions, a hidden bit and the sharp two-axis counterexample](Guide/FourQuestions.md)
+- [Independent resident inputs and the three-quarter prediction](Guide/Resident.md)
+- [Vanishing disagreement without fixation](Guide/Fixation.md)
+- [Optimal repair of an intact packet](Guide/Disagreement.md)
+- [Seven labels and the cost of protecting initial agreement](Guide/Merger.md)
+- [Which record preparations survive a recurring test](Guide/RecurrentArrow.md)
+- [One-pass readers and endpoint information](Guide/SharedArrow.md)
+- [Minimum exports when a signal returns](Guide/Echoes.md)
+- [Two-visit returns, persistent errors and exact recurrence on a ring](Guide/Home.md)
+- [Exact clearing radius and shared records](Guide/ReturningRecords.md)
+- [Reversible reuse and interrupted loans](Guide/MakingRoom.md)
+- [Seven binary tests of a three-qubit gate](Guide/InterruptedGate.md)
+
+## Find evidence
+
+- [Agent guide](AGENTS.md) explains how to follow a claim to a proof.
+- [Idea index](maps/systems.tsv) gives results, search terms, scope and PDF pages for 60 papers.
+- [Text inventory](maps/text.tsv) pairs every PDF with its UTF-8 text and file hashes. Page markers count from the first physical page. Check equations in the PDF.
+- [Search reference](Guide/Search.md) covers ranked queries, IDs, page lookup and JSON output.
+- [Lean index](maps/lean/README.md) links declarations and proof dependencies.
+- [Proof coverage](Guide/Formalization.md) distinguishes formal results from paper arguments and computations.
+- [Books and journey](Books/README.md) lead from the original questions to the current models.
+
+Run `python3 -B tools/find.py 'self-organization' --kind paper --json` from the checkout root. Inspect a record with `python3 -B tools/find.py --show system:replacement --json`. Cite the paper and page or qualified Lean name. Keep the model assumptions with the result.
+
+## Credit and reuse
+
+- [Contributors and prior work](ATTRIBUTION.md)
+- [Citation metadata](CITATION.cff)
+- [Licenses and third-party exceptions](LICENSE)

@@ -1,0 +1,6 @@
+name = "distinctions"
+version = "0.1.0"
+defaultTargets = ["Distinctions"]
+
+[[lean_lib]]
+name = "Distinctions"
