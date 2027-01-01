@@ -126,3 +126,32 @@ jobs:
         env:
           MATHLIB_CACHE_DIR: ${{ runner.temp }}/mathlib/${{ matrix.project }}
         run: bash tools/ci.sh "${{ matrix.project }}"
+
+  quantum-walk:
+    name: Quantum walk from the Hamiltonian to the TV limit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: QuantumWalk
+    env:
+      LEAN_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Install the pinned Lean toolchain
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          test "$(cat lean-toolchain)" = "$(cat ../lean-toolchain)"
+          elan toolchain install "$(cat lean-toolchain)"
+      - name: Fetch the imported Mathlib modules
+        run: |
+          mapfile -t deps < <(grep -h '^import Mathlib\.' ./*.lean | awk '{print $2}' | sort -u)
+          (( ${#deps[@]} > 0 ))
+          lake exe cache get "${deps[@]}"
+      - name: Build the quantum walk proof
+        run: lake --wfail build
+      - name: Recompile, check dependencies and replay in a fresh kernel environment
+        run: lake env python3 -B check.py

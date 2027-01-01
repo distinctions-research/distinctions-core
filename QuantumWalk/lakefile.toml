@@ -1,0 +1,12 @@
+name = "quantumWalk"
+version = "1.0.0"
+defaultTargets = ["QuantumShuffle"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "QuantumShuffle"
+roots = ["Indicator", "Projection", "CycleBound", "Packets", "UniformTable", "UniformCount", "Factorial", "Evolution", "Distance", "Alternating", "Tail", "Sharp", "WalkMass", "Comparison", "Separation", "QuantumShuffle"]

@@ -10,7 +10,7 @@ python3 -B search.py 'partner replacement after reversals' --limit 3
 python3 -B search.py Strip.robust --kind proof --json
 ~~~
 
-The first command checks the file inventory, four nested manifests, local references in the new guides, 70 paper paths, 10,838 declaration names against their indexed source lines, finite examples and search regressions. Generated Git, Lake, Python cache and virtual environment directories are excluded from the top-level file count. Keep extra files outside the checkout. The verifier uses the Python standard library. It does **not** invoke Lean.
+The first command checks the file inventory, four nested manifests, local references in the new guides, 70 paper paths, 10,978 declaration names against their indexed source lines, finite examples and search regressions. Generated Git, Lake, Python cache and virtual environment directories are excluded from the top-level file count. Keep extra files outside the checkout. The verifier uses the Python standard library. It does **not** invoke Lean.
 
 The [independent turnover check](check_turnover.py) walks each ring by adjacent exchanges and compares the result with the closed formula. It covers 154,400 signed positions for sizes 4 through 96 in steps of four. A second loop checks 1,523,472 offsets for the prepared strips at integer sizes 8 through 16. Both run inside the first command.
 
@@ -48,10 +48,13 @@ The [combined index](proofs.tsv) contains named declarations including private l
 | [Renewal through XXIX](Renewal/README.md) | 2,709 | Lean 4.19.0 and Std, 182 proof modules |
 | [Collision](Collision/README.md) | 133 | Lean 4.19.0 and Std, 12 proof modules |
 | [Contact geometry](Formation/Selection/README.md) | 15 | Lean 4.19.0 and Std, one module |
+| [QuantumWalk](QuantumWalk/README.md) | 140 | Lean 4.19.0 and Mathlib, 16 modules |
 | [Literature](Literature/README.md) | 321 | Lean 4.19.0 and Std, seven modules |
 | [Original four projects](distinctions-research/Guide/Formalization.md) | 7,660 | Three use Mathlib with Lean 4.19.0. One uses Lean 4.24.0. |
 
-With Lean 4.19.0 available, the four extension checkers build in separate temporary directories, audit dependencies and replay declarations in a fresh kernel environment. The last command runs the earlier Std selection.
+For the [quantum walk](QuantumWalk/README.md#reproduce-the-verification), use the dedicated Mathlib project and its checker. A fresh build replays 264 theorem declarations including generated lemmas. The workflow runs it in a separate job.
+
+With Lean 4.19.0 available, the four Std extension checkers build in separate temporary directories, audit dependencies and replay declarations in a fresh kernel environment. The last command runs the earlier Std selection.
 
 ~~~sh
 python3 -B Renewal/check.py
@@ -81,7 +84,7 @@ For a correction, include the claim, its assumptions, the smallest example that 
 
 ## Published questions and related results
 
-[Start with the exact statements](Literature/README.md). The proof of the greedy code properties and the two distinct ordered-edge probabilities can be checked directly. The all-time shuffle theorem uses written representation theory. The Lean reduction lists its hypotheses explicitly. The [numerical replay](Literature/examples.py) independently computes the table and both ordered-edge probabilities with exact rational arithmetic.
+[Start with the exact statements](Literature/README.md). The proof of the greedy code properties and the two distinct ordered-edge probabilities can be checked directly. The [full continuous-time shuffle proof](QuantumWalk/QuantumShuffle.lean) checks the signed-character argument, measured probabilities and both limits. The earlier [conditional reduction](Literature/LongCycles.lean) is a separate argument. The [numerical replay](Literature/examples.py) independently computes the table and both ordered-edge probabilities with exact rational arithmetic.
 
 ## Fixed couplings
 

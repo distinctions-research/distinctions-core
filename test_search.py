@@ -52,7 +52,7 @@ class SearchTests(unittest.TestCase):
                              for r in csv.DictReader(f, delimiter="\t")})
         with (root / "proofs.tsv").open(encoding="utf-8", newline="") as f:
             expected.update({(Path(r["file"]).name, r["declaration"]): r["dependencies"]
-                             for r in csv.DictReader(f, delimiter="\t") if r["project"] == "Literature"})
+                             for r in csv.DictReader(f, delimiter="\t") if r["project"] in ("Literature", "QuantumWalk")})
         actual = {}
         lines = {}
         for record in search.proofs(root):
@@ -75,6 +75,8 @@ class SearchTests(unittest.TestCase):
             ("ContactHistory.same_members", "Renewal", True),
             ("Vacancy.orbit", "Renewal", False),
             ("SelectedContacts.seven_excludes_duplicates", "Formation", False),
+            ("ShuffleWalk.gerhardt_watrous", "QuantumWalk", False),
+            ("ShuffleWalk.best_time", "QuantumWalk", False),
             ("LongCycles.thousand_cards", "Literature", False),
             ("Lexicode.jorgensen_4_15", "Literature", False),
             ("UniformService.at_every_table", "Renewal", False),

@@ -1,0 +1,219 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,fontspec,xcolor,geometry,fancyhdr,array,booktabs,tabularx,ragged2e}
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+\setmainfont{P052}[BoldFont=P052-Bold,ItalicFont=P052-Italic]
+\setsansfont{Lato}
+\definecolor{ink}{HTML}{152D42}\definecolor{sea}{HTML}{00695D}\definecolor{brown}{HTML}{9B481F}
+\definecolor{muted}{HTML}{435D70}\definecolor{line}{HTML}{BAD0D1}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=sea]{hyperref}
+\geometry{paperwidth=8.5in,paperheight=11.5in,left=0.68in,right=0.68in,top=0.83in,bottom=0.79in,headheight=24pt,headsep=15pt,footskip=24pt}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcap}[1]{{\sffamily\bfseries\fontsize{8.7}{10}\selectfont\addfontfeatures{LetterSpace=9}#1}}
+\newcommand{\runhead}[2]{\fancyhead[L]{\textcolor{sea}{\smallcap{DISTINCTIONS\ \ / \ \ #1}}}\fancyhead[R]{\textcolor{muted}{\smallcap{#2}}}}
+\renewcommand{\headrulewidth}{.65pt}\renewcommand{\footrulewidth}{.45pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{sea}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{line}\leaders\hrule height \footrulewidth\hfill}}
+\newcommand{\go}[2]{\href{https://github.com/distinctions-research/distinctions-core/blob/main/#1}{#2}}
+\newcommand{\research}[2]{\go{distinctions-research/#1}{#2}}
+\newcommand{\obs}[2]{\research{distinctions-lean/Distinctions/Observer/#1}{#2}}
+\newcommand{\ttl}[1]{{\fontsize{25}{29}\selectfont #1\par}}
+\newcommand{\sect}[1]{\par\vspace{4pt}{\color{sea}\sffamily\bfseries\fontsize{13}{15}\selectfont #1\par}\nopagebreak}
+\newcommand{\lead}[1]{{\color{muted}\sffamily\fontsize{11.3}{14.5}\selectfont\RaggedRight #1\par}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\raggedbottom
+\AtBeginDocument{\color{ink}}
+\setlength{\emergencystretch}{2em}
+
+\geometry{a4paper,top=0.94in,bottom=0.86in,left=0.83in,right=0.83in}
+\hypersetup{pdftitle={Long cycles separate quantum shuffles from uniform},pdfauthor={Matthew Houston},pdfsubject={Continuous-time quantum walks on the symmetric group}}
+\runhead{QUANTUM WALKS}{RESEARCH NOTE\ \ / \ \ FOR REVIEW}
+\fancyfoot[L]{\sffamily\small\color{muted}Long cycles on the symmetric group \quad / \quad Matthew Houston \quad / \quad Lean 4.19.0}
+\fancyfoot[R]{\smallcap{\thepage\ \ / \ \ 4}}
+\newcommand{\tv}{d_{\mathrm{TV}}}
+\newcommand{\e}{\mathrm{e}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\sign}{\operatorname{sgn}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\stitle}[1]{{\fontsize{21.5}{24}\selectfont #1\par}}
+\newcommand{\step}[1]{\textbf{\sffamily\color{brown}#1}\ }
+\newcommand{\sym}{\operatorname{Sym}}
+\newcommand{\checkline}[1]{\vfill{\color{line}\hrule height .55pt}\par{\sffamily\small\color{muted}\textbf{Lean sources}\enspace #1\par}}
+\newcommand{\modlink}[1]{\go{QuantumWalk/#1.lean}{\texttt{#1}}}
+\begin{document}
+\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+\ttl{Long cycles separate quantum shuffles\\from the uniform distribution}
+\lead{Even at the best possible measurement time, the total variation distance from uniform tends to one. This holds for continuous-time walks on permutations driven by any real class function. One test works at every time and survives time averaging.}
+\sect{The question}
+Gerhardt and Watrous [1, §4] asked whether the limiting distribution of their walks on the symmetric group stays a constant distance from uniform. Testing for a single cycle covering the whole deck can detect a deficit of at most $1/n$, the uniform mass of that class. Testing for \emph{any} sufficiently long cycle gives total variation distance tending to one.
+
+\sect{Theorem \enspace / \enspace A common test for all observation times}
+Let $f\colon S_n\to\mathbb R$ depend only on cycle type. On $\ell^2(S_n)$ with counting measure, start at the identity and set
+\[
+ H_{x,y}=f(x^{-1}y),\qquad U_t=\exp(itH),\qquad
+ P_t(g)=|U_t(g,\id)|^2.
+\]
+Taking $f$ to be a conjugacy class indicator gives its Cayley adjacency matrix, for example the transposition walk. We take $P$ to be any of the three laws
+\[
+ P_t\quad(t\in\mathbb R),\qquad
+ \overline P_T=\frac1T\int_0^T P_t\,dt\quad(T>0),\qquad
+ P_\infty=\lim_{T\to\infty}\overline P_T .
+\]
+The last limit exists at each fixed $n$. Let $L(g)$ be the largest orbit size, counting fixed points as cycles of length one. Let $Q$ be uniform on $S_n$ or uniform on $A_n$ extended by zero, with $b=1$ or $b=2$, respectively. For integers $n,K\ge1$ put
+\[
+ B_{n,K}=\sum_{k=K+1}^n\binom nk\frac{4^{k-1}}{(k-1)!},
+ \qquad m=\lfloor n/K\rfloor .
+\]
+{\color{sea}\hrule height .7pt}
+\[
+ P(L>K)\le B_{n,K},\qquad Q(L\le K)\le\frac b{m!},
+ \qquad \tv(P,Q)\ge 1-B_{n,K}-\frac b{m!}.
+\]
+{\color{sea}\hrule height .7pt}
+\smallskip
+If $K^2\ge36n$, then $B_{n,K}\le\frac74(K+7)(\e^2/9)^{K+1}$. Thus for $K=\lceil6\sqrt n\rceil$ both errors vanish and $\tv(P,Q)\to1$. The weights, observation time or averaging horizon may vary arbitrarily with $n$. The even comparison applies, for instance, to walks generated by three-cycles. The bound is independent of time, so for any sequence of starting permutations $a_n$,
+\[
+ \lim_{n\to\infty}\inf_{t\in\mathbb R}
+ \tv\!\left(|U_t(\,\cdot\,,a_n)|^2,\mathrm{Unif}(S_n)\right)=1 .
+\]
+\sect{On 1,000 cards, look for a cycle longer than 190}
+{\sffamily\small\renewcommand{\arraystretch}{1.28}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+\textbf{Law} & \textbf{A long cycle occurs} & \textbf{All cycles are short}\\
+\midrule
+Quantum walk, any observation & $\le 10^{-20}$ & $\ge 1-10^{-20}$ \\
+Uniform on $S_{1000}$ & $\ge 0.999824905$ & $\le 0.000175095$\\
+\bottomrule
+\end{tabular*}}\par
+The integer certificate on page 4 bounds both errors and gives $\tv(P,\mathrm{Unif}(S_{1000}))>0.999824904$.
+\checkline{\go{QuantumWalk/QuantumShuffle.lean}{\texttt{QuantumWalk/QuantumShuffle.lean}} gives the statements for the walk, the time averages and the finite test.}
+\newpage
+\runhead{QUANTUM WALKS}{PROOF\ \ / \ \ SIGNED CHARACTERS}
+\stitle{How a full cycle selects a sum of characters}
+\sect{1 \enspace The amplitudes have orthonormal translates}
+Fix $t$ and abbreviate $\psi(g)=U_t(g,\id)$. Inversion preserves cycle type, so $H$ is real symmetric and $U_t$ is unitary. Simultaneously left-multiplying the row and column indices of $H$ leaves $x^{-1}y$ unchanged. Right multiplication conjugates $x^{-1}y$, leaving $f$ unchanged. Both symmetries pass to $U_t$ by the exponential series. Consequently $\psi$ is central, and $U_t(a,g^{-1})=\psi(ag)$. Row orthogonality gives
+\[
+ \sum_{g\in S_n}\psi(ag)\overline{\psi(bg)}=\one_{a=b}.
+ \tag{1}
+\]
+In particular, $P_t$ has mass one. A start at $a$ replaces $P_t(g)$ by $P_t(a^{-1}g)$. Translating the event and the comparison law by $a$ preserves their probability gap.
+
+\sect{2 \enspace A bound for each one-dimensional representation}
+For a subgroup $D\le S_n$ and a homomorphism $\chi\colon D\to\mathbb C^\times$ of unit modulus, define
+\[
+ F_\chi(g)=\sum_{h\in D}\chi(h)\psi(hg).
+\]
+Expanding the square and applying (1) gives
+\[
+ \sum_g |F_\chi(g)|^2
+ =\sum_{h,j\in D}\chi(h)\overline{\chi(j)}\one_{h=j}
+ =|D|.
+\]
+Changing the summation variable from $h$ to $hd$ gives $F_\chi(dg)=\chi(d)^{-1}F_\chi(g)$ for $d\in D$. Thus $|F_\chi|$ is constant on each coset $Dg$. For any set $R$ of representatives whose cosets are pairwise disjoint,
+\[
+ |D|\sum_{r\in R}|F_\chi(r)|^2=\sum_{g\in\bigcup_{r\in R}Dr}|F_\chi(g)|^2\le |D|.
+ \tag{2}
+\]
+The resulting bound of one holds even when $R$ meets only a small part of the group.
+
+\sect{3 \enspace A signed indicator for a single orbit}
+Fix a set $S$ of $k\ge1$ letters and mark $a\in S$. Write $\sym(S)$ for the permutations of $S$, extended by the identity off $S$, and $C(S)$ for the full cycles on $S$. For each $B\subseteq S\setminus\{a\}$ take the setwise stabilizer $D_B=\{p\in\sym(S):pB=B\}$. Restriction followed by sign gives a one-dimensional character $\chi_B(p)=\sign(p|_B)$ on $D_B$. For $p\in\sym(S)$,
+\[
+ \one_{p\in C(S)}=\sum_{\substack{B\subseteq S\setminus\{a\}\\pB=B}}
+ (-1)^{|B|}\chi_B(p).
+ \tag{3}
+\]
+Indeed, invariant subsets are unions of orbits. A full cycle leaves only the empty set in the sum, with weight one. Otherwise choose an orbit $O$ avoiding $a$. Toggling $O$ pairs the summands with opposite signs since adding this orbit multiplies the weight by
+$(-1)^{|O|}(-1)^{|O|-1}=-1$. This includes singleton orbits.
+
+\step{Example.} Take $p=(1\,2\,3)(4\,5)$ on five letters and mark $1$. The only eligible sets are $\varnothing$ and $\{4,5\}$. Their weights are $1$ and $(-1)^2\sign((4\,5))=-1$. If $p$ is a five-cycle, only $\varnothing$ survives.
+\checkline{\modlink{Evolution} proves (1) from the matrix exponential. \modlink{Projection} proves (2) for finite groups. \modlink{Indicator} constructs the sign characters and proves (3).}
+\newpage
+\runhead{QUANTUM WALKS}{PROOF\ \ / \ \ THE TWO ERROR BOUNDS}
+\stitle{From coherent sums to a probability test}
+\sect{4 \enspace The factorial gain on one prescribed set}
+Let $q$ run through permutations of $S^c$, fixing $S$ pointwise. For a fixed $B$ the cosets $D_Bq$ are disjoint, since $q'q^{-1}\in D_B$ forces $q'=q$ by restriction to $S^c$. Multiply (3) by $\psi(pq)$ and sum over $p$. With $F_B=F_{\chi_B}$ this gives
+\[
+ \sum_{p\in C(S)}\psi(pq)=
+ \sum_{B\subseteq S\setminus\{a\}}(-1)^{|B|}F_B(q).
+\]
+Each vector $(F_B(q))_q$ has norm at most one by (2). Applying the triangle inequality to the $2^{k-1}$ vectors and squaring gives
+\[
+ \sum_q\left|\sum_{p\in C(S)}\psi(pq)\right|^2\le4^{k-1}.
+ \tag{4}
+\]
+There are $M=(k-1)!$ cyclic orders, obtained by listing the other letters after $a$. They are conjugate within $\sym(S)$, which commutes with $q$. Centrality therefore gives
+\[
+ \left|\sum_{p\in C(S)}\psi(pq)\right|^2
+ =M\sum_{p\in C(S)}|\psi(pq)|^2.
+\]
+Each permutation with orbit $S$ factors uniquely as $pq$. Dividing (4) by $M$ gives
+\[
+ P_t(S\text{ is an orbit})=\sum_q\sum_{p\in C(S)}|\psi(pq)|^2
+ \le \frac{4^{k-1}}{(k-1)!}.
+\]
+The union bound over the $\binom nk$ choices of $S$ and all $k>K$ gives $P_t(L>K)\le B_{n,K}$, even when several long cycles occur.
+
+\sect{5 \enspace Passing to time averages}
+The test is independent of $t$, so integration preserves the bound. For existence of the limit, write $H=\sum_\lambda\lambda E_\lambda$ with orthogonal spectral projections indexed by distinct eigenvalues. In the expansion of $P_t(g)$, each pair $(\lambda,\mu)$ contributes a constant coefficient times $\exp(it(\lambda-\mu))$. If $\lambda\ne\mu$, its oscillatory factor has time average of modulus at most $2/(T|\lambda-\mu|)$. Thus
+\[
+ P_\infty(g)=\sum_\lambda |E_\lambda(g,\id)|^2 .
+\]
+The sum over outcomes is finite. Normalization and the event bound therefore pass to the limit, with no assumption on eigenvalue multiplicities.
+
+\sect{6 \enspace A uniform permutation usually has a long cycle}
+For fixed $K$, let $p_j$ be the uniform probability on $S_j$ of $L\le K$, with $p_0=1$. Mark a letter of a short-cycle permutation. If its orbit has size $k$, the choices of orbit, cyclic order, mark and complement number $\binom jk(k-1)!\,k\,(j-k)!\,p_{j-k}=j!\,p_{j-k}$. Thus
+\[
+ j p_j=\sum_{k=1}^{\min(j,K)}p_{j-k}\qquad(j\ge1).
+ \tag{5}
+\]
+Induct on $j$ with $r=\lfloor j/K\rfloor$. For $r=0$ use $p_j\le1$. Otherwise $\lfloor(j-k)/K\rfloor\ge r-1$ in (5), so $p_j\le K/(j(r-1)!)\le1/r!$.
+\checkline{\modlink{CycleBound}, \modlink{Packets} and \modlink{WalkMass} give the walk bound. \modlink{Evolution} and \modlink{Comparison} handle averaging. \modlink{UniformCount} and \modlink{Factorial} use the upper inequality in (5).}
+\newpage
+\runhead{QUANTUM WALKS}{QUANTITATIVE BOUNDS\ \ / \ \ VERIFICATION}
+\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\stitle{The asymptotic bound and a finite test}
+\sect{7 \enspace Total variation and the square-root cutoff}
+For $n\ge2$, multiplying by a transposition pairs the two parities. Hence uniform on $A_n$ has point masses at most $2/n!$, also true for $n=1$. Thus $Q(L\le K)\le b\,p_n$. Taking the event $E=\{L\le K\}$ yields
+\[
+ \tv(P,Q)=\tfrac12\sum_g |P(g)-Q(g)|
+ \ge P(E)-Q(E)\ge 1-B_{n,K}-\frac b{\lfloor n/K\rfloor!}.
+\]
+The first inequality follows by summing the positive differences, whose sum equals half the sum of absolute differences because both laws have mass one.
+
+For $k>K$ and $K^2\ge36n$, the $k$th term of the series for $\e^k$ gives $k!\ge(k/\e)^k$. Using $\binom nk\le n^k/k!$ and setting $\rho=\e^2/9\le6/7$ gives
+\[
+ \binom nk\frac{4^{k-1}}{(k-1)!}
+ \le\frac k4\frac{(4n)^k}{(k!)^2}
+ \le\frac k4\left(\frac{4\e^2 n}{k^2}\right)^k
+ \le\frac k4\rho^k .
+\]
+Set $M_k=\tfrac74(k+6)\rho^k$. Since $7(k+6)-6(k+7)=k$, we have $k\rho^k/4\le M_k-M_{k+1}$. Summing yields $B_{n,K}\le M_{K+1}$. At $K=\lceil6\sqrt n\rceil$ both $K$ and $\lfloor n/K\rfloor$ diverge. Since $\rho<1$ and $\tv\le1$, this proves the asserted limit.
+
+\step{An explicit threshold.} The Lean limit proof also gives $\tv(P,Q)\ge1-1/r$ for integers $r\ge1$, $n\ge1600r^2$ and any law $Q$ with $Q(g)\le2/n!$. Put $K=\lfloor n/(4r)\rfloor$ and $s=K+1$. Then $s\ge10\sqrt n$ and $s\ge400r$. For $k\ge s$, the preceding factorial estimate bounds each summand by $k2^{-k}$ since $4\e^2 n/k^2<1/2$. Now $2^k\ge k^4$ for $k\ge16$ by induction. At most $n\le s^2$ terms each cost at most $s^{-3}$. Thus $B_{n,K}\le1/s$, while (5) gives $Q(E)\le2K/n$. Both are at most $1/(2r)$.
+\sect{8 \enspace A certificate for 1,000 cards}
+For $K=190$, write $c_k=\binom{1000}k4^{k-1}/(k-1)!$. The first term satisfies $c_{191}\le10^{-27}$ by the integer comparison
+\[
+ 10^{27}\,4^{190}\,(1000\cdot999\cdots810)\le191!\,190!.
+\]
+The ratio $c_{k+1}/c_k=4(1000-k)/(k(k+1))$ is below one for $191\le k<1000$. Even the bound $810\cdot10^{-27}$ for the whole sum is below $10^{-20}$.
+
+For the uniform law, round (5) upwards in units of $10^{-9}$. Starting from $u_0=10^9$, compute
+\[
+ u_j=\left\lceil\frac1j\sum_{k=1}^{\min(j,190)}u_{j-k}\right\rceil
+ \quad(1\le j\le1000),\qquad u_{1000}=175095 .
+\]
+Induction gives $p_j\le u_j/10^9$. Lean checks the integer inequalities for every step using prefix sums. Thus uniform assigns probability at least $0.999824905$ to $L>190$, and
+\[
+ \tv(P,\mathrm{Unif}(S_{1000}))\ge0.999824905-10^{-20}>0.999824904 .
+\]
+\vfill
+{\color{sea}\hrule height .7pt}
+{\sffamily\fontsize{9.45}{11.8}\selectfont\RaggedRight
+\textbf{[1]} H. Gerhardt and J. Watrous, \href{https://arxiv.org/pdf/quant-ph/0305182\#page=13}{Continuous-time quantum walks on the symmetric group} (2003), §4, p. 13.\par
+\textbf{Lean source.} \go{QuantumWalk/QuantumShuffle.lean}{\texttt{QuantumWalk/QuantumShuffle.lean}} contains \texttt{ShuffleWalk.gerhardt\_watrous}, \texttt{best\_time}, \texttt{class\_adjacency}, \texttt{six\_sqrt}, \texttt{thousand\_errors} and \texttt{thousand\_cards}. It uses the signed characters above. See also \modlink{Separation}, \modlink{Sharp}, \modlink{Tail} and \modlink{UniformTable}.\par
+\textbf{Credits.} Matthew Houston led the project. AI assistance included mathematical development by Astra6.3, review and project management by Gemini Neon, and additional proofs and Lean formalization by Codex and supporting agents. This research note awaits independent review.\par}
+\end{document}

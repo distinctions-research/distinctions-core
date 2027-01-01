@@ -1,12 +1,12 @@
 # What the proofs establish
 
-[One-page comparison](Relation_to_Existing_Literature.pdf) · [Survey by field](Open_Problem_Audit.md) · [Four-page walk proof](Long_Cycles.pdf) · [Verification](../VERIFICATION.md)
+[One-page comparison](Relation_to_Existing_Literature.pdf) · [Survey by field](Open_Problem_Audit.md) · [Verified walk proof](../QuantumWalk/Quantum_Shuffle.pdf) · [Alternate proof and discrete walks](Long_Cycles.pdf) · [Verification](../VERIFICATION.md)
 
-The point of a comparison is to match the hypotheses as well as the conclusion. The formal result about the greedy code starts from the greedy rule. The result about large quantum shuffles starts farther along the argument, after the representation theory. The papers explain what supplies each input.
+The [quantum walk project](../QuantumWalk/README.md) derives its result from class adjacency and real cycle-type weights. Its Lean proof uses signed characters of subset stabilizers. The older reduction in this directory isolates the role of irreducible characters in a different proof.
 
 | Question | Check in Lean | What remains in the written argument |
 |---|---|---|
-| Can a conjugacy-invariant quantum shuffle mix? [Gerhardt–Watrous, §4](https://arxiv.org/pdf/quant-ph/0305182#page=13) | [One test for all admissible spectra](LongCycles.lean#L301) and the [1,000-card certificate](Shuffle.lean#L125) | Construction of the symmetric-group data below, probability interpretation, averaging, parity comparison and the sharper asymptotic rate |
+| Can a conjugacy-invariant quantum shuffle mix? [Gerhardt–Watrous, §4](https://arxiv.org/pdf/quant-ph/0305182#page=13) | [Hamiltonian, representation theory, time average, best time, parity comparison and 1,000-card bound](../QuantumWalk/QuantumShuffle.lean) | The alternative [Young-diagram argument](Long_Cycles.pdf) uses outside representation theory. The verified continuous-time theorem is independent of that argument. |
 | Can we ignore the outgoing transposition? [Banerjee, arXiv §5.3](https://arxiv.org/pdf/2311.02843#page=22) | [Five cards, two steps, two different probabilities](EdgeWalk.lean#L338), with [normalization for all steps](EdgeWalk.lean#L290) | The general discrete-time formula and both marginal bounds. The example concerns an individual edge in the cited preprint. Its Theorem 1 concerns a coherent overlap. |
 | Does the greedy code have half the Catalan number of words, all pairwise intersecting? [Jørgensen, Conjecture 4.15](https://arxiv.org/pdf/2502.15019#page=10) | [Both properties for every power of two greater than one](Lexicode.lean#L1243) | [The clique partition](../distinctions-research/Series/12-Identification/Collective_Computation.md#L211). [Chan](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7674638) already obtained the clique count. |
 | When do repeated directions cease to minimize planar frame potential? [Ben-Av et al., Conjecture 3.3](https://arxiv.org/pdf/2212.04444#page=12) | [Strict increase and limit](../distinctions-research/Planar/Lean/Conjecture.lean#L26) and [first-order correction](../distinctions-research/Planar/Lean/Rate.lean#L16), in the existing Planar project | The question concerns the first transition for odd cardinalities. Later transitions lie outside this result. |
@@ -16,13 +16,13 @@ The point of a comparison is to match the hypotheses as well as the conclusion. 
 
 ## Why one cycle can reveal the shuffle
 
-Follow a card to its destination, then follow the card originally there. Count how many you visit before returning. Repeat on unvisited cards. At 1,000 cards a cycle longer than 190 is nearly certain under a uniform shuffle. The point-start, continuous-time walks in [the note](Long_Cycles.pdf) almost never produce one. The same test works at every time. Consequently mixing over times cannot erase the gap.
+Follow a card to its destination, then follow the card originally there. Repeat on unvisited cards. At 1,000 cards a cycle longer than 190 has uniform probability at least 0.999824905. For the [point-start walk](../QuantumWalk/Quantum_Shuffle.pdf) the probability is at most $10^{-20}$. The same test works at every time. Consequently averaging over times preserves the separation.
 
-The paper uses the hook-length formula to bound the weight of exceptional diagrams and the exact recurrence for a uniform permutation. It gives a bound tending to one exponentially in the square root of the deck size. [He et al., Fig. 6](https://arxiv.org/pdf/2609.13387#page=15) also study the two-cycle Hamiltonian numerically. Their comparison involving dissipation in Eq. (72) concerns a different evolution.
+The [alternative paper](Long_Cycles.pdf) uses the hook-length formula to bound the weight of exceptional diagrams and the exact recurrence for a uniform permutation. It gives a bound tending to one exponentially in the square root of the deck size. [He et al., Fig. 6](https://arxiv.org/pdf/2609.13387#page=15) also study the two-cycle Hamiltonian numerically. Their comparison involving dissipation in Eq. (72) concerns a different evolution.
 
-### How to read the conditional reduction
+### An alternative proof with explicit hypotheses
 
-Here is the full dictionary for instantiating the Lean hypotheses. This step is mathematical prose. The modules import only Lean and Std. They do not construct the irreducible characters or the Robinson–Schensted correspondence.
+The [earlier Std reduction](LongCycles.lean#L301) and [certificate](Shuffle.lean#L125) have the following dictionary. These modules leave the irreducible characters and Robinson–Schensted correspondence to the written argument. For the complete proof with stabilizer characters use the [separate Mathlib project](../QuantumWalk/README.md).
 
 1. **Counting.** List every permutation once and put $N=n!$. The modes are Young diagrams $\\lambda$ of size $n$. The packet of a mode consists of the permutations of that Robinson–Schensted shape. It has $d_\\lambda^2$ members, where $d_\\lambda$ is the dimension of the irreducible representation. The first row and column lengths are the lengths of the longest increasing and decreasing subsequences. See [Schensted, Theorem 3](https://sites.math.washington.edu/~billey/classes/561.fall.2019/past.articles/Schensted.1961.pdf) and [Etingof et al., chapter 4](https://arxiv.org/pdf/0901.0827).
 2. **Two orders on each window.** For each set of $m$ positions test both increasing and decreasing order. Each test accepts $N/m!$ permutations when $m\\le n$. The union covers the packets of width or height at least $m$. Thus their weight is at most $2\\binom{n}{m}/m!$. For the uniform comparison, the cycle of letter 1 has each length from 1 through $n$ equally often. The field `mark` stores this length minus one.
@@ -54,6 +54,6 @@ python3 -B Literature/examples.py --repo .
 python3 -B search.py Lexicode.jorgensen_4_15 --kind proof --json
 ~~~
 
-The checker compiles with warnings as errors in a fresh directory, runs the [transitive dependency audit](../Renewal/Footprint.lean), [replays the kernel declarations](../Renewal/Replay.lean) and compares the named proofs with [proofs.tsv](../proofs.tsv). The allowed standard axioms are `propext`, `Classical.choice` and `Quot.sound`. Run `--write-index` only when updating the named rows after changing a proof. The examples use exact Python arithmetic. The last replay option also runs the existing coding scripts.
+For the seven modules here, the checker compiles with warnings as errors in a fresh directory, runs the [transitive dependency audit](../Renewal/Footprint.lean), [replays the kernel declarations](../Renewal/Replay.lean) and compares the named proofs with [proofs.tsv](../proofs.tsv). The allowed standard axioms are `propext`, `Classical.choice` and `Quot.sound`. Use `--write-index` only to update the named rows. The [full walk proof](../QuantumWalk/README.md#reproduce-the-verification) has its own checker.
 
-[Walk source](Long_Cycles.tex) · [One-page guide source](Relation_to_Existing_Literature.tex) · [Full edition checks](../VERIFICATION.md)
+[Walk proof source](../QuantumWalk/Quantum_Shuffle.tex) · [Alternative proof source](Long_Cycles.tex) · [One-page guide source](Relation_to_Existing_Literature.tex) · [Full edition checks](../VERIFICATION.md)

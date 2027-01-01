@@ -27,7 +27,7 @@
 \geometry{a4paper,top=0.94in,bottom=0.86in,left=0.83in,right=0.83in}
 \hypersetup{pdftitle={Long cycles distinguish quantum walks from uniform shuffles}}
 \runhead{QUANTUM WALKS}{RESEARCH NOTE\ \ / \ \ FOR REVIEW}
-\fancyfoot[L]{\sffamily\small\color{muted}Long cycles on the symmetric group \quad / \quad Written proof with a partial Lean formalization}
+\fancyfoot[L]{\sffamily\small\color{muted}Long cycles on the symmetric group \quad / \quad Character expansion and discrete walks}
 \fancyfoot[R]{\smallcap{\thepage\ \ / \ \ 4}}
 \newcommand{\tv}{d_{\mathrm{TV}}}
 \newcommand{\Pl}{\mathrm{Pl}_n}
@@ -162,5 +162,5 @@ For $g$ an $n$-cycle, $gs$ has two cycles. In Frobenius’ formula every Vanderm
 [1] Gerhardt \& Watrous, \href{https://arxiv.org/pdf/quant-ph/0305182\#page=13}{Continuous-time quantum walks on the symmetric group} (2003), Thm. 5 and §4.\par
 [2] Etingof et al., \href{https://arxiv.org/pdf/0901.0827}{Introduction to representation theory}, arXiv text, Thms. 4.47 and 4.53.\par
 [3] Banerjee, \href{https://arxiv.org/pdf/2311.02843\#page=22}{Non-uniform Mixing of Quantum Walks on the Symmetric Group}, arXiv:2311.02843. The \href{https://doi.org/10.1016/j.laa.2026.04.006}{journal version} was not checked in full.\par
-\textbf{Provenance.} Distinctions, \go{Papers/recursion/Recursion_LXI_When_Encounters_Resist_Reversal.txt\#L705}{Recursion LXI, Appendix A, §43} uses the character expansion for a fixed-point statistic. This AI-assisted argument awaits independent review. The \go{Literature/README.md}{Lean companion} checks the five-card example and a reduction using explicit counting and character hypotheses. The general walk theorem is proved here on paper.\par}
+\textbf{Provenance.} Distinctions, \go{Papers/recursion/Recursion_LXI_When_Encounters_Resist_Reversal.txt\#L705}{Recursion LXI, Appendix A, §43} uses the character expansion for a fixed-point statistic. This AI-assisted argument awaits independent review. A \go{QuantumWalk/Quantum_Shuffle.pdf}{second proof} verifies the continuous-time result in \go{QuantumWalk/QuantumShuffle.lean}{Lean} using stabilizer characters. For discrete time, \go{Literature/EdgeWalk.lean}{Lean checks the five-card example}.\par}
 \end{document}

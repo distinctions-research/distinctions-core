@@ -89,7 +89,7 @@ def main():
         require(key not in positions, f"Duplicate entry {key}")
         positions.add(key)
         counts[r["project"]] += 1
-    require(sum(counts.values()) == 10838 and counts["Literature"] == 321 and counts["Renewal"] == 2709 and counts["Formation"] == 15 and counts["Collision"] == 133,
+    require(sum(counts.values()) == 10978 and counts["QuantumWalk"] == 140 and counts["Literature"] == 321 and counts["Renewal"] == 2709 and counts["Formation"] == 15 and counts["Collision"] == 133,
             str(counts))
     print(f"Verified {len(paths)} paper paths and {len(positions)} proof locations", flush=True)
     require(run("Renewal/gate_check.py") == (ROOT / "Renewal/GATE.txt").read_bytes(), "Gate replay")
@@ -98,6 +98,7 @@ def main():
     run("distinctions-research/tools/flagships.py")
     run("Formation/check_lxviii.py", "--catalog")
     run("Formation/Selection/check.py")
+    run("QuantumWalk/check.py", "--source")
     run("Literature/check.py", "--source")
     run("Literature/examples.py")
     run("test_search.py")

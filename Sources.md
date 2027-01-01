@@ -1,6 +1,6 @@
 # What the proofs establish and where to find the sources
 
-The [one-page comparison](Literature/Relation_to_Existing_Literature.pdf) pairs nine results with their closest benchmarks. The [cross-field survey](Literature/Open_Problem_Audit.md) gives the relevant conjecture numbers, versions and assumptions. The [formalization guide](Literature/README.md) explains the reduction for the quantum walk and which parts of the papers have Lean proofs.
+The [one-page comparison](Literature/Relation_to_Existing_Literature.pdf) pairs nine results with their closest benchmarks. The [cross-field survey](Literature/Open_Problem_Audit.md) gives the relevant conjecture numbers, versions and assumptions. The [formalization guide](Literature/README.md) lists the scope of each Lean proof. The [quantum shuffle](QuantumWalk/README.md) has a full proof from the Hamiltonian, including the signed-character bound and convergence of the time average. The earlier diagram argument is independent.
 
 ## A named conjecture in the plane
 

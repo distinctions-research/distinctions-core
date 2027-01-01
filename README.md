@@ -6,11 +6,11 @@
 
 ## Can a quantum shuffle ever look random?
 
-Shuffle 1,000 cards. Follow each card to its destination, then follow the card that started there. **Does any cycle visit more than 190 cards?** A uniform shuffle says yes **99.98249%** of the time. For a continuous-time quantum walk from the ordered deck whose Hamiltonian depends only on the cycle type of the relative permutation, the probability is below **$2.1 \times 10^{-13}$** at every time.
+Shuffle 1,000 cards. Follow each card to its destination, then follow the card that started there. **Does any cycle visit more than 190 cards?** A uniform shuffle says yes with probability at least **99.9824905%**. For a continuous-time quantum walk from the ordered deck with real weights depending only on the cycle type of the relative permutation, the probability is **at most $10^{-20}$**. The same test works at every time.
 
-[Gerhardt and Watrous asked in 2003](https://arxiv.org/pdf/quant-ph/0305182#page=13) whether averaging over time leaves a constant gap from uniform. Our proposed proof gives a gap tending to the largest possible value, one. The same test works even if someone else chooses when to measure. The general proof awaits independent review. Lean checks the reduction under explicit character and counting hypotheses, the numerical bound under those hypotheses, and a separate five-card counterexample for a discrete walk.
+[Gerhardt and Watrous asked in 2003](https://arxiv.org/pdf/quant-ph/0305182#page=13) whether the limiting time average stays a constant distance from uniform. **Lean verifies that the distance tends to one, its maximum.** Even the best measurement time has the same limit. The proof starts with the Hamiltonian, constructs the stabilizer characters, and counts permutations. The paper and its interpretation await independent review.
 
-[Read the four-page proof](Literature/Long_Cycles.pdf) · [Check exactly what Lean proves](Literature/README.md) · [Compare nine results on one page](Literature/Relation_to_Existing_Literature.pdf) · [Explore the cross-field evidence](Literature/Open_Problem_Audit.md)
+[Read the four-page proof](QuantumWalk/Quantum_Shuffle.pdf) · [Inspect the theorems](QuantumWalk/QuantumShuffle.lean) · [Reproduce the verification](QuantumWalk/README.md) · [Compare nine results on one page](Literature/Relation_to_Existing_Literature.pdf) · [Explore the cross-field evidence](Literature/Open_Problem_Audit.md)
 
 ## Can two reports certify 4,095 changes?
 

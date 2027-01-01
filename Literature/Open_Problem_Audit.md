@@ -1,6 +1,6 @@
 # Open problems and related results
 
-[One-page comparison](Relation_to_Existing_Literature.pdf) · [What Lean checks](README.md) · [Long cycles](Long_Cycles.pdf) · [Fixed rates](../Formation/Fixed/fixed.pdf)
+[One-page comparison](Relation_to_Existing_Literature.pdf) · [What Lean checks](README.md) · [Verified shuffle proof](../QuantumWalk/Quantum_Shuffle.pdf) · [Fixed rates](../Formation/Fixed/fixed.pdf)
 
 Which questions were already in the literature? The first section compares precise conjectures with the project’s theorems. The next two trace related results in communication, distributed systems, quantum information and many-body physics. The last section develops the walk and flow arguments. A result in a restricted model can be useful even when the broader question stays open.
 
@@ -211,13 +211,13 @@ Compare [Lugli, Perinotti and Tosini](https://arxiv.org/abs/2002.10197) on pure 
 
 These arguments grew out of comparing the archive with published questions. The [proof guide](README.md) specifies the exact formal coverage for each.
 
-### W1 · Gerhardt–Watrous, §4 — candidate full answer for their continuous-time walks
+### W1 · Gerhardt–Watrous, §4 — machine-verified answer for the continuous-time class walks
 
-[Gerhardt and Watrous, 2003, p. 13](https://arxiv.org/pdf/quant-ph/0305182#page=13) ask whether the limiting distribution stays a constant distance from uniform. [Recursion LXI, §43](../Papers/recursion/Recursion_LXI_When_Encounters_Resist_Reversal.txt#L705) uses a character expansion for the chance of fixing one point. The new observation is to look for **any long cycle**. The companion note [Long Cycles](Long_Cycles.pdf) gives the proof.
+[Gerhardt and Watrous, 2003, p. 13](https://arxiv.org/pdf/quant-ph/0305182#page=13) ask whether the limiting distribution stays a constant distance from uniform. [Recursion LXI, §43](../Papers/recursion/Recursion_LXI_When_Encounters_Resist_Reversal.txt#L705) uses a character expansion for the chance of fixing one point. The new observation is to look for **any long cycle**. The [signed-character proof](../QuantumWalk/Quantum_Shuffle.pdf) follows the [Lean development](../QuantumWalk/README.md).
 
-For a real class-function convolution Hamiltonian on permutations, a walk from the identity has $\inf_t d_{\rm TV}(P_t,U_{S_n})\to1$. The time average satisfies the same bound because a single event works for every $t$. It also works against uniform even permutations. The initial spectral weights are Plancherel weights and phases cannot alter them. Almost all weight belongs to diagrams with short first row and column. [Frobenius and hook length formulas, Thms. 4.47 and 4.53](https://arxiv.org/pdf/0901.0827#page=61) show that these characters vanish on permutations with a sufficiently long cycle.
+For the point-start continuous-time walk with any real cycle-type weights, $\inf_t d_{\rm TV}(P_t,U_{S_n})\to1$. The limiting time average has distance tending to one from both $U_{S_n}$ and $U_{A_n}$. Lean proves convergence at fixed $n$ from the matrix exponential, then proves the limits as $n$ grows. [The final statements](../QuantumWalk/QuantumShuffle.lean) include the class adjacency specialization. An alternating sum of stabilizer characters detects a full cycle on each candidate support. Orthogonality bounds the total squared amplitude. The [earlier proof](Long_Cycles.pdf) uses the [Frobenius and hook length formulas, Thms. 4.47 and 4.53](https://arxiv.org/pdf/0901.0827#page=61).
 
-At $n=1000$, a uniform shuffle contains a cycle longer than 190 with probability approximately $0.999824905422$. The quantum walk’s probability is bounded above by $2.07\cdot10^{-13}$ uniformly in time. Thus the total variation distance exceeds **0.99982**. This is an analytic bound evaluated by exact rational arithmetic. It does not require simulation on $1000!$ vertices. [He et al., Fig. 6 and Eq. (72)](https://arxiv.org/pdf/2609.13387#page=15) report a numerical plateau for the two-cycle quantum walk and a comparison for dynamics with dissipation. The argument here treats purely coherent evolution. The [conditional Lean reduction](LongCycles.lean#L301) and [finite certificate](Shuffle.lean#L125) use a second estimate based on monotone subsequences.
+At $n=1000$, a cycle longer than 190 has probability at least $0.999824905$ under uniform and at most $10^{-20}$ under the walk. Thus total variation exceeds **0.999824904**. These are Lean inequalities for the actual permutation space. [He et al., Fig. 6 and Eq. (72)](https://arxiv.org/pdf/2609.13387#page=15) report a numerical plateau for the two-cycle quantum walk and a comparison for dynamics with dissipation. The theorem here concerns coherent evolution. Independent scrutiny of the correspondence and priority remains welcome.
 
 ### W2 · The Szegedy transposition walk — an endpoint formula and a check on the preprint
 

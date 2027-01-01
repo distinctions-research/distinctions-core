@@ -16,11 +16,12 @@ python3 -B distinctions-research/tools/find.py --show ThreeRepair.service --json
 
 Paths from the first three commands start in this directory. With `--core` they start in `distinctions-research/`. For a question that spans both, run both searches. The [source guide](distinctions-research/AGENTS.md) explains the earlier graph and its editing rules. Open [the newer paper list](Papers/index.tsv) with a TSV reader. Some displayed equations retain TeX. Figures are omitted from these plain texts.
 
-[proofs.tsv](proofs.tsv) covers eight indexed collections. Filter by project, file and declaration together. The line number is one-based and the paths start here. The dependencies column lists **transitive axioms**, not the imports or direct calls. A value of `none` means that the dependency audit found no axioms. The current proofs can use standard Lean axioms. The original [proof index](distinctions-research/maps/lean/theorems.tsv) also supplies statement previews. Confirm the enclosing variables before quoting any preview.
+[proofs.tsv](proofs.tsv) covers nine indexed collections. Filter by project, file and declaration together. The line number is one-based and the paths start here. The dependencies column lists **transitive axioms**, not the imports or direct calls. A value of `none` means that the dependency audit found no axioms. The current proofs can use standard Lean axioms. The original [proof index](distinctions-research/maps/lean/theorems.tsv) also supplies statement previews. Confirm the enclosing variables before quoting any preview.
 
 ## Verification boundaries
 
 - `python3 -B verify.py` checks the file inventory, paper paths, proof locations, exact replays and lookup regressions. It uses the Python standard library. It does not run Lean.
+- [QuantumWalk](QuantumWalk/README.md) has its own pinned Mathlib project. Use `lake env python3 -B check.py` inside that directory after fetching the dependencies. Look up `ShuffleWalk.gerhardt_watrous` for the time average and `ShuffleWalk.best_time` for the infimum over times.
 - `python3 -B Literature/check.py` compiles in a fresh directory and checks the named proofs against their transitive dependencies. See the [guide](Literature/README.md) for the hypotheses behind the walk, fixed-rate and witness results.
 - `python3 -B Renewal/check.py --new` checks the last two sets of additions and their prerequisites. Omit the flag to audit the 182-module cumulative build. [Verification record](Renewal/VERIFIED.txt)
 - `python3 -B Collision/check.py` checks twelve separate modules. The same short module name can have a different meaning in another build. Keep the build directories separate.
