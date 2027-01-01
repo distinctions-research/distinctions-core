@@ -31,9 +31,9 @@ The proof identifies earlier neighbors with downward moves in Welter’s game. X
 
 [The formal proof](Lexicode.lean#L1243) includes the downward-move characterization and proves the greedy recursion directly. It ends with the size and intersection clauses. The graph partition follows in the manuscript.
 
-### H1 · Bárány and Kalai, Problem 7.4 — first arm with an external input
+### H1 · Bárány and Kalai, Problem 7.4 — the exact two-deletion number in Lean
 
-[Question, §7.3](https://arxiv.org/pdf/2108.08804#page=32) · [Two Deletions, pp. 1–7](../distinctions-research/Systems/Two_Deletions.txt) · [small_certificate_exact and certificate_exact_restricted](../distinctions-research/distinctions-lean/Distinctions/TwoDeletions/SmallDimensions.lean#L18) · [Bai, pinned external statement vmax_three](https://github.com/Gtorens/tuza-set-pair-lean/blob/a18b8cc2a4fca632410e3b5d38baa046d12ca637/README.md)
+[Question, §7.3](https://arxiv.org/pdf/2108.08804#page=32) · [Two Deletions, pp. 1–7](../distinctions-research/Systems/Two_Deletions.txt) · [Finite-set statement](https://github.com/distinctions-research/distinctions-core/blob/20fa6b1ed5657787cd3bd5cc7b5fe346c6d05ec6/BaranyKalai/BKChallenge.lean) · [Proof](https://github.com/distinctions-research/distinctions-core/blob/20fa6b1ed5657787cd3bd5cc7b5fe346c6d05ec6/BaranyKalai/BKSolution.lean) · [Bai’s pinned theorem](https://github.com/Gtorens/tuza-set-pair-lean/blob/a18b8cc2a4fca632410e3b5d38baa046d12ca637/TuzaSetPair/Statements.lean)
 
 How many points suffice to certify that a given point remains in their convex hull after any two erasures? For $d\ge1$ define
 
@@ -42,13 +42,17 @@ B(r,2)=\max_{2\le a\le r+2}\left[a+(r+2-a)\binom a2\right],
 \qquad f(d,2)=\max\{3(d+1),B(d,2)\}.
 $$
 
-The proposed formula for $f$ gives **6, 9, 12, 16, 25, 36** in dimensions 1 to 6, and **2,332** in dimension 30. For $r\ge2$ one maximizing integer is $\lceil2(r+2)/3\rceil$.
+The formula gives **6, 9, 12, 16, 25, 36** in dimensions 1 to 6, and **2,332** in dimension 30. For $r\ge2$ one maximizing integer is $\lceil2(r+2)/3\rceil$.
 
-Above the simplex bound, the manuscript finds a common direction, reducing the residual obstruction to a critical hypergraph of rank at most $d$ with transversal number three. Bai’s external result bounds its vertex count. The split construction supplies the lower example. The local Lean proof is unconditional for $d=1,2,3$. From $d=4$ the Lean statement explicitly takes a residual upper bound as an argument. The separate dependency was inspected at its stated commit, without rebuilding it or composing the two Lean developments. **The second arm, exact $f(3,k)$ for variable $k$, remains unresolved here.** The written bound is linear below and $O(k\log k)$ above.
+Above the simplex bound, a common direction reduces the obstruction to a critical hypergraph of rank at most $d$ with transversal number three. The [Lean 4.37.1 project](https://github.com/distinctions-research/distinctions-core/tree/20fa6b1ed5657787cd3bd5cc7b5fe346c6d05ec6/BaranyKalai) identifies the definitions of criticality and imports [XunDi Bai’s proof of SetPair.vmax_three](https://github.com/Gtorens/tuza-set-pair-lean/blob/a18b8cc2a4fca632410e3b5d38baa046d12ca637/TuzaSetPair/Statements.lean) at a fixed revision. The theorem has no remaining hypergraph hypothesis.
 
-#### Three consequences of the same geometry
+The [earlier Lean development](../distinctions-research/distinctions-lean/Distinctions/TwoDeletions/SmallDimensions.lean) allowed distinct labels to occupy the same point and fixed the target at zero. The [finite-set proof](https://github.com/distinctions-research/distinctions-core/blob/20fa6b1ed5657787cd3bd5cc7b5fe346c6d05ec6/BaranyKalai/BKDistinct.lean) translates an arbitrary target to zero for the upper bound. For sharpness it assigns the nonzero witnesses distinct radii. Positive rescaling preserves every directional sign test, so each point remains essential. The manuscript’s note on formalization describes the earlier stage.
 
-| Translation | Exact consequence under the same external input | Reason |
+**The second part, exact $f(3,k)$ for variable $k$, remains unresolved here.** The written bound is linear below and $O(k\log k)$ above.
+
+#### Three written consequences of the same geometry
+
+| Translation | Consequence using Bai’s theorem | Reason |
 |---|---|---|
 | Tolerant Helly | $H(d,2)=B(d+1,2)$ | Take minimal empty intersections as hyperedges, use ordinary Helly for rank $d+1$, and use the halfspace lower examples on [p. 6](../distinctions-research/Systems/Two_Deletions.txt#L192). The low dimensions have separate constructions. |
 | Nadler’s multiple covers | $N(3,d)=B(d+1,2)$ for minimal triple covers by open halfspaces | Complementing the closed halfspaces gives three violations at each point, hence triple coverage. Removing any essential member breaks it. Compare [Kim–Lew, Thm. 6.6 in the paper, also the Nadler discussion](https://link.springer.com/article/10.1007/s00493-023-00044-5). |

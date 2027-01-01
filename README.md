@@ -1,6 +1,6 @@
 # Distinctions
 
-**Distinctions** studies how memory survives turnover and how geometry can emerge as local contacts change. Its Lean proofs include [an extension of Gerhardt–Watrous on quantum walks](QuantumWalk/README.md) and results on two conjectures, [Ben-Av et al. 3.3 on planar frames](distinctions-research/Planar/Lean/Conjecture.lean#L26) and [Jørgensen 4.15 on greedy codes](Literature/Lexicode.lean#L1243).
+**Distinctions** studies how memory survives turnover and how geometry can emerge as local contacts change. Its Lean proofs extend [Gerhardt–Watrous on quantum walks](QuantumWalk/README.md), determine [the two-deletion number in Bárány–Kalai Problem 7.4](https://github.com/distinctions-research/distinctions-core/blob/20fa6b1ed5657787cd3bd5cc7b5fe346c6d05ec6/BaranyKalai/BKSolution.lean) and address two conjectures, [Ben-Av et al. 3.3 on planar frames](distinctions-research/Planar/Lean/Conjecture.lean#L26) and [Jørgensen 4.15 on greedy codes](Literature/Lexicode.lean#L1243).
 
 [Read the new paper](Paper/main.pdf) · [Read the theory](distinctions-research/THEORY.md) · [Explore eleven results](distinctions-research/README.md) · [Check the proofs](VERIFICATION.md)
 
@@ -50,6 +50,12 @@ In [The Last Witness Bit](Witness/README.md), an independent witness must distin
 
 The moves can run in either direction. A record of change alone cannot select a thermodynamic arrow of time.
 
+### How many points can two losses make essential?
+
+Mark a point in the convex hull of a finite set. It stays in the hull even if you remove up to two points. How many of the original points must you keep to guarantee the same protection? **In three dimensions, twelve always suffice, and sometimes all twelve are essential.** In four dimensions the answer is sixteen.
+
+The [Lean theorem](https://github.com/distinctions-research/distinctions-core/blob/20fa6b1ed5657787cd3bd5cc7b5fe346c6d05ec6/BaranyKalai/BKSolution.lean) gives the exact answer in every positive dimension. It settles the first part of [Bárány and Kalai’s Problem 7.4](https://arxiv.org/pdf/2108.08804#page=32), using [XunDi Bai’s critical hypergraph theorem](https://github.com/Gtorens/tuza-set-pair-lean/blob/a18b8cc2a4fca632410e3b5d38baa046d12ca637/TuzaSetPair/Statements.lean). [Read the geometric argument](distinctions-research/Systems/Two_Deletions.pdf) · [Inspect the complete proof](https://github.com/distinctions-research/distinctions-core/tree/20fa6b1ed5657787cd3bd5cc7b5fe346c6d05ec6/BaranyKalai)
+
 ### A conjecture about lines in the plane
 
 For an odd number of unit vectors in the plane, when does it pay to repeat two perpendicular directions? [Conjecture 3.3 of Ben-Av and coauthors](Sources.md) asks how the transition exponent changes with the number of vectors. The [Lean argument](distinctions-research/Planar/Lean/Conjecture.lean#L26) addresses both strict increase and convergence to two. [The leading correction](distinctions-research/Planar/Lean/Rate.lean#L16) is $1/(N\ln 2)$. Planar has its own build.
@@ -66,7 +72,7 @@ List all sets of $k-1$ cards from $2k$ in lexicographic order. Keep a set unless
 - [70 searchable texts](Papers/README.md) · [Formation experiments](Formation/README.md) · [Collision experiments](Collision/README.md) · [Renewal proofs](Renewal/README.md) · [Offline labs](Distinctions_Labs.html)
 - [Verification](VERIFICATION.md) · [Literature and page guide](Sources.md) · [Search](AGENTS.md) · [Proof index](proofs.tsv) · [Citation](CITATION.cff) · [License](LICENSE)
 
-[Four Palomar projects](https://github.com/distinctions-research/distinctions-core/tree/436b3a8dc70fc2502cd7260f37d4e5c60d920e5b) pair standalone statements with Lean 4.37.1 proofs for turnover, quantum walks, planar frames and greedy codes. The [submission branch](https://github.com/distinctions-research/distinctions-core/tree/palomar) keeps those comparisons separate from the edition builds.
+[Five Palomar projects](https://github.com/distinctions-research/distinctions-core/tree/bf7b3a92e9cc6f4c266f421bd44693237cd02019) pair standalone statements with Lean 4.37.1 proofs for turnover, quantum walks, planar frames, greedy codes and two deletions. The [submission branch](https://github.com/distinctions-research/distinctions-core/tree/palomar) keeps those comparisons separate from the edition builds.
 
 Open the HTML files locally after downloading the full tree. Run `python3 -B verify.py` at the root for the standard-library checks. The [verification guide](VERIFICATION.md) lists the separate Lean builds and the replays included here.
 
