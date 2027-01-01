@@ -1,0 +1,31 @@
+name: Palomar full mechanical preflight
+"on":
+  push:
+    branches: [palomar-preflight]
+    paths: [.github/workflows/full-preflight.yml]
+permissions:
+  contents: read
+jobs:
+  preflight:
+    name: ${{ matrix.entry.project }}
+    strategy:
+      fail-fast: false
+      matrix:
+        entry:
+          - project: QuantumWalk
+            id: preflight001
+          - project: Renewal
+            id: preflight002
+          - project: Literature
+            id: preflight003
+          - project: distinctions-research/Planar/Lean
+            id: preflight004
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: "436b3a8dc70fc2502cd7260f37d4e5c60d920e5b"
+      pipeline_commit: "e6254aed82dfc3bace3b4a7109c2c29a1cca56e8"
+      request_id: ${{ matrix.entry.id }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"${{ matrix.entry.project }}","comparator_config_path":"${{ matrix.entry.project }}/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'
