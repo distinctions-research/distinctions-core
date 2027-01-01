@@ -1,0 +1,48 @@
+name: Palomar comparisons
+"on":
+  push:
+    branches: [palomar]
+  pull_request:
+    branches: [palomar]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: palomar-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  compare:
+    name: Comparator • ${{ matrix.project }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [Renewal, QuantumWalk, distinctions-research/Planar/Lean, Literature]
+    env:
+      LEAN_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Install Lean and verification tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan python3-yaml bubblewrap
+          elan toolchain install "$(cat lean-toolchain)"
+      - name: Check sources, metadata and selected declarations
+        run: /usr/bin/python3 -B tools/check.py
+      - name: Prepare the Bubblewrap sandbox on this disposable runner
+        run: |
+          # Ubuntu 24.04 restricts unprivileged user namespaces. Follow
+          # PalomarTemplate on GitHub-hosted runners only.
+          if [ "$RUNNER_ENVIRONMENT" = github-hosted ]; then
+            sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          fi
+      - name: Build and replay through all six kernels
+        env:
+          PROJECT: ${{ matrix.project }}
+        run: bash tools/compare.sh "$PROJECT"
