@@ -8,6 +8,8 @@ These searchable extracts omit figures and may flatten equations or tables. Some
 
 The [traffic and collision replay](WorkReplay/README.md) covers two studies in this catalog, *When Work Keeps Its Own Time* and *When Two Beginnings Meet*.
 
+See the [citation map](../Sources.md) for the correspondence between printed pages, sections and text files.
+
 ## Recent results by question
 
 ### How much information must pass through a repair?

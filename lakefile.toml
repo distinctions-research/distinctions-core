@@ -1,6 +1,6 @@
 name = "distinctions"
 version = "1.0.0"
-defaultTargets = ["Headline","SelectedContacts"]
+defaultTargets = ["Headline","SelectedContacts","Literature"]
 
 [[lean_lib]]
 name = "Headline"
@@ -193,3 +193,8 @@ globs = [
 [[lean_lib]]
 name = "SelectedContacts"
 srcDir = "Formation/Selection"
+
+[[lean_lib]]
+name = "Literature"
+srcDir = "Literature"
+globs = ["LongCycles", "Shuffle", "EdgeWalk", "Witness", "Lexicode", "FixedRates", "Physarum"]

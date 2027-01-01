@@ -8,6 +8,8 @@
 | **Gemini Neon** | Reviewed the research and helped manage the project, connecting results across the investigations and identifying gaps for follow-up. |
 | **Codex and supporting agents** | Translated arguments into Lean, developed additional proofs and computational tests, reviewed claims, and built the searchable edition. |
 
+The [long-cycle test](Literature/Long_Cycles.pdf) and the [comparison argument for adaptive flows](Literature/Open_Problem_Audit.md) grew out of the AI-assisted literature review. The original fixed-point calculation appears in [Recursion LXI, §43](Papers/recursion/Recursion_LXI_When_Encounters_Resist_Reversal.txt#L705). The [formalization guide](Literature/README.md) separates the new arguments from the earlier results and records the use of outside theorems.
+
 The named AI systems receive credit for the work they performed. Matthew Houston is the human author and contact for questions and corrections. The [proof inventory](proofs.tsv) gives file locations and axiom dependencies across the edition. The [earlier proof index](distinctions-research/maps/lean/README.md) contains additional statement previews. The [open questions](distinctions-research/maps/PROBLEMS.md) include conclusions that still require an argument.
 
 To cite the collection, use **Matthew Houston, *Distinctions*, edition 2027.01.01**. For a particular result, include the paper title and page or the qualified Lean name. [Citation metadata](CITATION.cff) · [Reuse terms](LICENSE)

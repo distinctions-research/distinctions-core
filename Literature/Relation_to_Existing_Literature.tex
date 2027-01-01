@@ -1,0 +1,68 @@
+\documentclass[10pt]{article}
+\usepackage{amsmath,amssymb,fontspec,xcolor,geometry,fancyhdr,array,booktabs,tabularx,ragged2e}
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+\setmainfont{P052}[BoldFont=P052-Bold,ItalicFont=P052-Italic]
+\setsansfont{Lato}
+\definecolor{ink}{HTML}{152D42}\definecolor{sea}{HTML}{00695D}\definecolor{brown}{HTML}{9B481F}
+\definecolor{muted}{HTML}{435D70}\definecolor{line}{HTML}{BAD0D1}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=sea]{hyperref}
+\geometry{paperwidth=8.5in,paperheight=11.5in,left=0.68in,right=0.68in,top=0.83in,bottom=0.79in,headheight=24pt,headsep=15pt,footskip=24pt}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcap}[1]{{\sffamily\bfseries\fontsize{8.7}{10}\selectfont\addfontfeatures{LetterSpace=9}#1}}
+\newcommand{\runhead}[2]{\fancyhead[L]{\textcolor{sea}{\smallcap{DISTINCTIONS\ \ / \ \ #1}}}\fancyhead[R]{\textcolor{muted}{\smallcap{#2}}}}
+\renewcommand{\headrulewidth}{.65pt}\renewcommand{\footrulewidth}{.45pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{sea}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{line}\leaders\hrule height \footrulewidth\hfill}}
+\newcommand{\go}[2]{\href{https://github.com/distinctions-research/distinctions-core/blob/main/#1}{#2}}
+\newcommand{\research}[2]{\go{distinctions-research/#1}{#2}}
+\newcommand{\obs}[2]{\research{distinctions-lean/Distinctions/Observer/#1}{#2}}
+\newcommand{\ttl}[1]{{\fontsize{25}{29}\selectfont #1\par}}
+\newcommand{\sect}[1]{\par\vspace{4pt}{\color{sea}\sffamily\bfseries\fontsize{13}{15}\selectfont #1\par}\nopagebreak}
+\newcommand{\lead}[1]{{\color{muted}\sffamily\fontsize{11.3}{14.5}\selectfont\RaggedRight #1\par}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\raggedbottom
+\AtBeginDocument{\color{ink}}
+\setlength{\emergencystretch}{2em}
+
+\geometry{a4paper,top=0.79in,bottom=0.74in,left=0.60in,right=0.60in}
+\hypersetup{pdftitle={Relation to Existing Literature | Distinctions}}
+\runhead{THEOREM GUIDE}{PROOF GUIDE\ \ / \ \ DISTINCTIONS}
+\fancyfoot[L]{\sffamily\fontsize{8.7}{10}\selectfont\color{muted}Green links open the papers and the corresponding source in the repository.}
+\fancyfoot[R]{\smallcap{\go{proofs.tsv}{PROOF INDEX}\ \ / \ \ \go{VERIFICATION.md}{CHECKS}}}
+\newcommand{\entry}[4]{\par\noindent\begin{minipage}[t]{.265\linewidth}\RaggedRight\sffamily\fontsize{10.5}{12.2}\selectfont\textbf{#1}\\[3pt]\fontsize{9.4}{11.5}\selectfont #2\end{minipage}\hfill
+\begin{minipage}[t]{.71\linewidth}\RaggedRight\fontsize{10.25}{12.1}\selectfont #3\par\vspace{2pt}{\sffamily\fontsize{9.0}{10.6}\selectfont #4\par}\end{minipage}\par\vfill{\color{line}\hrule height .45pt}\vfill}
+\newcommand{\tagg}[1]{{\color{brown}\smallcap{#1}\hspace{5pt}}}
+\begin{document}
+\ttl{Relation to Existing Literature}
+\lead{Which questions have direct answers, and which conclusions depend on the observer’s access? Each entry links the original question or benchmark to the corresponding argument.}
+\vspace{3pt}
+{\color{sea}\hrule height 1pt}\vfill
+\entry{Quantum walks}{\href{https://arxiv.org/pdf/quant-ph/0305182\#page=13}{Gerhardt–Watrous, §4}\\\href{https://arxiv.org/pdf/2311.02843\#page=22}{Banerjee, §5.3}}
+{A point start and conjugacy-invariant continuous-time shuffle give total variation distance tending to one from uniform at every time. The same cycle test works for averages. A separate five-card example distinguishes two outgoing edges.}
+{\tagg{PARTIAL LEAN}\go{Literature/Long_Cycles.pdf}{Walk proof} · \go{Literature/LongCycles.lean}{conditional reduction} · \go{Literature/EdgeWalk.lean}{exact edge counterexample}}
+\entry{Frame theory}{\href{https://arxiv.org/pdf/2212.04444\#page=12}{Ben-Av et al.\\Conjecture 3.3}}
+{For odd $N\ge3$ real planar unit vectors, let $p_N$ end the initial range in which balanced repetitions of perpendicular axes minimize the $p$-frame potential. Then $p_N$ increases strictly to 2. The proof adds $N(2-p_N)\to1/\ln 2$.}
+{\tagg{LEAN}\research{Planar/Lean/Conjecture.lean\#L26}{Conjecture.lean, line 26} \enspace·\enspace \research{Planar/Lean/Rate.lean\#L16}{critical\_first\_order}}
+\entry{Graph algorithms}{\href{https://arxiv.org/pdf/2502.15019\#page=10}{Jørgensen, Conj. 4.15}\\\href{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7674638}{Chan, clique count}}
+{For $k>1$ a power of two, the greedy lexicode in $J(2k,k-1)$ contains half the $k$th Catalan number of words. Every pair intersects. This proves the greedy construction works. Chan already obtained the clique count.}
+{\tagg{LEAN}\go{Literature/Lexicode.lean\#L1243}{jorgensen\_4\_15} · \research{Series/12-Identification/Collective_Computation.md\#L211}{graph consequence, §§6–6.1}}
+\entry{Quantum information}{\href{https://arxiv.org/pdf/1906.01311}{Kłobus et al., §V.C}\\\href{https://arxiv.org/pdf/quant-ph/0209025}{Gregoratti–Werner}}
+{An independent $n$-qubit witness perfectly distinguishes idle from each single-site $X$ flip. At one bit of entropy deficit, every proper marginal must be maximally mixed. Losing one site cuts optimal Bell overlap from 1 to $1/2$ for a fair flag.}
+{\tagg{PARTIAL LEAN}\go{Literature/Witness.lean}{rational matrix proof} · \go{Witness/witness.tex}{entropy and recovery, Thms. 2–3}}
+\entry{Error correction}{\href{https://arxiv.org/pdf/quant-ph/9604034\#page=13}{Knill–Laflamme\\Theorem 3.2}\\\href{https://arxiv.org/pdf/quant-ph/9703032}{Nielsen–Chuang}}
+{How much does the error address buy? For four equiprobable Pauli ports on the singlet code, optimal Bell overlap is $1/2$ with no address, $(1+1/\sqrt3)/2$ with the specified pair bit, and 1 with a full address of minimum dimension four.}
+{\tagg{LEAN}\obs{RefillFidelity.lean\#L192}{RefillFidelity} \enspace·\enspace \obs{RefillReport.lean\#L62}{RefillReport} \enspace·\enspace \obs{RefillAddress.lean\#L142}{RefillAddress}}
+\entry{Many-body readout}{\href{https://arxiv.org/pdf/2002.10197}{Lugli et al.\\Fermionic parity and local discrimination}}
+{For a mixed fermionic sign, fixed disjoint blocks, even local operations and no parity reference, the optimal bias is $\mathbb E|\sum_j\epsilon_j\sqrt{p_jq_j}|$ for independent fair signs and block masses $p_j,q_j$. Joint access gives $\sqrt{(\sum p_j)(\sum q_j)}$.}
+{\tagg{WRITTEN}\go{Paper/fields.tex\#L36}{Fields, Thm. 3} \enspace·\enspace \go{Paper/fields.tex\#L204}{example, 90.99\% joint vs. at most 50.12\% separate}}
+\entry{Distributed detection}{\href{https://link.springer.com/article/10.1007/s00283-024-10358-x}{Wilson’s graph puzzle\\Cycle case, Thm. 9(5)}}
+{On a ring with $4\mid N$ seats, repeating marks $0,1,2,3$ and one vacancy, two launch neighbors can certify that all $N-1$ occupants moved from their initial seats. Report 1 for displacement 2 or 3 modulo 4. Two ones suffice even after reversals.}
+{\tagg{LEAN}\go{Renewal/LocalWitness.lean\#L52}{Receiver.sound} \enspace·\enspace adjacent slides only, silence is inconclusive}
+\entry{Index coding}{\href{https://eeyuhao.github.io/journal/DualityCodes-IT-2014.pdf\#page=9}{Yu–Neely, Cor. 2}\\\href{https://ee.usc.edu/stochastic-nets/docs/dynamic-index-coding-it.pdf\#page=11}{Neely et al., Fig. 9(b)}}
+{One owner and one requester per bit. Fractional cycles give the optimal asymptotic saving through five users, extending the four-user benchmark. At six, cycles plus relabelings of one nine-edge counterexample suffice for every capacity vector, even against nonlinear codes.}
+{\tagg{WRITTEN + CODE}\research{Series/12-Identification/Six_Reader_Networks.md}{Six Reader Networks, §§1–5} \enspace·\enspace \research{Series/12-Identification/readers8.py}{integer replay}}
+\entry{Computability}{\href{https://arxiv.org/abs/1401.2273}{Bridson–Wilton, Thm. A}\\\href{https://arxiv.org/abs/2205.11461}{Li, network coding}}
+{For a family of binary linear requests the limiting broadcast rate is a supplied integer $R$. Every block of length $n$ costs either $Rn$ or $Rn+1$ bits. Deciding whether any finite block ever attains $Rn$ is undecidable, even allowing nonlinear codes.}
+{\tagg{WRITTEN}\research{Series/08-LastBit/Distinctions_The_Last_Bit.md\#L1212}{The Last Bit, §§17–19} \enspace·\enspace unbounded input size}
+{\sffamily\fontsize{9.25}{11.35}\selectfont\color{muted}\textbf{How to read the evidence.} Lean covers the linked statements under their hypotheses. Written proofs and finite replays have separate scopes. Publication priority is open.\par}
+\end{document}

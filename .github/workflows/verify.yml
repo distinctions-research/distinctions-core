@@ -31,10 +31,12 @@ jobs:
           python3 -m pip install --only-binary=:all: numpy==2.3.5 scipy==1.17.0
           python3 -B replay.py
           python3 -B Formation/Selection/check.py --matrix
-          python3 -B Papers/WorkReplay/replay.py
-          for test in Witness/{check,renewal,controls,echo_use} Formation/{force,hot,extras,barrier,count,during}; do
-            python3 -B "$test.py"
+          # Report every independent replay failure before failing the job.
+          status=0
+          for test in Papers/WorkReplay/replay Formation/Fixed/{shuffle,check} Witness/{check,renewal,controls,echo_use} Formation/{force,hot,extras,barrier,count,during}; do
+            python3 -B "$test.py" || status=1
           done
+          exit "$status"
 
   kernel:
     name: Lean 4.19.0 and transitive axiom checks
@@ -57,6 +59,8 @@ jobs:
           lean --version | grep -F 'version 4.19.0,'
       - name: Build the root Lake project
         run: lake --wfail build
+      - name: Replay the literature results and check their axiom index
+        run: python3 -B Literature/check.py
       - name: Check Renewal in a fresh module directory
         run: python3 -B Renewal/check.py
       - name: Replay the contact supplement

@@ -16,6 +16,8 @@ A network has fixed links and one movable connection for almost every participan
 
 The [local formation supplement](Supplements/local.md) supplies the counting argument behind §3. See also [receiver size](Supplements/reader.md), [dephasing](Supplements/rapid.md), [reusable space](Supplements/Room.md), [equilibrium motion](Supplements/Order.md) and [work during formation](../Formation/README.md). References inside these notes to their original companion programs are historical. Use the commands in the [verification guide](../VERIFICATION.md) for this distribution.
 
+The [companion guide](../Sources.md) maps the citations to the numbered extracts. [The follow-up note](../Formation/Fixed/README.md) treats fixed couplings and includes the shuffled control in §7 of the paper.
+
 ## Rebuild the PDF
 
 Run the following in a separate copy of this directory with Tectonic installed. The first compilation may need to download TeX packages.

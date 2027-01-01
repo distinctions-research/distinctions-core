@@ -30,6 +30,9 @@ who why will with without would you your self
 # Everyday descriptions and terms used in the papers. Matched words carry
 # more weight than expansions. These are aids to retrieval, not claims of equivalence.
 ALIASES = {
+    "quantum shuffle": "long cycles separation thousand cards",
+    "greedy code": "lexicode jorgensen",
+    "fixed rates": "defect variance turnover",
     "missing witness": "bell last subset single hit",
     "work while": "surface forms charge comparisons",
     "self clock": "work time timing",
@@ -169,11 +172,18 @@ def proofs(root):
         with selection.open(encoding="utf-8", newline="") as f:
             for row in csv.DictReader(f, delimiter="\t"):
                 audit[row["file"]][row["declaration"]] = row["dependencies"]
-    for group in ("Renewal", "Collision", "Formation"):
+    combined = root / "proofs.tsv"
+    if combined.is_file():
+        with combined.open(encoding="utf-8", newline="") as f:
+            for row in csv.DictReader(f, delimiter="\t"):
+                if row["project"] == "Literature":
+                    audit[row["file"]][row["declaration"]] = row["dependencies"]
+    for group in ("Renewal", "Collision", "Formation", "Literature"):
         for path in sorted((root / group).rglob("*.lean")):
             if path.name in {"Replay.lean", "Footprint.lean"}:
                 continue
-            names = audit[path.name] if group != "Collision" else {}
+            key = path.relative_to(root).as_posix() if group == "Literature" else path.name
+            names = audit[key] if group != "Collision" else {}
             for full, name, line, private, snippet in declarations(path):
                 if full not in names:
                     matches = [n for n in names if n == name or n.endswith("." + name)]
@@ -213,7 +223,7 @@ def passages(path, root, kind):
 def sources(root, kind):
     if kind in (None, "guide"):
         paths = list(root.glob("*.md"))
-        for group in ("Renewal", "Collision", "Witness", "Formation", "Paper"):
+        for group in ("Renewal", "Collision", "Witness", "Formation", "Paper", "Literature"):
             paths.extend((root / group).rglob("*.md"))
         for path in sorted(paths):
             yield from passages(path, root, "guide")

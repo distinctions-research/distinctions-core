@@ -14,6 +14,8 @@ The [proof during formation](During.md) uses the [dense gas estimate](Dense.md).
 
 Page 24 studies a prepared coherent excitation with a smooth envelope. Read [the comparison](Sweep.md), [the two periods](dual.md) and [the repeated parity test](audit.md). The [uniform-source identity](../Renewal/UniformService.lean) uses a different preparation. It computes the squared error of the constant-amplitude approximation at any table. It does not establish a sustained return at fixed positive rates.
 
+For the [fixed-rate analysis](Fixed/README.md), keep one dressed excitation and check only its receipt at every extremum. The threshold depends on the distance between the initial packet and the missing contact.
+
 ## Reproduce the finite checks
 
 Use Python with assertions enabled, NumPy and SciPy. From the repository root run

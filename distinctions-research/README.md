@@ -4,11 +4,13 @@ Distinctions studies how much information a system must retain to predict the ef
 
 [Theory](THEORY.md) · [All results and open problems](maps/PROBLEMS.md) · [Theorem index](THEOREM_INDEX.md) · [Verification](Guide/Verification.md) · [Experiments](Labs/index.html) · [Books](Books/README.md) · [Citation](CITATION.cff)
 
-## Problems solved
+## Eleven results and their assumptions
 
 The eleven results below apply to the models described in each abstract. Links to Lean files identify the machine-checked statements. Links to papers include the assumptions and derivations.
 
 ### Minimum memory for exact prediction under deterministic interventions
+
+This is the classical principle of state minimization by future observations, as in Moore’s reduced machines and Myhill–Nerode equivalence. We use it as the [starting point](ATTRIBUTION.md) for the observer model.
 
 Let $F_x(w)$ be the observation obtained by applying a finite sequence of commands $w$ to state $x$. The smallest record that can report the current observation and update itself after every command has one value for each distinct response function.
 

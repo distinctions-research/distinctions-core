@@ -20,13 +20,15 @@ Take $N=8$. There are seven claims. At $k=0$ all displacements are zero. At $k=8
 
 The protected strip in XXVIII keeps the same recipients during its guarantee. In [the subsequent uniform-source construction](Paper/main.pdf) the excitation covers all black sites. At every possible matching only one mobile contact is missing on each side. The resulting norm error per unit time is $h/\sqrt N$. For even $n$, $N=n^4$, $h/\kappa=n^{-5}$, the probability of one or more wrong parity readings over $n$ cycles is bounded by $\pi^2/(9n^2)$. The joint late-time turnover and geometry test has a separate asymptotic guarantee. A frozen matching can also pass the parity checks. The parity alone cannot certify turnover.
 
-The [many-particle construction](Formation/README.md) instead lets different pairs succeed in successive trials. It uses scheduled occupation measurements and a different decreasing rate ratio. Both arguments leave open a single coherent operation at fixed positive couplings for growing ring size.
+The [many-particle construction](Formation/README.md) instead lets different pairs succeed in successive trials. It uses scheduled occupation measurements and a different decreasing rate ratio.
 
-## A test at fixed positive couplings
+## What changes at fixed positive couplings?
 
-Keep both coupling strengths fixed as the ring grows. Start with a defect wave across consecutive sources and the [dressed preparation in LXVII](Witness/Recursion_LXVII_When_the_Return_Does_the_Work.pdf#page=14), so arrivals inside the source also count. Follow the same job while one vacancy crosses the entire source. Read only the odd bank’s parity at each outward maximum and return. The combined parity of both banks stays fixed when both toggle. For a separate ensemble, measure at the end whether the original wave and operand have returned. Resolve neither the location of each arrival nor the individual direction of travel along the way. Those measurements would distinguish paths the argument needs to keep coherent.
+[The Price of a Perfect Return](Formation/Fixed/fixed.pdf) addresses a specific schedule. With the dressed uniform source or a centred sine packet occupying a fixed fraction of the ring, inspect the odd parity at every multiple of $\pi/(6h)$. The same job can pass linearly many checks and turn over every mobile partner with arbitrarily high prescribed confidence. The couplings are chosen for that confidence and then held fixed.
 
-The uniform error bound in LXVII is already inconclusive over the interval $D/\kappa$ between consecutive ideal outer checks, where $D=N-1$ and $\kappa$ is the vacancy coupling. Its transfer term is independent of the coupling ratio. The [derivation in §5](Renewal/Lean_to_Common_World_XXVIII.md) shows why varying the coupling ratio alone does not improve it. A useful calculation would keep the phases of amplitudes contributed by successive transfers and compare their sum with the sum of their norms. A cancellation that lasts through a complete handoff would address the time scale. The source of the initial excitation and the preparation of reference marks would remain separate problems.
+At any one fixed positive pair of rates there is a strict ceiling on the joint probability, even when the final test date can be chosen freely in advance. The sharp threshold in the note concerns when the probability of any failed inspection first stops tending to zero. The argument is a written proof under review. [Run the checks](Formation/Fixed/README.md).
+
+Could a different schedule or encoding achieve vanishing error on a growing chart at fixed rates? The theorem leaves that question open. It also leaves open the source of the initial preparation and of the external inspection times.
 
 ## Sources for readers following the chronology
 

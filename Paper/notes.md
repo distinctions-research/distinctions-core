@@ -37,3 +37,7 @@ The cases below exercise the claims at finite size. The limits and general argum
 
 The published receiver bounds round upward. The two percentages for the calibrated return apply to alternative experiments at different times. No corrections to the quoted values are needed.
 
+
+## Separate shuffled and fixed-rate runs
+
+The shuffled row in §7 is the mean of [16 fixed draws](../Formation/Fixed/shuffled.txt). The twelve original verdicts above are unchanged. Use `python3 -B Formation/Fixed/shuffle.py` at the repository root for the additional row. See [the fixed-rate proof and replay instructions](../Formation/Fixed/README.md) for §8's closing observation.

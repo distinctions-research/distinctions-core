@@ -3,7 +3,7 @@
 From the repository root, \code{python3 -B verify.py} checks integrity
 and location indexes. With NumPy and SciPy, \code{python3 -B replay.py}
 recomputes the finite examples and compares twelve verdicts with
-\code{Paper/reference.txt}. Use \code{--verbose} for the measured values.
+\code{Paper/reference.txt}. Use \code{-{}-verbose} for the measured values.
 The verdicts have a byte-exact reference. Floating-point checks use
 tolerances. The table below gives entry points for the separate proof
 build. Paths are relative to \code{Renewal/} and the suffix is \code{.lean}.
@@ -33,7 +33,7 @@ build. Paths are relative to \code{Renewal/} and the suffix is \code{.lean}.
 182 modules of the main project and the separate contact supplement.
 Run \code{python3 -B Renewal/check.py} for the main kernel replay
 and axiom audit. In \code{Formation/Selection}, run
-\code{python3 -B check.py --lean} for the contact proofs, including
+\code{python3 -B check.py -{}-lean} for the contact proofs, including
 \code{SelectedContacts.seven\_excludes\_duplicates}.
 The proof indexes record uses of \code{propext}, \code{Quot.sound}
 and \code{Classical.choice}. The spectral and limiting arguments
@@ -41,16 +41,15 @@ and the estimates for continuous evolution are written proofs.
 
 \subsection*{Counting a journey}
 
-We began by measuring a journey in steps along the original ring.
-Then we counted the contacts a message must cross to get from one
-to the other. In the opening example the first count was a hundred.
-The second was two.
+A hundred steps around the original ring. Two contacts across the
+new surface. Both counts describe the same journey.
 
-There is a third count. How many times did the message return to
-useful work while the paths were changing? In our construction this
-number grows without bound. So does the time allowed for each
-return. Can one coherent job keep returning through complete
-turnover when $h$ and $\kappa$ stay fixed and positive?
+A third count asks how often the message returns to work along
+the way. In Theorem 5 the count and the time per cycle both grow.
+\emph{The Price of a Perfect Return} asks what happens at fixed
+rates. For the uniform launch one can choose rates to meet any
+fixed error budget through turnover. With a test at every extremum,
+size alone cannot drive that error to zero.
 
 The connected ring, the preparation of the readers and the dates
 of inspection remain supplied. The results leave open the origin

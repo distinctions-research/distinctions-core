@@ -884,13 +884,23 @@ We could ask more. Had every movable claim found a recipient different from the 
 
 Those numbers belong to separate experiments. Checking a quantum system along the way can change what happens later. In the final experiment we asked only whether the conditions held, leaving undisclosed the position at which they held.
 
-<!-- turn -->
-
 ## The cost of asking again
 
-A small ring made it easy to see the difference between the questions. A family of larger rings made it possible to answer the hardest one. With $n^4$ cells for even $n$, prepare one excitation coherently across one colour of the ring, correlated with the records as specified in the paper. The bit changes and returns $n$ times. At every inspection from the midpoint onwards we can require both complete reassignment relative to launch and a honeycomb around the excitation. Its radius may grow provided it grows more slowly than $n$. The probability of passing the entire test tends to one.
+Take $N=n^4$ cells for even $n$. Spread one excitation coherently over the black sites, linked to the records as specified in the paper. The bit changes and returns $n$ times. At every inspection from halfway on, ask for complete reassignment since launch and a honeycomb around the excitation. Its radius may grow, provided it grows more slowly than $n$. The probability of passing every test tends to one.
 
-Each time we double $n$, the bit makes twice as many returns over the run. The wait between consecutive returns grows by a factor of thirty-two at fixed vacancy rate. We also supply the initial cyclic order and appoint the dates of inspection. Can the same job keep returning through complete turnover if both rates stay fixed and positive?
+We supplied the cyclic order and set the inspection dates. We also slowed the work. Double $n$ and the wait between returns grows thirty-twofold at the same vacancy rate. Could we keep both rates fixed?
+
+Keep one excitation. Start with the same order and a known witness bit, the parity of the odd records. Read only that bit at every fastest half-cycle. At the last reading, does every mobile claim have a different recipient from the one it had at launch?
+
+<!-- turn -->
+
+## How sure do we want to be?
+
+Ask for ninety-nine chances in a hundred of passing the *whole* test. First allow enough time for turnover, in units of $N/\kappa$, where $\kappa$ is the vacancy rate. Then choose a small positive work rate $h$. Keep both rates fixed. On large even rings we can meet our target with a number of checks proportional to $N$, spaced $\pi/(6h)$ apart.
+
+We could have asked for any confidence short of certainty. But once we fix a positive ratio $h/\kappa$, even the best choice of the last reading leaves a risk that survives as the ring grows.
+
+Where does the risk begin? Shape the excitation into a sine wave on the middle half of the ring. The free vacancy front travels a quarter-ring to reach it, at speed $2\kappa$. For the parity checks alone, the chance of any failure by time $T$ tends to zero for $\kappa T/N\le 1/8$, including equality. At any larger fixed ratio it stays bounded away from zero.
 
 Leave the reassuring answer where it is. Take away the thing we thought it proved. That was how a workshop with an empty dispatch tray and a ring with its contacts held still came to belong in the same investigation.
 
@@ -904,6 +914,6 @@ We began by wondering whether we could start with questions and let the objects 
 
 ## Evidence and further reading
 
-*What One Bit Forces*, §§2–10 and 13–23. *The Cost of Returning Ready*, §§32N–T. *What the Clock Gives Back*, §§34–35 and 38–41. Chapters 14 and 15 of the monograph separate the spectral argument, the cursor and the returning packet. The finite loss and dark-port bounds can be found under **Observer.ReturnLoss** and **Observer.DarkPort**. The corrected projection law, persistent receiver and failed convention are formalized in **Observer.Receiver**. The programs for the network proof verify finite cases. The induction and the physical interpretation require separate review.
+*What One Bit Forces*, §§2–10 and 13–23. *The Cost of Returning Ready*, §§32N–T. *What the Clock Gives Back*, §§34–35 and 38–41. See Chapters 14–15 and **Observer.ReturnLoss**, **Observer.DarkPort** and **Observer.Receiver** for the loss bounds and the corrected receiver. The network programs check finite cases. The induction and interpretation need separate review.
 
-For the last control see *Geometry, Phase, and Operational Time from Local Reversible Service*, Theorem 5 and §7. The sixteen-cell values come from the finite numerical replay. The large-ring claim uses a written joint probability bound, a prepared input, $h/\kappa=n^{-5}$ and scheduled parity readings. The dense initial populations in §6.4 answer a different question.
+*Geometry, Phase, and Operational Time from Local Reversible Service*, Theorem 5 and §7, gives the sixteen-cell replay and the growing chart at $h/\kappa=n^{-5}$. *The Price of a Perfect Return*, Theorem 1 and §§6–10, is a written argument under review. The ceiling covers the uniform and sine waves launched at table zero. A separate final test can require a chart of any fixed radius.

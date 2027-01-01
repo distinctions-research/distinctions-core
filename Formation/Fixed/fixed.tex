@@ -1,0 +1,636 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,graphicx,xcolor,mathpazo,microtype}
+\usepackage[margin=.98in,headheight=15pt,headsep=18pt,footskip=27pt]{geometry}
+\usepackage{fancyhdr,tikz,array}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,
+pdftitle={The Price of a Perfect Return},
+pdfauthor={Distinctions research draft}]{hyperref}
+\definecolor{ink}{HTML}{132B45}
+\definecolor{sea}{HTML}{006763}
+\definecolor{warm}{HTML}{A54826}
+\definecolor{hair}{HTML}{ABBFC4}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{sea} DISTINCTIONS \quad / \quad RESEARCH NOTE}
+\fancyhead[R]{\sffamily\footnotesize\color{ink} The price of a perfect return}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink} 1 January 2027 \quad / \quad Written proof under review}
+\fancyfoot[R]{\sffamily\footnotesize\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\pagestyle{fancy}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newcommand{\mhead}[1]{{\small\bfseries\sffamily\color{sea}#1}}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{2em}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{1.6pt plus .35pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\raggedbottom
+\begin{document}
+\newcommand{\lab}[1]{{\sffamily\bfseries\color{sea}#1}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\e}{\mathrm e}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dt}{\,dt}
+\newcommand{\ve}{\varepsilon}
+\newcommand{\page}[1]{\clearpage\section{#1}}
+\noindent{\LARGE\bfseries\color{ink}The Price of a Perfect Return\par}
+\smallskip
+\noindent{\large Fixed couplings, complete turnover and a test at every extremum\par}
+\medskip
+\noindent A vacancy can change every partner on a ring. During the journey a single
+excitation is asked to flip a stored bit, leave a receipt, and restore both.
+How often can we check that it is still doing its job?
+
+One can choose a positive work rate, keep it fixed as the ring grows,
+and pass an unbounded number of checks with any prescribed confidence.
+But once the rate has been chosen, making the ring larger cannot drive
+that confidence all the way to one through complete turnover.
+
+\section{The two limits}
+Use the registered single-charge model of \emph{Geometry, Phase, and Operational Time},
+\S6. Measure time in units of $1/\kappa$. Set $\lambda=h/\kappa>0$ and
+$\tau=\pi/(6\lambda)$. Start at table zero on an even ring of $N$ cells, with
+the dressed uniform black wave or the central sine packet specified in \S2.
+Test only the odd parity at \emph{every} $j\tau$, expecting it to alternate.
+Write $S_N(m)$ for the probability all $m$ checks pass. Write $J_N(m)$ for
+the probability they pass \emph{and} every mobile claimant has changed
+recipient relative to launch at the last date. Both depend on $\lambda$.
+
+\begin{theorem}[Fixed confidence and a strict ceiling]\label{th:main}
+For fixed $g>0$ take $m=2\lfloor gN/(2\tau)\rfloor$. Then
+\begin{align}
+ \lim_{\lambda\downarrow0}\limsup_{N\to\infty}
+  \big(1-S_N(m)+|J_N(m)-p(g)|\big)&=0, \label{eq:positive}\\
+ p(g)&=\begin{cases}0,&2g\le1,\\
+ 1-\frac2\pi\arcsin(1/(2g)),&2g>1.\end{cases}\nonumber
+\end{align}
+For each \emph{fixed} $\lambda>0$, however,
+\begin{equation}
+ \limsup_{N\to\infty}\sup_{m\ge1}J_N(m)<1. \label{eq:negative}
+\end{equation}
+More precisely let $m\tau/N\to g\in[0,\infty]$. Put $g_*=0$ for the uniform wave
+and $g_*=(1-\omega)/4$ for a sine packet occupying a limiting fraction $\omega$
+of the ring. At fixed $\lambda$,
+\[
+ g\le g_* \ \Longrightarrow\ S_N(m)\to1,\qquad
+ g>g_* \ \Longrightarrow\ \limsup_N S_N(m)<1.
+\]
+\end{theorem}
+\noindent Choose $g$ first and then $\lambda$ for a desired error budget. Both are
+constants thereafter. There are $3\lambda gN/\pi+O(1)$ complete cycles.
+One may also require return of the wave in the undressed coordinates
+and a chart of any \emph{fixed} radius at the final occupied site with arbitrarily
+high confidence, using the separate tests in \S7.
+
+The ceiling already arises in a short prefix. It rules out vanishing
+error for these preparations and audits even on a longer clock. It leaves
+room for different encodings, slower tests or skipped inspections.
+
+\page{A flip with no time to spare}
+The black and white sites of cell $x\in\Z/N\Z$ are $B_x,W_x$. Write $D$ for
+nearest-neighbour adjacency on the $N(N-1)$ successive tables and $k$
+for a signed table index. At table $k$ the black row $x$ has permanent
+neighbours $x,x+1$ on white. For $1\le x<N$ it also has a mobile neighbour
+\[
+ x+\left\lfloor (k+x-1)/(N-1)\right\rfloor\pmod N .
+\]
+This is the quotient and remainder formula of the main paper. The missing
+white mobile endpoint is $-k\bmod N$. With incidence $C$ counting repeated
+edges separately, the undressed generator is
+\[
+ H=D+\lambda A,\qquad
+ A=\bigoplus_k\begin{pmatrix}0&\ii C_k\\-\ii C_k^*&0\end{pmatrix}.
+\]
+The physical dressing flips the incident records. On one charge, the two
+logical parities both differ from their old values precisely on white.
+With a known old receipt, the physical audit thus becomes a colour projection.
+It leaves the old word untouched in these coordinates, including any reference.
+The black amplitude at launch is $N^{-1/2}$, or the zero extension of
+$\sqrt{2/(w+1)}\sin(\pi j/(w+1))$ on $w$ consecutive cells centred opposite
+zero, $1\le j\le w$, with $w/N\to\omega\in(0,1/2]$.
+
+\paragraph{The missing incidence is visible in a quadratic form.}
+For any of the contact operators below let $d_i$ be the vertex degree.
+Summing row variances gives, with pairs of input ports counted once,
+\begin{align}
+ Q(u)&=9\norm{u}^2-\norm{Au}^2 \nonumber\\
+ &=3\sum_i(3-d_i)|u_i|^2+\sum_j(3-d_j)\sum_{i\sim j}|u_i|^2
+ +\sum_j\sum_{\{i,i'\}\sim j}|u_i-u_{i'}|^2 . \label{eq:q}
+\end{align}
+Indeed $d\sum |a_i|^2-|\sum a_i|^2=\sum_{i<i'}|a_i-a_{i'}|^2$.
+The permanent pairs control $\norm{\nabla u}^2$, the sum of squared
+nearest-cell differences on both colours. At a white hole the first term
+controls white mass and the second controls the black neighbour at the same
+cell. Telescoping therefore controls the total mass in any fixed neighbourhood
+of a hole by a constant times $Q(u)$.
+
+\paragraph{The audit.}
+Keep the unnormalised branch $z$ passing all preceding tests. The norm
+discarded at test $j$ is $d'_j$, so $E=\sum_j(d'_j)^2$ is the total lost
+squared norm. Work on $[0,T]$ with $T=m\tau$ and initial norm at most one.
+For a diagonal multiplier $F$ of modulus at most one, $C^1$ on each closed interval with one-sided values, put
+$M=\int\norm{Fz}^2\dt$, $G=\int Q(Fz)\dt$ and
+$R=\ii\dot F+[F,D]+\lambda[F,A]$. Then
+\begin{equation}
+ G\le18\sqrt{\tau E M}+\frac{6}{\lambda}\sqrt M\,\norm{Rz}_{L^2_t}
+                 +\frac1{\lambda^2}\norm{Rz}_{L^2_t}^2. \label{eq:wir}
+\end{equation}
+
+\page{Following the moving vacancy}
+\paragraph{Proof of \eqref{eq:wir}.}
+Reset the local time $\sigma$ at the start of each interval. The vector
+$y=\e^{\ii\sigma D}Fz$ satisfies $\ii y'=\e^{\ii\sigma D}(\lambda AFz+Rz)$.
+Its target colour is zero at the left endpoint. Subtract from the other colour
+its constant right endpoint value, of norm at most $d'_j$. Each component now
+vanishes at one end. Even reflection at the other end and the Dirichlet
+inequality on $[0,2\tau]$ give
+\[
+ \int_j\norm{y'}^2\dt\ \ge\
+ \underbrace{\left(\frac{\pi}{2\tau}\right)^2}_{9\lambda^2}
+ \left(\int_j\norm{y}^2\dt-2\sqrt\tau\,d'_j
+       \left(\int_j\norm{y}^2\dt\right)^{1/2}\right).
+\]
+Sum and expand the derivative norm using $\norm{A}\le3$.
+The two $9\lambda^2 M$ terms cancel exactly, giving \eqref{eq:wir}.
+The multiplier may reset at each test. In particular
+\begin{equation}
+ \int_0^T Q(z)\dt\le18\sqrt{\tau T E}. \label{eq:global}
+\end{equation}
+This cancellation is the reason the spacing between checks matters.
+A slower test would leave a term proportional to the full duration.
+
+\paragraph{The line model.}
+For now take $T\le g_0 N$ with $g_0$ fixed. Lift $k$ to the integers.
+Outside $|k|\le K=\lceil 12(g_0+1)N\rceil$ one may change the diagonal work
+blocks at exponentially small cost. In the interaction picture of the work
+term at least $K$ table hops are needed to leave the common region. The two
+norm tails total at most $2\sum_{\ell\ge K}(2T)^\ell/\ell!$.
+The inserted projections preserve $k$, and the ordered volumes over all
+distributions of the hops still sum to $T^\ell/\ell!$. This works also for
+the isometry retaining every first failure in a separate, stopped branch.
+The period boundary is farther away for large $N$.
+
+Lift $x$ as well, put $r=k+x$ and $b=\lceil40(g_0+2)\rceil$, and set
+\begin{equation}
+ s(r)=\operatorname{clip}_{[-b,b]}\left\lfloor\frac{r-1}{N-1}\right\rfloor,
+ \qquad c_B(r)=\frac{1+s(r)}3,\qquad c_W(r)=0 . \label{eq:bary}
+\end{equation}
+Give every black site the three offsets $0,1,s(r)$. This agrees with
+the physical ring in its interior. At fixed $k$ the mobile map in $r$ is
+strictly increasing. Its only missing white sites are $a_j=jN$, $-b<j\le b$,
+because the offset increases between $j(N-1)$ and $j(N-1)+1$. We call
+these jumps seams. Every seam is within $b+1$ cells of its hole.
+In particular the holes at $0,N$ are always present.
+
+\page{Why the lift is legitimate}
+One cannot just discard the original site $B_0$. For arbitrary fixed rates,
+a bound on the fastest possible work hop would allow a traversal of the whole
+ring. Instead we use what the audit has already told us.
+
+Let $\chi$ be a smooth real cutoff supported in $(0,1)$, $0\le\chi\le1$.
+Multiply a ring state in colour $C$ by $\chi((x+c_C(r))/N)$ for
+$0\le x<N$ and extend by zero. Write $J$ for this map from the lifted
+table with cyclic cells to the model with both labels on the line.
+On the evolved ring branch,
+\begin{equation}
+ \norm{(H_{\rm line}J-JH_{\rm ring})z}
+ \le C\big(N^{-1}\sqrt{Q(z)}+N^{-2}\big)+O(\e^{-cN}).
+ \label{eq:cut}
+\end{equation}
+Here constants may depend on $\chi,g_0,\lambda$. For $|k|\le K$ the cutoff
+vanishes near the cell boundary. In a black row the differences of
+arguments to first order are proportional to
+$-c_B,1-c_B,s-c_B$, whose sum is zero. In a white row where the offset
+is constant they have the opposite signs. Subtract the common amplitude
+at the row's cell on the input colour. The remainders cost boundedly many
+nearest-cell differences, controlled in norm by $\sqrt{Q(z)}$.
+Taylor remainders are $O(N^{-2})$ in operator norm by bounded row and
+column counts. For a row within $O_b(1)$ of a seam, the crude $O(1/N)$
+bound multiplies amplitudes within bounded distance of the actual
+vacancy $-k\bmod N$. Equation \eqref{eq:q} controls both colours there.
+Table hops change $c_B$ only near a seam and the same estimate applies
+at their neighbouring table. The table tail gives the last term.
+
+By \eqref{eq:global}, the integral of \eqref{eq:cut} is $O(N^{-1/4})$.
+The cutoff commutes with the colour tests. Duhamel comparison between
+successive tests therefore gives $o(1)$ norm error, at fixed $\lambda$,
+between $Jz$ and the line solution from $Jz(0)$. This holds in the direct
+sum of the live and all stopped branches by applying $J$ to each branch
+when it stops. In particular, vanishing ring loss implies vanishing loss
+for any such interior launch on the line.
+
+\paragraph{Conserved momentum.}
+Use $(k,r)$ as coordinates and Fourier transform in $k$ at fixed $r$, with
+kernel $\e^{-\ii pk}$. The work term now depends only on $r$. In each
+momentum sector
+\[
+ D_p u(r)=\e^{-\ii p}u(r-1)+\e^{\ii p}u(r+1),
+ \qquad v_p=-2\sin p.
+\]
+The initial packet is the same in every sector since $k=0$.
+Losses average with measure $dp/(2\pi)$. Neither lifting nor the change of
+coordinates is a change to the physical generator.
+
+\page{How long can the surviving wave sit at a hole?}
+Fix a momentum with $|v_p|\ge\delta>0$ and an initial sector norm at most
+one. Constants below are uniform on this set. We prove that for every
+white hole $a$ on the line,
+\begin{equation}
+ \int_0^T |z_W(t,a)|^2\dt \ \le\ C_{b,\delta}/\lambda
+ \qquad(0<\lambda\le1).                                      \label{eq:dwell}
+\end{equation}
+For larger fixed $\lambda$ a finite constant depending on $\lambda$ suffices.
+More importantly, if the sector loss $E$ tends to zero at fixed $\lambda$,
+the integrated mass on \emph{both} colours in any fixed neighbourhood of
+$a$ must tend to zero.
+
+For $L$ large compared with $b$ set $a_L(x)=(1+((x-a)/L)^2)^{-1/2}$.
+In \eqref{eq:wir} take $F=a_L(r)$, the same on both colours. Bounded
+shifts have comparable weights. Since $|a_L'|\le a_L/L$, finite row and
+column counts give $\norm{Rz}\le C_b(1+\lambda)\norm{Fz}/L$. Put
+$u=\max(1,\lambda^{-1})$. For $L\ge u$,
+\begin{equation}
+ G\le C_b\big(\sqrt{uME}+uM/L\big).                          \label{eq:rough}
+\end{equation}
+
+\paragraph{Measuring passage.}
+Take a bounded primitive $B$ of $a_L^2$ on the real line, so
+$\norm{B}_\infty\le\pi L$. Evaluate it at $r+c_C(r)$ in colour $C$.
+We claim
+\begin{equation}
+ |v_p| M \ \le\ C L+C_b(1+\lambda)
+          \left(\sqrt{MG}+M/L+G\right).                    \label{eq:pass}
+\end{equation}
+Indeed the total boundary and projection terms in the integrated
+derivative of its expectation cost at most $3\pi L$. Off a fixed
+neighbourhood of the seams, expand each multiplier difference along a
+hop of length at most $b+1$. The first term uses $a_L(r)^2$ times the
+corrected displacement. The remainder is $O_b(a_L(r)^2/L)$.
+On amplitudes constant separately on each colour, the work terms of
+$\ii[H_p,B]$ cancel by \eqref{eq:bary}, and the table term is
+$\ii(\e^{\ii p}-\e^{-\ii p})a_L^2=v_p a_L^2$.
+For general amplitudes subtract those local constants. The cost after
+integration is $O_b((1+\lambda)(\sqrt{MG}+M/L))$, by telescoping and
+\[
+ a_L(r)|\nabla z(r)|\le |\nabla(Fz)(r)|
+                           +C L^{-1}a_L(r+1)|z(r+1)|.
+\]
+At the exceptional rows all terms cost at most $C_b(1+\lambda)$ times
+the weighted local mass, hence $C_b(1+\lambda)G$ by \eqref{eq:q}.
+This proves \eqref{eq:pass}.
+
+\paragraph{First consequence.}
+Young's inequality in \eqref{eq:pass} gives $M\le C_{b,\delta,\lambda}(L+G)$
+for large $L$, with the constant uniform for $\lambda\le1$.
+Use \eqref{eq:rough}, absorb the $uM/L$ term by taking $L\ge C_{b,\delta}u$
+for $\lambda\le1$ (or sufficiently large at the given $\lambda$), and
+use $\sqrt{uM}\le \eta M+u/(4\eta)$ with small $\eta$. We obtain
+$M\le C_{b,\delta,\lambda}L$. Taking $L=C_{b,\delta}/\lambda$ proves
+\eqref{eq:dwell} since $a_L(a)=1$.
+
+\page{A fixed error budget for every inspection}
+First choose a smooth real launch amplitude $q(x/N)/\sqrt N$ supported
+strictly inside the cell interval, normalised to unit norm. The omitted
+normalisation factor tends to one for $\int_0^1|q|^2=1$.
+On the line compare the successful branch with the unit vector
+\[
+ y(t)=\e^{-\ii t D}|0\rangle\ \otimes\
+ \left(\cos(3\lambda t)q_{N,B}-\sin(3\lambda t)q_{N,W}\right).
+\]
+At each audit this vector has the required colour. Thus the overlap
+$\langle y,z\rangle$ has \emph{no jumps}. Its derivative between checks
+pairs the residual of $y$ against $z$.
+
+At every $k$ the offsets on the line are bounded by $b$. Replacing
+each of the three neighbour amplitudes by the amplitude at the row's
+own cell costs $O_{q,b}(\lambda/N)$ in total norm by the first derivative
+bound. The only other error is a missing term in each white hole.
+The latter vector is supported on $r=jN$, and its norm in the full
+space is at most $C_{q,b}\lambda/\sqrt N$. Both estimates follow by
+summing first over cells, then over tables with the squared free
+amplitudes as weights.
+
+Project both vectors onto the momentum set $|v_p|\ge\delta$. This
+commutes with the line dynamics and the tests, and preserves the
+hole support. Use Cauchy--Schwarz in time and \eqref{eq:dwell} summed
+over the finitely many holes. The absolute change in this restricted
+overlap, on any prefix, is at most
+\[
+ C_{q,b}\lambda T/N+
+ C_{q,b,\delta}\lambda\sqrt{T/(\lambda N)}
+ \ \le\ C_{q,b,\delta,g_0}(\lambda+\sqrt\lambda).
+\]
+The exact branch's omitted initial squared norm is $O(\delta)$ because the launch is
+at table zero. At the final audit the squared distance to $y$ plus
+the loss equals $2-2\operatorname{Re}\langle y,z\rangle$.
+Dropping the omitted part of the exact branch $z$ in the overlap costs $O(\sqrt\delta)$
+by contraction. Hence the distance and the loss vanish in the successive
+limits $N\to\infty$, $\lambda\downarrow0$, $\delta\downarrow0$,
+using upper limits where necessary.
+
+\paragraph{Back to the ring.}
+Take $\chi=1$ on a neighbourhood of the support of $q$.
+Then $J^*y$ is the physical comparison in the undressed coordinates
+on the lifted table. Equation \eqref{eq:cut} transfers the overlap back,
+so the same distance and loss conclusion holds there. Smooth compactly
+supported profiles approximate both launches in norm. The exact audit
+is isometric with the stopped branches included, and the free comparison
+is isometric as well. Taking this approximation error to zero proves the
+assertion for the prescribed launches.
+
+\page{What returns, and what changes}
+\paragraph{The endpoint.}
+At even $m$ the comparison is the initial black packet up to the known
+sign $(-1)^{m/2}$ and the independent free table wave.
+Consequently the estimate in \S6 controls the probability of every
+audit together with a final coherent test for return of the packet.
+In physical coordinates that projector must be conjugated by the
+record dressing. It commutes with the final turnover test.
+
+The free walk has Fourier amplitude $\e^{-2\ii T\cos p}$. Shifting
+momentum by $\xi/T$ in the characteristic function of $k/T$ gives the
+limit law $-2\sin P$, with $P$ uniform on a full turn, by dominated
+convergence. The hop tail makes the same calculation valid on the cycle
+for $T=O(N)$. On this scale and on the explored tables, complete turnover
+is exactly $|k|\ge N-1$. For instance at $k=-(N-1)$ every offset is $-1$,
+whereas one step closer to zero a claimant still has its original
+recipient. The limiting law has no atoms, so $T/N\to g>0$ gives precisely
+$p(g)$ in \eqref{eq:positive}. Convergence in vector norm controls all
+these probabilities. This proves \eqref{eq:positive}.
+
+\paragraph{The geometry.}
+In a separate endpoint experiment ask for a radius-$R$ honeycomb chart
+at the occupied site and turnover, leaving all successful locations
+coherent. The free probability of a slope $|\lfloor k/(N-1)\rfloor|<2R+4$
+is $O((R+1)/g)$ in the size limit for $g$ large. With bounded slope and
+$R$ fixed the discarded neighbourhoods of the two seams contain only
+$O_{g,R}(1)$ roots. Each root has probability $O(1/N)$ in the free packet.
+On the remaining roots the map $(u,v)\mapsto x+u+sv$ with the local
+offset $s$ is injective in the radius-$R$ box by the construction in the
+main paper, \S3. Thus choosing $g$ first and $\lambda$ second gives any
+prescribed confidence for this test as well. A coherent packet projection
+and a position-dependent chart projection need not commute. We make
+no simultaneous readout assumption.
+
+\paragraph{Where the geometry enters.}
+The uniform mode of a full permutation depends only on the row and
+column sums. With one missing edge on each side these sums still
+give the residual in the main paper. The stronger conclusion here uses
+\emph{where} the missing white term goes, the bounded offsets on the
+linear clock and their changes across the seams. No part of this
+argument proves that a honeycomb is necessary for the parity job.
+For $g=2$, the free turnover benchmark is $1-(2/\pi)\arcsin(1/4)$,
+about $83.91\%$. This is a benchmark in the specified limit, not a
+universal bound on interacting systems.
+
+\page{What a perfect sequence would forbid}
+Fix any $\lambda>0$ and work in a sector $|v_p|\ge\delta$.
+In \S5 we bounded the time spent near a hole. We now show that if the
+total loss tends to zero, the integrated mass there must vanish.
+The extra power of $L$ needed for this step comes from moving the
+weight during each half-cycle.
+
+At a chosen hole $a$ set
+\[
+ F_C(\sigma,r)=a_L\big(r+c_C(r)-v_p\sigma\big),\qquad 0\le\sigma\le\tau,
+\]
+reset at each inspection. Use $M,G$ for this new multiplier.
+For $L$ sufficiently large at the fixed rates, its values are uniformly
+comparable to $a_L(r)$, so $M\le C_{b,\delta,\lambda}L$.
+The crucial improvement is
+\begin{equation}
+ \norm{Rz}_{L^2_t}\le C_{b,\lambda}
+       \left(L^{-1}\sqrt G+L^{-2}\sqrt M\right).           \label{eq:improve}
+\end{equation}
+Indeed $\norm{Rz}=\norm{(\partial_\sigma F+\ii[H_p,F])z}$.
+On rows away from seams, Taylor expansion through first order gives
+the table term $v_p a_L'$ on a constant input, cancelled by the time
+derivative. The work term on constant inputs vanishes to first order
+by the three offsets in \eqref{eq:bary}. Here constants may differ
+between colours. Since $|a_L^{(j)}|\le C_j a_L/L^j$ for $j=1,2$,
+the remainders in norm are bounded by $C L^{-2}\norm{Fz}$.
+The first-order terms on differences cost at most
+$C L^{-1}\norm{\nabla(Fz)}+C L^{-2}\norm{Fz}$. On exceptional rows all
+differences of multiplier values and its time derivative cost $O(F/L)$.
+Equation \eqref{eq:q} bounds their squared contribution by $C G/L^2$
+after integration. This proves \eqref{eq:improve}, including at holes
+other than $a$.
+
+Inserting \eqref{eq:improve} in \eqref{eq:wir} and absorbing
+$C\sqrt{MG}/L$ by Young's inequality and $C G/L^2$ by large $L$ gives
+\begin{equation}
+ G\le C_{b,\lambda,\delta}
+       \left(\sqrt{ME}+M/L^2\right)
+ \le C_{b,\lambda,\delta}\left(\sqrt{LE}+1/L\right).
+ \label{eq:vanish}
+\end{equation}
+For fixed large $L$, the multiplier is bounded below near $a$.
+First let the losses tend to zero and then let $L$ grow.
+The integrated mass in every fixed neighbourhood of $a$ vanishes by
+\eqref{eq:q}. In particular the probability current through a cut there
+vanishes in integrated absolute value. Each crossing matrix element
+is bounded, has bounded range, and $2|xy|\le |x|^2+|y|^2$.
+
+\page{The instant the vacancy can reach the packet}
+Suppose $E_N=1-S_N(m)\to0$ on a subsequence at fixed $\lambda$ and
+$m\tau/N\to g<\infty$. Write $f$ for the limiting spatial profile, so the
+step functions $\sqrt N u_{\lfloor Nx\rfloor}$ of the initial amplitudes
+converge to $f$ in $L^2(0,1)$. Write $d$ for the essential distance of
+the support to $\{0,1\}$. Thus $d=0$ or $d=(1-\omega)/2$.
+
+Use the line launch $Jz(0)$ of \S4. Its lost squared norm is $o(1)$.
+Denote the sector losses by $E_p$. With $|v_p|\ge\delta$, apply
+\eqref{eq:vanish} at $0,N$. The integrated flux bounds averaged over
+these sectors vanish, since $\int\sqrt{E_p}\,dp/(2\pi)=o(1)$.
+The line launch is inside $[0,N]$ and the tests can only remove mass
+from its exterior. The remaining sectors have measure $O(\delta)$.
+Letting $\delta\downarrow0$ proves that the final surviving mass outside
+$[0,N]$ must tend to zero.
+
+\paragraph{But the interior has a velocity.}
+Choose a nonnegative smooth function $\phi$ compactly supported outside
+$[0,1]$. Use the time-dependent observable
+\[
+ B_{p,C}(t,r)=\phi\big((r+c_C(r)+v_p(T-t))/N\big).
+\]
+The same first-order cancellation as in \eqref{eq:improve}, now with
+bounded absolute derivatives, gives
+\[
+ \norm{(\partial_t B_p+\ii[H_p,B_p])z_p}
+ \le C_{\phi,b,\lambda}\left(N^{-1}\sqrt{Q(z_p)}+N^{-2}\right).
+\]
+Integrating costs $O(N^{-1/4})$ by \eqref{eq:global} and $E_p\le1$.
+All jumps together cost at most $\norm{\phi}_\infty E_p$. The averaged
+final expectation tends to zero by the exterior bound. Thus the initial
+expectation must satisfy
+\[
+ 0=\int_0^1 |\chi(x) f(x)|^2
+       \int_{-\pi}^{\pi}\phi(x-2g\sin p)\,\frac{dp}{2\pi}\,dx .
+\]
+If $2g>d$ we can choose $\chi$ inside the occupied region and $\phi$
+beyond the nearer end so this integral is positive. A set of momenta
+of positive measure transports positive initial mass past that end.
+This contradiction excludes every vanishing-loss subsequence.
+For $g=\infty$ take a prefix with a finite limiting ratio greater than
+$d/2$. Later tests cannot recover a failed branch.
+
+The two requirements conflict at a specific place. Perfect checks
+would make passage through the missing contact impossible.
+The same checks would make the packet travel straight through it.
+
+\begin{center}
+\includegraphics[width=.82\linewidth]{Threshold.png}
+\end{center}
+\page{Before contact and after a complete circuit}
+\paragraph{The sharp boundary.}
+Suppose $2g\le d$. Approximate $f$ in $L^2$ by smooth $q$ supported
+strictly inside $(2g,1-2g)$. Even at equality the omitted endpoints have
+measure zero. Choose $\ve>0$ so the support has distance at least
+$2g+2\ve$ from both ends. On the lifted table with cyclic cells let
+$\psi(t)=\e^{-\ii tD}|0\rangle$, $v(t)=(\cos(3\lambda t),-\sin(3\lambda t))$,
+and use the comparison
+\[
+ y_{k,x,C}(t)=\psi_k(t)v_C(t)\,q((x+\beta_C)/N)/\sqrt N,
+ \qquad \beta_B=1/3,\quad\beta_W=0.
+\]
+On $|k|\le(2g+\ve)N$ the mobile offset is zero throughout the support
+and the rows touching it. On each black row the three corrected
+differences are $-1/3,-1/3,2/3$, and they reverse on white. Taylor's
+formula gives a residual $O_{q,\lambda}(N^{-2})$ in norm. The free
+Fourier integral shifted by imaginary part $\pm\theta$ gives
+$|\psi_k(t)|\le\exp(-\theta|k|+2t\sinh\theta)$. A small fixed $\theta>0$
+makes the other rows exponentially negligible through $T$.
+The comparison passes all checks. Its integrated residual tends to zero,
+so by isometric comparison $\limsup\sqrt{E_N}\le\norm{f-q}_2$.
+Letting $q$ approach $f$ proves the boundary case and the whole
+vanishing-loss range.
+
+\paragraph{Any final date.}
+For $T\ge N/3$, survival already has a strict ceiling at the prefix
+$\tau\lfloor N/(3\tau)\rfloor$ since $d/2\le1/4$. For $T<N/3$,
+conjugate the lifted dynamics by the weight $\e^{\theta k}$. Only the
+table shifts change. The Hermitian part of the weighted time generator
+has norm at most $2\sinh\theta$, and the tests are still contractions.
+The same estimate holds with $-\theta$. It follows that
+\[
+ \norm{\mathbf1_{\{|k|\ge N-1\}}z(T)}
+ \le \sqrt 2\,\exp(-\theta(N-1)+2T\sinh\theta).
+\]
+One can first make this estimate on a finite open interval and then take
+the line limit by the hop expansion. For small fixed $\theta>0$ the right
+side decays exponentially. Complete turnover requires $|k|\ge N-1$,
+and lifting errors are exponential too. These two time ranges prove
+\eqref{eq:negative} uniformly over every integer $m\ge1$.
+\hfill\rule{.6em}{.6em}
+
+\paragraph{What the ceiling leaves open.}
+The proof does not give the limiting loss at $\lambda=1/4$ or $1/8$,
+or even assert convergence at those ratios. It does not settle whether
+a coherent operation at a different frequency, or a different readout,
+can achieve vanishing error on a growing chart at fixed couplings.
+
+\page{What if nobody checks along the way?}
+The argument above uses the measurements. A different comparison
+answers the reviewer's original question about (S5) of
+\texttt{Formation/Sweep.md}. Fix a finite $g_0$ and let $T\le g_0 N$.
+For the \emph{uninterrupted} one-charge evolution from either launch,
+\[
+ \lim_{\lambda\downarrow0}\limsup_{N\to\infty}
+ \sup_{0\le t\le T}\norm{z_{\rm closed}(t)-y(t)}=0 ,
+\]
+where $y$ is the free table wave times the original rotating envelope
+as in \S6. The supremum describes a choice of one observation date.
+
+\paragraph{Keeping the order of limits.}
+Use a smooth interior packet $q$ as before and freeze the work blocks
+on the lifted table outside $|k|\le K$. Keep the cell label cyclic.
+Choose a fixed $0<\delta<1$ and
+$\Pi=\mathbf1_{[-2+\delta,2-\delta]}(H)$.
+Let $R_a$ select $k+x=a\bmod N$ and let $M_*$ be the supremum of
+$\int_0^T(\norm{R_a u(t)}^2+\norm{R_{a+1}u(t)}^2)\dt$ over $a$ and
+unit initial vectors in the spectral band. The estimate used to obtain (S1) in \texttt{Sweep.md}, \S2, reads
+\[
+ \delta M_*\le4+8g_0+C\lambda b(M_*+g_0).
+\]
+It uses only the finite range on the frozen line and the support of
+each changed edge. More explicitly, the periodic sawtooth with
+difference $\mathbf1_a-1/N$ paired symmetrically with the table velocity
+gives the two positive masses in (S2). The cross term containing $H$
+costs at most $(2-\delta)M_*$ by the spectral cutoff. The work terms
+are supported within $b+1$ cells of a cut or a changed endpoint,
+apart from the sawtooth slope $1/N$. The absolute row and column
+sums are $O(\lambda)$, giving the displayed inequality.
+Thus $M_*=O_{\delta,g_0}(1)$ for all sufficiently small fixed $\lambda$.
+
+In the overlap with $\e^{-\ii tH}\Pi z(0)$, the distributed error costs
+$O_q(\lambda b g_0)$. The one exceptional white term is in $R_0$ and
+costs $O_q(\lambda\sqrt{g_0 M_*})$ by Cauchy--Schwarz, up to the free
+table tail. The black defect lies outside the support. For the discarded
+spectral weight use a continuous majorant equal to one for
+$|E|\ge 2-\delta$ and zero for $|E|\le 2-2\delta$.
+Since $\norm{H-D}\le3\lambda$, polynomial approximation on a common
+compact interval compares its expectations uniformly in $N$ as
+$\lambda\downarrow0$. The free law $2\cos P$ gives $O(\sqrt\delta)$
+weight. Let $\delta$ tend to zero last, and approximate the original
+profile in norm. This proves the assertion. A small unobserved error
+alone cannot be summed over linearly many tests.
+
+\page{Three checks on the interpretation}
+\paragraph{A mobile job.}
+Here $m$ is twice the number of full cycles fitting before $2N$.
+The uniform black launch is tested at every extremum. Each joint
+probability includes all failed branches in its denominator.
+\begin{center}
+\begin{tabular}{r r rr rr}
+\toprule
+ & & \multicolumn{2}{c}{$\lambda=1/4$} &\multicolumn{2}{c}{$\lambda=1/8$}\\
+$N$ & Cycles at $1/4,1/8$ & All checks & Also turnover & All checks & Also turnover\\
+\midrule
+64&30, 15 &.941826&.789218&.978844&.821770\\
+128&61, 30&.943935&.792296&.980736&.821120\\
+256&122, 61&.945653&.792116&.981538&.823793\\
+512&244, 122&.946690&.792404&.982056&.823693\\
+\bottomrule
+\end{tabular}
+\end{center}
+The independent propagation in \texttt{scan.cpp} uses a real change of phase,
+a bounded table interval and Chebyshev polynomials. At $N=16$ it reproduces
+the main paper's parity and joint probabilities to ten decimals.
+At $N=64,\lambda=1/4$ the full cycle and the cut agree to the digits shown.
+
+\paragraph{A wave that starts away from the vacancy.}
+Take $\omega=1/2$ and $\lambda=\pi/6$, so that $\tau=1$.
+The entries are the probabilities of \emph{at least one wrong reading}.
+The predicted boundary $g_*=1/8$ is the middle column of data.
+\begin{center}
+\begin{tabular}{r rrr}
+\toprule
+ $N$ & $T/N=1/16$ & $T/N=1/8$ & $T/N=1/4$\\
+\midrule
+64&$1.25\times10^{-4}$&$2.11\times10^{-4}$&$8.36\times10^{-3}$\\
+256&$5.10\times10^{-6}$&$8.45\times10^{-6}$&$7.54\times10^{-3}$\\
+1024&$2.08\times10^{-7}$&$3.46\times10^{-7}$&$7.49\times10^{-3}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\paragraph{What the parity cannot tell us.}
+Keep the main paper's 16-cell test, including table adjacency. Independently
+shuffle destinations among the active claimants at each table, holding
+the resulting operator fixed for the entire run. Four parity checks
+pass with mean probability $0.984913$ over 16 specified seeds, versus
+$0.985014$ on the ordered ring. These controls preserve the missing
+row and column, while a step between tables may now change many bonds.
+They are deliberately nonlocal. Their purpose is to test inference from
+the readings, not to propose another local implementation.
+
+\medskip
+\noindent\lab{Provenance.} The question and model come from Matthew Houston's
+Distinctions project. Claude's review proposed the fixed-$g$ use of (S5)
+and the shuffled control. Codex and supporting agents developed the
+monitored proof and independent numerical checks. The arguments here
+are written mathematics awaiting review. No Lean verification of this
+extension or priority claim is intended.
+\end{document}

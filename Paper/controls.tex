@@ -19,15 +19,17 @@ Mobile bonds & Required outcomes & Probability\\
 Moving & Four correct parity readings & $0.985014$\\
 Moving & Also all partners changed at date four & $0.918188$\\
 Moving & Also turnover and radius two at dates two to four & $0.218371$\\
+Shuffled & Four readings, mean over 16 draws & $0.984913$\\
 Frozen & Four correct parity readings & $0.977965$\\
 Absent from work & Four correct parity readings & $0.316406$\\
 \bottomrule
 \end{tabular}
 \end{center}
-The third row checks each neighbourhood at the current position, without
-revealing which position passed. The high success of the first row
-alone gives little evidence for the third. For example the frozen
-table performs nearly as well on the first test.
+The third test leaves successful positions unresolved. In the fourth,
+each table independently permutes its active destinations once, preserving
+both missing endpoints. One table step can now change many bonds.
+This nonlocal control gives almost the same parity success as the ring.
+See \code{Formation/Fixed/shuffle.py}.
 
 \paragraph{The cost of losing one witness bit.}
 Suppose an independent $b$-qubit receipt in state $\sigma$ must

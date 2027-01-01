@@ -58,6 +58,10 @@ The comparison in Chapters 11–13 contains two different tests. One asks how th
 
 For two views of the moving ring, read [the two-contact proof](What_a_World_Must_Remember.md#how-far-can-a-question-reach) alongside [the frozen-ring experiment](How_the_Question_Changed.md#the-ring-that-passed-while-standing-still). The first concerns an inference from a single pattern. The second tests a record over time. The shared source is *Geometry, Phase, and Operational Time from Local Reversible Service*, §§3, 6 and 7.
 
+[How sure do we want to be?](How_the_Question_Changed.md#how-sure-do-we-want-to-be) takes up the fixed-rate question on p. 49. A reader checks parity at every fastest half-cycle. Choose the duration and rates for a target confidence below one and the reader can meet it through final turnover on all sufficiently large even rings. Fix the positive rates first and the chance of failure stays above zero in the limit, even at the best final date. The [monograph’s closing notes](What_a_World_Must_Remember.pdf#page=97) distinguish that experiment from the growing chart.
+
+For the argument under review see *The Price of a Perfect Return*, Theorem 1 and §§6–10, in the Common World collection. The threshold at one eighth of the scaled time includes equality and concerns the full sequence of parity checks for a sine packet on the middle half. The final turnover requirement is an additional test. These estimates are outside the Lean index.
+
 [Journey, Episode 14](How_the_Question_Changed.pdf) follows the corrections and the change of question on pp. 45–49. The [review record](REVIEW.md) identifies the counterexamples and revisions. The [impact map](../maps/IMPACT.md) links the result to the decision it changes.
 
 ## How to check the argument

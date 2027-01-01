@@ -4,6 +4,8 @@ Imagine a machine that either leaves a qubit alone or flips it. A second bank of
 
 Read [The Last Witness Bit](../Papers/pdf/The_Last_Witness_Bit.pdf) for the seven-page argument, or start with [When the Return Does the Work](Recursion_LXVII_When_the_Return_Does_the_Work.pdf) for the underlying model. Open [the experiment](Recursion_LXVII.html) locally.
 
+[The Lean companion](../Literature/Witness.lean) proves the algebraic step for exact rational complex matrices. Under the purity and orthogonality hypotheses it derives a half-rank support projector, computes every proper partial trace and characterizes the centered matrix. The paper supplies the steps involving von Neumann entropy and the recovery task.
+
 ## What losing one bit costs
 
 An independent witness of $n$ qubits has preparation cost $C=n-S(\sigma)$ bits, where $S$ is the von Neumann entropy in bits. There is no accessible side information. A fixed reader must distinguish idle from **every** single-site $X_i$ flip perfectly.

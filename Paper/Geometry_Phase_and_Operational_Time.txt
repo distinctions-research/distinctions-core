@@ -1108,8 +1108,11 @@ uniform colour, so all $2n$ parity checks pass with probability
 $(3/4)^{2n}$. Conversely, freeze the matching at its initial value and
 retain the mobile work term. The missing-incidence calculation is
 unchanged. The parity checks still succeed with high probability and
-there is no turnover. This separates dependence on mobile contacts
-from dependence on their motion.
+there is no turnover. Even the order of the recipients drops out
+of the residual. Any matching with the same missing row and column
+acts identically on the two uniform inputs. The chart test supplies
+independent geometric information. The parity calculation alone
+cannot tell us which geometry supported the work.
 
 The preparation includes coherent amplitudes over $N$ positions,
 correlated with the incident records by $\mathcal G$. A bare product
@@ -1255,13 +1258,15 @@ Mobile bonds | Required outcomes | Probability\\
 Moving | Four correct parity readings | $0.985014$\\
 Moving | Also all partners changed at date four | $0.918188$\\
 Moving | Also turnover and radius two at dates two to four | $0.218371$\\
+Shuffled | Four readings, mean over 16 draws | $0.984913$\\
 Frozen | Four correct parity readings | $0.977965$\\
 Absent from work | Four correct parity readings | $0.316406$\\
 
-The third row checks each neighbourhood at the current position, without
-revealing which position passed. The high success of the first row
-alone gives little evidence for the third. For example the frozen
-table performs nearly as well on the first test.
+The third test leaves successful positions unresolved. In the fourth,
+each table independently permutes its active destinations once, preserving
+both missing endpoints. One table step can now change many bonds.
+This nonlocal control gives almost the same parity success as the ring.
+See Formation/Fixed/shuffle.py.
 
 The cost of losing one witness bit.
 
@@ -1383,16 +1388,15 @@ and the estimates for continuous evolution are written proofs.
 
 Counting a journey
 
-We began by measuring a journey in steps along the original ring.
-Then we counted the contacts a message must cross to get from one
-to the other. In the opening example the first count was a hundred.
-The second was two.
+A hundred steps around the original ring. Two contacts across the
+new surface. Both counts describe the same journey.
 
-There is a third count. How many times did the message return to
-useful work while the paths were changing? In our construction this
-number grows without bound. So does the time allowed for each
-return. Can one coherent job keep returning through complete
-turnover when $h$ and $\kappa$ stay fixed and positive?
+A third count asks how often the message returns to work along
+the way. In Theorem 5 the count and the time per cycle both grow.
+The Price of a Perfect Return asks what happens at fixed
+rates. For the uniform launch one can choose rates to meet any
+fixed error budget through turnover. With a test at every extremum,
+size alone cannot drive that error to zero.
 
 The connected ring, the preparation of the readers and the dates
 of inspection remain supplied. The results leave open the origin
@@ -1424,7 +1428,8 @@ The quantum union bound made easy. arXiv:2103.07827.
 Companion manuscripts\par
  M. Houston, Distinctions research series, 2026.
 The release catalog \texttt{Papers/index.tsv} maps these titles to
-searchable text. Page and section references use the original numbering.
+searchable text. For original page numbers and extract locations see
+Sources.md.
 [inherits] What the Next Observer Inherits. Common World CMXLI--CMLX.
 [ruler] A Ruler Made of Mistakes. Common World CMLXXXI--M.
 [missed] What a Missed Encounter Costs. Common World MI--MXX.
