@@ -1,7 +1,8 @@
 # What can one working device tell us?
 
-[Monograph](What_a_World_Must_Remember.pdf) · Chapters 14–15, pp. 82–93  
-[Journey](How_the_Question_Changed.pdf) · Episode 9, pp. 31–33
+[Monograph](What_a_World_Must_Remember.pdf) · Chapters 14–15, pp. 83–97
+
+[Journey](How_the_Question_Changed.pdf) · Episode 14, pp. 45–49
 
 A packet goes round a loop a hundred times. On every lap it splits, takes two different routes and recombines without losing a trace of its weight. Would the routes agree on a different packet?
 

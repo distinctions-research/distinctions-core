@@ -15,7 +15,7 @@ class Page(HTMLParser):
         self.close()
         assert self.alts == self.figures, (name, 'missing diagram description')
         if name in books:
-            assert self.chapters == (16 if 'World' in name else 10), name
+            assert self.chapters == (16 if 'World' in name else 15), name
 
     def handle_starttag(self, tag, attrs):
         d = dict(attrs)
@@ -69,7 +69,7 @@ def content():
 def main():
     edition = content()
     pages = {k:Page(k,v) for k,v in edition.items() if k.endswith('.md')}
-    assert sum(pages[k].plates for k in books) == 12
+    assert sum(pages[k].plates for k in books) == 15
     for k in ('Read.html','index.html','Explore.html'):
         pages[k] = Page(k,(root/k).read_text())
     errors = []

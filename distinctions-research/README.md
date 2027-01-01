@@ -181,7 +181,7 @@ python3 tools/find.py --kind open
 
 ## Books and experiments
 
-[What a World Must Remember](Books/What_a_World_Must_Remember.pdf) develops the mathematical arguments and their assumptions. [How the Question Changed](Books/How_the_Question_Changed.pdf) describes how the experiments and counterexamples shaped the research. Both books are available as [searchable text](Books/README.md). After extracting the repository, open [index.html](index.html) for the offline edition and [Labs/index.html](Labs/index.html) for the seven interactive experiments.
+[What a World Must Remember](Books/What_a_World_Must_Remember.pdf) develops the mathematical arguments and their assumptions. [How the Question Changed](Books/How_the_Question_Changed.pdf) starts with three questions and four possible objects. It follows the first experiments in learning, the origins of Triad and the parallel work on physical observers. Both books are available as [searchable text](Books/README.md). After extracting the repository, open [index.html](index.html) for the offline edition and [Labs/index.html](Labs/index.html) for the seven interactive experiments.
 
 ## Attribution
 

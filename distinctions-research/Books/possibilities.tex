@@ -1,0 +1,18 @@
+\begin{chart}
+\foreach \i/\v in {0/a,1/b,2/c}{
+ \node[font=\small,text=grey] at (1.46*\i,.5) {$\v$};}
+\foreach \i/\a/\b/\c/\w in {0/0/0/0/000,1/0/1/1/011,2/1/0/1/101,3/1/1/0/110}{
+ \foreach \j/\u in {0/\a,1/\b,2/\c}{
+  \ifnum\u=1
+    \fill[wave] (1.46*\j,-.51*\i) circle (4.5pt);
+  \else
+    \draw[grey,line width=.7pt] (1.46*\j,-.51*\i) circle (4.25pt);
+  \fi}
+ \node[anchor=west,font=\ttfamily\small] at (4,-.51*\i){\w};}
+\draw[linecol] (3.55,.64)--(3.55,-1.75);
+\fill[wave] (6.35,-.36) circle (4.5pt);
+\draw[grey,line width=.7pt] (6.35,-1.05) circle (4.25pt);
+\node[anchor=west] at (6.69,-.36){Yes};
+\node[anchor=west] at (6.69,-1.05){No};
+\end{chart}
+\chartnote{Four possible objects. Each mark stands for one answer. The numerals on the right give us short names for the rows.}

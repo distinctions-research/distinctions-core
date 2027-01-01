@@ -129,7 +129,7 @@ How much is feedback worth when the aim is to predict every price of a hidden si
 
 ## A limiting rate can erase a permanent failure
 
-**Paper · [The last bit](../Series/08-LastBit/Distinctions_The_Last_Bit.pdf) and [sparse stability](../Series/11-Capacity/Sparse_Stability.pdf) · Monograph 2, Journey 5**
+**Paper · [The last bit](../Series/08-LastBit/Distinctions_The_Last_Bit.pdf) and [sparse stability](../Series/11-Capacity/Sparse_Stability.pdf) · Monograph 2, Journey 9**
 
 At length $n$ one task costs exactly $117n+1$ public bits. The last bit contributes just $1/n$ to the rate. Can you safely leave it out in a long run?
 
@@ -149,7 +149,7 @@ The sensor reports which port offers a gain. Its wiring can reverse between enco
 
 The reserve-only rows use the best time-homogeneous rule given the current signal and reserve. The last two rows have equally many live states. They may cost different amounts to build. Resample the wiring fairly at each encounter and the tracking advantage disappears.
 
-**Experiment · [The Third Command](../Studies/other/The_Third_Command.pdf) · Journey prologue**
+**Experiment · [The Third Command](../Studies/other/The_Third_Command.pdf) · Journey 6**
 
 Every command returned success and the learner still missed twelve orders. Change just the third press at one saved state and it completes the order on its own. That intervention diagnoses one failure. The wider comparison across 240 installations measures how often learners finish and how much extra computation they use.
 
@@ -213,7 +213,7 @@ At leakage $1/5$, try the [weights seven, seven and one](../Books/CONNECTIONS.md
 
 ## A named problem with a quantitative answer
 
-**Lean · [Conjecture 3.3](../Planar/Lean/Conjecture.lean) and [asymptotic rate](../Planar/Lean/Rate.lean) · Journey 1**
+**Lean · [Conjecture 3.3](../Planar/Lean/Conjecture.lean) and [asymptotic rate](../Planar/Lean/Rate.lean) · Journey 3**
 
 Place $N\ge3$ real planar unit vectors on two perpendicular axes, splitting an odd total as evenly as possible. As $N$ grows, the first critical power for the repeated perpendicular pair increases strictly to 2. Writing $p_N$ for this threshold, the limit $N(2-p_N)\to1/\ln 2$ tells us how close to two the power can get before repeating directions stops being optimal. The next minimizer and the higher-dimensional problem lie outside the result. [Precise optimization problem](../Planar/README.md).
 

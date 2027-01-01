@@ -13,6 +13,7 @@ python3 -B tools/flagships.py
 python3 -B tools/theorems.py
 python3 -B tools/paper_text.py
 python3 -B tools/retrieval.py
+python3 -B Books/check_journey.py
 python3 -B tools/check_discovery.py
 python3 -B tools/index_lean.py --check
 python3 -B tools/explore.py --check

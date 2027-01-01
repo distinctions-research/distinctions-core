@@ -181,7 +181,21 @@ const named=shared.filter(kind=>["theorem","lemma"].includes(kind)).length;
 // The three earlier projects contribute 551 named proofs and 275 other declarations.
 assert.equal(run("proofs.length+guided.filter(r=>r[0].startsWith('legacy-') && r[2]==='Lean result').length"),named+551);
 assert.equal(run("all.filter(r=>r[2]==='Lean definition').length"),shared.length-named+275);
-assert.equal(run("all.filter(r=>r[2]==='Book passage').length"),171);
+assert.equal(run("all.filter(r=>r[2]==='Book passage').length"),203);
+for (const [query,book,anchor] of [
+  ["a question reach", "What_a_World_Must_Remember", "how-far-can-a-question-reach"],
+  ["what the old contacts can hold", "What_a_World_Must_Remember", "what-the-old-contacts-can-hold"],
+  ["Before there was an object", "How_the_Question_Changed", "before-there-was-an-object"],
+  ["Who chooses the questions", "How_the_Question_Changed", "who-chooses-the-questions"],
+  ["Sixty accepted commands", "How_the_Question_Changed", "sixty-accepted-commands"],
+  ["How far apart are two answers", "How_the_Question_Changed", "how-far-apart-are-two-answers"],
+  ["The fourth book", "How_the_Question_Changed", "the-fourth-book"],
+  ["the ring that passed while standing still", "How_the_Question_Changed", "the-ring-that-passed-while-standing-still"],
+  ["the cost of asking again", "How_the_Question_Changed", "the-cost-of-asking-again"]
+]) {
+  assert(find(query, "Book passage") > 0, query);
+  assert.equal(run("matches[0][7][0][0]"),"Books/"+book+".md#"+anchor,query);
+}
 assert(find("Distinctions.Observers.future_coarsest","Lean result"));
 assert(find("Distinctions.Observers.Retains","Lean definition"));
 assert(find("one machine responds four times","Book passage"));

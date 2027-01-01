@@ -1,0 +1,18 @@
+\begin{chart}
+\foreach \offset/\titletext in {0/Three questions,6.16/Four questions}{
+ \begin{scope}[xshift=\offset cm]
+ \node[font=\sffamily\small\bfseries] at (1.75,1.1){\titletext};
+ \foreach \col in {1,...,6} {\node[grey,font=\sffamily\scriptsize] at ({(\col-1)*.7},.52){\col};}
+ \fill[light,rounded corners=3pt] (-.34,-2.38) rectangle (3.86,-3.58);
+ \foreach \letter/\y in {A/0,B/1,C/2,D/3,E/4,F/5,G/6,H/7}{
+  \node[anchor=east,font=\sffamily\footnotesize] at (-.4,-.47*\y){\letter};
+  \foreach \col in {1,...,6}{\draw[linecol,line width=.65pt] ({(\col-1)*.7},-.47*\y) circle(3.65pt);}}
+ \foreach \col/\row in {6/1,5/2,5/3,6/3,1/4,2/4,3/4,4/4}{
+   \fill[ink] ({(\col-1)*.7},-.47*\row) circle (4.2pt);}
+ \end{scope}}
+\foreach \col/\row in {1/5,2/5,1/6,3/6,1/7,4/7}{
+ \fill[wave] ({(\col-1)*.7},-.47*\row) circle (4.2pt);}
+\foreach \col/\row in {3/5,4/5,2/6,4/6,2/7,3/7}{
+ \fill[wave] ({6.16+(\col-1)*.7},-.47*\row) circle (4.2pt);}
+\end{chart}
+\chartnote{A filled circle means yes. In rows F, G and H the shared mark moves. All 28 distances between pairs of rows stay the same.}

@@ -1,20 +1,26 @@
 # Two books, two ways to begin
 
-In the workshop, button four makes an ingredient. It takes three helpings to fill an order. The learner presses four twice and wanders off to do something else. No alarm sounds. Every command was legal.
-
-On the replay, someone supplies the third four. The learner finishes the order unaided. How much of the job did it know all along?
+Three books survive. Each records the answers to a different pair of questions. Between them the books tell us every pair that could occur. Can we tell whether the world they describe contained four objects or eight?
 
 ## Follow the investigation
 
-[How the Question Changed](How_the_Question_Changed.md) · [PDF, 33 pages](How_the_Question_Changed.pdf) · [The paired runs](../Studies/other/The_Third_Command.pdf)
+[How the Question Changed](How_the_Question_Changed.md) · [PDF, 49 pages](How_the_Question_Changed.pdf) · [The first manuscript, 15 December](../Foundations/13-Companions/Distinctions_and_Computation.pdf)
 
-The journey opens with that replay. Nine episodes follow the objections that changed the experiments. Dates come from papers, reports and corrections. Where investigations ran in parallel, the order follows the argument.
+The prologue asks whether we can begin with distinctions and recover the objects they distinguish. The fourteen episodes follow the question into a learner, a laboratory and a ring whose contacts can move. The work on physics and the learning experiments overlapped. Episode 10 returns to the first week to show where the two investigations parted.
+
+| Reading route | Pages | Original record |
+|---|---|---|
+| [Before there was an object](How_the_Question_Changed.md#before-there-was-an-object) · From compatible answers to a computation that survives a change of names | 3–7 | [Version 1.0, §§1–7](../Foundations/13-Companions/Distinctions_and_Computation.pdf) |
+| [Two ways to make 02](How_the_Question_Changed.md#two-ways-to-make-02) · A correct carry, a wrong sum and a memory that seemed lost | 8–15 | [What a learner keeps](../Foundations/14-CampaignReadings/research/distinctions.pdf) and [the second edition](../Foundations/01-Framework/Distinctions_Framework.md) |
+| [Who chooses the questions?](How_the_Question_Changed.md#who-chooses-the-questions) · Why Triad needed a way to read what it had found | 16–26 | [Three jobs for a learner, §10](../Series/01-Manuscript/Distinctions_Manuscript_v4.md) and [the workshop](../Studies/other/The_Third_Command.pdf) |
+| [How far apart are two answers?](How_the_Question_Changed.md#how-far-apart-are-two-answers) · From shared information to a test of distance | 27–37 | [The note of 18 December](../Foundations/03-Bridges/Bridges.md) and [the triangle of clocks](../Foundations/13-Companions/From_Distinctions_to_Spacetime.pdf) |
+| [The detector that stayed dark](How_the_Question_Changed.md#the-detector-that-stayed-dark) · When the instrument has to live in the world it measures | 38–49 | [The cost of a measurement](Gravity/README.md) and [the return experiment](RETURNS.md) |
 
 ## Follow the mathematics
 
-[What a World Must Remember](What_a_World_Must_Remember.md) · [PDF, 93 pages](What_a_World_Must_Remember.pdf) · [Try the opening puzzle](../Guide/Lamp.md)
+[What a World Must Remember](What_a_World_Must_Remember.md) · [PDF, 97 pages](What_a_World_Must_Remember.pdf) · [Try the opening puzzle](../Guide/Lamp.md)
 
-The monograph begins with a room you can no longer see. A friend has described it accurately. Can you predict what will happen when you press a button? By Chapter 11 two machines have the same probability law for an entire recorded history, yet they react differently when you load them. The fifteen chapters trace which extra assumptions each experiment needs. End notes lead to the papers and formal proofs.
+You saw the lamp as you left the house. Can you tell which switch would put it out? In Chapter 11 two machines have the same probability law for an entire recorded history, yet they react differently when you load them. By the end of the book a reader can answer a question about an entire ring of cells by looking only two contacts away. The fifteen chapters trace which extra assumptions each experiment needs. End notes lead to the papers and formal proofs.
 
 ## After Chapter 15
 
@@ -28,27 +34,31 @@ The monograph begins with a room you can no longer see. A friend has described i
 
 | Question | Journey | Monograph | Evidence to examine |
 |---|---|---|---|
-| Could the apparent learning advantage disappear if we waited? | 1 | 4 | [Learning studies](../Studies/README.md) |
-| Which future action breaks a correct summary? | 2 | 1 | [Finite foundations](../maps/FOUNDATIONS.md) |
-| What did the learner carry into the next task? | Prologue, 3–4 | 3–5 | [Experiments and controls](../Series/02-Addendum/README.md) |
-| What can the last shared bit cost? Where does rank fail? | 5 | 2–3 | [Problem ledger](../maps/PROBLEMS.md) and [expected probe counts](../distinctions-lean/Distinctions/Fifty/Expected.lean) |
-| How do reversible records constrain memory? | 6 | 5–8 | [Geometry](../distinctions-lean/MEMORY_GEOMETRY.md), [dimension](../distinctions-lean/Distinctions/Memory/Selection.lean) and [hidden order](../distinctions-lean/Distinctions/Blind/Selection.lean) |
-| What could a detector miss? | 7 | 9–10 | [Access and measurement](../maps/MEASUREMENT.md) and [signal speed](../Interaction/README.md) |
-| Can the cost of a measurement determine dynamics? | 8 | 11–13 | [The Cost of Measuring Geometry](Gravity/README.md) and [offline experiment](Gravity/Gravity_Cost_Lab.html) |
+| If every pair of answers is possible, can we infer the set of objects? | Prologue, 1 | 1 | [Distinctions and computation](../Foundations/13-Companions/Distinctions_and_Computation.pdf) |
+| Could the apparent learning advantage disappear if we waited? | 2–3 | 4 | [Learning studies](../Studies/README.md) |
+| Which future action breaks a correct summary? | 4 | 1 | [Finite foundations](../maps/FOUNDATIONS.md) |
+| What did the learner carry into the next task? | 5–8 | 3–5 | [Experiments and controls](../Series/02-Addendum/README.md) |
+| What can the last shared bit cost? Where does rank fail? | 9 | 2–3 | [Problem ledger](../maps/PROBLEMS.md) and [expected probe counts](../distinctions-lean/Distinctions/Fifty/Expected.lean) |
+| How do reversible records constrain memory? | 10–11 | 5–8 | [Geometry](../distinctions-lean/MEMORY_GEOMETRY.md), [dimension](../distinctions-lean/Distinctions/Memory/Selection.lean) and [hidden order](../distinctions-lean/Distinctions/Blind/Selection.lean) |
+| What could a detector miss? | 12 | 9–10 | [Access and measurement](../maps/MEASUREMENT.md) and [signal speed](../Interaction/README.md) |
+| Can the cost of a measurement determine dynamics? | 13 | 11–13 | [The Cost of Measuring Geometry](Gravity/README.md) and [offline experiment](Gravity/Gravity_Cost_Lab.html) |
+| What does a correct clock reading tell us about moving contacts? | 14 | 14–15 | [Corrections and tests](RETURNS.md) |
 
 The comparison in Chapters 11–13 contains two different tests. One asks how the price of a record changes the coefficient of curvature. The other measures the inertia of a volume-preserving shear. In Chapter 13 the static generator coefficient is $c_R=-\alpha$. The shear inertia is $4\alpha$ in the chosen coordinates. The test of the receipt mechanism is the absolute slope $\alpha'=\rho\ell^2/11025$ with a shared conservative generator under the stated calibration. Establishing that connection in one autonomous physical system remains open.
 
-## The revised ending
+## Where the books meet
 
 | Question | Pages in the monograph | Read the companion |
 |---|---|---|
-| Can an observer infer its instrument from a reflected signal? | Chapter 10, 57–62 | [How an Observer Builds a Standard](Standard/README.md) |
-| What if two clock orders end at different times even in flat space? | Chapters 12–13, 69–81 | [What the Clock Gives Back](Recoil/README.md) |
-| What does an internally timed test cost? | Chapter 14, 82–86 | [The Cost of Returning Ready](Ready/README.md) |
-| Why can losing one site forbid one perfect bit but allow fifty reliable ones? | Chapter 14, 82–86 | [What One Bit Forces](Contact/README.md) |
-| Can the system choose its own test and its own reference? | Chapter 15, 87–93 | [Return proofs and assumptions](RETURNS.md) |
+| Can an observer infer its instrument from a reflected signal? | Chapter 10, 59–64 | [How an Observer Builds a Standard](Standard/README.md) |
+| What if two clock orders end at different times even in flat space? | Chapters 12–13, 71–82 | [What the Clock Gives Back](Recoil/README.md) |
+| What does an internally timed test cost? | Chapter 14, 83–88 | [The Cost of Returning Ready](Ready/README.md) |
+| Why can losing one site forbid one perfect bit but allow fifty reliable ones? | Chapter 14, 83–88 | [What One Bit Forces](Contact/README.md) |
+| Can the system choose its own test and its own reference? | Chapter 15, 89–97 | [Return proofs and assumptions](RETURNS.md) |
 
-[Journey, Episode 9](How_the_Question_Changed.pdf) follows the corrections and the change of question on pp. 31–33. The [review record](REVIEW.md) identifies the counterexamples and revisions. The [impact map](../maps/IMPACT.md) links the result to the decision it changes.
+For two views of the moving ring, read [the two-contact proof](What_a_World_Must_Remember.md#how-far-can-a-question-reach) alongside [the frozen-ring experiment](How_the_Question_Changed.md#the-ring-that-passed-while-standing-still). The first concerns an inference from a single pattern. The second tests a record over time. The shared source is *Geometry, Phase, and Operational Time from Local Reversible Service*, §§3, 6 and 7.
+
+[Journey, Episode 14](How_the_Question_Changed.pdf) follows the corrections and the change of question on pp. 45–49. The [review record](REVIEW.md) identifies the counterexamples and revisions. The [impact map](../maps/IMPACT.md) links the result to the decision it changes.
 
 ## How to check the argument
 
@@ -57,11 +67,12 @@ The [Lean index](../maps/lean/README.md) locates formal statements by name and m
 From the repository root, run these small examples with Python 3.11 or later and assertions enabled.
 
 ```sh
+python3 -B Books/check_journey.py
 python3 -B Books/check_examples.py
 python3 -B Books/check_later.py
 ```
 
-The first program covers examples from Chapters 1–9. The second checks selected identities from Chapters 10–13, including the effect of revealing just the parity of the hidden orders. Both use the standard library. With NumPy installed, run `python3 -B Books/check_review.py` for the new examples, including the incorrect receiver update and the corrected complex matrix test. They check finite examples and arithmetic. For the longer calculations, install NumPy, SciPy and SymPy, then run `python3 -B Books/Gravity/reproduce.py`. Node.js enables additional checks of the interactive lab.
+The journey check reproduces the four rows, the two identification prices, the wheel, the two-tick comparison and the eight-row geometry. It checks finite examples without retraining the learners. The next two programs cover Chapters 1–9 and 10–13 of the monograph respectively. The latter includes the effect of revealing just the parity of the hidden orders. All three use the standard library. With NumPy installed, run `python3 -B Books/check_review.py` for the new examples, including the incorrect receiver update and the corrected complex matrix test. They check finite examples and arithmetic. For the longer calculations, install NumPy, SciPy and SymPy, then run `python3 -B Books/Gravity/reproduce.py`. Node.js enables additional checks of the interactive lab.
 
 ## Make the reading copies
 

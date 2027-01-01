@@ -2,7 +2,7 @@
 
 Three commands make the ingredients, one assembles the product and one ships it. A learner with a five-move deadline knows how each button works. It still fails twelve orders in a row.
 
-In [The third command](other/The_Third_Command.pdf), two copies start from the same checkpoint. On move three the first copy makes the wrong ingredient. Give the second copy just that one move back and it finishes the job on its own. This is the episode that opens [How the Question Changed](../Books/How_the_Question_Changed.pdf).
+In [The third command](other/The_Third_Command.pdf), two copies start from the same checkpoint. On move three the first copy makes the wrong ingredient. Give the second copy just that one move back and it finishes the job on its own. Episodes 5 and 6 of [How the Question Changed](../Books/How_the_Question_Changed.md#who-chooses-the-questions) trace the path from Triad’s first three jobs to the workshop.
 
 The reports below describe particular runs in simulated worlds. **Triad** is a family of learners that can invent and reuse small programs. Some studies give many learners access to a common adviser, called the inventor, which ranks possible changes. To see how much the choice of comparison matters, put the next two results side by side.
 

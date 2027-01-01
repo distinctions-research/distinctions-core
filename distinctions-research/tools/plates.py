@@ -5,12 +5,13 @@ import fitz
 ROOT = Path(__file__).resolve().parents[1]
 # One-based page and vertical extent in PDF points. Recheck after repagination.
 areas = {
-    'What_a_World_Must_Remember': ('monograph', 93, [
-        ('routes',5,83,359),('switch',6,191,275),('reserve',24,134,292),
-        ('shape',30,424,516),('band',58,53,205),('orders',63,443,546),
-        ('shift',70,266,377),('access',84,51,222),('returns',88,146,191)]),
-    'How_the_Question_Changed': ('journey', 33, [
-        ('fork',3,319,394),('twins',6,49,180),('timing',15,111,190)])}
+    'What_a_World_Must_Remember': ('monograph', 97, [
+        ('routes',5,79,355),('switch',6,217,301),('reserve',25,327,485),
+        ('shape',32,396,488),('band',60,49,201),('orders',65,434,537),
+        ('shift',72,213,324),('access',85,122,285),('returns',90,159,204)]),
+    'How_the_Question_Changed': ('journey', 49, [
+        ('possibilities',3,435,511),('windows',6,281,400),('twins',11,45,176),
+        ('fork',19,355,430),('timing',25,109,188),('lessons',31,116,261)])}
 
 
 def main():

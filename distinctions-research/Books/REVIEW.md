@@ -16,13 +16,13 @@ Three independent AI readers reviewed the original 73-page monograph and 26-page
 | Monograph 9–10, propagation | Matching each local marginal need not match a correlated environment. A derivative can peak at a cusp. | Require equality on the entire complement of the sender and the needed second derivative at the band crossing. |
 | Monograph 11, repair | Two independent samples of a process need not realize the same path. A thermodynamic rate needs units. | Give the labelled jump rates, stationary weights and derivatives. State equality of unloaded probability laws. Distinguish probability flux, entropy per time and dissipated power. |
 | Monograph 12–13, clocks | Two finite advances can disagree at cubic order in flat space. Protecting one bit cannot replace a separating family of fields. | Calculate the finite-step discrepancy, specify the infinitesimal test and show how the positive rest calibration fixes units. Compare [the correction in §34](Recoil/What_the_Clock_Gives_Back.pdf). |
-| Monograph 13 and Journey 8, curvature | Instantaneous rest does not identify spacetime scalar curvature with intrinsic spatial curvature. The signed generator coefficient was ambiguous. | Use an ultrastatic comparison. Distinguish $c_R=-\alpha$ from the coefficient in the action. The shear factor depends on convention. An independently calibrated absolute slope gives a stronger test. |
+| Monograph 13 and Journey 13, curvature | Instantaneous rest does not identify spacetime scalar curvature with intrinsic spatial curvature. The signed generator coefficient was ambiguous. | Use an ultrastatic comparison. Distinguish $c_R=-\alpha$ from the coefficient in the action. The shear factor depends on convention. An independently calibrated absolute slope gives a stronger test. |
 
 ## The record of discovery
 
 After a command goes missing, how many states must a reversible machine keep? The journey now works through the count. It defines the timing and transplant controls and spells out how the games are scored.
 
-Two distinctions matter later in the story. A reader can detect a shuffle without finding the new addresses. A broadcast to 201 readers poses a different problem from a sparse broadcast. The revised journey treats each question separately and explains the Bell score before using it in the memory argument. Episode 9 follows the loss of a perfect bit, the stronger bounded-error construction and the cost of building a physical test.
+Two distinctions matter later in the story. A reader can detect a shuffle without finding the new addresses. A broadcast to 201 readers poses a different problem from a sparse broadcast. The revised journey treats each question separately and explains the Bell score before using it in the memory argument. Episode 14 follows the loss of a perfect bit, the stronger bounded-error construction and the cost of building a physical test.
 
 ## A correction found while extending the book
 

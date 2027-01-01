@@ -171,8 +171,8 @@ def build():
          ['s-register', 's-three', 'm-Distinctions.Memory.Registration.geometry',
           'm-Distinctions.Memory.Registration.bit_or_three'], ''],
         ['journey', 'Foundations', 'Guide', 'How the Question Changed',
-         'A learner gets sixty commands accepted in a row. Every order expires. What happens if we rewind the first order and change a single command?',
-         '', 'Nine episodes reconstructed from experiment reports, corrections and proofs.',
+         'Three books record every permitted pair of answers. Can we tell whether the world they describe had four objects or eight?',
+         '', 'Fourteen episodes from the first response table to Triad, the geometry of sharing and the instruments that keep the record.',
          link('Books/How_the_Question_Changed.md', 'Read the journey') + link('Books/How_the_Question_Changed.pdf', 'PDF') + link('Books/README.md', 'Chapter guide'),
          ['monograph', 'p-02'], ''],
         ['monograph', 'Foundations', 'Guide', 'What a World Must Remember',
@@ -797,6 +797,11 @@ def build():
     if ids.keys() != proofs.keys() or len(ids) != len(names):
         raise ValueError('Proof names and search entries disagree')
     edges = [[[ids[x] for x in proofs[n][kind]] for kind in ('direct','via_helpers')] for n in names]
+    # The legacy ID repeats its first source location. Recover it before
+    # building the browser's map so every existing link keeps its key.
+    for card in cards:
+        if card[0].startswith('legacy-') and card[0] == 'legacy-' + card[7][0][0].replace('#L', '-'):
+            card[0] = 'legacy-'
     data = [cards, [[p,n,v] for (p,n),v in groups.items()], kinds, THEMES, edges, *page_index(systems)]
     payload = json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     # Inline the common typography and search data so a detached copy can still search.
@@ -912,6 +917,9 @@ details button{max-width:100%}
 <script src="Reader/data/contents.js"></script>
 <script>
 const [guided,groups,kinds,themes,edges,papers,postings]=DATA_HERE;
+for (const row of guided) {
+  if (row[0] === 'legacy-') row[0] += row[7][0][0].replace('#L','-');
+}
 // A detached copy still searches its embedded data and links to raw source files.
 const room=typeof catalogue==='undefined'?null:catalogue;
 function destination(path){

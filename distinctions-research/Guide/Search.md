@@ -38,7 +38,7 @@ Python 3.11 or later suffices. The finder reads both books, Markdown and TeX sou
 |---|---|
 | Identify the paper behind a number | `python3 tools/find.py '3,921,225' --kind section` |
 | See the paper’s contents, proof coverage and limits | `python3 tools/find.py --show paper:12b` |
-| Locate the opening of the journey | `python3 tools/find.py 'Sixty accepted commands' --path Books/` |
+| Locate the opening of the journey | `python3 tools/find.py 'Before there was an object' --path Books/` |
 | Compare definitions of test protection | `python3 tools/find.py 'Protects' --kind definition` |
 | Search for an exact fraction | `python3 tools/find.py '2/27' --literal` |
 | List the indexed open problems | `python3 tools/find.py --kind open --limit 100` |

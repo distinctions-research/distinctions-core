@@ -20,7 +20,7 @@ You can read a complete argument here in a few minutes. You can also follow it i
 | Check whether a resident can control an exchange | [Who finishes the exchange?](Resident.md) | [Product eigenvectors](../distinctions-lean/Distinctions/Observer/WitnessAccessProduct.lean) |
 | See why distance changes a quantum return | [Three turns force a fourth](FourthTurn.md) | [The scale law](../distinctions-lean/Distinctions/Observer/WitnessTurnResult.lean) |
 | Solve a problem with pencil and paper | [The lamp and the switches](Lamp.md) | [How to construct the classes](../Books/What_a_World_Must_Remember.md#how-to-construct-the-classes) |
-| Find out why this research began | [The learner that kept missing orders](../Books/How_the_Question_Changed.md) | [Experiment report](../Studies/other/The_Third_Command.pdf) |
+| Find out why this research began | [Before there was an object](../Books/How_the_Question_Changed.md) | [The first manuscript](../Foundations/13-Companions/Distinctions_and_Computation.pdf) |
 | Learn the mathematics in order | [What a World Must Remember](../Books/What_a_World_Must_Remember.md) | [Compare chapters with the journey](../Books/README.md) |
 | See a physical assumption change the answer | [Why the disk drops out](Memory.md) | [Readout and composition axioms](../distinctions-lean/MEMORY_GEOMETRY.md#operational-premises) |
 | Follow a Bell pair whose label is gone | [Who has the other half?](Pairings.md) | [Preparation and energy](Supply.md) |

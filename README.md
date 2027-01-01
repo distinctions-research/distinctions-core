@@ -36,7 +36,9 @@ The moves can run in either direction. A record of change alone cannot select a 
 
 ## Explore the collection
 
-- [What a World Must Remember](distinctions-research/Books/What_a_World_Must_Remember.md) · [How the Question Changed](distinctions-research/Books/How_the_Question_Changed.md)
+[How the Question Changed](distinctions-research/Books/How_the_Question_Changed.pdf) follows the investigation from its first question. Could we start with distinctions and recover the objects they distinguish? The [reading guide](distinctions-research/Books/README.md) traces the path through computation, Triad and the physical conditions for a shared record. [What a World Must Remember](distinctions-research/Books/What_a_World_Must_Remember.pdf) develops the mathematics.
+
+- [Editable history](distinctions-research/Books/How_the_Question_Changed.md) · [Editable monograph](distinctions-research/Books/What_a_World_Must_Remember.md)
 - [70 searchable texts](Papers/README.md) · [Formation experiments](Formation/README.md) · [Collision experiments](Collision/README.md) · [Renewal proofs](Renewal/README.md) · [Offline labs](Distinctions_Labs.html)
 - [Verification](VERIFICATION.md) · [Search](AGENTS.md) · [Proof index](proofs.tsv) · [Citation](CITATION.cff) · [License](LICENSE)
 

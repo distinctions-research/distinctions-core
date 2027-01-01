@@ -37,8 +37,10 @@ def configure(text, journey):
                 contents.append(r'\topic{'+group+'}')
         elif journey:
             group='A RESEARCH HISTORY'
-            if i==1:
-                contents.append(r'\topic{THE TURNING POINTS}')
+            topics = {1: 'I  /  OBJECTS AND COMPUTATIONS', 5: 'II  /  A LEARNER OF QUESTIONS',
+                      9: 'III  /  A WORLD BETWEEN OBSERVERS', 12: 'IV  /  THE INSTRUMENT INSIDE THE WORLD'}
+            if i in topics:
+                contents.append(r'\topic{'+topics[i]+'}')
         else:
             group='THE ARGUMENT'
         contents.append(r'\tocitem{ch'+short+'}{'+short+'}{'+title+'}')
@@ -57,9 +59,8 @@ def configure(text, journey):
         s = s.replace('}}\n\n\\begin{itemize}', '}}\n\\begin{itemize}')
         body.append(s.strip()+'\n\\par\\endgroup\n')
     if journey:
-        contents.append(r'''\vspace{22pt}\noindent{\color{linecol}\rule{\linewidth}{.65pt}}\par
-\subhead{Two orders of reading}
-A proof begins with the assumptions it needs. An investigation begins with a question whose assumptions may still be wrong. This volume follows the investigation. The companion monograph, \textit{What a World Must Remember}, puts the results in logical order.''')
+        contents.append(r'''\vspace{10pt}\noindent{\color{linecol}\rule{\linewidth}{.65pt}}\par
+\vspace{3pt}\noindent{\sffamily\small The learning and physics investigations overlapped. Episode 10 returns to the first week to follow both. For the proofs in logical order, see \textit{What a World Must Remember}.}''')
     return base + '\n'.join(contents+body) + '\n\\end{document}\n'
 
 

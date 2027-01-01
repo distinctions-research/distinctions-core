@@ -9,6 +9,9 @@ out = root/'Reader'
 books = {'Books/What_a_World_Must_Remember.md':'What a World Must Remember',
          'Books/How_the_Question_Changed.md':'How the Question Changed'}
 plates = {
+    'possibilities':'The even triples are 000, 011, 101 and 110. A solid mark means yes. Any two columns contain all four possible pairs.',
+    'windows':'Two sets of nine rows and eight windows. On the left each row lights a longer prefix. On the right each row after the blank row lights just one window. Window five splits the rows five to four and eight to one.',
+    'lessons':'Rows A to E are 000000, 000001, 000010, 000011 and 111100 in both tables. F, G, H are 110000, 101000, 100100 on the left and 001100, 010100, 011000 on the right. Each pair of rows has the same distance in both tables.',
     'routes':'The first three chapters lead to two kinds of memory problem. Signal speed and clock order meet again in the open question of a common law in Chapter 13.',
     'switch':'Flip the first switch. The settings 00 and 10 exchange places. Both 01 and 11 keep the lamp on throughout.',
     'fork':'Both histories begin with 4, 4. The sequence 1, 1, 0 loses the order. Supply a third 4 and the learner chooses 2, 6 to finish it.',

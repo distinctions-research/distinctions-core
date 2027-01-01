@@ -104,7 +104,11 @@ class Catalog(unittest.TestCase):
         chapters = {(d.details["book"], d.details["chapter"]) for d in self.items.values()
                     if d.kind == "section" and "book" in d.details}
         self.assertIn(("book:monograph", 15), chapters)
-        self.assertIn(("book:journey", 9), chapters)
+        self.assertEqual({n for key, n in chapters if key == "book:journey"}, set(range(15)))
+        for title, n in (("Before there was an object", 0), ("Who chooses the questions?", 5),
+                         ("Sixty accepted commands", 6), ("The fourth book", 14)):
+            self.assertTrue(any(item.title == title and item.details.get("book") == "book:journey"
+                                and item.details.get("chapter") == n for item in self.items.values()), title)
         self.assertEqual({p for p in find.files() if p.endswith(".pdf")},
                          {d.path for d in self.items.values() if d.kind in ("book", "paper")})
 
