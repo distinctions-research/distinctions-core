@@ -41,7 +41,9 @@ bash tools/compare.sh Literature
 bash tools/compare.sh BaranyKalai
 ```
 
-The script fetches the relevant Mathlib cache where needed, builds the selected Lake project, then runs `lake comparator --config comparator.json --paranoid` with sandboxing. Each Challenge contains one deliberate `sorry` per selected theorem. Each Solution supplies actual proofs independently of Challenge. The three permitted axioms are `propext`, `Quot.sound` and `Classical.choice`.
+The script fetches the relevant Mathlib cache where needed, builds the selected Lake project, then runs `lake comparator --config comparator.json --paranoid` with sandboxing. For Bárány–Kalai, standalone Comparator can see only the selected project. The script stages a temporary copy with the sibling Lean library under `.lake/core`. Only the two local path references change. Palomar checks the original paths in the full checkout.
+
+Each Challenge contains one deliberate `sorry` per selected theorem. Each Solution supplies actual proofs independently of Challenge. The three permitted axioms are `propext`, `Quot.sound` and `Classical.choice`.
 
 For registration, use `distinctions-research/distinctions-core` with the full 40-character output of `git rev-parse HEAD` from the checked commit. Make one submission per row with the selected project and the repository-relative Comparator path shown above. The Bárány–Kalai modules have a BK prefix to keep them distinct from the Challenge and Solution modules in Bai’s package. The default metadata file is `formalization.yaml` in that project. A local comparison does not confer registry approval.
 
