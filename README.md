@@ -1,6 +1,6 @@
 # Distinctions
 
-**How can a system keep a memory when the parts that carry it change?** Before asking how a memory survives, try a simpler question. How could anyone tell that *every* pairing had changed?
+**Distinctions** studies how memory survives turnover and how geometry can emerge as local contacts change. The collection includes Lean proofs answering three questions from the literature on [quantum walks](QuantumWalk/README.md), [planar frames](distinctions-research/Planar/Lean/Conjecture.lean#L26) and [greedy codes](Literature/Lexicode.lean#L1243).
 
 [Read the new paper](Paper/main.pdf) · [Read the theory](distinctions-research/THEORY.md) · [Explore eleven results](distinctions-research/README.md) · [Check the proofs](VERIFICATION.md)
 
@@ -37,6 +37,10 @@ The work rate relative to vacancy motion falls as $N^{-5/4}$. The [finite identi
 **What if the rates stay fixed?** Choose an error budget first. With suitable fixed couplings, a single job can pass linearly many checks and change every partner within that budget. Once the rates are fixed, increasing the ring size alone cannot drive the joint error to zero for the uniform or central sine launch with a check at every extremum. [Read the proposed proof and the exact threshold](Formation/Fixed/README.md). This extension awaits independent review.
 
 **A check on what the numbers mean.** With 16 cells, the chance of passing four parity checks is 98.50%. Require turnover relative to launch and a radius-two honeycomb patch at each of the last three checks, and the joint probability falls to 21.84%. Even a frozen matching can pass the parity checks with 97.80% probability. [Reproduce all three tests](Paper/notes.md).
+
+### Can a honeycomb form while the ring is in use?
+
+With probability tending to one, [a disordered, half-filled ring](Formation/README.md) starting at $k=0$ develops a growing honeycomb patch around a typical site while each scheduled test finds at least $N/100$ disjoint pairs of neighboring comparisons that change and return. At the same filling and rates, a [different preparation](Formation/barrier.md#L59) with mean initial energy above $1.839\,hN$ makes [even one radius-two patch anywhere on the ring](Formation/Selection/README.md) exponentially unlikely at any chosen observation time.
 
 ### One missing witness can halve the best recovery
 
