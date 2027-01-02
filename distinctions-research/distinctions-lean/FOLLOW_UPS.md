@@ -1,6 +1,6 @@
 # Open problems in the formalization
 
-The [proof index](README.md) lists checked statements. Here the gaps range from a single combinatorial inequality to a missing physical model. An open item means the proof is absent from this library. In particular, the [two-deletion problem](#4-two-deletions-in-dimension-four) has an alternative route through a formalization on another Lean release.
+The [proof index](README.md) lists checked statements. Here the gaps range from a single combinatorial inequality to a missing physical model. An open item means the proof is absent from this library. In particular, the [two-deletion problem](#4-two-deletions-in-dimension-four) has since been solved in a separate Lean 4.37.1 project.
 
 For questions about the [single-memory theorem](Distinctions/Memory/Selection.lean), see [composition and dynamics](SYSTEMS_FOUNDATIONS.md#next-proof-obligations). For commuting measurements, reversible routing, robustness and parallel rank, see [system theory](SYSTEM_THEORY.md#remaining-proof-obligations).
 
@@ -42,13 +42,13 @@ There are three separate tasks here. Only the first can narrow the interval for 
 
 ## 4. Two deletions in dimension four
 
-[`small_certificate_exact`](Distinctions/TwoDeletions/SmallDimensions.lean) closes dimensions 1–3. In dimension four, [`bracket`](Distinctions/TwoDeletions/Uniform.lean) gives $16\leq f(4,2)\leq30$. The next local target is `ResidualUpper 4`. In [`Pairs.Intermediate`](Distinctions/TwoDeletions/Residual.lean), the smallest graph witness must then have size two or three. The restriction holds for every legal choice of pairs.
+[`small_certificate_exact`](Distinctions/TwoDeletions/SmallDimensions.lean) closes dimensions 1–3. In dimension four, [`bracket`](Distinctions/TwoDeletions/Uniform.lean) gives $16\leq f(4,2)\leq30$. A remaining local exercise is to prove `ResidualUpper 4` independently. In [`Pairs.Intermediate`](Distinctions/TwoDeletions/Residual.lean), the smallest graph witness must then have size two or three. The restriction holds for every legal choice of pairs.
 
 **Size two.** Reuse [`small_six` and `small_four`](Distinctions/TwoDeletions/SmallPairs.lean) and account for overlap of the two covering fans before counting exterior sites.
 
 **Size three.** Each witness has at most one site outside the pair union. Bound the number of such witnesses jointly with the size of the union. The target is 16 for the support, even if several witnesses use the same outside site.
 
-Alternatively, build Bai’s set-pair formalization and this project on a common Lean release. Prove the translation to `VmaxThree`. The [local reduction](Distinctions/TwoDeletions/Residual.lean) only needs its upper-bound consequence. Keep the low-dimensional proofs independent of this port.
+**Completed on Lean 4.37.1.** In `distinctions-core` at `20fa6b1`, `BKBridge.lean` translates Bai’s `SetPair.vmax_three` to `VmaxThree`. The [finite-set theorem](../Systems/Two_Deletions.pdf#page=9) gives exactly 16 in dimension four. The local proofs in dimensions 1–3 remain independent of that import.
 
 ## 5. Which audit tradeoffs survive bounded error?
 

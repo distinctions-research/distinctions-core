@@ -1,6 +1,14 @@
 # Distinctions
 
-**Distinctions** studies how memory survives turnover and how geometry can emerge as local contacts change. Its Lean proofs extend [Gerhardt–Watrous on quantum walks](QuantumWalk/README.md), determine [the two-deletion number in Bárány–Kalai Problem 7.4](https://github.com/distinctions-research/distinctions-core/blob/20fa6b1ed5657787cd3bd5cc7b5fe346c6d05ec6/BaranyKalai/BKSolution.lean) and address two conjectures, [Ben-Av et al. 3.3 on planar frames](distinctions-research/Planar/Lean/Conjecture.lean#L26) and [Jørgensen 4.15 on greedy codes](Literature/Lexicode.lean#L1243).
+> **AI disclosure and research direction**
+>
+> **Matthew Houston**, a software engineer who is not a mathematician, founded Distinctions, set its broad direction and takes responsibility for publication.
+>
+> **ChatGPT Astra 6.3** challenged assumptions in his initial questions, formulated most technical questions and refined them as counterexamples emerged. It did nearly all the mathematics, formalization and computational testing, wrote most of the manuscripts and proved the cubic grid result in Lean. **Gemini Neon** reviewed the arguments. **Claude** proposed the shuffled-contact control, identified the sharp 16-site cutoff for the cubic grid result and supplied a written proof.
+>
+> Lean checks specific statements under their stated hypotheses. The written arguments, numerical results and physical interpretations require separate assessment. [Contributions](ATTRIBUTION.md) · [Verification guide](VERIFICATION.md)
+
+**Distinctions** studies what a record can tell us about the system that produced it. Start with [a quantum shuffle](QuantumWalk/README.md), [a conclusion that survives two losses](distinctions-research/Systems/Two_Deletions.pdf) and [the shape of a network inferred from short walks](Spacetime/CubicCover.md).
 
 [Read the new paper](Paper/main.pdf) · [Read the theory](distinctions-research/THEORY.md) · [Explore eleven results](distinctions-research/README.md) · [Check the proofs](VERIFICATION.md)
 
@@ -13,6 +21,26 @@ Shuffle 1,000 cards. Follow each card to its destination, then follow the card t
 Looking for **any sufficiently long cycle** gives a stronger result. **Lean verifies that the total variation distance tends to one**, its maximum, both for the limiting time average and at the best measurement time. The proof starts with the Hamiltonian, constructs the stabilizer characters and counts permutations. The paper and its interpretation await independent review.
 
 [Read the four-page proof](QuantumWalk/Quantum_Shuffle.pdf) · [Inspect the theorems](QuantumWalk/QuantumShuffle.lean) · [Reproduce the verification](QuantumWalk/README.md) · [Compare nine results on one page](Literature/Relation_to_Existing_Literature.pdf) · [Explore the cross-field evidence](Literature/Open_Problem_Audit.md)
+
+## How many points can two losses make essential?
+
+Mark a point in the convex hull of a finite set. It stays in the hull even if you remove up to two points. How many of the original points must you keep to guarantee the same protection? **In three dimensions, twelve always suffice, and sometimes all twelve are essential.** In four dimensions the answer is sixteen.
+
+The [Lean theorem](https://github.com/distinctions-research/distinctions-core/blob/20fa6b1ed5657787cd3bd5cc7b5fe346c6d05ec6/BaranyKalai/BKSolution.lean) gives the exact answer in every positive dimension. It settles the first part of [Bárány and Kalai’s Problem 7.4](https://arxiv.org/pdf/2108.08804#page=32), using [XunDi Bai’s critical hypergraph theorem](https://github.com/Gtorens/tuza-set-pair-lean/blob/a18b8cc2a4fca632410e3b5d38baa046d12ca637/TuzaSetPair/Statements.lean). [Read the geometric argument](distinctions-research/Systems/Two_Deletions.pdf) · [Inspect the complete proof](https://github.com/distinctions-research/distinctions-core/tree/20fa6b1ed5657787cd3bd5cc7b5fe346c6d05ec6/BaranyKalai)
+
+## Can local handoffs force a cubic grid?
+
+Start with a finite connected graph without loops or repeated edges. At each turn, count the two-step routes between the incoming and outgoing neighbors. The first [D28 rule](Spacetime/CubicCover.md) requires a weighted inequality on these counts. The second allows at most two distinct handoff assignments from the specified walks around each square.
+
+**If both rules hold everywhere and there are more than 16 sites, the cubic grid covers the graph.** A map from $\mathbb Z^3$ reaches every site. At each grid point its six neighbors map bijectively onto the neighbors of its image. Distant points may coincide. The cutoff is sharp. The 16 four-bit words, joined by single-bit flips, pass both tests with only four neighbors each.
+
+**Why two assignments?** Under the stated Bell-pair representation with at least four levels on the shared leg, three competing assignments on the same normalized input have total score at most $3/2$. If each must score strictly above half, at most two can pass. The representation, the score requirement and the first rule remain inputs.
+
+The cover gives a [cubic upper bound](Spacetime/Spacetime/CubicGrowth.lean#L142) on the number of sites within $r$ steps. In a [wrapped $5 \times 5 \times 65$ grid](Spacetime/cubic_check.py) that passes both tests, the count is just $50r-95$ for $4\le r\le 32$. In a [finite search](Spacetime/TurnSearch.md), all 16 lightly damaged tori recovered their exact bonds. None of 16 random starts reached a solution. Autonomous formation remains open. The separate [D29 theorem](Spacetime/Encounters.md) classifies one junction at a time.
+
+[Read the two rules and the proof](Spacetime/CubicCover.md) · [Grid cover in Lean](Spacetime/Spacetime/CubicCover.lean#L197) · [Sharp example](Spacetime/Spacetime/CubicSharp.lean#L218) · [From Bell scores to the cover](Spacetime/Spacetime/BellLeg.lean#L91)
+
+[New results on transfers and cancellations](Spacetime/Arrivals.md) · [Supporting manuscripts](Spacetime/Manuscripts/README.md)
 
 ## Can two reports certify 4,095 changes?
 
@@ -38,7 +66,7 @@ The work rate relative to vacancy motion falls as $N^{-5/4}$. The [finite identi
 
 **What if the rates stay fixed?** Choose an error budget first. With suitable fixed couplings, a single job can pass linearly many checks and change every partner within that budget. Once the rates are fixed, increasing the ring size alone cannot drive the joint error to zero for the uniform or central sine launch with a check at every extremum. [Read the proposed proof and the exact threshold](Formation/Fixed/README.md). This extension awaits independent review.
 
-**A check on what the numbers mean.** With 16 cells, the chance of passing four parity checks is 98.50%. Require turnover relative to launch and a radius-two honeycomb patch at each of the last three checks, and the joint probability falls to 21.84%. Even a frozen matching can pass the parity checks with 97.80% probability. [Reproduce all three tests](Paper/notes.md).
+**Can the parity check detect the geometry?** With 16 cells, all four checks pass with probability **98.49% after shuffling contacts**, averaged over [16 fixed draws](Formation/Fixed/shuffled.txt), against **98.50% on the unshuffled ring**. Even a frozen matching passes with probability 97.80%. Parity alone cannot certify the geometry. Require turnover relative to launch and a radius-two honeycomb patch at each of the last three checks, and the joint probability on the moving ring falls to 21.84%. [Reproduce the controls](Paper/notes.md).
 
 ### Can a honeycomb form while the ring is in use?
 
@@ -50,11 +78,13 @@ In [The Last Witness Bit](Witness/README.md), an independent witness must distin
 
 The moves can run in either direction. A record of change alone cannot select a thermodynamic arrow of time.
 
-### How many points can two losses make essential?
+### What can survive a change of hands?
 
-Mark a point in the convex hull of a finite set. It stays in the hull even if you remove up to two points. How many of the original points must you keep to guarantee the same protection? **In three dimensions, twelve always suffice, and sometimes all twelve are essential.** In four dimensions the answer is sixteen.
+Two senders moving together release the same energy in opposite directions. Two receivers moving together record different gains. **Can the receivers recover the original release without measuring any velocity?** Assume calibrated masses and relativistic energy–momentum equations. Correct each gain for recoil and multiply. The opposite Doppler factors cancel, giving the release exactly.
 
-The [Lean theorem](https://github.com/distinctions-research/distinctions-core/blob/20fa6b1ed5657787cd3bd5cc7b5fe346c6d05ec6/BaranyKalai/BKSolution.lean) gives the exact answer in every positive dimension. It settles the first part of [Bárány and Kalai’s Problem 7.4](https://arxiv.org/pdf/2108.08804#page=32), using [XunDi Bai’s critical hypergraph theorem](https://github.com/Gtorens/tuza-set-pair-lean/blob/a18b8cc2a4fca632410e3b5d38baa046d12ca637/TuzaSetPair/Statements.lean). [Read the geometric argument](distinctions-research/Systems/Two_Deletions.pdf) · [Inspect the complete proof](https://github.com/distinctions-research/distinctions-core/tree/20fa6b1ed5657787cd3bd5cc7b5fe346c6d05ec6/BaranyKalai)
+Now ask the receiver to pass an unknown state to another worker. If the two alternatives change their charge separation and the reserve reduces to a path of $n$ charge cells, the adjacent-overlap bound limits fidelity to $(1+\cos(π/(n+1)))/2$. **Two cells give at most 75%.** Every finite path leaves a gap. The sine profile attains the path bound. The physical reduction is a separate argument.
+
+[Follow the recoil calculation](Spacetime/Recoil.md) · [Inspect the exact decoder](Spacetime/Spacetime/G31Receipts.lean#L51) · [Check the finite ceiling](Spacetime/Spacetime/G35Reserve.lean#L102) · [Theorem map with assumptions and limits](Spacetime/claims.tsv)
 
 ### A conjecture about lines in the plane
 
@@ -66,6 +96,8 @@ List all sets of $k-1$ cards from $2k$ in lexicographic order. Keep a set unless
 
 ## Explore the collection
 
+[What can nine observations certify?](Spacetime/FiniteTests.md) A reader sees six marks and knows that each triple contains exactly one pair with the same hidden role. In one sample, nine triples determine the whole comparison without revealing the role names. The [finite models and proofs](Spacetime/README.md) include the sharp command count for a local repair and the memory cost of shared phase gates.
+
 [How the Question Changed](distinctions-research/Books/How_the_Question_Changed.pdf) follows the investigation from its first question. Could we start with distinctions and recover the objects they distinguish? The [reading guide](distinctions-research/Books/README.md) traces the path through computation, Triad and the physical conditions for a shared record. [What a World Must Remember](distinctions-research/Books/What_a_World_Must_Remember.pdf) develops the mathematics.
 
 - [Editable history](distinctions-research/Books/How_the_Question_Changed.md) · [Editable monograph](distinctions-research/Books/What_a_World_Must_Remember.md)
@@ -75,5 +107,3 @@ List all sets of $k-1$ cards from $2k$ in lexicographic order. Keep a set unless
 [Five Palomar projects](https://github.com/distinctions-research/distinctions-core/tree/bf7b3a92e9cc6f4c266f421bd44693237cd02019) pair standalone statements with Lean 4.37.1 proofs for turnover, quantum walks, planar frames, greedy codes and two deletions. The [submission branch](https://github.com/distinctions-research/distinctions-core/tree/palomar) keeps those comparisons separate from the edition builds.
 
 Open the HTML files locally after downloading the full tree. Run `python3 -B verify.py` at the root for the standard-library checks. The [verification guide](VERIFICATION.md) lists the separate Lean builds and the replays included here.
-
-Matthew Houston directed the project. Astra6.3 led the mathematical development. Gemini Neon contributed review and project management. Codex and supporting agents worked on formalization, testing and this edition. [Sources and credits](ATTRIBUTION.md)

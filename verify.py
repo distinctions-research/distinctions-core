@@ -89,7 +89,7 @@ def main():
         require(key not in positions, f"Duplicate entry {key}")
         positions.add(key)
         counts[r["project"]] += 1
-    require(sum(counts.values()) == 10978 and counts["QuantumWalk"] == 140 and counts["Literature"] == 321 and counts["Renewal"] == 2709 and counts["Formation"] == 15 and counts["Collision"] == 133,
+    require(sum(counts.values()) == 15586 and counts["Spacetime"] == 4608 and counts["QuantumWalk"] == 140 and counts["Literature"] == 321 and counts["Renewal"] == 2709 and counts["Formation"] == 15 and counts["Collision"] == 133,
             str(counts))
     print(f"Verified {len(paths)} paper paths and {len(positions)} proof locations", flush=True)
     require(run("Renewal/gate_check.py") == (ROOT / "Renewal/GATE.txt").read_bytes(), "Gate replay")
@@ -101,6 +101,18 @@ def main():
     run("QuantumWalk/check.py", "--source")
     run("Literature/check.py", "--source")
     run("Literature/examples.py")
+    run("Spacetime/check.py", "--source")
+    run("Spacetime/worker_check.py")
+    run("Spacetime/probe_check.py")
+    run("Spacetime/krylov_check.py")
+    run("Spacetime/cross_checks.py")
+    run("Spacetime/traffic_check.py")
+    run("Spacetime/finite_models.py")
+    run("Spacetime/check_claims.py")
+    run("Spacetime/gravity_check.py")
+    run("Spacetime/cubic_check.py")
+    run("Spacetime/Manuscripts/D28/three.py")
+    run("Spacetime/fork_check.py")
     run("test_search.py")
     print(run("check_turnover.py").decode().strip())
     print("PASS · exact examples, flagship controls and discovery. Lean replay is separate.")

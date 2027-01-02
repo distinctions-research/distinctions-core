@@ -1,5 +1,17 @@
 Geometry, Phase, and Operational Time from Local Reversible Service
-Matthew Houston · 1 January 2027
+Matthew Houston · 2 January 2027
+
+AI disclosure
+
+Matthew Houston, a software engineer who is not a mathematician, founded
+Distinctions, set its broad direction and takes responsibility for publication.
+ChatGPT Astra 6.3 challenged assumptions in his initial questions, formulated most
+technical questions and refined them as counterexamples emerged. It did nearly all
+the mathematics, Lean formalization and computational testing, and wrote most of
+this paper. Gemini Neon reviewed the arguments. Claude proposed the shuffled-contact
+control.
+Lean checks the finite statements listed in §8. The spectral estimates,
+limits and numerical tests require separate review.
 
 Equations retain TeX notation. The PDF gives the typeset version, including Figure 1.
 
@@ -11,7 +23,7 @@ two permanent contacts. All but one have a mobile contact whose
 recipient can change by a local transfer into the one vacant place.
 
 At time $cN^{3/2}$, for fixed $c>0$, a reversible quantum walk on
-the matchings produces a honeycomb neighbourhood of any radius
+the matchings produces a honeycomb neighborhood of any radius
 $R=o(\sqrt N)$ about a uniformly chosen root with probability tending
 to one. For $N=n^4$ with $n$ even, we construct a single excitation
 that changes and restores a logical bit $n$ times on the moving ring.
@@ -30,14 +42,14 @@ and what evidence survives a local repair.
 A second direction on a ring
 
 Imagine a ring of ten thousand cells. From cell $5{,}000$ a
-traveller follows a contact to its recipient and returns along
+traveler follows a contact to its recipient and returns along
 another contact to cell $5{,}001$. At first, two contacts can take
-the traveller no farther.
+the traveler no farther.
 
 Let a single vacancy move around the ring by local transfers.
 The cells keep their places. After a suitable number of transfers,
-the traveller can still reach $5{,}001$ in two contacts. In two
-contacts the traveller can also reach $5{,}100$.
+the traveler can still reach $5{,}001$ in two contacts. In two
+contacts the traveler can also reach $5{,}100$.
 
 A single shortcut would do that much. The beginning of a geometry
 is that the same long step is available one cell over. Take the
@@ -50,11 +62,11 @@ counts for the reverse directions. From cell $i$ we reach
 \[
                          i+u+bv\pmod N .
 \]
-Where distinct pairs $(u,v)$ give distinct endpoints, a traveller
+Where distinct pairs $(u,v)$ give distinct endpoints, a traveler
 can count two displacements independently. The ring has acquired
 a second local direction.
 
-What becomes of a message that was already travelling when those
+What becomes of a message that was already traveling when those
 contacts began to change? A photograph of the final network could
 reveal the new paths. It could tell us very little about the message.
 To follow it we need physical evidence of what happened along the way.
@@ -365,13 +377,13 @@ How one vacancy opens a second direction
 
 The relay retains evidence of an earlier passage in its internal
 state. A network can also retain evidence in the identities of its
-neighbours. Return to the ring of the introduction. Each transfer
+neighbors. Return to the ring of the introduction. Each transfer
 changes just one recipient. If the vacancy makes a circuit, every
 claim can have a new recipient. The contacts remember the net
 displacement modulo a period. Reversals can erase the evidence of
 a circuit.
 
-We ask when a traveller who knows only the present contacts can
+We ask when a traveler who knows only the present contacts can
 use that displacement as a second direction.
 
 The initial order and the cost of a contact
@@ -403,7 +415,7 @@ supported on those edits. In particular, isolated vertices cannot form
 their first bond this way.
 
 • Start instead with a uniform mixture of connected pairings of three
-cyclically ordered ports on each of $n$ labelled vertices, $n$ even. A face step crosses a
+cyclically ordered ports on each of $n$ labeled vertices, $n$ even. A face step crosses a
 bond and takes the cyclic successor. Count the outgoing ports on
 six-step face cycles for which every four consecutive
 vertices are distinct. The counting estimate of \cite[technical supplement,
@@ -448,7 +460,7 @@ For fixed $c,\kappa>0$ and any sequence $R=o(\sqrt N)$,
 $q_{N,R}(cN^{3/2})=O((R+1)/\sqrt N)$, uniformly for $c$ in a compact
 subinterval of $(0,\infty)$. Outside an event of this same order,
 every claimant has changed recipients since the start and the ball
-has a chart of the form $(u,v)\mapsto i+u+bv\bmod N$ on both colours,
+has a chart of the form $(u,v)\mapsto i+u+bv\bmod N$ on both colors,
 with $b=s$ or $s+1$. Moreover, for each $\epsilon>0$,
 \[
  \lim_{N\to\infty}\limsup_{T\to\infty}
@@ -466,7 +478,7 @@ list and replacing $(s,r)$ by $(s+1,0)$. The reverse transfer undoes
 each step. This proves the formula from $(0,0)$ in both directions.
 Claimant $1$ always reveals $s$ modulo $N$. The vacancy then determines
 $r$ uniquely. Exactly $ND$ tables occur, and the two transfers exhaust
-their neighbours. Thus $H_v=\kappa(S+S^\dagger)$ with
+their neighbors. Thus $H_v=\kappa(S+S^\dagger)$ with
 $S|k\rangle=|k+1\bmod\mathcal L\rangle$.
 
 For example, at $N=5$ the four destinations and the vacancy evolve as
@@ -502,9 +514,9 @@ Choose a signed representative $k$ closest to zero. Suppose
 Discard roots within circular index distance $(R+3)(|s|+2)$ of $0$
 or $N-r$. Each step changes the index by at most $|s|+2$, so all
 claimants encountered, with one step to spare, use the same offset $b$.
-From a black vertex the three white neighbours in the proposed chart
+From a black vertex the three white neighbors in the proposed chart
 have increments $(0,0),(1,0),(0,1)$. Their negatives give the reverse
-steps. If two points of the same colour in the box $|u|,|v|\le R+1$
+steps. If two points of the same color in the box $|u|,|v|\le R+1$
 coincide, then $\Delta u+b\Delta v$ is a multiple of $N$ of magnitude
 less than $N$. It vanishes, and $|b|>2R+2$ forces both differences to
 vanish. The spare step checks every incident edge of the ball.
@@ -561,7 +573,7 @@ $i_v=\sigma_k^v(i)$ for $|v|\le A$. For fixed $k$ each $i_v$ is uniform over
 roots. Discard a root if any $i_v$ lies within $A$ of either seam.
 A union bound costs $O(A^2/N)$. On the remaining rows,
 $\sigma_k(i_v+u)=i_{v+1}+u$ for $|u|\le A$ and $-A\le v<A$.
-Consequently $(u,v)\mapsto i_v+u$ gives the required neighbours.
+Consequently $(u,v)\mapsto i_v+u$ gives the required neighbors.
 
 A collision of different rows requires
 $\operatorname{dist}(ys,N\mathbb Z)\le4A$ for some $1\le y\le 2A$,
@@ -572,7 +584,7 @@ $q_{N,R}$ over time is thus $O(A^2/N+1/\mathcal L)$.
 Markov's inequality proves the asserted order of limits.
 □
 
-The result concerns typical neighbourhoods. Recurrences at finite size
+The result concerns typical neighborhoods. Recurrences at finite size
 remain possible. A closed preparation with work present must also
 control back action on the vacancy. One realization uses a pure partner
 mode at each junction \cite[pp. 17--20]{lxvi}. In the pure conversion
@@ -626,7 +638,7 @@ solutions of
  \partial_s^2\psi_\pm=c_\pm^2\Delta\psi_\pm,\qquad
  c_\pm=\tfrac32|J\pm h| .
 \]
-The same limit holds for packets centred in a chart of
+The same limit holds for packets centered in a chart of
 radius $R$ fixed during the flight if $R/\ell\to\infty$ and the full
 one-particle generator is Hermitian, uniformly bounded and of bounded
 range in contact hops, agreeing with the honeycomb generator
@@ -757,7 +769,7 @@ Write either of two equiprobable signs at the origin, leaving the
 other signs independent with common mean $m$. An exterior receiver
 chooses its sites from the chart in advance. For either input, a
 hypothetical photograph of the signs at time $t$ must place every
-chosen centre at current distance at least $vt$ with probability
+chosen center at current distance at least $vt$ with probability
 tending to one. The receiver has coherent access to the chosen modes.
 No intervening photograph is taken, and the receiver is given no
 record of the interior. For positive $J,h$ on a wide sheet ($t\to\infty$ with $t/R_{\rm unwrap}\to0$, where
@@ -933,7 +945,7 @@ to repeat while the contacts themselves are changing.
 We give a construction on the ring of Theorem 2.
 The work starts with the vacancy. The useful simplification is to let a
 single excitation occupy an equal superposition of all starting
-sites of one colour, including the site without a mobile claim. The
+sites of one color, including the site without a mobile claim. The
 cost of moving the matching then has an exact expression involving
 just two missing incidences. This permits a joint test of service and
 geometry at the position of the excitation.
@@ -1009,7 +1021,7 @@ Fix $\kappa>0$. Take $n$ even, $N=n^4$, $h=\kappa/n^5$ and dates
  t_j=\frac{j\pi}{6h},\quad 1\le j\le 2n,\qquad
  T=t_{2n}=\frac{\pi}{3\kappa}N^{3/2}.
 \]
-Let $u_B,u_W$ denote normalized uniform waves on the two colours.
+Let $u_B,u_W$ denote normalized uniform waves on the two colors.
 Prepare $\mathcal G(|0\rangle\otimes u_B\otimes\eta)$, where $\eta$
 has known odd parity. It can include an inaccessible reference. At
 each date audit only the odd parity, expecting its old value plus
@@ -1039,7 +1051,7 @@ zero and its only missing column is $\nu(k)$. Hence
  C_k u_W=3u_B-\frac{e_{B_0}}{\sqrt N},\qquad
  C_k^{\mathsf T}u_B=3u_W-\frac{e_{W_{\nu(k)}}}{\sqrt N}.
 \]
-In each table the two residuals lie on opposite colours. Their squared
+In each table the two residuals lie on opposite colors. Their squared
 weights add to $h^2/N$ after removing the table amplitude. Different
 tables are orthogonal even when they have the same vacancy. Thus
 \[
@@ -1054,7 +1066,7 @@ coherences with the vacancy.
 All parity readings.
 For the analysis, copy each parity coherently to an unused audit bit
 without resolving any other variable. These bits belong to the test
-apparatus. The ideal wave has definite colour at each date, so its
+apparatus. The ideal wave has definite color at each date, so its
 copies give the required string with certainty. Between successive
 copies the increase in norm error is at most $h(t_j-t_{j-1})/\sqrt N$
 by the same integral with $t_0=0$. Copying is isometric and preserves
@@ -1102,9 +1114,9 @@ Two controls and the price of this clock
 
 Remove the mobile contribution $M_k$ from the work term while retaining
 the vacancy walk. The uniform pair now rotates exactly at $2h$.
-At each prescribed interval its probability of changing colour is
+At each prescribed interval its probability of changing color is
 $\sin^2(\pi/3)=3/4$. A successful audit projects onto the required
-uniform colour, so all $2n$ parity checks pass with probability
+uniform color, so all $2n$ parity checks pass with probability
 $(3/4)^{2n}$. Conversely, freeze the matching at its initial value and
 retain the mobile work term. The missing-incidence calculation is
 unchanged. The parity checks still succeed with high probability and
@@ -1149,7 +1161,7 @@ Start at the original matching and choose occupations uniformly at
 the given charge. The old records may contain any fixed binary word.
 At $T$, the signed matching coordinate divided by $\kappa T$ converges
 in distribution to $2\sin P$, with $P$ uniform on a circle.
-A typical root has a honeycomb neighbourhood of any radius
+A typical root has a honeycomb neighborhood of any radius
 $R=o(N^{1/25})$ with probability tending to one
 \cite[pp. 5--10]{lxviii}.
 
@@ -1157,7 +1169,7 @@ This conclusion survives a particular sequence of observations.
 Read all occupations and permanent records from time zero at intervals
 $\pi/(6h)$, leaving the mobile records and matching unread until $T$.
 In each of $\lfloor 3hT/\pi\rfloor$ consecutive two-interval trials,
-at least $N/100$ disjoint pairs of neighbouring comparisons change
+at least $N/100$ disjoint pairs of neighboring comparisons change
 together and then return, with probability tending to one for the
 entire sequence \cite[pp. 29--30]{lxviii}. The pairs can differ
 between trials and share white inputs. This experiment counts uses
@@ -1202,7 +1214,7 @@ Even one duplicate, anywhere on the ring, restricts the whole table.
 One of $s,s+1$ must then equal $0$ or $1$ modulo $N$. All bond offsets
 at that table lie in one of the intervals $[-1,1]$ or $[0,2]$ modulo $N$.
 Two contacts subtract two such offsets. Including the starting point,
-one can reach at most five sites of the original colour. A honeycomb
+one can reach at most five sites of the original color. A honeycomb
 requires seven.
 
 Consequently the bound on $d=0$ in \cite{lxviii} excludes even the
@@ -1220,7 +1232,7 @@ the first-order block from $0$ to $-1$ differs from
 $-i\kappa t_* I$ in norm by at most $\kappa h t_*^2$. The higher
 orders together cost at most $e^{2\kappa t_*}-1-2\kappa t_*$.
 Subtracting both errors leaves amplitude greater than $1/20$
-on every unit input at zero. At $k=-1$, the three neighbours of
+on every unit input at zero. At $k=-1$, the three neighbors of
 $B_1$ are $W_0,W_1,W_2$. A three-way junction can open. The obstruction
 is already felt on the very next step.
 
@@ -1402,14 +1414,6 @@ The connected ring, the preparation of the readers and the dates
 of inspection remain supplied. The results leave open the origin
 of these resources and of observer-independent Lorentz symmetry.
 Finite systems may recur.
-
-Contributions.
-
-Matthew Houston set the research questions, directed the programme
-and selected the operational tests. Astra6.3 developed the mathematical
-arguments. Gemini Neon contributed review and project coordination.
-Codex and supporting agents contributed proofs, formalization, numerical
-checks and manuscript preparation.
 
 References
 

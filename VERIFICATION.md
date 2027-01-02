@@ -10,7 +10,7 @@ python3 -B search.py 'partner replacement after reversals' --limit 3
 python3 -B search.py Strip.robust --kind proof --json
 ~~~
 
-The first command checks the file inventory, four nested manifests, local references in the new guides, 70 paper paths, 10,978 declaration names against their indexed source lines, finite examples and search regressions. Generated Git, Lake, Python cache and virtual environment directories are excluded from the top-level file count. Keep extra files outside the checkout. The verifier uses the Python standard library. It does **not** invoke Lean.
+The first command checks the file inventory, four nested manifests, local references in the new guides, 70 paper paths, 15,586 declaration names against their indexed source lines, finite examples and search regressions. Generated Git, Lake, Python cache and virtual environment directories are excluded from the top-level file count. Keep extra files outside the checkout. The verifier uses the Python standard library. It does **not** invoke Lean.
 
 The [independent turnover check](check_turnover.py) walks each ring by adjacent exchanges and compares the result with the closed formula. It covers 154,400 signed positions for sizes 4 through 96 in steps of four. A second loop checks 1,523,472 offsets for the prepared strips at integer sizes 8 through 16. Both run inside the first command.
 
@@ -45,12 +45,15 @@ The [combined index](proofs.tsv) contains named declarations including private l
 
 | Project | Named declarations | Instructions |
 |---|---:|---|
+| [Finite transfer and observation](Spacetime/README.md) | 4,608 | Lean 4.37.1 and Mathlib, 321 source modules |
 | [Renewal through XXIX](Renewal/README.md) | 2,709 | Lean 4.19.0 and Std, 182 proof modules |
 | [Collision](Collision/README.md) | 133 | Lean 4.19.0 and Std, 12 proof modules |
 | [Contact geometry](Formation/Selection/README.md) | 15 | Lean 4.19.0 and Std, one module |
 | [QuantumWalk](QuantumWalk/README.md) | 140 | Lean 4.19.0 and Mathlib, 16 modules |
 | [Literature](Literature/README.md) | 321 | Lean 4.19.0 and Std, seven modules |
 | [Original four projects](distinctions-research/Guide/Formalization.md) | 7,660 | Three use Mathlib with Lean 4.19.0. One uses Lean 4.24.0. |
+
+For [the finite models](Spacetime/README.md), run `python3 -B Spacetime/examples.py` from the root for independent finite calculations. The root checks include the [comparison certificate](Spacetime/traffic_check.py) and [finite transport and moment tests](Spacetime/finite_models.py). For kernel replay, run `lake exe cache get` and then `python3 -B check.py` inside `Spacetime/`. This project has its own Lean pin. A dedicated CI job runs the Spacetime kernel replay. The root Lake build excludes it. The repository verifier also checks the [claim map](Spacetime/claims.tsv), [full bond model and rational mass shells](Spacetime/gravity_check.py). The [cyclic graph sweep](Spacetime/cubic_check.py), [exact third-return margins](Spacetime/Manuscripts/D28/three.py) and [four-site vacancy test](Spacetime/fork_check.py) also run in the root verifier. The [C++ formation experiment](Spacetime/TurnSearch.md#reproduce) runs separately. These finite checks do not establish the physical hypotheses.
 
 For the [quantum walk](QuantumWalk/README.md#reproduce-the-verification), use the dedicated Mathlib project and its checker. A fresh build replays 264 theorem declarations including generated lemmas. The workflow runs it in a separate job.
 

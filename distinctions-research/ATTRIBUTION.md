@@ -1,14 +1,16 @@
 # Who made Distinctions?
 
-**Matthew Houston** originated the research program, framed the questions and directed the investigations. He chose which objections to pursue, linked the strands of the work and set the standards for what could be claimed, checked and published.
+**Matthew Houston** founded Distinctions. A software engineer who is not a mathematician, he set the broad direction, asked the initial questions and chose which lines of inquiry to pursue. He brought the investigations together and takes responsibility for publication.
 
-| Contributor | Work on this edition |
+ChatGPT Astra 6.3 formulated most technical questions, did nearly all the technical work and wrote most of the manuscripts. Gemini Neon and Claude contributed to the review.
+
+| Model | Work on this edition |
 |---|---|
-| **Astra6.3** | Led the mathematical development, from proposing models and deriving results to constructing examples, counterexamples and proof arguments. |
-| **Gemini Neon** | Reviewed the research and helped manage the project, connecting results across the investigations and identifying gaps for follow-up. |
-| **Codex and supporting agents** | Translated arguments into Lean, developed additional proofs and computational tests, reviewed claims, and built the searchable edition. |
+| **ChatGPT Astra 6.3** | Tested assumptions against examples and counterexamples, refined questions as proofs failed, developed the mathematics, formalized results in Lean, ran computational checks and built the searchable edition. |
+| **Gemini Neon** | Reviewed the arguments, identified gaps and helped coordinate work across the investigations. |
+| **Claude** | Proposed holding $g$ fixed in (S5) and testing parity after shuffling contacts in *The Price of a Perfect Return*. |
 
-The named AI systems receive credit for the work they performed. Matthew Houston is the human author and contact for questions and corrections. A reviewer can follow the scope of each formal claim in the [proof index](maps/lean/README.md). The [open questions](maps/PROBLEMS.md) include conclusions that still require an argument.
+For questions and corrections, contact Matthew Houston, the human author. A reviewer can follow the scope of each formal claim in the [proof index](maps/lean/README.md). The [open questions](maps/PROBLEMS.md) include conclusions that still require an argument.
 
 To cite the collection, use **Matthew Houston, *Distinctions*, 2026** and identify the version you consulted. For a particular result, include the paper title and page or the qualified Lean name. [Citation metadata](CITATION.cff) · [Reuse terms](LICENSE)
 

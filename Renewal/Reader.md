@@ -55,4 +55,4 @@ Run from this directory. The Python checks below use only the standard library. 
 
 [Theorem index](THEOREMS.tsv) · [Verification log](VERIFIED.txt) · [Source digests](SOURCES.tsv) · [Earlier results and credits](Drive.md). The only transitive axioms reported are propext, Quot.sound and Classical.choice.
 
-Matthew Houston directed the questions and the synthesis across branches. Astra6.3 led the mathematical development. Gemini Neon contributed review and project management. Codex integrated the proofs and replays. The research note credits the prior work on finite-memory testing.
+Matthew Houston set the broad direction. ChatGPT Astra 6.3 led the mathematics, posed most technical questions and refined them as it tested candidate answers. It integrated the proofs and replays. Gemini Neon reviewed the work and helped coordinate the project. The research note credits the prior work on finite-memory testing.

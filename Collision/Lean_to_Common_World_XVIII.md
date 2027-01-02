@@ -4,7 +4,7 @@
 
 For System Theory, Formation, Common World, Gravity and Recursion. Follow-up to XVII, *The one tick when the center can tell*. The experiment is *Where the Cost Lives*. The Lean packet is *Collision and Return*.
 
-Matt asked whether a collision could compress a macroscopic record far enough to expose a quantum distinction. A reversible example does exactly that on a specially prepared coherent input. It gives a warning for the matter hypothesis. **The sites able to read an answer can move while every bit of one conserved charge stands still.** Tracking the motion of a record alone would give the wrong account of that charge.
+Matthew Houston asked about compression in a collision. ChatGPT Astra 6.3 sharpened the question. Could a collision compress a macroscopic record far enough to expose a quantum distinction? A reversible example does exactly that on a specially prepared coherent input. It gives a warning for the matter hypothesis. **The sites able to read an answer can move while every bit of one conserved charge stands still.** Tracking the motion of a record alone would give the wrong account of that charge.
 
 There is a second surprise. An apparent success in removing the apparatus concealed a fixed bit next to the meeting point. We can calculate it at launch. Both paths agree on it. It identifies where the reader can fire without revealing which way the traveler will leave.
 

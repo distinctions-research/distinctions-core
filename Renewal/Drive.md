@@ -58,4 +58,4 @@ The [earlier equilibrium results](Direction.md) and [path and encounter results]
 
 ## Attribution
 
-Matthew Houston led the research questions and cross-branch direction. The project credits Astra6.3 for mathematical development, Gemini Neon for review and project management, and Codex for the Lean integration and replay work here. The papers list related published work. Authors of the supplied branch materials retain credit for their models and proofs. Their original licensing terms still apply.
+Matthew Houston set the overall direction. ChatGPT Astra 6.3 led the mathematics, posed most technical questions and refined them as it tested candidate answers. It integrated the Lean proofs and prepared the replay. Gemini Neon reviewed the work and helped coordinate the project. The papers list related published work. Authors of the supplied branch materials retain credit for their models and proofs. Their original licensing terms still apply.

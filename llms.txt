@@ -1,11 +1,20 @@
 # Distinctions
-> Research edition through Lean XXIX. Matthew Houston and collaborators.
+> Matthew Houston, a software engineer who is not a mathematician, founded Distinctions, set its broad direction and takes responsibility for publication. ChatGPT Astra 6.3 framed and refined most technical questions, did nearly all the technical work, proved the cubic cover in Lean and wrote most of the manuscripts. Gemini Neon reviewed the arguments. Claude proposed the shuffled-contact control and supplied a written proof of the sharp 16-site cutoff. See [credits](ATTRIBUTION.md) and [verification boundaries](VERIFICATION.md).
 
+- [Quantum shuffle from the Hamiltonian to the total variation limit](QuantumWalk/README.md)
+- [Bárány–Kalai 7.4, two deletions in all positive dimensions](distinctions-research/Systems/Two_Deletions.pdf)
+- [Cubic grid cover above 16 sites under D28, sharpness and limits](Spacetime/CubicCover.md)
+- [Vacancy interference, controllers and local price comparisons](Spacetime/Arrivals.md)
+- [Supporting manuscripts](Spacetime/Manuscripts/README.md)
+- [Exact claims, hypotheses, evidence and open steps](Spacetime/claims.tsv)
+- [Relativistic recoil under given mass shells, finite reserve and stationary charge matching](Spacetime/Recoil.md)
+- [Order, program size and the D29 single-junction theorem](Spacetime/Encounters.md)
 - [Problem and original results](distinctions-research/THEORY.md)
 - [Recent results and scope](README.md)
-- [Quantum shuffle from the Hamiltonian to the total variation limit](QuantumWalk/README.md)
+- [Finite comparison, repair and transport theorems](Spacetime/FiniteTests.md)
 - [Alternate character proof, greedy codes and formal proof boundaries](Literature/README.md)
 - [External problems and related results by field](Literature/Open_Problem_Audit.md)
+- [Parity after shuffling contacts, 98.49% versus 98.50% on the unshuffled ring](Formation/Fixed/shuffled.txt)
 - [Fixed-rate turnover and its limitations](Formation/Fixed/README.md)
 - [Dependencies and open problem](Connections.md)
 - [Lookup and verification commands](AGENTS.md)

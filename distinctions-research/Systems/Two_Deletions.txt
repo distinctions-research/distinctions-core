@@ -32,9 +32,9 @@ give the wrong rank for the sharp bound.
 The same proof resolves the convex-core count for every fixed number of deletions in sufficiently
 high dimension. Page 7 gives a different bound for the second part of Problem 7.4. That part
 remains open here.
-Review status. This is a working mathematical argument. The imported Lean result was inspected
-at source level and was not rebuilt. The geometric steps have no formal certification. No priority claim
-is made.
+Verification update · 2 January 2027. The December draft reported a source check only.
+Lean now verifies both geometric bounds in the formula for every positive dimension. The proof
+imports Bai’s critical hypergraph theorem [4] and covers finite sets with arbitrary targets. Its scope is the first part of Problem 7.4. We make no priority claim.
 
                                                    1
 
@@ -314,10 +314,10 @@ take different limits. Our exact formula concerns the first. Page 7 bounds the s
 set-pair systems and maximal intersecting families (2026), Theorem 2 and Corollary 5. The
 earlier leading-order hypergraph estimate follows directly from their result.
 [4] X. Bai, Tuza’s conjecture on intersecting set-pair systems, December 2026 project, commit
-a18b8cc. See the proof module, in particular vmax_three and vmax_large. The challenge file
-contains statements with placeholders by design. The proof module and its project imports
-were scanned separately. The scan is documented in the archive. It cannot substitute for a
-Lean kernel check.
+a18b8cc. See the proof module, in particular vmax_three and vmax_large.
+The separate Lean 4.37.1 project imports SetPair.vmax_three. Its theorem
+barany_kalai_two gives the exact least certificate size for distinct points and arbitrary
+targets. See BKSolution.lean in distinctions-core, commit 20fa6b1.
 [5] Jobson et al., Petruska’s question on planar convex sets, Section 5.2. The pentagon
 example on page 6 is an existing construction. For the general tolerance reduction see also
 Montejano and Oliveros, Tolerance in Helly-type theorems, and Kim and Lew, Leray numbers

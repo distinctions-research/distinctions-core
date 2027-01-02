@@ -5,10 +5,23 @@
 {\noindent\color{ink}\LARGE\bfseries Geometry, Phase, and Operational Time\\[4pt]
 from Local Reversible Service\par}
 \vspace{9pt}
-\noindent Matthew Houston \hfill 1 January 2027\par
+\noindent Matthew Houston \hfill 2 January 2027\par
 \vspace{8pt}
 \hrule
-\vspace{10pt}
+\vspace{6pt}
+{\small\noindent\mhead{AI disclosure}\quad
+Matthew Houston, a software engineer who is not a mathematician, founded
+Distinctions, set its broad direction and takes responsibility for publication.
+\mbox{ChatGPT Astra 6.3} challenged assumptions in his initial questions, formulated
+most technical questions and refined them as counterexamples emerged. It did nearly
+all the mathematics, Lean formalization and computational testing, and wrote most of
+this paper. \mbox{Gemini Neon} reviewed the arguments. Claude proposed the
+shuffled-contact control.
+Lean checks the finite statements listed in \S\ref{sec:verify}. The spectral estimates,
+limits and numerical tests require separate review.\par}
+\vspace{6pt}
+\hrule
+\vspace{8pt}
 \noindent\mhead{Abstract}\quad
 Can a physical record remain in use while the paths that carry it
 are being rebuilt? We consider $N$ cells on a ring. Each cell has
@@ -16,7 +29,7 @@ two permanent contacts. All but one have a mobile contact whose
 recipient can change by a local transfer into the one vacant place.
 
 At time $cN^{3/2}$, for fixed $c>0$, a reversible quantum walk on
-the matchings produces a honeycomb neighbourhood of any radius
+the matchings produces a honeycomb neighborhood of any radius
 $R=o(\sqrt N)$ about a uniformly chosen root with probability tending
 to one. For $N=n^4$ with $n$ even, we construct a single excitation
 that changes and restores a logical bit $n$ times on the moving ring.
@@ -35,14 +48,14 @@ and what evidence survives a local repair.
 \section{A second direction on a ring}
 
 Imagine a ring of ten thousand cells. From cell $5{,}000$ a
-traveller follows a contact to its recipient and returns along
+traveler follows a contact to its recipient and returns along
 another contact to cell $5{,}001$. At first, two contacts can take
-the traveller no farther.
+the traveler no farther.
 
 Let a single vacancy move around the ring by local transfers.
 The cells keep their places. After a suitable number of transfers,
-the traveller can still reach $5{,}001$ in two contacts. In two
-contacts the traveller can also reach $5{,}100$.
+the traveler can still reach $5{,}001$ in two contacts. In two
+contacts the traveler can also reach $5{,}100$.
 
 A single shortcut would do that much. The beginning of a geometry
 is that the same long step is available one cell over. Take the
@@ -55,11 +68,11 @@ counts for the reverse directions. From cell $i$ we reach
 \[
                          i+u+bv\pmod N .
 \]
-Where distinct pairs $(u,v)$ give distinct endpoints, a traveller
+Where distinct pairs $(u,v)$ give distinct endpoints, a traveler
 can count two displacements independently. The ring has acquired
 a second local direction.
 
-What becomes of a message that was already travelling when those
+What becomes of a message that was already traveling when those
 contacts began to change? A photograph of the final network could
 reveal the new paths. It could tell us very little about the message.
 To follow it we need physical evidence of what happened along the way.

@@ -16,7 +16,7 @@ The full command is `python3 -B check.py` with Lean 4.19.0 and Python 3.11 or ne
 
 **Research note • 31 December 2026 • Matthew Houston and the Distinctions branches**
 
-For Common World, Recursion, System Theory, Gravity and Formation. Matt asked whether a collision could compress the means of keeping an answer recoverable, possibly through an intermediate regime. There is a precise version worth pursuing. Here is a prediction one can try to break.
+For Common World, Recursion, System Theory, Gravity and Formation. Can a collision compress the resources needed to recover an answer? The following prediction gives a way to test that idea.
 
 **Two reversible laws have identical trajectories on every input measured in the bit basis. Prepare a coherent pair of histories instead. A single site can then tell which law ran, perfectly, at just one instant.** The distinction is carried away again. The result concerns access to a phase in a finite circuit. It leaves the origin of matter open.
 
@@ -104,4 +104,4 @@ The first command compares both inverse compositions on 37,448 states, tests the
 
 The finite enumeration tests examples independently of the Lean proof. For the five additional modules see [the verification map](Lean_to_Common_World_XVIII.md#verification-map). The definitions for the two controls are in CollisionScatter.lean. The name Collision.Wave.mixture records cancellation of the cross terms. Collision.Wave.omitted_copy keeps a permanent record outside the detector.
 
-Research by Matthew Houston and the Distinctions collaborators. Mathematical work by Astra6.3, review and project management by Gemini Neon across the project. Codex and supporting agents developed this extension and the formalization. This is a research draft for independent review.
+Matthew Houston asked the broad question about compression. ChatGPT Astra 6.3 formulated the technical questions, refined them by testing the models and developed the mathematical extension and its formalization. Gemini Neon reviewed the work and helped coordinate the project. This is a research draft for independent review.

@@ -37,4 +37,4 @@ To test just that boundary, run `python3 -B beginnings/dating/check_residual.py`
 
 ## Credits
 
-Matthew Houston originated and directed Distinctions. Astra6.3 led the mathematical development. Gemini Neon contributed review and project management. Codex and supporting agents developed additional proofs and checks and prepared the replay. The software is distributed under the MIT license in `LICENSE`. The papers and this guide are licensed under CC BY 4.0.
+Matthew Houston founded Distinctions and set its broad direction. ChatGPT Astra 6.3 formulated and refined most technical questions, developed the proofs and checks and prepared the replay. Gemini Neon reviewed the work and helped coordinate the project. The software is distributed under the MIT license in `LICENSE`. The papers and this guide are licensed under CC BY 4.0.

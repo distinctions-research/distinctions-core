@@ -176,14 +176,16 @@ def proofs(root):
     if combined.is_file():
         with combined.open(encoding="utf-8", newline="") as f:
             for row in csv.DictReader(f, delimiter="\t"):
-                if row["project"] in ("Literature", "QuantumWalk"):
+                if row["project"] in ("Literature", "QuantumWalk", "Spacetime"):
                     audit[row["file"]][row["declaration"]] = row["dependencies"]
-    for group in ("Renewal", "Collision", "Formation", "Literature", "QuantumWalk"):
+    for group in ("Renewal", "Collision", "Formation", "Literature", "QuantumWalk", "Spacetime"):
         sources = (root / group).glob("*.lean") if group == "QuantumWalk" else (root / group).rglob("*.lean")
+        if group == "Spacetime":
+            sources = (root / group / "Spacetime").glob("*.lean")
         for path in sorted(sources):
             if path.name in {"Replay.lean", "Footprint.lean"}:
                 continue
-            key = path.relative_to(root).as_posix() if group in ("Literature", "QuantumWalk") else path.name
+            key = path.relative_to(root).as_posix() if group in ("Literature", "QuantumWalk", "Spacetime") else path.name
             names = audit[key] if group != "Collision" else {}
             for full, name, line, private, snippet in declarations(path):
                 if full not in names:
@@ -225,6 +227,7 @@ def sources(root, kind):
     if kind in (None, "guide"):
         paths = list(root.glob("*.md"))
         paths.extend((root / "QuantumWalk").glob("*.md"))
+        paths.extend((root / "Spacetime").glob("*.md"))
         for group in ("Renewal", "Collision", "Witness", "Formation", "Paper", "Literature"):
             paths.extend((root / group).rglob("*.md"))
         for path in sorted(paths):

@@ -127,6 +127,37 @@ jobs:
           MATHLIB_CACHE_DIR: ${{ runner.temp }}/mathlib/${{ matrix.project }}
         run: bash tools/ci.sh "${{ matrix.project }}"
 
+  spacetime:
+    name: Spacetime source index, axiom audit and batched kernel replay
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: Spacetime
+    env:
+      LEAN_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Install the separate Spacetime toolchain
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          test "$(cat lean-toolchain)" = "leanprover/lean4:v4.37.1"
+          elan toolchain install "$(cat lean-toolchain)"
+      - name: Fetch imported Mathlib dependencies
+        run: |
+          mapfile -t deps < <(awk '/^public import Mathlib[.]/ {print $3} /^import Mathlib[.]/ {print $2}' Spacetime/*.lean | sort -u)
+          (( ${#deps[@]} > 0 ))
+          lake exe cache get "${deps[@]}"
+      - name: Check every local module and its transitive dependencies
+        run: |
+          python3 -B check_claims.py
+          python3 -B gravity_check.py
+          python3 -B check.py
+          git diff --exit-code -- lake-manifest.json
+
   quantum-walk:
     name: Quantum walk from the Hamiltonian to the TV limit
     runs-on: ubuntu-24.04

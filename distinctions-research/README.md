@@ -187,6 +187,6 @@ python3 tools/find.py --kind open
 
 ## Attribution
 
-Matthew Houston proposed that a system could be described by the differences its interactions reveal. He directed the research, chose the problems to pursue and set the standards for evidence. Astra6.3 developed the mathematics. Gemini Neon reviewed the work and helped manage the project. Codex and supporting agents wrote and checked the Lean proofs and built this edition.
+Matthew Houston proposed that a system could be described by the differences its interactions reveal. He set the broad direction and chose what to pursue. ChatGPT Astra 6.3 challenged the starting assumptions, posed most of the technical questions and refined them as counterexamples emerged. It developed the mathematics, wrote and checked the Lean proofs and built this edition. Gemini Neon reviewed the work and helped coordinate the project.
 
 [Contributors and intellectual debts](ATTRIBUTION.md) traces the ideas to their sources. To cite a result, give the paper and page or Lean declaration alongside the [edition citation](CITATION.cff). The [licenses](LICENSE) cover original code and proofs under MIT and original writing and artwork under CC BY 4.0. Third-party materials retain their own terms.

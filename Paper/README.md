@@ -1,5 +1,9 @@
 # Geometry, Phase, and Operational Time from Local Reversible Service
 
+**AI disclosure.** Matthew Houston, a software engineer who is not a mathematician, founded Distinctions, set its broad direction and takes responsibility for publication. ChatGPT Astra 6.3 challenged assumptions in his initial questions, formulated most technical questions and refined them as counterexamples emerged. It did nearly all the mathematics, Lean formalization and computational testing, and wrote most of this paper. Gemini Neon reviewed the arguments. Claude proposed the shuffled-contact control. Lean checks the finite statements listed in §8. The spectral estimates, limits and numerical tests require separate review.
+
+This edition is dated 2 January 2027. It revises the contributor credit and spelling in the original paper dated 1 January 2027. The mathematical statements are unchanged.
+
 [Read the paper](main.pdf) · [Open the source](main.tex) · [Check the numbers](notes.md) · [Rebuild the proofs](../VERIFICATION.md)
 
 A network has fixed links and one movable connection for almost every participant. Can a message keep doing useful work while those connections change? Theorem 5 gives a construction with a prepared coherent excitation, a known witness parity and a decreasing rate of work relative to the moving vacancy. The other four theorems have their own hypotheses.
@@ -26,4 +30,4 @@ Run the following in a separate copy of this directory with Tectonic installed. 
 tectonic -X compile main.tex
 ~~~
 
-The paper uses a named author and a project contribution statement on page 21. Changes in the TeX bundle can affect line breaks and PDF metadata. The PDF is provided for reading. The numerical transcript is the reproducibility check for the finite examples.
+Changes in the TeX bundle can affect line breaks and PDF metadata. The PDF is provided for reading. The numerical transcript is the reproducibility check for the finite examples.

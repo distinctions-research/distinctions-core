@@ -103,7 +103,7 @@ The theorem constructs both conditional means from fiber sums, including null fi
 
 Suppose the origin stays in the convex hull of a finite labelled configuration after erasing at most two labels. How few labels can we retain while preserving this guarantee? Repeated points still count separately. Write $f(d,2)$ for the least size that works uniformly in dimension $d$.
 
-For $d\geq1$, set $a=\lfloor(2(d+2)+2)/3\rfloor$. The candidate for the least uniform certificate size is
+For $d\geq1$, set $a=\lfloor(2(d+2)+2)/3\rfloor$. The local library studies the following bound, proved exact for finite sets in the separate project below.
 
 $$
 f(d,2)=\max\left\{3(d+1),\ a+(d+2-a)\binom{a}{2}\right\}.
@@ -116,9 +116,11 @@ $$
 \left\lfloor\frac{4(d+1)^3}{27}\right\rfloor\right\}.
 $$
 
-**Where the proof stops for $d\geq4$.** `certificate_exact_restricted` needs only `ResidualUpper d`. The [reduction](Distinctions/TwoDeletions/Reduction.lean) and [fan estimates](Distinctions/TwoDeletions/FanBound.lean) leave rank-at-most-$d$ critical hypergraphs with transversal number three for which **every** legal choice of witness pairs satisfies [`Pairs.Intermediate`](Distinctions/TwoDeletions/Residual.lean). A single legal choice outside this class rules out the family as a counterexample.
+**What the local Lean 4.19.0 proof assumes for $d\geq4$.** `certificate_exact_restricted` needs only `ResidualUpper d`. The [reduction](Distinctions/TwoDeletions/Reduction.lean) and [fan estimates](Distinctions/TwoDeletions/FanBound.lean) leave rank-at-most-$d$ critical hypergraphs with transversal number three for which **every** legal choice of witness pairs satisfies [`Pairs.Intermediate`](Distinctions/TwoDeletions/Residual.lean). A single legal choice outside this class rules out the family as a counterexample.
 
 [Geometry](Distinctions/TwoDeletions/Geometry.lean) gives `hull_exact_two` and `certificate_exact_two` via the stronger `VmaxThree d` premise for $d\geq2$. [Optimum](Distinctions/TwoDeletions/Optimum.lean) states it to match XunDi Bai’s `SetPair.vmax_three` from the Tuza set-pair formalization. The upstream proof targets a different Lean release and is not imported here. The [lower constructions](Distinctions/TwoDeletions/Exact.lean) and the tetrahedron bound `certificate_tetrahedron`, $4(t+1)\leq f(3,t)$, are independent of that premise.
+
+**Separate verification on Lean 4.37.1.** In `distinctions-core` at `20fa6b1`, `barany_kalai_two` proves the formula for finite sets of distinct points and arbitrary targets in every positive dimension. It imports Bai’s theorem. The [verification note](../Systems/Two_Deletions.pdf#page=9) identifies the proof and its source. This settles the first part of Bárány–Kalai Problem 7.4. The second part varies the number of losses in dimension three and remains open here.
 
 ### Autonomy and emergence
 
