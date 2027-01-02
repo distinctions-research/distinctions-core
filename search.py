@@ -160,6 +160,20 @@ def declarations(path):
             yield full, name, i+1, bool(private), trim(" ".join(preview))
 
 
+def replace_proof_rows(lines, project, rows):
+    """Refresh one project's block in proofs.tsv without moving later projects."""
+    prefix = project + "\t"
+    if not rows or any(not row.startswith(prefix) for row in rows):
+        raise ValueError(f"Invalid proof rows for {project}")
+    positions = [i for i, line in enumerate(lines) if line.startswith(prefix)]
+    if not positions:
+        return lines + rows
+    start, stop = positions[0], positions[-1] + 1
+    if stop - start != len(positions):
+        raise ValueError(f"Noncontiguous proof rows for {project}")
+    return lines[:start] + rows + lines[stop:]
+
+
 def proofs(root):
     audit = defaultdict(dict)
     table = root / "Renewal/THEOREMS.tsv"

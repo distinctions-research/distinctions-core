@@ -12,7 +12,7 @@ import tempfile
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT))
-from search import declarations, unmask
+from search import declarations, replace_proof_rows, unmask
 
 MODULES = (
     "Indicator", "Projection", "CycleBound", "Packets",
@@ -99,8 +99,7 @@ def main():
         rows = rebuild(out)
     index = ROOT / "proofs.tsv"
     previous = index.read_text().splitlines()
-    lines = [r for r in previous if not r.startswith(("QuantumWalk\t", "Literature\t"))]
-    lines += rows + [r for r in previous if r.startswith("Literature\t")]
+    lines = replace_proof_rows(previous, "QuantumWalk", rows)
     if args.write_index:
         index.write_text("\n".join(lines) + "\n")
     elif lines != previous:

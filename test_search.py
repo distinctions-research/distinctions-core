@@ -13,6 +13,22 @@ import search
 
 
 class SearchTests(unittest.TestCase):
+    def test_refresh_preserves_other_proof_blocks(self):
+        lines = (search.ROOT / "proofs.tsv").read_text(encoding="utf-8").splitlines()
+        for project in ("QuantumWalk", "Literature"):
+            with self.subTest(project=project):
+                rows = [line for line in lines if line.startswith(project + "\t")]
+                self.assertEqual(search.replace_proof_rows(lines, project, rows), lines)
+                start = lines.index(rows[0])
+                stop = start + len(rows)
+                self.assertLess(stop, len(lines))
+                changed = search.replace_proof_rows(lines, project, rows[:-1])
+                self.assertEqual(changed, lines[:stop-1] + lines[stop:])
+                with self.assertRaises(ValueError):
+                    search.replace_proof_rows(lines + [rows[0]], project, rows)
+                with self.assertRaises(ValueError):
+                    search.replace_proof_rows(lines, project, ["Other\twrong"])
+
     def test_papers(self):
         # The release may rename papers or put them in subject directories.
         with tempfile.TemporaryDirectory() as folder:
